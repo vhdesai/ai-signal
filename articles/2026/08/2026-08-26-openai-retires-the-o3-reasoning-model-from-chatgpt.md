@@ -21,10 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-23-gpt-6-2-sol-expands-into-chatgpt-as-model-migration-approach
 - 2026-09-13-openai-retires-gpt-5-3-codex-spark-after-seven-months
+- 2026-11-23-openai-brings-gpt-6-2-sol-to-chatgpt-s-chat-tab-and-sets-dec
 - 2026-10-12-openai-makes-progress-reducing-chatgpt-delusions
 - 2026-05-05-openai-gpt-5-5-instant-becomes-default-chatgpt-model-improve
-- 2026-05-14-openai-forces-chatgpt-mac-app-update-after-tanstack-supply-c
 embedding_id: 2026-08-26-openai-retires-the-o3-reasoning-model-from-chatgpt
 event_name: ''
 ---
@@ -38,5 +39,5 @@ OpenAI removed o3 from consumer ChatGPT in its first major retirement of a reaso
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-13-openai-retires-gpt-5-3-codex-spark-after-seven-months]] · [[2026-10-12-openai-makes-progress-reducing-chatgpt-delusions]] · [[2026-05-05-openai-gpt-5-5-instant-becomes-default-chatgpt-model-improve]] · [[2026-05-14-openai-forces-chatgpt-mac-app-update-after-tanstack-supply-c]]
+**Related:** [[2026-11-23-gpt-6-2-sol-expands-into-chatgpt-as-model-migration-approach]] · [[2026-09-13-openai-retires-gpt-5-3-codex-spark-after-seven-months]] · [[2026-11-23-openai-brings-gpt-6-2-sol-to-chatgpt-s-chat-tab-and-sets-dec]] · [[2026-10-12-openai-makes-progress-reducing-chatgpt-delusions]] · [[2026-05-05-openai-gpt-5-5-instant-becomes-default-chatgpt-model-improve]]
 <!-- graph:end -->

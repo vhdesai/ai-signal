@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-23-gpt-6-2-sol-expands-into-chatgpt-as-model-migration-approach
 - 2026-04-23-gpt-5-5-spud-rolls-out-to-chatgpt-and-codex-first-full-retra
 - 2026-08-26-openai-retires-the-o3-reasoning-model-from-chatgpt
 - 2026-06-20-multiple-developers-reported-markedly-different-performance
-- 2026-11-17-november-17-2026-openai
-- 2026-05-22-openai-ships-gpt-5-5-six-weeks-after-last-release
+- 2026-11-23-openai-brings-gpt-6-2-sol-to-chatgpt-s-chat-tab-and-sets-dec
 embedding_id: 2026-09-13-openai-retires-gpt-5-3-codex-spark-after-seven-months
 event_name: ''
 ---
@@ -39,5 +39,5 @@ KuCoin, 36Kr, and finance.biggo.com report OpenAI is shutting down GPT-5.3-Codex
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-23-gpt-5-5-spud-rolls-out-to-chatgpt-and-codex-first-full-retra]] · [[2026-08-26-openai-retires-the-o3-reasoning-model-from-chatgpt]] · [[2026-06-20-multiple-developers-reported-markedly-different-performance]] · [[2026-11-17-november-17-2026-openai]] · [[2026-05-22-openai-ships-gpt-5-5-six-weeks-after-last-release]]
+**Related:** [[2026-11-23-gpt-6-2-sol-expands-into-chatgpt-as-model-migration-approach]] · [[2026-04-23-gpt-5-5-spud-rolls-out-to-chatgpt-and-codex-first-full-retra]] · [[2026-08-26-openai-retires-the-o3-reasoning-model-from-chatgpt]] · [[2026-06-20-multiple-developers-reported-markedly-different-performance]] · [[2026-11-23-openai-brings-gpt-6-2-sol-to-chatgpt-s-chat-tab-and-sets-dec]]
 <!-- graph:end -->

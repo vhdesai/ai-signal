@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-25-coverage-note-no-additional-items-cleared-the-publication-ti
 - 2026-06-30-this-briefing-includes-only-items-with-a-publication-date-co
 - 2026-08-02-academic-ai-sources-were-quiet-in-the-date-window
 - 2026-10-31-today-s-verified-coverage-highlights-tighter-scrutiny-of-ai
-- 2026-06-28-coverage-note-only-items-with-a-confirmed-publication-date-w
 embedding_id: 2026-11-07-executive-briefing-6-verified-stories
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Today’s verified selection spans AI funding, agent-enabled collaboration and s
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-30-this-briefing-includes-only-items-with-a-publication-date-co]] · [[2026-08-02-academic-ai-sources-were-quiet-in-the-date-window]] · [[2026-10-31-today-s-verified-coverage-highlights-tighter-scrutiny-of-ai]] · [[2026-06-28-coverage-note-only-items-with-a-confirmed-publication-date-w]]
+**Related:** [[2026-11-25-coverage-note-no-additional-items-cleared-the-publication-ti]] · [[2026-06-30-this-briefing-includes-only-items-with-a-publication-date-co]] · [[2026-08-02-academic-ai-sources-were-quiet-in-the-date-window]] · [[2026-10-31-today-s-verified-coverage-highlights-tighter-scrutiny-of-ai]]
 <!-- graph:end -->

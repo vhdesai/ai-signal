@@ -28,8 +28,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-14-november-13-2026-wsj-pro-cybersecurity
 - 2026-11-08-november-7-2026-techcrunch
+- 2026-11-23-november-24-2026-axios
 - 2026-11-22-november-22-2026-afp
-- 2026-11-17-november-18-2026-the-information
 embedding_id: 2026-11-23-november-23-2026-wsj-pro-cybersecurity-2
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Microsoft President Brad Smith said on CBS's Face the Nation that the rush to fi
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Google]] · [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-11-14-november-13-2026-wsj-pro-cybersecurity]] · [[2026-11-08-november-7-2026-techcrunch]] · [[2026-11-22-november-22-2026-afp]] · [[2026-11-17-november-18-2026-the-information]]
+**Related:** [[2026-11-14-november-13-2026-wsj-pro-cybersecurity]] · [[2026-11-08-november-7-2026-techcrunch]] · [[2026-11-23-november-24-2026-axios]] · [[2026-11-22-november-22-2026-afp]]
 <!-- graph:end -->

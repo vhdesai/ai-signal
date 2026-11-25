@@ -1,18 +1,33 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 847
+member_count: 862
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 847 connected article(s).
+> Auto-generated entity hub. 862 connected article(s).
 
+- `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
+- `2026-11-25` [[2026-11-25-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]
+- `2026-11-25` [[2026-11-25-november-24-2026-walmart|[November 24, 2026] · [Walmart]]]
+- `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
+- `2026-11-25` [[2026-11-25-anthropic-s-sales-costs-jump-elevenfold-as-cloud-partners-ta|Anthropic's sales costs jump elevenfold as cloud partners take a big cut of its revenue]]
+- `2026-11-25` [[2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l|AI agents now run some of DeepMind's Gemini experiments as labs split over how much control to cede]]
+- `2026-11-24` [[2026-11-24-november-23-2026-anthropic|[November 23, 2026] · [Anthropic]]]
+- `2026-11-24` [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r|VentureBeat: AI-written code increasingly returns to AI for review]]
+- `2026-11-24` [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs|The U.S. Commerce Department added Megaspeed and Alibaba subsidiary Apex Enterprise Solutions to its trade blacklist amid scrutiny of access to advanced Nvidia chips, according to Reuters. Alibaba disputed the action and said Apex had not diverted controlled advanced-computing chips. The development adds intermediary and export-control exposure to the due-diligence questions facing buyers of regional AI computing capacity.]]
+- `2026-11-24` [[2026-11-24-new-analysis-amazon-s-decart-strategy-targets-the-software-g|New analysis: Amazon’s Decart strategy targets the software gap around Trainium]]
+- `2026-11-24` [[2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as|Meta's Muse spreads to Instagram DMs and Walmart checkout as Amazon reportedly talks about ending its blockade]]
 - `2026-11-23` [[2026-11-23-november-23-2026-wsj-pro-cybersecurity-2|[November 23, 2026] · [WSJ Pro CyberSecurity]]]
 - `2026-11-23` [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite|US probe into Megaspeed and Alice Huang remains open despite Huang's return]]
+- `2026-11-23` [[2026-11-23-openai-and-cisco-introduce-temporary-linux-defenses-to-bridg|OpenAI and Cisco introduce temporary Linux defenses to bridge the patching gap]]
 - `2026-11-23` [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des|MIT presents a smaller, locally run model for analog-chip design]]
+- `2026-11-23` [[2026-11-23-anthropic-launches-claude-ship-to-let-agents-fix-and-approve|Anthropic launches Claude Ship to let agents fix and approve routine code changes, plus new enterprise safeguards]]
+- `2026-11-23` [[2026-11-23-amazon-targets-accelerator-efficiency-with-decart-technology|Amazon targets accelerator efficiency with Decart technology deal]]
 - `2026-11-23` [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-optimization-st|Amazon signs a $7.5 billion deal for Decart's optimization stack as startups bet on compute 'beyond Nvidia']]
 - `2026-11-23` [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-ai-optimization|Amazon signs a $7.5 billion deal for Decart's AI-optimization technology and team]]
+- `2026-11-23` [[2026-11-23-amazon-agrees-to-buy-decart-optimization-technology-and-recr|Amazon agrees to buy Decart optimization technology and recruit its team]]
 - `2026-11-22` [[2026-11-22-november-23-2026-calcalist|[November 23, 2026] · [Calcalist]]]
 - `2026-11-22` [[2026-11-22-november-22-2026-afp|[November 22, 2026] · [AFP]]]
 - `2026-11-22` [[2026-11-22-policy-authors-call-for-interoperable-ai-safety-practices|Policy authors call for interoperable AI safety practices]]

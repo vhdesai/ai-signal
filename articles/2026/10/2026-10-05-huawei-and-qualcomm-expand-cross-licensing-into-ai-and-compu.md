@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-10-05-huawei-qualcomm-new-huawei-and-qualcomm-sign-broad-patent-ag
 - 2026-10-05-huawei-and-qualcomm-sign-multi-year-patent-agreement-across
 - 2026-10-05-nvidia-chases-records-cerebras-rebounds-and-qualcomm-huawei
+- 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
 - 2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us
-- 2026-07-15-apple-intelligence-is-approved-for-china-with-alibaba-s-qwen
 embedding_id: 2026-10-05-huawei-and-qualcomm-expand-cross-licensing-into-ai-and-compu
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The companies announced cross-licenses spanning AI, computing, networking, and 5
 
 **Entities:** [[Huawei]]
 **Topics:** [[Global AI Race]]
-**Related:** [[2026-10-05-huawei-qualcomm-new-huawei-and-qualcomm-sign-broad-patent-ag]] · [[2026-10-05-huawei-and-qualcomm-sign-multi-year-patent-agreement-across]] · [[2026-10-05-nvidia-chases-records-cerebras-rebounds-and-qualcomm-huawei]] · [[2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us]] · [[2026-07-15-apple-intelligence-is-approved-for-china-with-alibaba-s-qwen]]
+**Related:** [[2026-10-05-huawei-qualcomm-new-huawei-and-qualcomm-sign-broad-patent-ag]] · [[2026-10-05-huawei-and-qualcomm-sign-multi-year-patent-agreement-across]] · [[2026-10-05-nvidia-chases-records-cerebras-rebounds-and-qualcomm-huawei]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us]]
 <!-- graph:end -->

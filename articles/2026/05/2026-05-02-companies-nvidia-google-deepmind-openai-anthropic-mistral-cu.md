@@ -42,9 +42,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-25-sources-scanned-companies-nvidia-google-deepmind-openai-anth
 - 2026-06-29-sources-scanned-companies-nvidia-google-deepmind-openai-anth
+- 2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr
 - 2026-07-02-sources-scanned-companies-nvidia-google-deepmind-openai-anth
 - 2026-06-26-companies-nvidia-google-deepmind-openai-anthropic-mistral-cu
-- 2026-06-28-companies-nvidia-google-deepmind-openai-anthropic-mistral-cu
 embedding_id: 2026-05-02-companies-nvidia-google-deepmind-openai-anthropic-mistral-cu
 event_name: ''
 ---
@@ -58,5 +58,5 @@ Companies: Nvidia · Google/DeepMind · OpenAI · Anthropic · Mistral · Cursor
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-06-25-sources-scanned-companies-nvidia-google-deepmind-openai-anth]] · [[2026-06-29-sources-scanned-companies-nvidia-google-deepmind-openai-anth]] · [[2026-07-02-sources-scanned-companies-nvidia-google-deepmind-openai-anth]] · [[2026-06-26-companies-nvidia-google-deepmind-openai-anthropic-mistral-cu]] · [[2026-06-28-companies-nvidia-google-deepmind-openai-anthropic-mistral-cu]]
+**Related:** [[2026-06-25-sources-scanned-companies-nvidia-google-deepmind-openai-anth]] · [[2026-06-29-sources-scanned-companies-nvidia-google-deepmind-openai-anth]] · [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr]] · [[2026-07-02-sources-scanned-companies-nvidia-google-deepmind-openai-anth]] · [[2026-06-26-companies-nvidia-google-deepmind-openai-anthropic-mistral-cu]]
 <!-- graph:end -->

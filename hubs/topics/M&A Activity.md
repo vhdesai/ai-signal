@@ -1,13 +1,14 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 590
+member_count: 593
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 590 connected article(s).
+> Auto-generated topic hub. 593 connected article(s).
 
+- `2026-11-24` [[2026-11-24-new-analysis-amazon-s-decart-strategy-targets-the-software-g|New analysis: Amazon’s Decart strategy targets the software gap around Trainium]]
 - `2026-11-23` [[2026-11-23-november-23-2026-wsj-pro-cybersecurity-2|[November 23, 2026] · [WSJ Pro CyberSecurity]]]
 - `2026-11-23` [[2026-11-23-november-23-2026-cnbc-2|[November 23, 2026] · [CNBC]]]
 - `2026-11-23` [[2026-11-23-november-22-2026-wired|[November 22, 2026] · [WIRED]]]
@@ -15,8 +16,10 @@ member_count: 590
 - `2026-11-23` [[2026-11-23-meta-s-tlx-gives-triton-cuda-level-control-on-nvidia-and-amd|Meta's TLX gives Triton CUDA-level control on Nvidia and AMD GPUs]]
 - `2026-11-23` [[2026-11-23-crowdstrike-to-buy-zscaler-for-43-9-billion-in-all-stock-dea|CrowdStrike to buy Zscaler for $43.9 billion in all-stock deal]]
 - `2026-11-23` [[2026-11-23-crowdstrike-agrees-to-buy-zscaler-for-43-9-billion-in-stock|CrowdStrike agrees to buy Zscaler for $43.9 billion in stock to build an AI-era security platform]]
+- `2026-11-23` [[2026-11-23-amazon-targets-accelerator-efficiency-with-decart-technology|Amazon targets accelerator efficiency with Decart technology deal]]
 - `2026-11-23` [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-optimization-st|Amazon signs a $7.5 billion deal for Decart's optimization stack as startups bet on compute 'beyond Nvidia']]
 - `2026-11-23` [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-ai-optimization|Amazon signs a $7.5 billion deal for Decart's AI-optimization technology and team]]
+- `2026-11-23` [[2026-11-23-ai-s-power-crunch-revives-geothermal-with-tech-companies-now|AI's power crunch revives geothermal, with tech companies now its biggest buyers]]
 - `2026-11-22` [[2026-11-22-november-23-2026-calcalist|[November 23, 2026] · [Calcalist]]]
 - `2026-11-22` [[2026-11-22-oregon-and-virginia-sue-spacex-and-x-over-sexual-deepfakes-m|Oregon and Virginia sue SpaceX and X over sexual deepfakes made with Grok]]
 - `2026-11-22` [[2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa|Oregon and Virginia sue SpaceX and X Corp over sexual deepfakes made with Grok]]

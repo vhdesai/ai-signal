@@ -1,17 +1,41 @@
 ---
 type: entity-hub
 hub: OpenAI
-member_count: 3104
+member_count: 3128
 ---
 
 # OpenAI
 
-> Auto-generated entity hub. 3104 connected article(s).
+> Auto-generated entity hub. 3128 connected article(s).
 
+- `2026-11-25` [[2026-11-25-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
+- `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
+- `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
+- `2026-11-25` [[2026-11-25-openai-preprint-claims-the-matrix-multiplication-exponent-is|OpenAI preprint claims the matrix-multiplication exponent is exactly 9/4]]
+- `2026-11-25` [[2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l|AI agents now run some of DeepMind's Gemini experiments as labs split over how much control to cede]]
+- `2026-11-24` [[2026-11-24-november-24-2026-wsj-pro-cybersecurity|[November 24, 2026] · [WSJ Pro CyberSecurity]]]
+- `2026-11-24` [[2026-11-24-november-24-2026-pitchbook|[November 24, 2026] · [PitchBook]]]
+- `2026-11-24` [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r|VentureBeat: AI-written code increasingly returns to AI for review]]
+- `2026-11-24` [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs|The U.S. Commerce Department added Megaspeed and Alibaba subsidiary Apex Enterprise Solutions to its trade blacklist amid scrutiny of access to advanced Nvidia chips, according to Reuters. Alibaba disputed the action and said Apex had not diverted controlled advanced-computing chips. The development adds intermediary and export-control exposure to the due-diligence questions facing buyers of regional AI computing capacity.]]
+- `2026-11-24` [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a|The AI selloff returns as Nvidia's relief rally stalls and Anthropic breaks below its IPO price]]
+- `2026-11-24` [[2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working|OpenAI says general-purpose GPT-6 models can design working proteins and help amateurs hunt for exoplanets]]
+- `2026-11-24` [[2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin|OpenAI reports protein-design results with laboratory binding evidence]]
+- `2026-11-24` [[2026-11-24-openai-preps-an-athena-data-platform-to-make-its-enterprise|OpenAI preps an "Athena" data platform to make its enterprise agents more accurate]]
+- `2026-11-24` [[2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud|Huang's job may be harder now: rival in-house chips, neocloud risk and open investigations]]
+- `2026-11-24` [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr|Frontier-safety alarm grows as Axios says lab staff fear unreleased models and Nadella says "I don't see alignment"]]
+- `2026-11-24` [[2026-11-24-codex-and-astra-help-amateur-astronomers-surface-exoplanet-c|Codex and Astra help amateur astronomers surface exoplanet candidates]]
+- `2026-11-24` [[2026-11-24-axios-reports-internal-concern-over-unreleased-frontier-mode|Axios reports internal concern over unreleased frontier-model safety]]
+- `2026-11-24` [[2026-11-24-axios-reports-growing-internal-concern-over-releasing-fronti|Axios reports growing internal concern over releasing frontier models]]
+- `2026-11-23` [[2026-11-23-november-24-2026-axios|[November 24, 2026] · [Axios]]]
 - `2026-11-23` [[2026-11-23-november-22-2026-openai|[November 22, 2026] · [OpenAI]]]
 - `2026-11-23` [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite|US probe into Megaspeed and Alice Huang remains open despite Huang's return]]
+- `2026-11-23` [[2026-11-23-shirudo-aims-to-shield-running-systems-while-patches-are-dep|Shirudo aims to shield running systems while patches are deployed]]
+- `2026-11-23` [[2026-11-23-openai-brings-gpt-6-2-sol-to-chatgpt-s-chat-tab-and-sets-dec|OpenAI brings GPT-6.2 Sol to ChatGPT's Chat tab and sets December 23 retirements for GPT-5.6 models]]
+- `2026-11-23` [[2026-11-23-openai-and-cisco-open-source-shirudo-to-shield-running-linux|OpenAI and Cisco open-source Shirudo to shield running Linux systems until patches land]]
+- `2026-11-23` [[2026-11-23-openai-and-cisco-introduce-temporary-linux-defenses-to-bridg|OpenAI and Cisco introduce temporary Linux defenses to bridge the patching gap]]
 - `2026-11-23` [[2026-11-23-mit-trains-a-small-model-for-locally-deployable-analog-chip|MIT trains a small model for locally deployable analog-chip design assistance]]
 - `2026-11-23` [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des|MIT presents a smaller, locally run model for analog-chip design]]
+- `2026-11-23` [[2026-11-23-gpt-6-2-sol-expands-into-chatgpt-as-model-migration-approach|GPT-6.2 Sol expands into ChatGPT as model migration approaches]]
 - `2026-11-22` [[2026-11-22-sam-altman-s-home-struck-by-gunfire-two-days-after-a-molotov|Sam Altman's home struck by gunfire two days after a Molotov cocktail attack]]
 - `2026-11-22` [[2026-11-22-policy-authors-call-for-interoperable-ai-safety-practices|Policy authors call for interoperable AI safety practices]]
 - `2026-11-22` [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on|OpenAI's chief scientist proposes perplexity-based limits on AI development as Meta's Alexandr Wang warns superintelligence is arriving]]

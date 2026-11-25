@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-09-10-frontier-lab-researchers-escalate-calls-to-slow-development
 - 2026-09-02-openai-and-anthropic-balance-safety-disclosure-against-ipo-p
 - 2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe
+- 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr
 - 2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe
-- 2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek
 embedding_id: 2026-09-10-openai-board-member-says-lab-is-not-on-track-to-reduce-catas
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A sitting OpenAI board member publicly stated the company is not on track to mee
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-10-frontier-lab-researchers-escalate-calls-to-slow-development]] · [[2026-09-02-openai-and-anthropic-balance-safety-disclosure-against-ipo-p]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]] · [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]]
+**Related:** [[2026-09-10-frontier-lab-researchers-escalate-calls-to-slow-development]] · [[2026-09-02-openai-and-anthropic-balance-safety-disclosure-against-ipo-p]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]]
 <!-- graph:end -->

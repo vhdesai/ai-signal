@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-24-mit-builds-an-interpretable-laptop-scale-model-for-estimatin
 - 2026-05-26-a-new-audit-of-2-5-million-biomedical-papers-led-by-columbia
-- 2026-11-10-november-9-2026-education-week
+- 2026-11-23-mit-uses-multilingual-language-models-to-find-a-shared-neura
 embedding_id: 2026-11-19-mit-led-team-uses-llms-to-audit-code-sharing-across-nearly-4
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Researchers led by MIT and Dana-Farber Cancer Institute used large language mode
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-24-mit-builds-an-interpretable-laptop-scale-model-for-estimatin]] · [[2026-05-26-a-new-audit-of-2-5-million-biomedical-papers-led-by-columbia]] · [[2026-11-10-november-9-2026-education-week]]
+**Related:** [[2026-09-24-mit-builds-an-interpretable-laptop-scale-model-for-estimatin]] · [[2026-05-26-a-new-audit-of-2-5-million-biomedical-papers-led-by-columbia]] · [[2026-11-23-mit-uses-multilingual-language-models-to-find-a-shared-neura]]
 <!-- graph:end -->

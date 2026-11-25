@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads
-- 2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh
-- 2026-06-30-google-extended-the-gemini-app-s-nano-banana-powered-persona
+- 2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode
+- 2026-11-23-november-24-2026-the-guardian
 embedding_id: 2026-11-14-all-u-s-gemini-app-users-can-now-connect-google-wallet-under
 event_name: ''
 ---
@@ -36,5 +36,5 @@ All U.S. Gemini app users can now connect Google Wallet under Personal Intellige
 ## Connections
 
 **Entities:** [[Google]] · [[OpenAI]]
-**Related:** [[2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads]] · [[2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh]] · [[2026-06-30-google-extended-the-gemini-app-s-nano-banana-powered-persona]]
+**Related:** [[2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads]] · [[2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode]] · [[2026-11-23-november-24-2026-the-guardian]]
 <!-- graph:end -->

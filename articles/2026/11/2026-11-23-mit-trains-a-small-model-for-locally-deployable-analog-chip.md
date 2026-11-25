@@ -4,8 +4,8 @@ title: MIT trains a small model for locally deployable analog-chip design assist
 date: '2026-11-23'
 source: '[MIT News]'
 url_original: https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123
-url_canonical: https://insideai.news/news/machine-learning/mit-slic-analog-circuit-design/15819/
-url_status: repaired
+url_canonical: https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123
+url_status: broken
 digest_source: digests\raw\2026-11-23_062014_Inbox_Daily AI News Digest - November
   23, 2026.md
 content_hash: 9b3b8e817fb700292d58a9601dcfac7f642f5dc803fd10c0ad6690af297ea56e

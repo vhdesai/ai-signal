@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-08-28-i-let-google-s-personal-intelligence-access-my-life-and-it-s
 - 2026-08-28-i-let-google-s-personal-intelligence-access-my-life-it-s-a-h
 - 2026-08-28-the-ai-assistant-running-my-life-first-person-account
+- 2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode
 - 2026-08-28-the-ai-assistant-running-my-life-bi-tech-memo-first-person-a
-- 2026-04-01-a-new-stanford-study-published-this-week-outlines-specific-d
 embedding_id: 2026-08-28-google-personal-intelligence-a-huge-help-wsj-first-person-re
 event_name: ''
 ---
@@ -39,5 +39,5 @@ WSJ's first-person review finds Google's Personal Intelligence product genuinely
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-28-i-let-google-s-personal-intelligence-access-my-life-and-it-s]] · [[2026-08-28-i-let-google-s-personal-intelligence-access-my-life-it-s-a-h]] · [[2026-08-28-the-ai-assistant-running-my-life-first-person-account]] · [[2026-08-28-the-ai-assistant-running-my-life-bi-tech-memo-first-person-a]] · [[2026-04-01-a-new-stanford-study-published-this-week-outlines-specific-d]]
+**Related:** [[2026-08-28-i-let-google-s-personal-intelligence-access-my-life-and-it-s]] · [[2026-08-28-i-let-google-s-personal-intelligence-access-my-life-it-s-a-h]] · [[2026-08-28-the-ai-assistant-running-my-life-first-person-account]] · [[2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode]] · [[2026-08-28-the-ai-assistant-running-my-life-bi-tech-memo-first-person-a]]
 <!-- graph:end -->

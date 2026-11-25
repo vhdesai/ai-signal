@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-17-trending-vibe-coding-drives-414-000-new-app-launches-in-q1-2
 - 2026-05-15-replit-returns-to-iphone-app-store-with-agent-4-after-4-mont
+- 2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r
 - 2026-05-26-replit-closes-400m-round-at-9b-valuation-as-ai-coding-wars-i
 - 2026-07-28-cursor-customers-push-back-on-usage-based-price-hikes
-- 2026-10-05-venturebeat-warns-vibe-coded-apps-are-a-business-security-ri
 embedding_id: 2026-04-06-apple-is-tightening-app-store-review-policies-after-ai-assis
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Apple is tightening App Store review policies after AI-assisted "vibe coding" to
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-17-trending-vibe-coding-drives-414-000-new-app-launches-in-q1-2]] · [[2026-05-15-replit-returns-to-iphone-app-store-with-agent-4-after-4-mont]] · [[2026-05-26-replit-closes-400m-round-at-9b-valuation-as-ai-coding-wars-i]] · [[2026-07-28-cursor-customers-push-back-on-usage-based-price-hikes]] · [[2026-10-05-venturebeat-warns-vibe-coded-apps-are-a-business-security-ri]]
+**Related:** [[2026-05-17-trending-vibe-coding-drives-414-000-new-app-launches-in-q1-2]] · [[2026-05-15-replit-returns-to-iphone-app-store-with-agent-4-after-4-mont]] · [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r]] · [[2026-05-26-replit-closes-400m-round-at-9b-valuation-as-ai-coding-wars-i]] · [[2026-07-28-cursor-customers-push-back-on-usage-based-price-hikes]]
 <!-- graph:end -->

@@ -1,20 +1,38 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 1878
+member_count: 1896
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 1878 connected article(s).
+> Auto-generated topic hub. 1896 connected article(s).
 
+- `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
+- `2026-11-25` [[2026-11-25-november-24-2026-fox-business|[November 24, 2026] · [Fox Business]]]
+- `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
+- `2026-11-25` [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l|Chinese AI labs face a "dire future" as the US closes a chip loophole and a jury convicts Huawei]]
+- `2026-11-25` [[2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l|AI agents now run some of DeepMind's Gemini experiments as labs split over how much control to cede]]
+- `2026-11-24` [[2026-11-24-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]
+- `2026-11-24` [[2026-11-24-november-24-2026-pitchbook|[November 24, 2026] · [PitchBook]]]
+- `2026-11-24` [[2026-11-24-november-23-2026-reuters|[November 23, 2026] · [Reuters]]]
+- `2026-11-24` [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r|VentureBeat: AI-written code increasingly returns to AI for review]]
+- `2026-11-24` [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs|The U.S. Commerce Department added Megaspeed and Alibaba subsidiary Apex Enterprise Solutions to its trade blacklist amid scrutiny of access to advanced Nvidia chips, according to Reuters. Alibaba disputed the action and said Apex had not diverted controlled advanced-computing chips. The development adds intermediary and export-control exposure to the due-diligence questions facing buyers of regional AI computing capacity.]]
+- `2026-11-24` [[2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud|Huang's job may be harder now: rival in-house chips, neocloud risk and open investigations]]
+- `2026-11-24` [[2026-11-24-huang-apologizes-at-nvidia-s-all-hands-says-he-is-in-therapy|Huang apologizes at Nvidia's all-hands, says he is in therapy and still rejects succession planning]]
+- `2026-11-24` [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr|Frontier-safety alarm grows as Axios says lab staff fear unreleased models and Nadella says "I don't see alignment"]]
+- `2026-11-23` [[2026-11-23-november-24-2026-axios|[November 24, 2026] · [Axios]]]
 - `2026-11-23` [[2026-11-23-november-23-2026-cnbc|[November 23, 2026] · [CNBC]]]
 - `2026-11-23` [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite|US probe into Megaspeed and Alice Huang remains open despite Huang's return]]
+- `2026-11-23` [[2026-11-23-u-s-export-controls-tighten-around-megaspeed-and-regional-co|U.S. export controls tighten around Megaspeed and regional counterparties]]
 - `2026-11-23` [[2026-11-23-oregon-and-virginia-sue-spacex-and-x-over-grok-sexual-deepfa|Oregon and Virginia sue SpaceX and X over Grok sexual deepfakes]]
+- `2026-11-23` [[2026-11-23-openai-and-cisco-introduce-temporary-linux-defenses-to-bridg|OpenAI and Cisco introduce temporary Linux defenses to bridge the patching gap]]
 - `2026-11-23` [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab|Nvidia reinstates Jensen Huang as CEO, and the stock jumps about 29%]]
 - `2026-11-23` [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs|Nvidia reinstates Jensen Huang as CEO after Washington signs off, and the stock jumps about 29%]]
 - `2026-11-23` [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des|MIT presents a smaller, locally run model for analog-chip design]]
 - `2026-11-23` [[2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur|Huang's return doesn't close Nvidia's export-control exposure as the Megaspeed probe stays open]]
+- `2026-11-23` [[2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th|Commerce blacklists Megaspeed and six related entities as The Information ties Nvidia to an Alibaba introduction]]
+- `2026-11-23` [[2026-11-23-chinese-labs-ship-new-architectures-and-open-weights-with-z|Chinese labs ship new architectures and open weights with Z.ai's GLM-5.4 and Baidu's ERNIE 5.5 Flash Preview]]
 - `2026-11-22` [[2026-11-22-november-22-2026-afp|[November 22, 2026] · [AFP]]]
 - `2026-11-22` [[2026-11-22-november-21-2026-investing-com|[November 21, 2026] · [Investing.com]]]
 - `2026-11-22` [[2026-11-22-the-ai-selloff-goes-global-taiwan-bans-short-sales-after-the|The AI selloff goes global: Taiwan bans short sales after the Taiex's worst week since 1991 as Chinese AI stocks shed $1.7 trillion]]

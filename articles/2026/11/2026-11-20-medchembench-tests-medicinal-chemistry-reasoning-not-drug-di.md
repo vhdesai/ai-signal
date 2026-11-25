@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal
 - 2026-06-03-openai-upgrades-gpt-rosalind-for-life-sciences-research
+- 2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin
 - 2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate
 - 2026-09-23-openai-publishes-mentalhealthbench-an-open-clinical-safety-b
 embedding_id: 2026-11-20-medchembench-tests-medicinal-chemistry-reasoning-not-drug-di
@@ -38,5 +39,5 @@ event_name: ''
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal]] · [[2026-06-03-openai-upgrades-gpt-rosalind-for-life-sciences-research]] · [[2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate]] · [[2026-09-23-openai-publishes-mentalhealthbench-an-open-clinical-safety-b]]
+**Related:** [[2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal]] · [[2026-06-03-openai-upgrades-gpt-rosalind-for-life-sciences-research]] · [[2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin]] · [[2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate]] · [[2026-09-23-openai-publishes-mentalhealthbench-an-open-clinical-safety-b]]
 <!-- graph:end -->

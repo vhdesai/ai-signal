@@ -5,8 +5,8 @@ title: Amazon signs a $7.5 billion deal for Decart's AI-optimization technology 
 date: '2026-11-23'
 source: '[Calcalist]; [November 22, 2026] · [The Information]'
 url_original: null
-url_canonical: https://www.calcalistech.com/ctechnews/article/g0mtcg4mi
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-11-23_070535_Inbox_Daily AI News Digest - November
   23, 2026.md
 content_hash: 6910a257e762f2b5851b308cbbce05a5e3107eea0bbefef1d2845fb7f5d727d7

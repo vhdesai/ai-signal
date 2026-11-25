@@ -21,8 +21,8 @@ related_article_ids:
 - 2026-05-14-coverage-window-may-13-14-2026-primary-with-context-from-may
 - 2026-06-30-this-briefing-includes-only-items-with-a-publication-date-co
 - 2026-07-05-about-this-digest-compiled-sunday-july-5-2026
+- 2026-11-25-some-official-posts-provide-only-a-calendar-date
 - 2026-08-17-no-new-peer-reviewed-research-published-in-the-24-hour-windo
-- 2026-11-01-daily-ai-news-digest-november-1-2026
 embedding_id: 2026-11-05-primary-window-november-4-5-2026-ending-at-6-14-46-a-m
 event_name: ''
 ---
@@ -34,5 +34,5 @@ Primary window: November 4–5, 2026, ending at 6:14:46 a.m. PST. DATE-ONLY mark
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-05-14-coverage-window-may-13-14-2026-primary-with-context-from-may]] · [[2026-06-30-this-briefing-includes-only-items-with-a-publication-date-co]] · [[2026-07-05-about-this-digest-compiled-sunday-july-5-2026]] · [[2026-08-17-no-new-peer-reviewed-research-published-in-the-24-hour-windo]] · [[2026-11-01-daily-ai-news-digest-november-1-2026]]
+**Related:** [[2026-05-14-coverage-window-may-13-14-2026-primary-with-context-from-may]] · [[2026-06-30-this-briefing-includes-only-items-with-a-publication-date-co]] · [[2026-07-05-about-this-digest-compiled-sunday-july-5-2026]] · [[2026-11-25-some-official-posts-provide-only-a-calendar-date]] · [[2026-08-17-no-new-peer-reviewed-research-published-in-the-24-hour-windo]]
 <!-- graph:end -->

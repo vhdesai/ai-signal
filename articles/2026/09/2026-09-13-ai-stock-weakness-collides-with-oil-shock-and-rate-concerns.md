@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen
 - 2026-09-14-chip-and-ai-linked-equities-sell-off-on-slowdown-talk
 - 2026-09-14-chip-and-memory-stocks-sell-off-as-coordinated-safety-warnin
-- 2026-05-20-the-ai-spending-mirage-nvidia-needs-to-sell-more-chips-not-p
+- 2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum
 embedding_id: 2026-09-13-ai-stock-weakness-collides-with-oil-shock-and-rate-concerns
 event_name: ''
 ---
@@ -40,5 +40,5 @@ AP reported that U.S. futures fell as AI slowdown concerns hit chip stocks while
 
 **Entities:** [[AMD]] · [[Intel]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-14-ai-warnings-knock-nasdaq-futures-and-pressure-chip-stocks]] · [[2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen]] · [[2026-09-14-chip-and-ai-linked-equities-sell-off-on-slowdown-talk]] · [[2026-09-14-chip-and-memory-stocks-sell-off-as-coordinated-safety-warnin]] · [[2026-05-20-the-ai-spending-mirage-nvidia-needs-to-sell-more-chips-not-p]]
+**Related:** [[2026-09-14-ai-warnings-knock-nasdaq-futures-and-pressure-chip-stocks]] · [[2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen]] · [[2026-09-14-chip-and-ai-linked-equities-sell-off-on-slowdown-talk]] · [[2026-09-14-chip-and-memory-stocks-sell-off-as-coordinated-safety-warnin]] · [[2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum]]
 <!-- graph:end -->

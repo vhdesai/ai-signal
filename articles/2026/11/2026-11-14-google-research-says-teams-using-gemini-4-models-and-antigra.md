@@ -25,6 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open
 - 2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg
+- 2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec
 embedding_id: 2026-11-14-google-research-says-teams-using-gemini-4-models-and-antigra
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Google Research says teams using Gemini 4 models and Antigravity's /teamwork har
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open]] · [[2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg]]
+**Related:** [[2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open]] · [[2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg]] · [[2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec]]
 <!-- graph:end -->

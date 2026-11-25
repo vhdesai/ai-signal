@@ -22,8 +22,8 @@ related_article_ids:
 - 2026-08-18-survey-85-of-companies-burned-by-an-ai-mistake-are-cutting-h
 - 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
 - 2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability
+- 2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r
 - 2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun
-- 2026-09-26-ai-access-nearly-eliminates-people-s-willingness-to-say-i-do
 embedding_id: 2026-08-07-cambridge-study-human-reviewers-miss-one-third-of-risky-ai-c
 event_name: ''
 ---
@@ -36,5 +36,5 @@ A University of Cambridge study found that human reviewers fail to catch approxi
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-18-survey-85-of-companies-burned-by-an-ai-mistake-are-cutting-h]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]] · [[2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun]] · [[2026-09-26-ai-access-nearly-eliminates-people-s-willingness-to-say-i-do]]
+**Related:** [[2026-08-18-survey-85-of-companies-burned-by-an-ai-mistake-are-cutting-h]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]] · [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r]] · [[2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun]]
 <!-- graph:end -->

@@ -23,9 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-23-nvidia-reinstates-jensen-huang-while-its-independent-investi
 - 2026-11-20-wired-nvidia-s-board-acted-over-huang-s-lack-of-candor-as-a
 - 2026-11-23-november-23-2026-cnbc
-- 2026-11-17-nvidia-s-board-shuts-the-door-on-huang-s-return-as-the-sec-o
 embedding_id: 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Nvidia's board voted unanimously to reinstate Huang as CEO effective immediately
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-20-wired-nvidia-s-board-acted-over-huang-s-lack-of-candor-as-a]] · [[2026-11-23-november-23-2026-cnbc]] · [[2026-11-17-nvidia-s-board-shuts-the-door-on-huang-s-return-as-the-sec-o]]
+**Related:** [[2026-11-23-nvidia-reinstates-jensen-huang-while-its-independent-investi]] · [[2026-11-20-wired-nvidia-s-board-acted-over-huang-s-lack-of-candor-as-a]] · [[2026-11-23-november-23-2026-cnbc]]
 <!-- graph:end -->

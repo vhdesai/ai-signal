@@ -1,24 +1,52 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2032
+member_count: 2060
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2032 connected article(s).
+> Auto-generated entity hub. 2060 connected article(s).
 
+- `2026-11-25` [[2026-11-25-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
+- `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
+- `2026-11-25` [[2026-11-25-november-24-2026-fox-business|[November 24, 2026] · [Fox Business]]]
+- `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
+- `2026-11-25` [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s|Mixed signals on AI compute: Dell's AI server sales soar as SemiAnalysis spots GPU price cuts]]
+- `2026-11-25` [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l|Chinese AI labs face a "dire future" as the US closes a chip loophole and a jury convicts Huawei]]
+- `2026-11-25` [[2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l|AI agents now run some of DeepMind's Gemini experiments as labs split over how much control to cede]]
+- `2026-11-24` [[2026-11-24-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
+- `2026-11-24` [[2026-11-24-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]
+- `2026-11-24` [[2026-11-24-november-24-2026-pitchbook|[November 24, 2026] · [PitchBook]]]
+- `2026-11-24` [[2026-11-24-november-24-2026-business-insider|[November 24, 2026] · [Business Insider]]]
+- `2026-11-24` [[2026-11-24-november-23-2026-reuters|[November 23, 2026] · [Reuters]]]
+- `2026-11-24` [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r|VentureBeat: AI-written code increasingly returns to AI for review]]
+- `2026-11-24` [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs|The U.S. Commerce Department added Megaspeed and Alibaba subsidiary Apex Enterprise Solutions to its trade blacklist amid scrutiny of access to advanced Nvidia chips, according to Reuters. Alibaba disputed the action and said Apex had not diverted controlled advanced-computing chips. The development adds intermediary and export-control exposure to the due-diligence questions facing buyers of regional AI computing capacity.]]
+- `2026-11-24` [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a|The AI selloff returns as Nvidia's relief rally stalls and Anthropic breaks below its IPO price]]
+- `2026-11-24` [[2026-11-24-new-analysis-amazon-s-decart-strategy-targets-the-software-g|New analysis: Amazon’s Decart strategy targets the software gap around Trainium]]
+- `2026-11-24` [[2026-11-24-nvidia-releases-nemotron-image-weights-not-the-full-visual-c|NVIDIA releases Nemotron image weights—not the full visual-creation stack]]
+- `2026-11-24` [[2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud|Huang's job may be harder now: rival in-house chips, neocloud risk and open investigations]]
+- `2026-11-24` [[2026-11-24-huang-apologizes-at-nvidia-s-all-hands-says-he-is-in-therapy|Huang apologizes at Nvidia's all-hands, says he is in therapy and still rejects succession planning]]
+- `2026-11-24` [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr|Frontier-safety alarm grows as Axios says lab staff fear unreleased models and Nadella says "I don't see alignment"]]
+- `2026-11-24` [[2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum|AI chip stocks retreat as the rebound loses momentum]]
+- `2026-11-23` [[2026-11-23-november-24-2026-the-wall-street-journal|[November 24, 2026] · [The Wall Street Journal]]]
+- `2026-11-23` [[2026-11-23-november-24-2026-axios|[November 24, 2026] · [Axios]]]
 - `2026-11-23` [[2026-11-23-november-23-2026-wsj-pro-cybersecurity-2|[November 23, 2026] · [WSJ Pro CyberSecurity]]]
 - `2026-11-23` [[2026-11-23-november-23-2026-cnbc|[November 23, 2026] · [CNBC]]]
 - `2026-11-23` [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite|US probe into Megaspeed and Alice Huang remains open despite Huang's return]]
+- `2026-11-23` [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a|Trump says he "convinced" Nvidia's board to bring Huang back, and Congress pushes back]]
 - `2026-11-23` [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop|Stocks rebound, but AI's financing math looks shakier: Anthropic's debt is expected to be rated junk and AMD's valuation runs ahead]]
+- `2026-11-23` [[2026-11-23-openai-and-cisco-introduce-temporary-linux-defenses-to-bridg|OpenAI and Cisco introduce temporary Linux defenses to bridge the patching gap]]
+- `2026-11-23` [[2026-11-23-nvidia-reinstates-jensen-huang-while-its-independent-investi|Nvidia reinstates Jensen Huang while its independent investigation continues]]
 - `2026-11-23` [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30|Nvidia reinstates Jensen Huang as CEO; shares surge about 30%]]
 - `2026-11-23` [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab|Nvidia reinstates Jensen Huang as CEO, and the stock jumps about 29%]]
 - `2026-11-23` [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs|Nvidia reinstates Jensen Huang as CEO after Washington signs off, and the stock jumps about 29%]]
 - `2026-11-23` [[2026-11-23-meta-s-tlx-gives-triton-kernels-cuda-level-control-on-nvidia|Meta's TLX gives Triton kernels CUDA-level control on Nvidia and AMD GPUs]]
 - `2026-11-23` [[2026-11-23-meta-s-tlx-gives-triton-cuda-level-control-on-nvidia-and-amd|Meta's TLX gives Triton CUDA-level control on Nvidia and AMD GPUs]]
 - `2026-11-23` [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des|MIT presents a smaller, locally run model for analog-chip design]]
+- `2026-11-23` [[2026-11-23-huang-s-return-sparks-a-1-trillion-nvidia-rally-that-is-alre|Huang's return sparks a $1 trillion Nvidia rally that is already fading]]
 - `2026-11-23` [[2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur|Huang's return doesn't close Nvidia's export-control exposure as the Megaspeed probe stays open]]
+- `2026-11-23` [[2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th|Commerce blacklists Megaspeed and six related entities as The Information ties Nvidia to an Alibaba introduction]]
 - `2026-11-23` [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-optimization-st|Amazon signs a $7.5 billion deal for Decart's optimization stack as startups bet on compute 'beyond Nvidia']]
 - `2026-11-23` [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-ai-optimization|Amazon signs a $7.5 billion deal for Decart's AI-optimization technology and team]]
 - `2026-11-22` [[2026-11-22-november-23-2026-calcalist|[November 23, 2026] · [Calcalist]]]

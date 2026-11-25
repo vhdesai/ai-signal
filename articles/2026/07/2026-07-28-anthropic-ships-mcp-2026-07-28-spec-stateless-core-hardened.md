@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-25-anthropic-opens-a-plugin-submission-portal-for-the-claude-di
 - 2026-05-19-anthropic-adds-enterprise-controls-for-managed-claude-agents
-- 2026-08-27-anthropic-previews-model-hardware-standard-to-let-agents-ope
+- 2026-11-24-mcp-adds-server-provided-skills-and-longer-running-work-in-c
 embedding_id: 2026-07-28-anthropic-ships-mcp-2026-07-28-spec-stateless-core-hardened
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic released the fifth Model Context Protocol spec, moving MCP from a stat
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-anthropic-opens-a-plugin-submission-portal-for-the-claude-di]] · [[2026-05-19-anthropic-adds-enterprise-controls-for-managed-claude-agents]] · [[2026-08-27-anthropic-previews-model-hardware-standard-to-let-agents-ope]]
+**Related:** [[2026-09-25-anthropic-opens-a-plugin-submission-portal-for-the-claude-di]] · [[2026-05-19-anthropic-adds-enterprise-controls-for-managed-claude-agents]] · [[2026-11-24-mcp-adds-server-provided-skills-and-longer-running-work-in-c]]
 <!-- graph:end -->

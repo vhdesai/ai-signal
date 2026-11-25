@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-11-06-anthropic-examines-offline-consolidation-for-agent-memory
 - 2026-10-23-october-23-2026-anthropic
 - 2026-08-24-anthropic-resolves-a-multi-model-claude-outage-after-a-month
-- 2026-06-06-anthropic-suffers-multi-model-claude-outage
+- 2026-11-23-anthropic-puts-cross-request-misuse-monitoring-alongside-cus
 embedding_id: 2026-10-13-anthropic-discloses-its-internal-replacement-for-git
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic migrated its monorepo to Scion as daily merges exceeded 30,000. This i
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-18-anthropic-governance-timing-exception-anthropic-proposes-a-p]] · [[2026-11-06-anthropic-examines-offline-consolidation-for-agent-memory]] · [[2026-10-23-october-23-2026-anthropic]] · [[2026-08-24-anthropic-resolves-a-multi-model-claude-outage-after-a-month]] · [[2026-06-06-anthropic-suffers-multi-model-claude-outage]]
+**Related:** [[2026-10-18-anthropic-governance-timing-exception-anthropic-proposes-a-p]] · [[2026-11-06-anthropic-examines-offline-consolidation-for-agent-memory]] · [[2026-10-23-october-23-2026-anthropic]] · [[2026-08-24-anthropic-resolves-a-multi-model-claude-outage-after-a-month]] · [[2026-11-23-anthropic-puts-cross-request-misuse-monitoring-alongside-cus]]
 <!-- graph:end -->

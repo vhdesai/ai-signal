@@ -1,14 +1,21 @@
 ---
 type: entity-hub
 hub: Alibaba
-member_count: 509
+member_count: 516
 ---
 
 # Alibaba
 
-> Auto-generated entity hub. 509 connected article(s).
+> Auto-generated entity hub. 516 connected article(s).
 
+- `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
+- `2026-11-24` [[2026-11-24-november-23-2026-reuters|[November 23, 2026] · [Reuters]]]
+- `2026-11-24` [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r|VentureBeat: AI-written code increasingly returns to AI for review]]
+- `2026-11-24` [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs|The U.S. Commerce Department added Megaspeed and Alibaba subsidiary Apex Enterprise Solutions to its trade blacklist amid scrutiny of access to advanced Nvidia chips, according to Reuters. Alibaba disputed the action and said Apex had not diverted controlled advanced-computing chips. The development adds intermediary and export-control exposure to the due-diligence questions facing buyers of regional AI computing capacity.]]
+- `2026-11-24` [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr|Frontier-safety alarm grows as Axios says lab staff fear unreleased models and Nadella says "I don't see alignment"]]
+- `2026-11-23` [[2026-11-23-november-24-2026-axios|[November 24, 2026] · [Axios]]]
 - `2026-11-23` [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des|MIT presents a smaller, locally run model for analog-chip design]]
+- `2026-11-23` [[2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th|Commerce blacklists Megaspeed and six related entities as The Information ties Nvidia to an Alibaba introduction]]
 - `2026-11-22` [[2026-11-22-policy-authors-call-for-interoperable-ai-safety-practices|Policy authors call for interoperable AI safety practices]]
 - `2026-11-21` [[2026-11-21-signal-expands-screenshot-blocking-to-limit-exposure-to-plat|Signal expands screenshot blocking to limit exposure to platform AI agents]]
 - `2026-11-20` [[2026-11-20-november-20-2026-cnbc|[November 20, 2026] · [CNBC]]]

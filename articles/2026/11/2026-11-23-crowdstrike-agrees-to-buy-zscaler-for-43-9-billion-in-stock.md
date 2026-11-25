@@ -6,8 +6,8 @@ date: '2026-11-23'
 source: '[WSJ Pro CyberSecurity]; [November 23, 2026] · [CNBC]; [November 23, 2026]
   · [DealBook]'
 url_original: null
-url_canonical: https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-11-23_070535_Inbox_Daily AI News Digest - November
   23, 2026.md
 content_hash: 19911024d1edd5e96235e469cac49237c61c5ab5ff6bf5bb30b443361f358b43

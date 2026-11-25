@@ -1,16 +1,34 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 3942
+member_count: 3960
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 3942 connected article(s).
+> Auto-generated topic hub. 3960 connected article(s).
 
+- `2026-11-25` [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l|On DeepMind's podcast, VP of Research Koray Kavukcuoglu, who leads Gemini development, said AI agents now run experiments on part of the lab's compute themselves, though full recursive self-improvement remains distant. As a safety measure, DeepMind does not reward the models' chain-of-thought during training, so their reasoning stays unfiltered and reviewable in plain language before they act.]]
+- `2026-11-25` [[2026-11-25-instagram-users-can-chat-with-meta-s-muse-assistant-in-direc|Instagram users can chat with Meta’s Muse assistant in direct-message threads and share posts to research products,…]]
+- `2026-11-25` [[2026-11-25-coverage-note-no-additional-items-cleared-the-publication-ti|Coverage note: No additional items cleared the publication-time verification requirement for Model Releases, Research…]]
+- `2026-11-25` [[2026-11-25-apple-s-machine-learning-blog-and-meta-s-ai-research-blog-we|Apple’s machine-learning blog and Meta’s AI research blog were checked through search results/listings rather than…]]
+- `2026-11-24` [[2026-11-24-november-24-2026-arxiv|[November 24, 2026] · [arXiv]]]
+- `2026-11-24` [[2026-11-24-november-23-2026-marktechpost|[November 23, 2026] · [MarkTechPost]]]
+- `2026-11-24` [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs|The U.S. Commerce Department added Megaspeed and Alibaba subsidiary Apex Enterprise Solutions to its trade blacklist amid scrutiny of access to advanced Nvidia chips, according to Reuters. Alibaba disputed the action and said Apex had not diverted controlled advanced-computing chips. The development adds intermediary and export-control exposure to the due-diligence questions facing buyers of regional AI computing capacity.]]
+- `2026-11-24` [[2026-11-24-nvidia-releases-nemotron-image-weights-not-the-full-visual-c|NVIDIA releases Nemotron image weights—not the full visual-creation stack]]
+- `2026-11-24` [[2026-11-24-cognition-s-swe-2-1-doubles-its-terminal-bench-score-and-add|Cognition's SWE-2.1 doubles its Terminal-Bench score and adds fast and cybersecurity variants]]
+- `2026-11-24` [[2026-11-24-baidu-s-ernie-5-5-flash-preview-gets-day-zero-vllm-support|Baidu’s ERNIE 5.5 Flash Preview gets day-zero vLLM support]]
+- `2026-11-23` [[2026-11-23-the-ai-build-out-is-driving-us-growth-while-crowding-out-the|The AI build-out is driving US growth while crowding out the rest of the economy]]
+- `2026-11-23` [[2026-11-23-openai-brings-gpt-6-2-sol-to-chatgpt-s-chat-tab-and-sets-dec|OpenAI brings GPT-6.2 Sol to ChatGPT's Chat tab and sets December 23 retirements for GPT-5.6 models]]
 - `2026-11-23` [[2026-11-23-mit-s-slic-trains-small-locally-run-models-to-design-analog|MIT's SLIC trains small, locally run models to design analog chips nearly as well as frontier LLMs]]
+- `2026-11-23` [[2026-11-23-mit-uses-multilingual-language-models-to-find-a-shared-neura|MIT uses multilingual language models to find a shared neural code across 21 languages]]
 - `2026-11-23` [[2026-11-23-mit-trains-a-small-model-for-locally-deployable-analog-chip|MIT trains a small model for locally deployable analog-chip design assistance]]
+- `2026-11-23` [[2026-11-23-hochul-vetoed-legislation-that-would-have-required-ai-platfo|Hochul vetoed legislation that would have required AI platforms to proactively warn users that the information they receive may be inaccurate. She said she supports "thoughtful and smart guardrails" but called the bill too far-reaching, noting that it would also have applied to artistic uses.]]
+- `2026-11-23` [[2026-11-23-gpt-6-2-sol-expands-into-chatgpt-as-model-migration-approach|GPT-6.2 Sol expands into ChatGPT as model migration approaches]]
+- `2026-11-23` [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev|DeepMind agent teams find cheaper quantum algorithms, with every gain proved in Lean]]
+- `2026-11-23` [[2026-11-23-chinese-labs-ship-new-architectures-and-open-weights-with-z|Chinese labs ship new architectures and open weights with Z.ai's GLM-5.4 and Baidu's ERNIE 5.5 Flash Preview]]
 - `2026-11-23` [[2026-11-23-architect-labs-says-ai-agents-designed-its-frostbite-cpu-fro|Architect Labs says AI agents designed its Frostbite CPU from theory to final chip layout]]
+- `2026-11-23` [[2026-11-23-ai-s-power-crunch-revives-geothermal-with-tech-companies-now|AI's power crunch revives geothermal, with tech companies now its biggest buyers]]
 - `2026-11-22` [[2026-11-22-policy-authors-call-for-interoperable-ai-safety-practices|Policy authors call for interoperable AI safety practices]]
 - `2026-11-22` [[2026-11-22-nvidia-releases-alpamayo-2-edge-an-open-2b-reasoning-model-f|Nvidia releases Alpamayo 2 Edge, an open 2B reasoning model for in-car autonomous driving]]
 - `2026-11-21` [[2026-11-21-un-talks-agree-to-craft-killer-robot-rules-by-2028-but-leave|UN talks agree to craft "killer robot" rules by 2028 but leave binding status open]]

@@ -25,7 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-11-cognition-s-swe-2-reaches-near-frontier-coding-scores-at-64
 - 2026-09-10-cognition-s-swe-2-post-trains-a-chinese-open-model-to-near-f
-- 2026-09-12-cognition-releases-swe-2-a-kimi-k3-post-trained-coding-model
+- 2026-11-24-cognition-s-swe-2-1-doubles-its-terminal-bench-score-and-add
 embedding_id: 2026-09-12-independent-testing-puts-cognition-s-swe-2-narrowly-ahead-of
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Independent hands-on evaluation of SWE-2 on an eight-task benchmark scored it 83
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-09-11-cognition-s-swe-2-reaches-near-frontier-coding-scores-at-64]] · [[2026-09-10-cognition-s-swe-2-post-trains-a-chinese-open-model-to-near-f]] · [[2026-09-12-cognition-releases-swe-2-a-kimi-k3-post-trained-coding-model]]
+**Related:** [[2026-09-11-cognition-s-swe-2-reaches-near-frontier-coding-scores-at-64]] · [[2026-09-10-cognition-s-swe-2-post-trains-a-chinese-open-model-to-near-f]] · [[2026-11-24-cognition-s-swe-2-1-doubles-its-terminal-bench-score-and-add]]
 <!-- graph:end -->

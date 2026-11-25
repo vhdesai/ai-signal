@@ -43,10 +43,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr
+- 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr
+- 2026-11-23-november-24-2026-axios
 - 2026-11-03-ncsc-warns-of-ai-powered-attacks-on-critical-infrastructure
 - 2026-10-10-satya-nadella-argues-ai-systems-need-an-emergency-brake-and
-- 2026-11-19-november-19-2026-wsj-pro-cybersecurity
-- 2026-11-01-data-center-concerns-surface-in-midterm-election-discussion
 embedding_id: 2026-11-18-nadella-highlights-the-security-exposure-of-hard-to-patch-in
 event_name: ''
 ---
@@ -60,5 +60,5 @@ At the DealBook Summit, Satya Nadella warned that internet-connected infrastruct
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr]] · [[2026-11-03-ncsc-warns-of-ai-powered-attacks-on-critical-infrastructure]] · [[2026-10-10-satya-nadella-argues-ai-systems-need-an-emergency-brake-and]] · [[2026-11-19-november-19-2026-wsj-pro-cybersecurity]] · [[2026-11-01-data-center-concerns-surface-in-midterm-election-discussion]]
+**Related:** [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr]] · [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr]] · [[2026-11-23-november-24-2026-axios]] · [[2026-11-03-ncsc-warns-of-ai-powered-attacks-on-critical-infrastructure]] · [[2026-10-10-satya-nadella-argues-ai-systems-need-an-emergency-brake-and]]
 <!-- graph:end -->

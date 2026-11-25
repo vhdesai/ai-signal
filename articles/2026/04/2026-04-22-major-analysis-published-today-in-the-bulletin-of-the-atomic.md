@@ -41,10 +41,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
+- 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr
 - 2026-05-28-ecb-holds-emergency-meeting-on-anthropic-mythos-banking-syst
+- 2026-11-23-november-24-2026-axios
 - 2026-09-14-monday-september-14-2026
-- 2026-04-21-anthropic-investigates-unauthorized-access-to-claude-mythos
-- 2026-10-07-subject-daily-ai-news-digest-october-7-2026
 embedding_id: 2026-04-22-major-analysis-published-today-in-the-bulletin-of-the-atomic
 event_name: ''
 ---
@@ -58,5 +58,5 @@ Claude Mythos Security Breach Highlights Dual-Use AI Risks at Frontier Labs The 
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[ByteDance]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[Microsoft]] · [[NVIDIA]] · [[Tencent]] · [[TSMC]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-05-28-ecb-holds-emergency-meeting-on-anthropic-mythos-banking-syst]] · [[2026-09-14-monday-september-14-2026]] · [[2026-04-21-anthropic-investigates-unauthorized-access-to-claude-mythos]] · [[2026-10-07-subject-daily-ai-news-digest-october-7-2026]]
+**Related:** [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr]] · [[2026-05-28-ecb-holds-emergency-meeting-on-anthropic-mythos-banking-syst]] · [[2026-11-23-november-24-2026-axios]] · [[2026-09-14-monday-september-14-2026]]
 <!-- graph:end -->

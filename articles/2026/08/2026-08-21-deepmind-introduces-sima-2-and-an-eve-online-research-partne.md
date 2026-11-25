@@ -22,8 +22,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg
 - 2026-05-09-google-deepmind-published-detailed-results-for-alphaevolve-a
+- 2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l
 - 2026-08-03-google-deepmind-frames-gemini-robotics-2-as-a-step-toward-ph
-- 2026-05-14-google-deepmind-sketches-redesign-of-the-cursor-for-agentic
 embedding_id: 2026-08-21-deepmind-introduces-sima-2-and-an-eve-online-research-partne
 event_name: ''
 ---
@@ -36,5 +36,5 @@ DeepMind announced a research partnership with Fenris Creations, the studio behi
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg]] · [[2026-05-09-google-deepmind-published-detailed-results-for-alphaevolve-a]] · [[2026-08-03-google-deepmind-frames-gemini-robotics-2-as-a-step-toward-ph]] · [[2026-05-14-google-deepmind-sketches-redesign-of-the-cursor-for-agentic]]
+**Related:** [[2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg]] · [[2026-05-09-google-deepmind-published-detailed-results-for-alphaevolve-a]] · [[2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l]] · [[2026-08-03-google-deepmind-frames-gemini-robotics-2-as-a-step-toward-ph]]
 <!-- graph:end -->

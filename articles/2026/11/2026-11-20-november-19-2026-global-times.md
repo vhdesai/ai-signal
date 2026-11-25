@@ -24,8 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-14-alibaba-tencent-signal-ai-spending-surge-despite-earnings-pr
+- 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
+- 2026-11-25-november-24-2026-fox-business
 - 2026-05-03-tencent-and-alibaba-eye-deepseek-funding-round
-- 2026-05-05-trending-alibaba-tencent-in-advanced-talks-to-invest-in-deep
 embedding_id: 2026-11-20-november-19-2026-global-times
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Tighter U.S. limits on access to advanced AI computing, including the new rule c
 
 **Entities:** [[Alibaba]] · [[DeepSeek]] · [[Tencent]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-14-alibaba-tencent-signal-ai-spending-surge-despite-earnings-pr]] · [[2026-05-03-tencent-and-alibaba-eye-deepseek-funding-round]] · [[2026-05-05-trending-alibaba-tencent-in-advanced-talks-to-invest-in-deep]]
+**Related:** [[2026-05-14-alibaba-tencent-signal-ai-spending-surge-despite-earnings-pr]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-11-25-november-24-2026-fox-business]] · [[2026-05-03-tencent-and-alibaba-eye-deepseek-funding-round]]
 <!-- graph:end -->

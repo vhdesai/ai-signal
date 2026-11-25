@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-05-13-anthropic-overtakes-openai-in-u-s-business-ai-adoption
 - 2026-05-14-anthropic-overtakes-openai-in-u-s-business-ai-adoption-ventu
 - 2026-05-16-for-the-first-time-anthropic-s-claude-has-surpassed-openai-s
-- 2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data
+- 2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r
 embedding_id: 2026-10-13-venturebeat-survey-shows-openai-ahead-among-agent-platform-r
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Of 107 platform users surveyed, 43% used OpenAI and 22% Anthropic. The opt-in sa
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-13-anthropic-overtakes-openai-in-u-s-business-ai-adoption]] · [[2026-05-14-anthropic-overtakes-openai-in-u-s-business-ai-adoption-ventu]] · [[2026-05-16-for-the-first-time-anthropic-s-claude-has-surpassed-openai-s]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]]
+**Related:** [[2026-05-13-anthropic-overtakes-openai-in-u-s-business-ai-adoption]] · [[2026-05-14-anthropic-overtakes-openai-in-u-s-business-ai-adoption-ventu]] · [[2026-05-16-for-the-first-time-anthropic-s-claude-has-surpassed-openai-s]] · [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r]]
 <!-- graph:end -->

@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-11-18-november-17-2026-techcrunch
 - 2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months
 - 2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act
+- 2026-11-23-openai-brings-gpt-6-2-sol-to-chatgpt-s-chat-tab-and-sets-dec
 - 2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads
-- 2026-09-28-google-is-retiring-gemini-s-gems-in-favour-of-skills
 embedding_id: 2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Google is rolling out Tasks for free to people using its Gemini 4 Hydrogen model
 
 **Entities:** [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-18-november-17-2026-techcrunch]] · [[2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months]] · [[2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act]] · [[2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads]] · [[2026-09-28-google-is-retiring-gemini-s-gems-in-favour-of-skills]]
+**Related:** [[2026-11-18-november-17-2026-techcrunch]] · [[2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months]] · [[2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act]] · [[2026-11-23-openai-brings-gpt-6-2-sol-to-chatgpt-s-chat-tab-and-sets-dec]] · [[2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads]]
 <!-- graph:end -->

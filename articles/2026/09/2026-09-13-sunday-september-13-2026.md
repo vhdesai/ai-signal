@@ -31,8 +31,8 @@ related_article_ids:
 - 2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk
 - 2026-09-22-wednesday-september-23-2026
 - 2026-08-08-compute-economics-reprice-while-frontier-safety-slows-the-le
+- 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr
 - 2026-09-13-safety-becomes-the-frontier-story-and-capital-keeps-accelera
-- 2026-09-14-monday-september-14-2026
 embedding_id: 2026-09-13-sunday-september-13-2026
 event_name: ''
 ---
@@ -46,5 +46,5 @@ Editor's note. The last 48 hours produced an unusual alignment among frontier-la
 
 **Entities:** [[Amazon]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk]] · [[2026-09-22-wednesday-september-23-2026]] · [[2026-08-08-compute-economics-reprice-while-frontier-safety-slows-the-le]] · [[2026-09-13-safety-becomes-the-frontier-story-and-capital-keeps-accelera]] · [[2026-09-14-monday-september-14-2026]]
+**Related:** [[2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk]] · [[2026-09-22-wednesday-september-23-2026]] · [[2026-08-08-compute-economics-reprice-while-frontier-safety-slows-the-le]] · [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr]] · [[2026-09-13-safety-becomes-the-frontier-story-and-capital-keeps-accelera]]
 <!-- graph:end -->

@@ -28,9 +28,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-08-november-7-2026-techcrunch
 - 2026-11-08-darpa-enlists-llms-to-find-exploitable-design-flaws-in-elect
+- 2026-11-23-november-24-2026-axios
 - 2026-10-06-subject-daily-ai-news-digest-october-6-2026
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
-- 2026-09-22-axios-published-a-striking-analytical-piece-arguing-that-wit
 embedding_id: 2026-11-08-darpa-launches-a-program-using-ai-to-find-design-flaws-that
 event_name: ''
 ---
@@ -44,5 +44,5 @@ DARPA's new Intrinsic Market Resilience (IMR) program wants teams to use large l
 
 **Entities:** [[Amazon]] · [[Apple]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-08-november-7-2026-techcrunch]] · [[2026-11-08-darpa-enlists-llms-to-find-exploitable-design-flaws-in-elect]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-09-22-axios-published-a-striking-analytical-piece-arguing-that-wit]]
+**Related:** [[2026-11-08-november-7-2026-techcrunch]] · [[2026-11-08-darpa-enlists-llms-to-find-exploitable-design-flaws-in-elect]] · [[2026-11-23-november-24-2026-axios]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]]
 <!-- graph:end -->

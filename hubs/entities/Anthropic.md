@@ -1,19 +1,46 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 2740
+member_count: 2767
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 2740 connected article(s).
+> Auto-generated entity hub. 2767 connected article(s).
 
+- `2026-11-25` [[2026-11-25-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
+- `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
+- `2026-11-25` [[2026-11-25-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]
+- `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
+- `2026-11-25` [[2026-11-25-anthropic-s-beta-lets-users-on-all-plans-install-artifacts-c|Anthropic’s beta lets users on all plans install artifacts created in Claude chats as Mac or Windows desktop apps with…]]
+- `2026-11-25` [[2026-11-25-anthropic-s-sales-costs-jump-elevenfold-as-cloud-partners-ta|Anthropic's sales costs jump elevenfold as cloud partners take a big cut of its revenue]]
+- `2026-11-25` [[2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l|AI agents now run some of DeepMind's Gemini experiments as labs split over how much control to cede]]
+- `2026-11-24` [[2026-11-24-november-24-2026-pitchbook|[November 24, 2026] · [PitchBook]]]
+- `2026-11-24` [[2026-11-24-november-24-2026-anthropic|[November 24, 2026] · [Anthropic]]]
+- `2026-11-24` [[2026-11-24-november-23-2026-anthropic|[November 23, 2026] · [Anthropic]]]
+- `2026-11-24` [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r|VentureBeat: AI-written code increasingly returns to AI for review]]
+- `2026-11-24` [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs|The U.S. Commerce Department added Megaspeed and Alibaba subsidiary Apex Enterprise Solutions to its trade blacklist amid scrutiny of access to advanced Nvidia chips, according to Reuters. Alibaba disputed the action and said Apex had not diverted controlled advanced-computing chips. The development adds intermediary and export-control exposure to the due-diligence questions facing buyers of regional AI computing capacity.]]
+- `2026-11-24` [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a|The AI selloff returns as Nvidia's relief rally stalls and Anthropic breaks below its IPO price]]
+- `2026-11-24` [[2026-11-24-mcp-adds-server-provided-skills-and-longer-running-work-in-c|MCP adds server-provided skills and longer-running work in Claude]]
+- `2026-11-24` [[2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud|Huang's job may be harder now: rival in-house chips, neocloud risk and open investigations]]
+- `2026-11-24` [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr|Frontier-safety alarm grows as Axios says lab staff fear unreleased models and Nadella says "I don't see alignment"]]
+- `2026-11-24` [[2026-11-24-claude-artifacts-become-installable-mac-and-windows-apps|Claude artifacts become installable Mac and Windows apps]]
+- `2026-11-24` [[2026-11-24-axios-reports-internal-concern-over-unreleased-frontier-mode|Axios reports internal concern over unreleased frontier-model safety]]
+- `2026-11-24` [[2026-11-24-axios-reports-growing-internal-concern-over-releasing-fronti|Axios reports growing internal concern over releasing frontier models]]
+- `2026-11-24` [[2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and|Anthropic lets Claude artifacts install as desktop apps and opens MCP to server-provided skills]]
+- `2026-11-23` [[2026-11-23-november-24-2026-axios|[November 24, 2026] · [Axios]]]
 - `2026-11-23` [[2026-11-23-november-23-2026-wsj-pro-cybersecurity-2|[November 23, 2026] · [WSJ Pro CyberSecurity]]]
 - `2026-11-23` [[2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth|Wall Street splits over how to finance AI's buildout as Anthropic's debt is expected to be rated junk]]
 - `2026-11-23` [[2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk|WSJ: Wall Street expects Anthropic's debt to be rated junk]]
 - `2026-11-23` [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop|Stocks rebound, but AI's financing math looks shakier: Anthropic's debt is expected to be rated junk and AMD's valuation runs ahead]]
+- `2026-11-23` [[2026-11-23-openai-and-cisco-introduce-temporary-linux-defenses-to-bridg|OpenAI and Cisco introduce temporary Linux defenses to bridge the patching gap]]
 - `2026-11-23` [[2026-11-23-meta-s-tlx-gives-triton-cuda-level-control-on-nvidia-and-amd|Meta's TLX gives Triton CUDA-level control on Nvidia and AMD GPUs]]
 - `2026-11-23` [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des|MIT presents a smaller, locally run model for analog-chip design]]
+- `2026-11-23` [[2026-11-23-claude-ship-moves-coding-agents-into-policy-based-pull-reque|Claude Ship moves coding agents into policy-based pull-request approval]]
+- `2026-11-23` [[2026-11-23-claude-ship-moves-code-agents-from-review-toward-policy-base|Claude Ship moves code agents from review toward policy-based approval]]
+- `2026-11-23` [[2026-11-23-anthropic-puts-cross-request-misuse-monitoring-alongside-cus|Anthropic puts cross-request misuse monitoring alongside customer-held data]]
+- `2026-11-23` [[2026-11-23-anthropic-launches-claude-ship-to-let-agents-fix-and-approve|Anthropic launches Claude Ship to let agents fix and approve routine code changes, plus new enterprise safeguards]]
+- `2026-11-23` [[2026-11-23-anthropic-customer-interviews-suggest-workflow-redesign-matt|Anthropic customer interviews suggest workflow redesign matters more than tool distribution]]
 - `2026-11-23` [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-optimization-st|Amazon signs a $7.5 billion deal for Decart's optimization stack as startups bet on compute 'beyond Nvidia']]
 - `2026-11-23` [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-ai-optimization|Amazon signs a $7.5 billion deal for Decart's AI-optimization technology and team]]
 - `2026-11-22` [[2026-11-22-november-23-2026-the-wall-street-journal|[November 23, 2026] · [The Wall Street Journal]]]

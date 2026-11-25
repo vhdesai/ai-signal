@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-07-november-8-2026-financial-times-via-yahoo-finance
 - 2026-11-06-november-7-2026-the-information
+- 2026-11-23-anthropic-customer-interviews-suggest-workflow-redesign-matt
 embedding_id: 2026-11-19-anthropic-hires-a-400-000-a-year-natural-gas-lead-as-off-gri
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Anthropic is recruiting a Gas Supply and Transport Lead paying up to $405,000, a
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-07-november-8-2026-financial-times-via-yahoo-finance]] · [[2026-11-06-november-7-2026-the-information]]
+**Related:** [[2026-11-07-november-8-2026-financial-times-via-yahoo-finance]] · [[2026-11-06-november-7-2026-the-information]] · [[2026-11-23-anthropic-customer-interviews-suggest-workflow-redesign-matt]]
 <!-- graph:end -->

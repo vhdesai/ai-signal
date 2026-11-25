@@ -42,11 +42,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs
 - 2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a
 - 2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
 - 2026-07-27-china-vows-all-necessary-measures-against-us-ai-sanctions-th
-- 2026-05-02-companies-nvidia-google-deepmind-openai-anthropic-mistral-cu
 embedding_id: 2026-11-16-reported-u-s-ai-export-initiative-would-back-selected-nation
 event_name: ''
 ---
@@ -60,5 +60,5 @@ Source: Forbes, citing The Wall Street Journal Forbes reports that the administr
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]] · [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-07-27-china-vows-all-necessary-measures-against-us-ai-sanctions-th]] · [[2026-05-02-companies-nvidia-google-deepmind-openai-anthropic-mistral-cu]]
+**Related:** [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs]] · [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]] · [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-07-27-china-vows-all-necessary-measures-against-us-ai-sanctions-th]]
 <!-- graph:end -->

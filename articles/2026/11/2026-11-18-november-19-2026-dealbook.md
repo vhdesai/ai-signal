@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-23-november-24-2026-axios
+- 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr
 - 2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety
 - 2026-08-23-sam-altman-says-he-s-worried-about-ai-being-controlled-by-a
 - 2026-09-25-saturday-september-26-2026
-- 2026-11-06-november-6-2026-dealbook
-- 2026-11-13-anthropic-s-roadshow-draws-wall-street-s-largest-investors-a
 embedding_id: 2026-11-18-november-19-2026-dealbook
 event_name: ''
 ---
@@ -38,5 +38,5 @@ European Central Bank President Christine Lagarde said AI carries a very ambitio
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]] · [[2026-08-23-sam-altman-says-he-s-worried-about-ai-being-controlled-by-a]] · [[2026-09-25-saturday-september-26-2026]] · [[2026-11-06-november-6-2026-dealbook]] · [[2026-11-13-anthropic-s-roadshow-draws-wall-street-s-largest-investors-a]]
+**Related:** [[2026-11-23-november-24-2026-axios]] · [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr]] · [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]] · [[2026-08-23-sam-altman-says-he-s-worried-about-ai-being-controlled-by-a]] · [[2026-09-25-saturday-september-26-2026]]
 <!-- graph:end -->

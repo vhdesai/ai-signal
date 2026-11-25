@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-10-cognition-s-swe-2-post-trains-a-chinese-open-model-to-near-f
 - 2026-09-12-cognition-s-swe-2-matches-frontier-coding-scores-at-64-lower
 - 2026-09-11-cognition-s-swe-2-reaches-near-frontier-coding-scores-at-64
-- 2026-09-12-cognition-s-swe-2-matches-fable-5-1-on-frontiercode-at-64-lo
+- 2026-11-24-cognition-s-swe-2-1-doubles-its-terminal-bench-score-and-add
 embedding_id: 2026-09-10-cognition-s-swe-2-builds-on-kimi-k3-for-coding-agents
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Cognition released SWE-2, a reasoning model built on a Kimi K3 base (2.8T parame
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-12-cognition-releases-swe-2-a-kimi-k3-post-trained-coding-model]] · [[2026-09-10-cognition-s-swe-2-post-trains-a-chinese-open-model-to-near-f]] · [[2026-09-12-cognition-s-swe-2-matches-frontier-coding-scores-at-64-lower]] · [[2026-09-11-cognition-s-swe-2-reaches-near-frontier-coding-scores-at-64]] · [[2026-09-12-cognition-s-swe-2-matches-fable-5-1-on-frontiercode-at-64-lo]]
+**Related:** [[2026-09-12-cognition-releases-swe-2-a-kimi-k3-post-trained-coding-model]] · [[2026-09-10-cognition-s-swe-2-post-trains-a-chinese-open-model-to-near-f]] · [[2026-09-12-cognition-s-swe-2-matches-frontier-coding-scores-at-64-lower]] · [[2026-09-11-cognition-s-swe-2-reaches-near-frontier-coding-scores-at-64]] · [[2026-11-24-cognition-s-swe-2-1-doubles-its-terminal-bench-score-and-add]]
 <!-- graph:end -->

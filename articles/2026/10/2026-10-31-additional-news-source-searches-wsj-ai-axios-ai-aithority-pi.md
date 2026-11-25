@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-05-news-source-discovery-also-covered-wsj-ai-marktechpost-techc
 - 2026-11-06-access-and-metadata-gaps-wsj-bodies-and-the-information-arti
+- 2026-11-25-apple-s-machine-learning-blog-and-meta-s-ai-research-blog-we
 - 2026-11-06-news-outlets-checked-through-search-results-reuters-techcrun
 - 2026-07-05-news-sites-wsj-ai-marktechpost-techcrunch-ai-venturebeat-ai
-- 2026-11-06-access-and-coverage-gaps-axios-ai-was-not-effectively-checke
 embedding_id: 2026-10-31-additional-news-source-searches-wsj-ai-axios-ai-aithority-pi
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Additional news-source searches: WSJ AI, Axios AI+, AiThority, PitchBook News, T
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-11-05-news-source-discovery-also-covered-wsj-ai-marktechpost-techc]] · [[2026-11-06-access-and-metadata-gaps-wsj-bodies-and-the-information-arti]] · [[2026-11-06-news-outlets-checked-through-search-results-reuters-techcrun]] · [[2026-07-05-news-sites-wsj-ai-marktechpost-techcrunch-ai-venturebeat-ai]] · [[2026-11-06-access-and-coverage-gaps-axios-ai-was-not-effectively-checke]]
+**Related:** [[2026-11-05-news-source-discovery-also-covered-wsj-ai-marktechpost-techc]] · [[2026-11-06-access-and-metadata-gaps-wsj-bodies-and-the-information-arti]] · [[2026-11-25-apple-s-machine-learning-blog-and-meta-s-ai-research-blog-we]] · [[2026-11-06-news-outlets-checked-through-search-results-reuters-techcrun]] · [[2026-07-05-news-sites-wsj-ai-marktechpost-techcrunch-ai-venturebeat-ai]]
 <!-- graph:end -->

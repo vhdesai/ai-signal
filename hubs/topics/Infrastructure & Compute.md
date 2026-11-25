@@ -1,13 +1,32 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2486
+member_count: 2505
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2486 connected article(s).
+> Auto-generated topic hub. 2505 connected article(s).
 
+- `2026-11-25` [[2026-11-25-openai-preprint-claims-the-matrix-multiplication-exponent-is|OpenAI preprint claims the matrix-multiplication exponent is exactly 9/4]]
+- `2026-11-25` [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l|On DeepMind's podcast, VP of Research Koray Kavukcuoglu, who leads Gemini development, said AI agents now run experiments on part of the lab's compute themselves, though full recursive self-improvement remains distant. As a safety measure, DeepMind does not reward the models' chain-of-thought during training, so their reasoning stays unfiltered and reviewable in plain language before they act.]]
+- `2026-11-25` [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l|Chinese AI labs face a "dire future" as the US closes a chip loophole and a jury convicts Huawei]]
+- `2026-11-25` [[2026-11-25-anthropic-s-beta-lets-users-on-all-plans-install-artifacts-c|Anthropic’s beta lets users on all plans install artifacts created in Claude chats as Mac or Windows desktop apps with…]]
+- `2026-11-25` [[2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l|AI agents now run some of DeepMind's Gemini experiments as labs split over how much control to cede]]
+- `2026-11-24` [[2026-11-24-november-24-2026-reuters|[November 24, 2026] · [Reuters]]]
+- `2026-11-24` [[2026-11-24-november-23-2026-the-wall-street-journal-2|[November 23, 2026] · [The Wall Street Journal]]]
+- `2026-11-24` [[2026-11-24-uk-cyber-agency-sees-a-marked-rise-in-ai-driven-attacks-as-p|UK cyber agency sees a "marked rise" in AI-driven attacks as Palmer Luckey warns defenses are falling behind]]
+- `2026-11-24` [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs|The U.S. Commerce Department added Megaspeed and Alibaba subsidiary Apex Enterprise Solutions to its trade blacklist amid scrutiny of access to advanced Nvidia chips, according to Reuters. Alibaba disputed the action and said Apex had not diverted controlled advanced-computing chips. The development adds intermediary and export-control exposure to the due-diligence questions facing buyers of regional AI computing capacity.]]
+- `2026-11-24` [[2026-11-24-shellbench-finds-even-the-best-ai-agents-fail-more-than-a-th|ShellBench finds even the best AI agents fail more than a third of everyday tasks]]
+- `2026-11-24` [[2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working|OpenAI says general-purpose GPT-6 models can design working proteins and help amateurs hunt for exoplanets]]
+- `2026-11-24` [[2026-11-24-microsoft-declares-a-code-red-on-reliability-after-its-histo|Microsoft declares a "Code Red" on reliability after its historic cloud outage]]
+- `2026-11-24` [[2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum|AI chip stocks retreat as the rebound loses momentum]]
+- `2026-11-23` [[2026-11-23-u-s-export-controls-tighten-around-megaspeed-and-regional-co|U.S. export controls tighten around Megaspeed and regional counterparties]]
+- `2026-11-23` [[2026-11-23-openai-and-cisco-introduce-temporary-linux-defenses-to-bridg|OpenAI and Cisco introduce temporary Linux defenses to bridge the patching gap]]
+- `2026-11-23` [[2026-11-23-georgia-tech-targets-the-knowledge-updating-problem-with-a-f|Georgia Tech targets the knowledge-updating problem with a future-events benchmark]]
+- `2026-11-23` [[2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec|DeepMind uses agent teams and formal proofs to improve selected quantum algorithms]]
+- `2026-11-23` [[2026-11-23-anthropic-puts-cross-request-misuse-monitoring-alongside-cus|Anthropic puts cross-request misuse monitoring alongside customer-held data]]
+- `2026-11-23` [[2026-11-23-amazon-agrees-to-buy-decart-optimization-technology-and-recr|Amazon agrees to buy Decart optimization technology and recruit its team]]
 - `2026-11-22` [[2026-11-22-november-23-2026-calcalist|[November 23, 2026] · [Calcalist]]]
 - `2026-11-22` [[2026-11-22-policy-authors-call-for-interoperable-ai-safety-practices|Policy authors call for interoperable AI safety practices]]
 - `2026-11-22` [[2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said|On CBS's Face the Nation, Microsoft President Brad Smith said AI has made flaws far easier to find, setting off a global race to patch before attackers can exploit them — often with less time to test fixes, especially on older systems. "We have to be prepared, frankly, for the coming months," he said, while stressing that Microsoft's recent outage was not AI-related or a cyberattack. He urged better update testing, replacement of aging infrastructure and closer government–industry threat sharing.]]

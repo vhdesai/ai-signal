@@ -5,8 +5,8 @@ title: Architect Labs' Frostbite is a CPU for interaction nets designed end to e
 date: '2026-11-23'
 source: '[MarkTechPost]'
 url_original: https://www.marktechpost.com/2026/11/23/architect-labs-frostbite-ai-designed-cpu-interaction-nets/
-url_canonical: https://architectlabs.com/blog/frostbite
-url_status: repaired
+url_canonical: https://www.marktechpost.com/2026/11/23/architect-labs-frostbite-ai-designed-cpu-interaction-nets/
+url_status: broken
 digest_source: digests\raw\2026-11-23_070535_Inbox_Daily AI News Digest - November
   23, 2026.md
 content_hash: 7a335de5c5d7208262cbaae816399fd69be8dd6774176c8ff805df7c22395ee8

@@ -26,8 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-12-baidu-pairs-ernie-5-5-flash-preview-with-a-wider-enterprise
 - 2026-11-05-baidu-released-downloadable-weights-for-ernie-5-5-flash-base
+- 2026-11-24-baidu-s-ernie-5-5-flash-preview-gets-day-zero-vllm-support
 - 2026-05-12-baidu-ernie-5-1-cuts-pre-training-costs-by-94-hits-global-to
-- 2026-11-09-baidu-introduces-ernie-evolve-for-automated-research
 embedding_id: 2026-11-12-baidu-launches-ernie-5-5-flash-preview-and-a-token-exchange
 event_name: ''
 ---
@@ -41,5 +41,5 @@ At Baidu World 2026, Baidu introduced ERNIE 5.5 Flash Preview, a mixture-of-expe
 
 **Entities:** [[Baidu]] · [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-11-12-baidu-pairs-ernie-5-5-flash-preview-with-a-wider-enterprise]] · [[2026-11-05-baidu-released-downloadable-weights-for-ernie-5-5-flash-base]] · [[2026-05-12-baidu-ernie-5-1-cuts-pre-training-costs-by-94-hits-global-to]] · [[2026-11-09-baidu-introduces-ernie-evolve-for-automated-research]]
+**Related:** [[2026-11-12-baidu-pairs-ernie-5-5-flash-preview-with-a-wider-enterprise]] · [[2026-11-05-baidu-released-downloadable-weights-for-ernie-5-5-flash-base]] · [[2026-11-24-baidu-s-ernie-5-5-flash-preview-gets-day-zero-vllm-support]] · [[2026-05-12-baidu-ernie-5-1-cuts-pre-training-costs-by-94-hits-global-to]]
 <!-- graph:end -->

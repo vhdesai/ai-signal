@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-01-anthropic-launches-enterprise-frontier-safeguards-keeping-mi
 - 2026-09-01-anthropic-introduces-enterprise-frontier-safeguards-with-cus
 - 2026-09-01-anthropic-rolls-out-enterprise-frontier-safeguards
-- 2026-09-02-anthropic-introduces-zero-retention-ai-safety-monitoring-for
+- 2026-11-23-anthropic-puts-cross-request-misuse-monitoring-alongside-cus
 embedding_id: 2026-09-01-anthropic-debuts-enterprise-frontier-safeguards-with-zero-da
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Alongside the model release, Anthropic published Enterprise Frontier Safeguards,
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-01-anthropic-launches-enterprise-frontier-safeguards-keeping-mi]] · [[2026-09-01-anthropic-introduces-enterprise-frontier-safeguards-with-cus]] · [[2026-09-01-anthropic-rolls-out-enterprise-frontier-safeguards]] · [[2026-09-02-anthropic-introduces-zero-retention-ai-safety-monitoring-for]]
+**Related:** [[2026-09-01-anthropic-launches-enterprise-frontier-safeguards-keeping-mi]] · [[2026-09-01-anthropic-introduces-enterprise-frontier-safeguards-with-cus]] · [[2026-09-01-anthropic-rolls-out-enterprise-frontier-safeguards]] · [[2026-11-23-anthropic-puts-cross-request-misuse-monitoring-alongside-cus]]
 <!-- graph:end -->

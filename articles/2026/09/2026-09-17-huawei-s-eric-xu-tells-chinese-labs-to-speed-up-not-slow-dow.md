@@ -23,10 +23,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
 - 2026-09-14-trump-downplays-need-to-check-ai-development-citing-competit
 - 2026-05-13-huawei-ai-chip-trajectory-accelerates-amid-china-s-compute-p
 - 2026-09-20-huang-ai-ceos-calling-for-regulation-must-be-doing-it-for-ul
-- 2026-05-26-huawei-s-ai-chip-progress-sharpens-the-geopolitics-of-comput
 embedding_id: 2026-09-17-huawei-s-eric-xu-tells-chinese-labs-to-speed-up-not-slow-dow
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Huawei rotating chairman Eric Xu told reporters at Connect in Shanghai that Chin
 
 **Entities:** [[Huawei]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-14-trump-downplays-need-to-check-ai-development-citing-competit]] · [[2026-05-13-huawei-ai-chip-trajectory-accelerates-amid-china-s-compute-p]] · [[2026-09-20-huang-ai-ceos-calling-for-regulation-must-be-doing-it-for-ul]] · [[2026-05-26-huawei-s-ai-chip-progress-sharpens-the-geopolitics-of-comput]]
+**Related:** [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-09-14-trump-downplays-need-to-check-ai-development-citing-competit]] · [[2026-05-13-huawei-ai-chip-trajectory-accelerates-amid-china-s-compute-p]] · [[2026-09-20-huang-ai-ceos-calling-for-regulation-must-be-doing-it-for-ul]]
 <!-- graph:end -->

@@ -4,8 +4,8 @@ title: MIT's SLIC uses a small language model to speed up analog chip design
 date: '2026-11-23'
 source: '[MIT News]'
 url_original: null
-url_canonical: https://af.net/realtime/mit-unveils-slic-method-to-train-small-ai-models-for-analog-chip-design/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-11-23_070535_Inbox_Daily AI News Digest - November
   23, 2026.md
 content_hash: 4fc0631e37d17e1c745d3c61bea0b0accf20240211c16ebb1845c80e6352d1d5

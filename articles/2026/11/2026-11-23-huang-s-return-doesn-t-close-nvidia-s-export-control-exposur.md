@@ -5,8 +5,8 @@ title: Huang's return doesn't close Nvidia's export-control exposure as the Mega
 date: '2026-11-23'
 source: CNBC; November 23, 2026 · DealBook
 url_original: null
-url_canonical: https://www.cbsnews.com/news/megaspeed-trade-blacklist-nvidia-jensen-huang/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-11-23_071225_Inbox_Daily AI News Digest - November
   23, 2026.md
 content_hash: 810672de16ffc91aba18adfc43efc3d6f132d99fa3a3345cf94b56eae2669a74

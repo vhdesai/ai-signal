@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-24-vibeops-targets-governance-for-enterprise-vibe-coding
 - 2026-08-28-venturebeat-outlines-a-three-layer-security-model-for-autono
 - 2026-03-31-softr-launches-ai-native-no-code-platform-challenges-the-vib
-- 2026-05-24-venturebeat-ai-agents-are-creating-an-untracked-class-of-pro
+- 2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r
 embedding_id: 2026-10-05-venturebeat-warns-vibe-coded-apps-are-a-business-security-ri
 event_name: ''
 ---
@@ -37,5 +37,5 @@ VentureBeat warned that vibe-coded apps can become ticking time bombs for busine
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-10-04-venturebeat-warns-vibe-coded-apps-are-a-business-security-ri]] · [[2026-09-24-vibeops-targets-governance-for-enterprise-vibe-coding]] · [[2026-08-28-venturebeat-outlines-a-three-layer-security-model-for-autono]] · [[2026-03-31-softr-launches-ai-native-no-code-platform-challenges-the-vib]] · [[2026-05-24-venturebeat-ai-agents-are-creating-an-untracked-class-of-pro]]
+**Related:** [[2026-10-04-venturebeat-warns-vibe-coded-apps-are-a-business-security-ri]] · [[2026-09-24-vibeops-targets-governance-for-enterprise-vibe-coding]] · [[2026-08-28-venturebeat-outlines-a-three-layer-security-model-for-autono]] · [[2026-03-31-softr-launches-ai-native-no-code-platform-challenges-the-vib]] · [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r]]
 <!-- graph:end -->

@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade
+- 2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum
 - 2026-11-15-axios-estimates-the-cost-of-nvidia-s-near-30-share-decline-o
 - 2026-07-28-nvidia-briefly-cedes-largest-us-company-crown-to-apple-in-an
-- 2026-11-17-november-16-2026-wall-street-journal
-- 2026-05-20-the-ai-spending-mirage-nvidia-needs-to-sell-more-chips-not-p
+- 2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a
 embedding_id: 2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Nvidia fell 14.01% to close at $125.53 on Friday, according to The Motley Fool's
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade]] · [[2026-11-15-axios-estimates-the-cost-of-nvidia-s-near-30-share-decline-o]] · [[2026-07-28-nvidia-briefly-cedes-largest-us-company-crown-to-apple-in-an]] · [[2026-11-17-november-16-2026-wall-street-journal]] · [[2026-05-20-the-ai-spending-mirage-nvidia-needs-to-sell-more-chips-not-p]]
+**Related:** [[2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade]] · [[2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum]] · [[2026-11-15-axios-estimates-the-cost-of-nvidia-s-near-30-share-decline-o]] · [[2026-07-28-nvidia-briefly-cedes-largest-us-company-crown-to-apple-in-an]] · [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a]]
 <!-- graph:end -->

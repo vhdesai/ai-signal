@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-11-16-nvidia-s-open-checkbook-era-is-ending-as-its-slump-rattles-a
 - 2026-11-17-november-16-2026-wall-street-journal
 - 2026-11-19-november-18-2026-wall-street-journal-2
-- 2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is
+- 2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a
 embedding_id: 2026-11-16-november-16-2026-pitchbook
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Wall Street Journal reports Kress is expected to rein in the deals through w
 
 **Entities:** [[NVIDIA]] · [[Samsung]] · [[TSMC]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-16-nvidia-s-open-checkbook-era-is-ending-as-its-slump-rattles-a]] · [[2026-11-17-november-16-2026-wall-street-journal]] · [[2026-11-19-november-18-2026-wall-street-journal-2]] · [[2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is]]
+**Related:** [[2026-11-16-nvidia-s-open-checkbook-era-is-ending-as-its-slump-rattles-a]] · [[2026-11-17-november-16-2026-wall-street-journal]] · [[2026-11-19-november-18-2026-wall-street-journal-2]] · [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a]]
 <!-- graph:end -->

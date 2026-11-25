@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-10-17-anthropic-says-its-workforce-has-become-less-junior-and-more
 - 2026-10-18-anthropic-says-junior-hiring-has-fallen-as-ai-agents-log-6x
 - 2026-10-17-anthropic-reports-a-shift-in-hiring-and-coordination-demands
+- 2026-11-23-anthropic-customer-interviews-suggest-workflow-redesign-matt
 - 2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data
 embedding_id: 2026-10-17-anthropic-report-says-ai-heavy-workflows-are-changing-hiring
 event_name: ''
@@ -39,5 +40,5 @@ Anthropic published internal workforce analysis showing fewer junior technical h
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-17-anthropic-says-its-workforce-has-become-less-junior-and-more]] · [[2026-10-18-anthropic-says-junior-hiring-has-fallen-as-ai-agents-log-6x]] · [[2026-10-17-anthropic-reports-a-shift-in-hiring-and-coordination-demands]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]]
+**Related:** [[2026-10-17-anthropic-says-its-workforce-has-become-less-junior-and-more]] · [[2026-10-18-anthropic-says-junior-hiring-has-fallen-as-ai-agents-log-6x]] · [[2026-10-17-anthropic-reports-a-shift-in-hiring-and-coordination-demands]] · [[2026-11-23-anthropic-customer-interviews-suggest-workflow-redesign-matt]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]]
 <!-- graph:end -->

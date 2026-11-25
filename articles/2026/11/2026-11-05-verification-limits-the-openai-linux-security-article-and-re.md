@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-23-openai-and-cisco-introduce-temporary-linux-defenses-to-bridg
 - 2026-10-30-inside-a-malicious-claude-code-branded-extension-and-its-per
 - 2026-10-31-verification-and-exclusions-included-articles-were-read-in-f
 - 2026-09-02-openai-restricts-astra-model-after-it-crosses-critical-cyber
 - 2026-11-09-openai-describes-inference-layer-controls-for-stopping-inter
-- 2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright
 embedding_id: 2026-11-05-verification-limits-the-openai-linux-security-article-and-re
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Verification limits: the OpenAI Linux-security article and Reuters’ Microsoft�
 ## Connections
 
 **Entities:** [[Google]] · [[Microsoft]] · [[OpenAI]]
-**Related:** [[2026-10-30-inside-a-malicious-claude-code-branded-extension-and-its-per]] · [[2026-10-31-verification-and-exclusions-included-articles-were-read-in-f]] · [[2026-09-02-openai-restricts-astra-model-after-it-crosses-critical-cyber]] · [[2026-11-09-openai-describes-inference-layer-controls-for-stopping-inter]] · [[2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright]]
+**Related:** [[2026-11-23-openai-and-cisco-introduce-temporary-linux-defenses-to-bridg]] · [[2026-10-30-inside-a-malicious-claude-code-branded-extension-and-its-per]] · [[2026-10-31-verification-and-exclusions-included-articles-were-read-in-f]] · [[2026-09-02-openai-restricts-astra-model-after-it-crosses-critical-cyber]] · [[2026-11-09-openai-describes-inference-layer-controls-for-stopping-inter]]
 <!-- graph:end -->

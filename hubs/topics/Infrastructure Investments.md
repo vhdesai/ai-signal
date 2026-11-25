@@ -1,16 +1,27 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2061
+member_count: 2072
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2061 connected article(s).
+> Auto-generated topic hub. 2072 connected article(s).
 
+- `2026-11-25` [[2026-11-25-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]
+- `2026-11-25` [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s|Mixed signals on AI compute: Dell's AI server sales soar as SemiAnalysis spots GPU price cuts]]
+- `2026-11-25` [[2026-11-25-anthropic-s-sales-costs-jump-elevenfold-as-cloud-partners-ta|Anthropic's sales costs jump elevenfold as cloud partners take a big cut of its revenue]]
+- `2026-11-24` [[2026-11-24-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
+- `2026-11-24` [[2026-11-24-november-23-2026-the-wall-street-journal-2|[November 23, 2026] · [The Wall Street Journal]]]
+- `2026-11-24` [[2026-11-24-new-analysis-amazon-s-decart-strategy-targets-the-software-g|New analysis: Amazon’s Decart strategy targets the software gap around Trainium]]
+- `2026-11-24` [[2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum|AI chip stocks retreat as the rebound loses momentum]]
 - `2026-11-23` [[2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth|Wall Street splits over how to finance AI's buildout as Anthropic's debt is expected to be rated junk]]
+- `2026-11-23` [[2026-11-23-the-ai-build-out-is-driving-us-growth-while-crowding-out-the|The AI build-out is driving US growth while crowding out the rest of the economy]]
 - `2026-11-23` [[2026-11-23-mit-trains-a-small-model-for-locally-deployable-analog-chip|MIT trains a small model for locally deployable analog-chip design assistance]]
+- `2026-11-23` [[2026-11-23-amazon-targets-accelerator-efficiency-with-decart-technology|Amazon targets accelerator efficiency with Decart technology deal]]
 - `2026-11-23` [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-optimization-st|Amazon signs a $7.5 billion deal for Decart's optimization stack as startups bet on compute 'beyond Nvidia']]
+- `2026-11-23` [[2026-11-23-amazon-agrees-to-buy-decart-optimization-technology-and-recr|Amazon agrees to buy Decart optimization technology and recruit its team]]
+- `2026-11-23` [[2026-11-23-ai-s-power-crunch-revives-geothermal-with-tech-companies-now|AI's power crunch revives geothermal, with tech companies now its biggest buyers]]
 - `2026-11-22` [[2026-11-22-november-23-2026-the-wall-street-journal|[November 23, 2026] · [The Wall Street Journal]]]
 - `2026-11-22` [[2026-11-22-november-23-2026-calcalist|[November 23, 2026] · [Calcalist]]]
 - `2026-11-22` [[2026-11-22-data-center-opposition-highlights-local-execution-risk-for-a|Data-center opposition highlights local execution risk for AI infrastructure]]

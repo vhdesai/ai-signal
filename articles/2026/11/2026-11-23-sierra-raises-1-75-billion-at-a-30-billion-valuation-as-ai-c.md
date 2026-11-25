@@ -5,8 +5,8 @@ title: Sierra raises $1.75 billion at a $30 billion valuation as AI customer-ser
 date: '2026-11-23'
 source: '[TechCrunch]'
 url_original: null
-url_canonical: https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-11-23_070535_Inbox_Daily AI News Digest - November
   23, 2026.md
 content_hash: 6cbdee6cc2c85f1dd09eaf724c2f91329054ac37d79975e18597eb613e6e75a5

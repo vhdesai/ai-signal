@@ -1,21 +1,35 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2523
+member_count: 2537
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2523 connected article(s).
+> Auto-generated topic hub. 2537 connected article(s).
 
+- `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
+- `2026-11-25` [[2026-11-25-november-24-2026-fox-business|[November 24, 2026] · [Fox Business]]]
+- `2026-11-25` [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l|On DeepMind's podcast, VP of Research Koray Kavukcuoglu, who leads Gemini development, said AI agents now run experiments on part of the lab's compute themselves, though full recursive self-improvement remains distant. As a safety measure, DeepMind does not reward the models' chain-of-thought during training, so their reasoning stays unfiltered and reviewable in plain language before they act.]]
+- `2026-11-25` [[2026-11-25-coverage-note-no-additional-items-cleared-the-publication-ti|Coverage note: No additional items cleared the publication-time verification requirement for Model Releases, Research…]]
+- `2026-11-24` [[2026-11-24-november-24-2026-techcrunch-2|[November 24, 2026] · [TechCrunch]]]
+- `2026-11-24` [[2026-11-24-november-23-2026-reuters|[November 23, 2026] · [Reuters]]]
+- `2026-11-24` [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs|The U.S. Commerce Department added Megaspeed and Alibaba subsidiary Apex Enterprise Solutions to its trade blacklist amid scrutiny of access to advanced Nvidia chips, according to Reuters. Alibaba disputed the action and said Apex had not diverted controlled advanced-computing chips. The development adds intermediary and export-control exposure to the due-diligence questions facing buyers of regional AI computing capacity.]]
+- `2026-11-24` [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr|Frontier-safety alarm grows as Axios says lab staff fear unreleased models and Nadella says "I don't see alignment"]]
+- `2026-11-24` [[2026-11-24-axios-reports-growing-internal-concern-over-releasing-fronti|Axios reports growing internal concern over releasing frontier models]]
+- `2026-11-23` [[2026-11-23-november-24-2026-the-wall-street-journal|[November 24, 2026] · [The Wall Street Journal]]]
+- `2026-11-23` [[2026-11-23-november-24-2026-axios|[November 24, 2026] · [Axios]]]
 - `2026-11-23` [[2026-11-23-november-23-2026-wsj-pro-cybersecurity-2|[November 23, 2026] · [WSJ Pro CyberSecurity]]]
 - `2026-11-23` [[2026-11-23-november-22-2026-wired|[November 22, 2026] · [WIRED]]]
 - `2026-11-23` [[2026-11-23-november-22-2026-openai|[November 22, 2026] · [OpenAI]]]
 - `2026-11-23` [[2026-11-23-virginia-and-oregon-announce-lawsuits-over-grok-image-genera|Virginia and Oregon announce lawsuits over Grok image-generation safeguards]]
 - `2026-11-23` [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite|US probe into Megaspeed and Alice Huang remains open despite Huang's return]]
+- `2026-11-23` [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a|Trump says he "convinced" Nvidia's board to bring Huang back, and Congress pushes back]]
 - `2026-11-23` [[2026-11-23-stanford-policy-report-emphasizes-planning-for-multiple-ai-e|Stanford policy report emphasizes planning for multiple AI economic outcomes]]
 - `2026-11-23` [[2026-11-23-oregon-and-virginia-sue-spacex-and-x-over-grok-sexual-deepfa|Oregon and Virginia sue SpaceX and X over Grok sexual deepfakes]]
 - `2026-11-23` [[2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur|Huang's return doesn't close Nvidia's export-control exposure as the Megaspeed probe stays open]]
+- `2026-11-23` [[2026-11-23-hochul-vetoed-legislation-that-would-have-required-ai-platfo|Hochul vetoed legislation that would have required AI platforms to proactively warn users that the information they receive may be inaccurate. She said she supports "thoughtful and smart guardrails" but called the bill too far-reaching, noting that it would also have applied to artistic uses.]]
+- `2026-11-23` [[2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th|Commerce blacklists Megaspeed and six related entities as The Information ties Nvidia to an Alibaba introduction]]
 - `2026-11-22` [[2026-11-22-november-22-2026-bloomberg|[November 22, 2026] · [Bloomberg]]]
 - `2026-11-22` [[2026-11-22-november-22-2026-afp|[November 22, 2026] · [AFP]]]
 - `2026-11-22` [[2026-11-22-sam-altman-s-home-struck-by-gunfire-two-days-after-a-molotov|Sam Altman's home struck by gunfire two days after a Molotov cocktail attack]]

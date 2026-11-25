@@ -4,8 +4,8 @@ title: Meta's TLX gives Triton CUDA-level control on Nvidia and AMD GPUs
 date: '2026-11-23'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/23/meta-tlx-triton-low-level-extensions/
-url_canonical: https://www.infoq.com/news/2026/11/meta-triton-tlx-gpu-compiler/
-url_status: repaired
+url_canonical: https://www.marktechpost.com/2026/11/23/meta-tlx-triton-low-level-extensions/
+url_status: broken
 digest_source: digests\raw\2026-11-23_070740_Inbox_Daily AI News Digest - November
   23, 2026.md
 content_hash: d396b5ecb7b70e2e986062a89bb1e40eda8d86d3ab5855052363acc2224a3f73

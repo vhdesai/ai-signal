@@ -5,8 +5,8 @@ title: Amazon signs a $7.5 billion deal for Decart's optimization stack as start
 date: '2026-11-23'
 source: Calcalist; November 23, 2026 · GeekWire
 url_original: null
-url_canonical: https://www.geekwire.com/2026/amazon-is-buying-decarts-ai-chip-software-for-a-reported-7-5b-and-bringing-its-founders-aboard/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-11-23_071225_Inbox_Daily AI News Digest - November
   23, 2026.md
 content_hash: 5ea6252312455d801d50b12b009d4f22f0362f05ca74bd30a44038a1fb70812e

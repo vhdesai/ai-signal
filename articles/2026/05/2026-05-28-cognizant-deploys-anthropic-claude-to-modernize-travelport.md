@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw
 - 2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g
 - 2026-09-02-anthropic-launches-claude-commerce-agent-blueprints-for-reta
-- 2026-05-08-anthropic-rolled-out-claude-security-in-may-2026-a-new-capab
-- 2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag
+- 2026-11-23-anthropic-launches-claude-ship-to-let-agents-fix-and-approve
+- 2026-11-24-november-23-2026-anthropic
 embedding_id: 2026-05-28-cognizant-deploys-anthropic-claude-to-modernize-travelport
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Cognizant signed a deal to deploy Anthropic's Claude across Travelport's booking
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw]] · [[2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g]] · [[2026-09-02-anthropic-launches-claude-commerce-agent-blueprints-for-reta]] · [[2026-05-08-anthropic-rolled-out-claude-security-in-may-2026-a-new-capab]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]]
+**Related:** [[2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw]] · [[2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g]] · [[2026-09-02-anthropic-launches-claude-commerce-agent-blueprints-for-reta]] · [[2026-11-23-anthropic-launches-claude-ship-to-let-agents-fix-and-approve]] · [[2026-11-24-november-23-2026-anthropic]]
 <!-- graph:end -->
