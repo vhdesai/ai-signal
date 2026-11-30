@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: Apple
-member_count: 592
+member_count: 596
 ---
 
 # Apple
 
-> Auto-generated entity hub. 592 connected article(s).
+> Auto-generated entity hub. 596 connected article(s).
 
+- `2026-11-29` [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p|Rocket New sets shutdown timetable for its AI app-building platform]]
+- `2026-11-28` [[2026-11-28-openai-countersuit-puts-apple-supplier-relationships-under-s|OpenAI countersuit puts Apple supplier relationships under scrutiny]]
+- `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
+- `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
 - `2026-11-25` [[2026-11-25-apple-s-machine-learning-blog-and-meta-s-ai-research-blog-we|Apple’s machine-learning blog and Meta’s AI research blog were checked through search results/listings rather than…]]
 - `2026-11-24` [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r|VentureBeat: AI-written code increasingly returns to AI for review]]

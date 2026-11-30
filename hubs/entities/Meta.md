@@ -1,13 +1,15 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1085
+member_count: 1087
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1085 connected article(s).
+> Auto-generated entity hub. 1087 connected article(s).
 
+- `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
+- `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-november-24-2026-walmart|[November 24, 2026] · [Walmart]]]
 - `2026-11-25` [[2026-11-25-source-walmart-announcement-via-public-technologies-publishe|Source: Walmart announcement via Public Technologies Published: November 24, 2026, 9:38 AM PST (17:38 UTC) —…]]
 - `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]

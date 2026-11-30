@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 373
+member_count: 374
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 373 connected article(s).
+> Auto-generated entity hub. 374 connected article(s).
 
+- `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
 - `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
 - `2026-11-24` [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r|VentureBeat: AI-written code increasingly returns to AI for review]]

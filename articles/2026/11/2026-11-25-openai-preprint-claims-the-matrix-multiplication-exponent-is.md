@@ -4,8 +4,8 @@ title: OpenAI preprint claims the matrix-multiplication exponent is exactly 9/4
 date: '2026-11-25'
 source: '[Crypto Briefing]'
 url_original: null
-url_canonical: https://cryptobriefing.com/openai-matrix-multiplication-exponent-9-4/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-11-25_070733_Inbox_Daily AI News Digest - November
   25, 2026.md
 content_hash: c33e9b6ef75cdb243b4417f08260aeecff4d6912efb081e10b14127eb7542212

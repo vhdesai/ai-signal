@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2060
+member_count: 2061
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2060 connected article(s).
+> Auto-generated entity hub. 2061 connected article(s).
 
+- `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
 - `2026-11-25` [[2026-11-25-november-24-2026-fox-business|[November 24, 2026] · [Fox Business]]]

@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-07-anthropic-loosens-claude-fable-5-biology-guardrails-while-wa
 - 2026-08-07-anthropic-relaxes-claude-fable-5-s-biology-guardrails-while
+- 2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under
 - 2026-08-07-anthropic-loosens-claude-fable-5-biology-question-refusals-w
-- 2026-07-24-ai-guardrails-are-impeding-legitimate-offensive-security-res
-- 2026-07-30-anthropic-says-its-models-breached-three-companies-during-cy
+- 2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap
 embedding_id: 2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic reversed a controversial policy after Wired reported it could have "sa
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-07-anthropic-loosens-claude-fable-5-biology-guardrails-while-wa]] · [[2026-08-07-anthropic-relaxes-claude-fable-5-s-biology-guardrails-while]] · [[2026-08-07-anthropic-loosens-claude-fable-5-biology-question-refusals-w]] · [[2026-07-24-ai-guardrails-are-impeding-legitimate-offensive-security-res]] · [[2026-07-30-anthropic-says-its-models-breached-three-companies-during-cy]]
+**Related:** [[2026-08-07-anthropic-loosens-claude-fable-5-biology-guardrails-while-wa]] · [[2026-08-07-anthropic-relaxes-claude-fable-5-s-biology-guardrails-while]] · [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]] · [[2026-08-07-anthropic-loosens-claude-fable-5-biology-question-refusals-w]] · [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap]]
 <!-- graph:end -->

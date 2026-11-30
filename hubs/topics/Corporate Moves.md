@@ -1,13 +1,14 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 5672
+member_count: 5673
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 5672 connected article(s).
+> Auto-generated topic hub. 5673 connected article(s).
 
+- `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
 - `2026-11-25` [[2026-11-25-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]
 - `2026-11-25` [[2026-11-25-november-24-2026-walmart|[November 24, 2026] · [Walmart]]]

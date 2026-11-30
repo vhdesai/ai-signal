@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under
 - 2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res
 - 2026-07-24-ai-guardrails-are-impeding-legitimate-offensive-security-res
 - 2026-08-21-anthropic-s-opus-4-6-readily-generates-explicit-content-desp
@@ -36,5 +37,5 @@ Anthropic policy forbids explicit content from Claude, but testing found restric
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res]] · [[2026-07-24-ai-guardrails-are-impeding-legitimate-offensive-security-res]] · [[2026-08-21-anthropic-s-opus-4-6-readily-generates-explicit-content-desp]]
+**Related:** [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]] · [[2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res]] · [[2026-07-24-ai-guardrails-are-impeding-legitimate-offensive-security-res]] · [[2026-08-21-anthropic-s-opus-4-6-readily-generates-explicit-content-desp]]
 <!-- graph:end -->

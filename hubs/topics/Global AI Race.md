@@ -1,13 +1,14 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 1896
+member_count: 1897
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 1896 connected article(s).
+> Auto-generated topic hub. 1897 connected article(s).
 
+- `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
 - `2026-11-25` [[2026-11-25-november-24-2026-fox-business|[November 24, 2026] · [Fox Business]]]
 - `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]

@@ -1,13 +1,15 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2505
+member_count: 2507
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2505 connected article(s).
+> Auto-generated topic hub. 2507 connected article(s).
 
+- `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
+- `2026-11-28` [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under|Anthropic rejects allegations that Claude deliberately undermines users' work]]
 - `2026-11-25` [[2026-11-25-openai-preprint-claims-the-matrix-multiplication-exponent-is|OpenAI preprint claims the matrix-multiplication exponent is exactly 9/4]]
 - `2026-11-25` [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l|On DeepMind's podcast, VP of Research Koray Kavukcuoglu, who leads Gemini development, said AI agents now run experiments on part of the lab's compute themselves, though full recursive self-improvement remains distant. As a safety measure, DeepMind does not reward the models' chain-of-thought during training, so their reasoning stays unfiltered and reviewable in plain language before they act.]]
 - `2026-11-25` [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l|Chinese AI labs face a "dire future" as the US closes a chip loophole and a jury convicts Huawei]]

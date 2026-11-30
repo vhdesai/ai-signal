@@ -4,8 +4,8 @@ title: '[November 25, 2026] · [DealBook]'
 date: '2026-11-25'
 source: '[The Information]'
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Anthropic+new+products+big+discounts
-url_canonical: https://www.nytimes.com/events/dealbook
-url_status: repaired
+url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Anthropic+new+products+big+discounts
+url_status: broken
 digest_source: digests\raw\2026-11-25_070503_Final-Daily-AI-News-Digest.md
 content_hash: c4c60a65c072f13857f15340f9ab547b46ac63739ecd95c229faf90fd70f9a8b
 normalized_title_hash: 420990e8202ff8fa

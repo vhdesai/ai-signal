@@ -5,8 +5,8 @@ title: Instagram users can chat with Meta’s Muse assistant in direct-message t
 date: '2026-11-25'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-11-25_060330_Inbox_Daily AI News Digest - November
   25, 2026.md
 content_hash: d43f15918259973c79401d80a93fbdc1edec9bf78d38cc7c56c8b409bd5df5db

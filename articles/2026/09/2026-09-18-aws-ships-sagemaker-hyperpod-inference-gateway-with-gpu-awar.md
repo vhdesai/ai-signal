@@ -25,6 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-13-aws-ships-a-low-code-ui-for-generative-ai-inference-recommen
 - 2026-10-21-llm-d-1-0-lands-as-a-production-distributed-inference-stack
+- 2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu
 - 2026-03-24-amazon-web-services-and-cerebras-systems-announced-a-collabo
 - 2026-08-04-runware-launches-a-modular-inference-data-center-pod
 embedding_id: 2026-09-18-aws-ships-sagemaker-hyperpod-inference-gateway-with-gpu-awar
@@ -40,5 +41,5 @@ AWS launched SageMaker HyperPod Inference Gateway, a Kubernetes-native, GPU-awar
 
 **Entities:** [[Amazon]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-13-aws-ships-a-low-code-ui-for-generative-ai-inference-recommen]] · [[2026-10-21-llm-d-1-0-lands-as-a-production-distributed-inference-stack]] · [[2026-03-24-amazon-web-services-and-cerebras-systems-announced-a-collabo]] · [[2026-08-04-runware-launches-a-modular-inference-data-center-pod]]
+**Related:** [[2026-07-13-aws-ships-a-low-code-ui-for-generative-ai-inference-recommen]] · [[2026-10-21-llm-d-1-0-lands-as-a-production-distributed-inference-stack]] · [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu]] · [[2026-03-24-amazon-web-services-and-cerebras-systems-announced-a-collabo]] · [[2026-08-04-runware-launches-a-modular-inference-data-center-pod]]
 <!-- graph:end -->

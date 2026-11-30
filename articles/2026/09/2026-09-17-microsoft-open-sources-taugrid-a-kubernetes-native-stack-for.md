@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu
 - 2026-08-23-freetoken-an-edge-native-moe-serving-engine-running-a-753b-m
 - 2026-08-13-cascadia-launches-open-source-distributed-inference-for-inte
-- 2026-09-14-nvidia-open-sources-osmo-one-yaml-file-orchestrates-physical
 embedding_id: 2026-09-17-microsoft-open-sources-taugrid-a-kubernetes-native-stack-for
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Microsoft's AKS engineering team open-sourced TauGrid under an MIT license, bund
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-23-freetoken-an-edge-native-moe-serving-engine-running-a-753b-m]] · [[2026-08-13-cascadia-launches-open-source-distributed-inference-for-inte]] · [[2026-09-14-nvidia-open-sources-osmo-one-yaml-file-orchestrates-physical]]
+**Related:** [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu]] · [[2026-08-23-freetoken-an-edge-native-moe-serving-engine-running-a-753b-m]] · [[2026-08-13-cascadia-launches-open-source-distributed-inference-for-inte]]
 <!-- graph:end -->

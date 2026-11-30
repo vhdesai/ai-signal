@@ -5,8 +5,8 @@ title: Walmart’s distributed announcement describes how Muse connects to Walma
 date: '2026-11-25'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-11-25_060330_Inbox_Daily AI News Digest - November
   25, 2026.md
 content_hash: 2a3bd45f925f387b50a51d57c59ca3eb5512cf2d56f5216295bb5dcd695d92a0

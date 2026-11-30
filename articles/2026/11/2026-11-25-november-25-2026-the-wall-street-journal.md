@@ -4,8 +4,8 @@ title: '[November 25, 2026] · [The Wall Street Journal]'
 date: '2026-11-25'
 source: '[DealBook]'
 url_original: https://www.wsj.com/finance/stocks/nvidias-relief-rally-stalls-a9455613
-url_canonical: https://thewallstreetjournal.pressreader.com/the-wall-street-journal-1015/20261117
-url_status: repaired
+url_canonical: https://www.wsj.com/finance/stocks/nvidias-relief-rally-stalls-a9455613
+url_status: broken
 digest_source: digests\raw\2026-11-25_070503_Final-Daily-AI-News-Digest.md
 content_hash: 6af805a21ebe1cd70ed13a39264ab118859b321118891cb4ebbf6c24e90434d4
 normalized_title_hash: f1f5570ec151c1e6

@@ -6,8 +6,8 @@ date: '2026-11-25'
 source: '[The Information]; [November 24, 2026] · [Fox Business]; [November 25, 2026]
   · [DealBook]'
 url_original: null
-url_canonical: https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-11-25_070733_Inbox_Daily AI News Digest - November
   25, 2026.md
 content_hash: 311f33d5e5b4f8caad7bfc6588661e77d08409fd3fdfeebfb6a1d51d04cec0b3

@@ -1,93 +1,84 @@
 
 Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
-Loading weights:  23%|██▎       | 46/199 [00:00<00:00, 447.07it/s]
-Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1269.91it/s]
+Loading weights:  29%|██▉       | 58/199 [00:00<00:00, 554.91it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1482.53it/s]
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 {
   "command": "run-daily",
   "stages": {
     "ingest": {
-      "digests_total": 1758,
-      "digests_changed": 12,
+      "digests_total": 1761,
+      "digests_changed": 3,
       "changed": [
-        "news\\2026-11-24_000000_Publication-Sources.md",
-        "news\\2026-11-24_060057_Inbox_Daily AI News Digest - November 24, 2026.md",
-        "news\\2026-11-24_061842_Inbox_Daily AI News Digest - November 24, 2026.md",
-        "news\\2026-11-24_065223_Inbox_ClawPilot - Daily AI News Digest - November 24, 2026.md",
-        "news\\2026-11-24_070631_Final-Daily-AI-News-Digest.md",
-        "news\\2026-11-24_070858_Inbox_Daily AI News Digest - November 24, 2026.md",
-        "news\\2026-11-25_000000_Publication-Sources.md",
-        "news\\2026-11-25_060330_Inbox_Daily AI News Digest - November 25, 2026.md",
-        "news\\2026-11-25_061753_Inbox_Daily AI News Digest - November 25, 2026.md",
-        "news\\2026-11-25_065221_Inbox_ClawPilot - Daily AI News Digest - November 25, 2026.md",
-        "news\\2026-11-25_070503_Final-Daily-AI-News-Digest.md",
-        "news\\2026-11-25_070733_Inbox_Daily AI News Digest - November 25, 2026.md"
+        "news\\2026-11-29_000000_Publication-Sources.md",
+        "news\\2026-11-29_060231_Inbox_Daily AI News Digest - November 29, 2026.md",
+        "news\\2026-11-29_061853_Inbox_Daily AI News Digest - November 29, 2026.md"
       ]
     },
     "split": {
-      "digests_parsed": 1758,
-      "articles_written": 16367,
+      "digests_parsed": 1761,
+      "articles_written": 16372,
       "events_parsed": 144,
       "event_articles_written": 77,
-      "skipped_publication_sources": 84,
+      "skipped_publication_sources": 85,
       "skipped_thin_articles": 6329
     },
     "index": {
-      "articles_indexed": 11892,
+      "articles_indexed": 11897,
       "embeddings": {
         "enabled": true,
-        "added": 89,
-        "total": 11892,
-        "md_rewritten": 11888
+        "added": 5,
+        "total": 11897,
+        "md_rewritten": 11893
       }
     },
     "dedupe": {
-      "articles": 11892,
+      "articles": 11897,
       "exact_duplicates": 26,
-      "canonical": 8838,
+      "canonical": 8843,
       "semantic_duplicates": 3028,
-      "related_links": 36208
+      "related_links": 36228
     },
     "build-graph": {
       "status": "ok",
-      "articles_linked": 11892,
-      "wikilinks_emitted": 81803,
+      "articles_linked": 11897,
+      "wikilinks_emitted": 81863,
       "entity_hubs": 34,
       "topic_hubs": 8,
       "hubs_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\hubs"
     },
     "validate-urls": {
-      "checked": 5506,
-      "ok": 3528,
-      "broken": 1978,
+      "checked": 5511,
+      "ok": 3559,
+      "broken": 1952,
       "missing": 6362,
       "skipped": 24
     },
     "repair-urls": {
-      "attempted": 17,
-      "repaired": 6,
-      "unresolved": 11,
-      "skipped": 1,
+      "attempted": 1,
+      "repaired": 1,
+      "unresolved": 0,
+      "skipped": 0,
       "reverted": 0,
       "deferred": 0,
       "terminated": "completed",
-      "elapsed_s": 199.8,
+      "elapsed_s": 211.5,
       "max_workers": 10
     },
     "build-site-daily": {
-      "pages": 338,
-      "articles": 11892,
-      "canonical": 8838,
+      "pages": 340,
+      "articles": 11897,
+      "canonical": 8843,
       "site_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\site",
       "mode": "incremental",
-      "changed_articles": 153,
-      "written_files": 92,
-      "elapsed_s": 15.41
+      "changed_articles": 68,
+      "written_files": 94,
+      "elapsed_s": 15.05
     },
     "publish": {
       "status": "dry-run",
       "note": "site/ generated locally; no remote publish configured"
     }
   },
-  "run_log": "indexes\\runs\\run-20261125T194932+0000-790d63.json"
+  "run_log": "indexes\\runs\\run-20261130T030522+0000-e571b2.json"
 }

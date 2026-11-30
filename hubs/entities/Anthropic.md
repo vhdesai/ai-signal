@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 2767
+member_count: 2770
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 2767 connected article(s).
+> Auto-generated entity hub. 2770 connected article(s).
 
+- `2026-11-28` [[2026-11-28-openai-countersuit-puts-apple-supplier-relationships-under-s|OpenAI countersuit puts Apple supplier relationships under scrutiny]]
+- `2026-11-28` [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under|Anthropic rejects allegations that Claude deliberately undermines users' work]]
+- `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
 - `2026-11-25` [[2026-11-25-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]

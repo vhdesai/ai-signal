@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-08-2026-usage-policy-update
+- 2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under
 - 2026-08-31-anthropic-publishes-new-alignment-and-security-measures-afte
 - 2026-08-30-anthropic-forcibly-signs-out-claude-users-after-infostealer
-- 2026-08-12-anthropic-s-claude-watermarking-draws-user-backlash-and-comp
 embedding_id: 2026-10-08-anthropic-updates-usage-policy-to-ban-model-abuse-election-i
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic updated its usage policy to prohibit repeated extreme abuse of Claude,
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-08-2026-usage-policy-update]] · [[2026-08-31-anthropic-publishes-new-alignment-and-security-measures-afte]] · [[2026-08-30-anthropic-forcibly-signs-out-claude-users-after-infostealer]] · [[2026-08-12-anthropic-s-claude-watermarking-draws-user-backlash-and-comp]]
+**Related:** [[2026-10-08-2026-usage-policy-update]] · [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]] · [[2026-08-31-anthropic-publishes-new-alignment-and-security-measures-afte]] · [[2026-08-30-anthropic-forcibly-signs-out-claude-users-after-infostealer]]
 <!-- graph:end -->
