@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: Tesla
-member_count: 65
+member_count: 69
 ---
 
 # Tesla
 
-> Auto-generated entity hub. 65 connected article(s).
+> Auto-generated entity hub. 69 connected article(s).
 
+- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
+- `2026-11-30` [[2026-11-30-november-29-2026-the-wall-street-journal|[November 29, 2026] · [The Wall Street Journal]]]
+- `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
+- `2026-11-29` [[2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merger|SpaceX and Tesla reportedly close in on an all-stock merger that would unite Musk's AI and robotics ambitions]]
 - `2026-11-15` [[2026-11-15-south-korea-s-top-tax-exam-scorer-admits-cheating-with-ai-da|South Korea's top tax-exam scorer admits cheating with AI days before the national college entrance exam]]
 - `2026-11-15` [[2026-11-15-select-customers-can-now-pre-order-the-29-990-cybercab-for-p|Select customers can now pre-order the $29,990 Cybercab for personal use, with delivery estimated for December 2026 in…]]
 - `2026-11-14` [[2026-11-14-tesla-opens-cybercab-pre-orders-for-personal-use-limited-to|Tesla opens Cybercab pre-orders for personal use, limited to robotaxi geofences with a $299 monthly fee]]

@@ -1,15 +1,29 @@
 ---
 type: entity-hub
 hub: Apple
-member_count: 596
+member_count: 610
 ---
 
 # Apple
 
-> Auto-generated entity hub. 596 connected article(s).
+> Auto-generated entity hub. 610 connected article(s).
 
+- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-crypto-briefing|[November 30, 2026] · [Crypto Briefing]]]
+- `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
+- `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-nvidia-tightens-gpu-compliance-and-monitoring-requirements|NVIDIA tightens GPU compliance and monitoring requirements]]
+- `2026-11-30` [[2026-11-30-ex-apple-chip-architects-nuvacore-hits-a-2-2-billion-valuati|Ex-Apple chip architects' Nuvacore hits a $2.2 billion valuation to build CPUs for the agent era]]
+- `2026-11-30` [[2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as|Apple will pay news publishers by usage to power Siri AI as Condé Nast signs an AI licensing deal with Meta]]
+- `2026-11-30` [[2026-11-30-apple-signs-publisher-partnerships-to-improve-siri-s-current|Apple signs publisher partnerships to improve Siri’s current-information answers]]
+- `2026-11-30` [[2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu|Apple adds publisher partnerships to strengthen Siri AI's current-events answers]]
+- `2026-11-29` [[2026-11-29-november-28-2026-techcrunch|[November 28, 2026] · [TechCrunch]]]
 - `2026-11-29` [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p|Rocket New sets shutdown timetable for its AI app-building platform]]
+- `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
+- `2026-11-29` [[2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapore|Apple pulls MiniMax's Talkie chatbot worldwide as Singapore seeks to keep access to US chips]]
 - `2026-11-28` [[2026-11-28-openai-countersuit-puts-apple-supplier-relationships-under-s|OpenAI countersuit puts Apple supplier relationships under scrutiny]]
+- `2026-11-28` [[2026-11-28-openai-countersues-apple-accusing-it-of-pressuring-suppliers|OpenAI countersues Apple, accusing it of pressuring suppliers and stealing trade secrets]]
 - `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]

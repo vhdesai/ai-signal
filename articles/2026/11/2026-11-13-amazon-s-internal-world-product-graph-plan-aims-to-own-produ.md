@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-amazon-agrees-to-buy-decart-optimization-technology-and-recr
+- 2026-11-30-daily-ai-news-digest-november-30-2026
 - 2026-05-07-eu-ai-act-enforcement-calendar-active-global-regulatory-land
 - 2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans
 - 2026-08-01-the-ai-brief-august-1-2026
-- 2026-05-07-eu-ai-act-simplification-deal-delays-high-risk-rules-bans-nu
 embedding_id: 2026-11-13-amazon-s-internal-world-product-graph-plan-aims-to-own-produ
 event_name: ''
 ---
@@ -40,5 +40,5 @@ An internal Amazon planning memo (a "PR/FAQ") reviewed by Reuters describes coll
 
 **Entities:** [[Amazon]] · [[xAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-23-amazon-agrees-to-buy-decart-optimization-technology-and-recr]] · [[2026-05-07-eu-ai-act-enforcement-calendar-active-global-regulatory-land]] · [[2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans]] · [[2026-08-01-the-ai-brief-august-1-2026]] · [[2026-05-07-eu-ai-act-simplification-deal-delays-high-risk-rules-bans-nu]]
+**Related:** [[2026-11-23-amazon-agrees-to-buy-decart-optimization-technology-and-recr]] · [[2026-11-30-daily-ai-news-digest-november-30-2026]] · [[2026-05-07-eu-ai-act-enforcement-calendar-active-global-regulatory-land]] · [[2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans]] · [[2026-08-01-the-ai-brief-august-1-2026]]
 <!-- graph:end -->

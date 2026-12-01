@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-06-november-5-2026-the-information-2
 - 2026-07-01-nvidia-launches-ai-compute-partnership-revenue-share-plus-cr
+- 2026-12-01-december-1-2026-pitchbook
 - 2026-07-02-nvidia-bets-on-neoclouds-with-a-gpu-financing-platform-strat
-- 2026-07-26-nvidia-weighs-250b-financing-backstop-for-openai-s-10-gigawa
 embedding_id: 2026-11-06-november-5-2026-the-information
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Nvidia has approached Apollo Global Management about creating a network of small
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-06-november-5-2026-the-information-2]] · [[2026-07-01-nvidia-launches-ai-compute-partnership-revenue-share-plus-cr]] · [[2026-07-02-nvidia-bets-on-neoclouds-with-a-gpu-financing-platform-strat]] · [[2026-07-26-nvidia-weighs-250b-financing-backstop-for-openai-s-10-gigawa]]
+**Related:** [[2026-11-06-november-5-2026-the-information-2]] · [[2026-07-01-nvidia-launches-ai-compute-partnership-revenue-share-plus-cr]] · [[2026-12-01-december-1-2026-pitchbook]] · [[2026-07-02-nvidia-bets-on-neoclouds-with-a-gpu-financing-platform-strat]]
 <!-- graph:end -->

@@ -21,8 +21,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-18-adaptive-ai-text-detection-improves-experimental-robustness
 - 2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal
+- 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
 - 2026-09-03-georgia-tech-finds-many-ai-generated-security-patches-are-se
-- 2026-11-08-introducing-the-artificial-analysis-decision-index-v2
 embedding_id: 2026-11-23-georgia-tech-targets-the-knowledge-updating-problem-with-a-f
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Georgia Tech researchers developed a benchmark built around plausible fictional 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-18-adaptive-ai-text-detection-improves-experimental-robustness]] · [[2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal]] · [[2026-09-03-georgia-tech-finds-many-ai-generated-security-patches-are-se]] · [[2026-11-08-introducing-the-artificial-analysis-decision-index-v2]]
+**Related:** [[2026-11-18-adaptive-ai-text-detection-improves-experimental-robustness]] · [[2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-09-03-georgia-tech-finds-many-ai-generated-security-patches-are-se]]
 <!-- graph:end -->

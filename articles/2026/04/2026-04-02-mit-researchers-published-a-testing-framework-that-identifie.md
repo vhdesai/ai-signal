@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-04-04-mit-researchers-published-a-framework-for-auditing-ai-decisi
 - 2026-04-02-new-mit-releases-ai-fairness-evaluation-framework-apr-2-mit
-- 2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy
-- 2026-05-02-carnegie-mellon-researchers-and-collaborators-published-towa
-- 2026-04-06-researchers-from-mit-and-the-university-of-washington-publis
+- 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
+- 2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-deci
+- 2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions
 embedding_id: 2026-04-02-mit-researchers-published-a-testing-framework-that-identifie
 event_name: ''
 ---
@@ -39,5 +39,5 @@ MIT researchers published a testing framework that identifies when AI decision-s
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-04-04-mit-researchers-published-a-framework-for-auditing-ai-decisi]] · [[2026-04-02-new-mit-releases-ai-fairness-evaluation-framework-apr-2-mit]] · [[2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy]] · [[2026-05-02-carnegie-mellon-researchers-and-collaborators-published-towa]] · [[2026-04-06-researchers-from-mit-and-the-university-of-washington-publis]]
+**Related:** [[2026-04-04-mit-researchers-published-a-framework-for-auditing-ai-decisi]] · [[2026-04-02-new-mit-releases-ai-fairness-evaluation-framework-apr-2-mit]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-deci]] · [[2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions]]
 <!-- graph:end -->

@@ -1,13 +1,20 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 593
+member_count: 600
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 593 connected article(s).
+> Auto-generated topic hub. 600 connected article(s).
 
+- `2026-12-01` [[2026-12-01-aries-secures-500-million-for-ai-led-software-acquisitions|Aries secures $500 million for AI-led software acquisitions]]
+- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
+- `2026-11-30` [[2026-11-30-november-29-2026-the-wall-street-journal|[November 29, 2026] · [The Wall Street Journal]]]
+- `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
+- `2026-11-29` [[2026-11-29-big-week-for-the-ai-trade-aws-re-invent-nvidia-s-gtc-in-wash|big week for the AI trade: AWS re:Invent, Nvidia's GTC in Washington and Salesforce earnings amid "SaaSpocalypse" fears]]
+- `2026-11-29` [[2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merger|SpaceX and Tesla reportedly close in on an all-stock merger that would unite Musk's AI and robotics ambitions]]
+- `2026-11-28` [[2026-11-28-pitchbook-s-2027-outlook-bets-on-edge-ai-nuclear-power-and-t|PitchBook's 2027 outlook bets on edge AI, nuclear power and the equipment that keeps data centers running]]
 - `2026-11-24` [[2026-11-24-new-analysis-amazon-s-decart-strategy-targets-the-software-g|New analysis: Amazon’s Decart strategy targets the software gap around Trainium]]
 - `2026-11-23` [[2026-11-23-november-23-2026-wsj-pro-cybersecurity-2|[November 23, 2026] · [WSJ Pro CyberSecurity]]]
 - `2026-11-23` [[2026-11-23-november-23-2026-cnbc-2|[November 23, 2026] · [CNBC]]]

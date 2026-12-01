@@ -25,6 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-06-research-lab-says-an-unreleased-anthropic-model-helped-prove
 - 2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr
+- 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
 - 2026-10-28-openai-and-anthropic-both-claim-ai-models-disproved-the-expo
 - 2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov
 embedding_id: 2026-11-06-lab-says-an-unreleased-anthropic-model-helped-prove-a-quantu
@@ -40,5 +41,5 @@ Physical Superintelligence (PSI), a physics research lab, says a research system
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-06-research-lab-says-an-unreleased-anthropic-model-helped-prove]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]] · [[2026-10-28-openai-and-anthropic-both-claim-ai-models-disproved-the-expo]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]]
+**Related:** [[2026-11-06-research-lab-says-an-unreleased-anthropic-model-helped-prove]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-10-28-openai-and-anthropic-both-claim-ai-models-disproved-the-expo]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]]
 <!-- graph:end -->

@@ -23,9 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a
+- 2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a
 - 2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i
 - 2026-09-06-cerebras-announces-200mw-european-ai-compute-expansion
-- 2026-10-28-cerebras-and-oracle-plan-oci-availability-for-cerebras-infer
+- 2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast
 embedding_id: 2026-08-20-cerebras-partners-with-callosum-to-expand-agentic-inference
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Cerebras announced a partnership with London-based frontier-AI and compute-softw
 
 **Entities:** [[Cerebras]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a]] · [[2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i]] · [[2026-09-06-cerebras-announces-200mw-european-ai-compute-expansion]] · [[2026-10-28-cerebras-and-oracle-plan-oci-availability-for-cerebras-infer]]
+**Related:** [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a]] · [[2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a]] · [[2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i]] · [[2026-09-06-cerebras-announces-200mw-european-ai-compute-expansion]] · [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast]]
 <!-- graph:end -->

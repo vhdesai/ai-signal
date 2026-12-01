@@ -1,14 +1,25 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1502
+member_count: 1513
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1502 connected article(s).
+> Auto-generated topic hub. 1513 connected article(s).
 
+- `2026-12-01` [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro|OpenAI struggles to close its latest funding round as Anthropic's stock jumps 16% after its safety pledge]]
+- `2026-11-30` [[2026-11-30-november-30-2026-the-wall-street-journal|[November 30, 2026] · [The Wall Street Journal]]]
+- `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
+- `2026-11-30` [[2026-11-30-ex-apple-chip-architects-nuvacore-hits-a-2-2-billion-valuati|Ex-Apple chip architects' Nuvacore hits a $2.2 billion valuation to build CPUs for the agent era]]
+- `2026-11-29` [[2026-11-29-november-28-2026-pitchbook|[November 28, 2026] · [PitchBook]]]
+- `2026-11-29` [[2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund|Vibe-coding startup Rocket New will shut down after its funding round collapsed]]
+- `2026-11-29` [[2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline|Rocket’s shutdown creates a December 31 migration deadline]]
+- `2026-11-29` [[2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo|Mercor plans an Asia office next year to court Chinese AI model developers]]
+- `2026-11-29` [[2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapore|Apple pulls MiniMax's Talkie chatbot worldwide as Singapore seeks to keep access to US chips]]
+- `2026-11-28` [[2026-11-28-pitchbook-s-2027-outlook-bets-on-edge-ai-nuclear-power-and-t|PitchBook's 2027 outlook bets on edge AI, nuclear power and the equipment that keeps data centers running]]
 - `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
+- `2026-11-28` [[2026-11-28-anthropic-s-ipo-creates-lotto-ticket-fortunes-as-staff-look|Anthropic's IPO creates "lotto ticket" fortunes as staff look to cash out and early backers count their gains]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
 - `2026-11-25` [[2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l|AI agents now run some of DeepMind's Gemini experiments as labs split over how much control to cede]]

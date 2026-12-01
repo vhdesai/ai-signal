@@ -1,13 +1,28 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2507
+member_count: 2522
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2507 connected article(s).
+> Auto-generated topic hub. 2522 connected article(s).
 
+- `2026-12-01` [[2026-12-01-december-1-2026-pitchbook|[December 1, 2026] · [PitchBook]]]
+- `2026-12-01` [[2026-12-01-december-1-2026-cerebras|[December 1, 2026] · [Cerebras]]]
+- `2026-12-01` [[2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform|Nvidia and SpaceX announce an orbital-computing platform]]
+- `2026-11-30` [[2026-11-30-november-30-2026-stocktwits|[November 30, 2026] · [Stocktwits]]]
+- `2026-11-30` [[2026-11-30-tencent-launches-chatterfly-as-a-cross-platform-voice-interf|Tencent launches Chatterfly as a cross-platform voice interface]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-nvidia-tightens-gpu-compliance-and-monitoring-requirements|NVIDIA tightens GPU compliance and monitoring requirements]]
+- `2026-11-30` [[2026-11-30-mistral-releases-clipstral-an-open-weight-model-for-searchin|Mistral releases "Clipstral," an open-weight model for searching images, video and multilingual text]]
+- `2026-11-30` [[2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-deci|MIT model shows when AI assistance helps or hurts human decisions, and how calibrating trust can fix it]]
+- `2026-11-30` [[2026-11-30-ex-apple-chip-architects-nuvacore-hits-a-2-2-billion-valuati|Ex-Apple chip architects' Nuvacore hits a $2.2 billion valuation to build CPUs for the agent era]]
+- `2026-11-30` [[2026-11-30-data-center-pushback-spreads-as-queensland-pauses-anthropic|Data-center pushback spreads as Queensland pauses Anthropic's Australian campus and Google is halted in Belgium]]
+- `2026-11-30` [[2026-11-30-apple-signs-publisher-partnerships-to-improve-siri-s-current|Apple signs publisher partnerships to improve Siri’s current-information answers]]
+- `2026-11-29` [[2026-11-29-china-telecom-trains-a-285b-open-weight-model-entirely-on-hu|China Telecom trains a 285B open-weight model entirely on Huawei chips as Tencent ships Hy3D 3.6 and Chatterfly]]
+- `2026-11-29` [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo|Amazon prepares to sell Trainium AI systems to outside customers, taking on Nvidia directly]]
+- `2026-11-28` [[2026-11-28-november-29-2026-fortune|[November 29, 2026] · [Fortune]]]
 - `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
 - `2026-11-28` [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under|Anthropic rejects allegations that Claude deliberately undermines users' work]]
 - `2026-11-25` [[2026-11-25-openai-preprint-claims-the-matrix-multiplication-exponent-is|OpenAI preprint claims the matrix-multiplication exponent is exactly 9/4]]

@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at
 - 2026-03-31-ai-adoption-up-ai-trust-down-widening-gap-among-u-s-users
 - 2026-04-06-researchers-from-mit-and-the-university-of-washington-publis
-- 2026-07-11-the-real-danger-of-ai-isn-t-that-it-s-wrong-it-s-that-it-cou
+- 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
 embedding_id: 2026-09-26-ai-access-nearly-eliminates-people-s-willingness-to-say-i-do
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Across five experiments with 3,132 participants, simply having AI advice availab
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-26-study-ai-access-nearly-eliminates-people-s-willingness-to-sa]] · [[2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at]] · [[2026-03-31-ai-adoption-up-ai-trust-down-widening-gap-among-u-s-users]] · [[2026-04-06-researchers-from-mit-and-the-university-of-washington-publis]] · [[2026-07-11-the-real-danger-of-ai-isn-t-that-it-s-wrong-it-s-that-it-cou]]
+**Related:** [[2026-09-26-study-ai-access-nearly-eliminates-people-s-willingness-to-sa]] · [[2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at]] · [[2026-03-31-ai-adoption-up-ai-trust-down-widening-gap-among-u-s-users]] · [[2026-04-06-researchers-from-mit-and-the-university-of-washington-publis]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]]
 <!-- graph:end -->

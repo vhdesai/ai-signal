@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-18-mit-and-cornell-test-adaptive-defenses-against-disguised-ai
 - 2026-11-18-mit-and-cornell-lift-detection-of-disguised-ai-text-from-27
+- 2026-11-30-adversarial-tests-expose-limits-of-model-unlearning
 - 2026-09-26-how-reliable-are-ai-writing-detectors-the-same-text-scored-v
 - 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
-- 2026-11-18-openai-reports-model-written-optimizations-entering-chip-des
 embedding_id: 2026-11-18-adaptive-ai-text-detection-improves-experimental-robustness
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT and Cornell researchers applied test-time adaptation so an AI-text detector 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-11-18-mit-and-cornell-test-adaptive-defenses-against-disguised-ai]] · [[2026-11-18-mit-and-cornell-lift-detection-of-disguised-ai-text-from-27]] · [[2026-09-26-how-reliable-are-ai-writing-detectors-the-same-text-scored-v]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-11-18-openai-reports-model-written-optimizations-entering-chip-des]]
+**Related:** [[2026-11-18-mit-and-cornell-test-adaptive-defenses-against-disguised-ai]] · [[2026-11-18-mit-and-cornell-lift-detection-of-disguised-ai-text-from-27]] · [[2026-11-30-adversarial-tests-expose-limits-of-model-unlearning]] · [[2026-09-26-how-reliable-are-ai-writing-detectors-the-same-text-scored-v]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]]
 <!-- graph:end -->

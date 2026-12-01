@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-10-28-nvidia-and-oracle-announce-multi-gigawatt-vera-rubin-expansi
 - 2026-06-10-openai-models-and-codex-now-available-through-oracle-cloud
 - 2026-08-20-cerebras-partners-with-callosum-to-expand-agentic-inference
-- 2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i
+- 2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast
 embedding_id: 2026-10-28-cerebras-and-oracle-plan-oci-availability-for-cerebras-infer
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AiThority reports Cerebras and Oracle are partnering to expose Cerebras inferenc
 
 **Entities:** [[Cerebras]] · [[Oracle]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a]] · [[2026-10-28-nvidia-and-oracle-announce-multi-gigawatt-vera-rubin-expansi]] · [[2026-06-10-openai-models-and-codex-now-available-through-oracle-cloud]] · [[2026-08-20-cerebras-partners-with-callosum-to-expand-agentic-inference]] · [[2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i]]
+**Related:** [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a]] · [[2026-10-28-nvidia-and-oracle-announce-multi-gigawatt-vera-rubin-expansi]] · [[2026-06-10-openai-models-and-codex-now-available-through-oracle-cloud]] · [[2026-08-20-cerebras-partners-with-callosum-to-expand-agentic-inference]] · [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast]]
 <!-- graph:end -->

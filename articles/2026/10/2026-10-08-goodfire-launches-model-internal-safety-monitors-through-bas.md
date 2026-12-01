@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-28-nvidia-launches-an-open-agent-safety-platform-to-stop-ai-age
+- 2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu
 - 2026-08-10-openai-tightens-controls-on-astra-after-it-could-not-rule-ou
 embedding_id: 2026-10-08-goodfire-launches-model-internal-safety-monitors-through-bas
 event_name: ''
@@ -36,5 +37,5 @@ Goodfire launched Baseten-hosted monitors that inspect model internals rather th
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-28-nvidia-launches-an-open-agent-safety-platform-to-stop-ai-age]] · [[2026-08-10-openai-tightens-controls-on-astra-after-it-could-not-rule-ou]]
+**Related:** [[2026-09-28-nvidia-launches-an-open-agent-safety-platform-to-stop-ai-age]] · [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu]] · [[2026-08-10-openai-tightens-controls-on-astra-after-it-could-not-rule-ou]]
 <!-- graph:end -->

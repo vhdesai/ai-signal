@@ -27,9 +27,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-19-amazon-opens-trainium-ai-chips-to-pytorch-developers-with-no
 - 2026-09-11-amazon-s-expanded-nvidia-agreement-takes-its-gpu-commitment
+- 2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo
 - 2026-05-18-startup-makes-switching-ai-chips-easier-and-nvidia-just-inve
 - 2026-08-29-aws-and-nvidia-to-deploy-two-million-additional-gpus-for-ai
-- 2026-11-24-new-analysis-amazon-s-decart-strategy-targets-the-software-g
 embedding_id: 2026-05-19-amazon-s-trainium-starts-winning-over-ai-developers-as-nvidi
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Amazon's long-running effort to build a credible Nvidia alternative is gaining t
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-19-amazon-opens-trainium-ai-chips-to-pytorch-developers-with-no]] · [[2026-09-11-amazon-s-expanded-nvidia-agreement-takes-its-gpu-commitment]] · [[2026-05-18-startup-makes-switching-ai-chips-easier-and-nvidia-just-inve]] · [[2026-08-29-aws-and-nvidia-to-deploy-two-million-additional-gpus-for-ai]] · [[2026-11-24-new-analysis-amazon-s-decart-strategy-targets-the-software-g]]
+**Related:** [[2026-10-19-amazon-opens-trainium-ai-chips-to-pytorch-developers-with-no]] · [[2026-09-11-amazon-s-expanded-nvidia-agreement-takes-its-gpu-commitment]] · [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo]] · [[2026-05-18-startup-makes-switching-ai-chips-easier-and-nvidia-just-inve]] · [[2026-08-29-aws-and-nvidia-to-deploy-two-million-additional-gpus-for-ai]]
 <!-- graph:end -->

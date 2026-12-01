@@ -1,17 +1,52 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2541
+member_count: 2576
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2541 connected article(s).
+> Auto-generated topic hub. 2576 connected article(s).
 
+- `2026-12-01` [[2026-12-01-december-1-2026-the-information-2|[December 1, 2026] · [The Information]]]
+- `2026-12-01` [[2026-12-01-december-1-2026-business-insider|[December 1, 2026] · [Business Insider]]]
+- `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us|Google prepares chat-targeted ads in Gemini while letting users keep Search history without feeding AI training]]
+- `2026-12-01` [[2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi|China imposes export controls on advanced legged robots, citing national security]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-s-proposed-asset-sale-scheduled-for-au|Bankrupt Character.AI's proposed asset sale, scheduled for auction Tuesday, includes chat histories from more than 21 million U.S. accounts, about 2.1 million of them registered to minors. State attorneys general are challenging a reported $10M bid from a company formed a day earlier that would place no privacy limits on the buyer.]]
+- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-anadolu-agency|[November 30, 2026] · [Anadolu Agency]]]
+- `2026-11-30` [[2026-11-30-november-29-2026-the-decoder-2|[November 29, 2026] · [The Decoder]]]
+- `2026-11-30` [[2026-11-30-december-1-2026-the-bureau-of-investigative-journalism|[December 1, 2026] · [The Bureau of Investigative Journalism]]]
+- `2026-11-30` [[2026-11-30-the-sat-administrator-said-attackers-gained-access-to-system|The SAT administrator said attackers gained access to systems used to create accounts and submit CSS Profile financial-aid applications, allowing unauthorized password resets for some users. It said it has found "no evidence" of improper access to test scores or test content. The incident adds to a string of breaches attributed to AI-accelerated attack tools.]]
+- `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
+- `2026-11-30` [[2026-11-30-reflection-releases-iris-safety-evaluations-and-cyber-misuse|Reflection releases Iris safety evaluations and cyber-misuse safeguards]]
+- `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
+- `2026-11-30` [[2026-11-30-openai-supports-capability-thresholds-but-leaves-enforcement|OpenAI supports capability thresholds but leaves enforcement unspecified]]
+- `2026-11-30` [[2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a|OpenAI proposes shared capability thresholds and discloses a past training pause]]
+- `2026-11-30` [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor|OpenAI joins Anthropic's call to pace AI but offers no enforcement, as critics cry "regulatory capture"]]
+- `2026-11-30` [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f|On the eve of Huang's testimony, the White House concedes "a few" advanced chips may have reached "bad hands"]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-google-separates-saved-search-history-from-generative-ai-tra|Google separates saved search history from generative-AI training consent]]
+- `2026-11-30` [[2026-11-30-apple-signs-publisher-partnerships-to-improve-siri-s-current|Apple signs publisher partnerships to improve Siri’s current-information answers]]
+- `2026-11-30` [[2026-11-30-anthropic-postpones-next-model-pretraining-and-proposes-ai-p|Anthropic postpones next-model pretraining and proposes AI pacing rules]]
+- `2026-11-30` [[2026-11-30-anthropic-delays-pretraining-its-next-frontier-model-by-at-l|Anthropic delays pretraining its next frontier model by at least six weeks and proposes rules for frontier-AI laws]]
+- `2026-11-30` [[2026-11-30-anthropic-delays-frontier-training-and-proposes-enforceable|Anthropic delays frontier training and proposes enforceable pacing rules]]
+- `2026-11-29` [[2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline|Rocket’s shutdown creates a December 31 migration deadline]]
 - `2026-11-29` [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p|Rocket New sets shutdown timetable for its AI app-building platform]]
+- `2026-11-29` [[2026-11-29-in-a-clip-from-walter-isaacson-s-podcast-fei-fei-li-who-in-2|In a clip from Walter Isaacson's podcast, Fei-Fei Li — who in 2018 said weaponizing AI went against her principles and is now AMD's new chief scientist, according to Fortune — said war has always used the latest tools. The shift mirrors a broader warming among AI leaders toward defense work.]]
+- `2026-11-29` [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america|Huang faces Congress this week as polling shows most Americans oppose Trump's role in his return]]
+- `2026-11-29` [[2026-11-29-google-clarifies-account-suspension-was-a-security-false-pos|Google clarifies account suspension was a security false positive, not AI usage]]
+- `2026-11-29` [[2026-11-29-cryptographers-form-an-independent-incident-review-group-no|Cryptographers form an independent incident-review group; no encryption break confirmed]]
+- `2026-11-29` [[2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored|Cryptographers form an incident review group as the rumored AI result looks like a post-quantum lattice finding, not an RSA break]]
+- `2026-11-29` [[2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapore|Apple pulls MiniMax's Talkie chatbot worldwide as Singapore seeks to keep access to US chips]]
+- `2026-11-28` [[2026-11-28-november-29-2026-the-wall-street-journal|[November 29, 2026] · [The Wall Street Journal]]]
+- `2026-11-28` [[2026-11-28-november-28-2026-techcrunch|[November 28, 2026] · [TechCrunch]]]
 - `2026-11-28` [[2026-11-28-openai-countersuit-puts-apple-supplier-relationships-under-s|OpenAI countersuit puts Apple supplier relationships under scrutiny]]
+- `2026-11-28` [[2026-11-28-experts-warn-ai-labs-may-be-sitting-on-cryptography-breakthr|Experts warn AI labs may be sitting on cryptography breakthroughs that could upend encryption]]
 - `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
+- `2026-11-28` [[2026-11-28-anthropic-denies-claude-is-trained-to-sabotage-work-but-admi|Anthropic denies Claude is "trained to sabotage work" but admits limits on its AI-research skills]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
 - `2026-11-25` [[2026-11-25-november-24-2026-fox-business|[November 24, 2026] · [Fox Business]]]
 - `2026-11-25` [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l|On DeepMind's podcast, VP of Research Koray Kavukcuoglu, who leads Gemini development, said AI agents now run experiments on part of the lab's compute themselves, though full recursive self-improvement remains distant. As a safety measure, DeepMind does not reward the models' chain-of-thought during training, so their reasoning stays unfiltered and reviewable in plain language before they act.]]

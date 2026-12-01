@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Arm
-member_count: 42
+member_count: 43
 ---
 
 # Arm
 
-> Auto-generated entity hub. 42 connected article(s).
+> Auto-generated entity hub. 43 connected article(s).
 
+- `2026-11-30` [[2026-11-30-ex-apple-chip-architects-nuvacore-hits-a-2-2-billion-valuati|Ex-Apple chip architects' Nuvacore hits a $2.2 billion valuation to build CPUs for the agent era]]
 - `2026-11-17` [[2026-11-17-november-16-2026-the-information|[November 16, 2026] · [The Information]]]
 - `2026-11-13` [[2026-11-13-november-13-2026-crypto-briefing-citing-the-financial-times|[November 13, 2026] · [Crypto Briefing, citing the Financial Times]]]
 - `2026-11-13` [[2026-11-13-nvidia-s-succession-search-turns-to-arm-s-rene-haas-as-earni|Nvidia's succession search turns to Arm's Rene Haas as earnings put Kress's financing stance to the test]]

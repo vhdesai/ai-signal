@@ -29,8 +29,8 @@ related_article_ids:
 - 2026-03-28-nvidia-released-nemotron-3-super-under-an-open-source-licens
 - 2026-10-19-nvidia-releases-nemotron-models-for-enterprise-agents-and-lo
 - 2026-07-14-nvidia-positions-nemotron-open-models-for-enterprise-control
+- 2026-12-01-december-1-2026-cnbc
 - 2026-10-23-nvidia-releases-nemotron-3-5-bolt-e4b-for-local-agent-worklo
-- 2026-05-04-nvidia-releases-nemotron-3-nano-omni-for-agentic-systems
 embedding_id: 2026-04-01-microsoft-and-nvidia-announced-expanded-integration-bringing
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Microsoft and NVIDIA announced expanded integration, bringing NVIDIA's Nemotron 
 
 **Entities:** [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-03-28-nvidia-released-nemotron-3-super-under-an-open-source-licens]] · [[2026-10-19-nvidia-releases-nemotron-models-for-enterprise-agents-and-lo]] · [[2026-07-14-nvidia-positions-nemotron-open-models-for-enterprise-control]] · [[2026-10-23-nvidia-releases-nemotron-3-5-bolt-e4b-for-local-agent-worklo]] · [[2026-05-04-nvidia-releases-nemotron-3-nano-omni-for-agentic-systems]]
+**Related:** [[2026-03-28-nvidia-released-nemotron-3-super-under-an-open-source-licens]] · [[2026-10-19-nvidia-releases-nemotron-models-for-enterprise-agents-and-lo]] · [[2026-07-14-nvidia-positions-nemotron-open-models-for-enterprise-control]] · [[2026-12-01-december-1-2026-cnbc]] · [[2026-10-23-nvidia-releases-nemotron-3-5-bolt-e4b-for-local-agent-worklo]]
 <!-- graph:end -->

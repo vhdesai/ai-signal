@@ -1,13 +1,38 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 1897
+member_count: 1922
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 1897 connected article(s).
+> Auto-generated topic hub. 1922 connected article(s).
 
+- `2026-12-01` [[2026-12-01-december-1-2026-the-information-2|[December 1, 2026] · [The Information]]]
+- `2026-12-01` [[2026-12-01-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
+- `2026-12-01` [[2026-12-01-december-1-2026-pitchbook|[December 1, 2026] · [PitchBook]]]
+- `2026-12-01` [[2026-12-01-december-1-2026-cnbc|[December 1, 2026] · [CNBC]]]
+- `2026-12-01` [[2026-12-01-nvidia-unveils-nemotron-4-open-models-at-gtc-washington-as-h|Nvidia unveils Nemotron 4 open models at GTC Washington as Huang heads to Capitol Hill]]
+- `2026-12-01` [[2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor|Huang tells lawmakers he didn't share sensitive Nvidia information with Alice Huang as Nvidia overhauls compliance]]
+- `2026-12-01` [[2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi|China imposes export controls on advanced legged robots, citing national security]]
+- `2026-11-30` [[2026-11-30-november-30-2026-unite-ai|[November 30, 2026] · [Unite.AI]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
+- `2026-11-30` [[2026-11-30-tencent-launches-chatterfly-as-a-cross-platform-voice-interf|Tencent launches Chatterfly as a cross-platform voice interface]]
+- `2026-11-30` [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates|Signs of an AI compute glut: GPU servers pile up, rental rates slide and Nvidia tightens its neocloud backing]]
+- `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
+- `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
+- `2026-11-30` [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f|On the eve of Huang's testimony, the White House concedes "a few" advanced chips may have reached "bad hands"]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b|Microsoft and UMass Amherst show "unlearned" facts can often be coaxed back out of AI models]]
+- `2026-11-30` [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c|MIT examines why human–AI teams underperform—and how trust calibration helps]]
+- `2026-11-29` [[2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline|Rocket’s shutdown creates a December 31 migration deadline]]
+- `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
+- `2026-11-29` [[2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo|Mercor plans an Asia office next year to court Chinese AI model developers]]
+- `2026-11-29` [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america|Huang faces Congress this week as polling shows most Americans oppose Trump's role in his return]]
+- `2026-11-29` [[2026-11-29-google-clarifies-account-suspension-was-a-security-false-pos|Google clarifies account suspension was a security false positive, not AI usage]]
+- `2026-11-29` [[2026-11-29-china-telecom-trains-a-285b-open-weight-model-entirely-on-hu|China Telecom trains a 285B open-weight model entirely on Huawei chips as Tencent ships Hy3D 3.6 and Chatterfly]]
+- `2026-11-29` [[2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapore|Apple pulls MiniMax's Talkie chatbot worldwide as Singapore seeks to keep access to US chips]]
+- `2026-11-28` [[2026-11-28-november-29-2026-the-wall-street-journal|[November 29, 2026] · [The Wall Street Journal]]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
 - `2026-11-25` [[2026-11-25-november-24-2026-fox-business|[November 24, 2026] · [Fox Business]]]

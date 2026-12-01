@@ -19,10 +19,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
 - 2026-08-12-hinton-li-and-ng-argue-openness-is-the-safer-path-as-scrutin
 - 2026-05-25-university-of-vaasa-reframes-ai-risk-around-skills-and-trust
 - 2026-04-11-princeton-s-center-for-information-technology-policy-publish
-- 2026-07-16-the-enterprise-context-gap-a-trust-problem-not-a-retrieval-p
 embedding_id: 2026-09-28-cornell-trust-is-the-missing-ingredient-for-ai-driven-food-s
 event_name: ''
 ---
@@ -35,5 +35,5 @@ A peer-reviewed study by Linda Kalunga and Renata Ivanek with UC Davis and UC Be
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-12-hinton-li-and-ng-argue-openness-is-the-safer-path-as-scrutin]] · [[2026-05-25-university-of-vaasa-reframes-ai-risk-around-skills-and-trust]] · [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]] · [[2026-07-16-the-enterprise-context-gap-a-trust-problem-not-a-retrieval-p]]
+**Related:** [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-08-12-hinton-li-and-ng-argue-openness-is-the-safer-path-as-scrutin]] · [[2026-05-25-university-of-vaasa-reframes-ai-risk-around-skills-and-trust]] · [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]]
 <!-- graph:end -->

@@ -1,13 +1,19 @@
 ---
 type: entity-hub
 hub: xAI
-member_count: 472
+member_count: 478
 ---
 
 # xAI
 
-> Auto-generated entity hub. 472 connected article(s).
+> Auto-generated entity hub. 478 connected article(s).
 
+- `2026-11-30` [[2026-11-30-november-29-2026-the-wall-street-journal|[November 29, 2026] · [The Wall Street Journal]]]
+- `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface|Cursor becomes Grok Build, with a redesigned agent interface]]
+- `2026-11-29` [[2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merger|SpaceX and Tesla reportedly close in on an all-stock merger that would unite Musk's AI and robotics ambitions]]
+- `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
 - `2026-11-24` [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r|VentureBeat: AI-written code increasingly returns to AI for review]]

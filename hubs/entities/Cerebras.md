@@ -1,13 +1,20 @@
 ---
 type: entity-hub
 hub: Cerebras
-member_count: 244
+member_count: 251
 ---
 
 # Cerebras
 
-> Auto-generated entity hub. 244 connected article(s).
+> Auto-generated entity hub. 251 connected article(s).
 
+- `2026-12-01` [[2026-12-01-december-1-2026-cerebras|[December 1, 2026] · [Cerebras]]]
+- `2026-12-01` [[2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a|Nvidia teams with Cerebras on split-architecture inference and with SpaceX on Vera Rubin computers for orbit]]
+- `2026-12-01` [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast|Cerebras and Nvidia partner on split-stage inference infrastructure]]
+- `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b|Microsoft and UMass Amherst show "unlearned" facts can often be coaxed back out of AI models]]
+- `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
 - `2026-11-24` [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r|VentureBeat: AI-written code increasingly returns to AI for review]]

@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-06-a-large-scale-stanford-study-published-in-science-confirmed
+- 2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions
 - 2026-04-02-academic-research
+- 2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-deci
 - 2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea
-- 2026-09-26-ai-access-nearly-eliminates-people-s-willingness-to-say-i-do
-- 2026-04-02-mit-researchers-published-a-testing-framework-that-identifie
 embedding_id: 2026-04-06-researchers-from-mit-and-the-university-of-washington-publis
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Researchers from MIT and the University of Washington published experimental evi
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-06-a-large-scale-stanford-study-published-in-science-confirmed]] · [[2026-04-02-academic-research]] · [[2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea]] · [[2026-09-26-ai-access-nearly-eliminates-people-s-willingness-to-say-i-do]] · [[2026-04-02-mit-researchers-published-a-testing-framework-that-identifie]]
+**Related:** [[2026-04-06-a-large-scale-stanford-study-published-in-science-confirmed]] · [[2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions]] · [[2026-04-02-academic-research]] · [[2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-deci]] · [[2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea]]
 <!-- graph:end -->

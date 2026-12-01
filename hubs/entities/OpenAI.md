@@ -1,15 +1,36 @@
 ---
 type: entity-hub
 hub: OpenAI
-member_count: 3132
+member_count: 3153
 ---
 
 # OpenAI
 
-> Auto-generated entity hub. 3132 connected article(s).
+> Auto-generated entity hub. 3153 connected article(s).
 
+- `2026-12-01` [[2026-12-01-december-1-2026-business-insider|[December 1, 2026] · [Business Insider]]]
+- `2026-12-01` [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro|OpenAI struggles to close its latest funding round as Anthropic's stock jumps 16% after its safety pledge]]
+- `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan|Anthropic publishes its AI-found quantum attack on post-quantum encryption, and cryptographers call it "galactic," not practical]]
+- `2026-11-30` [[2026-11-30-november-30-2026-the-wall-street-journal|[November 30, 2026] · [The Wall Street Journal]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-stocktwits|[November 30, 2026] · [Stocktwits]]]
+- `2026-11-30` [[2026-11-30-december-1-2026-cloudflare|[December 1, 2026] · [Cloudflare]]]
+- `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
+- `2026-11-30` [[2026-11-30-openai-supports-capability-thresholds-but-leaves-enforcement|OpenAI supports capability thresholds but leaves enforcement unspecified]]
+- `2026-11-30` [[2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a|OpenAI proposes shared capability thresholds and discloses a past training pause]]
+- `2026-11-30` [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor|OpenAI joins Anthropic's call to pace AI but offers no enforcement, as critics cry "regulatory capture"]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b|Microsoft and UMass Amherst show "unlearned" facts can often be coaxed back out of AI models]]
+- `2026-11-30` [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface|Cursor becomes Grok Build, with a redesigned agent interface]]
+- `2026-11-30` [[2026-11-30-anthropic-and-other-frontier-labs-court-biotechs-for-drug-da|Anthropic and other frontier labs court biotechs for drug data, but the biotechs are reluctant to share]]
+- `2026-11-29` [[2026-11-29-november-28-2026-techcrunch|[November 28, 2026] · [TechCrunch]]]
 - `2026-11-29` [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p|Rocket New sets shutdown timetable for its AI app-building platform]]
+- `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
+- `2026-11-29` [[2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo|Mercor plans an Asia office next year to court Chinese AI model developers]]
+- `2026-11-29` [[2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapore|Apple pulls MiniMax's Talkie chatbot worldwide as Singapore seeks to keep access to US chips]]
+- `2026-11-29` [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo|Amazon prepares to sell Trainium AI systems to outside customers, taking on Nvidia directly]]
 - `2026-11-28` [[2026-11-28-openai-countersuit-puts-apple-supplier-relationships-under-s|OpenAI countersuit puts Apple supplier relationships under scrutiny]]
+- `2026-11-28` [[2026-11-28-openai-countersues-apple-accusing-it-of-pressuring-suppliers|OpenAI countersues Apple, accusing it of pressuring suppliers and stealing trade secrets]]
 - `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]

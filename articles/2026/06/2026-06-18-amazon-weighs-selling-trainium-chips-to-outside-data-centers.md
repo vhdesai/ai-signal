@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-30-november-30-2026-stocktwits
+- 2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo
 - 2026-06-18-amazon-looks-to-sell-ai-chips-externally-challenging-nvidia
 - 2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o
 - 2026-10-19-amazon-opens-trainium-ai-chips-to-pytorch-developers-with-no
-- 2026-04-09-products-tools
-- 2026-09-30-synopsys-and-amazon-sign-a-1b-multi-year-custom-silicon-deal
 embedding_id: 2026-06-18-amazon-weighs-selling-trainium-chips-to-outside-data-centers
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AWS AI chief says Amazon in early talks to sell Trainium externally. CEO Jassy f
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-18-amazon-looks-to-sell-ai-chips-externally-challenging-nvidia]] · [[2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o]] · [[2026-10-19-amazon-opens-trainium-ai-chips-to-pytorch-developers-with-no]] · [[2026-04-09-products-tools]] · [[2026-09-30-synopsys-and-amazon-sign-a-1b-multi-year-custom-silicon-deal]]
+**Related:** [[2026-11-30-november-30-2026-stocktwits]] · [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo]] · [[2026-06-18-amazon-looks-to-sell-ai-chips-externally-challenging-nvidia]] · [[2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o]] · [[2026-10-19-amazon-opens-trainium-ai-chips-to-pytorch-developers-with-no]]
 <!-- graph:end -->

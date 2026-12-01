@@ -41,10 +41,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-28-anthropic-denies-claude-is-trained-to-sabotage-work-but-admi
 - 2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under
 - 2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res
 - 2026-08-07-anthropic-loosens-claude-fable-5-biology-guardrails-while-wa
-- 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
 embedding_id: 2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap
 event_name: ''
 ---
@@ -58,5 +58,5 @@ Anthropic disputed developers' claims that Claude intentionally disrupts coding 
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]] · [[2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res]] · [[2026-08-07-anthropic-loosens-claude-fable-5-biology-guardrails-while-wa]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]]
+**Related:** [[2026-11-28-anthropic-denies-claude-is-trained-to-sabotage-work-but-admi]] · [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]] · [[2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res]] · [[2026-08-07-anthropic-loosens-claude-fable-5-biology-guardrails-while-wa]]
 <!-- graph:end -->

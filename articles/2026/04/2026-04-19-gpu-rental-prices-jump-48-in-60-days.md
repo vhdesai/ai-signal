@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates
 - 2026-09-11-nvidia-in-talks-to-invest-up-to-10b-as-anchor-investor-in-an
 - 2026-06-15-nvidia-server-marketplace-startup-raises-100m-at-800m-valuat
 - 2026-08-22-nvidia-ai-server-prices-to-rise-more-than-15-on-memory-costs
 - 2026-09-11-nvidia-in-talks-to-anchor-anthropic-ipo-at-2-trillion-valuat
-- 2026-08-27-nvidia-posts-record-96-2b-quarter-forecasts-70-ai-chip-growt
 embedding_id: 2026-04-19-gpu-rental-prices-jump-48-in-60-days
 event_name: ''
 ---
@@ -40,5 +40,5 @@ NVIDIA Blackwell rental rates climbed from ~$2.75 to ~$4.08/hour over two months
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-11-nvidia-in-talks-to-invest-up-to-10b-as-anchor-investor-in-an]] · [[2026-06-15-nvidia-server-marketplace-startup-raises-100m-at-800m-valuat]] · [[2026-08-22-nvidia-ai-server-prices-to-rise-more-than-15-on-memory-costs]] · [[2026-09-11-nvidia-in-talks-to-anchor-anthropic-ipo-at-2-trillion-valuat]] · [[2026-08-27-nvidia-posts-record-96-2b-quarter-forecasts-70-ai-chip-growt]]
+**Related:** [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates]] · [[2026-09-11-nvidia-in-talks-to-invest-up-to-10b-as-anchor-investor-in-an]] · [[2026-06-15-nvidia-server-marketplace-startup-raises-100m-at-800m-valuat]] · [[2026-08-22-nvidia-ai-server-prices-to-rise-more-than-15-on-memory-costs]] · [[2026-09-11-nvidia-in-talks-to-anchor-anthropic-ipo-at-2-trillion-valuat]]
 <!-- graph:end -->

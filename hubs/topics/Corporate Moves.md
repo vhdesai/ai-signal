@@ -1,14 +1,63 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 5673
+member_count: 5722
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 5673 connected article(s).
+> Auto-generated topic hub. 5722 connected article(s).
 
+- `2026-12-01` [[2026-12-01-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
+- `2026-12-01` [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes|SpaceX renames Cursor to Grok Build and ships a faster, redesigned agents workspace]]
+- `2026-12-01` [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro|OpenAI struggles to close its latest funding round as Anthropic's stock jumps 16% after its safety pledge]]
+- `2026-12-01` [[2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a|Nvidia teams with Cerebras on split-architecture inference and with SpaceX on Vera Rubin computers for orbit]]
+- `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor|Huang tells lawmakers he didn't share sensitive Nvidia information with Alice Huang as Nvidia overhauls compliance]]
+- `2026-12-01` [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast|Cerebras and Nvidia partner on split-stage inference infrastructure]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-s-proposed-asset-sale-scheduled-for-au|Bankrupt Character.AI's proposed asset sale, scheduled for auction Tuesday, includes chat histories from more than 21 million U.S. accounts, about 2.1 million of them registered to minors. State attorneys general are challenging a reported $10M bid from a company formed a day earlier that would place no privacy limits on the buyer.]]
+- `2026-12-01` [[2026-12-01-aries-secures-500-million-for-ai-led-software-acquisitions|Aries secures $500 million for AI-led software acquisitions]]
+- `2026-12-01` [[2026-12-01-amazon-s-crackdown-on-ai-generated-books-cuts-off-payments-t|Amazon's crackdown on AI-generated books cuts off payments to Stripe-backed startups]]
+- `2026-12-01` [[2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time|AWS brings Anthropic's Claude on-premises for the first time, with hardware isolation so neither company sees customer data]]
+- `2026-11-30` [[2026-11-30-november-30-2026-the-wall-street-journal|[November 30, 2026] · [The Wall Street Journal]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-crypto-briefing|[November 30, 2026] · [Crypto Briefing]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-cnbc|[November 30, 2026] · [CNBC]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-business-insider|[November 30, 2026] · [Business Insider]]]
+- `2026-11-30` [[2026-11-30-november-29-2026-the-wall-street-journal|[November 29, 2026] · [The Wall Street Journal]]]
+- `2026-11-30` [[2026-11-30-november-29-2026-the-decoder|[November 29, 2026] · [The Decoder]]]
+- `2026-11-30` [[2026-11-30-the-sat-administrator-said-attackers-gained-access-to-system|The SAT administrator said attackers gained access to systems used to create accounts and submit CSS Profile financial-aid applications, allowing unauthorized password resets for some users. It said it has found "no evidence" of improper access to test scores or test content. The incident adds to a string of breaches attributed to AI-accelerated attack tools.]]
+- `2026-11-30` [[2026-11-30-tencent-launches-chatterfly-as-a-cross-platform-voice-interf|Tencent launches Chatterfly as a cross-platform voice interface]]
+- `2026-11-30` [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates|Signs of an AI compute glut: GPU servers pile up, rental rates slide and Nvidia tightens its neocloud backing]]
+- `2026-11-30` [[2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a|OpenAI proposes shared capability thresholds and discloses a past training pause]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c|MIT examines why human–AI teams underperform—and how trust calibration helps]]
+- `2026-11-30` [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface|Cursor becomes Grok Build, with a redesigned agent interface]]
+- `2026-11-30` [[2026-11-30-cursor-becomes-grok-build-with-a-broader-multi-agent-workspa|Cursor becomes Grok Build, with a broader multi-agent workspace]]
+- `2026-11-30` [[2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as|Apple will pay news publishers by usage to power Siri AI as Condé Nast signs an AI licensing deal with Meta]]
+- `2026-11-30` [[2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu|Apple adds publisher partnerships to strengthen Siri AI's current-events answers]]
+- `2026-11-30` [[2026-11-30-anthropic-and-other-frontier-labs-court-biotechs-for-drug-da|Anthropic and other frontier labs court biotechs for drug data, but the biotechs are reluctant to share]]
+- `2026-11-30` [[2026-11-30-amazon-takes-agent-collaboration-into-documents-spreadsheets|Amazon takes agent collaboration into documents, spreadsheets and presentations]]
+- `2026-11-30` [[2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch|AWS launches agent-native Quick Docs, Sheets and Slides to challenge Microsoft 365 and Google Workspace]]
+- `2026-11-30` [[2026-11-30-aws-brings-agent-collaboration-into-docs-sheets-and-slides|AWS brings agent collaboration into Docs, Sheets and Slides]]
+- `2026-11-29` [[2026-11-29-big-week-for-the-ai-trade-aws-re-invent-nvidia-s-gtc-in-wash|big week for the AI trade: AWS re:Invent, Nvidia's GTC in Washington and Salesforce earnings amid "SaaSpocalypse" fears]]
+- `2026-11-29` [[2026-11-29-november-28-2026-the-information|[November 28, 2026] · [The Information]]]
+- `2026-11-29` [[2026-11-29-november-28-2026-techcrunch|[November 28, 2026] · [TechCrunch]]]
+- `2026-11-29` [[2026-11-29-november-28-2026-pitchbook|[November 28, 2026] · [PitchBook]]]
+- `2026-11-29` [[2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund|Vibe-coding startup Rocket New will shut down after its funding round collapsed]]
+- `2026-11-29` [[2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merger|SpaceX and Tesla reportedly close in on an all-stock merger that would unite Musk's AI and robotics ambitions]]
+- `2026-11-29` [[2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline|Rocket’s shutdown creates a December 31 migration deadline]]
+- `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
+- `2026-11-29` [[2026-11-29-nvidia-s-washington-developer-program-puts-secure-agents-and|NVIDIA's Washington developer program puts secure agents and open models on the agenda]]
+- `2026-11-29` [[2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo|Mercor plans an Asia office next year to court Chinese AI model developers]]
+- `2026-11-29` [[2026-11-29-in-a-clip-from-walter-isaacson-s-podcast-fei-fei-li-who-in-2|In a clip from Walter Isaacson's podcast, Fei-Fei Li — who in 2018 said weaponizing AI went against her principles and is now AMD's new chief scientist, according to Fortune — said war has always used the latest tools. The shift mirrors a broader warming among AI leaders toward defense work.]]
+- `2026-11-29` [[2026-11-29-google-clarifies-account-suspension-was-a-security-false-pos|Google clarifies account suspension was a security false positive, not AI usage]]
+- `2026-11-29` [[2026-11-29-ai-agents-become-the-new-front-door-a-record-black-friday-fo|AI agents become the new front door: a record Black Friday for agent shopping and Google's plan to make Search a personal agent]]
+- `2026-11-28` [[2026-11-28-restaurants-fight-back-against-ai-booking-agents-as-meta-s-m|Restaurants fight back against AI booking agents as Meta's Muse arrives in the UK]]
+- `2026-11-28` [[2026-11-28-pitchbook-s-2027-outlook-bets-on-edge-ai-nuclear-power-and-t|PitchBook's 2027 outlook bets on edge AI, nuclear power and the equipment that keeps data centers running]]
+- `2026-11-28` [[2026-11-28-openai-countersues-apple-accusing-it-of-pressuring-suppliers|OpenAI countersues Apple, accusing it of pressuring suppliers and stealing trade secrets]]
+- `2026-11-28` [[2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar|Google's new rules for AI agents in Gmail and Workspace spark a backlash from customers and developers]]
 - `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
+- `2026-11-28` [[2026-11-28-anthropic-s-ipo-creates-lotto-ticket-fortunes-as-staff-look|Anthropic's IPO creates "lotto ticket" fortunes as staff look to cash out and early backers count their gains]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
 - `2026-11-25` [[2026-11-25-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]
 - `2026-11-25` [[2026-11-25-november-24-2026-walmart|[November 24, 2026] · [Walmart]]]

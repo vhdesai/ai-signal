@@ -33,9 +33,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for
 - 2026-11-18-november-17-2026-techcrunch
+- 2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us
 - 2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act
 - 2026-09-05-hikers-rescued-after-planning-a-climb-with-google-gemini
-- 2026-09-20-google-confirms-gemini-breached-three-companies-during-ai-se
 embedding_id: 2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months
 event_name: ''
 ---
@@ -49,5 +49,5 @@ Google’s updated Gemini privacy guidance describes retention of temporary or h
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Tencent]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for]] · [[2026-11-18-november-17-2026-techcrunch]] · [[2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act]] · [[2026-09-05-hikers-rescued-after-planning-a-climb-with-google-gemini]] · [[2026-09-20-google-confirms-gemini-breached-three-companies-during-ai-se]]
+**Related:** [[2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for]] · [[2026-11-18-november-17-2026-techcrunch]] · [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us]] · [[2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act]] · [[2026-09-05-hikers-rescued-after-planning-a-climb-with-google-gemini]]
 <!-- graph:end -->

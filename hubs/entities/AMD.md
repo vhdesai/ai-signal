@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: AMD
-member_count: 181
+member_count: 182
 ---
 
 # AMD
 
-> Auto-generated entity hub. 181 connected article(s).
+> Auto-generated entity hub. 182 connected article(s).
 
+- `2026-11-29` [[2026-11-29-in-a-clip-from-walter-isaacson-s-podcast-fei-fei-li-who-in-2|In a clip from Walter Isaacson's podcast, Fei-Fei Li — who in 2018 said weaponizing AI went against her principles and is now AMD's new chief scientist, according to Fortune — said war has always used the latest tools. The shift mirrors a broader warming among AI leaders toward defense work.]]
 - `2026-11-24` [[2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum|AI chip stocks retreat as the rebound loses momentum]]
 - `2026-11-23` [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop|Stocks rebound, but AI's financing math looks shakier: Anthropic's debt is expected to be rated junk and AMD's valuation runs ahead]]
 - `2026-11-23` [[2026-11-23-meta-s-tlx-gives-triton-kernels-cuda-level-control-on-nvidia|Meta's TLX gives Triton kernels CUDA-level control on Nvidia and AMD GPUs]]

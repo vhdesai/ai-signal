@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-30-november-30-2026-crypto-briefing
+- 2026-11-30-apple-signs-publisher-partnerships-to-improve-siri-s-current
+- 2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as
+- 2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu
 - 2026-05-27-meta-eyes-ai-subscriptions-as-rivals-target-meta-s-ad-busine
-- 2026-11-09-meta-builds-an-enterprise-ai-sales-force-and-courts-accentur
-- 2026-11-09-meta-builds-an-enterprise-ai-sales-force-and-recruits-accent
-- 2026-06-10-meta-signs-first-ai-data-center-deal-in-india-with-reliance
-- 2026-08-13-meta-joins-openai-and-blackrock-in-signing-union-pacts-for-a
 embedding_id: 2026-07-28-newsmax-and-meta-sign-ai-content-partnership
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Newsmax (NYSE: NMAX) said it entered an AI content partnership giving Meta acces
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-27-meta-eyes-ai-subscriptions-as-rivals-target-meta-s-ad-busine]] · [[2026-11-09-meta-builds-an-enterprise-ai-sales-force-and-courts-accentur]] · [[2026-11-09-meta-builds-an-enterprise-ai-sales-force-and-recruits-accent]] · [[2026-06-10-meta-signs-first-ai-data-center-deal-in-india-with-reliance]] · [[2026-08-13-meta-joins-openai-and-blackrock-in-signing-union-pacts-for-a]]
+**Related:** [[2026-11-30-november-30-2026-crypto-briefing]] · [[2026-11-30-apple-signs-publisher-partnerships-to-improve-siri-s-current]] · [[2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as]] · [[2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu]] · [[2026-05-27-meta-eyes-ai-subscriptions-as-rivals-target-meta-s-ad-busine]]
 <!-- graph:end -->

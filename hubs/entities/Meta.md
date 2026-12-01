@@ -1,13 +1,21 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1087
+member_count: 1095
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1087 connected article(s).
+> Auto-generated entity hub. 1095 connected article(s).
 
+- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-crypto-briefing|[November 30, 2026] · [Crypto Briefing]]]
+- `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
+- `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as|Apple will pay news publishers by usage to power Siri AI as Condé Nast signs an AI licensing deal with Meta]]
+- `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
+- `2026-11-28` [[2026-11-28-restaurants-fight-back-against-ai-booking-agents-as-meta-s-m|Restaurants fight back against AI booking agents as Meta's Muse arrives in the UK]]
 - `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-november-24-2026-walmart|[November 24, 2026] · [Walmart]]]

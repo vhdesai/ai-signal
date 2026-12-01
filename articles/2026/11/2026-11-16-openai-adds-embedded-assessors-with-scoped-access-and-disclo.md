@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-17-q-a-why-building-math-muscles-remains-important-in-the-ai-er
 - 2026-11-18-openai-reports-model-written-optimizations-entering-chip-des
+- 2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a
 - 2026-11-09-openai-describes-inference-layer-controls-for-stopping-inter
 - 2026-09-22-openai-publishes-priorities-and-principles-for-third-party-s
-- 2026-11-16-openai-expands-academic-researcher-grants-with-applications
 embedding_id: 2026-11-16-openai-adds-embedded-assessors-with-scoped-access-and-disclo
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI announced agreements with Apollo Research, METR, Transluce and Goodfire f
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-17-q-a-why-building-math-muscles-remains-important-in-the-ai-er]] · [[2026-11-18-openai-reports-model-written-optimizations-entering-chip-des]] · [[2026-11-09-openai-describes-inference-layer-controls-for-stopping-inter]] · [[2026-09-22-openai-publishes-priorities-and-principles-for-third-party-s]] · [[2026-11-16-openai-expands-academic-researcher-grants-with-applications]]
+**Related:** [[2026-11-17-q-a-why-building-math-muscles-remains-important-in-the-ai-er]] · [[2026-11-18-openai-reports-model-written-optimizations-entering-chip-des]] · [[2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a]] · [[2026-11-09-openai-describes-inference-layer-controls-for-stopping-inter]] · [[2026-09-22-openai-publishes-priorities-and-principles-for-third-party-s]]
 <!-- graph:end -->

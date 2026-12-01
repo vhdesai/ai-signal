@@ -28,6 +28,7 @@ related_article_ids:
 - 2026-11-22-ai-cheating-upends-education-south-korea-s-education-ministe
 - 2026-11-22-november-22-2026-afp
 - 2026-11-15-south-korea-s-top-tax-exam-scorer-admits-cheating-with-ai-da
+- 2026-11-30-the-sat-administrator-said-attackers-gained-access-to-system
 embedding_id: 2026-11-22-education-minister-choi-kyo-jin-resigned-sunday-after-critic
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Compiled by ClawPilot from public sources published in the 24 hours ending 6:45 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-22-ai-cheating-upends-education-south-korea-s-education-ministe]] · [[2026-11-22-november-22-2026-afp]] · [[2026-11-15-south-korea-s-top-tax-exam-scorer-admits-cheating-with-ai-da]]
+**Related:** [[2026-11-22-ai-cheating-upends-education-south-korea-s-education-ministe]] · [[2026-11-22-november-22-2026-afp]] · [[2026-11-15-south-korea-s-top-tax-exam-scorer-admits-cheating-with-ai-da]] · [[2026-11-30-the-sat-administrator-said-attackers-gained-access-to-system]]
 <!-- graph:end -->

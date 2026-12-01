@@ -4,7 +4,7 @@ type: vault-index
 
 # News Trends — Knowledge Graph
 
-> 11897 article notes · 34 entity hubs · 8 topic hubs. Open **Graph view** to explore.
+> 12002 article notes · 34 entity hubs · 8 topic hubs. Open **Graph view** to explore.
 
 ## Entities
 

@@ -22,8 +22,8 @@ related_article_ids:
 - 2026-10-01-ai-beats-stratego-s-greatest-player-on-an-8k-training-budget
 - 2026-04-20-mit-sloan-axios-april-2026-new-survey-data-show-enterprises
 - 2026-06-30-mit-s-phillip-isola-on-what-agentic-ai-is-and-what-we-want-i
+- 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
 - 2026-07-13-mit-develops-nongenerative-audit-for-models-adapted-to-creat
-- 2026-06-01-mit-sloan-a-three-minute-protocol-to-reduce-ai-manipulation
 embedding_id: 2026-09-30-mit-led-ataraxos-advances-decision-making-under-hidden-infor
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MIT reports Ataraxos surpassed expert Stratego players using efficient training 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-01-ai-beats-stratego-s-greatest-player-on-an-8k-training-budget]] · [[2026-04-20-mit-sloan-axios-april-2026-new-survey-data-show-enterprises]] · [[2026-06-30-mit-s-phillip-isola-on-what-agentic-ai-is-and-what-we-want-i]] · [[2026-07-13-mit-develops-nongenerative-audit-for-models-adapted-to-creat]] · [[2026-06-01-mit-sloan-a-three-minute-protocol-to-reduce-ai-manipulation]]
+**Related:** [[2026-10-01-ai-beats-stratego-s-greatest-player-on-an-8k-training-budget]] · [[2026-04-20-mit-sloan-axios-april-2026-new-survey-data-show-enterprises]] · [[2026-06-30-mit-s-phillip-isola-on-what-agentic-ai-is-and-what-we-want-i]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-07-13-mit-develops-nongenerative-audit-for-models-adapted-to-creat]]
 <!-- graph:end -->

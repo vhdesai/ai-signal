@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Salesforce
-member_count: 108
+member_count: 111
 ---
 
 # Salesforce
 
-> Auto-generated entity hub. 108 connected article(s).
+> Auto-generated entity hub. 111 connected article(s).
 
+- `2026-11-29` [[2026-11-29-big-week-for-the-ai-trade-aws-re-invent-nvidia-s-gtc-in-wash|big week for the AI trade: AWS re:Invent, Nvidia's GTC in Washington and Salesforce earnings amid "SaaSpocalypse" fears]]
+- `2026-11-29` [[2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund|Vibe-coding startup Rocket New will shut down after its funding round collapsed]]
+- `2026-11-29` [[2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapore|Apple pulls MiniMax's Talkie chatbot worldwide as Singapore seeks to keep access to US chips]]
 - `2026-11-18` [[2026-11-18-november-18-2026-the-information-2|[November 18, 2026] · [The Information]]]
 - `2026-11-18` [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str|Enterprises put a leash on AI spend as chief AI officers struggle for budget sway]]
 - `2026-11-17` [[2026-11-17-november-18-2026-the-information|[November 18, 2026] · [The Information]]]

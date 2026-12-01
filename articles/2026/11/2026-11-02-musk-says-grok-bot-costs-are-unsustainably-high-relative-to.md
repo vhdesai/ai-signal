@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-13-spacexsi-bundles-x-premium-grok-and-cursor-into-one-subscrip
+- 2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes
 - 2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a
 - 2026-11-02-grok-bot-faces-pressure-over-operating-economics
 embedding_id: 2026-11-02-musk-says-grok-bot-costs-are-unsustainably-high-relative-to
@@ -35,5 +36,5 @@ Users complained that their weekly allowances were running out faster than usual
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-13-spacexsi-bundles-x-premium-grok-and-cursor-into-one-subscrip]] · [[2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a]] · [[2026-11-02-grok-bot-faces-pressure-over-operating-economics]]
+**Related:** [[2026-10-13-spacexsi-bundles-x-premium-grok-and-cursor-into-one-subscrip]] · [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes]] · [[2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a]] · [[2026-11-02-grok-bot-faces-pressure-over-operating-economics]]
 <!-- graph:end -->

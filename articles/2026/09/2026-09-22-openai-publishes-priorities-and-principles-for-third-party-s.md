@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-09-28-openai-publishes-safety-case-guidelines-gating-frontier-rein
 - 2026-11-16-openai-adds-embedded-assessors-with-scoped-access-and-disclo
 - 2026-09-22-openai-proposes-international-coordination-on-ai-safety-thro
+- 2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a
 - 2026-09-05-independent-coverage-frames-the-incident-as-an-eu-code-of-pr
 embedding_id: 2026-09-22-openai-publishes-priorities-and-principles-for-third-party-s
 event_name: ''
@@ -37,5 +38,5 @@ OpenAI set out four priority areas for independent assessors: safety cases spann
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-28-openai-publishes-safety-case-guidelines-gating-frontier-rein]] · [[2026-11-16-openai-adds-embedded-assessors-with-scoped-access-and-disclo]] · [[2026-09-22-openai-proposes-international-coordination-on-ai-safety-thro]] · [[2026-09-05-independent-coverage-frames-the-incident-as-an-eu-code-of-pr]]
+**Related:** [[2026-09-28-openai-publishes-safety-case-guidelines-gating-frontier-rein]] · [[2026-11-16-openai-adds-embedded-assessors-with-scoped-access-and-disclo]] · [[2026-09-22-openai-proposes-international-coordination-on-ai-safety-thro]] · [[2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a]] · [[2026-09-05-independent-coverage-frames-the-incident-as-an-eu-code-of-pr]]
 <!-- graph:end -->

@@ -1,13 +1,31 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 863
+member_count: 881
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 863 connected article(s).
+> Auto-generated entity hub. 881 connected article(s).
 
+- `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-amazon-s-crackdown-on-ai-generated-books-cuts-off-payments-t|Amazon's crackdown on AI-generated books cuts off payments to Stripe-backed startups]]
+- `2026-12-01` [[2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time|AWS brings Anthropic's Claude on-premises for the first time, with hardware isolation so neither company sees customer data]]
+- `2026-11-30` [[2026-11-30-november-30-2026-stocktwits|[November 30, 2026] · [Stocktwits]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-cnbc|[November 30, 2026] · [CNBC]]]
+- `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
+- `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b|Microsoft and UMass Amherst show "unlearned" facts can often be coaxed back out of AI models]]
+- `2026-11-30` [[2026-11-30-daily-ai-news-digest-november-30-2026|Daily AI News Digest – November 30, 2026]]
+- `2026-11-30` [[2026-11-30-amazon-takes-agent-collaboration-into-documents-spreadsheets|Amazon takes agent collaboration into documents, spreadsheets and presentations]]
+- `2026-11-30` [[2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch|AWS launches agent-native Quick Docs, Sheets and Slides to challenge Microsoft 365 and Google Workspace]]
+- `2026-11-30` [[2026-11-30-aws-brings-agent-collaboration-into-docs-sheets-and-slides|AWS brings agent collaboration into Docs, Sheets and Slides]]
+- `2026-11-29` [[2026-11-29-big-week-for-the-ai-trade-aws-re-invent-nvidia-s-gtc-in-wash|big week for the AI trade: AWS re:Invent, Nvidia's GTC in Washington and Salesforce earnings amid "SaaSpocalypse" fears]]
+- `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
+- `2026-11-29` [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo|Amazon prepares to sell Trainium AI systems to outside customers, taking on Nvidia directly]]
+- `2026-11-29` [[2026-11-29-ai-agents-become-the-new-front-door-a-record-black-friday-fo|AI agents become the new front door: a record Black Friday for agent shopping and Google's plan to make Search a personal agent]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
 - `2026-11-25` [[2026-11-25-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]

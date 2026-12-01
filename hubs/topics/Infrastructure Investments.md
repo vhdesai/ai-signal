@@ -1,13 +1,24 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2072
+member_count: 2083
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2072 connected article(s).
+> Auto-generated topic hub. 2083 connected article(s).
 
+- `2026-12-01` [[2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform|Nvidia and SpaceX announce an orbital-computing platform]]
+- `2026-12-01` [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast|Cerebras and Nvidia partner on split-stage inference infrastructure]]
+- `2026-12-01` [[2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time|AWS brings Anthropic's Claude on-premises for the first time, with hardware isolation so neither company sees customer data]]
+- `2026-11-30` [[2026-11-30-november-30-2026-stocktwits|[November 30, 2026] · [Stocktwits]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
+- `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
+- `2026-11-30` [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b|Microsoft and UMass Amherst show "unlearned" facts can often be coaxed back out of AI models]]
+- `2026-11-30` [[2026-11-30-data-center-pushback-spreads-as-queensland-pauses-anthropic|Data-center pushback spreads as Queensland pauses Anthropic's Australian campus and Google is halted in Belgium]]
+- `2026-11-29` [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo|Amazon prepares to sell Trainium AI systems to outside customers, taking on Nvidia directly]]
+- `2026-11-28` [[2026-11-28-november-29-2026-fortune|[November 29, 2026] · [Fortune]]]
+- `2026-11-28` [[2026-11-28-pitchbook-s-2027-outlook-bets-on-edge-ai-nuclear-power-and-t|PitchBook's 2027 outlook bets on edge AI, nuclear power and the equipment that keeps data centers running]]
 - `2026-11-25` [[2026-11-25-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]
 - `2026-11-25` [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s|Mixed signals on AI compute: Dell's AI server sales soar as SemiAnalysis spots GPU price cuts]]
 - `2026-11-25` [[2026-11-25-anthropic-s-sales-costs-jump-elevenfold-as-cloud-partners-ta|Anthropic's sales costs jump elevenfold as cloud partners take a big cut of its revenue]]

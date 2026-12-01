@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus
 - 2026-11-09-ai-accelerated-math-puts-today-s-encryption-on-the-clock-as
-- 2026-08-15-wsj-ai-achieves-another-math-breakthrough-on-riemann-hypothe
-- 2026-11-13-november-12-2026-crypto-briefing
-- 2026-08-08-wsj-argues-ai-has-reached-its-move-37-moment-in-mathematics
+- 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
+- 2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored
+- 2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan
 embedding_id: 2026-11-07-november-9-2026-wsj-pro-cybersecurity
 event_name: ''
 ---
@@ -36,5 +36,5 @@ WSJ reports that AI is advancing mathematics fast enough that cryptographers wor
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]] · [[2026-11-09-ai-accelerated-math-puts-today-s-encryption-on-the-clock-as]] · [[2026-08-15-wsj-ai-achieves-another-math-breakthrough-on-riemann-hypothe]] · [[2026-11-13-november-12-2026-crypto-briefing]] · [[2026-08-08-wsj-argues-ai-has-reached-its-move-37-moment-in-mathematics]]
+**Related:** [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]] · [[2026-11-09-ai-accelerated-math-puts-today-s-encryption-on-the-clock-as]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored]] · [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]]
 <!-- graph:end -->

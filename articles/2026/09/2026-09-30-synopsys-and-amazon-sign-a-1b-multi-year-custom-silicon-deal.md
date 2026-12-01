@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-11-amazon-s-expanded-nvidia-agreement-takes-its-gpu-commitment
+- 2026-11-30-november-30-2026-stocktwits
 - 2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o
 - 2026-04-09-products-tools
-- 2026-08-28-aws-commits-to-roughly-2-million-more-nvidia-gpus
 embedding_id: 2026-09-30-synopsys-and-amazon-sign-a-1b-multi-year-custom-silicon-deal
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Synopsys and Amazon inked a multi-year, $1B+ agreement centered on custom AI sil
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-11-amazon-s-expanded-nvidia-agreement-takes-its-gpu-commitment]] · [[2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o]] · [[2026-04-09-products-tools]] · [[2026-08-28-aws-commits-to-roughly-2-million-more-nvidia-gpus]]
+**Related:** [[2026-09-11-amazon-s-expanded-nvidia-agreement-takes-its-gpu-commitment]] · [[2026-11-30-november-30-2026-stocktwits]] · [[2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o]] · [[2026-04-09-products-tools]]
 <!-- graph:end -->

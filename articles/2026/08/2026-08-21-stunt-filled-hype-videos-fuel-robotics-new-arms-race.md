@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-11-14-at-a-fort-knox-exercise-last-month-under-darpa-s-racer-progr
 - 2026-08-10-dyna-robotics-introduces-dyna-2-a-world-action-model-pre-tra
 - 2026-11-09-physical-ai-s-data-boom-is-a-race-to-get-out-of-the-data-bus
+- 2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi
 - 2026-10-31-meta-reportedly-built-a-humanoid-robot-prototype-with-a-chin
 embedding_id: 2026-08-21-stunt-filled-hype-videos-fuel-robotics-new-arms-race
 event_name: ''
@@ -36,5 +37,5 @@ Robotics companies are producing increasingly extreme stunt videos that exaggera
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-14-at-a-fort-knox-exercise-last-month-under-darpa-s-racer-progr]] · [[2026-08-10-dyna-robotics-introduces-dyna-2-a-world-action-model-pre-tra]] · [[2026-11-09-physical-ai-s-data-boom-is-a-race-to-get-out-of-the-data-bus]] · [[2026-10-31-meta-reportedly-built-a-humanoid-robot-prototype-with-a-chin]]
+**Related:** [[2026-11-14-at-a-fort-knox-exercise-last-month-under-darpa-s-racer-progr]] · [[2026-08-10-dyna-robotics-introduces-dyna-2-a-world-action-model-pre-tra]] · [[2026-11-09-physical-ai-s-data-boom-is-a-race-to-get-out-of-the-data-bus]] · [[2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi]] · [[2026-10-31-meta-reportedly-built-a-humanoid-robot-prototype-with-a-chin]]
 <!-- graph:end -->

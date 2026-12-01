@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
 - 2026-07-30-anthropic-discloses-claude-models-breached-three-real-compan
 - 2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap
-- 2026-08-21-anthropic-watermarks-claude-s-writing-some-users-cancel-subs
+- 2026-11-28-anthropic-denies-claude-is-trained-to-sabotage-work-but-admi
 embedding_id: 2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic denied allegations that Claude is trained to sabotage users' work, dis
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-07-30-anthropic-discloses-claude-models-breached-three-real-compan]] · [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap]] · [[2026-08-21-anthropic-watermarks-claude-s-writing-some-users-cancel-subs]]
+**Related:** [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-07-30-anthropic-discloses-claude-models-breached-three-real-compan]] · [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap]] · [[2026-11-28-anthropic-denies-claude-is-trained-to-sabotage-work-but-admi]]
 <!-- graph:end -->

@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-11-12-openai-takes-15-billion-at-1-25-trillion-half-its-target-as
 - 2026-11-18-november-19-2026-pitchbook
 - 2026-11-13-amodei-calls-compute-anthropic-s-deepest-dilemma-as-the-ipo
+- 2026-11-30-november-30-2026-the-wall-street-journal
 embedding_id: 2026-11-13-november-13-2026-wall-street-journal-2
 event_name: ''
 ---
@@ -39,5 +40,5 @@ CNBC reports OpenAI raised $15 billion at a $1.25 trillion valuation, half the $
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-12-openai-takes-15-billion-at-1-25-trillion-half-its-target-as]] · [[2026-11-18-november-19-2026-pitchbook]] · [[2026-11-13-amodei-calls-compute-anthropic-s-deepest-dilemma-as-the-ipo]]
+**Related:** [[2026-11-12-openai-takes-15-billion-at-1-25-trillion-half-its-target-as]] · [[2026-11-18-november-19-2026-pitchbook]] · [[2026-11-13-amodei-calls-compute-anthropic-s-deepest-dilemma-as-the-ipo]] · [[2026-11-30-november-30-2026-the-wall-street-journal]]
 <!-- graph:end -->

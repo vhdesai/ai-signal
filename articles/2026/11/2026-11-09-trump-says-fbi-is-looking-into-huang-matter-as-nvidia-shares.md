@@ -26,7 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f
 - 2026-11-08-november-9-2026-wall-street-journal-wsj-politics
-- 2026-11-09-november-9-2026-dealbook
+- 2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america
 embedding_id: 2026-11-09-trump-says-fbi-is-looking-into-huang-matter-as-nvidia-shares
 event_name: ''
 ---
@@ -40,5 +40,5 @@ At a Monday press conference, Trump defended Jensen Huang as "a very honorable m
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]] · [[2026-11-08-november-9-2026-wall-street-journal-wsj-politics]] · [[2026-11-09-november-9-2026-dealbook]]
+**Related:** [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]] · [[2026-11-08-november-9-2026-wall-street-journal-wsj-politics]] · [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]]
 <!-- graph:end -->

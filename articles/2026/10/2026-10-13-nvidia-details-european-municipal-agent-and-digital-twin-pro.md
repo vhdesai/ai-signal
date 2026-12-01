@@ -22,8 +22,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-19-nvidia-advances-agentic-security-for-media-from-european-pub
 - 2026-04-20-nvidia-april-20-2026-at-hannover-messe-nvidia-announced-a-sw
+- 2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi
 - 2026-10-13-nvidia-highlights-france-s-agentic-computing-stack-from-sove
-- 2026-09-04-building-a-memory-driven-agent-with-nvidia-nemoclaw
 embedding_id: 2026-10-13-nvidia-details-european-municipal-agent-and-digital-twin-pro
 event_name: ''
 ---
@@ -37,5 +37,5 @@ NVIDIA describes European city projects using agents and digital twins for energ
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-19-nvidia-advances-agentic-security-for-media-from-european-pub]] · [[2026-04-20-nvidia-april-20-2026-at-hannover-messe-nvidia-announced-a-sw]] · [[2026-10-13-nvidia-highlights-france-s-agentic-computing-stack-from-sove]] · [[2026-09-04-building-a-memory-driven-agent-with-nvidia-nemoclaw]]
+**Related:** [[2026-10-19-nvidia-advances-agentic-security-for-media-from-european-pub]] · [[2026-04-20-nvidia-april-20-2026-at-hannover-messe-nvidia-announced-a-sw]] · [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi]] · [[2026-10-13-nvidia-highlights-france-s-agentic-computing-stack-from-sove]]
 <!-- graph:end -->

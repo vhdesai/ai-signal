@@ -1,16 +1,51 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 2770
+member_count: 2805
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 2770 connected article(s).
+> Auto-generated entity hub. 2805 connected article(s).
 
+- `2026-12-01` [[2026-12-01-december-1-2026-business-insider|[December 1, 2026] · [Business Insider]]]
+- `2026-12-01` [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes|SpaceX renames Cursor to Grok Build and ships a faster, redesigned agents workspace]]
+- `2026-12-01` [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro|OpenAI struggles to close its latest funding round as Anthropic's stock jumps 16% after its safety pledge]]
+- `2026-12-01` [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan|Anthropic publishes its AI-found quantum attack on post-quantum encryption, and cryptographers call it "galactic," not practical]]
+- `2026-12-01` [[2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time|AWS brings Anthropic's Claude on-premises for the first time, with hardware isolation so neither company sees customer data]]
+- `2026-11-30` [[2026-11-30-november-30-2026-the-wall-street-journal|[November 30, 2026] · [The Wall Street Journal]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-stocktwits|[November 30, 2026] · [Stocktwits]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-business-insider|[November 30, 2026] · [Business Insider]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-anadolu-agency|[November 30, 2026] · [Anadolu Agency]]]
+- `2026-11-30` [[2026-11-30-november-29-2026-the-decoder-2|[November 29, 2026] · [The Decoder]]]
+- `2026-11-30` [[2026-11-30-december-1-2026-cloudflare|[December 1, 2026] · [Cloudflare]]]
+- `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
+- `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
+- `2026-11-30` [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor|OpenAI joins Anthropic's call to pace AI but offers no enforcement, as critics cry "regulatory capture"]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b|Microsoft and UMass Amherst show "unlearned" facts can often be coaxed back out of AI models]]
+- `2026-11-30` [[2026-11-30-data-center-pushback-spreads-as-queensland-pauses-anthropic|Data-center pushback spreads as Queensland pauses Anthropic's Australian campus and Google is halted in Belgium]]
+- `2026-11-30` [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface|Cursor becomes Grok Build, with a redesigned agent interface]]
+- `2026-11-30` [[2026-11-30-anthropic-postpones-next-model-pretraining-and-proposes-ai-p|Anthropic postpones next-model pretraining and proposes AI pacing rules]]
+- `2026-11-30` [[2026-11-30-anthropic-delays-pretraining-its-next-frontier-model-by-at-l|Anthropic delays pretraining its next frontier model by at least six weeks and proposes rules for frontier-AI laws]]
+- `2026-11-30` [[2026-11-30-anthropic-delays-frontier-training-and-proposes-enforceable|Anthropic delays frontier training and proposes enforceable pacing rules]]
+- `2026-11-30` [[2026-11-30-anthropic-and-other-frontier-labs-court-biotechs-for-drug-da|Anthropic and other frontier labs court biotechs for drug data, but the biotechs are reluctant to share]]
+- `2026-11-30` [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions|AI-assisted cryptography research raises long-term questions—not an immediate encryption emergency]]
+- `2026-11-29` [[2026-11-29-november-28-2026-pitchbook|[November 28, 2026] · [PitchBook]]]
+- `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
+- `2026-11-29` [[2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo|Mercor plans an Asia office next year to court Chinese AI model developers]]
+- `2026-11-29` [[2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored|Cryptographers form an incident review group as the rumored AI result looks like a post-quantum lattice finding, not an RSA break]]
+- `2026-11-29` [[2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapore|Apple pulls MiniMax's Talkie chatbot worldwide as Singapore seeks to keep access to US chips]]
+- `2026-11-29` [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo|Amazon prepares to sell Trainium AI systems to outside customers, taking on Nvidia directly]]
+- `2026-11-28` [[2026-11-28-november-29-2026-fortune|[November 29, 2026] · [Fortune]]]
+- `2026-11-28` [[2026-11-28-november-28-2026-techcrunch|[November 28, 2026] · [TechCrunch]]]
+- `2026-11-28` [[2026-11-28-pitchbook-s-2027-outlook-bets-on-edge-ai-nuclear-power-and-t|PitchBook's 2027 outlook bets on edge AI, nuclear power and the equipment that keeps data centers running]]
 - `2026-11-28` [[2026-11-28-openai-countersuit-puts-apple-supplier-relationships-under-s|OpenAI countersuit puts Apple supplier relationships under scrutiny]]
+- `2026-11-28` [[2026-11-28-anthropic-s-ipo-creates-lotto-ticket-fortunes-as-staff-look|Anthropic's IPO creates "lotto ticket" fortunes as staff look to cash out and early backers count their gains]]
 - `2026-11-28` [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under|Anthropic rejects allegations that Claude deliberately undermines users' work]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
+- `2026-11-28` [[2026-11-28-anthropic-denies-claude-is-trained-to-sabotage-work-but-admi|Anthropic denies Claude is "trained to sabotage work" but admits limits on its AI-research skills]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-wall-street-journal|[November 25, 2026] · [The Wall Street Journal]]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
 - `2026-11-25` [[2026-11-25-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]

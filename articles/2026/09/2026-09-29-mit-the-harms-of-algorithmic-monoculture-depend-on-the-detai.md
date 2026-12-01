@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-26-research-stanford-hai-algorithmic-monoculture-amplifies-raci
 - 2026-06-29-stanford-ai-hiring-tools-show-racial-bias-that-hides-job-by
+- 2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions
 - 2026-04-04-mit-s-computer-science-and-ai-laboratory-published-findings
-- 2026-04-02-mit-researchers-published-a-testing-framework-that-identifie
-- 2026-09-12-immature-playground-boasting-mathematicians-uneasy-at-openai
+- 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
 embedding_id: 2026-09-29-mit-the-harms-of-algorithmic-monoculture-depend-on-the-detai
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MIT researchers Brian Hedden (Linguistics and Philosophy / EECS / LIDS) and Mani
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-26-research-stanford-hai-algorithmic-monoculture-amplifies-raci]] · [[2026-06-29-stanford-ai-hiring-tools-show-racial-bias-that-hides-job-by]] · [[2026-04-04-mit-s-computer-science-and-ai-laboratory-published-findings]] · [[2026-04-02-mit-researchers-published-a-testing-framework-that-identifie]] · [[2026-09-12-immature-playground-boasting-mathematicians-uneasy-at-openai]]
+**Related:** [[2026-05-26-research-stanford-hai-algorithmic-monoculture-amplifies-raci]] · [[2026-06-29-stanford-ai-hiring-tools-show-racial-bias-that-hides-job-by]] · [[2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions]] · [[2026-04-04-mit-s-computer-science-and-ai-laboratory-published-findings]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]]
 <!-- graph:end -->

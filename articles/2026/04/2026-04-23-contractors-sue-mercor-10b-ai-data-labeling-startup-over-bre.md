@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-04-06-a-supply-chain-security-breach-at-mercor-a-platform-widely-u
 - 2026-04-04-mercor-the-10b-ai-startup-serving-anthropic-openai-and-meta
 - 2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi
-- 2026-05-05-meta-copyright-lawsuit-elevates-ceo-liability-in-ai-training
+- 2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo
 embedding_id: 2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Mercor, the San Francisco-based $10B startup that hires contractors to provide A
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-04-27-4tb-of-voice-data-stolen-from-40-000-ai-contractors-at-merco]] · [[2026-04-06-a-supply-chain-security-breach-at-mercor-a-platform-widely-u]] · [[2026-04-04-mercor-the-10b-ai-startup-serving-anthropic-openai-and-meta]] · [[2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi]] · [[2026-05-05-meta-copyright-lawsuit-elevates-ceo-liability-in-ai-training]]
+**Related:** [[2026-04-27-4tb-of-voice-data-stolen-from-40-000-ai-contractors-at-merco]] · [[2026-04-06-a-supply-chain-security-breach-at-mercor-a-platform-widely-u]] · [[2026-04-04-mercor-the-10b-ai-startup-serving-anthropic-openai-and-meta]] · [[2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi]] · [[2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo]]
 <!-- graph:end -->

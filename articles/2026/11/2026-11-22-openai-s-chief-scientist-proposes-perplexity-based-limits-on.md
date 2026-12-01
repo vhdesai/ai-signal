@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-11-23-november-22-2026-openai
 - 2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo
 - 2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic
-- 2026-09-06-openai-s-chief-scientist-calls-frontier-models-an-alien-mind
+- 2026-11-30-openai-supports-capability-thresholds-but-leaves-enforcement
 embedding_id: 2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on
 event_name: ''
 ---
@@ -40,5 +40,5 @@ In a post Sam Altman called "the most important thing OpenAI has published in a 
 
 **Entities:** [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-23-november-22-2026-openai]] · [[2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic]] · [[2026-09-06-openai-s-chief-scientist-calls-frontier-models-an-alien-mind]]
+**Related:** [[2026-11-23-november-22-2026-openai]] · [[2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic]] · [[2026-11-30-openai-supports-capability-thresholds-but-leaves-enforcement]]
 <!-- graph:end -->

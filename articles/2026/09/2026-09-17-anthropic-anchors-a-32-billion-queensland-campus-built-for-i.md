@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-28-november-29-2026-fortune
 - 2026-07-06-terawulf-announces-anthropic-lease-at-justified-data-campus
 - 2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l
-- 2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale
 embedding_id: 2026-09-17-anthropic-anchors-a-32-billion-queensland-campus-built-for-i
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic signed its first Australian data-center agreement, taking space in the
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-06-terawulf-announces-anthropic-lease-at-justified-data-campus]] · [[2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l]] · [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale]]
+**Related:** [[2026-11-28-november-29-2026-fortune]] · [[2026-07-06-terawulf-announces-anthropic-lease-at-justified-data-campus]] · [[2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l]]
 <!-- graph:end -->

@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-24-november-25-2026-the-wall-street-journal
+- 2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates
 - 2026-11-17-november-16-2026-wall-street-journal
 - 2026-06-01-dell-s-ai-server-surge-underscores-enterprise-demand-for-com
-- 2026-11-16-november-16-2026-pitchbook
 embedding_id: 2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Dell's third-quarter revenue more than doubled to $54.9 billion as AI server rev
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-24-november-25-2026-the-wall-street-journal]] · [[2026-11-17-november-16-2026-wall-street-journal]] · [[2026-06-01-dell-s-ai-server-surge-underscores-enterprise-demand-for-com]] · [[2026-11-16-november-16-2026-pitchbook]]
+**Related:** [[2026-11-24-november-25-2026-the-wall-street-journal]] · [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates]] · [[2026-11-17-november-16-2026-wall-street-journal]] · [[2026-06-01-dell-s-ai-server-surge-underscores-enterprise-demand-for-com]]
 <!-- graph:end -->

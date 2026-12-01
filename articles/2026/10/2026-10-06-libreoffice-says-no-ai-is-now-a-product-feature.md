@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-06-libreoffice-says-no-ai-is-now-a-software-feature
-- 2026-07-25-avoiding-ai-workshops-go-viral-at-public-libraries
-- 2026-05-26-ai-divide-overshadows-cannes-as-fjord-wins-palme-d-or
-- 2026-08-07-software-companies-race-to-reinvent-themselves-as-ai-pressur
-- 2026-08-08-wsj-ai-threatens-existential-reset-for-saas-business-models
+- 2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch
+- 2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar
+- 2026-11-29-november-28-2026-the-information
+- 2026-11-30-november-30-2026-cnbc
 embedding_id: 2026-10-06-libreoffice-says-no-ai-is-now-a-product-feature
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Document Foundation said LibreOffice will not add AI features to its default
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-06-libreoffice-says-no-ai-is-now-a-software-feature]] · [[2026-07-25-avoiding-ai-workshops-go-viral-at-public-libraries]] · [[2026-05-26-ai-divide-overshadows-cannes-as-fjord-wins-palme-d-or]] · [[2026-08-07-software-companies-race-to-reinvent-themselves-as-ai-pressur]] · [[2026-08-08-wsj-ai-threatens-existential-reset-for-saas-business-models]]
+**Related:** [[2026-10-06-libreoffice-says-no-ai-is-now-a-software-feature]] · [[2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch]] · [[2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar]] · [[2026-11-29-november-28-2026-the-information]] · [[2026-11-30-november-30-2026-cnbc]]
 <!-- graph:end -->

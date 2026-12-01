@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-ai-siri
-- 2026-07-31-apple-reportedly-considers-paid-tiers-for-advanced-siri-ai-u
-- 2026-09-20-siri-ai-settlement-website-goes-live-apple-to-pay-some-iphon
-- 2026-07-31-apple-considers-paywalling-heavier-siri-ai-usage-through-icl
+- 2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as
+- 2026-11-30-apple-signs-publisher-partnerships-to-improve-siri-s-current
+- 2026-11-30-november-30-2026-crypto-briefing
 embedding_id: 2026-08-13-apple-in-talks-to-pay-publishers-nine-figure-budget-to-power
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Apple has reached out to publishers about licensing content to provide Siri with
 
 **Entities:** [[Apple]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-ai-siri]] · [[2026-07-31-apple-reportedly-considers-paid-tiers-for-advanced-siri-ai-u]] · [[2026-09-20-siri-ai-settlement-website-goes-live-apple-to-pay-some-iphon]] · [[2026-07-31-apple-considers-paywalling-heavier-siri-ai-usage-through-icl]]
+**Related:** [[2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-ai-siri]] · [[2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as]] · [[2026-11-30-apple-signs-publisher-partnerships-to-improve-siri-s-current]] · [[2026-11-30-november-30-2026-crypto-briefing]]
 <!-- graph:end -->

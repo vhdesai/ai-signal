@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-10-05-unauthorized-agents-create-a-healthcare-governance-concern
 - 2026-11-21-together-ai-discloses-exposure-of-stored-prompt-samples
 - 2026-11-22-policy-authors-call-for-interoperable-ai-safety-practices
-- 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr
+- 2026-11-30-daily-ai-news-digest-november-30-2026
 embedding_id: 2026-11-22-executive-interviews-highlight-ai-era-cyber-disruption-conce
 event_name: ''
 ---
@@ -36,5 +36,5 @@ By Jim VandeHei and Mike Allen. Publication-time exception: Axios displays Novem
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-24-washington-s-message-to-ai-execs-please-shut-up]] · [[2026-10-05-unauthorized-agents-create-a-healthcare-governance-concern]] · [[2026-11-21-together-ai-discloses-exposure-of-stored-prompt-samples]] · [[2026-11-22-policy-authors-call-for-interoperable-ai-safety-practices]] · [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr]]
+**Related:** [[2026-10-24-washington-s-message-to-ai-execs-please-shut-up]] · [[2026-10-05-unauthorized-agents-create-a-healthcare-governance-concern]] · [[2026-11-21-together-ai-discloses-exposure-of-stored-prompt-samples]] · [[2026-11-22-policy-authors-call-for-interoperable-ai-safety-practices]] · [[2026-11-30-daily-ai-news-digest-november-30-2026]]
 <!-- graph:end -->

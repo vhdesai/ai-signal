@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-11-22-november-22-2026-afp
 - 2026-11-15-south-korea-s-top-tax-exam-scorer-admits-cheating-with-ai-da
 - 2026-05-21-cornell-uc-berkeley-1-in-3-college-students-uses-ai-to-compl
-- 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
+- 2026-11-30-the-sat-administrator-said-attackers-gained-access-to-system
 embedding_id: 2026-11-22-ai-cheating-upends-education-south-korea-s-education-ministe
 event_name: ''
 ---
@@ -43,5 +43,5 @@ South Korean Education Minister Choi Kyo-jin resigned Sunday over an AI-assisted
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-22-education-minister-choi-kyo-jin-resigned-sunday-after-critic]] · [[2026-11-22-november-22-2026-afp]] · [[2026-11-15-south-korea-s-top-tax-exam-scorer-admits-cheating-with-ai-da]] · [[2026-05-21-cornell-uc-berkeley-1-in-3-college-students-uses-ai-to-compl]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]]
+**Related:** [[2026-11-22-education-minister-choi-kyo-jin-resigned-sunday-after-critic]] · [[2026-11-22-november-22-2026-afp]] · [[2026-11-15-south-korea-s-top-tax-exam-scorer-admits-cheating-with-ai-da]] · [[2026-05-21-cornell-uc-berkeley-1-in-3-college-students-uses-ai-to-compl]] · [[2026-11-30-the-sat-administrator-said-attackers-gained-access-to-system]]
 <!-- graph:end -->

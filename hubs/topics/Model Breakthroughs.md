@@ -1,13 +1,38 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 3962
+member_count: 3987
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 3962 connected article(s).
+> Auto-generated topic hub. 3987 connected article(s).
 
+- `2026-12-01` [[2026-12-01-december-1-2026-cnbc|[December 1, 2026] · [CNBC]]]
+- `2026-12-01` [[2026-12-01-nvidia-unveils-nemotron-4-open-models-at-gtc-washington-as-h|Nvidia unveils Nemotron 4 open models at GTC Washington as Huang heads to Capitol Hill]]
+- `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-and-expands-its-enterprise-open-m|Nvidia previews Nemotron 4 and expands its enterprise open-model portfolio]]
+- `2026-12-01` [[2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform|Nvidia and SpaceX announce an orbital-computing platform]]
+- `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan|Anthropic publishes its AI-found quantum attack on post-quantum encryption, and cryptographers call it "galactic," not practical]]
+- `2026-11-30` [[2026-11-30-november-30-2026-unite-ai|[November 30, 2026] · [Unite.AI]]]
+- `2026-11-30` [[2026-11-30-december-1-2026-cloudflare|[December 1, 2026] · [Cloudflare]]]
+- `2026-11-30` [[2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a|OpenAI proposes shared capability thresholds and discloses a past training pause]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-nvidia-tightens-gpu-compliance-and-monitoring-requirements|NVIDIA tightens GPU compliance and monitoring requirements]]
+- `2026-11-30` [[2026-11-30-mistral-releases-clipstral-for-shared-image-video-and-text-r|Mistral releases Clipstral for shared image, video, and text retrieval]]
+- `2026-11-30` [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b|Microsoft and UMass Amherst show "unlearned" facts can often be coaxed back out of AI models]]
+- `2026-11-30` [[2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions|MIT models when AI assistance helps—or harms—human decisions]]
+- `2026-11-30` [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c|MIT examines why human–AI teams underperform—and how trust calibration helps]]
+- `2026-11-30` [[2026-11-30-google-separates-search-history-retention-from-ai-training-c|Google separates search-history retention from AI-training consent]]
+- `2026-11-30` [[2026-11-30-google-deepmind-and-molecule-one-s-ai-run-lab-designs-and-te|Google DeepMind and Molecule.one's AI-run lab designs and tests a new drug-relevant chemical reaction in about a month]]
+- `2026-11-30` [[2026-11-30-deepmind-and-an-autonomous-laboratory-report-an-ai-designed|DeepMind and an autonomous laboratory report an AI-designed chemistry reaction]]
+- `2026-11-30` [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface|Cursor becomes Grok Build, with a redesigned agent interface]]
+- `2026-11-30` [[2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-for|Ai2 releases Olmicro, a fully open suite of small models for studying how language models learn]]
+- `2026-11-30` [[2026-11-30-adversarial-tests-expose-limits-of-model-unlearning|Adversarial tests expose limits of model unlearning]]
+- `2026-11-30` [[2026-11-30-ai-guided-chemistry-advances-with-human-intervention-still-e|AI-guided chemistry advances, with human intervention still essential]]
+- `2026-11-30` [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions|AI-assisted cryptography research raises long-term questions—not an immediate encryption emergency]]
+- `2026-11-29` [[2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline|Rocket’s shutdown creates a December 31 migration deadline]]
+- `2026-11-29` [[2026-11-29-in-a-clip-from-walter-isaacson-s-podcast-fei-fei-li-who-in-2|In a clip from Walter Isaacson's podcast, Fei-Fei Li — who in 2018 said weaponizing AI went against her principles and is now AMD's new chief scientist, according to Fortune — said war has always used the latest tools. The shift mirrors a broader warming among AI leaders toward defense work.]]
 - `2026-11-28` [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu|CloudBolt describes pod-level attribution for Kubernetes GPU spending]]
 - `2026-11-28` [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under|Anthropic rejects allegations that Claude deliberately undermines users' work]]
 - `2026-11-25` [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l|On DeepMind's podcast, VP of Research Koray Kavukcuoglu, who leads Gemini development, said AI agents now run experiments on part of the lab's compute themselves, though full recursive self-improvement remains distant. As a safety measure, DeepMind does not reward the models' chain-of-thought during training, so their reasoning stays unfiltered and reviewable in plain language before they act.]]

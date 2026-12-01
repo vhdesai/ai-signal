@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-11-24-november-24-2026-pitchbook
 - 2026-11-09-november-9-2026-dealbook
 - 2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as
-- 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
+- 2026-12-01-december-1-2026-the-information
 embedding_id: 2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud
 event_name: ''
 ---
@@ -43,5 +43,5 @@ The Information reports that Huang must rebuild trust with suppliers and his own
 
 **Entities:** [[Anthropic]] · [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-24-november-24-2026-pitchbook]] · [[2026-11-09-november-9-2026-dealbook]] · [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]]
+**Related:** [[2026-11-24-november-24-2026-pitchbook]] · [[2026-11-09-november-9-2026-dealbook]] · [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]] · [[2026-12-01-december-1-2026-the-information]]
 <!-- graph:end -->

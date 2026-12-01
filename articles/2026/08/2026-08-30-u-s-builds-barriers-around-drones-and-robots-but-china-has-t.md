@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-08-30-u-s-raises-barriers-on-foreign-drones-and-robots-china-s-sca
 - 2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-retai
 - 2026-07-30-beijing-threatens-retaliation-over-u-s-proposal-to-block-chi
-- 2026-07-29-fcc-bars-import-of-chinese-humanoid-robots-and-grid-connecte
 embedding_id: 2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t
 event_name: ''
 ---
@@ -38,5 +37,5 @@ TechCrunch argues Washington's 100% tariffs on Chinese drones and its ban on Chi
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-08-31-the-u-s-is-building-barriers-around-drones-and-robots-but-ch]] · [[2026-08-30-u-s-raises-barriers-on-foreign-drones-and-robots-china-s-sca]] · [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-retai]] · [[2026-07-30-beijing-threatens-retaliation-over-u-s-proposal-to-block-chi]] · [[2026-07-29-fcc-bars-import-of-chinese-humanoid-robots-and-grid-connecte]]
+**Related:** [[2026-08-31-the-u-s-is-building-barriers-around-drones-and-robots-but-ch]] · [[2026-08-30-u-s-raises-barriers-on-foreign-drones-and-robots-china-s-sca]] · [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-retai]] · [[2026-07-30-beijing-threatens-retaliation-over-u-s-proposal-to-block-chi]]
 <!-- graph:end -->

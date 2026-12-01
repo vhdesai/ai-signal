@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-30-google-separates-saved-search-history-from-generative-ai-tra
+- 2026-11-30-google-separates-search-history-retention-from-ai-training-c
 - 2026-08-12-amazon-will-train-on-twitch-streamers-content-by-default-unl
 - 2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us
 - 2026-06-03-uk-orders-google-to-allow-publishers-to-opt-out-of-ai-scrapi
-- 2026-08-12-amazon-confirms-training-ai-on-twitch-livestreams-users-opte
-- 2026-07-25-avoiding-ai-workshops-go-viral-at-public-libraries
 embedding_id: 2026-07-06-if-you-use-google-you-re-training-its-ai-here-s-how-to-opt-o
 event_name: ''
 ---
@@ -38,5 +38,5 @@ TechCrunch reported that Google's privacy settings now enable broader use of use
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-12-amazon-will-train-on-twitch-streamers-content-by-default-unl]] · [[2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us]] · [[2026-06-03-uk-orders-google-to-allow-publishers-to-opt-out-of-ai-scrapi]] · [[2026-08-12-amazon-confirms-training-ai-on-twitch-livestreams-users-opte]] · [[2026-07-25-avoiding-ai-workshops-go-viral-at-public-libraries]]
+**Related:** [[2026-11-30-google-separates-saved-search-history-from-generative-ai-tra]] · [[2026-11-30-google-separates-search-history-retention-from-ai-training-c]] · [[2026-08-12-amazon-will-train-on-twitch-streamers-content-by-default-unl]] · [[2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us]] · [[2026-06-03-uk-orders-google-to-allow-publishers-to-opt-out-of-ai-scrapi]]
 <!-- graph:end -->

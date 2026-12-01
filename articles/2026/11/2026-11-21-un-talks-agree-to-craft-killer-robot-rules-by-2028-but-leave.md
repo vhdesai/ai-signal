@@ -29,10 +29,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
 - 2026-09-21-un-science-panel-no-assurance-humans-will-keep-control-over
 - 2026-09-21-openai-and-anthropic-neared-a-legally-binding-deal-to-stress
 - 2026-09-21-un-publishes-first-thematic-brief-warning-governments-to-rei
-- 2026-09-23-altman-and-amodei-brief-the-un-security-council-on-frontier
 embedding_id: 2026-11-21-un-talks-agree-to-craft-killer-robot-rules-by-2028-but-leave
 event_name: ''
 ---
@@ -46,5 +46,5 @@ Talks under the UN Convention on Certain Conventional Weapons ended in Geneva on
 
 **Entities:** [[Anthropic]] · [[Databricks]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-21-un-science-panel-no-assurance-humans-will-keep-control-over]] · [[2026-09-21-openai-and-anthropic-neared-a-legally-binding-deal-to-stress]] · [[2026-09-21-un-publishes-first-thematic-brief-warning-governments-to-rei]] · [[2026-09-23-altman-and-amodei-brief-the-un-security-council-on-frontier]]
+**Related:** [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-09-21-un-science-panel-no-assurance-humans-will-keep-control-over]] · [[2026-09-21-openai-and-anthropic-neared-a-legally-binding-deal-to-stress]] · [[2026-09-21-un-publishes-first-thematic-brief-warning-governments-to-rei]]
 <!-- graph:end -->

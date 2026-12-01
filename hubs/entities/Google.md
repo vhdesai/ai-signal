@@ -1,13 +1,42 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 1925
+member_count: 1954
 ---
 
 # Google
 
-> Auto-generated entity hub. 1925 connected article(s).
+> Auto-generated entity hub. 1954 connected article(s).
 
+- `2026-12-01` [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro|OpenAI struggles to close its latest funding round as Anthropic's stock jumps 16% after its safety pledge]]
+- `2026-12-01` [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us|Google prepares chat-targeted ads in Gemini while letting users keep Search history without feeding AI training]]
+- `2026-11-30` [[2026-11-30-november-30-2026-the-wall-street-journal|[November 30, 2026] · [The Wall Street Journal]]]
+- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
+- `2026-11-30` [[2026-11-30-november-29-2026-the-decoder|[November 29, 2026] · [The Decoder]]]
+- `2026-11-30` [[2026-11-30-december-1-2026-the-bureau-of-investigative-journalism|[December 1, 2026] · [The Bureau of Investigative Journalism]]]
+- `2026-11-30` [[2026-11-30-tencent-launches-chatterfly-as-a-cross-platform-voice-interf|Tencent launches Chatterfly as a cross-platform voice interface]]
+- `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
+- `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b|Microsoft and UMass Amherst show "unlearned" facts can often be coaxed back out of AI models]]
+- `2026-11-30` [[2026-11-30-google-separates-search-history-retention-from-ai-training-c|Google separates search-history retention from AI-training consent]]
+- `2026-11-30` [[2026-11-30-google-separates-saved-search-history-from-generative-ai-tra|Google separates saved search history from generative-AI training consent]]
+- `2026-11-30` [[2026-11-30-google-deepmind-and-molecule-one-s-ai-run-lab-designs-and-te|Google DeepMind and Molecule.one's AI-run lab designs and tests a new drug-relevant chemical reaction in about a month]]
+- `2026-11-30` [[2026-11-30-deepmind-and-an-autonomous-laboratory-report-an-ai-designed|DeepMind and an autonomous laboratory report an AI-designed chemistry reaction]]
+- `2026-11-30` [[2026-11-30-data-center-pushback-spreads-as-queensland-pauses-anthropic|Data-center pushback spreads as Queensland pauses Anthropic's Australian campus and Google is halted in Belgium]]
+- `2026-11-30` [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface|Cursor becomes Grok Build, with a redesigned agent interface]]
+- `2026-11-30` [[2026-11-30-anthropic-and-other-frontier-labs-court-biotechs-for-drug-da|Anthropic and other frontier labs court biotechs for drug data, but the biotechs are reluctant to share]]
+- `2026-11-30` [[2026-11-30-amazon-takes-agent-collaboration-into-documents-spreadsheets|Amazon takes agent collaboration into documents, spreadsheets and presentations]]
+- `2026-11-30` [[2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch|AWS launches agent-native Quick Docs, Sheets and Slides to challenge Microsoft 365 and Google Workspace]]
+- `2026-11-30` [[2026-11-30-ai-guided-chemistry-advances-with-human-intervention-still-e|AI-guided chemistry advances, with human intervention still essential]]
+- `2026-11-29` [[2026-11-29-november-28-2026-the-information|[November 28, 2026] · [The Information]]]
+- `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
+- `2026-11-29` [[2026-11-29-google-clarifies-account-suspension-was-a-security-false-pos|Google clarifies account suspension was a security false positive, not AI usage]]
+- `2026-11-29` [[2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapore|Apple pulls MiniMax's Talkie chatbot worldwide as Singapore seeks to keep access to US chips]]
+- `2026-11-29` [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo|Amazon prepares to sell Trainium AI systems to outside customers, taking on Nvidia directly]]
+- `2026-11-29` [[2026-11-29-ai-agents-become-the-new-front-door-a-record-black-friday-fo|AI agents become the new front door: a record Black Friday for agent shopping and Google's plan to make Search a personal agent]]
+- `2026-11-28` [[2026-11-28-november-29-2026-fortune|[November 29, 2026] · [Fortune]]]
+- `2026-11-28` [[2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar|Google's new rules for AI agents in Gmail and Workspace spark a backlash from customers and developers]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
 - `2026-11-25` [[2026-11-25-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]

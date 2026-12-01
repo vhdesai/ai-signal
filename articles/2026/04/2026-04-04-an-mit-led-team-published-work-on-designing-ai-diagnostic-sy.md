@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-03-28-mit-researchers-published-findings-on-a-new-training-approac
+- 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
 - 2026-08-04-mit-study-benefits-of-medical-ai-assistance-vary-sharply-by
 - 2026-05-02-hotharvard-study-ai-outperformed-two-human-er-doctors-on-dia
 - 2026-08-04-mit-finds-medical-ai-benefits-vary-sharply-by-user-expertise
-- 2026-04-02-mit-researchers-published-a-testing-framework-that-identifie
 embedding_id: 2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy
 event_name: ''
 ---
@@ -37,5 +37,5 @@ An MIT-led team published work on designing AI diagnostic systems that are expli
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-03-28-mit-researchers-published-findings-on-a-new-training-approac]] · [[2026-08-04-mit-study-benefits-of-medical-ai-assistance-vary-sharply-by]] · [[2026-05-02-hotharvard-study-ai-outperformed-two-human-er-doctors-on-dia]] · [[2026-08-04-mit-finds-medical-ai-benefits-vary-sharply-by-user-expertise]] · [[2026-04-02-mit-researchers-published-a-testing-framework-that-identifie]]
+**Related:** [[2026-03-28-mit-researchers-published-findings-on-a-new-training-approac]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-08-04-mit-study-benefits-of-medical-ai-assistance-vary-sharply-by]] · [[2026-05-02-hotharvard-study-ai-outperformed-two-human-er-doctors-on-dia]] · [[2026-08-04-mit-finds-medical-ai-benefits-vary-sharply-by-user-expertise]]
 <!-- graph:end -->

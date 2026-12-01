@@ -1,13 +1,25 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1236
+member_count: 1248
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1236 connected article(s).
+> Auto-generated entity hub. 1248 connected article(s).
 
+- `2026-12-01` [[2026-12-01-december-1-2026-business-insider|[December 1, 2026] · [Business Insider]]]
+- `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-and-expands-its-enterprise-open-m|Nvidia previews Nemotron 4 and expands its enterprise open-model portfolio]]
+- `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
+- `2026-11-30` [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor|OpenAI joins Anthropic's call to pace AI but offers no enforcement, as critics cry "regulatory capture"]]
+- `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
+- `2026-11-30` [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b|Microsoft and UMass Amherst show "unlearned" facts can often be coaxed back out of AI models]]
+- `2026-11-30` [[2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions|MIT models when AI assistance helps—or harms—human decisions]]
+- `2026-11-30` [[2026-11-30-amazon-takes-agent-collaboration-into-documents-spreadsheets|Amazon takes agent collaboration into documents, spreadsheets and presentations]]
+- `2026-11-30` [[2026-11-30-adversarial-tests-expose-limits-of-model-unlearning|Adversarial tests expose limits of model unlearning]]
+- `2026-11-30` [[2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch|AWS launches agent-native Quick Docs, Sheets and Slides to challenge Microsoft 365 and Google Workspace]]
+- `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
 - `2026-11-25` [[2026-11-25-november-25-2026-dealbook|[November 25, 2026] · [DealBook]]]

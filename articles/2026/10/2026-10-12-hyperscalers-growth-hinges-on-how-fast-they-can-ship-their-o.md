@@ -26,9 +26,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-30-synopsys-and-amazon-sign-a-1b-multi-year-custom-silicon-deal
+- 2026-11-30-november-30-2026-stocktwits
 - 2026-08-10-hyperscalers-commit-close-to-2-trillion-to-lock-in-ai-hardwa
 - 2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening
-- 2026-09-11-amazon-s-expanded-nvidia-agreement-takes-its-gpu-commitment
 embedding_id: 2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o
 event_name: ''
 ---
@@ -42,5 +42,5 @@ PitchBook argues the shift from chatbots to autonomous agents is increasing comp
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-30-synopsys-and-amazon-sign-a-1b-multi-year-custom-silicon-deal]] · [[2026-08-10-hyperscalers-commit-close-to-2-trillion-to-lock-in-ai-hardwa]] · [[2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening]] · [[2026-09-11-amazon-s-expanded-nvidia-agreement-takes-its-gpu-commitment]]
+**Related:** [[2026-09-30-synopsys-and-amazon-sign-a-1b-multi-year-custom-silicon-deal]] · [[2026-11-30-november-30-2026-stocktwits]] · [[2026-08-10-hyperscalers-commit-close-to-2-trillion-to-lock-in-ai-hardwa]] · [[2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening]]
 <!-- graph:end -->

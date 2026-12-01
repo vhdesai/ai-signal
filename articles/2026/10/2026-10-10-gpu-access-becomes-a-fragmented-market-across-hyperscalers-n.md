@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-10-10-nvidia-gpu-access-becomes-a-fragmented-procurement-market-ac
 - 2026-07-02-nvidia-bets-on-neoclouds-with-a-gpu-financing-platform-strat
 - 2026-08-16-nvidia-s-500b-vendor-financing-draws-investor-scrutiny-as-ba
-- 2026-08-11-nvidia-and-wall-street-firms-assemble-a-500b-ai-infrastructu
+- 2026-12-01-december-1-2026-pitchbook
 embedding_id: 2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n
 event_name: ''
 ---
@@ -39,5 +39,5 @@ CNBC reported that companies seeking Nvidia GPUs now navigate a growing supplier
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-10-nvidia-gpu-access-becomes-a-fragmented-procurement-market-ac]] · [[2026-07-02-nvidia-bets-on-neoclouds-with-a-gpu-financing-platform-strat]] · [[2026-08-16-nvidia-s-500b-vendor-financing-draws-investor-scrutiny-as-ba]] · [[2026-08-11-nvidia-and-wall-street-firms-assemble-a-500b-ai-infrastructu]]
+**Related:** [[2026-10-10-nvidia-gpu-access-becomes-a-fragmented-procurement-market-ac]] · [[2026-07-02-nvidia-bets-on-neoclouds-with-a-gpu-financing-platform-strat]] · [[2026-08-16-nvidia-s-500b-vendor-financing-draws-investor-scrutiny-as-ba]] · [[2026-12-01-december-1-2026-pitchbook]]
 <!-- graph:end -->

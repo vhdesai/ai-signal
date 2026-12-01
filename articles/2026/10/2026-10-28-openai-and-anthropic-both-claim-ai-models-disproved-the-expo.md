@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-10-28-openai-and-anthropic-independently-claim-to-disprove-the-exp
 - 2026-11-06-lab-says-an-unreleased-anthropic-model-helped-prove-a-quantu
 - 2026-11-06-research-lab-says-an-unreleased-anthropic-model-helped-prove
+- 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
 - 2026-07-07-why-the-rise-of-open-source-ai-isn-t-hurting-anthropic-yet
-- 2026-10-25-new-openai-s-reported-enterprise-discounts-sharpen-competiti
 embedding_id: 2026-10-28-openai-and-anthropic-both-claim-ai-models-disproved-the-expo
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI said its models found an algorithm faster than the exponential time hypot
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-28-openai-and-anthropic-independently-claim-to-disprove-the-exp]] · [[2026-11-06-lab-says-an-unreleased-anthropic-model-helped-prove-a-quantu]] · [[2026-11-06-research-lab-says-an-unreleased-anthropic-model-helped-prove]] · [[2026-07-07-why-the-rise-of-open-source-ai-isn-t-hurting-anthropic-yet]] · [[2026-10-25-new-openai-s-reported-enterprise-discounts-sharpen-competiti]]
+**Related:** [[2026-10-28-openai-and-anthropic-independently-claim-to-disprove-the-exp]] · [[2026-11-06-lab-says-an-unreleased-anthropic-model-helped-prove-a-quantu]] · [[2026-11-06-research-lab-says-an-unreleased-anthropic-model-helped-prove]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-07-07-why-the-rise-of-open-source-ai-isn-t-hurting-anthropic-yet]]
 <!-- graph:end -->

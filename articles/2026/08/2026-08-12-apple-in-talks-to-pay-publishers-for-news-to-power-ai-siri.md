@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-an-ai-sir
 - 2026-08-13-apple-in-talks-to-pay-publishers-nine-figure-budget-to-power
-- 2026-09-29-the-information-google-tests-paying-100-digital-publishers-f
-- 2026-09-20-siri-ai-settlement-website-goes-live-apple-to-pay-some-iphon
-- 2026-07-31-apple-reportedly-considers-paid-tiers-for-advanced-siri-ai-u
+- 2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as
+- 2026-11-30-november-30-2026-crypto-briefing
+- 2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu
 embedding_id: 2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-ai-siri
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Apple has approached major publishers about multiyear licensing deals, reportedl
 
 **Entities:** [[Apple]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-an-ai-sir]] · [[2026-08-13-apple-in-talks-to-pay-publishers-nine-figure-budget-to-power]] · [[2026-09-29-the-information-google-tests-paying-100-digital-publishers-f]] · [[2026-09-20-siri-ai-settlement-website-goes-live-apple-to-pay-some-iphon]] · [[2026-07-31-apple-reportedly-considers-paid-tiers-for-advanced-siri-ai-u]]
+**Related:** [[2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-an-ai-sir]] · [[2026-08-13-apple-in-talks-to-pay-publishers-nine-figure-budget-to-power]] · [[2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as]] · [[2026-11-30-november-30-2026-crypto-briefing]] · [[2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu]]
 <!-- graph:end -->
