@@ -8,8 +8,8 @@ title: Bankrupt Character.AI's proposed asset sale, scheduled for auction Tuesda
 date: '2026-12-01'
 source: 'Source: Fortune'
 url_original: null
-url_canonical: https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-01_065223_Inbox_ClawPilot - Daily AI News Digest
   - December 1, 2026.md
 content_hash: f1bfc1c2c5440c8a8406f235af5db6d5ae01f2fdcec12b1377d6a4cadc82840f

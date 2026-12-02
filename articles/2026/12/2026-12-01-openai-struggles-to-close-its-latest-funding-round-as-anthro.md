@@ -6,8 +6,8 @@ date: '2026-12-01'
 source: '[Reuters]; [December 1, 2026] · [DealBook]; [November 30, 2026] · [The Wall
   Street Journal]; [November 30, 2026] · [The Information]'
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=OpenRouter+Google+Anthropic
-url_canonical: https://finance.yahoo.com/technology/ai/articles/biggest-loser-anthropics-ipo-sam-085423316.html?fr=sycsrp_catchall
-url_status: repaired
+url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=OpenRouter+Google+Anthropic
+url_status: broken
 digest_source: digests\raw\2026-12-01_070900_Inbox_Daily AI News Digest - December
   1, 2026.md
 content_hash: 198e7863ea3fa6e96b9b8748b9b178645ff004593856e6133a655a81565cf2c9

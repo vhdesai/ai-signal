@@ -5,8 +5,8 @@ title: AWS brings Anthropic's Claude on-premises for the first time, with hardwa
 date: '2026-12-01'
 source: '[TechCrunch]'
 url_original: null
-url_canonical: https://www.gate.com/news/detail/aws-makes-anthropic-claude-available-on-premises-for-first-time-25998141
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-01_070900_Inbox_Daily AI News Digest - December
   1, 2026.md
 content_hash: c6f935cc3c29b41da33336ab15afbc65b6fdc860a7b11fa49163a5043454d8ec

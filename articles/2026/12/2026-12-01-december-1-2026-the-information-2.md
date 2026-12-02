@@ -4,8 +4,8 @@ title: '[December 1, 2026] · [The Information]'
 date: '2026-12-01'
 source: '[WSJ Pro Cybersecurity]'
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=China+export+controls+robots
-url_canonical: https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039
-url_status: repaired
+url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=China+export+controls+robots
+url_status: broken
 digest_source: digests\raw\2026-12-01_070629_Final-Daily-AI-News-Digest.md
 content_hash: b5ccc095c68cdbe1a23109eb598cb6db3fe8780dbdbb8d38206af2c86280d7c6
 normalized_title_hash: f9ae0ce5816ef15b

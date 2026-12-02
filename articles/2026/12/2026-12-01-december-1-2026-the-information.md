@@ -4,8 +4,8 @@ title: '[December 1, 2026] · [The Information]'
 date: '2026-12-01'
 source: '[CNBC]'
 url_original: https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168
-url_canonical: https://www.cnbc.com/2026/04/09/military-draft-registration-automatic-iran-war.html
-url_status: repaired
+url_canonical: https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168
+url_status: broken
 digest_source: digests\raw\2026-12-01_070629_Final-Daily-AI-News-Digest.md
 content_hash: f7ebfd89f98555b21b5e20bea7ec146d752edee3800151cd4b3cdec9bb5d5912
 normalized_title_hash: f9ae0ce5816ef15b

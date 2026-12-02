@@ -5,8 +5,8 @@ date: '2026-12-01'
 source: '[The Information]; [November 30, 2026] · [Business Insider]; [November 30,
   2026] · [Cursor Community Forum]'
 url_original: null
-url_canonical: https://thenextweb.com/news/grok-build-cursor-rename-spacexsi-agents-window
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-01_070900_Inbox_Daily AI News Digest - December
   1, 2026.md
 content_hash: 716b6edb2dd96f5d83c11d8059c4e29781c432cf1db71009affddda5a746c937

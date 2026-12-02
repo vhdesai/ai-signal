@@ -5,8 +5,8 @@ title: Google prepares chat-targeted ads in Gemini while letting users keep Sear
 date: '2026-12-01'
 source: '[The Bureau of Investigative Journalism]; [November 30, 2026] · [TechCrunch]'
 url_original: null
-url_canonical: https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-01_070900_Inbox_Daily AI News Digest - December
   1, 2026.md
 content_hash: 7a68363821705ddd3e1ee69b2eb0f855a118754c083d0b6aa38130d3dcc1715b
