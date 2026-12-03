@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-11-30-data-center-pushback-spreads-as-queensland-pauses-anthropic
 - 2026-11-07-november-7-2026-techradar-via-yahoo-finance
 - 2026-11-06-november-6-2026-wall-street-journal
-- 2026-11-08-november-8-2026-financial-times-via-yahoo-finance
 embedding_id: 2026-11-28-november-29-2026-fortune
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Queensland ordered a 60-business-day pause on the planned 1.44-gigawatt Western 
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-30-data-center-pushback-spreads-as-queensland-pauses-anthropic]] · [[2026-11-07-november-7-2026-techradar-via-yahoo-finance]] · [[2026-11-06-november-6-2026-wall-street-journal]] · [[2026-11-08-november-8-2026-financial-times-via-yahoo-finance]]
+**Related:** [[2026-11-30-data-center-pushback-spreads-as-queensland-pauses-anthropic]] · [[2026-11-07-november-7-2026-techradar-via-yahoo-finance]] · [[2026-11-06-november-6-2026-wall-street-journal]]
 <!-- graph:end -->

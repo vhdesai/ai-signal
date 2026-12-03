@@ -23,10 +23,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-02-december-3-2026-dealbook-2
+- 2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
-- 2026-12-01-december-1-2026-the-information
-- 2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur
-- 2026-12-01-december-2-2026-dealbook
+- 2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we
 embedding_id: 2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Jensen Huang answered House Foreign Affairs and China Select Committee questions
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-01-december-1-2026-the-information]] · [[2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur]] · [[2026-12-01-december-2-2026-dealbook]]
+**Related:** [[2026-12-02-december-3-2026-dealbook-2]] · [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we]]
 <!-- graph:end -->

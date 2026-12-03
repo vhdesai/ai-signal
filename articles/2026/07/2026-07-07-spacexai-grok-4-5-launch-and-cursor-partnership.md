@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-08-spacexai-launches-grok-4-5-for-coding-and-agentic-tasks
 - 2026-07-08-spacexai-sets-grok-4-5-public-release-for-thursday-joint-cur
+- 2026-12-03-openai-and-spacex-reach-deal-to-keep-openai-models-in-grok-b
 - 2026-07-08-spacexai-ships-grok-4-5-for-coding-and-agentic-workloads
 - 2026-07-10-xai-spacexai-ships-grok-4-5-for-coding-and-agentic-work
-- 2026-07-08-xai-ships-grok-4-5-aimed-squarely-at-coding-and-agentic-work
 embedding_id: 2026-07-07-spacexai-grok-4-5-launch-and-cursor-partnership
 event_name: ''
 ---
@@ -40,5 +40,5 @@ SpaceXAI plans to release Grok 4.5 on the same day as OpenAI's GPT-5.6 launch. T
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-08-spacexai-launches-grok-4-5-for-coding-and-agentic-tasks]] · [[2026-07-08-spacexai-sets-grok-4-5-public-release-for-thursday-joint-cur]] · [[2026-07-08-spacexai-ships-grok-4-5-for-coding-and-agentic-workloads]] · [[2026-07-10-xai-spacexai-ships-grok-4-5-for-coding-and-agentic-work]] · [[2026-07-08-xai-ships-grok-4-5-aimed-squarely-at-coding-and-agentic-work]]
+**Related:** [[2026-07-08-spacexai-launches-grok-4-5-for-coding-and-agentic-tasks]] · [[2026-07-08-spacexai-sets-grok-4-5-public-release-for-thursday-joint-cur]] · [[2026-12-03-openai-and-spacex-reach-deal-to-keep-openai-models-in-grok-b]] · [[2026-07-08-spacexai-ships-grok-4-5-for-coding-and-agentic-workloads]] · [[2026-07-10-xai-spacexai-ships-grok-4-5-for-coding-and-agentic-work]]
 <!-- graph:end -->

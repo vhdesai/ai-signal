@@ -28,10 +28,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-12-apple-escalates-trade-secret-suit-against-openai-next-siri-t
+- 2026-12-02-after-research-by-consumer-group-us-pirg-and-a-campaign-by-m
 - 2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors
 - 2026-08-10-beijing-forces-bytedance-alibaba-and-tencent-to-pull-ai-comp
 - 2026-08-10-apple-briefly-posts-then-pulls-a-guide-for-connecting-siri-t
-- 2026-07-31-openai-disrupts-cambodia-based-scam-operation-using-chatgpt
 embedding_id: 2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapore
 event_name: ''
 ---
@@ -45,5 +45,5 @@ Apple has removed Talkie, a popular chatbot app from Chinese AI company MiniMax,
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Google]] · [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-07-12-apple-escalates-trade-secret-suit-against-openai-next-siri-t]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]] · [[2026-08-10-beijing-forces-bytedance-alibaba-and-tencent-to-pull-ai-comp]] · [[2026-08-10-apple-briefly-posts-then-pulls-a-guide-for-connecting-siri-t]] · [[2026-07-31-openai-disrupts-cambodia-based-scam-operation-using-chatgpt]]
+**Related:** [[2026-07-12-apple-escalates-trade-secret-suit-against-openai-next-siri-t]] · [[2026-12-02-after-research-by-consumer-group-us-pirg-and-a-campaign-by-m]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]] · [[2026-08-10-beijing-forces-bytedance-alibaba-and-tencent-to-pull-ai-comp]] · [[2026-08-10-apple-briefly-posts-then-pulls-a-guide-for-connecting-siri-t]]
 <!-- graph:end -->

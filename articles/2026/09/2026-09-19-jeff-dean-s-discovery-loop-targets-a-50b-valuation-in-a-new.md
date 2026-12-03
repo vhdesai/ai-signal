@@ -44,7 +44,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-13-jeff-dean-s-discovery-loop-startup-raising-at-11-figure-valu
 - 2026-09-13-jeff-dean-s-stealth-ai-startup-identified-as-discovery-loop
+- 2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a
 - 2026-09-11-jeff-dean-reportedly-raising-for-new-ai-startup-at-50b-valua
+- 2026-12-02-december-3-2026-pitchbook
 embedding_id: 2026-09-19-jeff-dean-s-discovery-loop-targets-a-50b-valuation-in-a-new
 event_name: ''
 ---
@@ -58,5 +60,5 @@ Former Google chief scientist Jeff Dean is reported to be raising new capital fo
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-13-jeff-dean-s-discovery-loop-startup-raising-at-11-figure-valu]] · [[2026-09-13-jeff-dean-s-stealth-ai-startup-identified-as-discovery-loop]] · [[2026-09-11-jeff-dean-reportedly-raising-for-new-ai-startup-at-50b-valua]]
+**Related:** [[2026-08-13-jeff-dean-s-discovery-loop-startup-raising-at-11-figure-valu]] · [[2026-09-13-jeff-dean-s-stealth-ai-startup-identified-as-discovery-loop]] · [[2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a]] · [[2026-09-11-jeff-dean-reportedly-raising-for-new-ai-startup-at-50b-valua]] · [[2026-12-02-december-3-2026-pitchbook]]
 <!-- graph:end -->

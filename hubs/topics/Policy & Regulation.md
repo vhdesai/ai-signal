@@ -1,17 +1,28 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2594
+member_count: 2605
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2594 connected article(s).
+> Auto-generated topic hub. 2605 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-2-2026-the-guardian|[December 2, 2026] · [The Guardian]]]
+- `2026-12-03` [[2026-12-03-december-2-2026-techcrunch|[December 2, 2026] · [TechCrunch]]]
+- `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
 - `2026-12-02` [[2026-12-02-december-1-2026-dealbook|[December 1, 2026] · [DealBook]]]
+- `2026-12-02` [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h|UK AI Security Institute finds frontier models are getting harder to monitor, as Perplexity details fending off an autonomous AI attacker]]
+- `2026-12-02` [[2026-12-02-sanders-declares-ai-a-national-emergency-as-schiff-unveils-a|Sanders declares AI a "national emergency" as Schiff unveils a bill to put safety monitors inside AI labs]]
 - `2026-12-02` [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate|Pressure for AI rules spreads from Sacramento to the Senate floor as Anthropic doubles down]]
+- `2026-12-02` [[2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker|Perplexity details how it repelled an autonomous AI attacker]]
+- `2026-12-02` [[2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we|Lawmakers say Jensen Huang acknowledged some Nvidia chips were diverted to China]]
+- `2026-12-02` [[2026-12-02-gemini-becomes-chinese-labs-hottest-distillation-target-afte|Gemini becomes Chinese labs' hottest distillation target after OpenAI and Anthropic crack down]]
 - `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
 - `2026-12-02` [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o|Anthropic doubles down on federal AI rules and details its own pacing commitments]]
+- `2026-12-02` [[2026-12-02-after-research-by-consumer-group-us-pirg-and-a-campaign-by-m|After research by consumer group US PIRG and a campaign by more than 150 groups and experts, Amazon is removing AI chatbot toys from its store unless the brands are pre-approved and meet additional safety and privacy requirements. The U.S. has no federal rules for AI in toys.]]
 - `2026-12-02` [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t|AI-powered hacking accelerates: OpenAI's newest models beat the UK's toughest cyber range as attackers use AI frameworks in the wild]]
 - `2026-12-01` [[2026-12-01-december-2-2026-cio-dive|[December 2, 2026] · [CIO Dive]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-the-information-2|[December 1, 2026] · [The Information]]]

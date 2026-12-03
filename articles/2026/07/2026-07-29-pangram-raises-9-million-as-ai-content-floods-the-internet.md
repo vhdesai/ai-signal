@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-07-22-substack-adds-ai-writing-detection-for-posts-notes-and-comme
 - 2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou
 - 2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation
-- 2026-08-17-wispr-raises-280m-at-a-2b-valuation-expanding-beyond-dictati
+- 2026-12-01-bankrupt-character-ai-poised-to-sell-user-data-for-10m-to-an
 embedding_id: 2026-07-29-pangram-raises-9-million-as-ai-content-floods-the-internet
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Pangram raised $9 million and launched Pangram 4, a new AI text-detection model,
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-02-pangram-s-max-spero-on-why-ai-detection-is-harder-than-real]] · [[2026-07-22-substack-adds-ai-writing-detection-for-posts-notes-and-comme]] · [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou]] · [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]] · [[2026-08-17-wispr-raises-280m-at-a-2b-valuation-expanding-beyond-dictati]]
+**Related:** [[2026-09-02-pangram-s-max-spero-on-why-ai-detection-is-harder-than-real]] · [[2026-07-22-substack-adds-ai-writing-detection-for-posts-notes-and-comme]] · [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou]] · [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]] · [[2026-12-01-bankrupt-character-ai-poised-to-sell-user-data-for-10m-to-an]]
 <!-- graph:end -->

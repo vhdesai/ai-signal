@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t
 - 2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply
 - 2026-12-01-december-2-2026-cio-dive
-- 2026-11-17-november-17-2026-openai
+- 2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder
 embedding_id: 2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h
 event_name: ''
 ---
@@ -39,5 +39,5 @@ GPT-6.2 Astra completed AISI’s “Zero Energy” simulated attack range in 12 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]] · [[2026-12-01-december-2-2026-cio-dive]] · [[2026-11-17-november-17-2026-openai]]
+**Related:** [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]] · [[2026-12-01-december-2-2026-cio-dive]] · [[2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder]]
 <!-- graph:end -->

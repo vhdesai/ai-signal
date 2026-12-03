@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-07-28-china-rejects-u-s-claims-that-chinese-ai-firms-are-stealing
 - 2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models
 - 2026-08-07-bytedance-reportedly-pre-training-a-model-of-up-to-10-trilli
-- 2026-05-18-china-s-ai-self-correction-bytedance-cuts-30-of-doubao-proje
+- 2026-12-02-gemini-becomes-chinese-labs-hottest-distillation-target-afte
 embedding_id: 2026-08-05-bytedance-founder-rules-out-distillation-on-ai-models
 event_name: ''
 ---
@@ -39,5 +39,5 @@ ByteDance founder Zhang Yiming told employees that the company will not resort t
 
 **Entities:** [[ByteDance]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-28-china-rejects-u-s-claims-that-chinese-ai-firms-are-stealing]] · [[2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models]] · [[2026-08-07-bytedance-reportedly-pre-training-a-model-of-up-to-10-trilli]] · [[2026-05-18-china-s-ai-self-correction-bytedance-cuts-30-of-doubao-proje]]
+**Related:** [[2026-07-28-china-rejects-u-s-claims-that-chinese-ai-firms-are-stealing]] · [[2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models]] · [[2026-08-07-bytedance-reportedly-pre-training-a-model-of-up-to-10-trilli]] · [[2026-12-02-gemini-becomes-chinese-labs-hottest-distillation-target-afte]]
 <!-- graph:end -->

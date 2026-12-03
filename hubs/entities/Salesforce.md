@@ -1,13 +1,18 @@
 ---
 type: entity-hub
 hub: Salesforce
-member_count: 111
+member_count: 116
 ---
 
 # Salesforce
 
-> Auto-generated entity hub. 111 connected article(s).
+> Auto-generated entity hub. 116 connected article(s).
 
+- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-2|[December 3, 2026] · [The Wall Street Journal]]]
+- `2026-12-02` [[2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but|Salesforce brings its CRM into ChatGPT with "ChatGPTforce," but its stock sinks as Snowflake rides AI demand]]
+- `2026-12-02` [[2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce|OpenAI and Salesforce expand partnership with "ChatGPTforce"]]
+- `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
 - `2026-11-29` [[2026-11-29-big-week-for-the-ai-trade-aws-re-invent-nvidia-s-gtc-in-wash|big week for the AI trade: AWS re:Invent, Nvidia's GTC in Washington and Salesforce earnings amid "SaaSpocalypse" fears]]
 - `2026-11-29` [[2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund|Vibe-coding startup Rocket New will shut down after its funding round collapsed]]
 - `2026-11-29` [[2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapore|Apple pulls MiniMax's Talkie chatbot worldwide as Singapore seeks to keep access to US chips]]

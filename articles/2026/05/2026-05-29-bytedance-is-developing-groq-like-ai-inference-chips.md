@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-29-china-s-bytedance-developing-ai-chips-modeled-on-nvidia-part
+- 2026-12-03-december-2-2026-the-information-2
 - 2026-05-26-bytedance-offers-core-ai-team-special-equity-to-fend-off-poa
 - 2026-05-26-breakinghot-qualcomm-strikes-ai-asic-supply-deal-with-byteda
-- 2026-08-20-nvidia-plots-china-comeback-with-new-u-s-compliant-ai-chip
 embedding_id: 2026-05-29-bytedance-is-developing-groq-like-ai-inference-chips
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Information reported that ByteDance is developing a new AI inference chip wi
 
 **Entities:** [[ByteDance]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-29-china-s-bytedance-developing-ai-chips-modeled-on-nvidia-part]] · [[2026-05-26-bytedance-offers-core-ai-team-special-equity-to-fend-off-poa]] · [[2026-05-26-breakinghot-qualcomm-strikes-ai-asic-supply-deal-with-byteda]] · [[2026-08-20-nvidia-plots-china-comeback-with-new-u-s-compliant-ai-chip]]
+**Related:** [[2026-05-29-china-s-bytedance-developing-ai-chips-modeled-on-nvidia-part]] · [[2026-12-03-december-2-2026-the-information-2]] · [[2026-05-26-bytedance-offers-core-ai-team-special-equity-to-fend-off-poa]] · [[2026-05-26-breakinghot-qualcomm-strikes-ai-asic-supply-deal-with-byteda]]
 <!-- graph:end -->

@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-09-27-beijing-signals-approvals-for-nvidia-rtx-pro-5500-purchases
 - 2026-05-23-nvidia-concedes-china-ai-chip-market-to-huawei-china-races-o
 - 2026-05-19-alibaba-unveils-zhenwu-ai-chip-and-qwen-3-7-max-model
-- 2026-09-23-alibaba-s-zhenwu-v900-accelerator-supports-500-000-chip-clus
+- 2026-12-03-december-2-2026-the-information-2
 embedding_id: 2026-09-27-beijing-signals-it-may-let-bytedance-and-alibaba-buy-nvidia
 event_name: ''
 ---
@@ -42,5 +42,5 @@ China's Ministry of Industry and Information Technology has indicated it may per
 
 **Entities:** [[Alibaba]] · [[ByteDance]] · [[Google]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-09-27-beijing-signals-it-may-let-alibaba-and-bytedance-buy-nvidia]] · [[2026-09-27-beijing-signals-approvals-for-nvidia-rtx-pro-5500-purchases]] · [[2026-05-23-nvidia-concedes-china-ai-chip-market-to-huawei-china-races-o]] · [[2026-05-19-alibaba-unveils-zhenwu-ai-chip-and-qwen-3-7-max-model]] · [[2026-09-23-alibaba-s-zhenwu-v900-accelerator-supports-500-000-chip-clus]]
+**Related:** [[2026-09-27-beijing-signals-it-may-let-alibaba-and-bytedance-buy-nvidia]] · [[2026-09-27-beijing-signals-approvals-for-nvidia-rtx-pro-5500-purchases]] · [[2026-05-23-nvidia-concedes-china-ai-chip-market-to-huawei-china-races-o]] · [[2026-05-19-alibaba-unveils-zhenwu-ai-chip-and-qwen-3-7-max-model]] · [[2026-12-03-december-2-2026-the-information-2]]
 <!-- graph:end -->

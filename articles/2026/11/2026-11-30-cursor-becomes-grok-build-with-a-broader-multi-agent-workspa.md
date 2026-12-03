@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface
 - 2026-11-30-november-30-2026-business-insider
 - 2026-05-26-xai-s-grok-build-agent-cli-reviewed-following-beta-rollout
+- 2026-12-03-openai-and-spacex-reach-deal-to-keep-openai-models-in-grok-b
 - 2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes
-- 2026-05-10-cursor-3-0-parallel-agent-coding-ide
 embedding_id: 2026-11-30-cursor-becomes-grok-build-with-a-broader-multi-agent-workspa
 event_name: ''
 ---
@@ -37,5 +37,5 @@ event_name: ''
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface]] · [[2026-11-30-november-30-2026-business-insider]] · [[2026-05-26-xai-s-grok-build-agent-cli-reviewed-following-beta-rollout]] · [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes]] · [[2026-05-10-cursor-3-0-parallel-agent-coding-ide]]
+**Related:** [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface]] · [[2026-11-30-november-30-2026-business-insider]] · [[2026-05-26-xai-s-grok-build-agent-cli-reviewed-following-beta-rollout]] · [[2026-12-03-openai-and-spacex-reach-deal-to-keep-openai-models-in-grok-b]] · [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes]]
 <!-- graph:end -->

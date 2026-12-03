@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Snowflake
-member_count: 40
+member_count: 43
 ---
 
 # Snowflake
 
-> Auto-generated entity hub. 40 connected article(s).
+> Auto-generated entity hub. 43 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-2|[December 3, 2026] · [The Wall Street Journal]]]
+- `2026-12-02` [[2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but|Salesforce brings its CRM into ChatGPT with "ChatGPTforce," but its stock sinks as Snowflake rides AI demand]]
+- `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
 - `2026-11-29` [[2026-11-29-big-week-for-the-ai-trade-aws-re-invent-nvidia-s-gtc-in-wash|big week for the AI trade: AWS re:Invent, Nvidia's GTC in Washington and Salesforce earnings amid "SaaSpocalypse" fears]]
 - `2026-11-16` [[2026-11-16-noeri-launches-with-110-million-and-an-enterprise-owned-ai-p|Noeri launches with $110 million and an enterprise-owned AI proposition]]
 - `2026-11-02` [[2026-11-02-nvidia-s-apache-2-0-auto-ontology-generates-a-starting-ontol|NVIDIA's Apache 2.0 Auto Ontology generates a starting ontology from enterprise metadata, validates agent SQL against…]]

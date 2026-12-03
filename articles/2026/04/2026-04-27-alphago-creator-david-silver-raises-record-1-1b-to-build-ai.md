@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-05-14-recursive-superintelligence-emerges-from-stealth-with-650m-b
 - 2026-05-14-nvidia-partners-with-david-silver-s-ineffable-intelligence-t
 - 2026-05-13-recursive-superintelligence-raises-650m-at-4-65b-valuation-s
+- 2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a
 - 2026-03-24-google-deepmind-s-alphaproof-the-reinforcement-learning-syst
-- 2026-06-15-new-newcore-emerges-from-stealth-with-66m-to-govern-ai-agent
 embedding_id: 2026-04-27-alphago-creator-david-silver-raises-record-1-1b-to-build-ai
 event_name: ''
 ---
@@ -43,5 +43,5 @@ David Silver, the DeepMind researcher behind AlphaGo, emerged from stealth with 
 
 **Entities:** [[Google]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-14-recursive-superintelligence-emerges-from-stealth-with-650m-b]] · [[2026-05-14-nvidia-partners-with-david-silver-s-ineffable-intelligence-t]] · [[2026-05-13-recursive-superintelligence-raises-650m-at-4-65b-valuation-s]] · [[2026-03-24-google-deepmind-s-alphaproof-the-reinforcement-learning-syst]] · [[2026-06-15-new-newcore-emerges-from-stealth-with-66m-to-govern-ai-agent]]
+**Related:** [[2026-05-14-recursive-superintelligence-emerges-from-stealth-with-650m-b]] · [[2026-05-14-nvidia-partners-with-david-silver-s-ineffable-intelligence-t]] · [[2026-05-13-recursive-superintelligence-raises-650m-at-4-65b-valuation-s]] · [[2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a]] · [[2026-03-24-google-deepmind-s-alphaproof-the-reinforcement-learning-syst]]
 <!-- graph:end -->

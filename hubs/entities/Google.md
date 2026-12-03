@@ -1,15 +1,28 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 1966
+member_count: 1979
 ---
 
 # Google
 
-> Auto-generated entity hub. 1966 connected article(s).
+> Auto-generated entity hub. 1979 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
+- `2026-12-03` [[2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a|Jeff Dean's Discovery Loop raises a $1.2 billion seed round as Goldman closes a $6.2 billion AI growth fund]]
+- `2026-12-03` [[2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog|Everyone wants Big Tech to pay its own electric bill, as Google commits $17 billion to a Georgia data center]]
+- `2026-12-03` [[2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a|AI keeps cracking math: DeepMind claims a Gemini 4 proof of a 1984 conjecture as the Clay Institute weighs an AI-assisted Riemann proof]]
+- `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-3|[December 3, 2026] · [The Wall Street Journal]]]
+- `2026-12-02` [[2026-12-02-december-3-2026-pitchbook|[December 3, 2026] · [PitchBook]]]
+- `2026-12-02` [[2026-12-02-december-3-2026-crypto-briefing|[December 3, 2026] · [Crypto Briefing]]]
+- `2026-12-02` [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5|UC Berkeley's FrontierCS 2 benchmark: best agent reproduces 58% of published CS contributions]]
 - `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
+- `2026-12-02` [[2026-12-02-google-launches-gemini-4-live-and-gemini-4-live-translate-wi|Google launches Gemini 4 Live and Gemini 4 Live Translate with more than 3x faster voice responses]]
+- `2026-12-02` [[2026-12-02-google-deepmind-launches-gemini-4-live-and-gemini-4-live-tra|Google DeepMind launches Gemini 4 Live and Gemini 4 Live Translate]]
+- `2026-12-02` [[2026-12-02-gemini-becomes-chinese-labs-hottest-distillation-target-afte|Gemini becomes Chinese labs' hottest distillation target after OpenAI and Anthropic crack down]]
 - `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
+- `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
 - `2026-12-01` [[2026-12-01-december-1-2026-reuters|[December 1, 2026] · [Reuters]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-google|[December 1, 2026] · [Google]]]
 - `2026-12-01` [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro|OpenAI struggles to close its latest funding round as Anthropic's stock jumps 16% after its safety pledge]]

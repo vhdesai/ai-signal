@@ -26,11 +26,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b
 - 2026-08-27-subject-daily-ai-news-digest-august-27-2026
 - 2026-09-25-saturday-september-26-2026
 - 2026-09-18-nvidia-backed-nscale-files-for-u-s-ipo-amid-ai-infrastructur
 - 2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing
-- 2026-07-30-thursday-july-30-2026
 embedding_id: 2026-11-29-big-week-for-the-ai-trade-aws-re-invent-nvidia-s-gtc-in-wash
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Amazon Web Services opens its re:Invent conference in Las Vegas on Monday, Nvidi
 
 **Entities:** [[Amazon]] · [[NVIDIA]] · [[Salesforce]] · [[Snowflake]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-08-27-subject-daily-ai-news-digest-august-27-2026]] · [[2026-09-25-saturday-september-26-2026]] · [[2026-09-18-nvidia-backed-nscale-files-for-u-s-ipo-amid-ai-infrastructur]] · [[2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing]] · [[2026-07-30-thursday-july-30-2026]]
+**Related:** [[2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b]] · [[2026-08-27-subject-daily-ai-news-digest-august-27-2026]] · [[2026-09-25-saturday-september-26-2026]] · [[2026-09-18-nvidia-backed-nscale-files-for-u-s-ipo-amid-ai-infrastructur]] · [[2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing]]
 <!-- graph:end -->

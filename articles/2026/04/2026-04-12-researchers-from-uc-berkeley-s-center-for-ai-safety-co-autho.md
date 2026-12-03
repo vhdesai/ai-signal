@@ -29,9 +29,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-23-studentbench-finds-ai-and-human-tutoring-produce-equivalent
 - 2026-11-10-november-9-2026-education-week
+- 2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5
 - 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
 - 2026-05-21-cornell-uc-berkeley-1-in-3-college-students-uses-ai-to-compl
-- 2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social
 embedding_id: 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Georgia Tech AI Tutor "TokenSmith" Outperforms Human TAs in Randomized Controlle
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-09-23-studentbench-finds-ai-and-human-tutoring-produce-equivalent]] · [[2026-11-10-november-9-2026-education-week]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-05-21-cornell-uc-berkeley-1-in-3-college-students-uses-ai-to-compl]] · [[2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social]]
+**Related:** [[2026-09-23-studentbench-finds-ai-and-human-tutoring-produce-equivalent]] · [[2026-11-10-november-9-2026-education-week]] · [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-05-21-cornell-uc-berkeley-1-in-3-college-students-uses-ai-to-compl]]
 <!-- graph:end -->

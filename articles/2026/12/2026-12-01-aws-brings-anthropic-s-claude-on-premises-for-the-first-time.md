@@ -25,6 +25,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-02-aws-makes-anthropic-s-claude-available-on-premises-for-the-f
 - 2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw
 - 2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g
 embedding_id: 2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time
@@ -40,5 +41,5 @@ AWS and Anthropic announced at re:Invent that enterprises will be able to run Cl
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw]] · [[2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g]]
+**Related:** [[2026-12-02-aws-makes-anthropic-s-claude-available-on-premises-for-the-f]] · [[2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw]] · [[2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g]]
 <!-- graph:end -->

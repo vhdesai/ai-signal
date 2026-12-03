@@ -25,6 +25,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-10-openai-opens-a-business-discovery-and-agent-channel-inside-c
+- 2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce
 - 2026-10-01-chatgpt-adds-virtual-try-on-and-a-favorites-library-for-appa
 - 2026-09-17-openai-opens-chatgpt-to-sponsored-agents-wiring-ads-into-hub
 - 2026-03-31-openai-turns-chatgpt-into-a-product-discovery-engine-with-ex
@@ -41,5 +42,5 @@ OpenAI launched a beta that lets businesses verify their ChatGPT profiles, updat
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-10-openai-opens-a-business-discovery-and-agent-channel-inside-c]] · [[2026-10-01-chatgpt-adds-virtual-try-on-and-a-favorites-library-for-appa]] · [[2026-09-17-openai-opens-chatgpt-to-sponsored-agents-wiring-ads-into-hub]] · [[2026-03-31-openai-turns-chatgpt-into-a-product-discovery-engine-with-ex]]
+**Related:** [[2026-11-10-openai-opens-a-business-discovery-and-agent-channel-inside-c]] · [[2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce]] · [[2026-10-01-chatgpt-adds-virtual-try-on-and-a-favorites-library-for-appa]] · [[2026-09-17-openai-opens-chatgpt-to-sponsored-agents-wiring-ads-into-hub]] · [[2026-03-31-openai-turns-chatgpt-into-a-product-discovery-engine-with-ex]]
 <!-- graph:end -->

@@ -1,17 +1,25 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 899
+member_count: 908
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 899 connected article(s).
+> Auto-generated entity hub. 908 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-2-2026-techcrunch|[December 2, 2026] · [TechCrunch]]]
+- `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
+- `2026-12-02` [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h|UK AI Security Institute finds frontier models are getting harder to monitor, as Perplexity details fending off an autonomous AI attacker]]
+- `2026-12-02` [[2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker|Perplexity details how it repelled an autonomous AI attacker]]
 - `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
 - `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
 - `2026-12-02` [[2026-12-02-allianz-rebuilds-its-employee-ai-workspace-on-aws-quick|Allianz rebuilds its employee AI workspace on AWS Quick]]
+- `2026-12-02` [[2026-12-02-after-research-by-consumer-group-us-pirg-and-a-campaign-by-m|After research by consumer group US PIRG and a campaign by more than 150 groups and experts, Amazon is removing AI chatbot toys from its store unless the brands are pre-approved and meet additional safety and privacy requirements. The U.S. has no federal rules for AI in toys.]]
 - `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
+- `2026-12-02` [[2026-12-02-aws-makes-anthropic-s-claude-available-on-premises-for-the-f|AWS makes Anthropic's Claude available on-premises for the first time]]
 - `2026-12-01` [[2026-12-01-december-1-2026-techcrunch|[December 1, 2026] · [TechCrunch]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-aws|[December 1, 2026] · [AWS]]]
 - `2026-12-01` [[2026-12-01-openai-brings-gpt-6-cyber-defense-models-to-amazon-bedrock-a|OpenAI brings GPT-6 cyber-defense models to Amazon Bedrock and funds up to $25 million in AWS credits]]
@@ -22,6 +30,7 @@ member_count: 899
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-amazon-s-crackdown-on-ai-generated-books-cuts-off-payments-t|Amazon's crackdown on AI-generated books cuts off payments to Stripe-backed startups]]
 - `2026-12-01` [[2026-12-01-amazon-releases-ergo-its-first-open-weight-model-and-artific|Amazon releases Ergo, its first open-weight model, and Artificial Analysis ranks it the top US open model]]
+- `2026-12-01` [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-at|Amazon releases Ergo, a 1.1T-parameter open-weights model, at re:Invent]]
 - `2026-12-01` [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for|Amazon releases Ergo, a 1.1T-parameter open-weights model for coding agents]]
 - `2026-12-01` [[2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo|Amazon releases Ergo, a 1.1-trillion-parameter open-weight model built for coding agents]]
 - `2026-12-01` [[2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst|AWS unveils Trainium3SR inference system and Vera Rubin instances, and raises $13B in convertible debt]]

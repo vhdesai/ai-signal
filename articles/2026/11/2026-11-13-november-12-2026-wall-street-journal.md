@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti
 - 2026-11-13-xai-lays-off-most-of-the-grok-imagine-video-generation-team
 - 2026-11-30-november-29-2026-the-wall-street-journal
+- 2026-12-03-december-3-2026-reuters
 - 2026-11-13-spacex-ai-reportedly-trims-grok-imagine-team-as-priorities-s
-- 2026-05-14-spacexai-hemorrhaging-research-staff-following-xai-spacex-in
 embedding_id: 2026-11-13-november-12-2026-wall-street-journal
 event_name: ''
 ---
@@ -42,5 +42,5 @@ SpaceX outlined about $24 billion of supercomputing investment in Texas with on-
 
 **Entities:** [[IBM]] · [[OpenAI]] · [[Tesla]]
 **Topics:** [[Infrastructure & Compute]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti]] · [[2026-11-13-xai-lays-off-most-of-the-grok-imagine-video-generation-team]] · [[2026-11-30-november-29-2026-the-wall-street-journal]] · [[2026-11-13-spacex-ai-reportedly-trims-grok-imagine-team-as-priorities-s]] · [[2026-05-14-spacexai-hemorrhaging-research-staff-following-xai-spacex-in]]
+**Related:** [[2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti]] · [[2026-11-13-xai-lays-off-most-of-the-grok-imagine-video-generation-team]] · [[2026-11-30-november-29-2026-the-wall-street-journal]] · [[2026-12-03-december-3-2026-reuters]] · [[2026-11-13-spacex-ai-reportedly-trims-grok-imagine-team-as-priorities-s]]
 <!-- graph:end -->

@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-13-openai-introduces-chatgpt-wallet-for-agent-purchases
 - 2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads
-- 2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa
+- 2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and
 embedding_id: 2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh
 event_name: ''
 ---
@@ -36,5 +36,5 @@ ChatGPT Wallet lets OpenAI's dots agents buy on a user's behalf using tokenized 
 ## Connections
 
 **Entities:** [[Amazon]] · [[OpenAI]]
-**Related:** [[2026-11-13-openai-introduces-chatgpt-wallet-for-agent-purchases]] · [[2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads]] · [[2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa]]
+**Related:** [[2026-11-13-openai-introduces-chatgpt-wallet-for-agent-purchases]] · [[2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads]] · [[2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and]]
 <!-- graph:end -->

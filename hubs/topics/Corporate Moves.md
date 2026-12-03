@@ -1,24 +1,40 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 5751
+member_count: 5768
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 5751 connected article(s).
+> Auto-generated topic hub. 5768 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-3-2026-reuters|[December 3, 2026] · [Reuters]]]
+- `2026-12-03` [[2026-12-03-openai-and-spacex-reach-deal-to-keep-openai-models-in-grok-b|OpenAI and SpaceX reach deal to keep OpenAI models in Grok Build (formerly Cursor)]]
+- `2026-12-03` [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f|Nvidia's top lawyer contradicts Huang as the CEO faces his first public Senate hearing]]
+- `2026-12-03` [[2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a|Jeff Dean's Discovery Loop raises a $1.2 billion seed round as Goldman closes a $6.2 billion AI growth fund]]
+- `2026-12-03` [[2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog|Everyone wants Big Tech to pay its own electric bill, as Google commits $17 billion to a Georgia data center]]
+- `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-2|[December 3, 2026] · [The Wall Street Journal]]]
+- `2026-12-02` [[2026-12-02-december-3-2026-pitchbook|[December 3, 2026] · [PitchBook]]]
+- `2026-12-02` [[2026-12-02-december-3-2026-dealbook-2|[December 3, 2026] · [DealBook]]]
 - `2026-12-02` [[2026-12-02-december-2-2026-techcrunch|[December 2, 2026] · [TechCrunch]]]
 - `2026-12-02` [[2026-12-02-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
+- `2026-12-02` [[2026-12-02-tesla-scraps-its-ai4-5-self-driving-chip-after-memory-bandwi|Tesla scraps its AI4.5 self-driving chip after memory bandwidth problems]]
+- `2026-12-02` [[2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but|Salesforce brings its CRM into ChatGPT with "ChatGPTforce," but its stock sinks as Snowflake rides AI demand]]
+- `2026-12-02` [[2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with|OpenAI reverses its Grok Build cutoff after a new deal with SpaceX]]
 - `2026-12-02` [[2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa|OpenAI opens its Dots agent to ChatGPT Plus and Europe as paid subscribers top 100 million]]
+- `2026-12-02` [[2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and|OpenAI brings dots agents to ChatGPT Plus and the EEA, UK and Switzerland]]
+- `2026-12-02` [[2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce|OpenAI and Salesforce expand partnership with "ChatGPTforce"]]
 - `2026-12-02` [[2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel|Nvidia's Huang testifies for nearly 12 hours; general counsel faces lawmakers today]]
 - `2026-12-02` [[2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex-an|Musk's Terafab chip venture blurs the line between SpaceX and Tesla as delays threaten its timeline]]
 - `2026-12-02` [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o|Lawmakers say Huang “did not recall basic facts” in 11 hours of closed-door testimony; Nvidia insists outlook is intact]]
 - `2026-12-02` [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12|Lawmakers say Huang "did not recall basic facts" in nearly 12 hours of testimony as the Nvidia fallout widens]]
 - `2026-12-02` [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua|DeepSeek open-sources its production inference stack for Huawei Ascend chips]]
+- `2026-12-02` [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as|Chinese labs turn to Nvidia desktop chips for AI training, as a report ties Nvidia A800s to an Iran-linked satellite]]
 - `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
 - `2026-12-02` [[2026-12-02-allianz-rebuilds-its-employee-ai-workspace-on-aws-quick|Allianz rebuilds its employee AI workspace on AWS Quick]]
+- `2026-12-02` [[2026-12-02-after-research-by-consumer-group-us-pirg-and-a-campaign-by-m|After research by consumer group US PIRG and a campaign by more than 150 groups and experts, Amazon is removing AI chatbot toys from its store unless the brands are pre-approved and meet additional safety and privacy requirements. The U.S. has no federal rules for AI in toys.]]
 - `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
+- `2026-12-02` [[2026-12-02-aws-makes-anthropic-s-claude-available-on-premises-for-the-f|AWS makes Anthropic's Claude available on-premises for the first time]]
 - `2026-12-01` [[2026-12-01-december-2-2026-dealbook|[December 2, 2026] · [DealBook]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
 - `2026-12-01` [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes|SpaceX renames Cursor to Grok Build and ships a faster, redesigned agents workspace]]
@@ -40,6 +56,7 @@ member_count: 5751
 - `2026-12-01` [[2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it|Eight parents sued Google in Texas federal court, alleging its classroom product policies effectively force students to use Gemini AI and that parents and schools have no easy way to opt out. The suit seeks to remove Gemini from school tools used by about 35 million U.S. students.]]
 - `2026-12-01` [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast|Cerebras and Nvidia partner on split-stage inference infrastructure]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-s-proposed-asset-sale-scheduled-for-au|Bankrupt Character.AI's proposed asset sale, scheduled for auction Tuesday, includes chat histories from more than 21 million U.S. accounts, about 2.1 million of them registered to minors. State attorneys general are challenging a reported $10M bid from a company formed a day earlier that would place no privacy limits on the buyer.]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-user-data-for-10m-to-an|Bankrupt Character.AI poised to sell user data for $10M to an anonymous bidder]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f|Bankrupt Character.AI moves toward a $10M sale of user data from 21 million US accounts]]
 - `2026-12-01` [[2026-12-01-aries-secures-500-million-for-ai-led-software-acquisitions|Aries secures $500 million for AI-led software acquisitions]]

@@ -1,13 +1,20 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1258
+member_count: 1265
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1258 connected article(s).
+> Auto-generated entity hub. 1265 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
+- `2026-12-02` [[2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder|UK AI Security Institute: frontier models are becoming harder to monitor]]
+- `2026-12-02` [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5|UC Berkeley's FrontierCS 2 benchmark: best agent reproduces 58% of published CS contributions]]
+- `2026-12-02` [[2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker|Perplexity details how it repelled an autonomous AI attacker]]
+- `2026-12-02` [[2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we|Lawmakers say Jensen Huang acknowledged some Nvidia chips were diverted to China]]
 - `2026-12-02` [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t|AI-powered hacking accelerates: OpenAI's newest models beat the UK's toughest cyber range as attackers use AI frameworks in the wild]]
 - `2026-12-01` [[2026-12-01-december-2-2026-cio-dive|[December 2, 2026] · [CIO Dive]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-business-insider|[December 1, 2026] · [Business Insider]]]

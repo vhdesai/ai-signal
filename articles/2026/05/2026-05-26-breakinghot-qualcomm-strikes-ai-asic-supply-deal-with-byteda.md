@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-26-qualcomm-strikes-ai-chip-supply-deal-with-bytedance
 - 2026-05-29-china-s-bytedance-developing-ai-chips-modeled-on-nvidia-part
+- 2026-12-03-december-2-2026-the-information-2
 - 2026-05-27-bytedance-weighs-up-to-70b-in-2026-ai-capex-100b-planned-for
 - 2026-05-29-bytedance-is-developing-groq-like-ai-inference-chips
-- 2026-08-10-beijing-forces-bytedance-alibaba-and-tencent-to-pull-ai-comp
 embedding_id: 2026-05-26-breakinghot-qualcomm-strikes-ai-asic-supply-deal-with-byteda
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Bloomberg reports Qualcomm has struck a deal to supply AI data-center ASICs to B
 
 **Entities:** [[ByteDance]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-26-qualcomm-strikes-ai-chip-supply-deal-with-bytedance]] · [[2026-05-29-china-s-bytedance-developing-ai-chips-modeled-on-nvidia-part]] · [[2026-05-27-bytedance-weighs-up-to-70b-in-2026-ai-capex-100b-planned-for]] · [[2026-05-29-bytedance-is-developing-groq-like-ai-inference-chips]] · [[2026-08-10-beijing-forces-bytedance-alibaba-and-tencent-to-pull-ai-comp]]
+**Related:** [[2026-05-26-qualcomm-strikes-ai-chip-supply-deal-with-bytedance]] · [[2026-05-29-china-s-bytedance-developing-ai-chips-modeled-on-nvidia-part]] · [[2026-12-03-december-2-2026-the-information-2]] · [[2026-05-27-bytedance-weighs-up-to-70b-in-2026-ai-capex-100b-planned-for]] · [[2026-05-29-bytedance-is-developing-groq-like-ai-inference-chips]]
 <!-- graph:end -->

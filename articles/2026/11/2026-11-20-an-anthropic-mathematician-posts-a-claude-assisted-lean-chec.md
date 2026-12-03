@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri
 - 2026-11-20-november-20-2026-scientific-american
 - 2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp
-- 2026-08-11-anthropic-reports-an-unreleased-claude-model-advanced-a-riem
+- 2026-12-02-december-3-2026-crypto-briefing
 embedding_id: 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic mathematician Levent Alpöge released a proof of the 167-year-old Riem
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-20-november-20-2026-scientific-american]] · [[2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp]] · [[2026-08-11-anthropic-reports-an-unreleased-claude-model-advanced-a-riem]]
+**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-20-november-20-2026-scientific-american]] · [[2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp]] · [[2026-12-02-december-3-2026-crypto-briefing]]
 <!-- graph:end -->

@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-05-u-s-national-cyber-director-pushes-american-open-source-ai-f
+- 2026-12-03-december-2-2026-the-guardian
 - 2026-09-11-combinator-s-garry-tan-urges-us-open-weight-labs-to-distill
 - 2026-08-04-18-hai-open-weight-models-aren-t-enough-we-need-truly-open-s
-- 2026-07-20-openai-s-concern-over-open-weight-models-highlights-the-busi
 embedding_id: 2026-08-14-sen-jim-banks-urges-the-white-house-to-back-us-open-weight-a
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Republican Senator Jim Banks released a letter pressing the administration to cr
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-08-05-u-s-national-cyber-director-pushes-american-open-source-ai-f]] · [[2026-09-11-combinator-s-garry-tan-urges-us-open-weight-labs-to-distill]] · [[2026-08-04-18-hai-open-weight-models-aren-t-enough-we-need-truly-open-s]] · [[2026-07-20-openai-s-concern-over-open-weight-models-highlights-the-busi]]
+**Related:** [[2026-08-05-u-s-national-cyber-director-pushes-american-open-source-ai-f]] · [[2026-12-03-december-2-2026-the-guardian]] · [[2026-09-11-combinator-s-garry-tan-urges-us-open-weight-labs-to-distill]] · [[2026-08-04-18-hai-open-weight-models-aren-t-enough-we-need-truly-open-s]]
 <!-- graph:end -->

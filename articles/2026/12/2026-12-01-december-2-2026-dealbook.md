@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
+- 2026-12-02-december-3-2026-dealbook-2
+- 2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f
 - 2026-12-01-december-1-2026-the-information
-- 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f
-- 2026-11-09-november-9-2026-dealbook
 embedding_id: 2026-12-01-december-2-2026-dealbook
 event_name: ''
 ---
@@ -38,5 +38,5 @@ After nearly 12 hours of closed-door House testimony, Foreign Affairs chair Bria
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-01-december-1-2026-the-information]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]] · [[2026-11-09-november-9-2026-dealbook]]
+**Related:** [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-02-december-3-2026-dealbook-2]] · [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f]] · [[2026-12-01-december-1-2026-the-information]]
 <!-- graph:end -->

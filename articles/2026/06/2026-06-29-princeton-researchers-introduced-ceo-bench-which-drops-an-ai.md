@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-06-29-princeton-s-ceo-bench-most-frontier-models-go-broke-running
 - 2026-06-15-survey-85-of-it-teams-say-every-ai-agent-has-an-owner-only-4
 - 2026-04-15-research-breakthroughs
-- 2026-09-06-openai-says-it-reached-its-automated-research-intern-goal-at
+- 2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5
 embedding_id: 2026-06-29-princeton-researchers-introduced-ceo-bench-which-drops-an-ai
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Princeton researchers introduced CEO‑Bench, which drops an AI agent into the c
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-28-princeton-s-ceo-bench-only-three-models-survive-a-500-day-st]] · [[2026-06-29-princeton-s-ceo-bench-most-frontier-models-go-broke-running]] · [[2026-06-15-survey-85-of-it-teams-say-every-ai-agent-has-an-owner-only-4]] · [[2026-04-15-research-breakthroughs]] · [[2026-09-06-openai-says-it-reached-its-automated-research-intern-goal-at]]
+**Related:** [[2026-06-28-princeton-s-ceo-bench-only-three-models-survive-a-500-day-st]] · [[2026-06-29-princeton-s-ceo-bench-most-frontier-models-go-broke-running]] · [[2026-06-15-survey-85-of-it-teams-say-every-ai-agent-has-an-owner-only-4]] · [[2026-04-15-research-breakthroughs]] · [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]]
 <!-- graph:end -->

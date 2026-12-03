@@ -1,17 +1,23 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2095
+member_count: 2101
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2095 connected article(s).
+> Auto-generated topic hub. 2101 connected article(s).
 
+- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog|Everyone wants Big Tech to pay its own electric bill, as Google commits $17 billion to a Georgia data center]]
+- `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-3|[December 3, 2026] · [The Wall Street Journal]]]
 - `2026-12-02` [[2026-12-02-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
 - `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
 - `2026-12-02` [[2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex-an|Musk's Terafab chip venture blurs the line between SpaceX and Tesla as delays threaten its timeline]]
+- `2026-12-02` [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as|Chinese labs turn to Nvidia desktop chips for AI training, as a report ties Nvidia A800s to an Iran-linked satellite]]
+- `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
 - `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
+- `2026-12-02` [[2026-12-02-aws-makes-anthropic-s-claude-available-on-premises-for-the-f|AWS makes Anthropic's Claude available on-premises for the first time]]
 - `2026-12-01` [[2026-12-01-december-1-2026-aws|[December 1, 2026] · [AWS]]]
 - `2026-12-01` [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies|PitchBook maps the post-Anthropic IPO pipeline: 339 companies worth about $826B]]
 - `2026-12-01` [[2026-12-01-openai-s-2026-cash-burn-to-hit-45b-80-above-plan-as-it-negot|OpenAI’s 2026 cash burn to hit $45B, 80% above plan, as it negotiates a 300 MW home for its Jalapeño chips]]

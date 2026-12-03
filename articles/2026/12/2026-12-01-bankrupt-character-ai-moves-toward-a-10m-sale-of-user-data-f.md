@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch
 - 2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou
 - 2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat
+- 2026-12-01-bankrupt-character-ai-poised-to-sell-user-data-for-10m-to-an
 - 2026-12-01-bankrupt-character-ai-s-proposed-asset-sale-scheduled-for-au
-- 2026-10-13-character-ai-files-for-chapter-11-after-legal-regulatory-and
 embedding_id: 2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Once valued at over $1 billion, Character.AI is poised to sell user data to an a
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch]] · [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou]] · [[2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat]] · [[2026-12-01-bankrupt-character-ai-s-proposed-asset-sale-scheduled-for-au]] · [[2026-10-13-character-ai-files-for-chapter-11-after-legal-regulatory-and]]
+**Related:** [[2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch]] · [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou]] · [[2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat]] · [[2026-12-01-bankrupt-character-ai-poised-to-sell-user-data-for-10m-to-an]] · [[2026-12-01-bankrupt-character-ai-s-proposed-asset-sale-scheduled-for-au]]
 <!-- graph:end -->

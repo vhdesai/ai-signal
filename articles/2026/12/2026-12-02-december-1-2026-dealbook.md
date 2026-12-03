@@ -21,8 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate
+- 2026-12-03-december-2-2026-the-guardian
+- 2026-12-02-sanders-declares-ai-a-national-emergency-as-schiff-unveils-a
 - 2026-08-10-sanders-calls-for-a-pause-in-frontier-ai-development
-- 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
 embedding_id: 2026-12-02-december-1-2026-dealbook
 event_name: ''
 ---
@@ -36,5 +37,5 @@ California Governor Gavin Newsom said he will issue an executive order next week
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]] · [[2026-08-10-sanders-calls-for-a-pause-in-frontier-ai-development]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]]
+**Related:** [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]] · [[2026-12-03-december-2-2026-the-guardian]] · [[2026-12-02-sanders-declares-ai-a-national-emergency-as-schiff-unveils-a]] · [[2026-08-10-sanders-calls-for-a-pause-in-frontier-ai-development]]
 <!-- graph:end -->

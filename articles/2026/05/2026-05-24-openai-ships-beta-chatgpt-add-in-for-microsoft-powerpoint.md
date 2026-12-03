@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-26-openai-quietly-launched-a-beta-chatgpt-add-in-for-powerpoint
+- 2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce
 - 2026-10-09-openai-adds-interactive-graphics-to-chatgpt
 - 2026-07-10-openai-introduces-chatgpt-work-as-a-gpt-5-6-powered-professi
 - 2026-10-09-openai-updates-chatgpt-with-interactive-graphics
-- 2026-08-20-chatgpt-gains-an-apple-messages-integration-on-macos
 embedding_id: 2026-05-24-openai-ships-beta-chatgpt-add-in-for-microsoft-powerpoint
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI shipped a beta ChatGPT add-in for Microsoft PowerPoint that lets free and
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-05-26-openai-quietly-launched-a-beta-chatgpt-add-in-for-powerpoint]] · [[2026-10-09-openai-adds-interactive-graphics-to-chatgpt]] · [[2026-07-10-openai-introduces-chatgpt-work-as-a-gpt-5-6-powered-professi]] · [[2026-10-09-openai-updates-chatgpt-with-interactive-graphics]] · [[2026-08-20-chatgpt-gains-an-apple-messages-integration-on-macos]]
+**Related:** [[2026-05-26-openai-quietly-launched-a-beta-chatgpt-add-in-for-powerpoint]] · [[2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce]] · [[2026-10-09-openai-adds-interactive-graphics-to-chatgpt]] · [[2026-07-10-openai-introduces-chatgpt-work-as-a-gpt-5-6-powered-professi]] · [[2026-10-09-openai-updates-chatgpt-with-interactive-graphics]]
 <!-- graph:end -->

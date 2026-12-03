@@ -1,16 +1,24 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 2816
+member_count: 2824
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 2816 connected article(s).
+> Auto-generated entity hub. 2824 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-2-2026-the-guardian|[December 2, 2026] · [The Guardian]]]
+- `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
+- `2026-12-03` [[2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a|AI keeps cracking math: DeepMind claims a Gemini 4 proof of a 1984 conjecture as the Clay Institute weighs an AI-assisted Riemann proof]]
+- `2026-12-02` [[2026-12-02-december-3-2026-crypto-briefing|[December 3, 2026] · [Crypto Briefing]]]
 - `2026-12-02` [[2026-12-02-december-1-2026-dealbook|[December 1, 2026] · [DealBook]]]
+- `2026-12-02` [[2026-12-02-sanders-declares-ai-a-national-emergency-as-schiff-unveils-a|Sanders declares AI a "national emergency" as Schiff unveils a bill to put safety monitors inside AI labs]]
 - `2026-12-02` [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate|Pressure for AI rules spreads from Sacramento to the Senate floor as Anthropic doubles down]]
+- `2026-12-02` [[2026-12-02-gemini-becomes-chinese-labs-hottest-distillation-target-afte|Gemini becomes Chinese labs' hottest distillation target after OpenAI and Anthropic crack down]]
 - `2026-12-02` [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o|Anthropic doubles down on federal AI rules and details its own pacing commitments]]
+- `2026-12-02` [[2026-12-02-aws-makes-anthropic-s-claude-available-on-premises-for-the-f|AWS makes Anthropic's Claude available on-premises for the first time]]
 - `2026-12-01` [[2026-12-01-december-1-2026-business-insider|[December 1, 2026] · [Business Insider]]]
 - `2026-12-01` [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes|SpaceX renames Cursor to Grok Build and ships a faster, redesigned agents workspace]]
 - `2026-12-01` [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies|PitchBook maps the post-Anthropic IPO pipeline: 339 companies worth about $826B]]

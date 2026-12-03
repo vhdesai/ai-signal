@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-10-senator-markey-unveils-an-ai-accountability-package-of-bills
+- 2026-12-03-december-2-2026-the-guardian
 - 2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig
 - 2026-07-10-senator-markey-unveils-an-ai-accountability-package-targetin
 - 2026-04-10-legislators-including-bernie-sanders-and-alexandria-ocasio-c
-- 2026-06-11-axios-congress-wants-in-on-the-data-center-backlash
 embedding_id: 2026-03-28-a-bipartisan-senate-coalition-introduced-legislation-requiri
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A bipartisan Senate coalition introduced legislation requiring mandatory energy 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-10-senator-markey-unveils-an-ai-accountability-package-of-bills]] · [[2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig]] · [[2026-07-10-senator-markey-unveils-an-ai-accountability-package-targetin]] · [[2026-04-10-legislators-including-bernie-sanders-and-alexandria-ocasio-c]] · [[2026-06-11-axios-congress-wants-in-on-the-data-center-backlash]]
+**Related:** [[2026-07-10-senator-markey-unveils-an-ai-accountability-package-of-bills]] · [[2026-12-03-december-2-2026-the-guardian]] · [[2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig]] · [[2026-07-10-senator-markey-unveils-an-ai-accountability-package-targetin]] · [[2026-04-10-legislators-including-bernie-sanders-and-alexandria-ocasio-c]]
 <!-- graph:end -->

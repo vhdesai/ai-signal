@@ -1,17 +1,27 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 4011
+member_count: 4021
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 4011 connected article(s).
+> Auto-generated topic hub. 4021 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-3-2026-unite-ai|[December 3, 2026] · [Unite.AI]]]
+- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-mistral-unveils-crashtral-a-physics-foundation-model-that-si|Mistral unveils Crashtral, a physics foundation model that simulates car crashes in seconds]]
+- `2026-12-03` [[2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a|AI keeps cracking math: DeepMind claims a Gemini 4 proof of a 1984 conjecture as the Clay Institute weighs an AI-assisted Riemann proof]]
+- `2026-12-02` [[2026-12-02-december-3-2026-crypto-briefing|[December 3, 2026] · [Crypto Briefing]]]
+- `2026-12-02` [[2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder|UK AI Security Institute: frontier models are becoming harder to monitor]]
 - `2026-12-02` [[2026-12-02-prior-labs-launches-tabpfn-4-a-foundation-model-that-reads-u|Prior Labs launches TabPFN-4, a foundation model that reads up to 10 million table rows in one pass]]
 - `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
 - `2026-12-02` [[2026-12-02-nature-journals-bengio-on-decision-relevant-uncertainty-luna|Nature journals: Bengio on decision-relevant uncertainty, LUNA tissue reconstruction, and a reality check on AI-designed molecules]]
+- `2026-12-02` [[2026-12-02-google-launches-gemini-4-live-and-gemini-4-live-translate-wi|Google launches Gemini 4 Live and Gemini 4 Live Translate with more than 3x faster voice responses]]
+- `2026-12-02` [[2026-12-02-google-deepmind-launches-gemini-4-live-and-gemini-4-live-tra|Google DeepMind launches Gemini 4 Live and Gemini 4 Live Translate]]
 - `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
+- `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
+- `2026-12-02` [[2026-12-02-after-research-by-consumer-group-us-pirg-and-a-campaign-by-m|After research by consumer group US PIRG and a campaign by more than 150 groups and experts, Amazon is removing AI chatbot toys from its store unless the brands are pre-approved and meet additional safety and privacy requirements. The U.S. has no federal rules for AI in toys.]]
 - `2026-12-01` [[2026-12-01-december-1-2026-techcrunch|[December 1, 2026] · [TechCrunch]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-google|[December 1, 2026] · [Google]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-cnbc|[December 1, 2026] · [CNBC]]]
@@ -20,7 +30,6 @@ member_count: 4011
 - `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-open-model-family-and-launches-mo|Nvidia previews Nemotron 4 open model family and launches Model Risk Bench]]
 - `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-and-expands-its-enterprise-open-m|Nvidia previews Nemotron 4 and expands its enterprise open-model portfolio]]
 - `2026-12-01` [[2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform|Nvidia and SpaceX announce an orbital-computing platform]]
-- `2026-12-01` [[2026-12-01-nvidia-vera-rubin-reaches-general-availability-on-amazon-ec2|Nvidia Vera Rubin reaches general availability on Amazon EC2]]
 - `2026-12-01` [[2026-12-01-nyu-launches-a-faculty-led-ai-institute-with-yann-lecun-as-s|NYU launches a faculty-led AI Institute with Yann LeCun as scientific director]]
 - `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
 - `2026-12-01` [[2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open|Mistral details Voxtral Transcribe 3 speech models and open-sources its multilingual normalizer]]
@@ -34,6 +43,7 @@ member_count: 4011
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan|Anthropic publishes its AI-found quantum attack on post-quantum encryption, and cryptographers call it "galactic," not practical]]
 - `2026-12-01` [[2026-12-01-amazon-releases-ergo-its-first-open-weight-model-and-artific|Amazon releases Ergo, its first open-weight model, and Artificial Analysis ranks it the top US open model]]
+- `2026-12-01` [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-at|Amazon releases Ergo, a 1.1T-parameter open-weights model, at re:Invent]]
 - `2026-12-01` [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for|Amazon releases Ergo, a 1.1T-parameter open-weights model for coding agents]]
 - `2026-12-01` [[2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo|Amazon releases Ergo, a 1.1-trillion-parameter open-weight model built for coding agents]]
 - `2026-12-01` [[2026-12-01-ai2-s-dr-tulu-2-a-4b-open-deep-research-agent-trained-in-sim|Ai2’s DR Tulu 2: a 4B open deep-research agent trained in simulated search sets a new open-source bar]]

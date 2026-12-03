@@ -1,20 +1,27 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2105
+member_count: 2112
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2105 connected article(s).
+> Auto-generated entity hub. 2112 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-2-2026-the-information-2|[December 2, 2026] · [The Information]]]
+- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f|Nvidia's top lawyer contradicts Huang as the CEO faces his first public Senate hearing]]
+- `2026-12-02` [[2026-12-02-december-3-2026-dealbook-2|[December 3, 2026] · [DealBook]]]
 - `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
 - `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
 - `2026-12-02` [[2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel|Nvidia's Huang testifies for nearly 12 hours; general counsel faces lawmakers today]]
+- `2026-12-02` [[2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we|Lawmakers say Jensen Huang acknowledged some Nvidia chips were diverted to China]]
 - `2026-12-02` [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o|Lawmakers say Huang “did not recall basic facts” in 11 hours of closed-door testimony; Nvidia insists outlook is intact]]
 - `2026-12-02` [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12|Lawmakers say Huang "did not recall basic facts" in nearly 12 hours of testimony as the Nvidia fallout widens]]
 - `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
+- `2026-12-02` [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as|Chinese labs turn to Nvidia desktop chips for AI training, as a report ties Nvidia A800s to an Iran-linked satellite]]
 - `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
+- `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
 - `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
 - `2026-12-01` [[2026-12-01-december-2-2026-dealbook|[December 2, 2026] · [DealBook]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-the-information|[December 1, 2026] · [The Information]]]

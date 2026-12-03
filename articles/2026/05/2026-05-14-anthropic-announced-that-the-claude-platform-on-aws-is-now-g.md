@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw
+- 2026-12-02-aws-makes-anthropic-s-claude-available-on-premises-for-the-f
 - 2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag
 - 2026-09-02-anthropic-launches-claude-commerce-agent-blueprints-for-reta
 - 2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time
-- 2026-08-21-anthropic-deploys-claude-mythos-5-in-claude-security-adds-35
 embedding_id: 2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic announced that the Claude Platform on AWS is now generally available, 
 
 **Entities:** [[Amazon]] · [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]] · [[2026-09-02-anthropic-launches-claude-commerce-agent-blueprints-for-reta]] · [[2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time]] · [[2026-08-21-anthropic-deploys-claude-mythos-5-in-claude-security-adds-35]]
+**Related:** [[2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw]] · [[2026-12-02-aws-makes-anthropic-s-claude-available-on-premises-for-the-f]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]] · [[2026-09-02-anthropic-launches-claude-commerce-agent-blueprints-for-reta]] · [[2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time]]
 <!-- graph:end -->

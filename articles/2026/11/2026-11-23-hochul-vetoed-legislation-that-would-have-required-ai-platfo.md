@@ -23,6 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-03-december-2-2026-the-guardian
 - 2026-09-14-monday-september-14-2026
 - 2026-08-05-lawmakers-criticize-ad-hoc-federal-ai-strategy-as-firms-nego
 embedding_id: 2026-11-23-hochul-vetoed-legislation-that-would-have-required-ai-platfo
@@ -37,5 +38,5 @@ Compiled by ClawPilot from public sources published in the 24 hours ending 6:45 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-09-14-monday-september-14-2026]] · [[2026-08-05-lawmakers-criticize-ad-hoc-federal-ai-strategy-as-firms-nego]]
+**Related:** [[2026-12-03-december-2-2026-the-guardian]] · [[2026-09-14-monday-september-14-2026]] · [[2026-08-05-lawmakers-criticize-ad-hoc-federal-ai-strategy-as-firms-nego]]
 <!-- graph:end -->

@@ -27,10 +27,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm
+- 2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h
 - 2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur
 - 2026-10-12-britain-steps-up-national-defences-against-growing-ai-risks
 - 2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr
-- 2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling
 embedding_id: 2026-11-02-uk-ai-security-institute-researcher-says-ai-models-are-getti
 event_name: ''
 ---
@@ -44,5 +44,5 @@ event_name: ''
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-10-12-britain-steps-up-national-defences-against-growing-ai-risks]] · [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr]] · [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]]
+**Related:** [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]] · [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-10-12-britain-steps-up-national-defences-against-growing-ai-risks]] · [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr]]
 <!-- graph:end -->

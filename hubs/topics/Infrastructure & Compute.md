@@ -1,15 +1,20 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2529
+member_count: 2534
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2529 connected article(s).
+> Auto-generated topic hub. 2534 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-2-2026-the-information-2|[December 2, 2026] · [The Information]]]
+- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-3|[December 3, 2026] · [The Wall Street Journal]]]
 - `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
+- `2026-12-02` [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5|UC Berkeley's FrontierCS 2 benchmark: best agent reproduces 58% of published CS contributions]]
 - `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
+- `2026-12-02` [[2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we|Lawmakers say Jensen Huang acknowledged some Nvidia chips were diverted to China]]
 - `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
 - `2026-12-01` [[2026-12-01-december-1-2026-pitchbook|[December 1, 2026] · [PitchBook]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-cerebras|[December 1, 2026] · [Cerebras]]]

@@ -1,20 +1,34 @@
 ---
 type: entity-hub
 hub: OpenAI
-member_count: 3173
+member_count: 3187
 ---
 
 # OpenAI
 
-> Auto-generated entity hub. 3173 connected article(s).
+> Auto-generated entity hub. 3187 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-3-2026-reuters|[December 3, 2026] · [Reuters]]]
+- `2026-12-03` [[2026-12-03-december-2-2026-the-guardian|[December 2, 2026] · [The Guardian]]]
+- `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-openai-and-spacex-reach-deal-to-keep-openai-models-in-grok-b|OpenAI and SpaceX reach deal to keep OpenAI models in Grok Build (formerly Cursor)]]
+- `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
+- `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-2|[December 3, 2026] · [The Wall Street Journal]]]
 - `2026-12-02` [[2026-12-02-december-2-2026-techcrunch|[December 2, 2026] · [TechCrunch]]]
 - `2026-12-02` [[2026-12-02-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
 - `2026-12-02` [[2026-12-02-december-1-2026-dealbook|[December 1, 2026] · [DealBook]]]
+- `2026-12-02` [[2026-12-02-sanders-declares-ai-a-national-emergency-as-schiff-unveils-a|Sanders declares AI a "national emergency" as Schiff unveils a bill to put safety monitors inside AI labs]]
+- `2026-12-02` [[2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but|Salesforce brings its CRM into ChatGPT with "ChatGPTforce," but its stock sinks as Snowflake rides AI demand]]
 - `2026-12-02` [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate|Pressure for AI rules spreads from Sacramento to the Senate floor as Anthropic doubles down]]
+- `2026-12-02` [[2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with|OpenAI reverses its Grok Build cutoff after a new deal with SpaceX]]
 - `2026-12-02` [[2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa|OpenAI opens its Dots agent to ChatGPT Plus and Europe as paid subscribers top 100 million]]
+- `2026-12-02` [[2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and|OpenAI brings dots agents to ChatGPT Plus and the EEA, UK and Switzerland]]
+- `2026-12-02` [[2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce|OpenAI and Salesforce expand partnership with "ChatGPTforce"]]
 - `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
+- `2026-12-02` [[2026-12-02-gemini-becomes-chinese-labs-hottest-distillation-target-afte|Gemini becomes Chinese labs' hottest distillation target after OpenAI and Anthropic crack down]]
 - `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
+- `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
 - `2026-12-02` [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o|Anthropic doubles down on federal AI rules and details its own pacing commitments]]
 - `2026-12-02` [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t|AI-powered hacking accelerates: OpenAI's newest models beat the UK's toughest cyber range as attackers use AI frameworks in the wild]]
 - `2026-12-01` [[2026-12-01-december-1-2026-business-insider|[December 1, 2026] · [Business Insider]]]

@@ -1,13 +1,16 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 601
+member_count: 604
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 601 connected article(s).
+> Auto-generated topic hub. 604 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-3-2026-reuters|[December 3, 2026] · [Reuters]]]
+- `2026-12-02` [[2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with|OpenAI reverses its Grok Build cutoff after a new deal with SpaceX]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-user-data-for-10m-to-an|Bankrupt Character.AI poised to sell user data for $10M to an anonymous bidder]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-aries-secures-500-million-for-ai-led-software-acquisitions|Aries secures $500 million for AI-led software acquisitions]]
 - `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]

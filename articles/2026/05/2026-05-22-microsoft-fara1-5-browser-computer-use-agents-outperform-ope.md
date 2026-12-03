@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-05-23-microsoft-research-released-fara1-5-an-open-weight-family-of
 - 2026-05-22-microsoft-releases-fara1-5-browser-agents-4b-9b-27b-27b-hits
 - 2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search
-- 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
+- 2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5
 embedding_id: 2026-05-22-microsoft-fara1-5-browser-computer-use-agents-outperform-ope
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Microsoft released Fara1.5, a family of browser computer-use agents in 4B, 9B, a
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-05-22-microsoft-research-releases-fara1-5-browser-agent-family]] · [[2026-05-23-microsoft-research-released-fara1-5-an-open-weight-family-of]] · [[2026-05-22-microsoft-releases-fara1-5-browser-agents-4b-9b-27b-27b-hits]] · [[2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]]
+**Related:** [[2026-05-22-microsoft-research-releases-fara1-5-browser-agent-family]] · [[2026-05-23-microsoft-research-released-fara1-5-an-open-weight-family-of]] · [[2026-05-22-microsoft-releases-fara1-5-browser-agents-4b-9b-27b-27b-hits]] · [[2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search]] · [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]]
 <!-- graph:end -->

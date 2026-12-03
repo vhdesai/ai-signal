@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface
+- 2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with
 - 2026-07-08-spacexai-launches-grok-4-5-for-coding-and-agentic-tasks
 - 2026-07-10-xai-spacexai-ships-grok-4-5-for-coding-and-agentic-work
 embedding_id: 2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes
@@ -38,5 +39,5 @@ Cursor, which Elon Musk's SpaceX bought for $60 billion earlier this year, is re
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface]] · [[2026-07-08-spacexai-launches-grok-4-5-for-coding-and-agentic-tasks]] · [[2026-07-10-xai-spacexai-ships-grok-4-5-for-coding-and-agentic-work]]
+**Related:** [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface]] · [[2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with]] · [[2026-07-08-spacexai-launches-grok-4-5-for-coding-and-agentic-tasks]] · [[2026-07-10-xai-spacexai-ships-grok-4-5-for-coding-and-agentic-work]]
 <!-- graph:end -->

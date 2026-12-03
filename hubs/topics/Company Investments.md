@@ -1,13 +1,15 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1521
+member_count: 1523
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1521 connected article(s).
+> Auto-generated topic hub. 1523 connected article(s).
 
+- `2026-12-03` [[2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a|Jeff Dean's Discovery Loop raises a $1.2 billion seed round as Goldman closes a $6.2 billion AI growth fund]]
+- `2026-12-02` [[2026-12-02-december-3-2026-pitchbook|[December 3, 2026] · [PitchBook]]]
 - `2026-12-02` [[2026-12-02-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
 - `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
 - `2026-12-01` [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies|PitchBook maps the post-Anthropic IPO pipeline: 339 companies worth about $826B]]

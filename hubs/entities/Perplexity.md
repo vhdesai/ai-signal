@@ -1,13 +1,18 @@
 ---
 type: entity-hub
 hub: Perplexity
-member_count: 102
+member_count: 107
 ---
 
 # Perplexity
 
-> Auto-generated entity hub. 102 connected article(s).
+> Auto-generated entity hub. 107 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-2-2026-techcrunch|[December 2, 2026] · [TechCrunch]]]
+- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-02` [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h|UK AI Security Institute finds frontier models are getting harder to monitor, as Perplexity details fending off an autonomous AI attacker]]
+- `2026-12-02` [[2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker|Perplexity details how it repelled an autonomous AI attacker]]
+- `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
 - `2026-11-22` [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic|OpenAI's chief scientist proposes perplexity as the yardstick for industry AI limits]]
 - `2026-11-14` [[2026-11-14-november-13-2026-wsj-pro-cybersecurity|[November 13, 2026] · [WSJ Pro CyberSecurity]]]
 - `2026-11-14` [[2026-11-14-perplexity-shipped-pplx-decider-v1-3-27b-on-qwen3-8-27b-and|Perplexity shipped pplx-decider-v1.3 (27B, on Qwen3.8-27B) and a distilled 4B Flash variant under Apache 2.0]]

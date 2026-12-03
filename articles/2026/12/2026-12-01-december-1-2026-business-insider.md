@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
+- 2026-12-03-december-2-2026-the-guardian
 - 2026-09-14-monday-september-14-2026
 - 2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk
 - 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
@@ -38,5 +39,5 @@ Hours after Dario Amodei's essay calling for legislated "speed limits" on self-i
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-09-14-monday-september-14-2026]] · [[2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]]
+**Related:** [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-03-december-2-2026-the-guardian]] · [[2026-09-14-monday-september-14-2026]] · [[2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]]
 <!-- graph:end -->

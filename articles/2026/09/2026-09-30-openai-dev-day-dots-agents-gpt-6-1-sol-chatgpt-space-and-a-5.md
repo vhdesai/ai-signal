@@ -25,6 +25,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and
 - 2026-12-02-december-2-2026-techcrunch
 - 2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa
 embedding_id: 2026-09-30-openai-dev-day-dots-agents-gpt-6-1-sol-chatgpt-space-and-a-5
@@ -40,5 +41,5 @@ OpenAI’s Dev Day headlined GPT-6.1 Sol, a new "always-on" agent runtime called
 
 **Entities:** [[Meta]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-02-december-2-2026-techcrunch]] · [[2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa]]
+**Related:** [[2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and]] · [[2026-12-02-december-2-2026-techcrunch]] · [[2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa]]
 <!-- graph:end -->

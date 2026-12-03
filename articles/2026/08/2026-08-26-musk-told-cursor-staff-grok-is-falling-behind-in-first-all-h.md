@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-26-the-information-musk-told-cursor-staff-grok-is-falling-behin
 - 2026-08-24-cursor-enters-musk-era-after-60b-spacex-acquisition
+- 2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with
 - 2026-08-15-spacex-closes-60b-all-stock-acquisition-of-cursor
 embedding_id: 2026-08-26-musk-told-cursor-staff-grok-is-falling-behind-in-first-all-h
 event_name: ''
@@ -36,5 +37,5 @@ In his first address after the $60B Cursor acquisition closed, Musk said SpaceXA
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-08-26-the-information-musk-told-cursor-staff-grok-is-falling-behin]] · [[2026-08-24-cursor-enters-musk-era-after-60b-spacex-acquisition]] · [[2026-08-15-spacex-closes-60b-all-stock-acquisition-of-cursor]]
+**Related:** [[2026-08-26-the-information-musk-told-cursor-staff-grok-is-falling-behin]] · [[2026-08-24-cursor-enters-musk-era-after-60b-spacex-acquisition]] · [[2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with]] · [[2026-08-15-spacex-closes-60b-all-stock-acquisition-of-cursor]]
 <!-- graph:end -->

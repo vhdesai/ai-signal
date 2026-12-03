@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Mistral
-member_count: 306
+member_count: 309
 ---
 
 # Mistral
 
-> Auto-generated entity hub. 306 connected article(s).
+> Auto-generated entity hub. 309 connected article(s).
 
+- `2026-12-03` [[2026-12-03-december-3-2026-unite-ai|[December 3, 2026] · [Unite.AI]]]
+- `2026-12-03` [[2026-12-03-mistral-unveils-crashtral-a-physics-foundation-model-that-si|Mistral unveils Crashtral, a physics foundation model that simulates car crashes in seconds]]
+- `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
 - `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
 - `2026-12-01` [[2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open|Mistral details Voxtral Transcribe 3 speech models and open-sources its multilingual normalizer]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]

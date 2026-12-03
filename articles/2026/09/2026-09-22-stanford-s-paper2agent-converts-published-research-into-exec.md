@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-09-17-stanford-s-paper2agent-turns-published-papers-into-validated
 - 2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg
 - 2026-07-10-stanford-s-biomni-shows-biomedical-agents-executing-end-to-e
+- 2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5
 - 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
 embedding_id: 2026-09-22-stanford-s-paper2agent-converts-published-research-into-exec
 event_name: ''
@@ -36,5 +37,5 @@ IEEE Spectrum detailed Paper2Agent, the Stanford Medicine framework published in
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-17-stanford-s-paper2agent-turns-published-papers-into-validated]] · [[2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg]] · [[2026-07-10-stanford-s-biomni-shows-biomedical-agents-executing-end-to-e]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]]
+**Related:** [[2026-09-17-stanford-s-paper2agent-turns-published-papers-into-validated]] · [[2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg]] · [[2026-07-10-stanford-s-biomni-shows-biomedical-agents-executing-end-to-e]] · [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]]
 <!-- graph:end -->

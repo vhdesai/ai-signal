@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a
+- 2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f
 - 2026-11-28-november-29-2026-the-wall-street-journal
 - 2026-11-23-november-23-2026-cnbc
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12
-- 2026-11-18-november-17-2026-business-insider
 embedding_id: 2026-11-23-november-24-2026-the-wall-street-journal
 event_name: ''
 ---
@@ -37,5 +37,5 @@ President Trump told CNBC he spoke to Nvidia's board and "convinced them" to rei
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a]] · [[2026-11-28-november-29-2026-the-wall-street-journal]] · [[2026-11-23-november-23-2026-cnbc]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-11-18-november-17-2026-business-insider]]
+**Related:** [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a]] · [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f]] · [[2026-11-28-november-29-2026-the-wall-street-journal]] · [[2026-11-23-november-23-2026-cnbc]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]]
 <!-- graph:end -->
