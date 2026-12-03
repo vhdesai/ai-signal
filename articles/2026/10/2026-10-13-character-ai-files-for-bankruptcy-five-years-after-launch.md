@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f
 - 2026-10-13-character-ai-files-for-chapter-11-after-legal-regulatory-and
 - 2026-10-18-disney-agrees-to-hire-most-of-character-ai-s-workforce-after
 - 2026-10-13-character-ai-enters-chapter-11-platform-continuity-remains-u
-- 2026-10-18-industry-disney-agrees-to-hire-most-of-character-ai-s-workfo
-- 2026-10-18-disney-agrees-to-hire-most-of-character-ai-s-workforce
+- 2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou
 embedding_id: 2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Character.AI filed for bankruptcy and plans to sell some assets to Disney for $2
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-13-character-ai-files-for-chapter-11-after-legal-regulatory-and]] · [[2026-10-18-disney-agrees-to-hire-most-of-character-ai-s-workforce-after]] · [[2026-10-13-character-ai-enters-chapter-11-platform-continuity-remains-u]] · [[2026-10-18-industry-disney-agrees-to-hire-most-of-character-ai-s-workfo]] · [[2026-10-18-disney-agrees-to-hire-most-of-character-ai-s-workforce]]
+**Related:** [[2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f]] · [[2026-10-13-character-ai-files-for-chapter-11-after-legal-regulatory-and]] · [[2026-10-18-disney-agrees-to-hire-most-of-character-ai-s-workforce-after]] · [[2026-10-13-character-ai-enters-chapter-11-platform-continuity-remains-u]] · [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou]]
 <!-- graph:end -->

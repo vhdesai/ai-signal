@@ -22,8 +22,8 @@ related_article_ids:
 - 2026-11-23-mit-trains-a-small-model-for-locally-deployable-analog-chip
 - 2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des
 - 2026-10-08-3-questions-what-is-the-best-path-forward-for-ai-in-academia
+- 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
 - 2026-09-22-mit-s-poitras-center-to-fund-early-careers-of-50-young-scien
-- 2026-03-28-mit-researchers-published-findings-on-a-new-training-approac
 embedding_id: 2026-10-13-mit-explores-how-networks-develop-their-own-learning-machine
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MIT reports networks self-organizing learning machinery under simple local rules
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-23-mit-trains-a-small-model-for-locally-deployable-analog-chip]] · [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des]] · [[2026-10-08-3-questions-what-is-the-best-path-forward-for-ai-in-academia]] · [[2026-09-22-mit-s-poitras-center-to-fund-early-careers-of-50-young-scien]] · [[2026-03-28-mit-researchers-published-findings-on-a-new-training-approac]]
+**Related:** [[2026-11-23-mit-trains-a-small-model-for-locally-deployable-analog-chip]] · [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des]] · [[2026-10-08-3-questions-what-is-the-best-path-forward-for-ai-in-academia]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-09-22-mit-s-poitras-center-to-fund-early-careers-of-50-young-scien]]
 <!-- graph:end -->

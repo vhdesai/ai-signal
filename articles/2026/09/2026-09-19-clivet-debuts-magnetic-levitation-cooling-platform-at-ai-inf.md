@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-09-21-abb-launches-infinitus-a-source-to-rack-direct-current-portf
 - 2026-09-21-abb-launches-infinitus-direct-current-portfolio-for-ai-data
 - 2026-09-24-marvell-unveils-2nm-optical-technology-for-ai-data-centers
-- 2026-09-02-hot-pacman-framework-gives-ai-millisecond-scale-control-of-f
 - 2026-09-27-globalfoundries-chinese-optical-module-demand-is-strong-amid
+- 2026-09-07-nvidia-partner-iren-s-ceo-says-ai-compute-demand-may-never-b
 embedding_id: 2026-09-19-clivet-debuts-magnetic-levitation-cooling-platform-at-ai-inf
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Clivet used AI Infra Summit 2026 in Santa Clara to launch a dual-rotor variable-
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-09-21-abb-launches-infinitus-a-source-to-rack-direct-current-portf]] · [[2026-09-21-abb-launches-infinitus-direct-current-portfolio-for-ai-data]] · [[2026-09-24-marvell-unveils-2nm-optical-technology-for-ai-data-centers]] · [[2026-09-02-hot-pacman-framework-gives-ai-millisecond-scale-control-of-f]] · [[2026-09-27-globalfoundries-chinese-optical-module-demand-is-strong-amid]]
+**Related:** [[2026-09-21-abb-launches-infinitus-a-source-to-rack-direct-current-portf]] · [[2026-09-21-abb-launches-infinitus-direct-current-portfolio-for-ai-data]] · [[2026-09-24-marvell-unveils-2nm-optical-technology-for-ai-data-centers]] · [[2026-09-27-globalfoundries-chinese-optical-module-demand-is-strong-amid]] · [[2026-09-07-nvidia-partner-iren-s-ceo-says-ai-compute-demand-may-never-b]]
 <!-- graph:end -->

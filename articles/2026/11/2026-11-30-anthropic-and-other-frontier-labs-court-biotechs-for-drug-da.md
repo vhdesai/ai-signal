@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-31-drug-discovery-becomes-a-frontier-lab-growth-story-for-anthr
+- 2026-12-01-enterprises-turn-down-anthropic-and-openai-requests-to-share
 - 2026-09-18-anthropic-quietly-stands-up-a-physical-biology-lab
 - 2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n
-- 2026-09-23-anthropic-says-its-new-biology-lab-has-already-found-somethi
 embedding_id: 2026-11-30-anthropic-and-other-frontier-labs-court-biotechs-for-drug-da
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic, which opened a wet lab in San Francisco this spring, wants to sell it
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-31-drug-discovery-becomes-a-frontier-lab-growth-story-for-anthr]] · [[2026-09-18-anthropic-quietly-stands-up-a-physical-biology-lab]] · [[2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n]] · [[2026-09-23-anthropic-says-its-new-biology-lab-has-already-found-somethi]]
+**Related:** [[2026-10-31-drug-discovery-becomes-a-frontier-lab-growth-story-for-anthr]] · [[2026-12-01-enterprises-turn-down-anthropic-and-openai-requests-to-share]] · [[2026-09-18-anthropic-quietly-stands-up-a-physical-biology-lab]] · [[2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n]]
 <!-- graph:end -->

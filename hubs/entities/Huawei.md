@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: Huawei
-member_count: 310
+member_count: 314
 ---
 
 # Huawei
 
-> Auto-generated entity hub. 310 connected article(s).
+> Auto-generated entity hub. 314 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
+- `2026-12-02` [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua|DeepSeek open-sources its production inference stack for Huawei Ascend chips]]
+- `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-11-30` [[2026-11-30-november-30-2026-unite-ai|[November 30, 2026] · [Unite.AI]]]
 - `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
 - `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]

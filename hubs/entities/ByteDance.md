@@ -1,13 +1,15 @@
 ---
 type: entity-hub
 hub: ByteDance
-member_count: 109
+member_count: 111
 ---
 
 # ByteDance
 
-> Auto-generated entity hub. 109 connected article(s).
+> Auto-generated entity hub. 111 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
+- `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
 - `2026-11-18` [[2026-11-18-house-panel-questions-reported-microsoft-bytedance-ai-discus|House panel questions reported Microsoft–ByteDance AI discussions]]
 - `2026-11-18` [[2026-11-18-bytedance-nears-a-500-million-azure-deal-for-openai-models-i|ByteDance nears a $500 million Azure deal for OpenAI models, irking OpenAI]]
 - `2026-11-17` [[2026-11-17-november-18-2026-the-information|[November 18, 2026] · [The Information]]]

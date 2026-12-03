@@ -1,20 +1,32 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 1922
+member_count: 1934
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 1922 connected article(s).
+> Auto-generated topic hub. 1934 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
+- `2026-12-02` [[2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel|Nvidia's Huang testifies for nearly 12 hours; general counsel faces lawmakers today]]
+- `2026-12-02` [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o|Lawmakers say Huang “did not recall basic facts” in 11 hours of closed-door testimony; Nvidia insists outlook is intact]]
+- `2026-12-02` [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12|Lawmakers say Huang "did not recall basic facts" in nearly 12 hours of testimony as the Nvidia fallout widens]]
+- `2026-12-02` [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua|DeepSeek open-sources its production inference stack for Huawei Ascend chips]]
+- `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
+- `2026-12-01` [[2026-12-01-december-2-2026-dealbook|[December 2, 2026] · [DealBook]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-the-information-2|[December 1, 2026] · [The Information]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-pitchbook|[December 1, 2026] · [PitchBook]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-cnbc|[December 1, 2026] · [CNBC]]]
 - `2026-12-01` [[2026-12-01-nvidia-unveils-nemotron-4-open-models-at-gtc-washington-as-h|Nvidia unveils Nemotron 4 open models at GTC Washington as Huang heads to Capitol Hill]]
+- `2026-12-01` [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast|MIT and Carnegie Mellon's "Workspace Models" give robots fast, lightweight memory]]
 - `2026-12-01` [[2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor|Huang tells lawmakers he didn't share sensitive Nvidia information with Alice Huang as Nvidia overhauls compliance]]
 - `2026-12-01` [[2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi|China imposes export controls on advanced legged robots, citing national security]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
+- `2026-12-01` [[2026-12-01-amazon-releases-ergo-its-first-open-weight-model-and-artific|Amazon releases Ergo, its first open-weight model, and Artificial Analysis ranks it the top US open model]]
+- `2026-12-01` [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for|Amazon releases Ergo, a 1.1T-parameter open-weights model for coding agents]]
+- `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
 - `2026-11-30` [[2026-11-30-november-30-2026-unite-ai|[November 30, 2026] · [Unite.AI]]]
 - `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
 - `2026-11-30` [[2026-11-30-tencent-launches-chatterfly-as-a-cross-platform-voice-interf|Tencent launches Chatterfly as a cross-platform voice interface]]

@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-13-character-ai-files-for-chapter-11-after-legal-regulatory-and
 - 2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch
+- 2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f
 - 2026-08-23-the-unsettled-law-of-training-models-on-copyrighted-books
-- 2026-09-30-pitchbook-software-dealmaking-goes-underground-ai-native-mul
-- 2026-10-18-industry-disney-agrees-to-hire-most-of-character-ai-s-workfo
+- 2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat
 embedding_id: 2026-10-13-character-ai-enters-chapter-11-platform-continuity-remains-u
 event_name: ''
 ---
@@ -40,5 +40,5 @@ TechCrunch reported that Character.AI filed for Chapter 11 and initiated a court
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-13-character-ai-files-for-chapter-11-after-legal-regulatory-and]] · [[2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch]] · [[2026-08-23-the-unsettled-law-of-training-models-on-copyrighted-books]] · [[2026-09-30-pitchbook-software-dealmaking-goes-underground-ai-native-mul]] · [[2026-10-18-industry-disney-agrees-to-hire-most-of-character-ai-s-workfo]]
+**Related:** [[2026-10-13-character-ai-files-for-chapter-11-after-legal-regulatory-and]] · [[2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch]] · [[2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f]] · [[2026-08-23-the-unsettled-law-of-training-models-on-copyrighted-books]] · [[2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat]]
 <!-- graph:end -->

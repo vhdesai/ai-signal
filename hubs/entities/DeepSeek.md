@@ -1,15 +1,21 @@
 ---
 type: entity-hub
 hub: DeepSeek
-member_count: 630
+member_count: 636
 ---
 
 # DeepSeek
 
-> Auto-generated entity hub. 630 connected article(s).
+> Auto-generated entity hub. 636 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
+- `2026-12-02` [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua|DeepSeek open-sources its production inference stack for Huawei Ascend chips]]
+- `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
 - `2026-12-01` [[2026-12-01-december-1-2026-cnbc|[December 1, 2026] · [CNBC]]]
 - `2026-12-01` [[2026-12-01-nvidia-unveils-nemotron-4-open-models-at-gtc-washington-as-h|Nvidia unveils Nemotron 4 open models at GTC Washington as Huang heads to Capitol Hill]]
+- `2026-12-01` [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast|MIT and Carnegie Mellon's "Workspace Models" give robots fast, lightweight memory]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
+- `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
 - `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
 - `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
 - `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]

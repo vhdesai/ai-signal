@@ -20,8 +20,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-05-mit-spark-lab-researchers-added-uncertainty-quantification-t
-- 2026-11-09-november-9-2026-mit-news
-- 2026-07-26-abbel-belief-state-memory-for-llm-agents
+- 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
+- 2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac
 embedding_id: 2026-11-05-mit-s-uq-daaam-teaches-robots-what-they-don-t-know
 event_name: ''
 ---
@@ -34,5 +34,5 @@ MIT SPARK Lab researchers added uncertainty quantification to DAAAM, a vision-la
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-05-mit-spark-lab-researchers-added-uncertainty-quantification-t]] · [[2026-11-09-november-9-2026-mit-news]] · [[2026-07-26-abbel-belief-state-memory-for-llm-agents]]
+**Related:** [[2026-11-05-mit-spark-lab-researchers-added-uncertainty-quantification-t]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]]
 <!-- graph:end -->

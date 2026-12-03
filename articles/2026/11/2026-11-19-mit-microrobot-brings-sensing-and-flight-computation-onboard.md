@@ -24,8 +24,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
 - 2026-06-23-mit-s-low-power-gleanmer-chip-lets-tiny-robots-build-3d-maps
-- 2026-07-07-mit-news-a-novice-coder-built-a-functional-military-prototyp
 embedding_id: 2026-11-19-mit-microrobot-brings-sensing-and-flight-computation-onboard
 event_name: ''
 ---
@@ -39,5 +39,5 @@ An MIT-led team, including a Cornell researcher, demonstrated a flapping-wing mi
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-06-23-mit-s-low-power-gleanmer-chip-lets-tiny-robots-build-3d-maps]] · [[2026-07-07-mit-news-a-novice-coder-built-a-functional-military-prototyp]]
+**Related:** [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-06-23-mit-s-low-power-gleanmer-chip-lets-tiny-robots-build-3d-maps]]
 <!-- graph:end -->

@@ -1,17 +1,37 @@
 ---
 type: entity-hub
 hub: OpenAI
-member_count: 3153
+member_count: 3173
 ---
 
 # OpenAI
 
-> Auto-generated entity hub. 3153 connected article(s).
+> Auto-generated entity hub. 3173 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-2-2026-techcrunch|[December 2, 2026] · [TechCrunch]]]
+- `2026-12-02` [[2026-12-02-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
+- `2026-12-02` [[2026-12-02-december-1-2026-dealbook|[December 1, 2026] · [DealBook]]]
+- `2026-12-02` [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate|Pressure for AI rules spreads from Sacramento to the Senate floor as Anthropic doubles down]]
+- `2026-12-02` [[2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa|OpenAI opens its Dots agent to ChatGPT Plus and Europe as paid subscribers top 100 million]]
+- `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
+- `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
+- `2026-12-02` [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o|Anthropic doubles down on federal AI rules and details its own pacing commitments]]
+- `2026-12-02` [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t|AI-powered hacking accelerates: OpenAI's newest models beat the UK's toughest cyber range as attackers use AI frameworks in the wild]]
 - `2026-12-01` [[2026-12-01-december-1-2026-business-insider|[December 1, 2026] · [Business Insider]]]
+- `2026-12-01` [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h|UK AI Security Institute: OpenAI’s GPT-6.2 Astra solved its hardest cyber range in all 12 attempts]]
+- `2026-12-01` [[2026-12-01-openai-s-2026-cash-burn-to-hit-45b-80-above-plan-as-it-negot|OpenAI’s 2026 cash burn to hit $45B, 80% above plan, as it negotiates a 300 MW home for its Jalapeño chips]]
+- `2026-12-01` [[2026-12-01-openai-s-cash-burn-is-set-to-hit-45-billion-this-year-as-it|OpenAI's cash burn is set to hit $45 billion this year as it negotiates a 300-megawatt home for its Jalapeño chips]]
 - `2026-12-01` [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro|OpenAI struggles to close its latest funding round as Anthropic's stock jumps 16% after its safety pledge]]
+- `2026-12-01` [[2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan|OpenAI on track to burn $45B in 2026, about 80% above plan]]
+- `2026-12-01` [[2026-12-01-openai-brings-gpt-6-cyber-defense-models-to-amazon-bedrock-a|OpenAI brings GPT-6 cyber-defense models to Amazon Bedrock and funds up to $25 million in AWS credits]]
+- `2026-12-01` [[2026-12-01-openai-and-aws-expand-partnership-cyber-models-on-bedrock-25|OpenAI and AWS expand partnership: cyber models on Bedrock, $25M in credits, joint FDEs]]
 - `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast|MIT and Carnegie Mellon's "Workspace Models" give robots fast, lightweight memory]]
+- `2026-12-01` [[2026-12-01-enterprises-turn-down-anthropic-and-openai-requests-to-share|Enterprises turn down Anthropic and OpenAI requests to share their internal data]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan|Anthropic publishes its AI-found quantum attack on post-quantum encryption, and cryptographers call it "galactic," not practical]]
+- `2026-12-01` [[2026-12-01-aws-and-openai-deepen-ties-gpt-6-cyber-sol-and-luna-come-to|AWS and OpenAI deepen ties: GPT-6 Cyber, Sol and Luna come to Bedrock for cyber defenders]]
+- `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
 - `2026-11-30` [[2026-11-30-november-30-2026-the-wall-street-journal|[November 30, 2026] · [The Wall Street Journal]]]
 - `2026-11-30` [[2026-11-30-november-30-2026-stocktwits|[November 30, 2026] · [Stocktwits]]]
 - `2026-11-30` [[2026-11-30-december-1-2026-cloudflare|[December 1, 2026] · [Cloudflare]]]

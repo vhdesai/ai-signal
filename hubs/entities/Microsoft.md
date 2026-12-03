@@ -1,16 +1,26 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1248
+member_count: 1258
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1248 connected article(s).
+> Auto-generated entity hub. 1258 connected article(s).
 
+- `2026-12-02` [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t|AI-powered hacking accelerates: OpenAI's newest models beat the UK's toughest cyber range as attackers use AI frameworks in the wild]]
+- `2026-12-01` [[2026-12-01-december-2-2026-cio-dive|[December 2, 2026] · [CIO Dive]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-business-insider|[December 1, 2026] · [Business Insider]]]
+- `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-open-model-family-and-launches-mo|Nvidia previews Nemotron 4 open model family and launches Model Risk Bench]]
 - `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-and-expands-its-enterprise-open-m|Nvidia previews Nemotron 4 and expands its enterprise open-model portfolio]]
 - `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-microsoft-researchers-minimal-freehand-harness-beats-codex-c|Microsoft researchers' minimal "Freehand" harness beats Codex, Claude Code and Gemini CLI at lower cost]]
+- `2026-12-01` [[2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc|Microsoft details an AI-assisted ISP breach as the FBI launches its Countershift program]]
+- `2026-12-01` [[2026-12-01-microsoft-research-s-minimal-freehand-harness-outperforms-co|Microsoft Research’s minimal “Freehand” harness outperforms Codex, Claude Code and Gemini CLI]]
+- `2026-12-01` [[2026-12-01-microsoft-research-s-freehand-a-minimal-agent-harness-beats|Microsoft Research's Freehand: a minimal agent harness beats first-party harnesses]]
+- `2026-12-01` [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast|MIT and Carnegie Mellon's "Workspace Models" give robots fast, lightweight memory]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
+- `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
 - `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
 - `2026-11-30` [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor|OpenAI joins Anthropic's call to pace AI but offers no enforcement, as critics cry "regulatory capture"]]
 - `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]

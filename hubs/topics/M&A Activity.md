@@ -1,13 +1,14 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 600
+member_count: 601
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 600 connected article(s).
+> Auto-generated topic hub. 601 connected article(s).
 
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-aries-secures-500-million-for-ai-led-software-acquisitions|Aries secures $500 million for AI-led software acquisitions]]
 - `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
 - `2026-11-30` [[2026-11-30-november-29-2026-the-wall-street-journal|[November 29, 2026] · [The Wall Street Journal]]]

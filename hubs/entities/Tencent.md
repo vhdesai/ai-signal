@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Tencent
-member_count: 294
+member_count: 297
 ---
 
 # Tencent
 
-> Auto-generated entity hub. 294 connected article(s).
+> Auto-generated entity hub. 297 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
+- `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-11-30` [[2026-11-30-november-30-2026-unite-ai|[November 30, 2026] · [Unite.AI]]]
 - `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
 - `2026-11-30` [[2026-11-30-tencent-launches-chatterfly-as-a-cross-platform-voice-interf|Tencent launches Chatterfly as a cross-platform voice interface]]

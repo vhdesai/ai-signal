@@ -24,9 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou
+- 2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f
+- 2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat
+- 2026-12-01-december-1-2026-reuters
 - 2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch
-- 2026-10-11-amazon-reportedly-discusses-a-roughly-7b-decart-acquisition
-- 2026-05-04-trending-ai-chat-logs-are-now-legally-discoverable-evidence
 embedding_id: 2026-12-01-bankrupt-character-ai-s-proposed-asset-sale-scheduled-for-au
 event_name: ''
 ---
@@ -39,5 +41,5 @@ Compiled by ClawPilot from public sources published in the 24 hours ending 6:45 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch]] · [[2026-10-11-amazon-reportedly-discusses-a-roughly-7b-decart-acquisition]] · [[2026-05-04-trending-ai-chat-logs-are-now-legally-discoverable-evidence]]
+**Related:** [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou]] · [[2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f]] · [[2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat]] · [[2026-12-01-december-1-2026-reuters]] · [[2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch]]
 <!-- graph:end -->

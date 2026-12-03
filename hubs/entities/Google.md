@@ -1,15 +1,27 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 1954
+member_count: 1966
 ---
 
 # Google
 
-> Auto-generated entity hub. 1954 connected article(s).
+> Auto-generated entity hub. 1966 connected article(s).
 
+- `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
+- `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
+- `2026-12-01` [[2026-12-01-december-1-2026-reuters|[December 1, 2026] · [Reuters]]]
+- `2026-12-01` [[2026-12-01-december-1-2026-google|[December 1, 2026] · [Google]]]
 - `2026-12-01` [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro|OpenAI struggles to close its latest funding round as Anthropic's stock jumps 16% after its safety pledge]]
+- `2026-12-01` [[2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat|Legal pressure mounts on consumer AI: Character.AI's user-data sale, New Mexico's suit against xAI and parents versus Gemini in schools]]
 - `2026-12-01` [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us|Google prepares chat-targeted ads in Gemini while letting users keep Search history without feeding AI training]]
+- `2026-12-01` [[2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic|Google DeepMind releases CellGemma, an open model that predicts how human cells respond to drugs]]
+- `2026-12-01` [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human|Google DeepMind open-sources CellGemma to predict how human cells respond to drugs]]
+- `2026-12-01` [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells|Google DeepMind open-sources CellGemma to predict how cells respond to drugs]]
+- `2026-12-01` [[2026-12-01-google-deepmind-job-listing-signals-ads-coming-to-the-gemini|Google DeepMind job listing signals ads coming to the Gemini app, targeted by chat context]]
+- `2026-12-01` [[2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it|Eight parents sued Google in Texas federal court, alleging its classroom product policies effectively force students to use Gemini AI and that parents and schools have no easy way to opt out. The suit seeks to remove Gemini from school tools used by about 35 million U.S. students.]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
+- `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
 - `2026-11-30` [[2026-11-30-november-30-2026-the-wall-street-journal|[November 30, 2026] · [The Wall Street Journal]]]
 - `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
 - `2026-11-30` [[2026-11-30-november-29-2026-the-decoder|[November 29, 2026] · [The Decoder]]]

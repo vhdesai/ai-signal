@@ -28,11 +28,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i
+- 2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua
 - 2026-10-01-deepseek-huawei-open-source-six-ascend-dev-tools-headlined-b
 - 2026-06-30-the-ap-reports-that-chinese-chipmakers-led-by-huawei-have-ov
 - 2026-07-09-nvidia-backs-paris-voice-ai-startup-gradium-s-100m-round
-- 2026-09-20-huawei-opens-10-000-npu-access-for-ai-developers-at-cloud-co
-- 2026-05-05-deepseek-s-upcoming-v4-model-widely-anticipated-as-a-follow
 embedding_id: 2026-10-02-huawei-openjiuwen-adds-full-duplex-voice-video-rotating-chai
 event_name: ''
 ---
@@ -46,5 +46,5 @@ Huawei's openJiuwen project added full-duplex voice and video to its WorkSwarm a
 
 **Entities:** [[Baidu]] · [[DeepSeek]] · [[Huawei]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-10-01-deepseek-huawei-open-source-six-ascend-dev-tools-headlined-b]] · [[2026-06-30-the-ap-reports-that-chinese-chipmakers-led-by-huawei-have-ov]] · [[2026-07-09-nvidia-backs-paris-voice-ai-startup-gradium-s-100m-round]] · [[2026-09-20-huawei-opens-10-000-npu-access-for-ai-developers-at-cloud-co]] · [[2026-05-05-deepseek-s-upcoming-v4-model-widely-anticipated-as-a-follow]]
+**Related:** [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i]] · [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua]] · [[2026-10-01-deepseek-huawei-open-source-six-ascend-dev-tools-headlined-b]] · [[2026-06-30-the-ap-reports-that-chinese-chipmakers-led-by-huawei-have-ov]] · [[2026-07-09-nvidia-backs-paris-voice-ai-startup-gradium-s-100m-round]]
 <!-- graph:end -->

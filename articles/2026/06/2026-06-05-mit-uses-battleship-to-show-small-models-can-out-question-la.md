@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-04-mit-uses-battleship-to-show-small-models-can-out-question-la
 - 2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de
+- 2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac
 - 2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou
 - 2026-07-16-mit-develops-gift-to-improve-ai-generated-cad-models-from-2d
-- 2026-08-28-mit-committee-report-calls-for-alternative-grading-and-more
 embedding_id: 2026-06-05-mit-uses-battleship-to-show-small-models-can-out-question-la
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MIT used a Battleship-style task to show that improving question-planning lets a
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-04-mit-uses-battleship-to-show-small-models-can-out-question-la]] · [[2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de]] · [[2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou]] · [[2026-07-16-mit-develops-gift-to-improve-ai-generated-cad-models-from-2d]] · [[2026-08-28-mit-committee-report-calls-for-alternative-grading-and-more]]
+**Related:** [[2026-06-04-mit-uses-battleship-to-show-small-models-can-out-question-la]] · [[2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]] · [[2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou]] · [[2026-07-16-mit-develops-gift-to-improve-ai-generated-cad-models-from-2d]]
 <!-- graph:end -->

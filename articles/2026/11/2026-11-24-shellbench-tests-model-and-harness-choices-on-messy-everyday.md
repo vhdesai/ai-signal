@@ -21,7 +21,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-24-november-24-2026-arxiv
 - 2026-11-08-co-design-bench-the-best-coding-agent-fully-completes-only-2
-- 2026-05-06-may-2026-frontier-snapshot-leadership-is-now-category-by-cat
+- 2026-12-01-microsoft-research-s-freehand-a-minimal-agent-harness-beats
+- 2026-12-01-microsoft-research-s-minimal-freehand-harness-outperforms-co
 embedding_id: 2026-11-24-shellbench-tests-model-and-harness-choices-on-messy-everyday
 event_name: ''
 ---
@@ -34,5 +35,5 @@ The ShellBench preprint introduces 100 everyday tasks and reports 53,100 rollout
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-24-november-24-2026-arxiv]] · [[2026-11-08-co-design-bench-the-best-coding-agent-fully-completes-only-2]] · [[2026-05-06-may-2026-frontier-snapshot-leadership-is-now-category-by-cat]]
+**Related:** [[2026-11-24-november-24-2026-arxiv]] · [[2026-11-08-co-design-bench-the-best-coding-agent-fully-completes-only-2]] · [[2026-12-01-microsoft-research-s-freehand-a-minimal-agent-harness-beats]] · [[2026-12-01-microsoft-research-s-minimal-freehand-harness-outperforms-co]]
 <!-- graph:end -->

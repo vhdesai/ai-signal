@@ -1,15 +1,27 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2083
+member_count: 2095
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2083 connected article(s).
+> Auto-generated topic hub. 2095 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
+- `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
+- `2026-12-02` [[2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex-an|Musk's Terafab chip venture blurs the line between SpaceX and Tesla as delays threaten its timeline]]
+- `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
+- `2026-12-01` [[2026-12-01-december-1-2026-aws|[December 1, 2026] · [AWS]]]
+- `2026-12-01` [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies|PitchBook maps the post-Anthropic IPO pipeline: 339 companies worth about $826B]]
+- `2026-12-01` [[2026-12-01-openai-s-2026-cash-burn-to-hit-45b-80-above-plan-as-it-negot|OpenAI’s 2026 cash burn to hit $45B, 80% above plan, as it negotiates a 300 MW home for its Jalapeño chips]]
+- `2026-12-01` [[2026-12-01-openai-s-cash-burn-is-set-to-hit-45-billion-this-year-as-it|OpenAI's cash burn is set to hit $45 billion this year as it negotiates a 300-megawatt home for its Jalapeño chips]]
 - `2026-12-01` [[2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform|Nvidia and SpaceX announce an orbital-computing platform]]
+- `2026-12-01` [[2026-12-01-nvidia-vera-rubin-reaches-general-availability-on-amazon-ec2|Nvidia Vera Rubin reaches general availability on Amazon EC2]]
+- `2026-12-01` [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast|MIT and Carnegie Mellon's "Workspace Models" give robots fast, lightweight memory]]
+- `2026-12-01` [[2026-12-01-cerebras-and-nvidia-team-up-on-disaggregated-inference-acros|Cerebras and Nvidia team up on disaggregated inference across GB300 and CS-3]]
 - `2026-12-01` [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast|Cerebras and Nvidia partner on split-stage inference infrastructure]]
+- `2026-12-01` [[2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst|AWS unveils Trainium3SR inference system and Vera Rubin instances, and raises $13B in convertible debt]]
 - `2026-12-01` [[2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time|AWS brings Anthropic's Claude on-premises for the first time, with hardware isolation so neither company sees customer data]]
 - `2026-11-30` [[2026-11-30-november-30-2026-stocktwits|[November 30, 2026] · [Stocktwits]]]
 - `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]

@@ -22,10 +22,10 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-01-december-1-2026-the-information-2
 - 2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor
+- 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
+- 2026-12-01-december-2-2026-dealbook
 - 2026-11-09-november-9-2026-dealbook
 - 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f
-- 2026-11-28-november-29-2026-the-wall-street-journal
-- 2026-11-14-november-15-2026-cnbc
 embedding_id: 2026-12-01-december-1-2026-the-information
 event_name: ''
 ---
@@ -39,5 +39,5 @@ In a closed-door House session, Jensen Huang said he doesn't believe he gave sen
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-01-december-1-2026-the-information-2]] · [[2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor]] · [[2026-11-09-november-9-2026-dealbook]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]] · [[2026-11-28-november-29-2026-the-wall-street-journal]] · [[2026-11-14-november-15-2026-cnbc]]
+**Related:** [[2026-12-01-december-1-2026-the-information-2]] · [[2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-11-09-november-9-2026-dealbook]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]]
 <!-- graph:end -->

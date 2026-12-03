@@ -1,16 +1,23 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2522
+member_count: 2529
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2522 connected article(s).
+> Auto-generated topic hub. 2529 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
+- `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
+- `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
 - `2026-12-01` [[2026-12-01-december-1-2026-pitchbook|[December 1, 2026] · [PitchBook]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-cerebras|[December 1, 2026] · [Cerebras]]]
+- `2026-12-01` [[2026-12-01-december-1-2026-aws|[December 1, 2026] · [AWS]]]
 - `2026-12-01` [[2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform|Nvidia and SpaceX announce an orbital-computing platform]]
+- `2026-12-01` [[2026-12-01-nvidia-vera-rubin-reaches-general-availability-on-amazon-ec2|Nvidia Vera Rubin reaches general availability on Amazon EC2]]
+- `2026-12-01` [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells|Google DeepMind open-sources CellGemma to predict how cells respond to drugs]]
+- `2026-12-01` [[2026-12-01-cerebras-and-nvidia-team-up-on-disaggregated-inference-acros|Cerebras and Nvidia team up on disaggregated inference across GB300 and CS-3]]
 - `2026-11-30` [[2026-11-30-november-30-2026-stocktwits|[November 30, 2026] · [Stocktwits]]]
 - `2026-11-30` [[2026-11-30-tencent-launches-chatterfly-as-a-cross-platform-voice-interf|Tencent launches Chatterfly as a cross-platform voice interface]]
 - `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]

@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for
 - 2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain
 - 2026-11-12-new-meta-expands-muse-s-business-calling-capability-to-paid
 - 2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an
 - 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
-- 2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar
 embedding_id: 2026-11-19-november-19-2026-the-information
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Meta plans to charge $300 for its pocket-sized Muse Charm device and bundle up t
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain]] · [[2026-11-12-new-meta-expands-muse-s-business-calling-capability-to-paid]] · [[2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar]]
+**Related:** [[2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for]] · [[2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain]] · [[2026-11-12-new-meta-expands-muse-s-business-calling-capability-to-paid]] · [[2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]]
 <!-- graph:end -->

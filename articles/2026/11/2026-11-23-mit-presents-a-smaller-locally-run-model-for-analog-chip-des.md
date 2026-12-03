@@ -44,7 +44,7 @@ related_article_ids:
 - 2026-11-23-mit-s-slic-trains-small-locally-run-models-to-design-analog
 - 2026-11-23-mit-s-slic-uses-a-small-language-model-to-speed-up-analog-ch
 - 2026-11-22-mit-s-slic-trains-small-laptop-scale-models-to-design-analog
-- 2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha
+- 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
 embedding_id: 2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des
 event_name: ''
 ---
@@ -58,5 +58,5 @@ MIT researchers working with IBM Research and Analog Devices introduced SLIC, a 
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-23-mit-trains-a-small-model-for-locally-deployable-analog-chip]] · [[2026-11-23-mit-s-slic-trains-small-locally-run-models-to-design-analog]] · [[2026-11-23-mit-s-slic-uses-a-small-language-model-to-speed-up-analog-ch]] · [[2026-11-22-mit-s-slic-trains-small-laptop-scale-models-to-design-analog]] · [[2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha]]
+**Related:** [[2026-11-23-mit-trains-a-small-model-for-locally-deployable-analog-chip]] · [[2026-11-23-mit-s-slic-trains-small-locally-run-models-to-design-analog]] · [[2026-11-23-mit-s-slic-uses-a-small-language-model-to-speed-up-analog-ch]] · [[2026-11-22-mit-s-slic-trains-small-laptop-scale-models-to-design-analog]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]]
 <!-- graph:end -->

@@ -23,7 +23,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-10-openai-launches-gpt-5-6-cyber-and-expands-daybreak-cyber-def
-- 2026-08-11-openai-ships-gpt-5-6-cyber-behind-a-vetted-daybreak-red-tier
+- 2026-12-01-openai-and-aws-expand-partnership-cyber-models-on-bedrock-25
+- 2026-12-01-aws-and-openai-deepen-ties-gpt-6-cyber-sol-and-luna-come-to
 embedding_id: 2026-08-11-openai-s-daybreak-cyber-defense-models-land-on-amazon-bedroc
 event_name: ''
 ---
@@ -37,5 +38,5 @@ AWS announced that OpenAI's Daybreak Red (GPT-5.6 Cyber) and Daybreak Blue (GPT-
 
 **Entities:** [[Amazon]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-10-openai-launches-gpt-5-6-cyber-and-expands-daybreak-cyber-def]] · [[2026-08-11-openai-ships-gpt-5-6-cyber-behind-a-vetted-daybreak-red-tier]]
+**Related:** [[2026-08-10-openai-launches-gpt-5-6-cyber-and-expands-daybreak-cyber-def]] · [[2026-12-01-openai-and-aws-expand-partnership-cyber-models-on-bedrock-25]] · [[2026-12-01-aws-and-openai-deepen-ties-gpt-6-cyber-sol-and-luna-come-to]]
 <!-- graph:end -->

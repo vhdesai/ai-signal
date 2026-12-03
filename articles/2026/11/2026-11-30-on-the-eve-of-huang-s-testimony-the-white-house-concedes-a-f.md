@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-11-28-november-29-2026-the-wall-street-journal
 - 2026-11-13-november-14-2026-dealbook
 - 2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america
+- 2026-12-01-december-2-2026-dealbook
 - 2026-12-01-december-1-2026-the-information
 embedding_id: 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f
 event_name: ''
@@ -40,5 +41,5 @@ White House economic adviser Kevin Hassett told CNN that if advanced Nvidia chip
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-28-november-29-2026-the-wall-street-journal]] · [[2026-11-13-november-14-2026-dealbook]] · [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-12-01-december-1-2026-the-information]]
+**Related:** [[2026-11-28-november-29-2026-the-wall-street-journal]] · [[2026-11-13-november-14-2026-dealbook]] · [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-12-01-december-1-2026-the-information]]
 <!-- graph:end -->

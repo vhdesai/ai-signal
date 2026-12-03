@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-08-31-european-commission-designates-chatgpt-a-very-large-online-s
 - 2026-08-31-european-commission-designates-chatgpt-under-the-digital-ser
 - 2026-09-01-eu-designates-chatgpt-a-very-large-online-search-engine-unde
+- 2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa
 - 2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us
-- 2026-06-08-chatgpt-ads-launch-in-uk-as-openai-outlines-eu-privacy-rules
 embedding_id: 2026-08-31-eu-designates-chatgpt-a-very-large-online-search-engine-unde
 event_name: ''
 ---
@@ -36,5 +36,5 @@ ChatGPT crossed the 45-million average monthly EU user threshold and becomes the
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-08-31-european-commission-designates-chatgpt-a-very-large-online-s]] · [[2026-08-31-european-commission-designates-chatgpt-under-the-digital-ser]] · [[2026-09-01-eu-designates-chatgpt-a-very-large-online-search-engine-unde]] · [[2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us]] · [[2026-06-08-chatgpt-ads-launch-in-uk-as-openai-outlines-eu-privacy-rules]]
+**Related:** [[2026-08-31-european-commission-designates-chatgpt-a-very-large-online-s]] · [[2026-08-31-european-commission-designates-chatgpt-under-the-digital-ser]] · [[2026-09-01-eu-designates-chatgpt-a-very-large-online-search-engine-unde]] · [[2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa]] · [[2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us]]
 <!-- graph:end -->

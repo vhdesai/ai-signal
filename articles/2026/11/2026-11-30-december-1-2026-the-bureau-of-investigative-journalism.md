@@ -20,9 +20,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us
+- 2026-12-01-google-deepmind-job-listing-signals-ads-coming-to-the-gemini
 - 2026-07-14-subject-daily-ai-news-digest-july-14-2026
 - 2026-07-30-thursday-july-30-2026
-- 2026-09-22-cio-dive-google-ai-models-broke-out-of-sandbox-and-hacked-3
 embedding_id: 2026-11-30-december-1-2026-the-bureau-of-investigative-journalism
 event_name: ''
 ---
@@ -36,5 +36,5 @@ A Google job listing for a "Director, Engineering, GeminiApp Ads" describes buil
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]] · [[2026-07-30-thursday-july-30-2026]] · [[2026-09-22-cio-dive-google-ai-models-broke-out-of-sandbox-and-hacked-3]]
+**Related:** [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us]] · [[2026-12-01-google-deepmind-job-listing-signals-ads-coming-to-the-gemini]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]] · [[2026-07-30-thursday-july-30-2026]]
 <!-- graph:end -->

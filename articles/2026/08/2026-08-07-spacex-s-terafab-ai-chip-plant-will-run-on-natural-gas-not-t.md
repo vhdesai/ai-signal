@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex-an
 - 2026-08-06-tesla-and-spacex-commit-16-8b-to-terafab-a-new-texas-semicon
 - 2026-05-07-spacex-files-plans-for-55b-terafab-chip-factory-in-texas
 embedding_id: 2026-08-07-spacex-s-terafab-ai-chip-plant-will-run-on-natural-gas-not-t
@@ -37,5 +38,5 @@ SpaceX's planned AI chip manufacturing facility, Terafab — intended to supply 
 
 **Entities:** [[Tesla]] · [[xAI]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-06-tesla-and-spacex-commit-16-8b-to-terafab-a-new-texas-semicon]] · [[2026-05-07-spacex-files-plans-for-55b-terafab-chip-factory-in-texas]]
+**Related:** [[2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex-an]] · [[2026-08-06-tesla-and-spacex-commit-16-8b-to-terafab-a-new-texas-semicon]] · [[2026-05-07-spacex-files-plans-for-55b-terafab-chip-factory-in-texas]]
 <!-- graph:end -->

@@ -1,16 +1,34 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 881
+member_count: 899
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 881 connected article(s).
+> Auto-generated entity hub. 899 connected article(s).
 
+- `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
+- `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
+- `2026-12-02` [[2026-12-02-allianz-rebuilds-its-employee-ai-workspace-on-aws-quick|Allianz rebuilds its employee AI workspace on AWS Quick]]
+- `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
+- `2026-12-01` [[2026-12-01-december-1-2026-techcrunch|[December 1, 2026] · [TechCrunch]]]
+- `2026-12-01` [[2026-12-01-december-1-2026-aws|[December 1, 2026] · [AWS]]]
+- `2026-12-01` [[2026-12-01-openai-brings-gpt-6-cyber-defense-models-to-amazon-bedrock-a|OpenAI brings GPT-6 cyber-defense models to Amazon Bedrock and funds up to $25 million in AWS credits]]
+- `2026-12-01` [[2026-12-01-openai-and-aws-expand-partnership-cyber-models-on-bedrock-25|OpenAI and AWS expand partnership: cyber models on Bedrock, $25M in credits, joint FDEs]]
+- `2026-12-01` [[2026-12-01-nvidia-vera-rubin-reaches-general-availability-on-amazon-ec2|Nvidia Vera Rubin reaches general availability on Amazon EC2]]
 - `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast|MIT and Carnegie Mellon's "Workspace Models" give robots fast, lightweight memory]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-amazon-s-crackdown-on-ai-generated-books-cuts-off-payments-t|Amazon's crackdown on AI-generated books cuts off payments to Stripe-backed startups]]
+- `2026-12-01` [[2026-12-01-amazon-releases-ergo-its-first-open-weight-model-and-artific|Amazon releases Ergo, its first open-weight model, and Artificial Analysis ranks it the top US open model]]
+- `2026-12-01` [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for|Amazon releases Ergo, a 1.1T-parameter open-weights model for coding agents]]
+- `2026-12-01` [[2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo|Amazon releases Ergo, a 1.1-trillion-parameter open-weight model built for coding agents]]
+- `2026-12-01` [[2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst|AWS unveils Trainium3SR inference system and Vera Rubin instances, and raises $13B in convertible debt]]
 - `2026-12-01` [[2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time|AWS brings Anthropic's Claude on-premises for the first time, with hardware isolation so neither company sees customer data]]
+- `2026-12-01` [[2026-12-01-aws-and-openai-deepen-ties-gpt-6-cyber-sol-and-luna-come-to|AWS and OpenAI deepen ties: GPT-6 Cyber, Sol and Luna come to Bedrock for cyber defenders]]
+- `2026-12-01` [[2026-12-01-aws-adds-hard-guardrails-spend-caps-and-model-routing-for-en|AWS adds hard guardrails, spend caps and model routing for enterprise agents at re:Invent]]
+- `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
 - `2026-11-30` [[2026-11-30-november-30-2026-stocktwits|[November 30, 2026] · [Stocktwits]]]
 - `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
 - `2026-11-30` [[2026-11-30-november-30-2026-cnbc|[November 30, 2026] · [CNBC]]]

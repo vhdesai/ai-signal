@@ -1,14 +1,22 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1513
+member_count: 1521
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1513 connected article(s).
+> Auto-generated topic hub. 1521 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
+- `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
+- `2026-12-01` [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies|PitchBook maps the post-Anthropic IPO pipeline: 339 companies worth about $826B]]
+- `2026-12-01` [[2026-12-01-openai-s-2026-cash-burn-to-hit-45b-80-above-plan-as-it-negot|OpenAI’s 2026 cash burn to hit $45B, 80% above plan, as it negotiates a 300 MW home for its Jalapeño chips]]
+- `2026-12-01` [[2026-12-01-openai-s-cash-burn-is-set-to-hit-45-billion-this-year-as-it|OpenAI's cash burn is set to hit $45 billion this year as it negotiates a 300-megawatt home for its Jalapeño chips]]
 - `2026-12-01` [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro|OpenAI struggles to close its latest funding round as Anthropic's stock jumps 16% after its safety pledge]]
+- `2026-12-01` [[2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan|OpenAI on track to burn $45B in 2026, about 80% above plan]]
+- `2026-12-01` [[2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst|AWS unveils Trainium3SR inference system and Vera Rubin instances, and raises $13B in convertible debt]]
+- `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
 - `2026-11-30` [[2026-11-30-november-30-2026-the-wall-street-journal|[November 30, 2026] · [The Wall Street Journal]]]
 - `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
 - `2026-11-30` [[2026-11-30-ex-apple-chip-architects-nuvacore-hits-a-2-2-billion-valuati|Ex-Apple chip architects' Nuvacore hits a $2.2 billion valuation to build CPUs for the agent era]]

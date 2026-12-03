@@ -26,6 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-23-meta-previews-muse-charm-a-pocket-wearable-for-its-ai-agent
 - 2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag
+- 2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for
 - 2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash
 embedding_id: 2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar
 event_name: ''
@@ -40,5 +41,5 @@ Meta previewed Muse Charm, a small wearable puck that carries its Muse AI agent 
 
 **Entities:** [[Amazon]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-23-meta-previews-muse-charm-a-pocket-wearable-for-its-ai-agent]] · [[2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag]] · [[2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash]]
+**Related:** [[2026-09-23-meta-previews-muse-charm-a-pocket-wearable-for-its-ai-agent]] · [[2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag]] · [[2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for]] · [[2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash]]
 <!-- graph:end -->

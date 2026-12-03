@@ -1,25 +1,42 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2088
+member_count: 2105
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2088 connected article(s).
+> Auto-generated entity hub. 2105 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
+- `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
+- `2026-12-02` [[2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel|Nvidia's Huang testifies for nearly 12 hours; general counsel faces lawmakers today]]
+- `2026-12-02` [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o|Lawmakers say Huang “did not recall basic facts” in 11 hours of closed-door testimony; Nvidia insists outlook is intact]]
+- `2026-12-02` [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12|Lawmakers say Huang "did not recall basic facts" in nearly 12 hours of testimony as the Nvidia fallout widens]]
+- `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
+- `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
+- `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
+- `2026-12-01` [[2026-12-01-december-2-2026-dealbook|[December 2, 2026] · [DealBook]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-pitchbook|[December 1, 2026] · [PitchBook]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-cerebras|[December 1, 2026] · [Cerebras]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-cnbc|[December 1, 2026] · [CNBC]]]
+- `2026-12-01` [[2026-12-01-december-1-2026-aws|[December 1, 2026] · [AWS]]]
 - `2026-12-01` [[2026-12-01-nvidia-unveils-nemotron-4-open-models-at-gtc-washington-as-h|Nvidia unveils Nemotron 4 open models at GTC Washington as Huang heads to Capitol Hill]]
 - `2026-12-01` [[2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a|Nvidia teams with Cerebras on split-architecture inference and with SpaceX on Vera Rubin computers for orbit]]
+- `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-open-model-family-and-launches-mo|Nvidia previews Nemotron 4 open model family and launches Model Risk Bench]]
 - `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-and-expands-its-enterprise-open-m|Nvidia previews Nemotron 4 and expands its enterprise open-model portfolio]]
 - `2026-12-01` [[2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform|Nvidia and SpaceX announce an orbital-computing platform]]
+- `2026-12-01` [[2026-12-01-nvidia-vera-rubin-reaches-general-availability-on-amazon-ec2|Nvidia Vera Rubin reaches general availability on Amazon EC2]]
 - `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast|MIT and Carnegie Mellon's "Workspace Models" give robots fast, lightweight memory]]
 - `2026-12-01` [[2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor|Huang tells lawmakers he didn't share sensitive Nvidia information with Alice Huang as Nvidia overhauls compliance]]
+- `2026-12-01` [[2026-12-01-cerebras-and-nvidia-team-up-on-disaggregated-inference-acros|Cerebras and Nvidia team up on disaggregated inference across GB300 and CS-3]]
 - `2026-12-01` [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast|Cerebras and Nvidia partner on split-stage inference infrastructure]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
+- `2026-12-01` [[2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst|AWS unveils Trainium3SR inference system and Vera Rubin instances, and raises $13B in convertible debt]]
 - `2026-12-01` [[2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time|AWS brings Anthropic's Claude on-premises for the first time, with hardware isolation so neither company sees customer data]]
+- `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
 - `2026-11-30` [[2026-11-30-november-30-2026-stocktwits|[November 30, 2026] · [Stocktwits]]]
 - `2026-11-30` [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates|Signs of an AI compute glut: GPU servers pile up, rental rates slide and Nvidia tightens its neocloud backing]]
 - `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]

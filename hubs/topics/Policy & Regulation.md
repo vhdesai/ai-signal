@@ -1,19 +1,37 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2576
+member_count: 2594
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2576 connected article(s).
+> Auto-generated topic hub. 2594 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-1-2026-dealbook|[December 1, 2026] · [DealBook]]]
+- `2026-12-02` [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate|Pressure for AI rules spreads from Sacramento to the Senate floor as Anthropic doubles down]]
+- `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
+- `2026-12-02` [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o|Anthropic doubles down on federal AI rules and details its own pacing commitments]]
+- `2026-12-02` [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t|AI-powered hacking accelerates: OpenAI's newest models beat the UK's toughest cyber range as attackers use AI frameworks in the wild]]
+- `2026-12-01` [[2026-12-01-december-2-2026-cio-dive|[December 2, 2026] · [CIO Dive]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-the-information-2|[December 1, 2026] · [The Information]]]
+- `2026-12-01` [[2026-12-01-december-1-2026-reuters|[December 1, 2026] · [Reuters]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-business-insider|[December 1, 2026] · [Business Insider]]]
+- `2026-12-01` [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h|UK AI Security Institute: OpenAI’s GPT-6.2 Astra solved its hardest cyber range in all 12 attempts]]
+- `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-open-model-family-and-launches-mo|Nvidia previews Nemotron 4 open model family and launches Model Risk Bench]]
+- `2026-12-01` [[2026-12-01-new-mexico-sues-xai-and-elon-musk-over-grok-generated-sexual|New Mexico sues xAI and Elon Musk over Grok-generated sexual abuse imagery]]
 - `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-microsoft-researchers-minimal-freehand-harness-beats-codex-c|Microsoft researchers' minimal "Freehand" harness beats Codex, Claude Code and Gemini CLI at lower cost]]
+- `2026-12-01` [[2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc|Microsoft details an AI-assisted ISP breach as the FBI launches its Countershift program]]
+- `2026-12-01` [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast|MIT and Carnegie Mellon's "Workspace Models" give robots fast, lightweight memory]]
+- `2026-12-01` [[2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat|Legal pressure mounts on consumer AI: Character.AI's user-data sale, New Mexico's suit against xAI and parents versus Gemini in schools]]
 - `2026-12-01` [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us|Google prepares chat-targeted ads in Gemini while letting users keep Search history without feeding AI training]]
+- `2026-12-01` [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human|Google DeepMind open-sources CellGemma to predict how human cells respond to drugs]]
+- `2026-12-01` [[2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it|Eight parents sued Google in Texas federal court, alleging its classroom product policies effectively force students to use Gemini AI and that parents and schools have no easy way to opt out. The suit seeks to remove Gemini from school tools used by about 35 million U.S. students.]]
 - `2026-12-01` [[2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi|China imposes export controls on advanced legged robots, citing national security]]
+- `2026-12-01` [[2026-12-01-cisa-warns-ai-agent-attack-frameworks-are-hitting-u-s-agenci|CISA warns AI-agent attack frameworks are hitting U.S. agencies and critical infrastructure]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-s-proposed-asset-sale-scheduled-for-au|Bankrupt Character.AI's proposed asset sale, scheduled for auction Tuesday, includes chat histories from more than 21 million U.S. accounts, about 2.1 million of them registered to minors. State attorneys general are challenging a reported $10M bid from a company formed a day earlier that would place no privacy limits on the buyer.]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
 - `2026-11-30` [[2026-11-30-november-30-2026-anadolu-agency|[November 30, 2026] · [Anadolu Agency]]]
 - `2026-11-30` [[2026-11-30-november-29-2026-the-decoder-2|[November 29, 2026] · [The Decoder]]]

@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-05-mit-uses-battleship-to-show-small-models-can-out-question-la
+- 2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac
+- 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
 - 2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou
 - 2026-07-09-mit-s-floatform-swarm-of-small-robotic-boats-self-assembles
-- 2026-05-22-mit-technology-review-ai-in-science-is-shifting-from-special
-- 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
 embedding_id: 2026-06-04-mit-uses-battleship-to-show-small-models-can-out-question-la
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT CSAIL and Harvard SEAS used Battleship as a testbed for agent inquiry under 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-05-mit-uses-battleship-to-show-small-models-can-out-question-la]] · [[2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou]] · [[2026-07-09-mit-s-floatform-swarm-of-small-robotic-boats-self-assembles]] · [[2026-05-22-mit-technology-review-ai-in-science-is-shifting-from-special]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]]
+**Related:** [[2026-06-05-mit-uses-battleship-to-show-small-models-can-out-question-la]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou]] · [[2026-07-09-mit-s-floatform-swarm-of-small-robotic-boats-self-assembles]]
 <!-- graph:end -->

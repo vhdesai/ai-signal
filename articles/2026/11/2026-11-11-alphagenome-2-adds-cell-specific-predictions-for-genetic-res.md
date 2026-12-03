@@ -21,9 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-11-deepmind-s-alphagenome-2-predicts-dna-variant-effects-in-spe
+- 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells
+- 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human
+- 2026-12-01-december-1-2026-google
 - 2026-09-03-transfer-learning-for-genomic-prediction-in-underrepresented
-- 2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg
-- 2026-05-26-research-uc-san-diego-s-mutationprojector-predicts-cancer-tr
 embedding_id: 2026-11-11-alphagenome-2-adds-cell-specific-predictions-for-genetic-res
 event_name: ''
 ---
@@ -36,5 +37,5 @@ DeepMind’s AlphaGenome 2 predicts genetic-variant effects in specific cell typ
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-11-deepmind-s-alphagenome-2-predicts-dna-variant-effects-in-spe]] · [[2026-09-03-transfer-learning-for-genomic-prediction-in-underrepresented]] · [[2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg]] · [[2026-05-26-research-uc-san-diego-s-mutationprojector-predicts-cancer-tr]]
+**Related:** [[2026-11-11-deepmind-s-alphagenome-2-predicts-dna-variant-effects-in-spe]] · [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells]] · [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human]] · [[2026-12-01-december-1-2026-google]] · [[2026-09-03-transfer-learning-for-genomic-prediction-in-underrepresented]]
 <!-- graph:end -->

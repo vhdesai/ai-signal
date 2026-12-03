@@ -20,9 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-01-december-1-2026-reuters
 - 2026-07-17-google-delays-gemini-3-5-pro-after-missing-internal-coding-a
 - 2026-10-01-court-dismisses-publisher-antitrust-challenges-to-ai-overvie
-- 2026-08-28-marvell-s-120b-google-deal-meets-a-timing-reality-check
+- 2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat
 embedding_id: 2026-09-03-judge-rejects-doj-push-to-force-google-to-divest-adx
 event_name: ''
 ---
@@ -36,5 +37,5 @@ A federal judge declined the Justice Department's request to compel Alphabet to 
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-17-google-delays-gemini-3-5-pro-after-missing-internal-coding-a]] · [[2026-10-01-court-dismisses-publisher-antitrust-challenges-to-ai-overvie]] · [[2026-08-28-marvell-s-120b-google-deal-meets-a-timing-reality-check]]
+**Related:** [[2026-12-01-december-1-2026-reuters]] · [[2026-07-17-google-delays-gemini-3-5-pro-after-missing-internal-coding-a]] · [[2026-10-01-court-dismisses-publisher-antitrust-challenges-to-ai-overvie]] · [[2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat]]
 <!-- graph:end -->

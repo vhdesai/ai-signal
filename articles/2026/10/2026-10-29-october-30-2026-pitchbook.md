@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took
+- 2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies
 - 2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r
 - 2026-11-05-capital-narrows-at-the-top-ai-venture-funding-slides-as-open
 - 2026-05-15-deepseek-is-closing-in-on-a-4-billion-funding-round-at-a-45
@@ -37,5 +38,5 @@ Cohere completed the first close of a Series E targeting C$7 billion ($4.5 billi
 
 **Entities:** [[Cohere]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took]] · [[2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r]] · [[2026-11-05-capital-narrows-at-the-top-ai-venture-funding-slides-as-open]] · [[2026-05-15-deepseek-is-closing-in-on-a-4-billion-funding-round-at-a-45]]
+**Related:** [[2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took]] · [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies]] · [[2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r]] · [[2026-11-05-capital-narrows-at-the-top-ai-venture-funding-slides-as-open]] · [[2026-05-15-deepseek-is-closing-in-on-a-4-billion-funding-round-at-a-45]]
 <!-- graph:end -->

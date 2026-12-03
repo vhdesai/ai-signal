@@ -1,13 +1,19 @@
 ---
 type: entity-hub
 hub: xAI
-member_count: 478
+member_count: 484
 ---
 
 # xAI
 
-> Auto-generated entity hub. 478 connected article(s).
+> Auto-generated entity hub. 484 connected article(s).
 
+- `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
+- `2026-12-01` [[2026-12-01-december-1-2026-reuters|[December 1, 2026] · [Reuters]]]
+- `2026-12-01` [[2026-12-01-new-mexico-sues-xai-and-elon-musk-over-grok-generated-sexual|New Mexico sues xAI and Elon Musk over Grok-generated sexual abuse imagery]]
+- `2026-12-01` [[2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat|Legal pressure mounts on consumer AI: Character.AI's user-data sale, New Mexico's suit against xAI and parents versus Gemini in schools]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
+- `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
 - `2026-11-30` [[2026-11-30-november-29-2026-the-wall-street-journal|[November 29, 2026] · [The Wall Street Journal]]]
 - `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
 - `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]

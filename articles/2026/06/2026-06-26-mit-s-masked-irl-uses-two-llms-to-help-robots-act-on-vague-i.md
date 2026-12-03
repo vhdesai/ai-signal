@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-27-mit-csail-researchers-introduced-masked-irl-a-method-that-he
 - 2026-11-09-mit-s-flex-lets-robots-infer-the-intent-behind-spoken-instru
+- 2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac
 - 2026-07-07-mit-news-a-novice-coder-built-a-functional-military-prototyp
-- 2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha
-- 2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des
+- 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
 embedding_id: 2026-06-26-mit-s-masked-irl-uses-two-llms-to-help-robots-act-on-vague-i
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT CSAIL researchers introduced “Masked IRL,” an approach that pairs two la
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-06-27-mit-csail-researchers-introduced-masked-irl-a-method-that-he]] · [[2026-11-09-mit-s-flex-lets-robots-infer-the-intent-behind-spoken-instru]] · [[2026-07-07-mit-news-a-novice-coder-built-a-functional-military-prototyp]] · [[2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha]] · [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des]]
+**Related:** [[2026-06-27-mit-csail-researchers-introduced-masked-irl-a-method-that-he]] · [[2026-11-09-mit-s-flex-lets-robots-infer-the-intent-behind-spoken-instru]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]] · [[2026-07-07-mit-news-a-novice-coder-built-a-functional-military-prototyp]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]]
 <!-- graph:end -->

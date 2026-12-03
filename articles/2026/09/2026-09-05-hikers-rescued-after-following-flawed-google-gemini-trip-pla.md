@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-05-hikers-rescued-after-using-google-gemini-for-planning
 - 2026-09-05-hikers-rescued-after-relying-on-gemini-for-trip-planning
 - 2026-09-05-hikers-rescued-after-planning-a-climb-with-google-gemini
-- 2026-08-28-google-relocates-90-person-gemini-safety-team-out-of-deepmin
+- 2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it
 embedding_id: 2026-09-05-hikers-rescued-after-following-flawed-google-gemini-trip-pla
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A sheriff's office reported rescuing a hiking party that had been "advised by Ge
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-05-hikers-rescued-after-relying-on-google-gemini-for-trip-plann]] · [[2026-09-05-hikers-rescued-after-using-google-gemini-for-planning]] · [[2026-09-05-hikers-rescued-after-relying-on-gemini-for-trip-planning]] · [[2026-09-05-hikers-rescued-after-planning-a-climb-with-google-gemini]] · [[2026-08-28-google-relocates-90-person-gemini-safety-team-out-of-deepmin]]
+**Related:** [[2026-09-05-hikers-rescued-after-relying-on-google-gemini-for-trip-plann]] · [[2026-09-05-hikers-rescued-after-using-google-gemini-for-planning]] · [[2026-09-05-hikers-rescued-after-relying-on-gemini-for-trip-planning]] · [[2026-09-05-hikers-rescued-after-planning-a-climb-with-google-gemini]] · [[2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it]]
 <!-- graph:end -->

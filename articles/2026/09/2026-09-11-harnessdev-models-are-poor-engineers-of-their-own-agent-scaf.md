@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-18-an-empirical-study-of-harness-design-for-coding-agents-poste
 - 2026-09-06-independent-evaluator-finds-openai-s-astra-agi-benchmark-was
+- 2026-12-01-microsoft-researchers-minimal-freehand-harness-beats-codex-c
 - 2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti
 embedding_id: 2026-09-11-harnessdev-models-are-poor-engineers-of-their-own-agent-scaf
 event_name: ''
@@ -35,5 +36,5 @@ HarnessDev grades the runnable agent harness a model builds rather than the answ
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-18-an-empirical-study-of-harness-design-for-coding-agents-poste]] · [[2026-09-06-independent-evaluator-finds-openai-s-astra-agi-benchmark-was]] · [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]]
+**Related:** [[2026-09-18-an-empirical-study-of-harness-design-for-coding-agents-poste]] · [[2026-09-06-independent-evaluator-finds-openai-s-astra-agi-benchmark-was]] · [[2026-12-01-microsoft-researchers-minimal-freehand-harness-beats-codex-c]] · [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]]
 <!-- graph:end -->

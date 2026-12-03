@@ -26,8 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-28-november-29-2026-the-wall-street-journal
 - 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f
+- 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 - 2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as
-- 2026-11-08-november-9-2026-wall-street-journal-wsj-politics
 embedding_id: 2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Jensen Huang is due to testify in closed sessions before three House committees 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-28-november-29-2026-the-wall-street-journal]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]] · [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]] · [[2026-11-08-november-9-2026-wall-street-journal-wsj-politics]]
+**Related:** [[2026-11-28-november-29-2026-the-wall-street-journal]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]]
 <!-- graph:end -->

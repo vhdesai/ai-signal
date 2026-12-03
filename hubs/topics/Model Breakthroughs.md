@@ -1,19 +1,43 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 3987
+member_count: 4011
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 3987 connected article(s).
+> Auto-generated topic hub. 4011 connected article(s).
 
+- `2026-12-02` [[2026-12-02-prior-labs-launches-tabpfn-4-a-foundation-model-that-reads-u|Prior Labs launches TabPFN-4, a foundation model that reads up to 10 million table rows in one pass]]
+- `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
+- `2026-12-02` [[2026-12-02-nature-journals-bengio-on-decision-relevant-uncertainty-luna|Nature journals: Bengio on decision-relevant uncertainty, LUNA tissue reconstruction, and a reality check on AI-designed molecules]]
+- `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
+- `2026-12-01` [[2026-12-01-december-1-2026-techcrunch|[December 1, 2026] · [TechCrunch]]]
+- `2026-12-01` [[2026-12-01-december-1-2026-google|[December 1, 2026] · [Google]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-cnbc|[December 1, 2026] · [CNBC]]]
+- `2026-12-01` [[2026-12-01-openai-and-aws-expand-partnership-cyber-models-on-bedrock-25|OpenAI and AWS expand partnership: cyber models on Bedrock, $25M in credits, joint FDEs]]
 - `2026-12-01` [[2026-12-01-nvidia-unveils-nemotron-4-open-models-at-gtc-washington-as-h|Nvidia unveils Nemotron 4 open models at GTC Washington as Huang heads to Capitol Hill]]
+- `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-open-model-family-and-launches-mo|Nvidia previews Nemotron 4 open model family and launches Model Risk Bench]]
 - `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-and-expands-its-enterprise-open-m|Nvidia previews Nemotron 4 and expands its enterprise open-model portfolio]]
 - `2026-12-01` [[2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform|Nvidia and SpaceX announce an orbital-computing platform]]
+- `2026-12-01` [[2026-12-01-nvidia-vera-rubin-reaches-general-availability-on-amazon-ec2|Nvidia Vera Rubin reaches general availability on Amazon EC2]]
+- `2026-12-01` [[2026-12-01-nyu-launches-a-faculty-led-ai-institute-with-yann-lecun-as-s|NYU launches a faculty-led AI Institute with Yann LeCun as scientific director]]
 - `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open|Mistral details Voxtral Transcribe 3 speech models and open-sources its multilingual normalizer]]
+- `2026-12-01` [[2026-12-01-microsoft-research-s-minimal-freehand-harness-outperforms-co|Microsoft Research’s minimal “Freehand” harness outperforms Codex, Claude Code and Gemini CLI]]
+- `2026-12-01` [[2026-12-01-microsoft-research-s-freehand-a-minimal-agent-harness-beats|Microsoft Research's Freehand: a minimal agent harness beats first-party harnesses]]
+- `2026-12-01` [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac|MIT CSAIL and CMU’s “Workspace Models” give robots fast, compact memory]]
+- `2026-12-01` [[2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic|Google DeepMind releases CellGemma, an open model that predicts how human cells respond to drugs]]
+- `2026-12-01` [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells|Google DeepMind open-sources CellGemma to predict how cells respond to drugs]]
+- `2026-12-01` [[2026-12-01-google-deepmind-job-listing-signals-ads-coming-to-the-gemini|Google DeepMind job listing signals ads coming to the Gemini app, targeted by chat context]]
+- `2026-12-01` [[2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it|Eight parents sued Google in Texas federal court, alleging its classroom product policies effectively force students to use Gemini AI and that parents and schools have no easy way to opt out. The suit seeks to remove Gemini from school tools used by about 35 million U.S. students.]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan|Anthropic publishes its AI-found quantum attack on post-quantum encryption, and cryptographers call it "galactic," not practical]]
+- `2026-12-01` [[2026-12-01-amazon-releases-ergo-its-first-open-weight-model-and-artific|Amazon releases Ergo, its first open-weight model, and Artificial Analysis ranks it the top US open model]]
+- `2026-12-01` [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for|Amazon releases Ergo, a 1.1T-parameter open-weights model for coding agents]]
+- `2026-12-01` [[2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo|Amazon releases Ergo, a 1.1-trillion-parameter open-weight model built for coding agents]]
+- `2026-12-01` [[2026-12-01-ai2-s-dr-tulu-2-a-4b-open-deep-research-agent-trained-in-sim|Ai2’s DR Tulu 2: a 4B open deep-research agent trained in simulated search sets a new open-source bar]]
+- `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
 - `2026-11-30` [[2026-11-30-november-30-2026-unite-ai|[November 30, 2026] · [Unite.AI]]]
 - `2026-11-30` [[2026-11-30-december-1-2026-cloudflare|[December 1, 2026] · [Cloudflare]]]
 - `2026-11-30` [[2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a|OpenAI proposes shared capability thresholds and discloses a past training pause]]

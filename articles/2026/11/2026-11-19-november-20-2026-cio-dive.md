@@ -20,8 +20,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-19-november-20-2026-cio-dive-2
+- 2026-12-01-aws-adds-hard-guardrails-spend-caps-and-model-routing-for-en
 - 2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici
-- 2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com
 embedding_id: 2026-11-19-november-20-2026-cio-dive
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Target and Walmart are expanding AI-assisted shopping tools ahead of the holiday
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-19-november-20-2026-cio-dive-2]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]] · [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com]]
+**Related:** [[2026-11-19-november-20-2026-cio-dive-2]] · [[2026-12-01-aws-adds-hard-guardrails-spend-caps-and-model-routing-for-en]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]]
 <!-- graph:end -->

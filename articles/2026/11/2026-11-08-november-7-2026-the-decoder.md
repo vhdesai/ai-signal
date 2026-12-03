@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-06-subject-daily-ai-news-digest-october-6-2026
+- 2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill
 - 2026-08-03-2-deepseek-v4-flash-rated-the-cheapest-well-known-model-to-r
 embedding_id: 2026-11-08-november-7-2026-the-decoder
 event_name: ''
@@ -38,5 +39,5 @@ On Vals AI's CyberOffense benchmark, where agents attack simulated corporate net
 
 **Entities:** [[DeepSeek]] · [[OpenAI]] · [[Tencent]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-08-03-2-deepseek-v4-flash-rated-the-cheapest-well-known-model-to-r]]
+**Related:** [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill]] · [[2026-08-03-2-deepseek-v4-flash-rated-the-cheapest-well-known-model-to-r]]
 <!-- graph:end -->

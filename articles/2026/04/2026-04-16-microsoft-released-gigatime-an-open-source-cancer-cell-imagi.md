@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-02-gigapath-flash-and-gigatime-flash-toward-population-scale-di
-- 2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf
-- 2026-09-20-uc-san-diego-virtual-cells-built-from-4d-ai-models-and-digit
-- 2026-09-18-alibaba-s-damo-academy-open-sources-damo-radar-an-ai-that-de
-- 2026-09-05-ai-model-flags-colorectal-cancer-on-routine-noncontrast-ct-s
+- 2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic
+- 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human
+- 2026-12-01-december-1-2026-google
+- 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells
 embedding_id: 2026-04-16-microsoft-released-gigatime-an-open-source-cancer-cell-imagi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft released GigaTIME, an open-source cancer cell imaging model trained on
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-02-gigapath-flash-and-gigatime-flash-toward-population-scale-di]] · [[2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf]] · [[2026-09-20-uc-san-diego-virtual-cells-built-from-4d-ai-models-and-digit]] · [[2026-09-18-alibaba-s-damo-academy-open-sources-damo-radar-an-ai-that-de]] · [[2026-09-05-ai-model-flags-colorectal-cancer-on-routine-noncontrast-ct-s]]
+**Related:** [[2026-09-02-gigapath-flash-and-gigatime-flash-toward-population-scale-di]] · [[2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic]] · [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human]] · [[2026-12-01-december-1-2026-google]] · [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells]]
 <!-- graph:end -->

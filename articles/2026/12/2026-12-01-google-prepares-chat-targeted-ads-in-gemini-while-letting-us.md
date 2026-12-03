@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-30-december-1-2026-the-bureau-of-investigative-journalism
+- 2026-12-01-google-deepmind-job-listing-signals-ads-coming-to-the-gemini
 - 2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for
 - 2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months
 - 2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us
-- 2026-11-18-november-17-2026-techcrunch
 embedding_id: 2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us
 event_name: ''
 ---
@@ -40,5 +40,5 @@ A Google job listing for a "Director, Engineering, GeminiApp Ads" describes buil
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-30-december-1-2026-the-bureau-of-investigative-journalism]] · [[2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for]] · [[2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months]] · [[2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us]] · [[2026-11-18-november-17-2026-techcrunch]]
+**Related:** [[2026-11-30-december-1-2026-the-bureau-of-investigative-journalism]] · [[2026-12-01-google-deepmind-job-listing-signals-ads-coming-to-the-gemini]] · [[2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for]] · [[2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months]] · [[2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us]]
 <!-- graph:end -->

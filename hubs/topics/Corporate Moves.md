@@ -1,24 +1,53 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 5722
+member_count: 5751
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 5722 connected article(s).
+> Auto-generated topic hub. 5751 connected article(s).
 
+- `2026-12-02` [[2026-12-02-december-2-2026-techcrunch|[December 2, 2026] · [TechCrunch]]]
+- `2026-12-02` [[2026-12-02-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
+- `2026-12-02` [[2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa|OpenAI opens its Dots agent to ChatGPT Plus and Europe as paid subscribers top 100 million]]
+- `2026-12-02` [[2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel|Nvidia's Huang testifies for nearly 12 hours; general counsel faces lawmakers today]]
+- `2026-12-02` [[2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex-an|Musk's Terafab chip venture blurs the line between SpaceX and Tesla as delays threaten its timeline]]
+- `2026-12-02` [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o|Lawmakers say Huang “did not recall basic facts” in 11 hours of closed-door testimony; Nvidia insists outlook is intact]]
+- `2026-12-02` [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12|Lawmakers say Huang "did not recall basic facts" in nearly 12 hours of testimony as the Nvidia fallout widens]]
+- `2026-12-02` [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua|DeepSeek open-sources its production inference stack for Huawei Ascend chips]]
+- `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
+- `2026-12-02` [[2026-12-02-allianz-rebuilds-its-employee-ai-workspace-on-aws-quick|Allianz rebuilds its employee AI workspace on AWS Quick]]
+- `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
+- `2026-12-01` [[2026-12-01-december-2-2026-dealbook|[December 2, 2026] · [DealBook]]]
 - `2026-12-01` [[2026-12-01-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
 - `2026-12-01` [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes|SpaceX renames Cursor to Grok Build and ships a faster, redesigned agents workspace]]
+- `2026-12-01` [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies|PitchBook maps the post-Anthropic IPO pipeline: 339 companies worth about $826B]]
+- `2026-12-01` [[2026-12-01-openai-s-2026-cash-burn-to-hit-45b-80-above-plan-as-it-negot|OpenAI’s 2026 cash burn to hit $45B, 80% above plan, as it negotiates a 300 MW home for its Jalapeño chips]]
+- `2026-12-01` [[2026-12-01-openai-s-cash-burn-is-set-to-hit-45-billion-this-year-as-it|OpenAI's cash burn is set to hit $45 billion this year as it negotiates a 300-megawatt home for its Jalapeño chips]]
 - `2026-12-01` [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro|OpenAI struggles to close its latest funding round as Anthropic's stock jumps 16% after its safety pledge]]
+- `2026-12-01` [[2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan|OpenAI on track to burn $45B in 2026, about 80% above plan]]
+- `2026-12-01` [[2026-12-01-openai-brings-gpt-6-cyber-defense-models-to-amazon-bedrock-a|OpenAI brings GPT-6 cyber-defense models to Amazon Bedrock and funds up to $25 million in AWS credits]]
+- `2026-12-01` [[2026-12-01-openai-and-aws-expand-partnership-cyber-models-on-bedrock-25|OpenAI and AWS expand partnership: cyber models on Bedrock, $25M in credits, joint FDEs]]
 - `2026-12-01` [[2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a|Nvidia teams with Cerebras on split-architecture inference and with SpaceX on Vera Rubin computers for orbit]]
+- `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-open-model-family-and-launches-mo|Nvidia previews Nemotron 4 open model family and launches Model Risk Bench]]
 - `2026-12-01` [[2026-12-01-nvidia-introduces-model-risk-bench-building-on-joint-work-wi|NVIDIA introduces Model Risk Bench, building on joint work with Microsoft]]
+- `2026-12-01` [[2026-12-01-microsoft-research-s-freehand-a-minimal-agent-harness-beats|Microsoft Research's Freehand: a minimal agent harness beats first-party harnesses]]
+- `2026-12-01` [[2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for|Meta opens orders for the $299 Muse Charm, a pocket device for its AI agent]]
 - `2026-12-01` [[2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor|Huang tells lawmakers he didn't share sensitive Nvidia information with Alice Huang as Nvidia overhauls compliance]]
+- `2026-12-01` [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells|Google DeepMind open-sources CellGemma to predict how cells respond to drugs]]
+- `2026-12-01` [[2026-12-01-enterprises-turn-down-anthropic-and-openai-requests-to-share|Enterprises turn down Anthropic and OpenAI requests to share their internal data]]
+- `2026-12-01` [[2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it|Eight parents sued Google in Texas federal court, alleging its classroom product policies effectively force students to use Gemini AI and that parents and schools have no easy way to opt out. The suit seeks to remove Gemini from school tools used by about 35 million U.S. students.]]
 - `2026-12-01` [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast|Cerebras and Nvidia partner on split-stage inference infrastructure]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-s-proposed-asset-sale-scheduled-for-au|Bankrupt Character.AI's proposed asset sale, scheduled for auction Tuesday, includes chat histories from more than 21 million U.S. accounts, about 2.1 million of them registered to minors. State attorneys general are challenging a reported $10M bid from a company formed a day earlier that would place no privacy limits on the buyer.]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
+- `2026-12-01` [[2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f|Bankrupt Character.AI moves toward a $10M sale of user data from 21 million US accounts]]
 - `2026-12-01` [[2026-12-01-aries-secures-500-million-for-ai-led-software-acquisitions|Aries secures $500 million for AI-led software acquisitions]]
 - `2026-12-01` [[2026-12-01-amazon-s-crackdown-on-ai-generated-books-cuts-off-payments-t|Amazon's crackdown on AI-generated books cuts off payments to Stripe-backed startups]]
+- `2026-12-01` [[2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst|AWS unveils Trainium3SR inference system and Vera Rubin instances, and raises $13B in convertible debt]]
 - `2026-12-01` [[2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-time|AWS brings Anthropic's Claude on-premises for the first time, with hardware isolation so neither company sees customer data]]
+- `2026-12-01` [[2026-12-01-aws-and-openai-deepen-ties-gpt-6-cyber-sol-and-luna-come-to|AWS and OpenAI deepen ties: GPT-6 Cyber, Sol and Luna come to Bedrock for cyber defenders]]
+- `2026-12-01` [[2026-12-01-aws-adds-hard-guardrails-spend-caps-and-model-routing-for-en|AWS adds hard guardrails, spend caps and model routing for enterprise agents at re:Invent]]
 - `2026-11-30` [[2026-11-30-november-30-2026-the-wall-street-journal|[November 30, 2026] · [The Wall Street Journal]]]
 - `2026-11-30` [[2026-11-30-november-30-2026-crypto-briefing|[November 30, 2026] · [Crypto Briefing]]]
 - `2026-11-30` [[2026-11-30-november-30-2026-cnbc|[November 30, 2026] · [CNBC]]]
