@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-25-cognition-crosses-1b-annualized-revenue-run-rate-for-devin
+- 2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft
 embedding_id: 2026-09-25-cognition-crosses-1b-annualized-revenue-run-rate
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Cognition said its Devin coding agent business passed a $1B annualized revenue r
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-25-cognition-crosses-1b-annualized-revenue-run-rate-for-devin]]
+**Related:** [[2026-09-25-cognition-crosses-1b-annualized-revenue-run-rate-for-devin]] · [[2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft]]
 <!-- graph:end -->

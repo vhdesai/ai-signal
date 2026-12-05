@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec
+- 2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy
 - 2026-08-04-openai-outlines-safeguards-after-third-party-cyber-evaluatio
-- 2026-07-22-openai-publishes-research-on-capacity-measurement-for-fronti
 embedding_id: 2026-10-29-openai-updates-its-model-spec-and-details-layered-monitoring
 event_name: ''
 ---
@@ -37,5 +37,5 @@ OpenAI published an updated Model Spec built around five core values intended to
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec]] · [[2026-08-04-openai-outlines-safeguards-after-third-party-cyber-evaluatio]] · [[2026-07-22-openai-publishes-research-on-capacity-measurement-for-fronti]]
+**Related:** [[2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec]] · [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy]] · [[2026-08-04-openai-outlines-safeguards-after-third-party-cyber-evaluatio]]
 <!-- graph:end -->

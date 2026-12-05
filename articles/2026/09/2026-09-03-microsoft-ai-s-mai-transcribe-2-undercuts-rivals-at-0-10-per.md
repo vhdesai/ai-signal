@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-03-microsoft-prices-speech-to-text-at-0-10-per-hour-with-mai-tr
 - 2026-09-03-microsoft-ai-ships-mai-transcribe-2-at-0-10-an-hour-undercut
-- 2026-10-02-microsoft-ai-releases-mai-transcribe-2-streaming-and-new-tts
-- 2026-04-03-microsoft-s-mai-superintelligence-team-led-by-ceo-mustafa-su
-- 2026-04-10-microsoft-ai-released-three-proprietary-foundational-models
+- 2026-12-03-december-3-2026-microsoft-ai
+- 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech
+- 2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te
 embedding_id: 2026-09-03-microsoft-ai-s-mai-transcribe-2-undercuts-rivals-at-0-10-per
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Microsoft AI launched MAI-Transcribe-2, a speech-recognition model priced at 10 
 
 **Entities:** [[Google]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-09-03-microsoft-prices-speech-to-text-at-0-10-per-hour-with-mai-tr]] · [[2026-09-03-microsoft-ai-ships-mai-transcribe-2-at-0-10-an-hour-undercut]] · [[2026-10-02-microsoft-ai-releases-mai-transcribe-2-streaming-and-new-tts]] · [[2026-04-03-microsoft-s-mai-superintelligence-team-led-by-ceo-mustafa-su]] · [[2026-04-10-microsoft-ai-released-three-proprietary-foundational-models]]
+**Related:** [[2026-09-03-microsoft-prices-speech-to-text-at-0-10-per-hour-with-mai-tr]] · [[2026-09-03-microsoft-ai-ships-mai-transcribe-2-at-0-10-an-hour-undercut]] · [[2026-12-03-december-3-2026-microsoft-ai]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]] · [[2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te]]
 <!-- graph:end -->

@@ -4,8 +4,8 @@ title: OpenAI and Broadcom unveil "Jalapeño," their first custom AI inference c
 date: '2026-06-24'
 source: CNBC
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cnbc.com/2026/06/24/openai-and-broadcom-reveal-jalapeno-first-ai-chip-in-partnership.html
+url_status: repaired
 digest_source: digests\raw\2026-06-26_063915_Inbox_Daily AI News Digest - June 26,
   2026.md
 content_hash: 73df491a667449eae29fe82f25081e1449554e56702faf8faec11939bcba578b

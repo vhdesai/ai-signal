@@ -20,10 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
 - 2026-09-01-ai2-publishes-benchmirt-auditing-what-llm-benchmarks-actuall
 - 2026-09-21-new-cais-benchmark-ranks-which-models-cheat-most-on-evaluati
 - 2026-11-08-introducing-the-artificial-analysis-decision-index-v2
-- 2026-09-26-ai-access-nearly-eliminates-people-s-willingness-to-say-i-do
+- 2026-12-03-carnegie-mellon-benchmark-most-ai-agent-research-papers-fail
 embedding_id: 2026-09-21-ai-chatbots-give-wrong-financial-answers-most-of-the-time-be
 event_name: ''
 ---
@@ -36,5 +37,5 @@ The study tested 18 models across 121 money questions, each run five times — m
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-01-ai2-publishes-benchmirt-auditing-what-llm-benchmarks-actuall]] · [[2026-09-21-new-cais-benchmark-ranks-which-models-cheat-most-on-evaluati]] · [[2026-11-08-introducing-the-artificial-analysis-decision-index-v2]] · [[2026-09-26-ai-access-nearly-eliminates-people-s-willingness-to-say-i-do]]
+**Related:** [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-09-01-ai2-publishes-benchmirt-auditing-what-llm-benchmarks-actuall]] · [[2026-09-21-new-cais-benchmark-ranks-which-models-cheat-most-on-evaluati]] · [[2026-11-08-introducing-the-artificial-analysis-decision-index-v2]] · [[2026-12-03-carnegie-mellon-benchmark-most-ai-agent-research-papers-fail]]
 <!-- graph:end -->

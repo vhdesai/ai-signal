@@ -4,8 +4,8 @@ title: New Apple Sends WWDC 2026 Invites for June 8 Keynote — "Coming Bright U
 date: '2026-05-18'
 source: Forbes
 url_original: https://www.forbes.com/sites/prakharkhanna/2026/05/18/apple-sends-out-wwdc-2026-invites-with-a-coming-bright-up-tease/
-url_canonical: https://www.forbes.com/sites/prakharkhanna/2026/05/18/apple-sends-out-wwdc-2026-invites-with-a-coming-bright-up-tease/
-url_status: broken
+url_canonical: https://www.apple.com/newsroom/2026/05/apple-kicks-off-worldwide-developers-conference-on-june-8/
+url_status: repaired
 digest_source: digests\raw\2026-05-19_071242_Inbox_Daily AI News Digest – May 19,
   2026.md
 content_hash: 50f0d919deb3a357c55239d44ac1c55295b0fd249dafdb2001aebf8f8bf3dccc

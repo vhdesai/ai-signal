@@ -5,8 +5,8 @@ title: Per a Financial Times report, Google told Meta around March that it could
 date: '2026-06-28'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cnbc.com/2026/06/28/google-limits-metas-use-of-its-gemini-ai-models-ft-reports.html
+url_status: repaired
 digest_source: digests\raw\2026-06-28_060351_Inbox_Daily AI News Digest - June 28,
   2026.md
 content_hash: 057a4605c42d23d8dc43b3d7bfe9df4fcc4b4a97fa9bf5fee26e516370c31ee7

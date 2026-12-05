@@ -4,8 +4,8 @@ title: 'Best AI Agents for Software Development: New Benchmark-Driven Rankings P
 date: '2026-05-15'
 source: MarkTechPost
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://agentmarketcap.ai/blog/2026/08/11/marktechpost-benchmark-vs-experience-led-coding-agent-rankings
+url_status: repaired
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: b5959a3d0f81d826f318ae822d25e9c08939b5e7c87a27ba85730994754f9fc8

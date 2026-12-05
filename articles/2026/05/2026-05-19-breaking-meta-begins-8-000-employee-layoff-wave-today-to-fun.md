@@ -5,8 +5,8 @@ title: Breaking Meta Begins 8,000-Employee Layoff Wave Today to Fund $145B AI In
 date: '2026-05-19'
 source: CNBC
 url_original: https://www.metaintro.com/blog/meta-layoffs-8000-may-2026-zuckerberg-ai-reality-check
-url_canonical: https://www.metaintro.com/blog/meta-layoffs-8000-may-2026-zuckerberg-ai-reality-check
-url_status: broken
+url_canonical: https://finance.yahoo.com/sectors/technology/articles/meta-145b-ai-investment-directly-153134174.html?fr=sycsrp_catchall
+url_status: repaired
 digest_source: digests\raw\2026-05-20_071345_Inbox_Daily AI News Digest – May 20,
   2026.md
 content_hash: 9f393f0c0a4720eec3ad035288504cafadd06223ce0e3712f5ee01fbbcaf655e

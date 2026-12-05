@@ -5,8 +5,8 @@ title: China Warns of “Backdoor” Security Risk in Anthropic’s Claude Code;
 date: '2026-07-08'
 source: CNBC
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cnbc.com/2026/07/08/china-anthropic-ai-claude-code-backdoor-security-threat.html
+url_status: repaired
 digest_source: digests\raw\2026-07-08_060736_Inbox_Daily AI News Digest - July 8,
   2026.md
 content_hash: 7abc1b06378a2f7b13d4c224d9cf1b88bac8f424d182bb71ead9a1b6cb0f1c57

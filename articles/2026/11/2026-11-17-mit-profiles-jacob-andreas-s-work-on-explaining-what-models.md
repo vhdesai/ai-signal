@@ -20,8 +20,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-03-mit-researchers-teach-ai-models-to-interpret-charts-and-visu
+- 2026-12-03-mit-news-profiles-kalyan-veeramachaneni-on-enterprise-ai
 - 2026-03-28-mit-researchers-published-findings-on-a-new-training-approac
-- 2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate
 embedding_id: 2026-11-17-mit-profiles-jacob-andreas-s-work-on-explaining-what-models
 event_name: ''
 ---
@@ -34,5 +34,5 @@ A newly published MIT News profile examines Jacob Andreas’s research into expr
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-03-mit-researchers-teach-ai-models-to-interpret-charts-and-visu]] · [[2026-03-28-mit-researchers-published-findings-on-a-new-training-approac]] · [[2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate]]
+**Related:** [[2026-06-03-mit-researchers-teach-ai-models-to-interpret-charts-and-visu]] · [[2026-12-03-mit-news-profiles-kalyan-veeramachaneni-on-enterprise-ai]] · [[2026-03-28-mit-researchers-published-findings-on-a-new-training-approac]]
 <!-- graph:end -->

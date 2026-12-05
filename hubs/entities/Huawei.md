@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: Huawei
-member_count: 314
+member_count: 318
 ---
 
 # Huawei
 
-> Auto-generated entity hub. 314 connected article(s).
+> Auto-generated entity hub. 318 connected article(s).
 
+- `2026-12-04` [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho|Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs building open models around their constraints]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder-2|[December 4, 2026] · [The Decoder]]]
+- `2026-12-03` [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to|MiniMax launches M4, a 2.74-trillion-parameter model built to run on Huawei and Alibaba chips]]
+- `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
 - `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
 - `2026-12-02` [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua|DeepSeek open-sources its production inference stack for Huawei Ascend chips]]
 - `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]

@@ -1,15 +1,18 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 381
+member_count: 384
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 381 connected article(s).
+> Auto-generated entity hub. 384 connected article(s).
 
+- `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
 - `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
+- `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
 - `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]

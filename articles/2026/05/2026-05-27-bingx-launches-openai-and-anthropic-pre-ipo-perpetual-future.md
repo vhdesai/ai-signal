@@ -4,8 +4,8 @@ title: BingX Launches OpenAI and Anthropic Pre-IPO Perpetual Futures
 date: '2026-05-27'
 source: AIToolsRecap
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://bingx.com/en/support/articles/16241959752463
+url_status: repaired
 digest_source: digests\raw\2026-05-27_070624_Inbox_Daily AI News Digest – May 27,
   2026.md
 content_hash: cfaa3866d702dfc3a2733139a706243f35510fd2ca2f950d006740ef3aef237c

@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo
 - 2026-11-11-trending-openai-s-reported-quarterly-revenue-exceeds-10-bill
+- 2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets
 - 2026-10-09-openai-revenue-confusion-hits-oracle-coreweave-and-the-ai-ch
 - 2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan
 embedding_id: 2026-10-08-openai-s-revenue-reportedly-comes-in-20b-below-prior-project
@@ -39,5 +40,5 @@ OpenAI's annualized revenue is reportedly far below earlier expectations — clo
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo]] · [[2026-11-11-trending-openai-s-reported-quarterly-revenue-exceeds-10-bill]] · [[2026-10-09-openai-revenue-confusion-hits-oracle-coreweave-and-the-ai-ch]] · [[2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan]]
+**Related:** [[2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo]] · [[2026-11-11-trending-openai-s-reported-quarterly-revenue-exceeds-10-bill]] · [[2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets]] · [[2026-10-09-openai-revenue-confusion-hits-oracle-coreweave-and-the-ai-ch]] · [[2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan]]
 <!-- graph:end -->

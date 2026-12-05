@@ -5,8 +5,8 @@ title: Apple and Microsoft raise prices as AI-driven chip demand spikes componen
 date: '2026-06-25'
 source: CBS News
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cbsnews.com/news/apple-price-hikes-macbook-ipad-2026/
+url_status: repaired
 digest_source: digests\raw\2026-06-26_063915_Inbox_Daily AI News Digest - June 26,
   2026.md
 content_hash: 65ca85b9f355cf431142739751f9d3c546f6b2c2c2a6c8ebdb9287500aa06140

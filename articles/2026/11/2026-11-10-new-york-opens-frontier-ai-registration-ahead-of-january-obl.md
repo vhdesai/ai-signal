@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-10-new-york-opens-frontier-ai-registration-as-raise-act-obligat
+- 2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to
 - 2026-05-14-the-center-for-ai-standards-and-innovation-caisi-under-the-u
 - 2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model
-- 2026-08-22-openai-asks-california-to-strengthen-its-ai-safety-bill
 embedding_id: 2026-11-10-new-york-opens-frontier-ai-registration-ahead-of-january-obl
 event_name: ''
 ---
@@ -38,5 +38,5 @@ TechCrunch reports that New York has opened registration for large frontier-AI d
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-10-new-york-opens-frontier-ai-registration-as-raise-act-obligat]] · [[2026-05-14-the-center-for-ai-standards-and-innovation-caisi-under-the-u]] · [[2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model]] · [[2026-08-22-openai-asks-california-to-strengthen-its-ai-safety-bill]]
+**Related:** [[2026-11-10-new-york-opens-frontier-ai-registration-as-raise-act-obligat]] · [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to]] · [[2026-05-14-the-center-for-ai-standards-and-innovation-caisi-under-the-u]] · [[2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model]]
 <!-- graph:end -->

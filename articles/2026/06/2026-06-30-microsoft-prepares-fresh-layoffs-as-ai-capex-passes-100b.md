@@ -4,8 +4,8 @@ title: Microsoft prepares fresh layoffs as AI capex passes $100B
 date: '2026-06-30'
 source: GeekWire
 url_original: https://www.geekwire.com/2026/microsoft-set-to-cut-thousands-of-jobs-next-week-spanning-xbox-sales-and-consulting/
-url_canonical: https://www.geekwire.com/2026/microsoft-set-to-cut-thousands-of-jobs-next-week-spanning-xbox-sales-and-consulting/
-url_status: broken
+url_canonical: https://www.vaasblock.com/news/microsoft-2026-capex/
+url_status: repaired
 digest_source: digests\raw\2026-07-01_062608_Inbox_Daily AI News Digest - July 1,
   2026.md
 content_hash: e8379ee0711216773d881a0818737e2777462f40fc4ed889e94dca497ec4a7f7

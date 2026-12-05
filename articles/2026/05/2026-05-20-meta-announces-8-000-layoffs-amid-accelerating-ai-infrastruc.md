@@ -4,8 +4,8 @@ title: Meta announces 8,000 layoffs amid accelerating AI infrastructure spending
 date: '2026-05-20'
 source: Forbes  · Meta
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://finance.yahoo.com/technology/ai/articles/meta-cut-8-000-jobs-131300711.html?fr=sycsrp_catchall
+url_status: repaired
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 0ac49f98111eed1a81904bf370ebfe3104340d541f174cd80f941a7df4d1a225

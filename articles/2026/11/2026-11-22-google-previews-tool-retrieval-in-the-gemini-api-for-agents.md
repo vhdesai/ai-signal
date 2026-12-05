@@ -24,8 +24,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-14-needle-open-source-project-distills-gemini-tool-calling-into
+- 2026-12-03-gemini-api-lets-developers-change-an-agent-s-rules-and-tools
 - 2026-05-05-google-launched-event-driven-webhooks-support-in-the-gemini
-- 2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl
 embedding_id: 2026-11-22-google-previews-tool-retrieval-in-the-gemini-api-for-agents
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google launched Tool Retrieval in preview in the Gemini Interactions API, lettin
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-05-14-needle-open-source-project-distills-gemini-tool-calling-into]] · [[2026-05-05-google-launched-event-driven-webhooks-support-in-the-gemini]] · [[2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl]]
+**Related:** [[2026-05-14-needle-open-source-project-distills-gemini-tool-calling-into]] · [[2026-12-03-gemini-api-lets-developers-change-an-agent-s-rules-and-tools]] · [[2026-05-05-google-launched-event-driven-webhooks-support-in-the-gemini]]
 <!-- graph:end -->

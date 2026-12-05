@@ -21,7 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation
+- 2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft
+- 2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion
 embedding_id: 2026-09-11-cognition-raises-2b-at-a-48b-valuation-as-agentic-coding-tak
 event_name: ''
 ---
@@ -34,5 +35,5 @@ Cognition, maker of the Devin software-engineering agent, closed a $2 billion Se
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]]
+**Related:** [[2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft]] · [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion]]
 <!-- graph:end -->

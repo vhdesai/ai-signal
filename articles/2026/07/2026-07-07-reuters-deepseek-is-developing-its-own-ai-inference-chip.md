@@ -4,8 +4,8 @@ title: 'Reuters: DeepSeek Is Developing Its Own AI Inference Chip'
 date: '2026-07-07'
 source: Reuters
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://finance.yahoo.com/technology/ai/articles/exclusive-chinas-deepseek-developing-own-103437335.html?fr=sycsrp_catchall
+url_status: repaired
 digest_source: digests\raw\2026-07-07_060843_Inbox_Daily AI News Digest - July 7,
   2026.md
 content_hash: 4021cee43338e4c266c92ea888f9eaab5bebec3885f2066dd9cffcc0a7d62c22

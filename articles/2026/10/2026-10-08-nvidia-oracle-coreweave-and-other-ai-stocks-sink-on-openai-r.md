@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-09-openai-revenue-confusion-hits-oracle-coreweave-and-the-ai-ch
+- 2026-12-03-december-4-2026-the-decoder
+- 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt
 - 2026-08-12-cerebras-raises-guidance-but-stock-falls-14-coreweave-revenu
 - 2026-05-10-nvidia-s-ai-equity-commitments-top-40b-investments-in-openai
-- 2026-11-25-november-25-2026-the-wall-street-journal
-- 2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a
 embedding_id: 2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI reported roughly $50 billion annualized revenue; a previously reported $6
 
 **Entities:** [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-09-openai-revenue-confusion-hits-oracle-coreweave-and-the-ai-ch]] · [[2026-08-12-cerebras-raises-guidance-but-stock-falls-14-coreweave-revenu]] · [[2026-05-10-nvidia-s-ai-equity-commitments-top-40b-investments-in-openai]] · [[2026-11-25-november-25-2026-the-wall-street-journal]] · [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a]]
+**Related:** [[2026-10-09-openai-revenue-confusion-hits-oracle-coreweave-and-the-ai-ch]] · [[2026-12-03-december-4-2026-the-decoder]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-08-12-cerebras-raises-guidance-but-stock-falls-14-coreweave-revenu]] · [[2026-05-10-nvidia-s-ai-equity-commitments-top-40b-investments-in-openai]]
 <!-- graph:end -->

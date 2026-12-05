@@ -4,8 +4,8 @@ title: No new model or frontier-capability release was confirmed in the July 3â€
 date: '2026-07-04'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.demandsphere.com/research/demandsphere-radar/ai-frontier-model-tracker/
+url_status: repaired
 digest_source: digests\raw\2026-07-04_060944_Inbox_Daily AI News Digest - July 4,
   2026.md
 content_hash: 384a6e69c6e3a41b2d90675cf6f3080e9086a28900600eceef895862f70a39c0

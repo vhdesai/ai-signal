@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-12-03-december-2-2026-the-guardian
 - 2026-10-12-brad-smith-calls-for-binding-ai-safety-controls
 - 2026-09-04-u-s-lawmakers-propose-a-permanent-ban-on-artificial-superint
-- 2026-07-09-microsoft-s-brad-smith-regulation-without-transparent-or-com
+- 2026-12-04-december-4-2026-ap
 embedding_id: 2026-09-27-bill-gates-says-unchecked-ai-could-cause-a-billion-deaths-an
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Bill Gates called for U.S. lawmakers and law enforcement to regulate AI developm
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-09-05-we-re-plausibly-close-to-crossing-the-line-are-warnings-of-u]] · [[2026-12-03-december-2-2026-the-guardian]] · [[2026-10-12-brad-smith-calls-for-binding-ai-safety-controls]] · [[2026-09-04-u-s-lawmakers-propose-a-permanent-ban-on-artificial-superint]] · [[2026-07-09-microsoft-s-brad-smith-regulation-without-transparent-or-com]]
+**Related:** [[2026-09-05-we-re-plausibly-close-to-crossing-the-line-are-warnings-of-u]] · [[2026-12-03-december-2-2026-the-guardian]] · [[2026-10-12-brad-smith-calls-for-binding-ai-safety-controls]] · [[2026-09-04-u-s-lawmakers-propose-a-permanent-ban-on-artificial-superint]] · [[2026-12-04-december-4-2026-ap]]
 <!-- graph:end -->

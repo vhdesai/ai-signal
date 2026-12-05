@@ -4,8 +4,8 @@ title: 'Forbes: Energy Sovereignty Will Decide the AI Race'
 date: '2026-06-21'
 source: Forbes
 url_original: https://www.forbes.com/sites/digital-assets/2026/06/21/ai--energy--life-how-power-will-decide-the-ai-race/
-url_canonical: https://www.forbes.com/sites/digital-assets/2026/06/21/ai--energy--life-how-power-will-decide-the-ai-race/
-url_status: broken
+url_canonical: https://www.forbesafrica.com/opinion/op-ed/2026/04/11/expert-speak-africas-next-move-and-why-data-sovereignty-is-the-missing-key-to-the-continents-economic-future
+url_status: repaired
 digest_source: digests\raw\2026-06-21_070147_Final-Daily-AI-News-Digest.md
 content_hash: 1ec1da152d6a5cb823004f531bca8cf6aa9c46cd86aa6f7925b7c6fbd7985d9b
 normalized_title_hash: 3e095cab0a38c5e5

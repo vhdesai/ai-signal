@@ -1,17 +1,40 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 1979
+member_count: 2002
 ---
 
 # Google
 
-> Auto-generated entity hub. 1979 connected article(s).
+> Auto-generated entity hub. 2002 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-wsj-pro-cybersecurity|[December 4, 2026] · [WSJ Pro Cybersecurity]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
+- `2026-12-04` [[2026-12-04-december-3-2026-dcd|[December 3, 2026] · [DCD]]]
+- `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
+- `2026-12-04` [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon|King Charles and AI leaders publish 10 principles for responsible AI]]
+- `2026-12-04` [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res|King Charles III and AI leaders unveil 10 principles for responsible AI development]]
+- `2026-12-04` [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en|FT: confidential OpenAI and Anthropic research set off the encryption alarm, as Chrome sets a March 2027 deadline]]
+- `2026-12-03` [[2026-12-03-december-3-2026-google-2|[December 3, 2026] · [Google]]]
+- `2026-12-03` [[2026-12-03-december-3-2026-google|[December 3, 2026] · [Google]]]
+- `2026-12-03` [[2026-12-03-december-3-2026-bloomberg|[December 3, 2026] · [Bloomberg]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to|White House sets a December 31 deadline for frontier labs to hire outside safety auditors, as DeepSeek limits its open releases]]
+- `2026-12-03` [[2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron|White House AI task force sets December 31 deadline for frontier labs to hire external safety auditors]]
+- `2026-12-03` [[2026-12-03-salesforce-open-sources-sov-omni-1-mini-a-speech-to-action-m|Salesforce open-sources SOV-Omni-1-Mini, a speech-to-action model built on Google's Gemma 4]]
+- `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
 - `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
+- `2026-12-03` [[2026-12-03-meta-nears-a-deal-to-lease-375mw-of-google-tpu-capacity-from|Meta nears a deal to lease 375MW of Google TPU capacity from Crux AI]]
+- `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
 - `2026-12-03` [[2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a|Jeff Dean's Discovery Loop raises a $1.2 billion seed round as Goldman closes a $6.2 billion AI growth fund]]
+- `2026-12-03` [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones|Google's MedGemma 2 brings open health AI offline to phones, and Ai2's Molmo 3 adds 3D understanding]]
+- `2026-12-03` [[2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h|Google launches MedGemma 2, its most capable open model for health AI]]
+- `2026-12-03` [[2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984|Google DeepMind's Gemini 4 agents claim a proof of the 1984 Cohen–Lenstra 5-torsion prediction]]
+- `2026-12-03` [[2026-12-03-gemini-api-lets-developers-change-an-agent-s-rules-and-tools|Gemini API lets developers change an agent's rules and tools mid-conversation]]
 - `2026-12-03` [[2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog|Everyone wants Big Tech to pay its own electric bill, as Google commits $17 billion to a Georgia data center]]
+- `2026-12-03` [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba|Contract-backed GPU financing stays open: CoreWeave's Meta-backed loan draws $10 billion in orders as Meta eyes 375MW of TPUs]]
 - `2026-12-03` [[2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a|AI keeps cracking math: DeepMind claims a Gemini 4 proof of a 1984 conjecture as the Clay Institute weighs an AI-assisted Riemann proof]]
 - `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-3|[December 3, 2026] · [The Wall Street Journal]]]
 - `2026-12-02` [[2026-12-02-december-3-2026-pitchbook|[December 3, 2026] · [PitchBook]]]

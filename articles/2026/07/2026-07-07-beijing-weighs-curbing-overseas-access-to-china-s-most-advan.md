@@ -4,8 +4,8 @@ title: Beijing Weighs Curbing Overseas Access to China's Most Advanced AI Models
 date: '2026-07-07'
 source: Reuters
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://aiweekly.co/alerts/beijing-weighs-curbing-overseas-access-to-top-chinese-ai-models
+url_status: repaired
 digest_source: digests\raw\2026-07-08_074536_Inbox_Daily AI News Digest - July 8,
   2026.md
 content_hash: 48274e14b1c8eed6729a3113b79b6f75a48840d3501e14e3865b49f280e1019d

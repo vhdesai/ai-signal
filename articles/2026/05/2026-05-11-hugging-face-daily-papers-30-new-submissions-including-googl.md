@@ -5,8 +5,8 @@ title: 'Hugging Face Daily Papers: ~30 New Submissions Including Google DeepMind
 date: '2026-05-11'
 source: 🔗 Hugging Face Daily Papers  · 🏛 Multiple institutions
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://casrai.org/guides/huggingface-papers
+url_status: repaired
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: d1b6d1adf0e3c39a6111a513124148a6984043b4dd03f32c7831f50abe6f5c3c
@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-11-analytics-vidhya-top-10-llm-research-papers-of-2026-deepmind
 - 2026-05-03-research-academic-arxiv-cs-ai-arxiv-cs-lg-arxiv-cs-cl-arxiv
+- 2026-12-04-hugging-face-daily-papers-world-models-gui-grounding-and-res
 - 2026-11-06-directly-opened-research-pages-mit-news-ai-and-its-rss-feed
 - 2026-08-28-hugging-face-s-answer-to-dystopian-humanoid-robots
-- 2026-05-22-google-deepmind-ai-driven-formal-proof-search-advances-mathe
 embedding_id: 2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl
 event_name: ''
 ---
@@ -42,5 +42,5 @@ The May 11 Hugging Face Daily Papers panel aggregated approximately 30 new prepr
 
 **Entities:** [[Google]] · [[Tencent]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-05-11-analytics-vidhya-top-10-llm-research-papers-of-2026-deepmind]] · [[2026-05-03-research-academic-arxiv-cs-ai-arxiv-cs-lg-arxiv-cs-cl-arxiv]] · [[2026-11-06-directly-opened-research-pages-mit-news-ai-and-its-rss-feed]] · [[2026-08-28-hugging-face-s-answer-to-dystopian-humanoid-robots]] · [[2026-05-22-google-deepmind-ai-driven-formal-proof-search-advances-mathe]]
+**Related:** [[2026-05-11-analytics-vidhya-top-10-llm-research-papers-of-2026-deepmind]] · [[2026-05-03-research-academic-arxiv-cs-ai-arxiv-cs-lg-arxiv-cs-cl-arxiv]] · [[2026-12-04-hugging-face-daily-papers-world-models-gui-grounding-and-res]] · [[2026-11-06-directly-opened-research-pages-mit-news-ai-and-its-rss-feed]] · [[2026-08-28-hugging-face-s-answer-to-dystopian-humanoid-robots]]
 <!-- graph:end -->

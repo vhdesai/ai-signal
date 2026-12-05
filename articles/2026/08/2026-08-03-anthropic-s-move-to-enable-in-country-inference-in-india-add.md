@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-03-anthropic-to-offer-in-country-claude-inference-in-india-via
 - 2026-08-03-anthropic-to-enable-in-country-claude-inference-in-india-via
+- 2026-12-03-anthropic-to-open-an-applied-frontier-ai-lab-in-india-in-ear
 - 2026-10-07-anthropic-and-aws-formalize-the-forward-deployed-engineer-pu
 - 2026-07-07-why-the-rise-of-open-source-ai-isn-t-hurting-anthropic-yet
-- 2026-08-31-amazon-brings-openai-meta-and-anthropic-models-to-aws-govclo
 embedding_id: 2026-08-03-anthropic-s-move-to-enable-in-country-inference-in-india-add
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic’s move to enable in-country inference in India addresses one of the 
 
 **Entities:** [[Amazon]] · [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-03-anthropic-to-offer-in-country-claude-inference-in-india-via]] · [[2026-08-03-anthropic-to-enable-in-country-claude-inference-in-india-via]] · [[2026-10-07-anthropic-and-aws-formalize-the-forward-deployed-engineer-pu]] · [[2026-07-07-why-the-rise-of-open-source-ai-isn-t-hurting-anthropic-yet]] · [[2026-08-31-amazon-brings-openai-meta-and-anthropic-models-to-aws-govclo]]
+**Related:** [[2026-08-03-anthropic-to-offer-in-country-claude-inference-in-india-via]] · [[2026-08-03-anthropic-to-enable-in-country-claude-inference-in-india-via]] · [[2026-12-03-anthropic-to-open-an-applied-frontier-ai-lab-in-india-in-ear]] · [[2026-10-07-anthropic-and-aws-formalize-the-forward-deployed-engineer-pu]] · [[2026-07-07-why-the-rise-of-open-source-ai-isn-t-hurting-anthropic-yet]]
 <!-- graph:end -->

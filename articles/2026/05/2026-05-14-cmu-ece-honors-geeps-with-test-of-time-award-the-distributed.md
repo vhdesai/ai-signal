@@ -5,8 +5,8 @@ title: CMU ECE Honors GeePS with Test of Time Award — the Distributed ML Frame
 date: '2026-05-14'
 source: CMU ECE
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.ece.cmu.edu/news-and-events/story/2026/05/test-of-time-award.html
+url_status: repaired
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: dd3676323d3a9ffa523b1f2515d0cd5888044f4c92621aaa9852e0b58da7a001

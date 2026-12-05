@@ -4,8 +4,8 @@ title: New Orleans pauses data-center approvals amid AI backlash
 date: '2026-07-13'
 source: Axios
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://hoodline.com/2026/07/new-orleans-slams-brakes-on-data-centers-as-ai-fight-heats-up/
+url_status: repaired
 digest_source: digests\raw\2026-07-13_073050_Inbox_Fw Daily AI News Digest - July
   13, 2026.md
 content_hash: 5374864f754070a9bd0e394dd5348767177c0bb1a409b69cb13999428b4214b6

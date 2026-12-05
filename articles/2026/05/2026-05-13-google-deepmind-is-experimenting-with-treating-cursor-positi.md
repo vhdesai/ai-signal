@@ -5,8 +5,8 @@ title: Google DeepMind is experimenting with treating cursor position as a real-
 date: '2026-05-13'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.techbooky.com/google-deepmind-is-turning-the-mouse-pointer-into-an-ai-assistant/
+url_status: repaired
 digest_source: digests\raw\2026-05-13_070635_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: b2ecd2f517a918c97a863548bb919841a1a1826f430b6f93ba8a2a59d4fe038e

@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan
 - 2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov
+- 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 - 2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr
 - 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
-- 2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored
 embedding_id: 2026-11-30-december-1-2026-cloudflare
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic released four papers, with proofs checked in the Lean proof assistant,
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored]]
+**Related:** [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]]
 <!-- graph:end -->

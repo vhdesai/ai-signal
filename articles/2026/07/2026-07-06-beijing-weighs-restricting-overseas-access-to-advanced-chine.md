@@ -5,8 +5,8 @@ title: Beijing Weighs Restricting Overseas Access to Advanced Chinese Models; Pl
 date: '2026-07-06'
 source: Reuters · TechNode
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.straitstimes.com/asia/east-asia/beijing-is-looking-at-curbing-overseas-access-to-chinas-top-ai-models-sources-say
+url_status: repaired
 digest_source: digests\raw\2026-07-07_083408_Inbox_Daily AI News Digest - July 7,
   2026.md
 content_hash: f69351029bc2667e055a9518506f54a6ec65b8df98cb5ccaf4e60d78b51775f1

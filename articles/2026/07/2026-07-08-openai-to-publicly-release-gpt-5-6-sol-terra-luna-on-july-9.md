@@ -4,8 +4,8 @@ title: OpenAI to Publicly Release GPT-5.6 (Sol, Terra, Luna) on July 9
 date: '2026-07-08'
 source: CNBC · Engadget
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.engadget.com/2210308/openai-rolls-out-gpt5-6-july-9/
+url_status: repaired
 digest_source: digests\raw\2026-07-08_074536_Inbox_Daily AI News Digest - July 8,
   2026.md
 content_hash: 95ad4d776a69751936a615ad2aabe76b7c15f33c7946a66fcdd5748d167d8674

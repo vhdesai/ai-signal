@@ -1,15 +1,24 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2101
+member_count: 2110
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2101 connected article(s).
+> Auto-generated topic hub. 2110 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-3-2026-dcd|[December 3, 2026] · [DCD]]]
+- `2026-12-04` [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho|Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs building open models around their constraints]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder-2|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to|MiniMax launches M4, a 2.74-trillion-parameter model built to run on Huawei and Alibaba chips]]
+- `2026-12-03` [[2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te|Microsoft releases MAI Transcribe 2.5: 65 languages, 10,000-term biasing, $0.10 per audio hour]]
+- `2026-12-03` [[2026-12-03-meta-nears-a-deal-to-lease-375mw-of-google-tpu-capacity-from|Meta nears a deal to lease 375MW of Google TPU capacity from Crux AI]]
 - `2026-12-03` [[2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog|Everyone wants Big Tech to pay its own electric bill, as Google commits $17 billion to a Georgia data center]]
+- `2026-12-03` [[2026-12-03-environmental-law-group-clientearth-and-think-tank-leitmotiv|Environmental law group ClientEarth and think tank Leitmotiv asked UN Human Rights Council experts to examine whether OpenAI is failing to prevent climate-related human-rights harms. They estimate that OpenAI's plan to reach 30 GW of computing capacity by 2030 would emit as much as Ireland and Norway combined do in a year. The complaint is not a lawsuit, but it could lead to a warning letter or an investigation that others could later use in court.]]
+- `2026-12-03` [[2026-12-03-coreweave-tightens-pricing-on-4-3b-meta-backed-gpu-loan-as-o|CoreWeave tightens pricing on $4.3B Meta-backed GPU loan as orders top $10B]]
+- `2026-12-03` [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba|Contract-backed GPU financing stays open: CoreWeave's Meta-backed loan draws $10 billion in orders as Meta eyes 375MW of TPUs]]
 - `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-3|[December 3, 2026] · [The Wall Street Journal]]]
 - `2026-12-02` [[2026-12-02-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
 - `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]

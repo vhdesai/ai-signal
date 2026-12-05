@@ -1,13 +1,21 @@
 ---
 type: entity-hub
 hub: Alibaba
-member_count: 524
+member_count: 532
 ---
 
 # Alibaba
 
-> Auto-generated entity hub. 524 connected article(s).
+> Auto-generated entity hub. 532 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-04` [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho|Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs building open models around their constraints]]
+- `2026-12-04` [[2026-12-04-alibaba-releases-open-weight-qwen4-35b-a3b-with-a-1m-token-c|Alibaba releases open-weight Qwen4-35B-A3B with a 1M-token context window]]
+- `2026-12-04` [[2026-12-04-alibaba-releases-qwen4-35b-a3b-the-first-open-weight-model-i|Alibaba releases Qwen4-35B-A3B, the first open-weight model in the Qwen4 series]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder-2|[December 4, 2026] · [The Decoder]]]
+- `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
+- `2026-12-03` [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to|MiniMax launches M4, a 2.74-trillion-parameter model built to run on Huawei and Alibaba chips]]
 - `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
 - `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]

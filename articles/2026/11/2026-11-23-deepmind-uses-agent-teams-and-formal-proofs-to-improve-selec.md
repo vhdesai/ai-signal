@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev
+- 2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984
 - 2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l
 - 2026-05-05-per-the-stanford-ai-index-agentic-ai-benchmarks-saw-the-most
-- 2026-09-24-google-nears-gemini-4-release-deepmind-chief-says-much-earli
 embedding_id: 2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Google DeepMind and Google Quantum AI used Gemini 4 agent teams and Lean verific
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l]] · [[2026-05-05-per-the-stanford-ai-index-agentic-ai-benchmarks-saw-the-most]] · [[2026-09-24-google-nears-gemini-4-release-deepmind-chief-says-much-earli]]
+**Related:** [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984]] · [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l]] · [[2026-05-05-per-the-stanford-ai-index-agentic-ai-benchmarks-saw-the-most]]
 <!-- graph:end -->

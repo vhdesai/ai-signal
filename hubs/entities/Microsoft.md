@@ -1,16 +1,25 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1265
+member_count: 1274
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1265 connected article(s).
+> Auto-generated entity hub. 1274 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
+- `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
+- `2026-12-03` [[2026-12-03-december-3-2026-microsoft-ai|[December 3, 2026] · [Microsoft AI]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-what-s-new-in-microsoft-security-december-2026|What's new in Microsoft Security: December 2026]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
 - `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
+- `2026-12-03` [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech|Microsoft's MAI-Transcribe 2.5 and Salesforce's open speech-to-action model target enterprise voice agents]]
+- `2026-12-03` [[2026-12-03-microsoft-releases-mai-transcribe-2-5|Microsoft releases MAI-Transcribe 2.5]]
+- `2026-12-03` [[2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te|Microsoft releases MAI Transcribe 2.5: 65 languages, 10,000-term biasing, $0.10 per audio hour]]
+- `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
 - `2026-12-02` [[2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder|UK AI Security Institute: frontier models are becoming harder to monitor]]
 - `2026-12-02` [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5|UC Berkeley's FrontierCS 2 benchmark: best agent reproduces 58% of published CS contributions]]
 - `2026-12-02` [[2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker|Perplexity details how it repelled an autonomous AI attacker]]

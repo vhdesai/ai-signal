@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-26-sarvam-ai-releases-saaras-v4-speech-to-text-model-for-indian
+- 2026-12-03-december-3-2026-microsoft-ai
+- 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech
+- 2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te
 - 2026-04-03-microsoft-s-mai-superintelligence-team-led-by-ceo-mustafa-su
-- 2026-09-03-microsoft-ai-s-mai-transcribe-2-undercuts-rivals-at-0-10-per
-- 2026-04-10-microsoft-ai-released-three-proprietary-foundational-models
-- 2026-09-22-kyutai-s-voice-of-reason-applies-rl-to-spoken-math-nearly-tr
 embedding_id: 2026-09-26-sarvam-ai-releases-saaras-v4-covering-all-22-scheduled-india
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Sarvam AI launched Saaras V4, an encoder-decoder speech-recognition system cover
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-26-sarvam-ai-releases-saaras-v4-speech-to-text-model-for-indian]] · [[2026-04-03-microsoft-s-mai-superintelligence-team-led-by-ceo-mustafa-su]] · [[2026-09-03-microsoft-ai-s-mai-transcribe-2-undercuts-rivals-at-0-10-per]] · [[2026-04-10-microsoft-ai-released-three-proprietary-foundational-models]] · [[2026-09-22-kyutai-s-voice-of-reason-applies-rl-to-spoken-math-nearly-tr]]
+**Related:** [[2026-09-26-sarvam-ai-releases-saaras-v4-speech-to-text-model-for-indian]] · [[2026-12-03-december-3-2026-microsoft-ai]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]] · [[2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te]] · [[2026-04-03-microsoft-s-mai-superintelligence-team-led-by-ceo-mustafa-su]]
 <!-- graph:end -->

@@ -4,8 +4,8 @@ title: Anthropic finds Claude’s expressed values shift by language
 date: '2026-07-13'
 source: Gizmodo
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://gizmodo.com/anthropic-says-claudes-values-are-different-depending-on-which-language-youre-using-2000785113
+url_status: repaired
 digest_source: digests\raw\2026-07-14_062633_Inbox_Daily AI News Digest - July 14,
   2026.md
 content_hash: 776bcae6d4254b9018370a552fb58b386349f0d0eeffdc71a7e4e72d862f66e5

@@ -5,8 +5,8 @@ title: '"Miasma Worm" Supply Chain Attack Compromises 73 Microsoft GitHub Repos 
 date: '2026-06-06'
 source: The Hacker News; Rescana
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://thehackernews.com/2026/06/miasma-worm-hits-73-microsoft-github.html
+url_status: repaired
 digest_source: digests\raw\2026-06-07_070026_Final-Daily-AI-News-Digest.md
 content_hash: f9eeb5344bb0bc4a62cc68e9e9c4772fdc85518f11404015a1361d8c0671f1ea
 normalized_title_hash: bb3f354dda28ffcb

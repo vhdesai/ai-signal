@@ -5,8 +5,8 @@ title: Indian AI coding startup Emergent becomes a unicorn with $130 million Ser
 date: '2026-07-15'
 source: TechCrunch
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/
+url_status: repaired
 digest_source: digests\raw\2026-07-15-daily-ai-news-digest.md
 content_hash: a5bf90b8fc1df4c0850676de9bfb64772a2446a99843708480776b5e9ce100dd
 normalized_title_hash: e07b312549364391

@@ -5,7 +5,7 @@ date: '2026-11-19'
 source: 6:18 a.m. AEDT · MIT university release syndicated by Mirage News
 url_original: https://www.miragenews.com/featherweight-flying-robot-carries-its-own-1779800/
 url_canonical: https://www.miragenews.com/featherweight-flying-robot-carries-its-own-1779800/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-11-19_060229_Inbox_Daily AI News Digest - November
   19, 2026.md
 content_hash: ccd6174ca03f23ab95c55c46c6c50c702a6de10b86142e3fe5df49f2d31d0782

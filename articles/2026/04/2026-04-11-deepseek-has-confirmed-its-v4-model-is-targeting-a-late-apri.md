@@ -8,8 +8,8 @@ title: DeepSeek has confirmed its V4 model is targeting a late-April 2026 releas
 date: '2026-04-11'
 source: Zhipu AI · OfficeChai
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.chinadaily.com.cn/a/202604/24/WS69eb8141a310d6866eb45737.html
+url_status: repaired
 digest_source: digests\raw\2026-04-11_071031_Inbox_Daily AI News Digest – April 11,
   2026.md
 content_hash: 62e8248e087416751dbeceab90bf405d3e91b8277474ff72c6283672e1169fc7

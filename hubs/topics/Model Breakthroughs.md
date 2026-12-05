@@ -1,16 +1,36 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 4021
+member_count: 4041
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 4021 connected article(s).
+> Auto-generated topic hub. 4041 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80|NeurIPS Evaluations & Datasets Track grows more than 80%]]
+- `2026-12-04` [[2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept|NeurIPS 2026 main track: 30,709 submissions and a 25.7% acceptance rate]]
+- `2026-12-04` [[2026-12-04-hugging-face-daily-papers-world-models-gui-grounding-and-res|Hugging Face Daily Papers: world models, GUI grounding and research agents]]
+- `2026-12-04` [[2026-12-04-bair-heads-to-neurips-2026-with-224-papers|BAIR heads to NeurIPS 2026 with 224 papers]]
+- `2026-12-04` [[2026-12-04-alibaba-releases-open-weight-qwen4-35b-a3b-with-a-1m-token-c|Alibaba releases open-weight Qwen4-35B-A3B with a 1M-token context window]]
+- `2026-12-04` [[2026-12-04-alibaba-releases-qwen4-35b-a3b-the-first-open-weight-model-i|Alibaba releases Qwen4-35B-A3B, the first open-weight model in the Qwen4 series]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder-2|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-december-3-2026-unite-ai|[December 3, 2026] · [Unite.AI]]]
+- `2026-12-03` [[2026-12-03-december-3-2026-openai|[December 3, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-december-3-2026-google|[December 3, 2026] · [Google]]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-stanford-faculty-split-over-campus-wide-ai-tool-partnerships|Stanford faculty split over campus-wide AI tool partnerships]]
+- `2026-12-03` [[2026-12-03-nvidia-open-sources-codonfm-5b-rna-models-and-the-kumo-graph|NVIDIA open-sources CodonFM 5B RNA models and the Kumo graph-learning engine]]
+- `2026-12-03` [[2026-12-03-mistral-unveils-crashtral-an-ai-model-for-car-crash-simulati|Mistral unveils Crashtral, an AI model for car-crash simulation]]
 - `2026-12-03` [[2026-12-03-mistral-unveils-crashtral-a-physics-foundation-model-that-si|Mistral unveils Crashtral, a physics foundation model that simulates car crashes in seconds]]
+- `2026-12-03` [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to|MiniMax launches M4, a 2.74-trillion-parameter model built to run on Huawei and Alibaba chips]]
+- `2026-12-03` [[2026-12-03-microsoft-releases-mai-transcribe-2-5|Microsoft releases MAI-Transcribe 2.5]]
+- `2026-12-03` [[2026-12-03-mit-and-kaiser-permanente-use-ai-to-predict-pregnancy-compli|MIT and Kaiser Permanente use AI to predict pregnancy complications in the first trimester]]
+- `2026-12-03` [[2026-12-03-mit-news-profiles-kalyan-veeramachaneni-on-enterprise-ai|MIT News profiles Kalyan Veeramachaneni on enterprise AI]]
+- `2026-12-03` [[2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h|Google launches MedGemma 2, its most capable open model for health AI]]
+- `2026-12-03` [[2026-12-03-environmental-law-group-clientearth-and-think-tank-leitmotiv|Environmental law group ClientEarth and think tank Leitmotiv asked UN Human Rights Council experts to examine whether OpenAI is failing to prevent climate-related human-rights harms. They estimate that OpenAI's plan to reach 30 GW of computing capacity by 2030 would emit as much as Ireland and Norway combined do in a year. The complaint is not a lawsuit, but it could lead to a warning letter or an investigation that others could later use in court.]]
+- `2026-12-03` [[2026-12-03-cornell-funds-ai-society-seed-grants|Cornell funds AI & Society seed grants]]
 - `2026-12-03` [[2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a|AI keeps cracking math: DeepMind claims a Gemini 4 proof of a 1984 conjecture as the Clay Institute weighs an AI-assisted Riemann proof]]
 - `2026-12-02` [[2026-12-02-december-3-2026-crypto-briefing|[December 3, 2026] · [Crypto Briefing]]]
 - `2026-12-02` [[2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder|UK AI Security Institute: frontier models are becoming harder to monitor]]

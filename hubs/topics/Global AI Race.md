@@ -1,16 +1,34 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 1942
+member_count: 1960
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 1942 connected article(s).
+> Auto-generated topic hub. 1960 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-december-3-2026-techcrunch|[December 3, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-04` [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho|Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs building open models around their constraints]]
+- `2026-12-04` [[2026-12-04-alibaba-releases-open-weight-qwen4-35b-a3b-with-a-1m-token-c|Alibaba releases open-weight Qwen4-35B-A3B with a 1M-token context window]]
+- `2026-12-04` [[2026-12-04-alibaba-releases-qwen4-35b-a3b-the-first-open-weight-model-i|Alibaba releases Qwen4-35B-A3B, the first open-weight model in the Qwen4 series]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder-2|[December 4, 2026] · [The Decoder]]]
+- `2026-12-03` [[2026-12-03-december-3-2026-bloomberg|[December 3, 2026] · [Bloomberg]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-the-information-2|[December 2, 2026] · [The Information]]]
+- `2026-12-03` [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to|White House sets a December 31 deadline for frontier labs to hire outside safety auditors, as DeepSeek limits its open releases]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
 - `2026-12-03` [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f|Nvidia's top lawyer contradicts Huang as the CEO faces his first public Senate hearing]]
+- `2026-12-03` [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to|MiniMax launches M4, a 2.74-trillion-parameter model built to run on Huawei and Alibaba chips]]
+- `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
+- `2026-12-03` [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a|Jensen Huang admits Nvidia chips were smuggled to China at a contentious Senate hearing]]
+- `2026-12-03` [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to|Jensen Huang acknowledges Nvidia chips are being smuggled to China in combative Senate hearing]]
+- `2026-12-03` [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a|Huang admits Nvidia chips are being smuggled into China at a bruising Senate hearing, and Warren says he lied to Congress]]
+- `2026-12-03` [[2026-12-03-deepseek-sets-red-line-conditions-for-withholding-open-weigh|DeepSeek sets red-line conditions for withholding open weights]]
+- `2026-12-03` [[2026-12-03-deepseek-publishes-a-risk-policy-that-can-keep-its-most-capa|DeepSeek publishes a risk policy that can keep its most capable models off open-weight download]]
+- `2026-12-03` [[2026-12-03-cnbc-nvidia-a800-chips-trained-the-ai-on-a-chinese-satellite|CNBC: Nvidia A800 chips trained the AI on a Chinese satellite later bought by Iran]]
 - `2026-12-02` [[2026-12-02-december-3-2026-dealbook-2|[December 3, 2026] · [DealBook]]]
 - `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
 - `2026-12-02` [[2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel|Nvidia's Huang testifies for nearly 12 hours; general counsel faces lawmakers today]]

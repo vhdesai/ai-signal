@@ -4,8 +4,8 @@ title: StepFun releases StepAudio 2.5 Realtime — end-to-end voice with rolepla
 date: '2026-05-24'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/
-url_canonical: https://www.marktechpost.com/
-url_status: broken
+url_canonical: https://www.streamingmeme.com/articles/stepfun-releases-stepaudio-2-5-realtime-an-end-to-end-voice-model-with-roleplay-specific-rlhf-and-paralinguistic-comprehension
+url_status: repaired
 digest_source: digests\raw\2026-05-26_071831_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 76b5129905db9cae917fd9c7e2561e46ffa5ce12bd67e05e72f034866753f6c2

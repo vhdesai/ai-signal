@@ -1,15 +1,19 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2534
+member_count: 2538
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2534 connected article(s).
+> Auto-generated topic hub. 2538 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-3-2026-dcd|[December 3, 2026] · [DCD]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-the-information-2|[December 2, 2026] · [The Information]]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-mit-and-kaiser-permanente-test-whether-routine-prenatal-data|MIT and Kaiser Permanente test whether routine prenatal data can predict pregnancy complications]]
+- `2026-12-03` [[2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984|Google DeepMind's Gemini 4 agents claim a proof of the 1984 Cohen–Lenstra 5-torsion prediction]]
+- `2026-12-03` [[2026-12-03-coreweave-tightens-pricing-on-4-3b-meta-backed-gpu-loan-as-o|CoreWeave tightens pricing on $4.3B Meta-backed GPU loan as orders top $10B]]
 - `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-3|[December 3, 2026] · [The Wall Street Journal]]]
 - `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
 - `2026-12-02` [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5|UC Berkeley's FrontierCS 2 benchmark: best agent reproduces 58% of published CS contributions]]

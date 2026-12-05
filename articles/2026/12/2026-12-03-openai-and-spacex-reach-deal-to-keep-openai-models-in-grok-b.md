@@ -5,8 +5,8 @@ title: OpenAI and SpaceX reach deal to keep OpenAI models in Grok Build (formerl
 date: '2026-12-03'
 source: Reuters
 url_original: https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/
-url_canonical: https://www.channelnewsasia.com/business/openai-reverses-plan-cut-spacex-owned-grok-build-access-its-models-6600696
-url_status: repaired
+url_canonical: https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/
+url_status: broken
 digest_source: digests\raw\2026-12-03_063527_Inbox_Fw Daily AI News Digest - December
   3, 2026.md
 content_hash: 157c9024dc612156978f4647dffc38c4369a37c86a366ac8c361e93c91afb739

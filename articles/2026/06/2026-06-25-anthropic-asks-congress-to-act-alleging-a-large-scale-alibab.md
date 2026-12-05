@@ -5,8 +5,8 @@ title: Anthropic asks Congress to act, alleging a large-scale Alibaba "distillat
 date: '2026-06-25'
 source: UPI
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cnbc.com/2026/06/24/anthropic-alibaba-distillation-campaign.html
+url_status: repaired
 digest_source: digests\raw\2026-06-26_063915_Inbox_Daily AI News Digest - June 26,
   2026.md
 content_hash: 50b148cb40559e2ef179ae9e14d80e097553650b51bb5ab802e5a6605903e68b

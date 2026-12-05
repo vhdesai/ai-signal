@@ -1,14 +1,20 @@
 ---
 type: entity-hub
 hub: Salesforce
-member_count: 116
+member_count: 122
 ---
 
 # Salesforce
 
-> Auto-generated entity hub. 116 connected article(s).
+> Auto-generated entity hub. 122 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-03` [[2026-12-03-december-3-2026-microsoft-ai|[December 3, 2026] · [Microsoft AI]]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-salesforce-open-sources-sov-omni-1-mini-a-speech-to-action-m|Salesforce open-sources SOV-Omni-1-Mini, a speech-to-action model built on Google's Gemma 4]]
+- `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
+- `2026-12-03` [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech|Microsoft's MAI-Transcribe 2.5 and Salesforce's open speech-to-action model target enterprise voice agents]]
 - `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-2|[December 3, 2026] · [The Wall Street Journal]]]
 - `2026-12-02` [[2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but|Salesforce brings its CRM into ChatGPT with "ChatGPTforce," but its stock sinks as Snowflake rides AI demand]]
 - `2026-12-02` [[2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce|OpenAI and Salesforce expand partnership with "ChatGPTforce"]]

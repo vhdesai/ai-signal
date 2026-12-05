@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-03-december-2-2026-the-information-2
+- 2026-12-03-cnbc-nvidia-a800-chips-trained-the-ai-on-a-chinese-satellite
 - 2026-09-27-beijing-signals-it-may-let-bytedance-and-alibaba-buy-nvidia
 - 2026-08-20-nvidia-denies-report-it-will-ship-a-china-specific-ai-chip-b
 - 2026-05-15-nvidia-h200-china-sales-approved-but-no-chips-shipped-as-sta
-- 2026-08-10-chinese-ai-labs-still-train-on-nvidia-switching-to-huawei-si
 embedding_id: 2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Chinese AI companies including ByteDance have found they can train smaller AI mo
 
 **Entities:** [[ByteDance]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-03-december-2-2026-the-information-2]] · [[2026-09-27-beijing-signals-it-may-let-bytedance-and-alibaba-buy-nvidia]] · [[2026-08-20-nvidia-denies-report-it-will-ship-a-china-specific-ai-chip-b]] · [[2026-05-15-nvidia-h200-china-sales-approved-but-no-chips-shipped-as-sta]] · [[2026-08-10-chinese-ai-labs-still-train-on-nvidia-switching-to-huawei-si]]
+**Related:** [[2026-12-03-december-2-2026-the-information-2]] · [[2026-12-03-cnbc-nvidia-a800-chips-trained-the-ai-on-a-chinese-satellite]] · [[2026-09-27-beijing-signals-it-may-let-bytedance-and-alibaba-buy-nvidia]] · [[2026-08-20-nvidia-denies-report-it-will-ship-a-china-specific-ai-chip-b]] · [[2026-05-15-nvidia-h200-china-sales-approved-but-no-chips-shipped-as-sta]]
 <!-- graph:end -->

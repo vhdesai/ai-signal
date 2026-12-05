@@ -5,8 +5,8 @@ title: VentureBeat details how prompt injection remains the top enterprise-AI at
 date: '2026-06-29'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+url_status: repaired
 digest_source: digests\raw\2026-06-29_060517_Inbox_Daily AI News Digest - June 29,
   2026.md
 content_hash: 0fb93ea66f3d6d63078b61c53cdf2d565c252099ae6cabacefbcf214642b496c

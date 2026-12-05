@@ -5,8 +5,8 @@ title: Per the FT, Google was forced to cap Meta's Gemini usage after Meta excee
 date: '2026-06-29'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cnbc.com/2026/06/28/google-limits-metas-use-of-its-gemini-ai-models-ft-reports.html
+url_status: repaired
 digest_source: digests\raw\2026-06-29_060517_Inbox_Daily AI News Digest - June 29,
   2026.md
 content_hash: 667e41df34e8627d0103e1616b8ad160e142721311eb9dd6dbdc2fe6ae7c614c

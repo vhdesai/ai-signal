@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 - 2026-12-01-december-2-2026-dealbook
+- 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 - 2026-11-09-november-9-2026-dealbook
-- 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f
 embedding_id: 2026-12-01-december-1-2026-the-information
 event_name: ''
 ---
@@ -39,5 +39,5 @@ In a closed-door House session, Jensen Huang said he doesn't believe he gave sen
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-01-december-1-2026-the-information-2]] · [[2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-11-09-november-9-2026-dealbook]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]]
+**Related:** [[2026-12-01-december-1-2026-the-information-2]] · [[2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-11-09-november-9-2026-dealbook]]
 <!-- graph:end -->

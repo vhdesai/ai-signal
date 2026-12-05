@@ -5,8 +5,8 @@ title: Alibaba cloud grows 38% but core profit plunges 84% on AI capex — CNBC,
 date: '2026-05-14'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cnbc.com/2026/05/13/alibaba-earnings-march-quarter-ai-cloud-growth.html
+url_status: repaired
 digest_source: digests\raw\2026-05-14_075211_Inbox_Daily AI News Digest – May 14,
   2026.md
 content_hash: 664e8ab15f9072fd70a30b0f4b9f87eafab604e505a7302aa263747eabb73f56

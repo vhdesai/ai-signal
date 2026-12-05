@@ -5,8 +5,8 @@ title: Agentic-security startup Straiker announced a $64M Series A — led by Ma
 date: '2026-06-30'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.prnewswire.com/news-releases/straiker-raises-64m-series-a-to-secure-the-agentic-workforce-302812638.html
+url_status: repaired
 digest_source: digests\raw\2026-06-30_062533_Inbox_Daily AI News Digest - June 30,
   2026.md
 content_hash: 2d3764379293ae73061a36992f8d701cda4bd49b6290629a35637db64603572e

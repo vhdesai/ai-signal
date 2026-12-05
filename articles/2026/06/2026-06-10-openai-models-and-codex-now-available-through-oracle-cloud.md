@@ -4,8 +4,8 @@ title: OpenAI Models and Codex Now Available Through Oracle Cloud
 date: '2026-06-10'
 source: OpenAI
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://openai.com/index/openai-on-oracle-cloud/
+url_status: repaired
 digest_source: digests\raw\2026-06-11_070054_Final-Daily-AI-News-Digest.md
 content_hash: 41817d1c111cc26c2e868a41d73970e3fc1ff4e662d2f9431ceb9fd80f9c3ef8
 normalized_title_hash: 6a30ec82bff1ab38

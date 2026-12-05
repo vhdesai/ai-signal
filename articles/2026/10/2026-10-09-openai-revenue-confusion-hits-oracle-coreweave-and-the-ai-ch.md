@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r
 - 2026-10-08-openai-s-revenue-reportedly-comes-in-20b-below-prior-project
 - 2026-08-06-microsoft-filing-shows-roughly-70-of-its-ai-revenue-traces-t
-- 2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo
+- 2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets
 embedding_id: 2026-10-09-openai-revenue-confusion-hits-oracle-coreweave-and-the-ai-ch
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The Information and PitchBook report OpenAI's widely circulated annualized reven
 
 **Entities:** [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]] · [[2026-10-08-openai-s-revenue-reportedly-comes-in-20b-below-prior-project]] · [[2026-08-06-microsoft-filing-shows-roughly-70-of-its-ai-revenue-traces-t]] · [[2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo]]
+**Related:** [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]] · [[2026-10-08-openai-s-revenue-reportedly-comes-in-20b-below-prior-project]] · [[2026-08-06-microsoft-filing-shows-roughly-70-of-its-ai-revenue-traces-t]] · [[2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets]]
 <!-- graph:end -->

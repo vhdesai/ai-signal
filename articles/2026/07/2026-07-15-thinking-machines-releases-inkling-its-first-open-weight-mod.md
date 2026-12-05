@@ -4,8 +4,8 @@ title: Thinking Machines releases Inkling, its first open-weight model
 date: '2026-07-15'
 source: TechCrunch
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://techcrunch.com/2026/07/15/thinking-machines-amps-up-its-bet-against-one-size-fits-all-ai-with-its-first-open-model-inkling/
+url_status: repaired
 digest_source: digests\raw\2026-07-16-daily-ai-news-digest.md
 content_hash: 4b341f64e9994179b9c4d6af72c05cff57c476f4ac5ae38e8f27349ec1f9ec35
 normalized_title_hash: 5aefdc8ed4fc6c33

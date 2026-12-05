@@ -1,17 +1,25 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 908
+member_count: 916
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 908 connected article(s).
+> Auto-generated entity hub. 916 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
+- `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
+- `2026-12-04` [[2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso|AI-powered attacks spread: DoorDash and the American Bar Association are hit as AWS logs an autonomous agent intrusion]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-verge|[December 4, 2026] · [The Verge]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-techcrunch|[December 2, 2026] · [TechCrunch]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
 - `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
+- `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
+- `2026-12-03` [[2026-12-03-aws-madpot-ai-systems-are-attackers-fastest-growing-target|AWS MadPot: AI systems are attackers' fastest-growing target]]
 - `2026-12-02` [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h|UK AI Security Institute finds frontier models are getting harder to monitor, as Perplexity details fending off an autonomous AI attacker]]
 - `2026-12-02` [[2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker|Perplexity details how it repelled an autonomous AI attacker]]
 - `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]

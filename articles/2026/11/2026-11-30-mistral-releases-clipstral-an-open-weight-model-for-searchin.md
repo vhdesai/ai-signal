@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-30-mistral-releases-clipstral-for-shared-image-video-and-text-r
 - 2026-08-04-mistral-releases-shieldstral-a-3b-open-weights-policy-adapti
+- 2026-12-03-mistral-unveils-crashtral-an-ai-model-for-car-crash-simulati
 - 2026-08-05-mistral-releases-shieldstral-a-3b-on-device-ai-safety-model
-- 2026-05-02-mistral-has-shipped-medium-3-5-a-128-billion-parameter-dense
 embedding_id: 2026-11-30-mistral-releases-clipstral-an-open-weight-model-for-searchin
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Mistral Multimodal Embed, nicknamed Clipstral, is a 1.24-billion-parameter model
 
 **Entities:** [[Mistral]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-30-mistral-releases-clipstral-for-shared-image-video-and-text-r]] · [[2026-08-04-mistral-releases-shieldstral-a-3b-open-weights-policy-adapti]] · [[2026-08-05-mistral-releases-shieldstral-a-3b-on-device-ai-safety-model]] · [[2026-05-02-mistral-has-shipped-medium-3-5-a-128-billion-parameter-dense]]
+**Related:** [[2026-11-30-mistral-releases-clipstral-for-shared-image-video-and-text-r]] · [[2026-08-04-mistral-releases-shieldstral-a-3b-open-weights-policy-adapti]] · [[2026-12-03-mistral-unveils-crashtral-an-ai-model-for-car-crash-simulati]] · [[2026-08-05-mistral-releases-shieldstral-a-3b-on-device-ai-safety-model]]
 <!-- graph:end -->

@@ -22,9 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-19-vals-ai-a16z-backed-targets-becoming-the-neutral-gold-standa
+- 2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion
 - 2026-11-08-november-7-2026-the-decoder
-- 2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation
-- 2026-07-07-ai-legal-startup-norm-raises-120m-at-1-2b-valuation
 embedding_id: 2026-09-19-vals-raises-40m-to-become-the-independent-standard-for-ai-be
 event_name: ''
 ---
@@ -37,5 +36,5 @@ Vals AI, founded in 2024, raised a $40M Series A led by Andreessen Horowitz foll
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-19-vals-ai-a16z-backed-targets-becoming-the-neutral-gold-standa]] · [[2026-11-08-november-7-2026-the-decoder]] · [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]] · [[2026-07-07-ai-legal-startup-norm-raises-120m-at-1-2b-valuation]]
+**Related:** [[2026-09-19-vals-ai-a16z-backed-targets-becoming-the-neutral-gold-standa]] · [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion]] · [[2026-11-08-november-7-2026-the-decoder]]
 <!-- graph:end -->

@@ -4,8 +4,8 @@ title: Zhipu Open-Sources GLM-5.2; Founder Argues Frontier AI Should Stay Open
 date: '2026-07-12'
 source: Bloomberg
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://aiweekly.co/alerts/zhipu-founder-tang-jie-backs-open-frontier-ai-ships-glm-52
+url_status: repaired
 digest_source: digests\raw\2026-07-12_065239_Inbox_Daily AI News Digest - July 12,
   2026.md
 content_hash: 598a9919db32636b8b1ce2e046204ec993aba300ea823dab0d36d0c925af2c9a

@@ -4,8 +4,8 @@ title: 'Subject: Daily AI News Digest – December 3, 2026'
 date: '2026-12-03'
 source: 'Source window: Dec 2, 2026 6:13 AM PT to Dec 3, 2026 6:13 AM PT · 13 items'
 url_original: null
-url_canonical: https://www.zinio.com/publications/reader-s-digest/4440
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-03_063527_Inbox_Fw Daily AI News Digest - December
   3, 2026.md
 content_hash: 07741f9d4bcd6905143c3db4e5f7d9d4da2eb709386442d3bc257a89534f28c0

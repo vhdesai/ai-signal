@@ -4,8 +4,8 @@ title: TRENDINGGrok 4.3 adds sub-2-minute voice cloning
 date: '2026-05-02'
 source: The Neuron
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://winbuzzer.com/2026/05/03/xai-grok-4-3-custom-voices-voice-cloning-launch-xcxwbn/
+url_status: repaired
 digest_source: digests\raw\2026-05-05_075751_Inbox_Daily AI News Digest – May 5, 2026.md
 content_hash: 450798763a92b662c7afb75a8ce40dde6d59d14cce2ebb5e1043d0d8d85bde53
 normalized_title_hash: faf13ce18f689694

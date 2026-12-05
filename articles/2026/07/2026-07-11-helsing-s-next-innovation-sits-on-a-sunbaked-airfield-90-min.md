@@ -5,8 +5,8 @@ title: Helsing's next innovation sits on a sunbaked airfield 90 minutes by car w
 date: '2026-07-11'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://thenextweb.com/news/helsing-germany-cfsn-combat-cloud-contract
+url_status: repaired
 digest_source: digests\raw\2026-07-11_050055_Publication_DealBook-Secret-drone-factory.md
 content_hash: a22489a1f11bb9be766fafcb4c81b1a0748669f4e472c17fb2ec62c0d1eb502b
 normalized_title_hash: c9f80e63a76c952a

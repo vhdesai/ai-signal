@@ -5,8 +5,8 @@ title: MiniMax releases M3, an open-weight model targeting frontier coding and 1
 date: '2026-06-01'
 source: OfficeChai**
 url_original: https://officechai.com/ai/minimax-releases-minimax-m3-is-competitive-with-frontier-models-on-many-benchmarks/
-url_canonical: https://officechai.com/ai/minimax-releases-minimax-m3-is-competitive-with-frontier-models-on-many-benchmarks/
-url_status: broken
+url_canonical: https://www.minimax.io/models/text/m3
+url_status: repaired
 digest_source: digests\raw\2026-06-01_061636_Daily-AI-News-Digest.md
 content_hash: c9b37892e5483f42399a466e1507d9b4278dc375614b731c0ba392ee8e4740b5
 normalized_title_hash: 0cdc4a067fc59448
@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-07-08-minimax-plans-a-2-7-trillion-parameter-open-weight-model
 - 2026-10-19-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at-0-15
 - 2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-card
-- 2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m
 embedding_id: 2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier
 event_name: ''
 ---
@@ -38,5 +37,5 @@ MiniMax launched M3, positioned as the first open-weight model to combine fronti
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-19-minimax-m3-1-flash-sharpens-china-s-low-cost-model-competiti]] · [[2026-07-08-minimax-plans-a-2-7-trillion-parameter-open-weight-model]] · [[2026-10-19-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at-0-15]] · [[2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-card]] · [[2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m]]
+**Related:** [[2026-10-19-minimax-m3-1-flash-sharpens-china-s-low-cost-model-competiti]] · [[2026-07-08-minimax-plans-a-2-7-trillion-parameter-open-weight-model]] · [[2026-10-19-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at-0-15]] · [[2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-card]]
 <!-- graph:end -->

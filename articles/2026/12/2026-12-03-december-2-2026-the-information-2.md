@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as
+- 2026-12-03-cnbc-nvidia-a800-chips-trained-the-ai-on-a-chinese-satellite
 - 2026-09-27-beijing-signals-it-may-let-bytedance-and-alibaba-buy-nvidia
 - 2026-09-04-deepseek-and-bytedance-accelerate-china-aligned-ai-infrastru
-- 2026-09-27-beijing-signals-approvals-for-nvidia-rtx-pro-5500-purchases
 embedding_id: 2026-12-03-december-2-2026-the-information-2
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Chinese AI companies including ByteDance have found they can train smaller AI mo
 
 **Entities:** [[ByteDance]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as]] · [[2026-09-27-beijing-signals-it-may-let-bytedance-and-alibaba-buy-nvidia]] · [[2026-09-04-deepseek-and-bytedance-accelerate-china-aligned-ai-infrastru]] · [[2026-09-27-beijing-signals-approvals-for-nvidia-rtx-pro-5500-purchases]]
+**Related:** [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as]] · [[2026-12-03-cnbc-nvidia-a800-chips-trained-the-ai-on-a-chinese-satellite]] · [[2026-09-27-beijing-signals-it-may-let-bytedance-and-alibaba-buy-nvidia]] · [[2026-09-04-deepseek-and-bytedance-accelerate-china-aligned-ai-infrastru]]
 <!-- graph:end -->

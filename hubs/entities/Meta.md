@@ -1,13 +1,24 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1098
+member_count: 1109
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1098 connected article(s).
+> Auto-generated entity hub. 1109 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-december-3-2026-dcd|[December 3, 2026] · [DCD]]]
+- `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-03` [[2026-12-03-december-3-2026-bloomberg|[December 3, 2026] · [Bloomberg]]]
+- `2026-12-03` [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to|White House sets a December 31 deadline for frontier labs to hire outside safety auditors, as DeepSeek limits its open releases]]
+- `2026-12-03` [[2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron|White House AI task force sets December 31 deadline for frontier labs to hire external safety auditors]]
+- `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
+- `2026-12-03` [[2026-12-03-meta-nears-a-deal-to-lease-375mw-of-google-tpu-capacity-from|Meta nears a deal to lease 375MW of Google TPU capacity from Crux AI]]
+- `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
+- `2026-12-03` [[2026-12-03-coreweave-tightens-pricing-on-4-3b-meta-backed-gpu-loan-as-o|CoreWeave tightens pricing on $4.3B Meta-backed GPU loan as orders top $10B]]
+- `2026-12-03` [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba|Contract-backed GPU financing stays open: CoreWeave's Meta-backed loan draws $10 billion in orders as Meta eyes 375MW of TPUs]]
 - `2026-12-01` [[2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for|Meta opens orders for the $299 Muse Charm, a pocket device for its AI agent]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]

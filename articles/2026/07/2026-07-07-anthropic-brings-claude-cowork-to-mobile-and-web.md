@@ -4,8 +4,8 @@ title: Anthropic Brings Claude Cowork to Mobile and Web
 date: '2026-07-07'
 source: Anthropic
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://claude.com/resources/articles/cowork-web-mobile
+url_status: repaired
 digest_source: digests\raw\2026-07-08_060736_Inbox_Daily AI News Digest - July 8,
   2026.md
 content_hash: a0defa7a7d79616eef44b37f0dcc43704877891b7a927b4a8ce0e807d638cac3

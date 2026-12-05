@@ -4,8 +4,8 @@ title: Anthropic Picks Morgan Stanley and Goldman Sachs to Lead IPO
 date: '2026-06-03'
 source: Bloomberg; PYMNTS
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.pymnts.com/news/investment-tracker/ipo/2026/morgan-stanley-and-goldman-sachs-land-anthropic-ipo/
+url_status: repaired
 digest_source: digests\raw\2026-06-04_072143_Inbox_Daily AI News Digest – June 4,
   2026 (Updated).md
 content_hash: e42112245e1ee57b3664557ae498339c430e169a56fea2765c566104346c4189

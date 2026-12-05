@@ -5,8 +5,8 @@ title: North American startup funding hit a record $392B in H1 2026, overwhelmin
 date: '2026-07-07'
 source: Crunchbase News
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://thesiliconvalley.news/north-american-startup-funding-hits-392b-in-h1-2026-fueled-by-ai-surge/
+url_status: repaired
 digest_source: digests\raw\2026-07-07_060820_Inbox_Daily AI News Digest - July 7,
   2026.md
 content_hash: f5537c317fca37752e0a7657f6dee892bdc43e60e4bc53f4b72d01f37e0eb60e

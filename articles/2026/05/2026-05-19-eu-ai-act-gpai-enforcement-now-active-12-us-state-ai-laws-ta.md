@@ -5,8 +5,8 @@ title: EU AI Act GPAI Enforcement Now Active; 12+ US State AI Laws Taking Effect
 date: '2026-05-19'
 source: Beyond Tomorrow
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-gpai-enforcement-20260509-csa-st/
+url_status: repaired
 digest_source: digests\raw\2026-05-22_070646_Inbox_Daily AI News Digest – May 22,
   2026.md
 content_hash: 0209df3b46abd4693695dcb043a274698f8186c524e68e0ec2b493f10be473b4

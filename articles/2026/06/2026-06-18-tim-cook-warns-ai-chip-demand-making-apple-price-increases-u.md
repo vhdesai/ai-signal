@@ -4,8 +4,8 @@ title: Tim Cook Warns AI Chip Demand Making Apple Price Increases "Unavoidable"
 date: '2026-06-18'
 source: DealBook (NYT) / Wall Street Journal
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://abcnews.com/Business/tim-cook-prices-apple-devices-jump-amid-memory/story?id=133996174
+url_status: repaired
 digest_source: digests\raw\2026-06-18_075931_Final-Daily-AI-News-Digest.md
 content_hash: cd4ec6f85844d2e4c17c0fe7b36c535f7cf85265c60caf0fcc03223d2953f29f
 normalized_title_hash: b6266d074d79de48

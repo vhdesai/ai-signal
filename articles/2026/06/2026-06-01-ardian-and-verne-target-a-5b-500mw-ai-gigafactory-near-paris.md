@@ -4,8 +4,8 @@ title: Ardian and Verne target a €5B, 500MW AI gigafactory near Paris
 date: '2026-06-01'
 source: DataCenterDynamics**
 url_original: https://www.datacenterdynamics.com/en/news/ardian-verne-target-500mw-data-center-campus-in-france/
-url_canonical: https://www.datacenterdynamics.com/en/news/ardian-verne-target-500mw-data-center-campus-in-france/
-url_status: broken
+url_canonical: https://www.verne.co/news/news-at-choose-france-ardian-and-verne-announce-plans-for-a-digital-infrastructure-campus-in-île-de-france-to-strengthen-europes-industrial-and-ai-capacity
+url_status: repaired
 digest_source: digests\raw\2026-06-01_061636_Daily-AI-News-Digest.md
 content_hash: dd5358ee10a643e056685b6d62ad642d8e16c9550b4d7fd6d7cbd966d13dd5f5
 normalized_title_hash: c84549f5d61dc69b

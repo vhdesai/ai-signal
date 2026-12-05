@@ -4,8 +4,8 @@ title: Microsoft's Xbox Unit Plans Staff Cuts as Margins Deteriorate
 date: '2026-06-10'
 source: The Information
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cnbc.com/2026/07/06/microsoft-cuts-2point1percent-of-employees-as-xbox-unit-plans-to-spin-studios.html
+url_status: repaired
 digest_source: digests\raw\2026-06-10_181217_Evening-Daily-AI-News-Digest.md
 content_hash: 563993469e365158d4f2a0fa42e3e9a59d82001023db9b7c7078db90fd781c0e
 normalized_title_hash: 79fbfb0dc9b6edd9

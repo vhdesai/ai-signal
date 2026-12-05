@@ -24,10 +24,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
+- 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 - 2026-12-01-december-2-2026-dealbook
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
-- 2026-12-01-december-1-2026-the-information
-- 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f
 embedding_id: 2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we
 event_name: ''
 ---
@@ -41,5 +41,5 @@ After roughly 11–12 hours of closed-door testimony on Dec 1 before the House F
 
 **Entities:** [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-01-december-2-2026-dealbook]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-01-december-1-2026-the-information]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]]
+**Related:** [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]]
 <!-- graph:end -->

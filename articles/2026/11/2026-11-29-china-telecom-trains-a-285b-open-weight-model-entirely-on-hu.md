@@ -27,7 +27,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-30-november-30-2026-unite-ai
 - 2026-07-06-tencent-open-sources-full-hunyuan-hy3-295b-moe
-- 2026-05-27-huawei-vs-alibaba-t-head-china-s-ai-chip-race-intensifies
+- 2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho
 embedding_id: 2026-11-29-china-telecom-trains-a-285b-open-weight-model-entirely-on-hu
 event_name: ''
 ---
@@ -41,5 +41,5 @@ China Telecom says its Xing4.1-Preview, a 285-billion-parameter open-weight mode
 
 **Entities:** [[Huawei]] · [[Tencent]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-30-november-30-2026-unite-ai]] · [[2026-07-06-tencent-open-sources-full-hunyuan-hy3-295b-moe]] · [[2026-05-27-huawei-vs-alibaba-t-head-china-s-ai-chip-race-intensifies]]
+**Related:** [[2026-11-30-november-30-2026-unite-ai]] · [[2026-07-06-tencent-open-sources-full-hunyuan-hy3-295b-moe]] · [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho]]
 <!-- graph:end -->

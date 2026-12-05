@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored
 - 2026-11-21-together-ai-discloses-exposure-of-stored-prompt-samples
+- 2026-12-04-december-4-2026-wsj-pro-cybersecurity
 - 2026-08-11-120-organizations-back-safe-a-reporting-framework-for-rogue
 embedding_id: 2026-11-29-cryptographers-form-an-independent-incident-review-group-no
 event_name: ''
@@ -35,5 +36,5 @@ Published November 29, 2026 at 10:27 PST; updated 10:30 PST. Twenty-one cryptogr
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored]] · [[2026-11-21-together-ai-discloses-exposure-of-stored-prompt-samples]] · [[2026-08-11-120-organizations-back-safe-a-reporting-framework-for-rogue]]
+**Related:** [[2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored]] · [[2026-11-21-together-ai-discloses-exposure-of-stored-prompt-samples]] · [[2026-12-04-december-4-2026-wsj-pro-cybersecurity]] · [[2026-08-11-120-organizations-back-safe-a-reporting-framework-for-rogue]]
 <!-- graph:end -->

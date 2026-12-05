@@ -4,8 +4,8 @@ title: China Tightens Rules on AI-Generated Travel Content
 date: '2026-05-27'
 source: Reuters / South China Morning Post
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.bbc.com/news/articles/cqe8x6gkk250o
+url_status: repaired
 digest_source: digests\raw\2026-05-27_071821_Inbox_Daily AI News Digest – May 27,
   2026.md
 content_hash: fc0e6e295a8ddf9a07afd1bfc115f6a9166025fccac1837b1f838c250e4c2790

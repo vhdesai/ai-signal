@@ -5,8 +5,8 @@ title: 'The aim is simple: For a small fraction of the cost of one regular fight
 date: '2026-07-11'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.politico.eu/article/helsing-lands-e580m-deal-from-germanys-fcas-remains/
+url_status: repaired
 digest_source: digests\raw\2026-07-11_050055_Publication_DealBook-Secret-drone-factory.md
 content_hash: b4374b0f31082a6bcde86ee00292aedcaec014525c43bf6a9658415955c890c3
 normalized_title_hash: 98437dfc4f693563

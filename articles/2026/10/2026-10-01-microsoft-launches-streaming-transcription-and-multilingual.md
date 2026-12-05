@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-10-01-microsoft-adds-streaming-transcription-and-two-speech-genera
 - 2026-10-02-microsoft-ai-releases-mai-transcribe-2-streaming-and-new-tts
 - 2026-04-02-breaking-microsoft-launches-mai-transcribe-1-mai-voice-1-mai
-- 2026-09-01-meta-releases-muse-voice-transcribe-collapsing-three-voice-c
+- 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech
 embedding_id: 2026-10-01-microsoft-launches-streaming-transcription-and-multilingual
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft introduced streaming transcription and two speech-generation models. C
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-10-01-microsoft-adds-streaming-transcription-and-two-speech-genera]] · [[2026-10-02-microsoft-ai-releases-mai-transcribe-2-streaming-and-new-tts]] · [[2026-04-02-breaking-microsoft-launches-mai-transcribe-1-mai-voice-1-mai]] · [[2026-09-01-meta-releases-muse-voice-transcribe-collapsing-three-voice-c]]
+**Related:** [[2026-10-01-microsoft-adds-streaming-transcription-and-two-speech-genera]] · [[2026-10-02-microsoft-ai-releases-mai-transcribe-2-streaming-and-new-tts]] · [[2026-04-02-breaking-microsoft-launches-mai-transcribe-1-mai-voice-1-mai]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]]
 <!-- graph:end -->

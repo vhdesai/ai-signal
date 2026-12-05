@@ -37,6 +37,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-30-reflection-releases-iris-safety-evaluations-and-cyber-misuse
 - 2026-11-30-november-30-2026-siliconangle
+- 2026-12-03-deepseek-publishes-a-risk-policy-that-can-keep-its-most-capa
 - 2026-10-11-uk-regains-pre-release-access-to-frontier-models-for-safety
 - 2026-11-01-deepseek-s-mit-licensed-prototype-listens-to-github-and-feis
 embedding_id: 2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu
@@ -52,5 +53,5 @@ A risk assessment by Chinese safety group Concordia AI found DeepSeek V4 Pro 081
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[Meta]] · [[Mistral]] · [[Tencent]] · [[Tesla]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-30-reflection-releases-iris-safety-evaluations-and-cyber-misuse]] · [[2026-11-30-november-30-2026-siliconangle]] · [[2026-10-11-uk-regains-pre-release-access-to-frontier-models-for-safety]] · [[2026-11-01-deepseek-s-mit-licensed-prototype-listens-to-github-and-feis]]
+**Related:** [[2026-11-30-reflection-releases-iris-safety-evaluations-and-cyber-misuse]] · [[2026-11-30-november-30-2026-siliconangle]] · [[2026-12-03-deepseek-publishes-a-risk-policy-that-can-keep-its-most-capa]] · [[2026-10-11-uk-regains-pre-release-access-to-frontier-models-for-safety]] · [[2026-11-01-deepseek-s-mit-licensed-prototype-listens-to-github-and-feis]]
 <!-- graph:end -->

@@ -4,8 +4,8 @@ title: Google rations Gemini capacity to Meta amid a deepening compute crunch
 date: '2026-06-28'
 source: CNBC
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cnbc.com/2026/06/28/google-limits-metas-use-of-its-gemini-ai-models-ft-reports.html
+url_status: repaired
 digest_source: digests\raw\2026-06-28_060911_Inbox_Daily AI News Digest - June 28,
   2026.md
 content_hash: 68f5f3f0606746ed6fb76cfce561cd06477ca7fc942c38aff5fd44b6f9dc7640

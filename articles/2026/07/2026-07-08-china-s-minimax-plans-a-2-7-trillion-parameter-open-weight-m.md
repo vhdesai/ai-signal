@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-07-07-minimax-releases-2-7t-parameter-open-weight-model
 - 2026-07-31-minimax-releases-h3-video-model-with-open-weights-to-follow
 - 2026-07-31-china-s-minimax-releases-h3-open-weight-video-generation-mod
-- 2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier
+- 2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho
 embedding_id: 2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m
 event_name: ''
 ---
@@ -40,5 +40,5 @@ MiniMax is developing a 2.7-trillion-parameter model — roughly six times its c
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-08-minimax-plans-a-2-7-trillion-parameter-open-weight-model]] · [[2026-07-07-minimax-releases-2-7t-parameter-open-weight-model]] · [[2026-07-31-minimax-releases-h3-video-model-with-open-weights-to-follow]] · [[2026-07-31-china-s-minimax-releases-h3-open-weight-video-generation-mod]] · [[2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier]]
+**Related:** [[2026-07-08-minimax-plans-a-2-7-trillion-parameter-open-weight-model]] · [[2026-07-07-minimax-releases-2-7t-parameter-open-weight-model]] · [[2026-07-31-minimax-releases-h3-video-model-with-open-weights-to-follow]] · [[2026-07-31-china-s-minimax-releases-h3-open-weight-video-generation-mod]] · [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho]]
 <!-- graph:end -->

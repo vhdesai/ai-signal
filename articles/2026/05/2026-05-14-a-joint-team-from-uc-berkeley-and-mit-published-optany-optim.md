@@ -5,8 +5,8 @@ title: A joint team from UC Berkeley and MIT published optany (optimize_anything
 date: '2026-05-14'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://arxiv.org/abs/2605.19633
+url_status: repaired
 digest_source: digests\raw\2026-05-14_070737_Inbox_Daily AI News Digest – May 14,
   2026.md
 content_hash: 2d0578a895689c419c3a58b63a0626af7ac00cea7ea000a8692cc5d8e1592a0f

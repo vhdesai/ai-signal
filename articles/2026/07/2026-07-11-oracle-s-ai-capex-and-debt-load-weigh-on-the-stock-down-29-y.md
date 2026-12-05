@@ -4,8 +4,8 @@ title: Oracle's AI capex and debt load weigh on the stock, down ~29% year-to-dat
 date: '2026-07-11'
 source: FX Leaders
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.fool.com/investing/2026/12/04/oracle-is-down-43-this-year-debt-is-the-number-to-watch-on-dec-14/
+url_status: repaired
 digest_source: digests\raw\2026-07-12_062259_Inbox_Daily AI News Digest - July 12,
   2026.md
 content_hash: d80578b36d730e0b96549a588195e09fd91525a8dea37a208a6cee882ced936a

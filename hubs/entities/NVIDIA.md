@@ -1,16 +1,38 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2112
+member_count: 2134
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2112 connected article(s).
+> Auto-generated entity hub. 2134 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
+- `2026-12-04` [[2026-12-04-december-3-2026-techcrunch-2|[December 3, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-december-3-2026-techcrunch|[December 3, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]
+- `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
+- `2026-12-04` [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon|King Charles and AI leaders publish 10 principles for responsible AI]]
+- `2026-12-04` [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res|King Charles III and AI leaders unveil 10 principles for responsible AI development]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder|[December 4, 2026] · [The Decoder]]]
+- `2026-12-03` [[2026-12-03-december-3-2026-bloomberg|[December 3, 2026] · [Bloomberg]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-the-information-2|[December 2, 2026] · [The Information]]]
+- `2026-12-03` [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to|White House sets a December 31 deadline for frontier labs to hire outside safety auditors, as DeepSeek limits its open releases]]
+- `2026-12-03` [[2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron|White House AI task force sets December 31 deadline for frontier labs to hire external safety auditors]]
+- `2026-12-03` [[2026-12-03-warren-says-huang-lied-to-congress-and-floats-a-doj-referral|Warren says Huang lied to Congress and floats a DOJ referral]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
 - `2026-12-03` [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f|Nvidia's top lawyer contradicts Huang as the CEO faces his first public Senate hearing]]
+- `2026-12-03` [[2026-12-03-nvidia-open-sources-codonfm-5b-rna-models-and-the-kumo-graph|NVIDIA open-sources CodonFM 5B RNA models and the Kumo graph-learning engine]]
+- `2026-12-03` [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to|MiniMax launches M4, a 2.74-trillion-parameter model built to run on Huawei and Alibaba chips]]
+- `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
+- `2026-12-03` [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a|Jensen Huang admits Nvidia chips were smuggled to China at a contentious Senate hearing]]
+- `2026-12-03` [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to|Jensen Huang acknowledges Nvidia chips are being smuggled to China in combative Senate hearing]]
+- `2026-12-03` [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a|Huang admits Nvidia chips are being smuggled into China at a bruising Senate hearing, and Warren says he lied to Congress]]
+- `2026-12-03` [[2026-12-03-coreweave-tightens-pricing-on-4-3b-meta-backed-gpu-loan-as-o|CoreWeave tightens pricing on $4.3B Meta-backed GPU loan as orders top $10B]]
+- `2026-12-03` [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion|Cognition hits a $78 billion valuation and Baseten $30 billion as investors pile into coding agents and inference]]
+- `2026-12-03` [[2026-12-03-cnbc-nvidia-a800-chips-trained-the-ai-on-a-chinese-satellite|CNBC: Nvidia A800 chips trained the AI on a Chinese satellite later bought by Iran]]
 - `2026-12-02` [[2026-12-02-december-3-2026-dealbook-2|[December 3, 2026] · [DealBook]]]
 - `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
 - `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]

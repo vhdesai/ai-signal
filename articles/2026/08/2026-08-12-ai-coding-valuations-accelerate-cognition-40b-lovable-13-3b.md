@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-12-ai-coding-valuations-keep-compounding-cognition-40b-lovable
 - 2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation
+- 2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft
 embedding_id: 2026-08-12-ai-coding-valuations-accelerate-cognition-40b-lovable-13-3b
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Three funding events in one day paint a clear picture. Cognition (Devin) is nego
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-12-ai-coding-valuations-keep-compounding-cognition-40b-lovable]] · [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]]
+**Related:** [[2026-08-12-ai-coding-valuations-keep-compounding-cognition-40b-lovable]] · [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]] · [[2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft]]
 <!-- graph:end -->

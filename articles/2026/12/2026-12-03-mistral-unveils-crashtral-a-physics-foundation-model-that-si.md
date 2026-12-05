@@ -5,8 +5,8 @@ title: Mistral unveils Crashtral, a physics foundation model that simulates car 
 date: '2026-12-03'
 source: '[Unite.AI]; [December 3, 2026] · [Mistral AI]'
 url_original: null
-url_canonical: https://mistral.ai/news/mistral-crash-dynamics/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-03_073929_Inbox_Daily AI News Digest - December
   3, 2026.md
 content_hash: 0c8b6e5d705c9ba087485a7b63df1bea61e5630373c7ecccf4186b9afb9d6c22

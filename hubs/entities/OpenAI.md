@@ -1,19 +1,39 @@
 ---
 type: entity-hub
 hub: OpenAI
-member_count: 3187
+member_count: 3207
 ---
 
 # OpenAI
 
-> Auto-generated entity hub. 3187 connected article(s).
+> Auto-generated entity hub. 3207 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-wsj-pro-cybersecurity|[December 4, 2026] · [WSJ Pro Cybersecurity]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
+- `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]
+- `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
+- `2026-12-04` [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon|King Charles and AI leaders publish 10 principles for responsible AI]]
+- `2026-12-04` [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res|King Charles III and AI leaders unveil 10 principles for responsible AI development]]
+- `2026-12-04` [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en|FT: confidential OpenAI and Anthropic research set off the encryption alarm, as Chrome sets a March 2027 deadline]]
+- `2026-12-04` [[2026-12-04-chatgpt-rolls-out-tax-checkup-for-u-s-users|ChatGPT rolls out Tax Checkup for U.S. users]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-december-3-2026-reuters|[December 3, 2026] · [Reuters]]]
+- `2026-12-03` [[2026-12-03-december-3-2026-openai|[December 3, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-december-3-2026-bloomberg|[December 3, 2026] · [Bloomberg]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-the-guardian|[December 2, 2026] · [The Guardian]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to|White House sets a December 31 deadline for frontier labs to hire outside safety auditors, as DeepSeek limits its open releases]]
+- `2026-12-03` [[2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron|White House AI task force sets December 31 deadline for frontier labs to hire external safety auditors]]
+- `2026-12-03` [[2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets|WSJ: OpenAI is trailing its internal Q4 revenue targets]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz|OpenAI finds each new model generation is better at recognizing when it is being tested]]
+- `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
 - `2026-12-03` [[2026-12-03-openai-and-spacex-reach-deal-to-keep-openai-models-in-grok-b|OpenAI and SpaceX reach deal to keep OpenAI models in Grok Build (formerly Cursor)]]
 - `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
+- `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
+- `2026-12-03` [[2026-12-03-environmental-law-group-clientearth-and-think-tank-leitmotiv|Environmental law group ClientEarth and think tank Leitmotiv asked UN Human Rights Council experts to examine whether OpenAI is failing to prevent climate-related human-rights harms. They estimate that OpenAI's plan to reach 30 GW of computing capacity by 2030 would emit as much as Ireland and Norway combined do in a year. The complaint is not a lawsuit, but it could lead to a warning letter or an investigation that others could later use in court.]]
 - `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-2|[December 3, 2026] · [The Wall Street Journal]]]
 - `2026-12-02` [[2026-12-02-december-2-2026-techcrunch|[December 2, 2026] · [TechCrunch]]]
 - `2026-12-02` [[2026-12-02-december-1-2026-the-information|[December 1, 2026] · [The Information]]]

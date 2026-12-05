@@ -5,8 +5,8 @@ title: Nvidia's next-gen rack slips to 2028, Amazon winds down Mechanical Turk, 
 date: '2026-07-06'
 source: 'Source window: last 24 hours (Jul 5, 6:00 AM – Jul 6, 6:00 AM PDT) · 6 items'
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cnbc.com/2026/07/06/nvidia-kyber-rack-system-delays-manufacturing-taiwan-rubin-chips-.html
+url_status: repaired
 digest_source: digests\raw\2026-07-06_062258_Inbox_Daily AI News Digest - July 6,
   2026.md
 content_hash: 99e1f2ece388fb312c6639ff2b25f6dd65fe4f1cc5031d0b2e73e616dd6f770b

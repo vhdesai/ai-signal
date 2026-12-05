@@ -4,8 +4,8 @@ title: Hackers hijack Instagram accounts via Meta's AI support chatbot
 date: '2026-06-02'
 source: The Decoder
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://the-decoder.com/hackers-hijacked-high-profile-instagram-accounts-by-simply-asking-metas-ai-chatbot-to-change-the-email/
+url_status: repaired
 digest_source: digests\raw\2026-06-02_061120_Daily-AI-News-Digest.md
 content_hash: 930abcb46371d747689b6726f3532efb3d0b39b246bda2ed93381924502f8c24
 normalized_title_hash: ff04ca62001d115e

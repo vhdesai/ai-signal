@@ -22,7 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies
 - 2026-09-21-crusoe-raises-3-9b-series-f-at-30-9b-ai-infrastructure-fundi
-- 2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation
+- 2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion
 embedding_id: 2026-09-02-ai-sales-orchestration-startup-clay-raises-at-7b-valuation
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Clay, the New York-based developer of AI-driven sales and marketing software, is
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies]] · [[2026-09-21-crusoe-raises-3-9b-series-f-at-30-9b-ai-infrastructure-fundi]] · [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]]
+**Related:** [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies]] · [[2026-09-21-crusoe-raises-3-9b-series-f-at-30-9b-ai-infrastructure-fundi]] · [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion]]
 <!-- graph:end -->

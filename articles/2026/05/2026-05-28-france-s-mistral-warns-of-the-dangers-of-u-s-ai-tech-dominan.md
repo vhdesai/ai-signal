@@ -4,8 +4,8 @@ title: France's Mistral warns of the dangers of U.S. AI tech dominance
 date: '2026-05-28'
 source: The Wall Street Journal
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.msn.com/en-us/money/technologyinvesting/mistral-chases-ai-superintelligence-to-counter-us-dominance/ar-AA24gclf
+url_status: repaired
 digest_source: digests\raw\2026-05-29_075712_Inbox_Daily AI News Digest –– May 29,
   2026.md
 content_hash: 78727c351d057d12582ace70ba6e05222b37c8b5a0f07996bb1884550e09359b

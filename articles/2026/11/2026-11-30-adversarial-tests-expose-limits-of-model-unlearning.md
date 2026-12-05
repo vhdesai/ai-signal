@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b
 - 2026-11-18-adaptive-ai-text-detection-improves-experimental-robustness
+- 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
 embedding_id: 2026-11-30-adversarial-tests-expose-limits-of-model-unlearning
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Publication time not disclosed; 24–48-hour exception Microsoft and University 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b]] · [[2026-11-18-adaptive-ai-text-detection-improves-experimental-robustness]]
+**Related:** [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b]] · [[2026-11-18-adaptive-ai-text-detection-improves-experimental-robustness]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]]
 <!-- graph:end -->

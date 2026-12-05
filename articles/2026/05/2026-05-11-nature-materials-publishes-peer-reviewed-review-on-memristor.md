@@ -5,8 +5,8 @@ title: Nature Materials Publishes Peer-Reviewed Review on Memristor-Based Analog
 date: '2026-05-11'
 source: 🔗 Nature Materials  · 🏛 Nature Portfolio
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.nature.com/articles/s41563-026-02600-y
+url_status: repaired
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: ab6622892f49d67572f123eac2532bf0671dc40cfcbf72218654b6f6936b233b

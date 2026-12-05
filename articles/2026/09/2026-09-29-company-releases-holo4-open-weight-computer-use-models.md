@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho
 - 2026-11-20-house-report-pushes-us-companies-off-chinese-open-weight-mod
 - 2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh
-- 2026-11-20-tencent-opens-the-weights-of-its-flagship-hy4-multimodal-mod
-- 2026-11-29-china-telecom-trains-a-285b-open-weight-model-entirely-on-hu
+- 2026-12-04-alibaba-releases-qwen4-35b-a3b-the-first-open-weight-model-i
 embedding_id: 2026-09-29-company-releases-holo4-open-weight-computer-use-models
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Holo4 ships in two sizes — a 27B dense model and a 35B-A3B mixture-of-experts 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-house-report-pushes-us-companies-off-chinese-open-weight-mod]] · [[2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh]] · [[2026-11-20-tencent-opens-the-weights-of-its-flagship-hy4-multimodal-mod]] · [[2026-11-29-china-telecom-trains-a-285b-open-weight-model-entirely-on-hu]]
+**Related:** [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho]] · [[2026-11-20-house-report-pushes-us-companies-off-chinese-open-weight-mod]] · [[2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh]] · [[2026-12-04-alibaba-releases-qwen4-35b-a3b-the-first-open-weight-model-i]]
 <!-- graph:end -->

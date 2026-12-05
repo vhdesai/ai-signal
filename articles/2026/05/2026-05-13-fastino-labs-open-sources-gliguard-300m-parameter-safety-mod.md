@@ -5,8 +5,8 @@ title: Fastino Labs Open-Sources GLiGuard — 300M-Parameter Safety Moderator Be
 date: '2026-05-13'
 source: MarkTechPost
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://fastino.ai/models/gliguard
+url_status: repaired
 digest_source: digests\raw\2026-05-14_081111_Inbox_Daily AI News Digest –– May 14,
   2026.md
 content_hash: dedfdc780a4209902d9889cce7be93ed6afba0889e62f96eb235412f477858c6

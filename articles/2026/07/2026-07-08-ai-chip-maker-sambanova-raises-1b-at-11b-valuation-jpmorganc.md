@@ -5,8 +5,8 @@ title: AI-Chip Maker SambaNova Raises $1B at $11B Valuation; JPMorganChase Named
 date: '2026-07-08'
 source: TechCrunch
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://techcrunch.com/2026/07/08/sambanova-draws-1b-at-11b-valuation-in-series-f-first-close/
+url_status: repaired
 digest_source: digests\raw\2026-07-08_060736_Inbox_Daily AI News Digest - July 8,
   2026.md
 content_hash: 58fd93a48e39efb6e633c55f7d4136bee63c95fcad6b53332a7573230cdaf57a

@@ -4,8 +4,8 @@ title: 'WSJ: AI market signals are getting “soapy,” but not yet fully overhe
 date: '2026-05-19'
 source: The Wall Street Journal
 url_original: https://www.wsj.com/finance/investing/is-ai-a-bubble-its-starting-to-get-soapy-cfd01706
-url_canonical: https://www.wsj.com/finance/investing/is-ai-a-bubble-its-starting-to-get-soapy-cfd01706
-url_status: broken
+url_canonical: https://markets.financialcontent.com/stocks/article/marketminute-2025-9-23-is-the-us-stock-market-rally-sustainable-or-is-an-overheated-market-on-the-horizon
+url_status: repaired
 digest_source: digests\raw\2026-05-20_085232_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 5ded315ddef21a1c8b7d1e95d94e04c3acb0f5f75fad4819ffccd961608b096d

@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-13-alibaba-s-qwen-3-6-lands-27b-and-35b-variants-outperform-pri
 - 2026-11-16-alibaba-introduces-qwen4-max-smaller-open-weight-models-rema
+- 2026-12-04-alibaba-releases-open-weight-qwen4-35b-a3b-with-a-1m-token-c
 - 2026-08-15-alibaba-releases-qwen3-8-27b-open-weights-with-long-context
 - 2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-and-a-5-10-trillion
 embedding_id: 2026-08-12-nvidia-details-serving-alibaba-s-2-4t-parameter-qwen3-8-mode
@@ -39,5 +40,5 @@ NVIDIA published deployment guidance for Alibaba's open-weight Qwen3.8-2.4T-A95B
 
 **Entities:** [[Alibaba]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-13-alibaba-s-qwen-3-6-lands-27b-and-35b-variants-outperform-pri]] · [[2026-11-16-alibaba-introduces-qwen4-max-smaller-open-weight-models-rema]] · [[2026-08-15-alibaba-releases-qwen3-8-27b-open-weights-with-long-context]] · [[2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-and-a-5-10-trillion]]
+**Related:** [[2026-05-13-alibaba-s-qwen-3-6-lands-27b-and-35b-variants-outperform-pri]] · [[2026-11-16-alibaba-introduces-qwen4-max-smaller-open-weight-models-rema]] · [[2026-12-04-alibaba-releases-open-weight-qwen4-35b-a3b-with-a-1m-token-c]] · [[2026-08-15-alibaba-releases-qwen3-8-27b-open-weights-with-long-context]] · [[2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-and-a-5-10-trillion]]
 <!-- graph:end -->

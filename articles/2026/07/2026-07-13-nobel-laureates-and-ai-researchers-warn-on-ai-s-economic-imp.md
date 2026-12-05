@@ -4,8 +4,8 @@ title: Nobel laureates and AI researchers warn on AI's economic impact
 date: '2026-07-13'
 source: Reuters · Stanford Digital Economy Lab
 url_original: https://digitaleconomy.stanford.edu/news/wemustactnow/
-url_canonical: https://digitaleconomy.stanford.edu/news/wemustactnow/
-url_status: broken
+url_canonical: https://www.aljazeera.com/economy/2026/7/13/hundreds-of-experts-warn-the-world-must-prepare-now-for-ais-impact
+url_status: repaired
 digest_source: digests\raw\2026-07-14_065946_Inbox_Daily AI News Digest - July 14,
   2026.md
 content_hash: 3b25ccbc95b90963e5e38e884349d60a563b4a852f5a14fb68ab6c2099bde16a

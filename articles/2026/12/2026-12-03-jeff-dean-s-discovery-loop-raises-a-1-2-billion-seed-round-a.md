@@ -5,8 +5,8 @@ title: Jeff Dean's Discovery Loop raises a $1.2 billion seed round as Goldman cl
 date: '2026-12-03'
 source: '[PitchBook]; [December 2, 2026] · [SiliconANGLE]'
 url_original: null
-url_canonical: https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-03_073929_Inbox_Daily AI News Digest - December
   3, 2026.md
 content_hash: 7170416360b378a8bb0e2bd02d7b4b90318aab8d09b5257813dffc96cbd05178

@@ -24,7 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-16-alibaba-introduces-qwen4-max-with-a-one-million-token-contex
 - 2026-11-16-qwen4-max-brings-a-larger-multimodal-model-to-alibaba-s-clou
-- 2026-11-16-november-16-2026-theprint-citing-bloomberg
+- 2026-12-04-alibaba-releases-open-weight-qwen4-35b-a3b-with-a-1m-token-c
+- 2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho
 embedding_id: 2026-11-16-alibaba-introduces-qwen4-max-smaller-open-weight-models-rema
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Alibaba introduced Qwen4-Max as a mixture-of-experts model with 2.4 trillion tot
 
 **Entities:** [[Alibaba]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-16-alibaba-introduces-qwen4-max-with-a-one-million-token-contex]] · [[2026-11-16-qwen4-max-brings-a-larger-multimodal-model-to-alibaba-s-clou]] · [[2026-11-16-november-16-2026-theprint-citing-bloomberg]]
+**Related:** [[2026-11-16-alibaba-introduces-qwen4-max-with-a-one-million-token-contex]] · [[2026-11-16-qwen4-max-brings-a-larger-multimodal-model-to-alibaba-s-clou]] · [[2026-12-04-alibaba-releases-open-weight-qwen4-35b-a3b-with-a-1m-token-c]] · [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho]]
 <!-- graph:end -->

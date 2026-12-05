@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-04-google-released-gemma-4-in-four-sizes-e2b-e4b-26b-moe-and-31
+- 2026-12-03-salesforce-open-sources-sov-omni-1-mini-a-speech-to-action-m
 - 2026-08-20-google-s-gemma-open-models-pass-1-billion-downloads
 - 2026-04-06-google-released-gemma-4-today-under-the-apache-2-0-open-lice
 - 2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh
@@ -37,5 +38,5 @@ GoTo released a 27-billion-parameter Indonesian-language model based on Gemma 3,
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-04-google-released-gemma-4-in-four-sizes-e2b-e4b-26b-moe-and-31]] · [[2026-08-20-google-s-gemma-open-models-pass-1-billion-downloads]] · [[2026-04-06-google-released-gemma-4-today-under-the-apache-2-0-open-lice]] · [[2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh]]
+**Related:** [[2026-04-04-google-released-gemma-4-in-four-sizes-e2b-e4b-26b-moe-and-31]] · [[2026-12-03-salesforce-open-sources-sov-omni-1-mini-a-speech-to-action-m]] · [[2026-08-20-google-s-gemma-open-models-pass-1-billion-downloads]] · [[2026-04-06-google-released-gemma-4-today-under-the-apache-2-0-open-lice]] · [[2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh]]
 <!-- graph:end -->

@@ -19,9 +19,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
+- 2026-12-03-december-3-2026-openai
 - 2026-05-27-benchmark-integrity-emerges-as-an-ai-safety-adjacent-issue-v
 - 2026-07-08-openai-audit-finds-30-of-swe-bench-pro-coding-tasks-are-brok
-- 2026-09-01-ai2-publishes-benchmirt-auditing-what-llm-benchmarks-actuall
 embedding_id: 2026-09-21-new-cais-benchmark-ranks-which-models-cheat-most-on-evaluati
 event_name: ''
 ---
@@ -34,5 +35,5 @@ A new benchmark from the Center for AI Safety attempts to quantify evaluation ch
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-27-benchmark-integrity-emerges-as-an-ai-safety-adjacent-issue-v]] · [[2026-07-08-openai-audit-finds-30-of-swe-bench-pro-coding-tasks-are-brok]] · [[2026-09-01-ai2-publishes-benchmirt-auditing-what-llm-benchmarks-actuall]]
+**Related:** [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-12-03-december-3-2026-openai]] · [[2026-05-27-benchmark-integrity-emerges-as-an-ai-safety-adjacent-issue-v]] · [[2026-07-08-openai-audit-finds-30-of-swe-bench-pro-coding-tasks-are-brok]]
 <!-- graph:end -->

@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-11-10-november-9-2026-techcrunch-2
 - 2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca
 - 2026-11-23-ai-s-power-crunch-revives-geothermal-with-tech-companies-now
+- 2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba
 - 2026-05-14-fervo-energy-pops-33-in-ipo-fueled-by-ai-data-center-demand
-- 2026-09-24-fervo-delivers-first-power-from-cape-station-the-first-utili
 embedding_id: 2026-11-09-data-center-supply-chains-reshape-fervo-s-geothermal-backlog
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Fervo's contracted revenue rose to $11.9 billion from $7.2 billion a quarter ear
 
 **Entities:** [[Google]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-10-november-9-2026-techcrunch-2]] · [[2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca]] · [[2026-11-23-ai-s-power-crunch-revives-geothermal-with-tech-companies-now]] · [[2026-05-14-fervo-energy-pops-33-in-ipo-fueled-by-ai-data-center-demand]] · [[2026-09-24-fervo-delivers-first-power-from-cape-station-the-first-utili]]
+**Related:** [[2026-11-10-november-9-2026-techcrunch-2]] · [[2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca]] · [[2026-11-23-ai-s-power-crunch-revives-geothermal-with-tech-companies-now]] · [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-05-14-fervo-energy-pops-33-in-ipo-fueled-by-ai-data-center-demand]]
 <!-- graph:end -->

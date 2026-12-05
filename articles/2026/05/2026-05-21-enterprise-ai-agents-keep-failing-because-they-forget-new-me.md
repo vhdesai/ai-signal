@@ -5,8 +5,8 @@ title: '"Enterprise AI Agents Keep Failing Because They Forget" — New Memory R
 date: '2026-05-21'
 source: VentureBeat / academic prepubs
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://blog.progressiverobot.com/enterprise-ai-agents-keep-failing-because-they-forget-what-they-learned
+url_status: repaired
 digest_source: digests\raw\2026-05-25_070622_Inbox_Daily AI News Digest – May 25,
   2026.md
 content_hash: 17a159d553caaac6ddfac5b28297afa548e2b4c9d183e5a2ebd8eebc97c826ca

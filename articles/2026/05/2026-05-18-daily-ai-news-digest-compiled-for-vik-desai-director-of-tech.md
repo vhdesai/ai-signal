@@ -5,8 +5,8 @@ title: Daily AI News Digest | Compiled for Vik Desai, Director of Technology Ass
 date: '2026-05-18'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://dailyaidigest.net/topics/microsoft/
+url_status: repaired
 digest_source: digests\raw\2026-05-18_071152_Inbox_Daily AI News Digest – May 18,
   2026.md
 content_hash: 37f1c6b2fde4496e72c2e5af5558a35194589d5e075d09efd4e6332582c9d3fc

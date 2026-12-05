@@ -5,8 +5,8 @@ title: Bengaluru-based agentic AI startup Kapture CX raised $10M in a pre-Series
 date: '2026-06-30'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.kapture.cx/press-releases/kapture-raises-10-million-pre-series-b-funding/
+url_status: repaired
 digest_source: digests\raw\2026-06-30_060551_Inbox_Daily AI News Digest - June 30,
   2026.md
 content_hash: 79681cbd66c9c261f1f42adcfecced9c725df3b11273ec358d8e416700b1f0b7

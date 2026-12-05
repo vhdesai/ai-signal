@@ -4,8 +4,8 @@ title: What billions of AI predictions taught Expedia before the age of AI agent
 date: '2026-07-06'
 source: VentureBeat
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://ages2.com/news/what-billions-of-ai-predictions-taught-expedia-before-the-age-of-ai-agents
+url_status: repaired
 digest_source: digests\raw\2026-07-06_060000_Daily-AI-News-Digest.md
 content_hash: df7a9029414eefefd95a244e8d0fb651d1b1be4f6ec916f56bb57189f34fe0b9
 normalized_title_hash: 6760b8adb80ad6e4

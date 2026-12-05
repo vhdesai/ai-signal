@@ -4,8 +4,8 @@ title: OpenAI reveals "Jalapeño" inference chip as Big Tech hedges away from Nv
 date: '2026-06-26'
 source: TechCrunch
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://techcrunch.com/podcast/openais-jalapeno-chip-is-big-techs-spiciest-move-away-from-nvidia/
+url_status: repaired
 digest_source: digests\raw\2026-06-28_061921_Inbox_Daily AI News Digest - June 28,
   2026.md
 content_hash: 8b388c0886c3d269265efdc32632ff573258c39ff49b36fd2a90cf6dd922564e

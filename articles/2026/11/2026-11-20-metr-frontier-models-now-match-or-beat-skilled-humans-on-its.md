@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-11-20-november-20-2026-metr
 - 2026-11-20-metr-says-frontier-models-now-match-or-beat-skilled-humans-o
 - 2026-11-20-metr-reports-longer-task-horizons-with-important-measurement
+- 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
 - 2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun
-- 2026-08-28-anthropic-researcher-shows-automated-ai-can-improve-alignmen
 embedding_id: 2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its
 event_name: ''
 ---
@@ -37,5 +37,5 @@ METR's Q4 capability update, covering public models up to Claude Opus 5.5 and GP
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-november-20-2026-metr]] · [[2026-11-20-metr-says-frontier-models-now-match-or-beat-skilled-humans-o]] · [[2026-11-20-metr-reports-longer-task-horizons-with-important-measurement]] · [[2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun]] · [[2026-08-28-anthropic-researcher-shows-automated-ai-can-improve-alignmen]]
+**Related:** [[2026-11-20-november-20-2026-metr]] · [[2026-11-20-metr-says-frontier-models-now-match-or-beat-skilled-humans-o]] · [[2026-11-20-metr-reports-longer-task-horizons-with-important-measurement]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun]]
 <!-- graph:end -->

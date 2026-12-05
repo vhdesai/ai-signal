@@ -4,8 +4,8 @@ title: SpaceX secures a $6.3B compute deal from AI startup Reflection
 date: '2026-06-23'
 source: DataCenterDynamics
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://techcrunch.com/2026/06/22/spacex-inks-compute-deal-with-reflection-ai-an-open-source-ai-lab/
+url_status: repaired
 digest_source: digests\raw\2026-06-24_060529_Inbox_Daily AI News Digest - June 24,
   2026.md
 content_hash: f0cc0ee5831f904da268fb01ada56a57049a2f4b2ebd052e8aea8bab38502291

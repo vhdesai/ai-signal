@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-27-cognition-devin-raises-1b-at-26b-post-money-more-than-2-valu
+- 2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft
 - 2026-08-12-cognition-reportedly-seeks-a-new-round-at-a-40-billion-valua
 - 2026-08-12-cognition-reportedly-in-talks-to-raise-at-40b-valuation
-- 2026-08-12-cognition-reportedly-in-talks-to-raise-at-a-40b-valuation
-- 2026-09-11-cognition-raises-2b-at-a-48b-valuation-as-agentic-coding-tak
+- 2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion
 embedding_id: 2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Cognition, maker of the autonomous AI software engineer Devin, raised over $1B a
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-27-cognition-devin-raises-1b-at-26b-post-money-more-than-2-valu]] · [[2026-08-12-cognition-reportedly-seeks-a-new-round-at-a-40-billion-valua]] · [[2026-08-12-cognition-reportedly-in-talks-to-raise-at-40b-valuation]] · [[2026-08-12-cognition-reportedly-in-talks-to-raise-at-a-40b-valuation]] · [[2026-09-11-cognition-raises-2b-at-a-48b-valuation-as-agentic-coding-tak]]
+**Related:** [[2026-05-27-cognition-devin-raises-1b-at-26b-post-money-more-than-2-valu]] · [[2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft]] · [[2026-08-12-cognition-reportedly-seeks-a-new-round-at-a-40-billion-valua]] · [[2026-08-12-cognition-reportedly-in-talks-to-raise-at-40b-valuation]] · [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion]]
 <!-- graph:end -->

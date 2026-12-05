@@ -22,9 +22,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a
 - 2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo
 - 2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee
 - 2026-11-20-house-report-maps-us-reliance-on-chinese-open-models-as-a-to
+- 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 embedding_id: 2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings
 event_name: ''
 ---
@@ -38,5 +40,5 @@ Senate Republican Tom Cotton said Commerce Secretary Howard Lutnick repeatedly i
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo]] · [[2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee]] · [[2026-11-20-house-report-maps-us-reliance-on-chinese-open-models-as-a-to]]
+**Related:** [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a]] · [[2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo]] · [[2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee]] · [[2026-11-20-house-report-maps-us-reliance-on-chinese-open-models-as-a-to]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]]
 <!-- graph:end -->

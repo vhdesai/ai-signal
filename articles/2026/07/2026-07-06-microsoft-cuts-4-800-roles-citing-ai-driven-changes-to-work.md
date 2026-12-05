@@ -4,8 +4,8 @@ title: Microsoft Cuts ~4,800 Roles, Citing AI-Driven Changes to Work
 date: '2026-07-06'
 source: TechCrunch
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://techcrunch.com/2026/07/06/microsoft-lays-off-nearly-5000-employees-across-xbox-commercial-sales/
+url_status: repaired
 digest_source: digests\raw\2026-07-07_060843_Inbox_Daily AI News Digest - July 7,
   2026.md
 content_hash: 71e021c6854d5a4e8e0890357d075377f392a16f3d21f535cde6094892f374d9

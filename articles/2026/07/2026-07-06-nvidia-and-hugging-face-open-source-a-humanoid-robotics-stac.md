@@ -4,8 +4,8 @@ title: NVIDIA and Hugging Face open-source a humanoid-robotics stack via LeRobot
 date: '2026-07-06'
 source: NVIDIA Blog
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://blogs.nvidia.com/blog/hugging-face-lerobot-models-frameworks-open-robotics/
+url_status: repaired
 digest_source: digests\raw\2026-07-07_061919_Inbox_Daily AI News Digest - July 7,
   2026.md
 content_hash: a7be60d6496096d4f658aa46ef2b3e2cc7e5e340c43731c13f82ec7e888da20e

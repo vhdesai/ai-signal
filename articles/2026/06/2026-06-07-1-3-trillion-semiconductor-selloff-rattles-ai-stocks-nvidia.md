@@ -5,8 +5,8 @@ title: $1.3 Trillion Semiconductor Selloff Rattles AI Stocks; Nvidia CEO Shrugs 
 date: '2026-06-07'
 source: Bloomberg; Intellectia AI; Crypto Briefing; Reuters
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://finance.yahoo.com/markets/stocks/articles/heres-whats-driving-weeks-1-143825189.html?fr=sycsrp_catchall
+url_status: repaired
 digest_source: digests\raw\2026-06-08_071435_Final-Daily-AI-News-Digest.md
 content_hash: dcf0ab9f5019e4a14ad199f7dcc9c5f04c09ac70ae8008998bac57540c07dead
 normalized_title_hash: 92bd4932df677528

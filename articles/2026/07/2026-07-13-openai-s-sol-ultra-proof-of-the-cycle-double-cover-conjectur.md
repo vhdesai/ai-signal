@@ -4,8 +4,8 @@ title: OpenAI's Sol Ultra "Proof" of the Cycle Double Cover Conjecture Draws Scr
 date: '2026-07-13'
 source: Multiple sources**
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://arxiv.org/html/2607.16356
+url_status: repaired
 digest_source: digests\raw\2026-07-14_065042_Final-Daily-AI-News-Digest.md
 content_hash: 2c43c7683e86d1127e1f52ec64e41039590a47041dcf690cb3354e81a8ef1232
 normalized_title_hash: c445a4ac5fa6da34

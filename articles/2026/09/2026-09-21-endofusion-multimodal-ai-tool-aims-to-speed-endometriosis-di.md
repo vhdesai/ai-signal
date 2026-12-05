@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-09-18-alibaba-s-damo-academy-open-sources-damo-radar-an-ai-that-de
 - 2026-07-09-nhs-ai-blood-test-could-spare-18-000-women-a-year-from-invas
 - 2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er
-- 2026-09-12-ai-could-help-clinicians-detect-schizophrenia-earlier-from-s
+- 2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones
 embedding_id: 2026-09-21-endofusion-multimodal-ai-tool-aims-to-speed-endometriosis-di
 event_name: ''
 ---
@@ -36,5 +36,5 @@ EndoFusion fuses MRI and transvaginal ultrasound data — more than 9,000 pelvic
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-18-alibaba-s-damo-academy-open-sources-damo-radar-an-ai-that-de]] · [[2026-07-09-nhs-ai-blood-test-could-spare-18-000-women-a-year-from-invas]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-09-12-ai-could-help-clinicians-detect-schizophrenia-earlier-from-s]]
+**Related:** [[2026-09-18-alibaba-s-damo-academy-open-sources-damo-radar-an-ai-that-de]] · [[2026-07-09-nhs-ai-blood-test-could-spare-18-000-women-a-year-from-invas]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones]]
 <!-- graph:end -->

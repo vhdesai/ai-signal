@@ -5,8 +5,8 @@ title: Everyone wants Big Tech to pay its own electric bill, as Google commits $
 date: '2026-12-03'
 source: '[The Wall Street Journal]; [December 2, 2026] · [Google]'
 url_original: null
-url_canonical: https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-03_073929_Inbox_Daily AI News Digest - December
   3, 2026.md
 content_hash: d3bef3e0022efe8b32f49352576b4f87186ce05036a63cb3be9897d51e030d36
@@ -23,7 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up
-- 2026-11-02-november-1-2026-the-information
+- 2026-12-04-december-3-2026-dcd
 embedding_id: 2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A federal permitting bill headed to President Trump's desk would make data cente
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up]] · [[2026-11-02-november-1-2026-the-information]]
+**Related:** [[2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up]] · [[2026-12-04-december-3-2026-dcd]]
 <!-- graph:end -->

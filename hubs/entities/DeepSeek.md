@@ -1,13 +1,20 @@
 ---
 type: entity-hub
 hub: DeepSeek
-member_count: 636
+member_count: 643
 ---
 
 # DeepSeek
 
-> Auto-generated entity hub. 636 connected article(s).
+> Auto-generated entity hub. 643 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-03` [[2026-12-03-december-3-2026-bloomberg|[December 3, 2026] · [Bloomberg]]]
+- `2026-12-03` [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to|White House sets a December 31 deadline for frontier labs to hire outside safety auditors, as DeepSeek limits its open releases]]
+- `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
+- `2026-12-03` [[2026-12-03-deepseek-sets-red-line-conditions-for-withholding-open-weigh|DeepSeek sets red-line conditions for withholding open weights]]
+- `2026-12-03` [[2026-12-03-deepseek-publishes-a-risk-policy-that-can-keep-its-most-capa|DeepSeek publishes a risk policy that can keep its most capable models off open-weight download]]
 - `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
 - `2026-12-02` [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua|DeepSeek open-sources its production inference stack for Huawei Ascend chips]]
 - `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]

@@ -7,8 +7,8 @@ source: '[The Wall Street Journal]; [December 3, 2026] · [WSJ Pro Cybersecurity
   [December 3, 2026] · [DealBook]; [December 2, 2026] · [OpenAI]; [December 3, 2026]
   · [Yahoo Finance]'
 url_original: null
-url_canonical: https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-03_073929_Inbox_Daily AI News Digest - December
   3, 2026.md
 content_hash: 26fa828652fa6ccb5f0dcd3ead9482b419bb8e89c44f694b17098f2e0ef46ff0

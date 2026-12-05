@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-11-09-data-center-supply-chains-reshape-fervo-s-geothermal-backlog
 - 2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
+- 2026-12-04-december-3-2026-dcd
 embedding_id: 2026-11-10-november-9-2026-techcrunch-2
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Fervo's contracted revenue rose to $11.9 billion from $7.2 billion a quarter ear
 
 **Entities:** [[Google]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-10-november-9-2026-techcrunch-3]] · [[2026-11-09-data-center-supply-chains-reshape-fervo-s-geothermal-backlog]] · [[2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]]
+**Related:** [[2026-11-10-november-9-2026-techcrunch-3]] · [[2026-11-09-data-center-supply-chains-reshape-fervo-s-geothermal-backlog]] · [[2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-12-04-december-3-2026-dcd]]
 <!-- graph:end -->

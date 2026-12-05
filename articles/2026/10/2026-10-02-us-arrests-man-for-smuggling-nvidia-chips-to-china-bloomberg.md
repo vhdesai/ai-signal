@@ -30,9 +30,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia
 - 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
+- 2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a
+- 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 - 2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls
-- 2026-05-31-us-moves-to-halt-nvidia-and-amd-advanced-chip-shipments-to-c
-- 2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i
 embedding_id: 2026-10-02-us-arrests-man-for-smuggling-nvidia-chips-to-china-bloomberg
 event_name: ''
 ---
@@ -46,5 +46,5 @@ Federal law enforcement arrested an individual for smuggling Nvidia chips to Chi
 
 **Entities:** [[Baidu]] · [[NVIDIA]] · [[Oracle]] · [[Tencent]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls]] · [[2026-05-31-us-moves-to-halt-nvidia-and-amd-advanced-chip-shipments-to-c]] · [[2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i]]
+**Related:** [[2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls]]
 <!-- graph:end -->

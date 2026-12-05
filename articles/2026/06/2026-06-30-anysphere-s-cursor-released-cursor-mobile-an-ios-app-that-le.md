@@ -5,8 +5,8 @@ title: Anysphere's Cursor released Cursor Mobile, an iOS app that lets developer
 date: '2026-06-30'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://webdeveloper.com/news/cursor-mobile-ios-agent-remote-control/
+url_status: repaired
 digest_source: digests\raw\2026-06-30_062533_Inbox_Daily AI News Digest - June 30,
   2026.md
 content_hash: 9d31143b7b4956299bbf01efa83184bcfe5b1b96155b23549f1747f7f0ea32a9

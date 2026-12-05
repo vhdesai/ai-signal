@@ -4,8 +4,8 @@ title: DeepSeek open-sources DSpark, accelerating V4 inference 60–85%
 date: '2026-06-27'
 source: MarkTechPost
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.fullstack.com/blog/what-deepseeks-dspark-means-for-llm-performance
+url_status: repaired
 digest_source: digests\raw\2026-06-28_060911_Inbox_Daily AI News Digest - June 28,
   2026.md
 content_hash: 4eade001914e1835d90719114e7a1ac89dd0f4eb444c58c24a22d8f881aca431

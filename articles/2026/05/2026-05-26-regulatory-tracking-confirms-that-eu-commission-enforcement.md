@@ -5,8 +5,8 @@ title: regulatory tracking confirms that EU Commission enforcement powers for ne
 date: '2026-05-26'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.regulation-ai.eu/en/blog/eu-ai-act-enforcement-august-2026/
+url_status: repaired
 digest_source: digests\raw\2026-05-26_070642_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 4047d62c9f9ba033d018e88527fa3b3fbb11e79ef7e773cf072e8d9bca4a6ae3

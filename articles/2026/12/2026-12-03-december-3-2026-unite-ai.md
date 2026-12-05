@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-03-mistral-unveils-crashtral-a-physics-foundation-model-that-si
+- 2026-12-03-mistral-unveils-crashtral-an-ai-model-for-car-crash-simulati
 - 2026-08-05-mistral-releases-shieldstral-a-3b-on-device-ai-safety-model
 - 2026-08-04-mistral-releases-shieldstral-a-3b-open-weights-policy-adapti
 - 2026-11-30-mistral-releases-clipstral-an-open-weight-model-for-searchin
-- 2026-05-28-mistral-launches-mistral-for-industrial-engineering-with-air
 embedding_id: 2026-12-03-december-3-2026-unite-ai
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Mistral Crash Dynamics, nicknamed Crashtral and the company's first physics foun
 
 **Entities:** [[Mistral]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-03-mistral-unveils-crashtral-a-physics-foundation-model-that-si]] · [[2026-08-05-mistral-releases-shieldstral-a-3b-on-device-ai-safety-model]] · [[2026-08-04-mistral-releases-shieldstral-a-3b-open-weights-policy-adapti]] · [[2026-11-30-mistral-releases-clipstral-an-open-weight-model-for-searchin]] · [[2026-05-28-mistral-launches-mistral-for-industrial-engineering-with-air]]
+**Related:** [[2026-12-03-mistral-unveils-crashtral-a-physics-foundation-model-that-si]] · [[2026-12-03-mistral-unveils-crashtral-an-ai-model-for-car-crash-simulati]] · [[2026-08-05-mistral-releases-shieldstral-a-3b-on-device-ai-safety-model]] · [[2026-08-04-mistral-releases-shieldstral-a-3b-open-weights-policy-adapti]] · [[2026-11-30-mistral-releases-clipstral-an-open-weight-model-for-searchin]]
 <!-- graph:end -->

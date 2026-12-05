@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12
 - 2026-12-01-december-2-2026-dealbook
 - 2026-12-01-december-1-2026-the-information
+- 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
 embedding_id: 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 event_name: ''
 ---
@@ -40,5 +41,5 @@ After roughly 11 hours of closed-door House testimony, Foreign Affairs chair Bri
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-12-01-december-1-2026-the-information]]
+**Related:** [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-12-01-december-1-2026-the-information]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]]
 <!-- graph:end -->

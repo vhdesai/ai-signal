@@ -4,8 +4,8 @@ title: Apple reportedly renews push for on-device AI ahead of WWDC
 date: '2026-05-28'
 source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=apple-renews-push-on-device-ai
-url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=apple-renews-push-on-device-ai
-url_status: broken
+url_canonical: https://www.macrumors.com/2026/05/28/apple-to-make-on-device-ai-key-focus/
+url_status: repaired
 digest_source: digests\raw\2026-05-28_080341_Inbox_Daily AI News Digest –– May 28,
   2026.md
 content_hash: 372543b0dd1e8c8820c4245baedc1a574d4ab3295ce12d7b6ba7de121c699b8b

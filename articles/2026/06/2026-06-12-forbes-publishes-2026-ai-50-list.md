@@ -4,8 +4,8 @@ title: Forbes Publishes 2026 AI 50 List
 date: '2026-06-12'
 source: Forbes
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.forbes.com.au/news/billionaires/the-forbes-billionaires-list-top-200/
+url_status: repaired
 digest_source: digests\raw\2026-06-12_070109_Final-Daily-AI-News-Digest.md
 content_hash: c9a3b9bde89aeac4a8f5560a8ba6f7b29238c61bd681108b02799c40a10f12d6
 normalized_title_hash: 01cfd54a104f6e4a

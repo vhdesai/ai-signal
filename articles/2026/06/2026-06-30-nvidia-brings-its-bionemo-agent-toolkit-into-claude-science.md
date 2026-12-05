@@ -4,8 +4,8 @@ title: NVIDIA brings its BioNeMo Agent Toolkit into Claude Science
 date: '2026-06-30'
 source: NVIDIA Newsroom
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://blogs.nvidia.com/blog/claude-science-bionemo-agent-toolkit/
+url_status: repaired
 digest_source: digests\raw\2026-07-01_060607_Inbox_Daily AI News Digest - July 1,
   2026.md
 content_hash: 1bd85af95472f97324fec825a47ee917968a085926f2c6c216ac6c8ecf30a047

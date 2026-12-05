@@ -23,9 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-18-baseten-nears-1-5b-round-at-13b-valuation
 - 2026-06-18-baseten-reportedly-raising-1-5b-as-inference-demand-remains
+- 2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion
 - 2026-05-29-baseten-and-orbital-industries-close-fresh-capital-for-ai-in
-- 2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records
-- 2026-08-13-openai-backed-thrive-holdings-raises-2b-at-12b-valuation
 embedding_id: 2026-06-18-baseten-closes-1-5b-round-at-up-to-13b-valuation-as-open-sou
 event_name: ''
 ---
@@ -38,5 +37,5 @@ AI inference infrastructure startup Baseten is finalizing a $1.5 billion dual-ti
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-06-18-baseten-nears-1-5b-round-at-13b-valuation]] · [[2026-06-18-baseten-reportedly-raising-1-5b-as-inference-demand-remains]] · [[2026-05-29-baseten-and-orbital-industries-close-fresh-capital-for-ai-in]] · [[2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records]] · [[2026-08-13-openai-backed-thrive-holdings-raises-2b-at-12b-valuation]]
+**Related:** [[2026-06-18-baseten-nears-1-5b-round-at-13b-valuation]] · [[2026-06-18-baseten-reportedly-raising-1-5b-as-inference-demand-remains]] · [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion]] · [[2026-05-29-baseten-and-orbital-industries-close-fresh-capital-for-ai-in]]
 <!-- graph:end -->

@@ -5,8 +5,8 @@ title: The Stanford HAI 2026 AI Index — the most comprehensive annual assessme
 date: '2026-05-08'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://hai.stanford.edu/ai-index/2026-ai-index-report
+url_status: repaired
 digest_source: digests\raw\2026-05-08_072932_Inbox_Daily AI News Digest – May 8, 2026.md
 content_hash: d127ed501a8fc4a0ce367982ea4494f01151aaa7e2e6e7286152c4d9a7b80742
 normalized_title_hash: 9568c754814d624d

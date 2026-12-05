@@ -25,6 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-23-basecamp-research-raises-140m-from-nvidia-and-anthropic-to-t
 - 2026-09-23-enveda-raises-311m-at-a-2b-valuation-for-nature-derived-ai-d
+- 2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion
 - 2026-06-01-anthropic-raises-record-65b-series-h-at-965b-valuation
 - 2026-05-12-isomorphic-labs-raises-2-1b-series-b-led-by-thrive-capital
 embedding_id: 2026-09-24-basecamp-research-raises-140m-series-c-backed-by-nvidia-and
@@ -40,5 +41,5 @@ Basecamp Research closed a $140M Series C led by S32 with NVIDIA and Anthropic p
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-23-basecamp-research-raises-140m-from-nvidia-and-anthropic-to-t]] · [[2026-09-23-enveda-raises-311m-at-a-2b-valuation-for-nature-derived-ai-d]] · [[2026-06-01-anthropic-raises-record-65b-series-h-at-965b-valuation]] · [[2026-05-12-isomorphic-labs-raises-2-1b-series-b-led-by-thrive-capital]]
+**Related:** [[2026-09-23-basecamp-research-raises-140m-from-nvidia-and-anthropic-to-t]] · [[2026-09-23-enveda-raises-311m-at-a-2b-valuation-for-nature-derived-ai-d]] · [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion]] · [[2026-06-01-anthropic-raises-record-65b-series-h-at-965b-valuation]] · [[2026-05-12-isomorphic-labs-raises-2-1b-series-b-led-by-thrive-capital]]
 <!-- graph:end -->

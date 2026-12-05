@@ -1,18 +1,42 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2605
+member_count: 2629
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2605 connected article(s).
+> Auto-generated topic hub. 2629 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-4-2026-wsj-pro-cybersecurity|[December 4, 2026] · [WSJ Pro Cybersecurity]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
+- `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
+- `2026-12-04` [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon|King Charles and AI leaders publish 10 principles for responsible AI]]
+- `2026-12-04` [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res|King Charles III and AI leaders unveil 10 principles for responsible AI development]]
+- `2026-12-04` [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en|FT: confidential OpenAI and Anthropic research set off the encryption alarm, as Chrome sets a March 2027 deadline]]
+- `2026-12-04` [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho|Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs building open models around their constraints]]
+- `2026-12-04` [[2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso|AI-powered attacks spread: DoorDash and the American Bar Association are hit as AWS logs an autonomous agent intrusion]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-verge|[December 4, 2026] · [The Verge]]]
+- `2026-12-03` [[2026-12-03-december-3-2026-bloomberg|[December 3, 2026] · [Bloomberg]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-the-guardian|[December 2, 2026] · [The Guardian]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-techcrunch|[December 2, 2026] · [TechCrunch]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
+- `2026-12-03` [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to|White House sets a December 31 deadline for frontier labs to hire outside safety auditors, as DeepSeek limits its open releases]]
+- `2026-12-03` [[2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron|White House AI task force sets December 31 deadline for frontier labs to hire external safety auditors]]
+- `2026-12-03` [[2026-12-03-warren-says-huang-lied-to-congress-and-floats-a-doj-referral|Warren says Huang lied to Congress and floats a DOJ referral]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
+- `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
 - `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
+- `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
+- `2026-12-03` [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a|Jensen Huang admits Nvidia chips were smuggled to China at a contentious Senate hearing]]
+- `2026-12-03` [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones|Google's MedGemma 2 brings open health AI offline to phones, and Ai2's Molmo 3 adds 3D understanding]]
+- `2026-12-03` [[2026-12-03-environmental-law-group-clientearth-and-think-tank-leitmotiv|Environmental law group ClientEarth and think tank Leitmotiv asked UN Human Rights Council experts to examine whether OpenAI is failing to prevent climate-related human-rights harms. They estimate that OpenAI's plan to reach 30 GW of computing capacity by 2030 would emit as much as Ireland and Norway combined do in a year. The complaint is not a lawsuit, but it could lead to a warning letter or an investigation that others could later use in court.]]
+- `2026-12-03` [[2026-12-03-deepseek-sets-red-line-conditions-for-withholding-open-weigh|DeepSeek sets red-line conditions for withholding open weights]]
+- `2026-12-03` [[2026-12-03-deepseek-publishes-a-risk-policy-that-can-keep-its-most-capa|DeepSeek publishes a risk policy that can keep its most capable models off open-weight download]]
+- `2026-12-03` [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba|Contract-backed GPU financing stays open: CoreWeave's Meta-backed loan draws $10 billion in orders as Meta eyes 375MW of TPUs]]
+- `2026-12-03` [[2026-12-03-carnegie-mellon-benchmark-most-ai-agent-research-papers-fail|Carnegie Mellon benchmark: most AI-agent research papers fail integrity checks]]
+- `2026-12-03` [[2026-12-03-cnbc-nvidia-a800-chips-trained-the-ai-on-a-chinese-satellite|CNBC: Nvidia A800 chips trained the AI on a Chinese satellite later bought by Iran]]
+- `2026-12-03` [[2026-12-03-aws-madpot-ai-systems-are-attackers-fastest-growing-target|AWS MadPot: AI systems are attackers' fastest-growing target]]
 - `2026-12-02` [[2026-12-02-december-1-2026-dealbook|[December 1, 2026] · [DealBook]]]
 - `2026-12-02` [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h|UK AI Security Institute finds frontier models are getting harder to monitor, as Perplexity details fending off an autonomous AI attacker]]
 - `2026-12-02` [[2026-12-02-sanders-declares-ai-a-national-emergency-as-schiff-unveils-a|Sanders declares AI a "national emergency" as Schiff unveils a bill to put safety monitors inside AI labs]]

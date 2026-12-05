@@ -5,8 +5,8 @@ title: This briefing includes only items with a publication date confirmed withi
 date: '2026-06-30'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://radicaldatascience.wordpress.com/2026/06/16/ai-news-briefs-bulletin-board-for-june-2026/
+url_status: repaired
 digest_source: digests\raw\2026-06-30_060551_Inbox_Daily AI News Digest - June 30,
   2026.md
 content_hash: 3019fe521628aea6dd9b44688cc3c7cbbcf52a979e764cb00c095667931fe3e2

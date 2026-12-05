@@ -5,8 +5,8 @@ title: Amazon increased pricing on a key AWS AI cloud service by 20%, citing ris
 date: '2026-06-29'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.businessinsider.com/amazon-raises-ai-cloud-prices-memory-chip-costs-soar-2026-6
+url_status: repaired
 digest_source: digests\raw\2026-06-29_060517_Inbox_Daily AI News Digest - June 29,
   2026.md
 content_hash: 9e8632fcc4d8c92d36e68a1a3cdd28fa17ec8a83bd55e4ae507c5895f73ce80d

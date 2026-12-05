@@ -4,8 +4,8 @@ title: 'AntAngelMed: 103B-Parameter Open-Source Medical LLM with 1/32 MoE Activa
 date: '2026-05-12'
 source: MarkTechPost
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://aifuturefront.com/meet-antangelmed-a-103b-parameter-open-source-medical-language-model-built-on-a-1-32-activation-ratio-moe-architecture/
+url_status: repaired
 digest_source: digests\raw\2026-05-13_073810_Inbox_Daily AI News Digest –– May 13,
   2026.md
 content_hash: 325602c857a5fbd1a1f2c9d328db45183ac1ecf7420d778c6ee2ab2e389334d6
@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones
+- 2026-12-03-december-3-2026-google
 - 2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er
 - 2026-11-05-open-weights-advance-baidu-releases-ernie-5-5-flash-base-as
 - 2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model
-- 2026-08-23-anonymous-ox-alpha-model-on-openrouter-draws-scrutiny-over-p
-- 2026-08-26-z-ai-ships-glm-5-3-flash-320b-multimodal-moe-weights-in-two
 embedding_id: 2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32
 event_name: ''
 ---
@@ -39,5 +39,5 @@ MedAIBase released AntAngelMed, a 103B-parameter open-source medical model using
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-11-05-open-weights-advance-baidu-releases-ernie-5-5-flash-base-as]] · [[2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model]] · [[2026-08-23-anonymous-ox-alpha-model-on-openrouter-draws-scrutiny-over-p]] · [[2026-08-26-z-ai-ships-glm-5-3-flash-320b-multimodal-moe-weights-in-two]]
+**Related:** [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones]] · [[2026-12-03-december-3-2026-google]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-11-05-open-weights-advance-baidu-releases-ernie-5-5-flash-base-as]] · [[2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model]]
 <!-- graph:end -->

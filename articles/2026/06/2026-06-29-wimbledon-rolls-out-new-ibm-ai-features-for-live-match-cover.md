@@ -4,8 +4,8 @@ title: Wimbledon rolls out new IBM AI features for live match coverage
 date: '2026-06-29'
 source: AI News
 url_original: https://www.artificialintelligence-news.com/news/wimbledon-ibm-ai-tools-live-match-coverage/
-url_canonical: https://www.artificialintelligence-news.com/news/wimbledon-ibm-ai-tools-live-match-coverage/
-url_status: broken
+url_canonical: https://newsroom.ibm.com/2026-06-22-wimbledon-and-ibm-introduce-new-ai-powered-fan-experiences-and-modernized-digital-platforms-for-the-championships-2026
+url_status: repaired
 digest_source: digests\raw\2026-06-29_060726_Inbox_Daily AI News Digest - June 29,
   2026.md
 content_hash: 41f479cd2def9dbd8078cc9b5838749913e48e4518fd9f555868969b05aec771

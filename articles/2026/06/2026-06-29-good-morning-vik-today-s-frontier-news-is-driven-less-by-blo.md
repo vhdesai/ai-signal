@@ -5,8 +5,8 @@ title: Good morning, Vik. Today's frontier news is driven less by blockbuster mo
 date: '2026-06-29'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://todayforai.com/en/daily
+url_status: repaired
 digest_source: digests\raw\2026-06-29_060517_Inbox_Daily AI News Digest - June 29,
   2026.md
 content_hash: 4c11e896e4df055c8d71595639222e6774ddc3ecc2833121bb66cc274250702c

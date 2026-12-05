@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-12-01-december-2-2026-cio-dive
 - 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t
 - 2026-10-22-connectwise-breach-reportedly-enabled-ai-assisted-intrusion
+- 2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso
 - 2026-09-22-microsoft-disrupts-eviltokens-an-ai-native-cybercrime-servic
-- 2026-09-23-microsoft-seizes-eviltokens-ai-powered-phishing-service-used
 embedding_id: 2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Microsoft Threat Intelligence describes attackers using the AI-assisted CyberStr
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-01-december-2-2026-cio-dive]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-10-22-connectwise-breach-reportedly-enabled-ai-assisted-intrusion]] · [[2026-09-22-microsoft-disrupts-eviltokens-an-ai-native-cybercrime-servic]] · [[2026-09-23-microsoft-seizes-eviltokens-ai-powered-phishing-service-used]]
+**Related:** [[2026-12-01-december-2-2026-cio-dive]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-10-22-connectwise-breach-reportedly-enabled-ai-assisted-intrusion]] · [[2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso]] · [[2026-09-22-microsoft-disrupts-eviltokens-an-ai-native-cybercrime-servic]]
 <!-- graph:end -->

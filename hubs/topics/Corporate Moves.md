@@ -1,18 +1,43 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 5768
+member_count: 5793
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 5768 connected article(s).
+> Auto-generated topic hub. 5793 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-3-2026-techcrunch-2|[December 3, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-december-3-2026-techcrunch|[December 3, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]
+- `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-04` [[2026-12-04-chatgpt-rolls-out-tax-checkup-for-u-s-users|ChatGPT rolls out Tax Checkup for U.S. users]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-december-3-2026-reuters|[December 3, 2026] · [Reuters]]]
+- `2026-12-03` [[2026-12-03-december-3-2026-microsoft-ai|[December 3, 2026] · [Microsoft AI]]]
+- `2026-12-03` [[2026-12-03-december-3-2026-google-2|[December 3, 2026] · [Google]]]
+- `2026-12-03` [[2026-12-03-what-s-new-in-microsoft-security-december-2026|What's new in Microsoft Security: December 2026]]
+- `2026-12-03` [[2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets|WSJ: OpenAI is trailing its internal Q4 revenue targets]]
+- `2026-12-03` [[2026-12-03-salesforce-open-sources-sov-omni-1-mini-a-speech-to-action-m|Salesforce open-sources SOV-Omni-1-Mini, a speech-to-action model built on Google's Gemma 4]]
+- `2026-12-03` [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz|OpenAI finds each new model generation is better at recognizing when it is being tested]]
 - `2026-12-03` [[2026-12-03-openai-and-spacex-reach-deal-to-keep-openai-models-in-grok-b|OpenAI and SpaceX reach deal to keep OpenAI models in Grok Build (formerly Cursor)]]
 - `2026-12-03` [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f|Nvidia's top lawyer contradicts Huang as the CEO faces his first public Senate hearing]]
+- `2026-12-03` [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech|Microsoft's MAI-Transcribe 2.5 and Salesforce's open speech-to-action model target enterprise voice agents]]
+- `2026-12-03` [[2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te|Microsoft releases MAI Transcribe 2.5: 65 languages, 10,000-term biasing, $0.10 per audio hour]]
+- `2026-12-03` [[2026-12-03-meta-nears-a-deal-to-lease-375mw-of-google-tpu-capacity-from|Meta nears a deal to lease 375MW of Google TPU capacity from Crux AI]]
+- `2026-12-03` [[2026-12-03-mit-and-kaiser-permanente-test-ai-that-predicts-pregnancy-co|MIT and Kaiser Permanente test AI that predicts pregnancy complications from routine prenatal data]]
+- `2026-12-03` [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to|Jensen Huang acknowledges Nvidia chips are being smuggled to China in combative Senate hearing]]
 - `2026-12-03` [[2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a|Jeff Dean's Discovery Loop raises a $1.2 billion seed round as Goldman closes a $6.2 billion AI growth fund]]
+- `2026-12-03` [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a|Huang admits Nvidia chips are being smuggled into China at a bruising Senate hearing, and Warren says he lied to Congress]]
+- `2026-12-03` [[2026-12-03-gemini-api-lets-developers-change-an-agent-s-rules-and-tools|Gemini API lets developers change an agent's rules and tools mid-conversation]]
 - `2026-12-03` [[2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog|Everyone wants Big Tech to pay its own electric bill, as Google commits $17 billion to a Georgia data center]]
+- `2026-12-03` [[2026-12-03-environmental-law-group-clientearth-and-think-tank-leitmotiv|Environmental law group ClientEarth and think tank Leitmotiv asked UN Human Rights Council experts to examine whether OpenAI is failing to prevent climate-related human-rights harms. They estimate that OpenAI's plan to reach 30 GW of computing capacity by 2030 would emit as much as Ireland and Norway combined do in a year. The complaint is not a lawsuit, but it could lead to a warning letter or an investigation that others could later use in court.]]
+- `2026-12-03` [[2026-12-03-databricks-makes-external-knowledge-sources-ga-and-adds-gith|Databricks makes external knowledge sources GA and adds GitHub Copilot to Unity Gateway]]
+- `2026-12-03` [[2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft|Cognition raises over $3B at a $78B valuation, three months after its $48B round]]
+- `2026-12-03` [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion|Cognition hits a $78 billion valuation and Baseten $30 billion as investors pile into coding agents and inference]]
+- `2026-12-03` [[2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21|Anthropic will join the Nasdaq-100 on December 21]]
+- `2026-12-03` [[2026-12-03-anthropic-to-open-an-applied-frontier-ai-lab-in-india-in-ear|Anthropic to open an applied frontier AI lab in India in early 2027]]
 - `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-2|[December 3, 2026] · [The Wall Street Journal]]]
 - `2026-12-02` [[2026-12-02-december-3-2026-pitchbook|[December 3, 2026] · [PitchBook]]]
 - `2026-12-02` [[2026-12-02-december-3-2026-dealbook-2|[December 3, 2026] · [DealBook]]]

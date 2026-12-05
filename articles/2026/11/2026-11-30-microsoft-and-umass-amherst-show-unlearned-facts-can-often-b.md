@@ -32,7 +32,7 @@ related_article_ids:
 - 2026-11-30-adversarial-tests-expose-limits-of-model-unlearning
 - 2026-11-10-microsoft-research-demonstrates-backdoors-implanted-through
 - 2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred
-- 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
+- 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
 embedding_id: 2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b
 event_name: ''
 ---
@@ -46,5 +46,5 @@ Comparing six popular unlearning methods under one evaluation framework on Llama
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Cerebras]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-30-adversarial-tests-expose-limits-of-model-unlearning]] · [[2026-11-10-microsoft-research-demonstrates-backdoors-implanted-through]] · [[2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]]
+**Related:** [[2026-11-30-adversarial-tests-expose-limits-of-model-unlearning]] · [[2026-11-10-microsoft-research-demonstrates-backdoors-implanted-through]] · [[2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]]
 <!-- graph:end -->

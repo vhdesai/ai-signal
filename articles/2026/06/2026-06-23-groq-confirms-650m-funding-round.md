@@ -4,8 +4,8 @@ title: Groq Confirms $650M Funding Round
 date: '2026-06-23'
 source: Multiple sources
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://groq.com/newsroom/groq-raises-usd650m-to-scale-its-ai-inference-cloud-business
+url_status: repaired
 digest_source: digests\raw\2026-06-23_065425_Final-Daily-AI-News-Digest.md
 content_hash: 2240cc4ce1f578b9f0bc907c2cb705ad60c5599e269287aa2437d085233573ef
 normalized_title_hash: 9543e410aef688ff

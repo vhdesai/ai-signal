@@ -1,14 +1,19 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1523
+member_count: 1528
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1523 connected article(s).
+> Auto-generated topic hub. 1528 connected article(s).
 
+- `2026-12-04` [[2026-12-04-december-3-2026-techcrunch-2|[December 3, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]
+- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a|Jeff Dean's Discovery Loop raises a $1.2 billion seed round as Goldman closes a $6.2 billion AI growth fund]]
+- `2026-12-03` [[2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft|Cognition raises over $3B at a $78B valuation, three months after its $48B round]]
+- `2026-12-03` [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion|Cognition hits a $78 billion valuation and Baseten $30 billion as investors pile into coding agents and inference]]
 - `2026-12-02` [[2026-12-02-december-3-2026-pitchbook|[December 3, 2026] · [PitchBook]]]
 - `2026-12-02` [[2026-12-02-december-1-2026-the-information|[December 1, 2026] · [The Information]]]
 - `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]

@@ -5,8 +5,8 @@ title: Apple Escalates Trade-Secret Suit Against OpenAI; Next Siri to Run on Goo
 date: '2026-07-10'
 source: Forbes · Bloomberg
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cnbc.com/2026/07/10/apple-openai-lawsuit-trade-secrets.html
+url_status: repaired
 digest_source: digests\raw\2026-07-12_065239_Inbox_Daily AI News Digest - July 12,
   2026.md
 content_hash: 7fafa2654566bb3e94219eb0bc165d801fbcd2fec2d6ff62fc0ec8341e4511c1

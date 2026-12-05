@@ -4,8 +4,8 @@ title: Nvidia Plans New Taiwan HQ and $100–150B Annual Taiwan Investment
 date: '2026-05-28'
 source: 'Source: Money Morning Magnificent 7 Weekly'
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://www.cnbc.com/2026/05/27/nvidia-taiwan-investment-150-billion-spending.html
+url_status: repaired
 digest_source: digests\raw\2026-05-29_073417_Inbox_Daily AI News Digest – May 29,
   2026.md
 content_hash: 14e03729aa23b38ebce70b9e694df192e85ea61ebaf41394eb374892a9469b68

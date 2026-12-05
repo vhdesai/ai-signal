@@ -5,8 +5,8 @@ title: China's DeepSeek-V4 heads to official release with "peak/off-peak" surge 
 date: '2026-07-03'
 source: Edgen
 url_original: https://www.edgen.tech/news/post/tencent-cloud-to-launch-deepseek-v4-in-july-with-peak-valley-pricing
-url_canonical: https://www.edgen.tech/news/post/tencent-cloud-to-launch-deepseek-v4-in-july-with-peak-valley-pricing
-url_status: broken
+url_canonical: https://www.techtimes.com/articles/324764/20260817/deepseek-v4-api-prices-quadruple-peak-what-developers-pay-starting-now.htm
+url_status: repaired
 digest_source: digests\raw\2026-07-04_062504_Inbox_Daily AI News Digest - July 4,
   2026.md
 content_hash: c659a924b077987b6efdcbd6aa61a06d03f2bdf4e6b5b5258a583f3f61f59b4c

@@ -5,8 +5,8 @@ title: Tech investors are reassessing AI investments despite positive long-term 
 date: '2026-07-13'
 source: Daily AI News Digest
 url_original: null
-url_canonical: null
-url_status: missing
+url_canonical: https://finance.yahoo.com/technology/ai/articles/why-tech-investors-reevaluating-ai-001316434.html?fr=sycsrp_catchall
+url_status: repaired
 digest_source: digests\raw\2026-07-13_033221_Publication_WSJ-Wealth-Adviser-Turbines-AI-Songs.md
 content_hash: 644b6d70f6d9c2e2d0f5d89a31500d22122e67d3a2d6864e65bcfab6c84ca084
 normalized_title_hash: 3b9923dfd0ff5bed
