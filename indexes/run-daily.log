@@ -1,22 +1,11 @@
-
-Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
-Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2202.47it/s]
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 {
   "command": "run-daily",
   "stages": {
     "ingest": {
       "digests_total": 1811,
-      "digests_changed": 8,
+      "digests_changed": 1,
       "changed": [
-        "news\\2026-12-06_000000_Publication-Sources.md",
-        "news\\2026-12-07_000000_Publication-Sources.md",
-        "news\\2026-12-07_060122_Inbox_Daily AI News Digest - December 7, 2026.md",
-        "news\\2026-12-07_061639_Inbox_Daily AI News Digest - December 7, 2026.md",
-        "news\\2026-12-07_065408_Inbox_ClawPilot - Daily AI News Digest - December 7, 2026.md",
-        "news\\2026-12-07_070410_Final-Daily-AI-News-Digest.md",
-        "news\\2026-12-07_070642_Inbox_Daily AI News Digest - December 7, 2026.md",
-        "news\\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December 7, 2026.md"
+        "news\\2026-12-07_000000_Publication-Sources.md"
       ]
     },
     "split": {
@@ -31,7 +20,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       "articles_indexed": 12292,
       "embeddings": {
         "enabled": true,
-        "added": 53,
+        "added": 0,
         "total": 12292,
         "md_rewritten": 12288
       }
@@ -41,20 +30,20 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       "exact_duplicates": 34,
       "canonical": 9142,
       "semantic_duplicates": 3116,
-      "related_links": 37464
+      "related_links": 37463
     },
     "build-graph": {
       "status": "ok",
       "articles_linked": 12292,
-      "wikilinks_emitted": 84791,
+      "wikilinks_emitted": 84790,
       "entity_hubs": 34,
       "topic_hubs": 8,
       "hubs_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\hubs"
     },
     "validate-urls": {
       "checked": 5768,
-      "ok": 3747,
-      "broken": 2021,
+      "ok": 3745,
+      "broken": 2023,
       "missing": 6500,
       "skipped": 24
     },
@@ -66,7 +55,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       "reverted": 0,
       "deferred": 0,
       "terminated": "completed",
-      "elapsed_s": 208.6,
+      "elapsed_s": 168.1,
       "max_workers": 10
     },
     "build-site-daily": {
@@ -75,14 +64,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       "canonical": 9142,
       "site_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\site",
       "mode": "incremental",
-      "changed_articles": 95,
-      "written_files": 84,
-      "elapsed_s": 14.91
+      "changed_articles": 24,
+      "written_files": 50,
+      "elapsed_s": 13.61
     },
     "publish": {
       "status": "dry-run",
       "note": "site/ generated locally; no remote publish configured"
     }
   },
-  "run_log": "indexes\\runs\\run-20261207T164307+0000-adb2bb.json"
+  "run_log": "indexes\\runs\\run-20261207T185822+0000-b26a6e.json"
 }
