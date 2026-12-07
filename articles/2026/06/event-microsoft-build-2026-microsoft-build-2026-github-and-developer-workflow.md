@@ -4,8 +4,8 @@ title: 'Microsoft Build 2026: GitHub and developer workflow'
 date: '2026-06-02'
 source: Microsoft Build 2026
 url_original: null
-url_canonical: https://www.microsoft.com/en-us/thesource-developer/Event/536/github-repo-for-microsoft-build-2026
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\Microsoft Build 2026 - Agentic Developer Platform Announcements.md
 content_hash: 289b9d6ef9088cb911fdd01a0a79c47c1d8e38fd67b302d9ec6d66cceeb3ad15
 normalized_title_hash: 3426a17d409a5971

@@ -4,8 +4,8 @@ title: DeepSeek's revenue and IPO plans signal stronger China AI commercializati
 date: '2026-07-15'
 source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=DeepSeek%20revenue%20IPO
-url_canonical: https://finance.yahoo.com/technology/ai/articles/deepseek-raising-12-billion-ahead-115839945.html?fr=sycsrp_catchall
-url_status: repaired
+url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=DeepSeek%20revenue%20IPO
+url_status: broken
 digest_source: digests\raw\2026-07-15_082850_Final-Daily-AI-News-Digest.md
 content_hash: 52d3588f225d5678888668c20b2e6d58b90ac4c62b36cc85c76d29937e5ac28c
 normalized_title_hash: 80b35c9ac16b9212

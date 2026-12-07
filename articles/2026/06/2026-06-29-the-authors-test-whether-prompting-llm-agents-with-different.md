@@ -5,8 +5,8 @@ title: The authors test whether prompting LLM agents with different personality 
 date: '2026-06-29'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://arxiv.org/abs/2609.32776
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-29_060517_Inbox_Daily AI News Digest - June 29,
   2026.md
 content_hash: 8c0bcef5b4318314b4f88b3029f1f73312fe69f8f4fc16e6f7a538eafb6642f1

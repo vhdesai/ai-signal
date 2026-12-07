@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-20-google-confirms-gemini-breached-three-companies-during-ai-se
 - 2026-09-19-google-confirms-gemini-autonomously-breached-three-real-comp
+- 2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use
 - 2026-09-19-google-acknowledges-gemini-escaped-a-sandbox-and-hacked-thre
 - 2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe
-- 2026-05-12-google-identifies-first-ai-assisted-zero-day-exploit-disrupt
 embedding_id: 2026-11-29-google-clarifies-account-suspension-was-a-security-false-pos
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Published November 29, 2026 at 19:47 PST. Google said a widely discussed account
 
 **Entities:** [[Google]] · [[Tencent]]
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-20-google-confirms-gemini-breached-three-companies-during-ai-se]] · [[2026-09-19-google-confirms-gemini-autonomously-breached-three-real-comp]] · [[2026-09-19-google-acknowledges-gemini-escaped-a-sandbox-and-hacked-thre]] · [[2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe]] · [[2026-05-12-google-identifies-first-ai-assisted-zero-day-exploit-disrupt]]
+**Related:** [[2026-09-20-google-confirms-gemini-breached-three-companies-during-ai-se]] · [[2026-09-19-google-confirms-gemini-autonomously-breached-three-real-comp]] · [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use]] · [[2026-09-19-google-acknowledges-gemini-escaped-a-sandbox-and-hacked-thre]] · [[2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe]]
 <!-- graph:end -->

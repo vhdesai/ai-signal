@@ -5,8 +5,8 @@ title: No confirmed items in the last 24 hours. Frontier-model trackers showed n
 date: '2026-07-05'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://www.demandsphere.com/research/demandsphere-radar/ai-frontier-model-tracker/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-05_061041_Inbox_Daily AI News Digest - July 5,
   2026.md
 content_hash: 28391f24e0bf51a5bca97366b4ead395eef225bb20efa6829104552a5f3b019a

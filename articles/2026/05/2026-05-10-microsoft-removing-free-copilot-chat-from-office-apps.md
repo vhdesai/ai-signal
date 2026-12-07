@@ -4,8 +4,8 @@ title: Microsoft Removing Free Copilot Chat from Office Apps
 date: '2026-05-10'
 source: Geeky Gadgets / MSN
 url_original: null
-url_canonical: https://www.computerworld.com/article/4150022/microsoft-backtracks-on-copilot-chat-access-in-m365-apps.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-10_071203_Inbox_Daily AI News Digest – May 10,
   2026.md
 content_hash: 6d239ce6f1f1731c449d115e31f19ea18cd320b2d728c580692e1a4d62d98b92
@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-04-16-as-of-yesterday-microsoft-removed-free-copilot-chat-access-f
 - 2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off
 - 2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter
-- 2026-07-04-microsoft-reportedly-plans-a-unified-copilot-app-and-an-alwa
-- 2026-09-25-microsoft-rebuilds-copilot-around-home-code-and-autopilot-sh
+- 2026-12-04-december-4-2026-thurrott
+- 2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we
 embedding_id: 2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Starting May 16, Microsoft will remove free Copilot Chat access from Word, Excel
 
 **Entities:** [[Google]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-16-as-of-yesterday-microsoft-removed-free-copilot-chat-access-f]] · [[2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off]] · [[2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter]] · [[2026-07-04-microsoft-reportedly-plans-a-unified-copilot-app-and-an-alwa]] · [[2026-09-25-microsoft-rebuilds-copilot-around-home-code-and-autopilot-sh]]
+**Related:** [[2026-04-16-as-of-yesterday-microsoft-removed-free-copilot-chat-access-f]] · [[2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off]] · [[2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter]] · [[2026-12-04-december-4-2026-thurrott]] · [[2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we]]
 <!-- graph:end -->

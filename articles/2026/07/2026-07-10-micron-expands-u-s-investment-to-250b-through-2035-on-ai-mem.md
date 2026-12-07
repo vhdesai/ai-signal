@@ -4,8 +4,8 @@ title: Micron Expands U.S. Investment to ~$250B Through 2035 on AI-Memory Demand
 date: '2026-07-10'
 source: Business Times
 url_original: https://www.btimesonline.com/articles/178026/20260710/micron-expands-us-investment-to-250-billion-through-2035-as-ai-chip-demand-sends-shares-higher.htm
-url_canonical: https://www.trendforce.com/news/2026/07/10/news-micron-raises-u-s-investment-target-to-250b-through-2035-begins-concrete-work-on-new-yorks-first-fab/
-url_status: repaired
+url_canonical: https://www.btimesonline.com/articles/178026/20260710/micron-expands-us-investment-to-250-billion-through-2035-as-ai-chip-demand-sends-shares-higher.htm
+url_status: broken
 digest_source: digests\raw\2026-07-11_065220_Inbox_Daily AI News Digest - July 11,
   2026.md
 content_hash: 626dfe0d8421dd1a6c5ad3941092987fad36df203c2f8aa6f6a90d8198163f68

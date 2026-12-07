@@ -5,8 +5,8 @@ title: Digital Realty agreed to acquire a majority stake in three fully-leased N
 date: '2026-06-30'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://www.bisnow.com/news/national/data-center-capital-markets/digital-realty-pays-blackstone-35b-for-stake-in-three-virginia-data-centers-135247
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-30_062533_Inbox_Daily AI News Digest - June 30,
   2026.md
 content_hash: 7f9f96bb085b45738c6845e1908bb312087bcde60353747a433bac3f4fe2a3b2

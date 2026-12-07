@@ -1,14 +1,15 @@
 ---
 type: entity-hub
 hub: Alibaba
-member_count: 532
+member_count: 533
 ---
 
 # Alibaba
 
-> Auto-generated entity hub. 532 connected article(s).
+> Auto-generated entity hub. 533 connected article(s).
 
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
 - `2026-12-04` [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho|Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs building open models around their constraints]]
 - `2026-12-04` [[2026-12-04-alibaba-releases-open-weight-qwen4-35b-a3b-with-a-1m-token-c|Alibaba releases open-weight Qwen4-35B-A3B with a 1M-token context window]]

@@ -5,8 +5,8 @@ title: Hack suggests Suno scraped YouTube and other sources for AI music trainin
 date: '2026-07-15'
 source: TechCrunch
 url_original: null
-url_canonical: https://techcrunch.com/2026/07/15/hack-suggests-ai-music-generator-suno-scraped-youtube-for-training-data/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-16-daily-ai-news-digest.md
 content_hash: ff0ae4e49af942631ebc8550e2d0f2931a10bf46d62997f85901718568ea7412
 normalized_title_hash: 7cbcb32b24ff2b0f
@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-08-06-suno-says-it-will-watermark-ai-generated-songs-amid-legal-pr
 - 2026-07-21-deezer-says-more-than-half-of-daily-uploads-are-ai-generated
 - 2026-09-13-elevenlabs-releases-music-v2-5-via-app-and-api-licensed-trai
-- 2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in
+- 2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene
 embedding_id: 2026-07-15-hack-suggests-suno-scraped-youtube-and-other-sources-for-ai
 event_name: ''
 ---
@@ -39,5 +39,5 @@ TechCrunch reports that a hacker accessed Suno source code and said it showed th
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-06-suno-says-it-will-start-watermarking-ai-generated-songs]] · [[2026-08-06-suno-says-it-will-watermark-ai-generated-songs-amid-legal-pr]] · [[2026-07-21-deezer-says-more-than-half-of-daily-uploads-are-ai-generated]] · [[2026-09-13-elevenlabs-releases-music-v2-5-via-app-and-api-licensed-trai]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]]
+**Related:** [[2026-08-06-suno-says-it-will-start-watermarking-ai-generated-songs]] · [[2026-08-06-suno-says-it-will-watermark-ai-generated-songs-amid-legal-pr]] · [[2026-07-21-deezer-says-more-than-half-of-daily-uploads-are-ai-generated]] · [[2026-09-13-elevenlabs-releases-music-v2-5-via-app-and-api-licensed-trai]] · [[2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene]]
 <!-- graph:end -->

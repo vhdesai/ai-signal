@@ -4,8 +4,8 @@ title: 'Microsoft''s Brad Smith: “Regulation Without Transparent or Complete R
 date: '2026-07-09'
 source: Fortune
 url_original: null
-url_canonical: https://fortune.com/2026/07/09/microsoft-brad-smith-washingtons-ai-policy-regulation-without-transparent-rules/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-09_061541_Inbox_Daily AI News Digest - July 9,
   2026.md
 content_hash: bfe74109497dcb4959c83b2bc5bedc987d79731d8ac8f54c4fba230e88374a83

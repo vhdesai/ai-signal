@@ -5,8 +5,8 @@ title: Microsoft Research released Fara1.5, an open-weight family of browser com
 date: '2026-05-23'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://www.microsoft.com/en-us/research/articles/fara1-5-computer-use-agent/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-23_071015_Inbox_Daily AI News Digest – May 23,
   2026.md
 content_hash: 7457ef6cabe1be690e623382347e93260b2e356c6d9b00646a7451c6d43cd393

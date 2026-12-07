@@ -4,8 +4,8 @@ title: Nvidia and Japan launch national AI infrastructure for physical AI
 date: '2026-07-16'
 source: NVIDIA Newsroom
 url_original: null
-url_canonical: https://nvidianews.nvidia.com/news/japan-government-industrial-leaders-and-nvidia-launch-the-worlds-first-national-ai-infrastructure
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-16-daily-ai-news-digest.md
 content_hash: b94b53205161ffaadb10b86ba3f1ee6648be197d6af2583585f2fec5a8efafe4
 normalized_title_hash: d67b6dfbe892557b

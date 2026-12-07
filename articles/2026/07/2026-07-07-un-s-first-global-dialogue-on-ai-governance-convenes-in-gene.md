@@ -4,8 +4,8 @@ title: UN's First Global Dialogue on AI Governance Convenes in Geneva
 date: '2026-07-07'
 source: The Peninsula
 url_original: null
-url_canonical: https://agenccy.ai/news/un-opens-first-global-dialogue-on-ai-governance-geneva/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-07_083408_Inbox_Daily AI News Digest - July 7,
   2026.md
 content_hash: 1c92f09abdc6e5e7ba4372aace800098c202d2cf06dd7017dd6b6fcd0c7c16cf

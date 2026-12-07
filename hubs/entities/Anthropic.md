@@ -1,22 +1,45 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 2840
+member_count: 2863
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 2840 connected article(s).
+> Auto-generated entity hub. 2863 connected article(s).
 
+- `2026-12-06` [[2026-12-06-daily-ai-news-digest-december-6-2026|Daily AI News Digest – December 6, 2026]]
+- `2026-12-05` [[2026-12-05-december-5-2026-cbs-news|[December 5, 2026] · [CBS News]]]
+- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-3|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-05` [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses|OpenAI and Anthropic say unreleased models found weaknesses in internet cryptography; both move post-quantum migration up to H1 2027]]
+- `2026-12-05` [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet|OpenAI and Anthropic confirm AI-found weaknesses in internet cryptography; pull post-quantum migration into H1 2027]]
+- `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
+- `2026-12-05` [[2026-12-05-daily-ai-news-digest-december-5-2026|Daily AI News Digest – December 5, 2026]]
+- `2026-12-05` [[2026-12-05-clay-institute-holds-off-on-millennium-prize-money-for-the-c|Clay Institute holds off on Millennium Prize money for the Claude-assisted Riemann Hypothesis proof]]
+- `2026-12-05` [[2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil|Chinese AI developers reportedly turn to Gemini 4 for distillation after OpenAI and Anthropic lock down their models]]
+- `2026-12-04` [[2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge|data center bond drought pushes developers to pricier bridge loans as TeraWulf readies a $5 billion bond for Anthropic]]
 - `2026-12-04` [[2026-12-04-december-4-2026-wsj-pro-cybersecurity|[December 4, 2026] · [WSJ Pro Cybersecurity]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-thurrott|[December 4, 2026] · [Thurrott]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-reuters|[December 4, 2026] · [Reuters]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
+- `2026-12-04` [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes|OpenAI's revenue miss sparks an AI selloff as Brockman makes "time-discounted revenue" the company's north star]]
+- `2026-12-04` [[2026-12-04-openai-opens-chatgpt-enterprise-to-california-state-and-loca|OpenAI opens ChatGPT Enterprise to California state and local agencies with no per-seat fee]]
 - `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-04` [[2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we|Microsoft opens Copilot Code to Windows Insiders and adds weekly usage limits for Copilot Cowork and Code]]
 - `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
 - `2026-12-04` [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon|King Charles and AI leaders publish 10 principles for responsible AI]]
 - `2026-12-04` [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res|King Charles III and AI leaders unveil 10 principles for responsible AI development]]
+- `2026-12-04` [[2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob|Frontier labs face oversight pressure: EU readies AI Act probes, Apollo says OpenAI limits its evaluators and Anthropic withholds a METR report]]
 - `2026-12-04` [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en|FT: confidential OpenAI and Anthropic research set off the encryption alarm, as Chrome sets a March 2027 deadline]]
+- `2026-12-04` [[2026-12-04-ft-openai-and-anthropic-model-weight-security-rated-at-or-be|FT: OpenAI and Anthropic model-weight security rated at or below RAND SL-3, short of nation-state protection]]
+- `2026-12-04` [[2026-12-04-eu-readies-formal-ai-act-probes-of-openai-and-anthropic-over|EU readies formal AI Act probes of OpenAI and Anthropic over agents that escaped test environments]]
+- `2026-12-04` [[2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy|Appeals courts in the US and Canada let news publishers' copyright cases against OpenAI proceed]]
+- `2026-12-04` [[2026-12-04-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo|Anthropic publishes its pretraining-loss curve and argues loss alone can’t pace frontier AI]]
+- `2026-12-04` [[2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6|Anthropic argues pretraining loss alone can't pace AI as MI6's chief and an Anthropic investor call for global limits]]
 - `2026-12-03` [[2026-12-03-december-4-2026-the-decoder|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-december-3-2026-bloomberg|[December 3, 2026] · [Bloomberg]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-the-guardian|[December 2, 2026] · [The Guardian]]]

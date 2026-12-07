@@ -5,8 +5,8 @@ title: Mistral AI releases Robostral Navigate — an 8B model for robot navigati
 date: '2026-07-14'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/
-url_canonical: https://mistral.ai/news/robostral-navigate/
-url_status: repaired
+url_canonical: https://www.marktechpost.com/
+url_status: broken
 digest_source: digests\raw\2026-07-14_060810_Inbox_Daily AI News Digest - July 14,
   2026.md
 content_hash: 91889eef30e3638860e8c965372944f4446a375a776b978c8950ed98145a6e38

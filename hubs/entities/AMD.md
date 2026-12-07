@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: AMD
-member_count: 182
+member_count: 186
 ---
 
 # AMD
 
-> Auto-generated entity hub. 182 connected article(s).
+> Auto-generated entity hub. 186 connected article(s).
 
+- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge|data center bond drought pushes developers to pricier bridge loans as TeraWulf readies a $5 billion bond for Anthropic]]
+- `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]
+- `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c|TSMC breaks ground on its fifth Arizona fab with Trump and chip CEOs, as Huang stays away]]
 - `2026-11-29` [[2026-11-29-in-a-clip-from-walter-isaacson-s-podcast-fei-fei-li-who-in-2|In a clip from Walter Isaacson's podcast, Fei-Fei Li — who in 2018 said weaponizing AI went against her principles and is now AMD's new chief scientist, according to Fortune — said war has always used the latest tools. The shift mirrors a broader warming among AI leaders toward defense work.]]
 - `2026-11-24` [[2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum|AI chip stocks retreat as the rebound loses momentum]]
 - `2026-11-23` [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop|Stocks rebound, but AI's financing math looks shakier: Anthropic's debt is expected to be rated junk and AMD's valuation runs ahead]]

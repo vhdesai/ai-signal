@@ -5,8 +5,8 @@ title: SK Telecom to Build Gigawatt-Scale AI Cloud on Nvidia DSX; NAVER and LG G
 date: '2026-06-07'
 source: NVIDIA Newsroom
 url_original: null
-url_canonical: https://nvidianews.nvidia.com/news/sk-telecom-ai-infrastructure
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-08_071435_Final-Daily-AI-News-Digest.md
 content_hash: 1b1ab0860d445ba3bd756279d1456495698a3968fa5bfb4bd1da8e691fb42414
 normalized_title_hash: 33690292ccf6299d

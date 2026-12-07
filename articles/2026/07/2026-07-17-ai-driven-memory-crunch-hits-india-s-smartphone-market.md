@@ -4,8 +4,8 @@ title: AI-driven memory crunch hits India's smartphone market
 date: '2026-07-17'
 source: TechCrunch
 url_original: null
-url_canonical: https://techcrunch.com/2026/07/17/ai-driven-memory-crunch-jolts-indias-smartphone-market/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-18-daily-ai-news-digest.md
 content_hash: 512ecc09a24416b817086d697c6edf3b93f844c99d151cbb7c3befd7c01aecf8
 normalized_title_hash: b1095ea635df0bea

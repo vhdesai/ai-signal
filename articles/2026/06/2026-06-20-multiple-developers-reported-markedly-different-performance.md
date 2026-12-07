@@ -5,8 +5,8 @@ title: Multiple developers reported markedly different performance from ChatGPT 
 date: '2026-06-20'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://explainx.ai/blog/openai-performance-factory-codex-agents-fix-chatgpt-latency-regressions-2026
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-20-daily-ai-news-digest.md
 content_hash: 2eee7705430df60518e88a7e58035b749afbee2363358251c961831ae7aa8146
 normalized_title_hash: 78155bcb706fff28

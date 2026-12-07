@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Databricks
-member_count: 226
+member_count: 227
 ---
 
 # Databricks
 
-> Auto-generated entity hub. 226 connected article(s).
+> Auto-generated entity hub. 227 connected article(s).
 
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
 - `2026-12-03` [[2026-12-03-databricks-makes-external-knowledge-sources-ga-and-adds-gith|Databricks makes external knowledge sources GA and adds GitHub Copilot to Unity Gateway]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]

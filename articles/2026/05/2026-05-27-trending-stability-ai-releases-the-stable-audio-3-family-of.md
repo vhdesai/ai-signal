@@ -5,8 +5,8 @@ title: Trending Stability AI releases the Stable Audio 3 family of music generat
 date: '2026-05-27'
 source: Stability AI
 url_original: https://www.marktechpost.com/
-url_canonical: https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models
-url_status: repaired
+url_canonical: https://www.marktechpost.com/
+url_status: broken
 digest_source: digests\raw\2026-05-27_071601_Inbox_Daily AI News Digest – May 27,
   2026.md
 content_hash: 8f2ce5626d38ef8a50af724df25e7f614bbde2fd45986c8dc46249354440e43c
@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-26-stability-ai-releases-stable-audio-3
 - 2026-05-27-stable-audio-3-0-continues-to-drive-developer-and-rights-hol
+- 2026-08-25-stability-ai-maker-of-stable-diffusion-raises-76-million-in
 - 2026-08-17-minimax-releases-minimax-music3-an-open-weights-five-minute
 - 2026-08-17-minimax-releases-music3-an-open-weights-five-minute-music-mo
-- 2026-10-27-liquid-ai-releases-the-lfm3-open-weight-model-family
 embedding_id: 2026-05-27-trending-stability-ai-releases-the-stable-audio-3-family-of
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Stability AI unveiled the Stable Audio 3 model family, expanding its generative-
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-26-stability-ai-releases-stable-audio-3]] · [[2026-05-27-stable-audio-3-0-continues-to-drive-developer-and-rights-hol]] · [[2026-08-17-minimax-releases-minimax-music3-an-open-weights-five-minute]] · [[2026-08-17-minimax-releases-music3-an-open-weights-five-minute-music-mo]] · [[2026-10-27-liquid-ai-releases-the-lfm3-open-weight-model-family]]
+**Related:** [[2026-05-26-stability-ai-releases-stable-audio-3]] · [[2026-05-27-stable-audio-3-0-continues-to-drive-developer-and-rights-hol]] · [[2026-08-25-stability-ai-maker-of-stable-diffusion-raises-76-million-in]] · [[2026-08-17-minimax-releases-minimax-music3-an-open-weights-five-minute]] · [[2026-08-17-minimax-releases-music3-an-open-weights-five-minute-music-mo]]
 <!-- graph:end -->

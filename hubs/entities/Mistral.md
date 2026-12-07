@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Mistral
-member_count: 312
+member_count: 313
 ---
 
 # Mistral
 
-> Auto-generated entity hub. 312 connected article(s).
+> Auto-generated entity hub. 313 connected article(s).
 
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-03` [[2026-12-03-december-3-2026-unite-ai|[December 3, 2026] · [Unite.AI]]]
 - `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
 - `2026-12-03` [[2026-12-03-mistral-unveils-crashtral-an-ai-model-for-car-crash-simulati|Mistral unveils Crashtral, an AI model for car-crash simulation]]

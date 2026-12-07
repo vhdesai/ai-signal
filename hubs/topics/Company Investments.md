@@ -1,14 +1,15 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1528
+member_count: 1529
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1528 connected article(s).
+> Auto-generated topic hub. 1529 connected article(s).
 
 - `2026-12-04` [[2026-12-04-december-3-2026-techcrunch-2|[December 3, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes|OpenAI's revenue miss sparks an AI selloff as Brockman makes "time-discounted revenue" the company's north star]]
 - `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]
 - `2026-12-03` [[2026-12-03-december-4-2026-the-decoder|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a|Jeff Dean's Discovery Loop raises a $1.2 billion seed round as Goldman closes a $6.2 billion AI growth fund]]

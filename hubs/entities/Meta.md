@@ -1,16 +1,22 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1109
+member_count: 1115
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1109 connected article(s).
+> Auto-generated entity hub. 1115 connected article(s).
 
+- `2026-12-06` [[2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in|Meta said on Sunday it has blocked 1,536,000 Facebook and Instagram accounts belonging to Australians under 16 since the country's ban took effect in December 2025, about double its August count. The AFR reports that Meta relies on AI signals, such as an account going quiet during school hours, to identify likely minors. Australia's online safety regulator has found that many teens still keep or regain access.]]
+- `2026-12-05` [[2026-12-05-pebble-s-75-index-01-ring-button-to-record-ai-note-taking-wi|Pebble's $75 Index 01 ring: button-to-record AI note-taking with agent hand-off]]
+- `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-ibm-research|[December 4, 2026] · [IBM Research]]]
 - `2026-12-04` [[2026-12-04-december-3-2026-dcd|[December 3, 2026] · [DCD]]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-04` [[2026-12-04-ibm-finds-a-popular-cheap-way-to-tune-ai-models-quietly-weak|IBM finds a popular, cheap way to tune AI models quietly weakens their safety]]
 - `2026-12-03` [[2026-12-03-december-3-2026-bloomberg|[December 3, 2026] · [Bloomberg]]]
 - `2026-12-03` [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to|White House sets a December 31 deadline for frontier labs to hire outside safety auditors, as DeepSeek limits its open releases]]
 - `2026-12-03` [[2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron|White House AI task force sets December 31 deadline for frontier labs to hire external safety auditors]]

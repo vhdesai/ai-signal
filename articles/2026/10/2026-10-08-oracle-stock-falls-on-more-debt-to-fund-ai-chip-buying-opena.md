@@ -28,6 +28,7 @@ related_article_ids:
 - 2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r
 - 2026-09-30-oracle-shares-slip-on-an-unconfirmed-wisconsin-ai-mega-campu
 - 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n
+- 2026-12-05-december-4-2026-techcrunch
 embedding_id: 2026-10-08-oracle-stock-falls-on-more-debt-to-fund-ai-chip-buying-opena
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Oracle shares reportedly fell about 5% amid OpenAI revenue disclosures and finan
 
 **Entities:** [[Microsoft]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-02-oracle-files-to-raise-20-billion-in-stock-and-bonds-to-fund]] · [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]] · [[2026-09-30-oracle-shares-slip-on-an-unconfirmed-wisconsin-ai-mega-campu]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n]]
+**Related:** [[2026-11-02-oracle-files-to-raise-20-billion-in-stock-and-bonds-to-fund]] · [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]] · [[2026-09-30-oracle-shares-slip-on-an-unconfirmed-wisconsin-ai-mega-campu]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n]] · [[2026-12-05-december-4-2026-techcrunch]]
 <!-- graph:end -->

@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: xAI
-member_count: 485
+member_count: 486
 ---
 
 # xAI
 
-> Auto-generated entity hub. 485 connected article(s).
+> Auto-generated entity hub. 486 connected article(s).
 
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
 - `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]
 - `2026-12-01` [[2026-12-01-december-1-2026-reuters|[December 1, 2026] · [Reuters]]]

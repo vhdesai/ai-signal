@@ -4,8 +4,8 @@ title: Microsoft Corp Dev · AI Intelligence Brief
 date: '2026-05-14'
 source: 30 items confirmed May 13–14
 url_original: null
-url_canonical: https://techcommunity.microsoft.com/blog/microsoft-security-blog/threat-intelligence-that-moves-at-the-speed-of-the-threat-what’s-new-at-microsof/4573823
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-14_071137_Inbox_Daily AI News Digest – May 14,
   2026.md
 content_hash: 86fab4de35126f3faa0767dd1bb51bbd460cdf6205ed2ee477f8406bb061374e

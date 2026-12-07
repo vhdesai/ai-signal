@@ -1,16 +1,30 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 1960
+member_count: 1974
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 1960 connected article(s).
+> Auto-generated topic hub. 1974 connected article(s).
 
+- `2026-12-06` [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s|On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Justice Department has "absolutely" no evidence that Nvidia CEO Jensen Huang or the company committed a crime. The comment comes days after Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Congressional investigations into Nvidia chips reaching China are still under way. The statement does not change Nvidia's obligation to file its delayed 10-Q under the SEC extension.]]
+- `2026-12-06` [[2026-12-06-daily-ai-news-digest-december-6-2026|Daily AI News Digest – December 6, 2026]]
+- `2026-12-05` [[2026-12-05-mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-ask|MI6 chief warns of “potentially catastrophic” AI risks and asks labs for independent testing before release]]
+- `2026-12-05` [[2026-12-05-huang-s-house-transcript-i-do-not-recall-138-times-as-commit|Huang's House transcript: "I do not recall" 138 times as committee chairs push for export-control legislation]]
+- `2026-12-05` [[2026-12-05-house-releases-jensen-huang-testimony-transcript-i-do-not-re|House releases Jensen Huang testimony transcript: “I do not recall” 138 times]]
+- `2026-12-05` [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in|FBI: threat actors using agentic AI frameworks to automate intrusions against government and critical infrastructure]]
+- `2026-12-05` [[2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil|Chinese AI developers reportedly turn to Gemini 4 for distillation after OpenAI and Anthropic lock down their models]]
+- `2026-12-04` [[2026-12-04-december-4-2026-the-new-york-times|[December 4, 2026] · [The New York Times]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-ibm-research|[December 4, 2026] · [IBM Research]]]
 - `2026-12-04` [[2026-12-04-december-3-2026-techcrunch|[December 3, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-04` [[2026-12-04-minimax-details-forge-v2-0-the-rl-system-that-scaled-agentic|MiniMax details Forge V2.0, the RL system that scaled agentic training to 3T parameters on 10,000 accelerators]]
+- `2026-12-04` [[2026-12-04-ibm-finds-a-popular-cheap-way-to-tune-ai-models-quietly-weak|IBM finds a popular, cheap way to tune AI models quietly weakens their safety]]
+- `2026-12-04` [[2026-12-04-ft-openai-and-anthropic-model-weight-security-rated-at-or-be|FT: OpenAI and Anthropic model-weight security rated at or below RAND SL-3, short of nation-state protection]]
+- `2026-12-04` [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c|China-linked hackers used an AI attack framework to breach CIA, FBI and USDA systems, the New York Times reports]]
 - `2026-12-04` [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho|Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs building open models around their constraints]]
 - `2026-12-04` [[2026-12-04-alibaba-releases-open-weight-qwen4-35b-a3b-with-a-1m-token-c|Alibaba releases open-weight Qwen4-35B-A3B with a 1M-token context window]]
 - `2026-12-04` [[2026-12-04-alibaba-releases-qwen4-35b-a3b-the-first-open-weight-model-i|Alibaba releases Qwen4-35B-A3B, the first open-weight model in the Qwen4 series]]

@@ -4,8 +4,8 @@ title: HOTAI Researcher Inflow to US Down 89% Since 2017
 date: '2026-05-04'
 source: Stanford HAI
 url_original: null
-url_canonical: https://aifundingtracker.com/ai-talent-statistics/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-04_080719_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: 88968018deef7b56ee97ad2e048c13532eb0a9b2e792ee6201d8faf252ff46d2
 normalized_title_hash: f2df88ea0a5bb314

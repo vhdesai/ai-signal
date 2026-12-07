@@ -20,9 +20,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5
 - 2026-11-20-metr-reports-longer-task-horizons-with-important-measurement
+- 2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele
 - 2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal
 - 2026-11-16-databricks-launches-a-weekly-index-of-enterprise-ai-usage-an
-- 2026-11-09-nvidia-reports-few-demonstration-robotics-results-with-gr00t
 embedding_id: 2026-11-01-gdpx-tests-agents-on-long-horizon-professional-tasks
 event_name: ''
 ---
@@ -34,5 +34,5 @@ event_name: ''
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]] · [[2026-11-20-metr-reports-longer-task-horizons-with-important-measurement]] · [[2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal]] · [[2026-11-16-databricks-launches-a-weekly-index-of-enterprise-ai-usage-an]] · [[2026-11-09-nvidia-reports-few-demonstration-robotics-results-with-gr00t]]
+**Related:** [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]] · [[2026-11-20-metr-reports-longer-task-horizons-with-important-measurement]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal]] · [[2026-11-16-databricks-launches-a-weekly-index-of-enterprise-ai-usage-an]]
 <!-- graph:end -->

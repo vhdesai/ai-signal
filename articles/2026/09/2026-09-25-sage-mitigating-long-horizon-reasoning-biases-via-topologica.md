@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
+- 2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k
 - 2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta
 - 2026-06-26-new-arxiv-work-questions-two-load-bearing-assumptions-about
-- 2026-09-13-long-running-agents-silently-drop-governance-rules-as-contex
 embedding_id: 2026-09-25-sage-mitigating-long-horizon-reasoning-biases-via-topologica
 event_name: ''
 ---
@@ -36,5 +36,5 @@ A NeurIPS 2026-accepted method that applies topological structure over the reaso
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta]] · [[2026-06-26-new-arxiv-work-questions-two-load-bearing-assumptions-about]] · [[2026-09-13-long-running-agents-silently-drop-governance-rules-as-contex]]
+**Related:** [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k]] · [[2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta]] · [[2026-06-26-new-arxiv-work-questions-two-load-bearing-assumptions-about]]
 <!-- graph:end -->

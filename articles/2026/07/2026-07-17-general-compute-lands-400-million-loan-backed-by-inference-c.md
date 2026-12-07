@@ -4,8 +4,8 @@ title: General Compute lands $400 million loan backed by inference chips
 date: '2026-07-17'
 source: TechCrunch
 url_original: null
-url_canonical: https://techcrunch.com/2026/07/17/why-the-first-gpu-financiers-are-turning-to-inference-chips-in-a-400-million-deal/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-17-daily-ai-news-digest.md
 content_hash: dda81c8174a354d155e75a126f0abcb7277675121dc26d4f1dd995cb29fd8708
 normalized_title_hash: 15b139e407634102

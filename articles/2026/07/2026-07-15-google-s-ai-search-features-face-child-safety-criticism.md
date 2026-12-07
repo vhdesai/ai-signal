@@ -4,8 +4,8 @@ title: Google's AI search features face child-safety criticism
 date: '2026-07-15'
 source: Axios
 url_original: null
-url_canonical: https://serpjournal.com/articles/axios-google-s-ai-search-fails-child-safety-evaluation-874345a4
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-15-daily-ai-news-digest.md
 content_hash: 16db672ac7e1060653c1359dec071d1b98219d16c6b2d0c094ec19f99da3b0a8
 normalized_title_hash: 01cb4cccd0d52f6c

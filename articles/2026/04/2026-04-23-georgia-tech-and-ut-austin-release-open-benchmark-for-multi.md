@@ -4,8 +4,8 @@ title: Georgia Tech and UT Austin release open benchmark for multi-agent coordin
 date: '2026-04-23'
 source: MIT News / AI News
 url_original: null
-url_canonical: https://arxiv.org/abs/2606.08340
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-04-24_075241_Inbox_Daily AI News Digest – April 24,
   2026 (Updated).md
 content_hash: cbe01c9c399737558eda9f454f4a9c72219f98e7dec7fd2c002df298e30798f0
@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific
 - 2026-11-10-google-s-mka-benchmark-evaluates-professional-deliverables-n
 - 2026-06-28-princeton-s-ceo-bench-only-three-models-survive-a-500-day-st
-- 2026-08-27-benchmarking-agent-sandboxes-cold-start-per-second-pricing-n
+- 2026-12-05-berkeley-led-fantasticml-benchmark-frontier-agents-beat-the
 embedding_id: 2026-04-23-georgia-tech-and-ut-austin-release-open-benchmark-for-multi
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Researchers at Georgia Tech and UT Austin published MA-Bench, an evaluation suit
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific]] · [[2026-11-10-google-s-mka-benchmark-evaluates-professional-deliverables-n]] · [[2026-06-28-princeton-s-ceo-bench-only-three-models-survive-a-500-day-st]] · [[2026-08-27-benchmarking-agent-sandboxes-cold-start-per-second-pricing-n]]
+**Related:** [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific]] · [[2026-11-10-google-s-mka-benchmark-evaluates-professional-deliverables-n]] · [[2026-06-28-princeton-s-ceo-bench-only-three-models-survive-a-500-day-st]] · [[2026-12-05-berkeley-led-fantasticml-benchmark-frontier-agents-beat-the]]
 <!-- graph:end -->

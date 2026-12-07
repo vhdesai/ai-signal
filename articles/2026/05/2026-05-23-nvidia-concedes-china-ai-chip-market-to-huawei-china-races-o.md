@@ -4,8 +4,8 @@ title: Nvidia Concedes China AI Chip Market to Huawei; China Races on Efficiency
 date: '2026-05-23'
 source: CNBC / BBC
 url_original: null
-url_canonical: https://www.cnbc.com/2026/05/21/nvidia-jensen-huang-china-ai-chip-market-huawei.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-23_071253_Inbox_Daily AI News Digest – May 23,
   2026.md
 content_hash: bd8d4ab5e3b75c81b33559219cd17028167f3ef14bb635f5571e5951374643a5

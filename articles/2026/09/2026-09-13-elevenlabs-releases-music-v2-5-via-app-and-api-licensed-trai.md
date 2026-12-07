@@ -21,6 +21,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-09-suno-retires-its-model-line-for-label-licensed-v6-family
 - 2026-07-15-hack-suggests-suno-scraped-youtube-and-other-sources-for-ai
+- 2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene
 embedding_id: 2026-09-13-elevenlabs-releases-music-v2-5-via-app-and-api-licensed-trai
 event_name: ''
 ---
@@ -33,5 +34,5 @@ ElevenLabs released Music v2.5 across its app and API with free and pro tiers. I
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-09-suno-retires-its-model-line-for-label-licensed-v6-family]] · [[2026-07-15-hack-suggests-suno-scraped-youtube-and-other-sources-for-ai]]
+**Related:** [[2026-09-09-suno-retires-its-model-line-for-label-licensed-v6-family]] · [[2026-07-15-hack-suggests-suno-scraped-youtube-and-other-sources-for-ai]] · [[2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene]]
 <!-- graph:end -->

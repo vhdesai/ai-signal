@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai
 - 2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut
 - 2026-10-06-openai-publishes-ai-generated-mathematics-with-proof-artifac
-- 2026-10-10-mathematicians-react-with-shock-and-grief-to-openai-s-proof
+- 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
 embedding_id: 2026-10-13-openai-withdraws-three-ai-mathematics-papers-over-proof-erro
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI withdrew three AI-generated mathematics papers because of a sign error in
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-08-mathematicians-call-for-openai-boycott-after-ai-generated-pr]] · [[2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-with-proof-artifac]] · [[2026-10-10-mathematicians-react-with-shock-and-grief-to-openai-s-proof]]
+**Related:** [[2026-10-08-mathematicians-call-for-openai-boycott-after-ai-generated-pr]] · [[2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-with-proof-artifac]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]]
 <!-- graph:end -->

@@ -5,8 +5,8 @@ title: OpenAI signed a strategic partnership with Wegovy maker Novo Nordisk cove
 date: '2026-04-16'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://www.biospace.com/press-releases/novo-nordisk-and-openai-partner-to-transform-how-medicines-are-discovered-and-delivered
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-04-16_075833_Inbox_Daily AI News Digest – April 16,
   2026.md
 content_hash: 0f56e0d9d4900a0613051c0f3428969a66fbae12c7d80cc017d9c2b871c4d046
@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-14-novo-nordisk-signs-company-wide-ai-partnership-with-openai
+- 2026-09-16-novo-nordisk-partners-with-anthropic-to-accelerate-drug-disc
 - 2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime
 - 2026-07-28-aws-and-newforma-enter-a-7-year-strategic-collaboration
 - 2026-08-03-a-35-billion-tranche-dramatically-raises-the-ceiling-for-pla
-- 2026-06-14-hot-openai-launches-partner-network-with-150m-investment-tar
 embedding_id: 2026-04-16-openai-signed-a-strategic-partnership-with-wegovy-maker-novo
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI signed a strategic partnership with Wegovy maker Novo Nordisk covering en
 ## Connections
 
 **Entities:** [[Amazon]] · [[OpenAI]]
-**Related:** [[2026-05-14-novo-nordisk-signs-company-wide-ai-partnership-with-openai]] · [[2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime]] · [[2026-07-28-aws-and-newforma-enter-a-7-year-strategic-collaboration]] · [[2026-08-03-a-35-billion-tranche-dramatically-raises-the-ceiling-for-pla]] · [[2026-06-14-hot-openai-launches-partner-network-with-150m-investment-tar]]
+**Related:** [[2026-05-14-novo-nordisk-signs-company-wide-ai-partnership-with-openai]] · [[2026-09-16-novo-nordisk-partners-with-anthropic-to-accelerate-drug-disc]] · [[2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime]] · [[2026-07-28-aws-and-newforma-enter-a-7-year-strategic-collaboration]] · [[2026-08-03-a-35-billion-tranche-dramatically-raises-the-ceiling-for-pla]]
 <!-- graph:end -->

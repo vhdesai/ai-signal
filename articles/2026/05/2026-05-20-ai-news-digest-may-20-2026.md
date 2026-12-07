@@ -4,8 +4,8 @@ title: AI News Digest — May 20, 2026
 date: '2026-05-20'
 source: Curated for Vik Desai, Corp Dev, Microsoft
 url_original: null
-url_canonical: https://techcommunity.microsoft.com/blog/drivingadoptionblog/two-months-of-innovation-microsoft-adoption-updates-from-may-june-2026/4534643
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-20_071345_Inbox_Daily AI News Digest – May 20,
   2026.md
 content_hash: 1670eb17ce6e06d261c9842da97d82c5af6ae7b103e228b7d43e06cf0f1de163
@@ -32,7 +32,7 @@ related_article_ids:
 - 2026-10-09-daily-ai-news-digest-october-10-2026
 - 2026-08-29-daily-ai-news-digest-august-30-2026
 - 2026-05-14-daily-ai-news-digest-may-14-2026
-- 2026-09-26-daily-ai-news-digest-september-27-2026
+- 2026-12-05-daily-ai-news-digest-december-5-2026
 embedding_id: 2026-05-20-ai-news-digest-may-20-2026
 event_name: ''
 ---
@@ -46,5 +46,5 @@ Today stands as arguably the most AI-news-dense single day of 2026. Google I/O 2
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i]] · [[2026-10-09-daily-ai-news-digest-october-10-2026]] · [[2026-08-29-daily-ai-news-digest-august-30-2026]] · [[2026-05-14-daily-ai-news-digest-may-14-2026]] · [[2026-09-26-daily-ai-news-digest-september-27-2026]]
+**Related:** [[2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i]] · [[2026-10-09-daily-ai-news-digest-october-10-2026]] · [[2026-08-29-daily-ai-news-digest-august-30-2026]] · [[2026-05-14-daily-ai-news-digest-may-14-2026]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]]
 <!-- graph:end -->

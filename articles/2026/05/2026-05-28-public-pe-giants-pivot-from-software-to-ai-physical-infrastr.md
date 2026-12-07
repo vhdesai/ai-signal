@@ -4,8 +4,8 @@ title: Public PE giants pivot from software to AI physical infrastructure
 date: '2026-05-28'
 source: PitchBook
 url_original: null
-url_canonical: https://pioneer.pitchbook.com/public-comps-analysis
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-28_080341_Inbox_Daily AI News Digest –– May 28,
   2026.md
 content_hash: 2df1f81d83da7b358c77c42195c7699ee339db239842cd8d627c773ec18b122a

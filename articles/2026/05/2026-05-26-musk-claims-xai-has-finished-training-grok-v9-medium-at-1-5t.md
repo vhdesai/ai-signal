@@ -4,8 +4,8 @@ title: Musk claims xAI has finished training Grok V9-Medium at 1.5T parameters
 date: '2026-05-26'
 source: The Neuron
 url_original: https://www.theneuron.ai/explainer-articles/everything-that-happened-in-ai-today-tuesday-may-26-2026/
-url_canonical: https://www.basenor.com/blogs/news/grok-v9-medium-1-5t-finishes-training-release-in-2-3-weeks
-url_status: repaired
+url_canonical: https://www.theneuron.ai/explainer-articles/everything-that-happened-in-ai-today-tuesday-may-26-2026/
+url_status: broken
 digest_source: digests\raw\2026-05-27_071126_Inbox_Daily AI News Digest – May 27,
   2026.md
 content_hash: 484396ebbfe9d3ce27c1075d836ec5646a97980f78ddb546358bc6ad542d186a

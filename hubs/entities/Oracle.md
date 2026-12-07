@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 384
+member_count: 387
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 384 connected article(s).
+> Auto-generated entity hub. 387 connected article(s).
 
+- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
+- `2026-12-04` [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes|OpenAI's revenue miss sparks an AI selloff as Brockman makes "time-discounted revenue" the company's north star]]
 - `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]
 - `2026-12-03` [[2026-12-03-december-4-2026-the-decoder|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]

@@ -5,8 +5,8 @@ title: In the copyright suit brought by Disney, Universal, and Warner Bros., Mid
 date: '2026-07-05'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://variety.com/2026/film/news/midjourney-studios-ai-copyright-discovery-1236800902/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-05_061041_Inbox_Daily AI News Digest - July 5,
   2026.md
 content_hash: ad17435261f8a1b4cbb3a3c748173d59d8c3e0d23ac710c07f24b988d8eeddb5

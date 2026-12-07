@@ -5,8 +5,8 @@ title: 'Fastino Labs Open-Sources GLiGuard: 300M-Param Safety Moderation Model W
 date: '2026-05-13'
 source: MarkTechPost
 url_original: null
-url_canonical: https://fastino.ai/blog/gliguard-16x-faster-safety-moderation-with-a-small-language-model
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-14_071137_Inbox_Daily AI News Digest – May 14,
   2026.md
 content_hash: 44e0cb8176f40837ed41054dbbd264914aa0e40445d3f069adea224a20647fae

@@ -4,8 +4,8 @@ title: 'D²-Monitor: dynamic safety monitoring for diffusion LLMs'
 date: '2026-05-26'
 source: arXiv
 url_original: null
-url_canonical: https://arxiv.org/abs/2605.25893
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 7b746aef86e03f812e4a9aaa2e16193d363412e0dacedc732e038239beb30c4e

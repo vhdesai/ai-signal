@@ -1,17 +1,38 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 4041
+member_count: 4062
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 4041 connected article(s).
+> Auto-generated topic hub. 4062 connected article(s).
 
+- `2026-12-06` [[2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in|Meta said on Sunday it has blocked 1,536,000 Facebook and Instagram accounts belonging to Australians under 16 since the country's ban took effect in December 2025, about double its August count. The AFR reports that Meta relies on AI signals, such as an account going quiet during school hours, to identify likely minors. Australia's online safety regulator has found that many teens still keep or regain access.]]
+- `2026-12-06` [[2026-12-06-daily-ai-news-digest-december-6-2026|Daily AI News Digest – December 6, 2026]]
+- `2026-12-05` [[2026-12-05-december-5-2026-officechai|[December 5, 2026] · [OfficeChai]]]
+- `2026-12-05` [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t|OpenAI posts AI-generated manuscripts claiming to disprove the smooth 4D Poincaré conjecture]]
+- `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
+- `2026-12-05` [[2026-12-05-daily-ai-news-digest-december-5-2026|Daily AI News Digest – December 5, 2026]]
+- `2026-12-05` [[2026-12-05-clay-institute-holds-off-on-millennium-prize-money-for-the-c|Clay Institute holds off on Millennium Prize money for the Claude-assisted Riemann Hypothesis proof]]
+- `2026-12-05` [[2026-12-05-berkeley-led-fantasticml-benchmark-frontier-agents-beat-the|Berkeley-led FantasticML benchmark: frontier agents beat the human state of the art on nearly every ML research task]]
+- `2026-12-05` [[2026-12-05-berkeley-s-fantasticml-finds-ai-agents-beat-the-human-state|Berkeley's FantasticML finds AI agents beat the human state of the art on nearly every ML research task, but rarely by inventing]]
+- `2026-12-04` [[2026-12-04-december-4-2026-the-next-web|[December 4, 2026] · [The Next Web]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-ibm-research|[December 4, 2026] · [IBM Research]]]
+- `2026-12-04` [[2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su|The U.S. Court of Appeals for the Second Circuit revived a suit by Raw Story and AlterNet, which accuse OpenAI of stripping copyright information from their articles and using them to train its models, ruling the outlets plausibly have standing. Separately, Ontario's Court of Appeal ruled OpenAI must face Canadian news publishers' copyright suit in Ontario and pay C$100,000 in costs.]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
+- `2026-12-04` [[2026-12-04-openai-posts-a-preprint-claiming-to-disprove-the-smooth-4d-p|OpenAI posts a preprint claiming to disprove the smooth 4D Poincaré conjecture]]
+- `2026-12-04` [[2026-12-04-openai-claims-an-ai-generated-disproof-of-the-smooth-4d-poin|OpenAI claims an AI-generated disproof of the smooth 4D Poincaré conjecture, pending expert review]]
+- `2026-12-04` [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele|NeurIPS Evaluations & Datasets track grows about 80% as Berkeley publishes its 224-paper schedule]]
 - `2026-12-04` [[2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80|NeurIPS Evaluations & Datasets Track grows more than 80%]]
 - `2026-12-04` [[2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept|NeurIPS 2026 main track: 30,709 submissions and a 25.7% acceptance rate]]
+- `2026-12-04` [[2026-12-04-multiverse-computing-shrinks-physical-intelligence-s-0-5-rob|Multiverse Computing shrinks Physical Intelligence's π0.5 robot model to run on an 8GB edge board]]
+- `2026-12-04` [[2026-12-04-ibm-finds-a-popular-cheap-way-to-tune-ai-models-quietly-weak|IBM finds a popular, cheap way to tune AI models quietly weakens their safety]]
 - `2026-12-04` [[2026-12-04-hugging-face-daily-papers-world-models-gui-grounding-and-res|Hugging Face Daily Papers: world models, GUI grounding and research agents]]
+- `2026-12-04` [[2026-12-04-google-s-commitment-tuning-trains-reasoning-models-without-a|Google’s “commitment tuning” trains reasoning models without annotated rationales]]
+- `2026-12-04` [[2026-12-04-google-deepmind-publishes-25-000-research-papers-auto-formal|Google DeepMind publishes ~25,000 research papers auto-formalized in Lean 4 by Gemini 4]]
+- `2026-12-04` [[2026-12-04-cornell-leads-a-15-million-nsf-project-on-infinitesimal-comp|Cornell leads a $15 million NSF project on “infinitesimal computing” for microscopic robots]]
 - `2026-12-04` [[2026-12-04-bair-heads-to-neurips-2026-with-224-papers|BAIR heads to NeurIPS 2026 with 224 papers]]
 - `2026-12-04` [[2026-12-04-alibaba-releases-open-weight-qwen4-35b-a3b-with-a-1m-token-c|Alibaba releases open-weight Qwen4-35B-A3B with a 1M-token context window]]
 - `2026-12-04` [[2026-12-04-alibaba-releases-qwen4-35b-a3b-the-first-open-weight-model-i|Alibaba releases Qwen4-35B-A3B, the first open-weight model in the Qwen4 series]]

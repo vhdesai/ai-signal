@@ -4,8 +4,8 @@ title: New York Legislature Passes Landmark AI-Generated News Disclosure Bill
 date: '2026-06-08'
 source: York State Senate
 url_original: null
-url_canonical: https://www.wgaeast.org/new-york-legislature-passes-landmark-bill-to-disclose-ai-generated-news-to-the-public/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-09_070112_Final-Daily-AI-News-Digest.md
 content_hash: 734f01e6cd5b1928f63a91516f921dc7d893fae18384fdd9744ee284ee0e9412
 normalized_title_hash: 84cdfb0d66797649

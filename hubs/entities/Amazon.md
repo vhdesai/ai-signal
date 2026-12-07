@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 916
+member_count: 917
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 916 connected article(s).
+> Auto-generated entity hub. 917 connected article(s).
 
+- `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]

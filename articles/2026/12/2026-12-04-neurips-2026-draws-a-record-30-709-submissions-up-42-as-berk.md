@@ -30,10 +30,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-04-december-4-2026-neurips-blog
+- 2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele
 - 2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept
 - 2026-12-04-bair-heads-to-neurips-2026-with-224-papers
 - 2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80
-- 2026-09-19-iclr-2027-pulls-50-000-abstract-submissions-up-from-19-500-a
 embedding_id: 2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk
 event_name: ''
 ---
@@ -47,5 +47,5 @@ NeurIPS 2026's main track received 30,709 valid submissions, up 42% from 21,575 
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-04-december-4-2026-neurips-blog]] · [[2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept]] · [[2026-12-04-bair-heads-to-neurips-2026-with-224-papers]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80]] · [[2026-09-19-iclr-2027-pulls-50-000-abstract-submissions-up-from-19-500-a]]
+**Related:** [[2026-12-04-december-4-2026-neurips-blog]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept]] · [[2026-12-04-bair-heads-to-neurips-2026-with-224-papers]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80]]
 <!-- graph:end -->

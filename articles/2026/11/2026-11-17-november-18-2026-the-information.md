@@ -33,6 +33,7 @@ related_article_ids:
 - 2026-11-23-november-24-2026-axios
 - 2026-08-26-bill-gates-warns-about-ai-risks
 - 2026-11-25-november-25-2026-the-decoder
+- 2026-12-04-december-4-2026-reuters
 embedding_id: 2026-11-17-november-18-2026-the-information
 event_name: ''
 ---
@@ -46,5 +47,5 @@ Paul Christiano, who sits on the board of the OpenAI Foundation, told podcaster 
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[ByteDance]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-23-november-24-2026-axios]] · [[2026-08-26-bill-gates-warns-about-ai-risks]] · [[2026-11-25-november-25-2026-the-decoder]]
+**Related:** [[2026-11-23-november-24-2026-axios]] · [[2026-08-26-bill-gates-warns-about-ai-risks]] · [[2026-11-25-november-25-2026-the-decoder]] · [[2026-12-04-december-4-2026-reuters]]
 <!-- graph:end -->

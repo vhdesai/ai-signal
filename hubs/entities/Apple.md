@@ -1,13 +1,18 @@
 ---
 type: entity-hub
 hub: Apple
-member_count: 615
+member_count: 620
 ---
 
 # Apple
 
-> Auto-generated entity hub. 615 connected article(s).
+> Auto-generated entity hub. 620 connected article(s).
 
+- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
+- `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]
+- `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c|TSMC breaks ground on its fifth Arizona fab with Trump and chip CEOs, as Huang stays away]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
 - `2026-12-03` [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat|NSA and eight tech giants urge immediate post-quantum migration after AI labs disclose cryptographic discoveries, and Bitcoin hits a two-year low]]
 - `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]

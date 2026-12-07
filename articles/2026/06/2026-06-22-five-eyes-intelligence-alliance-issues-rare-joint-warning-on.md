@@ -4,8 +4,8 @@ title: Five Eyes Intelligence Alliance Issues Rare Joint Warning on AI Cyber Thr
 date: '2026-06-22'
 source: CNN
 url_original: null
-url_canonical: https://www.brinztech.com/breach-alerts/brinztech-alert-five-eyes-intelligence-alliance-issues-rare-joint-counterintelligence-warning-over-chinese-military-intelligence-recruitment-campaigns-on-linkedin-and-job-platforms/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-23_070000_Final-Daily-AI-News-Digest.md
 content_hash: af130cace71da3362dae587511b2c7ec6e5cde7fd038736e04fdf31f4be7bd0d
 normalized_title_hash: 2b50f3b3246aff57

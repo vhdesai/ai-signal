@@ -5,8 +5,8 @@ title: Z.ai launches GLM-5.2 with a usable 1M-token context and two reasoning-ef
 date: '2026-06-14'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/
-url_canonical: https://aifuturefront.com/z-ai-launches-glm-5-2-with-a-usable-1m-token-context-two-thinking-effort-levels-and-no-benchmarks-at-launch/
-url_status: repaired
+url_canonical: https://www.marktechpost.com/
+url_status: broken
 digest_source: digests\raw\2026-06-15_155554_Final-Daily-AI-News-Digest.md
 content_hash: 184491e0f3dd344f2865ca4c70628814be22418330dabeaf770429bf2f2a17ef
 normalized_title_hash: 431c5e98775ac6ca

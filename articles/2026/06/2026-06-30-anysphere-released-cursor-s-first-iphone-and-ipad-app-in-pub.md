@@ -5,8 +5,8 @@ title: Anysphere released Cursor's first iPhone and iPad app in public beta acro
 date: '2026-06-30'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://cursor.com/blog/ios-mobile-app
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-30_060551_Inbox_Daily AI News Digest - June 30,
   2026.md
 content_hash: 0587ab3d1064eea2f6c28284031cfba5835403dd577f34629e58b70a70064e00

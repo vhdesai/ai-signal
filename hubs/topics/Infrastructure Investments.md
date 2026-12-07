@@ -1,14 +1,21 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2110
+member_count: 2117
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2110 connected article(s).
+> Auto-generated topic hub. 2117 connected article(s).
 
+- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge|data center bond drought pushes developers to pricier bridge loans as TeraWulf readies a $5 billion bond for Anthropic]]
+- `2026-12-04` [[2026-12-04-december-4-2026-reuters|[December 4, 2026] · [Reuters]]]
 - `2026-12-04` [[2026-12-04-december-3-2026-dcd|[December 3, 2026] · [DCD]]]
+- `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]
+- `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c|TSMC breaks ground on its fifth Arizona fab with Trump and chip CEOs, as Huang stays away]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
+- `2026-12-04` [[2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy|Appeals courts in the US and Canada let news publishers' copyright cases against OpenAI proceed]]
 - `2026-12-04` [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho|Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs building open models around their constraints]]
 - `2026-12-03` [[2026-12-03-december-4-2026-the-decoder-2|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]

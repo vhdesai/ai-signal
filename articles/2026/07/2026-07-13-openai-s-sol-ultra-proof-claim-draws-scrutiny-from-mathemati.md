@@ -4,8 +4,8 @@ title: OpenAI's Sol Ultra proof claim draws scrutiny from mathematicians
 date: '2026-07-13'
 source: Multiple sources
 url_original: null
-url_canonical: https://the-decoder.com/openais-gpt-5-6-sol-ultra-reportedly-solves-a-50-year-old-math-problem-in-under-an-hour/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-14_065946_Inbox_Daily AI News Digest - July 14,
   2026.md
 content_hash: daf9f39a9e97d0134445ecb96e729d571541b77b22fec843ad4281ecedb0b173

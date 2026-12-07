@@ -5,8 +5,8 @@ title: Research "Agents of Chaos" Paper — Harvard, MIT, Stanford, CMU Document
 date: '2026-05-20'
 source: Constellation Research
 url_original: https://www.constellationr.com/insights/news/agents-chaos-paper-raises-agentic-ai-questions
-url_canonical: https://arxiv.org/abs/2602.20021
-url_status: repaired
+url_canonical: https://www.constellationr.com/insights/news/agents-chaos-paper-raises-agentic-ai-questions
+url_status: broken
 digest_source: digests\raw\2026-05-20_071345_Inbox_Daily AI News Digest – May 20,
   2026.md
 content_hash: 4fd84f65ac5e37f1cfd4c88d3e1536f632583b3db613446ce6c20f349df682e0

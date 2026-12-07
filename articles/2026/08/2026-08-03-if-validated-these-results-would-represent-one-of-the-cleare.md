@@ -22,8 +22,8 @@ related_article_ids:
 - 2026-05-22-openai-published-research-showing-that-one-of-its-ai-models
 - 2026-10-07-openai-publishes-372-ai-generated-mathematical-results-with
 - 2026-08-16-claude-model-produced-a-genuine-math-result-during-a-failed
+- 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
 - 2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut
-- 2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred
 embedding_id: 2026-08-03-if-validated-these-results-would-represent-one-of-the-cleare
 event_name: ''
 ---
@@ -36,5 +36,5 @@ If validated, these results would represent one of the clearest examples of AI c
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-22-openai-published-research-showing-that-one-of-its-ai-models]] · [[2026-10-07-openai-publishes-372-ai-generated-mathematical-results-with]] · [[2026-08-16-claude-model-produced-a-genuine-math-result-during-a-failed]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]] · [[2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred]]
+**Related:** [[2026-05-22-openai-published-research-showing-that-one-of-its-ai-models]] · [[2026-10-07-openai-publishes-372-ai-generated-mathematical-results-with]] · [[2026-08-16-claude-model-produced-a-genuine-math-result-during-a-failed]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]]
 <!-- graph:end -->

@@ -5,8 +5,8 @@ title: Nvidia CEO Jensen Huang delivered the commencement address at Carnegie Me
 date: '2026-05-22'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://observer.com/2026/05/nvidia-ceo-jensen-huang-ai-advice-college-graduates/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-22_070841_Inbox_Daily AI News Digest – May 22,
   2026.md
 content_hash: 1e1672a5a7e6baa15a77ef32f0b2ad9a85865884d533d1da7f70d3c3a709a6f9

@@ -4,8 +4,8 @@ title: OpenAI argues teens deserve access to safe AI
 date: '2026-07-16'
 source: OpenAI Blog
 url_original: null
-url_canonical: https://openai.com/index/why-teens-deserve-access-safe-ai/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-17-daily-ai-news-digest.md
 content_hash: 4eeaa9ccb57ac2a86ddb1b44cbcdd5344295e2bbd12f9852d2d1f1055957919c
 normalized_title_hash: 88f84544220bd3bd

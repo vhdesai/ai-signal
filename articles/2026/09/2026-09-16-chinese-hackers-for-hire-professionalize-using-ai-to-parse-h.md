@@ -22,10 +22,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 - 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
 - 2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr
 - 2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a
-- 2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co
 embedding_id: 2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Documents reviewed by *The Wall Street Journal* show Chinese cyber-mercenaries a
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr]] · [[2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a]] · [[2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co]]
+**Related:** [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr]] · [[2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a]]
 <!-- graph:end -->

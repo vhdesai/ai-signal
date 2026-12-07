@@ -4,8 +4,8 @@ title: Agility Robotics opens new training center near Tesla's factory
 date: '2026-07-17'
 source: TechCrunch
 url_original: null
-url_canonical: https://techcrunch.com/2026/07/17/agility-robotics-plants-its-flag-in-teslas-backyard/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-18-daily-ai-news-digest.md
 content_hash: a380ffcaf21b4164bbf227eff22121a879d8326e69c0196777a20b69a2ade971
 normalized_title_hash: a11f700e904d55dd

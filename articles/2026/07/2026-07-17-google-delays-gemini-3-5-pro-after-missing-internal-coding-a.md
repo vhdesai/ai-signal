@@ -4,8 +4,8 @@ title: Google Delays Gemini 3.5 Pro After Missing Internal Coding and Reasoning 
 date: '2026-07-17'
 source: Bloomberg**
 url_original: null
-url_canonical: https://www.cnbc.com/2026/07/16/alphabet-stock-gemini-3-5-pro-ai.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-18_065018_Final-Daily-AI-News-Digest.md
 content_hash: c6ce916c4e9ad02a64ba369f7be4973960ba0102904dca5f1d4610f2a8106ac3
 normalized_title_hash: 6b0474849e9d4195

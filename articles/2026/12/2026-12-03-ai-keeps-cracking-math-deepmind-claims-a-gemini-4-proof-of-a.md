@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-12-02-december-3-2026-crypto-briefing
 - 2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
-- 2026-11-20-mathematicians-scrutinize-an-ai-assisted-riemann-hypothesis
+- 2026-12-05-clay-institute-holds-off-on-millennium-prize-money-for-the-c
 embedding_id: 2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google DeepMind and mathematician Carlo Pagano posted two preprints claiming a p
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-02-december-3-2026-crypto-briefing]] · [[2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-11-20-mathematicians-scrutinize-an-ai-assisted-riemann-hypothesis]]
+**Related:** [[2026-12-02-december-3-2026-crypto-briefing]] · [[2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-05-clay-institute-holds-off-on-millennium-prize-money-for-the-c]]
 <!-- graph:end -->

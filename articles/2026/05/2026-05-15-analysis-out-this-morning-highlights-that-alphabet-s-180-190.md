@@ -5,8 +5,8 @@ title: analysis out this morning highlights that Alphabet's $180–$190B AI-driv
 date: '2026-05-15'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://www.msn.com/en-us/money/companies/alphabet-signals-2026-capex-180b-190b-while-expecting-2027-to-rise-significantly/ar-AA223KMP
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-15_070542_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: b63d56ae78b8d8b4cc274650adbebbba9a510a9c7f72933dd8d9f40830fc5df4

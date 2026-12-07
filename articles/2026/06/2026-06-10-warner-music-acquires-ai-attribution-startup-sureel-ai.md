@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-11-deezer-launches-free-ai-music-detector-for-spotify-apple-mus
 - 2026-06-11-deezer-launches-free-ai-music-detector-across-streaming-plat
+- 2026-12-05-youtube-cuts-fully-ai-generated-music-out-of-subscription-ro
 - 2026-08-29-sony-music-and-warner-sue-anthropic-over-alleged-music-ip-th
-- 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-song-lyric
-- 2026-07-13-record-companies-push-streaming-platforms-to-label-ai-genera
+- 2026-12-04-december-5-2026-the-decoder
 embedding_id: 2026-06-10-warner-music-acquires-ai-attribution-startup-sureel-ai
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Warner Music acquired Sureel AI, a startup focused on AI-generated content attri
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-06-11-deezer-launches-free-ai-music-detector-for-spotify-apple-mus]] · [[2026-06-11-deezer-launches-free-ai-music-detector-across-streaming-plat]] · [[2026-08-29-sony-music-and-warner-sue-anthropic-over-alleged-music-ip-th]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-song-lyric]] · [[2026-07-13-record-companies-push-streaming-platforms-to-label-ai-genera]]
+**Related:** [[2026-06-11-deezer-launches-free-ai-music-detector-for-spotify-apple-mus]] · [[2026-06-11-deezer-launches-free-ai-music-detector-across-streaming-plat]] · [[2026-12-05-youtube-cuts-fully-ai-generated-music-out-of-subscription-ro]] · [[2026-08-29-sony-music-and-warner-sue-anthropic-over-alleged-music-ip-th]] · [[2026-12-04-december-5-2026-the-decoder]]
 <!-- graph:end -->

@@ -4,8 +4,8 @@ title: OpenAI briefs the White House on GPT-Rosalind biodefense program
 date: '2026-05-29'
 source: Axios via Techmeme
 url_original: null
-url_canonical: https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-29_073357_Inbox_Daily AI News Digest – May 29,
   2026.md
 content_hash: 3fb7567f1115522f15550e04ccef2d2da09691ff9deac3fc6f277cb072358f12

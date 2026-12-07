@@ -4,8 +4,8 @@ title: OpenAI temporarily lifts GPT‑5.6 "Sol" usage limits after a demand surg
 date: '2026-07-12'
 source: BleepingComputer
 url_original: null
-url_canonical: https://www.bleepingcomputer.com/news/artificial-intelligence/openai-temporarily-relaxes-gpt-56-sol-usage-limits/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-13_060930_Inbox_Daily AI News Digest - July 13,
   2026.md
 content_hash: 0c61af0c0ee618cf150f40eff75da89d691a7c4dd9274c6b5a38ef791d5b2ac3

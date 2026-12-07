@@ -4,8 +4,8 @@ title: Chai Discovery raises $400M as WSJ questions AI drug discovery timelines
 date: '2026-07-14'
 source: The New York Times / DealBook · The Wall Street Journal
 url_original: null
-url_canonical: https://www.bioxconomy.com/investment/chai-bags-400m-for-ai-powered-drug-discovery
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-14_065741_Final-Daily-AI-News-Digest.md
 content_hash: be052b272da11a13e1d54ce4b1904ace1165b69f258cb14f9d7399152fe71eb8
 normalized_title_hash: 65eefdbb3c2f30be

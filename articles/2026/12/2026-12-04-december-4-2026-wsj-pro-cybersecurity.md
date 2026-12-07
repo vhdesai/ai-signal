@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 - 2026-12-03-december-2-2026-openai
 - 2026-11-30-december-1-2026-cloudflare
-- 2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan
+- 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet
 embedding_id: 2026-12-04-december-4-2026-wsj-pro-cybersecurity
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Confidential research from OpenAI and Anthropic, not Anthropic's published latti
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-03-december-2-2026-openai]] · [[2026-11-30-december-1-2026-cloudflare]] · [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]]
+**Related:** [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-03-december-2-2026-openai]] · [[2026-11-30-december-1-2026-cloudflare]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]]
 <!-- graph:end -->

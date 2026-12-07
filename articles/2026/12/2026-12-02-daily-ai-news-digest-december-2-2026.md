@@ -28,8 +28,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-03-subject-daily-ai-news-digest-december-3-2026
 - 2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill
+- 2026-12-05-daily-ai-news-digest-december-5-2026
 - 2026-10-06-subject-daily-ai-news-digest-october-6-2026
-- 2026-08-07-daily-ai-news-digest-august-9-2026
 embedding_id: 2026-12-02-daily-ai-news-digest-december-2-2026
 event_name: ''
 ---
@@ -43,5 +43,5 @@ re:Invent made Amazon the story of the day: its first open-weight model, Ergo, i
 
 **Entities:** [[Amazon]] · [[Google]] · [[NVIDIA]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-03-subject-daily-ai-news-digest-december-3-2026]] · [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-08-07-daily-ai-news-digest-august-9-2026]]
+**Related:** [[2026-12-03-subject-daily-ai-news-digest-december-3-2026]] · [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]]
 <!-- graph:end -->

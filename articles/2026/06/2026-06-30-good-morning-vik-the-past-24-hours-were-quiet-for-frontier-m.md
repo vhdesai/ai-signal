@@ -5,8 +5,8 @@ title: Good morning, Vik. The past 24 hours were quiet for frontier model launch
 date: '2026-06-30'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-30_060551_Inbox_Daily AI News Digest - June 30,
   2026.md
 content_hash: f165952099542a5ea4c634319e848ac637ef30384f5d7eb0204a3839da0e8999

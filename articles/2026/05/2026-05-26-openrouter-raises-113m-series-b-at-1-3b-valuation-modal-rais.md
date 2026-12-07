@@ -5,8 +5,8 @@ title: OpenRouter raises $113M Series B at $1.3B valuation; Modal raises $355M a
 date: '2026-05-26'
 source: The Neuron
 url_original: https://www.theneuron.ai/explainer-articles/everything-that-happened-in-ai-today-tuesday-may-26-2026/
-url_canonical: https://openrouter.ai/blog/announcements/series-b/
-url_status: repaired
+url_canonical: https://www.theneuron.ai/explainer-articles/everything-that-happened-in-ai-today-tuesday-may-26-2026/
+url_status: broken
 digest_source: digests\raw\2026-05-27_071126_Inbox_Daily AI News Digest – May 27,
   2026.md
 content_hash: 93e67b7d7979a8367f30bb4f8f2bacc20217a97ea951447eccfb6939eaf98f2d

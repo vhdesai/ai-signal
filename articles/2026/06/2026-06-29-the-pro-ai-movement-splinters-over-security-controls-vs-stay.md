@@ -4,8 +4,8 @@ title: The pro-AI movement splinters over security controls vs. staying ahead of
 date: '2026-06-29'
 source: Axios
 url_original: null
-url_canonical: https://warontherocks.com/cogs-of-war/chinas-ai-is-spreading-fast-heres-how-to-stop-the-security-risks/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-29_062122_Inbox_Daily AI News Digest - June 29,
   2026.md
 content_hash: 8b2ae0b146b9825da1e755fa04a37b2af2a3076a7869ff206d2d2d6bbf5b54c7

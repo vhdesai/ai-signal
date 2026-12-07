@@ -4,8 +4,8 @@ title: Salesforce defends Agentforce demos featuring features not widely availab
 date: '2026-05-23'
 source: Bloomberg via Techmeme
 url_original: null
-url_canonical: https://www.10xnews.ai/news/salesforce-agentforce-demos-showed-ai-features-not-yet-available
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-24_070444_Inbox_Daily AI News Digest – May 24,
   2026.md
 content_hash: b48f47b830c274cac8bd6554df4bd90f79f1e571cef9cd1de6565629fd1da986

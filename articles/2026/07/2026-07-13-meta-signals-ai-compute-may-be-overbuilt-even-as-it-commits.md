@@ -5,8 +5,8 @@ title: Meta signals AI compute may be overbuilt — even as it commits $50B+ to 
 date: '2026-07-13'
 source: Forbes
 url_original: https://www.forbes.com/sites/robertszczerba/2026/07/13/did-meta-signal-the-ai-boom-is-overbuilt-wall-street-cheered-anyway/
-url_canonical: https://finance.yahoo.com/technology/ai/articles/meta-expands-colossal-hyperion-ai-132532615.html?fr=sycsrp_catchall
-url_status: repaired
+url_canonical: https://www.forbes.com/sites/robertszczerba/2026/07/13/did-meta-signal-the-ai-boom-is-overbuilt-wall-street-cheered-anyway/
+url_status: broken
 digest_source: digests\raw\2026-07-14_061758_Inbox_Daily AI News Digest - July 14,
   2026.md
 content_hash: 0fef5d6503118eb7431481523f7d1363d4f69eaea74fe66ff3f428f7d06a1d3f

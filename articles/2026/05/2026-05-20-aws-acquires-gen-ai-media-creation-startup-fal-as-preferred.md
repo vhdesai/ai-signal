@@ -4,8 +4,8 @@ title: AWS Acquires Gen-AI Media Creation Startup fal as Preferred Cloud Provide
 date: '2026-05-20'
 source: VentureBeat
 url_original: null
-url_canonical: https://vff.ai/article/2026/05/20/aws-nabs-white-hot-gen-ai-media-creation-startup-fal-becoming-its-preferred-clou
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-20_070632_Inbox_Daily AI News Digest – May 20,
   2026.md
 content_hash: 015564ad9e87008b3fe3e348fc9dc8c6f833675f722163d2e441a52d37372a49

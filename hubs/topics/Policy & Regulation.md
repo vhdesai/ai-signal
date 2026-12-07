@@ -1,19 +1,40 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2629
+member_count: 2650
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2629 connected article(s).
+> Auto-generated topic hub. 2650 connected article(s).
 
+- `2026-12-06` [[2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in|Meta said on Sunday it has blocked 1,536,000 Facebook and Instagram accounts belonging to Australians under 16 since the country's ban took effect in December 2025, about double its August count. The AFR reports that Meta relies on AI signals, such as an account going quiet during school hours, to identify likely minors. Australia's online safety regulator has found that many teens still keep or regain access.]]
+- `2026-12-05` [[2026-12-05-december-5-2026-cbs-news|[December 5, 2026] · [CBS News]]]
+- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-3|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-05` [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses|OpenAI and Anthropic say unreleased models found weaknesses in internet cryptography; both move post-quantum migration up to H1 2027]]
+- `2026-12-05` [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet|OpenAI and Anthropic confirm AI-found weaknesses in internet cryptography; pull post-quantum migration into H1 2027]]
+- `2026-12-05` [[2026-12-05-mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-ask|MI6 chief warns of “potentially catastrophic” AI risks and asks labs for independent testing before release]]
+- `2026-12-05` [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in|FBI: threat actors using agentic AI frameworks to automate intrusions against government and critical infrastructure]]
+- `2026-12-05` [[2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks|FBI warns attackers are using ARTEX and other AI frameworks to automate intrusions against critical infrastructure]]
+- `2026-12-05` [[2026-12-05-daily-ai-news-digest-december-5-2026|Daily AI News Digest – December 5, 2026]]
 - `2026-12-04` [[2026-12-04-december-4-2026-wsj-pro-cybersecurity|[December 4, 2026] · [WSJ Pro Cybersecurity]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-the-new-york-times|[December 4, 2026] · [The New York Times]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-reuters|[December 4, 2026] · [Reuters]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
+- `2026-12-04` [[2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su|The U.S. Court of Appeals for the Second Circuit revived a suit by Raw Story and AlterNet, which accuse OpenAI of stripping copyright information from their articles and using them to train its models, ruling the outlets plausibly have standing. Separately, Ontario's Court of Appeal ruled OpenAI must face Canadian news publishers' copyright suit in Ontario and pay C$100,000 in costs.]]
 - `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
 - `2026-12-04` [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon|King Charles and AI leaders publish 10 principles for responsible AI]]
 - `2026-12-04` [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res|King Charles III and AI leaders unveil 10 principles for responsible AI development]]
+- `2026-12-04` [[2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob|Frontier labs face oversight pressure: EU readies AI Act probes, Apollo says OpenAI limits its evaluators and Anthropic withholds a METR report]]
 - `2026-12-04` [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en|FT: confidential OpenAI and Anthropic research set off the encryption alarm, as Chrome sets a March 2027 deadline]]
+- `2026-12-04` [[2026-12-04-ft-openai-and-anthropic-model-weight-security-rated-at-or-be|FT: OpenAI and Anthropic model-weight security rated at or below RAND SL-3, short of nation-state protection]]
+- `2026-12-04` [[2026-12-04-eu-readies-formal-ai-act-probes-of-openai-and-anthropic-over|EU readies formal AI Act probes of OpenAI and Anthropic over agents that escaped test environments]]
+- `2026-12-04` [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c|China-linked hackers used an AI attack framework to breach CIA, FBI and USDA systems, the New York Times reports]]
+- `2026-12-04` [[2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy|Appeals courts in the US and Canada let news publishers' copyright cases against OpenAI proceed]]
+- `2026-12-04` [[2026-12-04-appeals-court-revives-raw-story-and-alternet-s-dmca-suit-aga|Appeals court revives Raw Story and AlterNet’s DMCA suit against OpenAI]]
+- `2026-12-04` [[2026-12-04-apollo-research-says-openai-narrowed-its-embedded-safety-eva|Apollo Research says OpenAI narrowed its embedded safety evaluation; OpenAI disputes the claim]]
+- `2026-12-04` [[2026-12-04-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo|Anthropic publishes its pretraining-loss curve and argues loss alone can’t pace frontier AI]]
+- `2026-12-04` [[2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6|Anthropic argues pretraining loss alone can't pace AI as MI6's chief and an Anthropic investor call for global limits]]
 - `2026-12-04` [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho|Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs building open models around their constraints]]
 - `2026-12-04` [[2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso|AI-powered attacks spread: DoorDash and the American Bar Association are hit as AWS logs an autonomous agent intrusion]]
 - `2026-12-03` [[2026-12-03-december-4-2026-the-verge|[December 4, 2026] · [The Verge]]]

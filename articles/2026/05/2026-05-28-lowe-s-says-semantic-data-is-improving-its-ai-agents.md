@@ -4,8 +4,8 @@ title: Lowe’s says semantic data is improving its AI agents
 date: '2026-05-28'
 source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=lowes-semantic-data-ai-agents
-url_canonical: https://vff.ai/article/2026/05/29/lowe-s-says-semantic-data-is-boosting-its-ai-agents
-url_status: repaired
+url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=lowes-semantic-data-ai-agents
+url_status: broken
 digest_source: digests\raw\2026-05-29_075823_Inbox_Daily AI News Digest –– May 29,
   2026.md
 content_hash: 985b1350b15b3663332422f85a0be7f0444a6f3c2285c20762832b8d6f1510e0

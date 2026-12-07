@@ -4,8 +4,8 @@ title: University of Hong Kong Data Science Lab debuts CLI-Anything
 date: '2026-05-23'
 source: 'Source: AIToolly / GitHub Trending'
 url_original: null
-url_canonical: https://dev.to/wonderlab/one-open-source-project-a-day-no-68-cli-anything-making-every-piece-of-software-agent-native-537b
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-24_070540_Inbox_Daily AI News Digest – May 24,
   2026.md
 content_hash: a43fafac83e26571f800859731eec965c10548c18c0610a6ced8dff91b367ccb

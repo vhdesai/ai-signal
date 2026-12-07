@@ -5,8 +5,8 @@ title: Approximately $6 billion flowed into embodied AI world-model companies in
 date: '2026-06-19'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://www.techtimes.com/articles/318671/20260618/embodied-ai-world-models-attracted-6-billion-llm-parallel-may-not-hold.htm
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-19-daily-ai-news-digest.md
 content_hash: fc9b9d943b561a96d1d683dd6e3ccef935bb488708fd26ffd728a5bd75ad143e
 normalized_title_hash: fa8e763de3076534

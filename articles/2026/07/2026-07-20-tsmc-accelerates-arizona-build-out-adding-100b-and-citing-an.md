@@ -24,8 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-20-tsmc-accelerates-arizona-buildout-to-capture-the-ai-megatren
 - 2026-07-16-tsmc-plans-another-100-billion-u-s-investment-as-ai-demand-l
-- 2026-08-10-tsmc-july-revenue-rises-about-45-year-over-year-on-sustained
-- 2026-08-10-tsmc-july-revenue-surges-45-year-over-year-on-sustained-ai-c
+- 2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil
 embedding_id: 2026-07-20-tsmc-accelerates-arizona-build-out-adding-100b-and-citing-an
 event_name: ''
 ---
@@ -39,5 +38,5 @@ TSMC commits an additional $100B, lifting its total Arizona pipeline to $265B. R
 
 **Entities:** [[TSMC]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-20-tsmc-accelerates-arizona-buildout-to-capture-the-ai-megatren]] · [[2026-07-16-tsmc-plans-another-100-billion-u-s-investment-as-ai-demand-l]] · [[2026-08-10-tsmc-july-revenue-rises-about-45-year-over-year-on-sustained]] · [[2026-08-10-tsmc-july-revenue-surges-45-year-over-year-on-sustained-ai-c]]
+**Related:** [[2026-07-20-tsmc-accelerates-arizona-buildout-to-capture-the-ai-megatren]] · [[2026-07-16-tsmc-plans-another-100-billion-u-s-investment-as-ai-demand-l]] · [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil]]
 <!-- graph:end -->

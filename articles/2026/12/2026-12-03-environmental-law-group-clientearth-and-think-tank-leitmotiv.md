@@ -31,8 +31,7 @@ related_article_ids:
 - 2026-11-16-california-attorney-general-november-16-2026
 - 2026-11-20-november-19-2026-the-wall-street-journal
 - 2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in
-- 2026-07-25-nyt-openai-and-anthropic-quietly-lobby-washington-to-curb-op
-- 2026-11-29-november-28-2026-techcrunch
+- 2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su
 embedding_id: 2026-12-03-environmental-law-group-clientearth-and-think-tank-leitmotiv
 event_name: ''
 ---
@@ -46,5 +45,5 @@ Compiled by ClawPilot from public sources published in the 24 hours ending 6:45 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-16-california-attorney-general-november-16-2026]] · [[2026-11-20-november-19-2026-the-wall-street-journal]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]] · [[2026-07-25-nyt-openai-and-anthropic-quietly-lobby-washington-to-curb-op]] · [[2026-11-29-november-28-2026-techcrunch]]
+**Related:** [[2026-11-16-california-attorney-general-november-16-2026]] · [[2026-11-20-november-19-2026-the-wall-street-journal]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]] · [[2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su]]
 <!-- graph:end -->

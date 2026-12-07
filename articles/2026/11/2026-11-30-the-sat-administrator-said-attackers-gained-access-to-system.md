@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-09-04-september-5-2026-bleepingcomputer
 - 2026-11-14-november-13-2026-wsj-pro-cybersecurity
 - 2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus
-- 2026-11-22-ai-cheating-upends-education-south-korea-s-education-ministe
+- 2026-12-04-december-4-2026-the-new-york-times
 embedding_id: 2026-11-30-the-sat-administrator-said-attackers-gained-access-to-system
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Compiled by ClawPilot from public sources published in the 24 hours ending 6:45 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-09-04-september-5-2026-bleepingcomputer]] · [[2026-11-14-november-13-2026-wsj-pro-cybersecurity]] · [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]] · [[2026-11-22-ai-cheating-upends-education-south-korea-s-education-ministe]]
+**Related:** [[2026-09-04-september-5-2026-bleepingcomputer]] · [[2026-11-14-november-13-2026-wsj-pro-cybersecurity]] · [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]] · [[2026-12-04-december-4-2026-the-new-york-times]]
 <!-- graph:end -->

@@ -4,8 +4,8 @@ title: OpenAI details how GPT-5 helped an immunologist crack a three-year-old my
 date: '2026-06-23'
 source: OpenAI
 url_original: null
-url_canonical: https://openai.com/index/gpt-5-immunology-mystery/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-24_060529_Inbox_Daily AI News Digest - June 24,
   2026.md
 content_hash: 63c4e0992bc6ba05c897e56366516e2e310f90d3149a3e148c9374b3c480397a

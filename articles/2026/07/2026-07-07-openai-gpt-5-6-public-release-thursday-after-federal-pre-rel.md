@@ -4,8 +4,8 @@ title: OpenAI GPT-5.6 Public Release Thursday After Federal Pre-Release Review
 date: '2026-07-07'
 source: Multiple sources
 url_original: null
-url_canonical: https://www.cnbc.com/2026/07/08/openai-expanding-gpt-5point6-ai-model-release-ending-government-limits.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-08_074500_Inbox_Daily AI News Digest – July 8,
   2026.md
 content_hash: 6458e86eee8a3734dc15e15027e0c6bf05d5dbaff0527772af6a9c6cc3af4156

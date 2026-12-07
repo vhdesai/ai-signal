@@ -1,15 +1,23 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1274
+member_count: 1282
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1274 connected article(s).
+> Auto-generated entity hub. 1282 connected article(s).
 
+- `2026-12-06` [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s|On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Justice Department has "absolutely" no evidence that Nvidia CEO Jensen Huang or the company committed a crime. The comment comes days after Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Congressional investigations into Nvidia chips reaching China are still under way. The statement does not change Nvidia's obligation to file its delayed 10-Q under the SEC extension.]]
+- `2026-12-04` [[2026-12-04-december-4-2026-thurrott|[December 4, 2026] · [Thurrott]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-the-new-york-times|[December 4, 2026] · [The New York Times]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-reuters|[December 4, 2026] · [Reuters]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
+- `2026-12-04` [[2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we|Microsoft opens Copilot Code to Windows Insiders and adds weekly usage limits for Copilot Cowork and Code]]
 - `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
+- `2026-12-04` [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c|China-linked hackers used an AI attack framework to breach CIA, FBI and USDA systems, the New York Times reports]]
+- `2026-12-04` [[2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy|Appeals courts in the US and Canada let news publishers' copyright cases against OpenAI proceed]]
 - `2026-12-03` [[2026-12-03-december-3-2026-microsoft-ai|[December 3, 2026] · [Microsoft AI]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-openai|[December 2, 2026] · [OpenAI]]]
 - `2026-12-03` [[2026-12-03-what-s-new-in-microsoft-security-december-2026|What's new in Microsoft Security: December 2026]]

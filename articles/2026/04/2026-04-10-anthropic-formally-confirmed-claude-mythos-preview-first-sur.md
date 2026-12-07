@@ -5,8 +5,8 @@ title: Anthropic formally confirmed Claude Mythos Preview — first surfaced in 
 date: '2026-04-10'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://fortune.com/2026/03/26/anthropic-says-testing-mythos-powerful-new-ai-model-after-data-leak-reveals-its-existence-step-change-in-capabilities/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-04-10_073216_Inbox_Daily AI News Digest – April 10,
   2026.md
 content_hash: a6381ed1f9535093abfd999977032a6cde68b39bd0c2674bdf54c9f33b53807e

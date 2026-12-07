@@ -4,8 +4,8 @@ title: Moment raises $78M Series C to automate fixed-income and equities trading
 date: '2026-05-23'
 source: Bloomberg via Techmeme
 url_original: null
-url_canonical: https://crypto.news/former-citadel-quants-fintech-moment-raises-78m-for-ai-trading-stack/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-24_070444_Inbox_Daily AI News Digest – May 24,
   2026.md
 content_hash: a29e66a3d11cad36781a081f40b2672e921b4e0c959de8458585a5f49b518ed0

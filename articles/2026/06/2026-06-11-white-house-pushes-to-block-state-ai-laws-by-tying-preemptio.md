@@ -4,8 +4,8 @@ title: White House Pushes to Block State AI Laws by Tying Preemption to Kids' Sa
 date: '2026-06-11'
 source: Politico; Axios
 url_original: null
-url_canonical: https://thehill.com/policy/technology/5916062-artificial-intelligence-federal-preemption-negotiations/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-11_060053_Daily-AI-News-Digest.md
 content_hash: 5e44a237d9b78c5f8550fa40e22a74a9a0d13ee1de3e6d0f9e11b5830540cf44
 normalized_title_hash: bf2d58ca93fd6a7b

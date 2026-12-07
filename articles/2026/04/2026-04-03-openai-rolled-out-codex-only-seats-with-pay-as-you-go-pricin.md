@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-10-openai-introduces-premium-seats-for-chatgpt-business-at-125
 - 2026-08-10-openai-introduces-premium-seats-for-chatgpt-business
 - 2026-04-23-gpt-5-5-spud-rolls-out-to-chatgpt-and-codex-first-full-retra
-- 2026-06-02-openai-extends-codex-to-business-with-plugins-sites-and-anno
+- 2026-12-04-openai-opens-chatgpt-enterprise-to-california-state-and-loca
 embedding_id: 2026-04-03-openai-rolled-out-codex-only-seats-with-pay-as-you-go-pricin
 event_name: ''
 ---
@@ -37,5 +37,5 @@ OpenAI rolled out Codex-only seats with pay-as-you-go pricing in ChatGPT Busines
 ## Connections
 
 **Entities:** [[OpenAI]]
-**Related:** [[2026-04-04-openai-released-gpt-5-4-on-april-3-described-as-shifting-ai]] · [[2026-08-10-openai-introduces-premium-seats-for-chatgpt-business-at-125]] · [[2026-08-10-openai-introduces-premium-seats-for-chatgpt-business]] · [[2026-04-23-gpt-5-5-spud-rolls-out-to-chatgpt-and-codex-first-full-retra]] · [[2026-06-02-openai-extends-codex-to-business-with-plugins-sites-and-anno]]
+**Related:** [[2026-04-04-openai-released-gpt-5-4-on-april-3-described-as-shifting-ai]] · [[2026-08-10-openai-introduces-premium-seats-for-chatgpt-business-at-125]] · [[2026-08-10-openai-introduces-premium-seats-for-chatgpt-business]] · [[2026-04-23-gpt-5-5-spud-rolls-out-to-chatgpt-and-codex-first-full-retra]] · [[2026-12-04-openai-opens-chatgpt-enterprise-to-california-state-and-loca]]
 <!-- graph:end -->

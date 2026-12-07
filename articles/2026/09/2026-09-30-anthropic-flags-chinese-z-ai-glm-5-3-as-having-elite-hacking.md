@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-30-anthropic-warns-china-s-glm-5-3-has-elite-hacking-ability-fb
+- 2026-12-04-ft-openai-and-anthropic-model-weight-security-rated-at-or-be
 - 2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur
 - 2026-08-31-anthropic-publishes-new-alignment-and-security-measures-afte
-- 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
 embedding_id: 2026-09-30-anthropic-flags-chinese-z-ai-glm-5-3-as-having-elite-hacking
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic published analysis showing Chinese firm Z.ai's open-weight GLM-5.3 app
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-30-anthropic-warns-china-s-glm-5-3-has-elite-hacking-ability-fb]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-08-31-anthropic-publishes-new-alignment-and-security-measures-afte]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]]
+**Related:** [[2026-09-30-anthropic-warns-china-s-glm-5-3-has-elite-hacking-ability-fb]] · [[2026-12-04-ft-openai-and-anthropic-model-weight-security-rated-at-or-be]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-08-31-anthropic-publishes-new-alignment-and-security-measures-afte]]
 <!-- graph:end -->

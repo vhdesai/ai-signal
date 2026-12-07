@@ -1,21 +1,31 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 2002
+member_count: 2012
 ---
 
 # Google
 
-> Auto-generated entity hub. 2002 connected article(s).
+> Auto-generated entity hub. 2012 connected article(s).
 
+- `2026-12-06` [[2026-12-06-daily-ai-news-digest-december-6-2026|Daily AI News Digest – December 6, 2026]]
+- `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
+- `2026-12-05` [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use|Google's Antigravity coding tool passes 5 million weekly users; Gemini quotas reset for everyone]]
+- `2026-12-05` [[2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil|Chinese AI developers reportedly turn to Gemini 4 for distillation after OpenAI and Anthropic lock down their models]]
+- `2026-12-04` [[2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge|data center bond drought pushes developers to pricier bridge loans as TeraWulf readies a $5 billion bond for Anthropic]]
 - `2026-12-04` [[2026-12-04-december-4-2026-wsj-pro-cybersecurity|[December 4, 2026] · [WSJ Pro Cybersecurity]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-ibm-research|[December 4, 2026] · [IBM Research]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
 - `2026-12-04` [[2026-12-04-december-3-2026-dcd|[December 3, 2026] · [DCD]]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
 - `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
 - `2026-12-04` [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon|King Charles and AI leaders publish 10 principles for responsible AI]]
 - `2026-12-04` [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res|King Charles III and AI leaders unveil 10 principles for responsible AI development]]
+- `2026-12-04` [[2026-12-04-ibm-finds-a-popular-cheap-way-to-tune-ai-models-quietly-weak|IBM finds a popular, cheap way to tune AI models quietly weakens their safety]]
+- `2026-12-04` [[2026-12-04-google-s-commitment-tuning-trains-reasoning-models-without-a|Google’s “commitment tuning” trains reasoning models without annotated rationales]]
+- `2026-12-04` [[2026-12-04-google-deepmind-publishes-25-000-research-papers-auto-formal|Google DeepMind publishes ~25,000 research papers auto-formalized in Lean 4 by Gemini 4]]
 - `2026-12-04` [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en|FT: confidential OpenAI and Anthropic research set off the encryption alarm, as Chrome sets a March 2027 deadline]]
 - `2026-12-03` [[2026-12-03-december-3-2026-google-2|[December 3, 2026] · [Google]]]
 - `2026-12-03` [[2026-12-03-december-3-2026-google|[December 3, 2026] · [Google]]]

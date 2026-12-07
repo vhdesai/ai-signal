@@ -4,8 +4,8 @@ title: Google is reportedly building a trusted directory for AI agents
 date: '2026-06-22'
 source: WinBuzzer
 url_original: null
-url_canonical: https://winbuzzer.com/2026/06/22/google-ard-release-sharpens-ai-agent-protocol-fight-xcxwbn/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-22_060000_Daily-AI-News-Digest.md
 content_hash: 7fb811483abd6a7e60fb597ecd2bd84d47a3e33f52c2ec54246fd203be389deb
 normalized_title_hash: c04d2c528dd401f0

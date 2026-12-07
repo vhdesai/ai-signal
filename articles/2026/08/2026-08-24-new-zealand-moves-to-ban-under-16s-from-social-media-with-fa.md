@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in
 - 2026-09-18-rushed-eu-kids-act-may-be-a-nightmare-to-implement
 - 2026-05-17-ai-safety-policy-youtube-expands-ai-deepfake-detection-tool
 - 2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un
 - 2026-09-21-china-drafts-rules-banning-virtual-intimacy-and-ai-companion
-- 2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors
 embedding_id: 2026-08-24-new-zealand-moves-to-ban-under-16s-from-social-media-with-fa
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Zealand’s coalition government introduced legislation requiring “high-risk�
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-18-rushed-eu-kids-act-may-be-a-nightmare-to-implement]] · [[2026-05-17-ai-safety-policy-youtube-expands-ai-deepfake-detection-tool]] · [[2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un]] · [[2026-09-21-china-drafts-rules-banning-virtual-intimacy-and-ai-companion]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]]
+**Related:** [[2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in]] · [[2026-09-18-rushed-eu-kids-act-may-be-a-nightmare-to-implement]] · [[2026-05-17-ai-safety-policy-youtube-expands-ai-deepfake-detection-tool]] · [[2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un]] · [[2026-09-21-china-drafts-rules-banning-virtual-intimacy-and-ai-companion]]
 <!-- graph:end -->

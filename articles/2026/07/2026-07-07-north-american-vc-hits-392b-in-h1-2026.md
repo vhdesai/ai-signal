@@ -4,8 +4,8 @@ title: North American VC Hits $392B in H1 2026
 date: '2026-07-07'
 source: Multiple sources
 url_original: null
-url_canonical: https://thesiliconvalley.news/north-american-startup-funding-hits-392b-in-h1-2026-fueled-by-ai-surge/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-08_074500_Inbox_Daily AI News Digest – July 8,
   2026.md
 content_hash: 30c17b215379e46b6a4bb846cd08bed1a7474d1dc5a3a0ed6a9e9b3bbf523ab0

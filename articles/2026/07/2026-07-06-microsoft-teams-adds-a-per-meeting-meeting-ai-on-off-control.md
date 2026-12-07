@@ -4,8 +4,8 @@ title: Microsoft Teams adds a per-meeting "Meeting AI" on/off control
 date: '2026-07-06'
 source: Windows Report
 url_original: null
-url_canonical: https://learn.microsoft.com/en-us/microsoftteams/end-user-reporting-teams-meeting
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-07_061919_Inbox_Daily AI News Digest - July 7,
   2026.md
 content_hash: 8d461a4ca390ac15799c8bdfc47721988dd1835851362f00bd0dc968c669a077

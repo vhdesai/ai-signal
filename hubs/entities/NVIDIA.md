@@ -1,20 +1,36 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2134
+member_count: 2150
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2134 connected article(s).
+> Auto-generated entity hub. 2150 connected article(s).
 
+- `2026-12-06` [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s|On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Justice Department has "absolutely" no evidence that Nvidia CEO Jensen Huang or the company committed a crime. The comment comes days after Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Congressional investigations into Nvidia chips reaching China are still under way. The statement does not change Nvidia's obligation to file its delayed 10-Q under the SEC extension.]]
+- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-05` [[2026-12-05-december-4-2026-cnbc|[December 4, 2026] · [CNBC]]]
+- `2026-12-05` [[2026-12-05-huang-s-house-transcript-i-do-not-recall-138-times-as-commit|Huang's House transcript: "I do not recall" 138 times as committee chairs push for export-control legislation]]
+- `2026-12-05` [[2026-12-05-house-releases-jensen-huang-testimony-transcript-i-do-not-re|House releases Jensen Huang testimony transcript: “I do not recall” 138 times]]
+- `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
+- `2026-12-05` [[2026-12-05-daily-ai-news-digest-december-5-2026|Daily AI News Digest – December 5, 2026]]
+- `2026-12-04` [[2026-12-04-december-4-2026-the-next-web|[December 4, 2026] · [The Next Web]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-reuters|[December 4, 2026] · [Reuters]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
 - `2026-12-04` [[2026-12-04-december-3-2026-techcrunch-2|[December 3, 2026] · [TechCrunch]]]
 - `2026-12-04` [[2026-12-04-december-3-2026-techcrunch|[December 3, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]
+- `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c|TSMC breaks ground on its fifth Arizona fab with Trump and chip CEOs, as Huang stays away]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]
+- `2026-12-04` [[2026-12-04-nvidia-delays-its-quarterly-filing-discloses-material-weakne|Nvidia delays its quarterly filing, discloses material weaknesses, and its shares fall 7.8%]]
+- `2026-12-04` [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn|Nvidia delays its quarterly filing and admits material weaknesses as Huang's closed-door transcript is released]]
+- `2026-12-04` [[2026-12-04-multiverse-computing-shrinks-physical-intelligence-s-0-5-rob|Multiverse Computing shrinks Physical Intelligence's π0.5 robot model to run on an 8GB edge board]]
 - `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
 - `2026-12-04` [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon|King Charles and AI leaders publish 10 principles for responsible AI]]
 - `2026-12-04` [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res|King Charles III and AI leaders unveil 10 principles for responsible AI development]]
+- `2026-12-04` [[2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy|Appeals courts in the US and Canada let news publishers' copyright cases against OpenAI proceed]]
 - `2026-12-03` [[2026-12-03-december-4-2026-the-decoder|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-december-3-2026-bloomberg|[December 3, 2026] · [Bloomberg]]]
 - `2026-12-03` [[2026-12-03-december-2-2026-the-information-2|[December 2, 2026] · [The Information]]]

@@ -5,8 +5,8 @@ title: Markets Policy Internal US Treasury draft warns the AI market echoes the 
 date: '2026-07-06'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://nypost.com/2026/07/07/business/your-401k-could-be-at-risk-if-the-ai-bubble-bursts-treasury-report/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-06_060841_Inbox_Daily AI News Digest - July 6,
   2026.md
 content_hash: 1382ca423dcdaa4d9500f54a892c8c83e04436b606608cc250adf6df72c5690f

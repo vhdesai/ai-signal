@@ -1,14 +1,17 @@
 ---
 type: entity-hub
 hub: DeepSeek
-member_count: 643
+member_count: 646
 ---
 
 # DeepSeek
 
-> Auto-generated entity hub. 643 connected article(s).
+> Auto-generated entity hub. 646 connected article(s).
 
+- `2026-12-05` [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in|FBI: threat actors using agentic AI frameworks to automate intrusions against government and critical infrastructure]]
+- `2026-12-05` [[2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil|Chinese AI developers reportedly turn to Gemini 4 for distillation after OpenAI and Anthropic lock down their models]]
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
 - `2026-12-03` [[2026-12-03-december-3-2026-bloomberg|[December 3, 2026] · [Bloomberg]]]
 - `2026-12-03` [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to|White House sets a December 31 deadline for frontier labs to hire outside safety auditors, as DeepSeek limits its open releases]]

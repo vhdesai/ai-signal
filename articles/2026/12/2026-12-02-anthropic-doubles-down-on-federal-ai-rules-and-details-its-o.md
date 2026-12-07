@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate
 - 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
+- 2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6
 - 2026-12-02-december-1-2026-dealbook
-- 2026-09-14-monday-september-14-2026
 embedding_id: 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Following this week’s calls by the Anthropic and OpenAI CEOs for AI safeguards
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-02-december-1-2026-dealbook]] · [[2026-09-14-monday-september-14-2026]]
+**Related:** [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6]] · [[2026-12-02-december-1-2026-dealbook]]
 <!-- graph:end -->

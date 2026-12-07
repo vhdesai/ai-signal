@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-card
 - 2026-10-19-minimax-m3-1-flash-sharpens-china-s-low-cost-model-competiti
 - 2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier
-- 2026-05-19-google-releases-gemini-3-5-flash-agent-optimized-efficiency
+- 2026-12-04-minimax-details-forge-v2-0-the-rl-system-that-scaled-agentic
 embedding_id: 2026-10-19-minimax-launch-vendor-claims-minimax-positions-m3-1-flash-ar
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MiniMax launched M3.1 Flash, claiming faster inference and lower agent-use costs
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-19-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at-0-15]] · [[2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-card]] · [[2026-10-19-minimax-m3-1-flash-sharpens-china-s-low-cost-model-competiti]] · [[2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier]] · [[2026-05-19-google-releases-gemini-3-5-flash-agent-optimized-efficiency]]
+**Related:** [[2026-10-19-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at-0-15]] · [[2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-card]] · [[2026-10-19-minimax-m3-1-flash-sharpens-china-s-low-cost-model-competiti]] · [[2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier]] · [[2026-12-04-minimax-details-forge-v2-0-the-rl-system-that-scaled-agentic]]
 <!-- graph:end -->

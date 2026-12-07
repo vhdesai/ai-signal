@@ -4,8 +4,8 @@ title: OpenAI and Anthropic IPOs Approaching $1T While Both Remain Unprofitable
 date: '2026-06-21'
 source: East Bay Times
 url_original: null
-url_canonical: https://www.eastbaytimes.com/2026/06/21/ai-giants-may-soon-enter-your-retirement-portfolio-should-you-worry/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-21_070014_Final-Daily-AI-News-Digest.md
 content_hash: 307e2912c8f185cf87071627a6d426d7f99e70c9d33ff9ef277a8fc1f246fa1e
 normalized_title_hash: 75ae13ccb0a75b2f

@@ -5,8 +5,8 @@ title: Bridgewater's AIA Labs and Mira Murati's Thinking Machines Lab fine-tuned
 date: '2026-07-04'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://thinkingmachines.ai/news/learning-to-replicate-expert-judgment-in-financial-tasks/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-04_060944_Inbox_Daily AI News Digest - July 4,
   2026.md
 content_hash: 72630f3cf7709db829f3f8bfd2b693db3cdc7653b487c514fabac4f810272cc5

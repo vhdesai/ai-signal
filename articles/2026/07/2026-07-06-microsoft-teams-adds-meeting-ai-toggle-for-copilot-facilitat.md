@@ -4,8 +4,8 @@ title: Microsoft Teams Adds "Meeting AI" Toggle for Copilot, Facilitator, and Re
 date: '2026-07-06'
 source: Windows Report
 url_original: null
-url_canonical: https://support.microsoft.com/en-us/teams/copilot/facilitator-in-microsoft-teams-meetings?data=us
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-07_083408_Inbox_Daily AI News Digest - July 7,
   2026.md
 content_hash: cbd124adf89a47b0256f1b6611d88df5e729a087663d4b995705b9209ec85146

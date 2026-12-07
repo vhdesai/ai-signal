@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-03-december-4-2026-the-decoder-2
 - 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt
+- 2026-12-05-december-4-2026-techcrunch
+- 2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes
 - 2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r
-- 2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets
-- 2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a
 embedding_id: 2026-12-03-december-4-2026-the-decoder
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The Wall Street Journal reports OpenAI's annualized revenue was about $50 billio
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-03-december-4-2026-the-decoder-2]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]] · [[2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets]] · [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a]]
+**Related:** [[2026-12-03-december-4-2026-the-decoder-2]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-12-05-december-4-2026-techcrunch]] · [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes]] · [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]]
 <!-- graph:end -->

@@ -4,8 +4,8 @@ title: Pfizer Signs AI Drug Discovery License with Chai Discovery
 date: '2026-06-05'
 source: Business Wire; Pharmaceutical Executive; The Pharma Letter
 url_original: null
-url_canonical: https://www.biospace.com/press-releases/chai-discovery-announces-license-agreement-with-pfizer-to-accelerate-drug-discovery-with-ai
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-06_060013_Daily-AI-News-Digest.md
 content_hash: d47cb8eb6b23c02aea21abbea882f66d3d5a4961e8b0986fa36bb4c203a08b43
 normalized_title_hash: edd7fc2e3f5040bf

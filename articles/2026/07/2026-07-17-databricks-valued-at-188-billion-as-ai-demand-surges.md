@@ -4,8 +4,8 @@ title: Databricks valued at $188 billion as AI demand surges
 date: '2026-07-17'
 source: The Information
 url_original: null
-url_canonical: https://www.databricks.com/company/newsroom/press-releases/databricks-raising-strategic-round-funding-188-billion-valuation
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-19-daily-ai-news-digest.md
 content_hash: d48eb98fe2aaf0a3dcf5068395e3525ea338b92aba60d96aad4d47a1a7c7a643
 normalized_title_hash: 3cb6fd4dd81a83a0

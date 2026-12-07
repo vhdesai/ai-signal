@@ -4,8 +4,8 @@ title: Google Vids adds personal AI avatars and Gemini Omni video generation
 date: '2026-07-16'
 source: TechCrunch
 url_original: null
-url_canonical: https://techcrunch.com/2026/07/16/google-vids-now-lets-you-star-in-your-own-ai-videos/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-17-daily-ai-news-digest.md
 content_hash: 0e8e17fbbbc30dba46da9e7414f93e6ca57a628b6656471a76c79d7ce400b60d
 normalized_title_hash: 69a60710d49774ed

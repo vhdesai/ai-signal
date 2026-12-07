@@ -28,7 +28,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-30-anthropic-flags-chinese-z-ai-glm-5-3-as-having-elite-hacking
 - 2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur
-- 2026-10-07-anthropic-widens-access-to-ai-cyber-capabilities-for-vetted
+- 2026-12-04-ft-openai-and-anthropic-model-weight-security-rated-at-or-be
 embedding_id: 2026-09-30-anthropic-warns-china-s-glm-5-3-has-elite-hacking-ability-fb
 event_name: ''
 ---
@@ -42,5 +42,5 @@ SCMP reports Anthropic formally warned that Zhipu’s GLM-5.3 demonstrates elite
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[Huawei]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-30-anthropic-flags-chinese-z-ai-glm-5-3-as-having-elite-hacking]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-10-07-anthropic-widens-access-to-ai-cyber-capabilities-for-vetted]]
+**Related:** [[2026-09-30-anthropic-flags-chinese-z-ai-glm-5-3-as-having-elite-hacking]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-12-04-ft-openai-and-anthropic-model-weight-security-rated-at-or-be]]
 <!-- graph:end -->

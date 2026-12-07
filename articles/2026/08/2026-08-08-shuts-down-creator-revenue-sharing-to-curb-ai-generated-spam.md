@@ -22,6 +22,7 @@ related_article_ids:
 - 2026-07-20-youtube-clarifies-monetization-rules-for-ai-generated-and-lo
 - 2026-07-17-patreon-blocks-ai-training-bots-instead-of-relying-on-robots
 - 2026-07-31-snapchat-stops-rewarding-fully-ai-generated-spotlight-videos
+- 2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene
 embedding_id: 2026-08-08-shuts-down-creator-revenue-sharing-to-curb-ai-generated-spam
 event_name: ''
 ---
@@ -34,5 +35,5 @@ X is winding down its Creator Revenue Sharing program on September 7, 2026 and r
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-07-20-youtube-clarifies-monetization-rules-for-ai-generated-and-lo]] · [[2026-07-17-patreon-blocks-ai-training-bots-instead-of-relying-on-robots]] · [[2026-07-31-snapchat-stops-rewarding-fully-ai-generated-spotlight-videos]]
+**Related:** [[2026-07-20-youtube-clarifies-monetization-rules-for-ai-generated-and-lo]] · [[2026-07-17-patreon-blocks-ai-training-bots-instead-of-relying-on-robots]] · [[2026-07-31-snapchat-stops-rewarding-fully-ai-generated-spotlight-videos]] · [[2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene]]
 <!-- graph:end -->

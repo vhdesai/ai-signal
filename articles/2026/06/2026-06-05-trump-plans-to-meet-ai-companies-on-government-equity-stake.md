@@ -4,8 +4,8 @@ title: Trump Plans to Meet AI Companies on Government Equity-Stake Proposal
 date: '2026-06-05'
 source: Politico; NOTUS; Forbes
 url_original: null
-url_canonical: https://www.cnbc.com/2026/06/05/trump-open-ai-altman-stake.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-06_070333_Inbox_Daily AI News Digest – June 6,
   2026.md
 content_hash: c389e7cc7aa20a7277a02adde5b38a849761fa89dc49f0be816f0de35ba3358b

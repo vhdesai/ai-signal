@@ -5,7 +5,7 @@ date: '2026-12-03'
 source: 'Source: Microsoft AI Blog'
 url_original: https://microsoft.ai/news/mai-transcribe-2-5/
 url_canonical: https://microsoft.ai/news/mai-transcribe-2-5/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-04_060028_Inbox_Daily AI News Digest - December
   4, 2026.md
 content_hash: 3c9d20e8d128d69c8f78993e486a5c0199913470c815726720bc661dbcfdf97c

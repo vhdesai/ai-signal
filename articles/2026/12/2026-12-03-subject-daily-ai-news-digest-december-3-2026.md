@@ -29,11 +29,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-06-daily-ai-news-digest-december-6-2026
 - 2026-12-02-daily-ai-news-digest-december-2-2026
 - 2026-06-27-daily-ai-news-digest-june-27-2026
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
 - 2026-07-14-subject-daily-ai-news-digest-july-14-2026
-- 2026-11-07-daily-ai-news-digest-november-9-2026
 embedding_id: 2026-12-03-subject-daily-ai-news-digest-december-3-2026
 event_name: ''
 ---
@@ -47,5 +47,5 @@ Security dominated the last 24 hours: eight major AI and cloud providers jointly
 
 **Entities:** [[Amazon]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Perplexity]] · [[Salesforce]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-02-daily-ai-news-digest-december-2-2026]] · [[2026-06-27-daily-ai-news-digest-june-27-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]] · [[2026-11-07-daily-ai-news-digest-november-9-2026]]
+**Related:** [[2026-12-06-daily-ai-news-digest-december-6-2026]] · [[2026-12-02-daily-ai-news-digest-december-2-2026]] · [[2026-06-27-daily-ai-news-digest-june-27-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]]
 <!-- graph:end -->

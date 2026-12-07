@@ -4,8 +4,8 @@ title: Trump and Xi Discuss AI Guardrails as Nvidia Chip Export Policy Remains U
 date: '2026-05-15'
 source: The AI Track
 url_original: null
-url_canonical: https://www.cnbc.com/2025/12/03/nvidias-jensen-huang-talks-chip-controls-with-trump-hits-regulation.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-26_070548_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 5f174a8c74f6659430e433cb35b45769453471bc2ceaef34156848c385b1f2b9

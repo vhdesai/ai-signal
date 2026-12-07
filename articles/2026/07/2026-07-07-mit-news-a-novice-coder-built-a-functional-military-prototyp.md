@@ -5,8 +5,8 @@ title: 'MIT News: a novice coder built a functional military prototype via chatb
 date: '2026-07-07'
 source: MIT News
 url_original: null
-url_canonical: https://www.ll.mit.edu/news/airman-explores-whether-novice-coders-can-develop-ai-programs-military-applications
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-08_064841_Inbox_Daily AI News Digest - July 8,
   2026.md
 content_hash: a88650f98592f932b8ed08aa3890a3f8b55aac41d6fdab6849de5e3b2353b456

@@ -4,8 +4,8 @@ title: '"Negation neglect" research probes how LLMs handle reversed factual stat
 date: '2026-05-29'
 source: Research coverage
 url_original: null
-url_canonical: https://arxiv.org/abs/2605.13829
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-29_075712_Inbox_Daily AI News Digest –– May 29,
   2026.md
 content_hash: 2e9df1d84d65be4a606814476a94c634d142249128ca080b5fe031752681ed46
@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-05-02-a-new-arxiv-preprint-demonstrates-that-the-internal-geometri
 - 2026-05-28-fine-tuning-dynamics-of-in-context-factual-recall-in-transfo
 - 2026-11-30-adversarial-tests-expose-limits-of-model-unlearning
+- 2026-12-04-google-s-commitment-tuning-trains-reasoning-models-without-a
 - 2026-04-06-researchers-from-mit-and-the-university-of-washington-publis
-- 2026-09-21-johns-hopkins-llms-return-weaker-writing-for-woman-coded-pro
 embedding_id: 2026-05-29-negation-neglect-research-probes-how-llms-handle-reversed-fa
 event_name: ''
 ---
@@ -37,5 +37,5 @@ work on "negation neglect" examines whether large language models correctly inte
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-02-a-new-arxiv-preprint-demonstrates-that-the-internal-geometri]] · [[2026-05-28-fine-tuning-dynamics-of-in-context-factual-recall-in-transfo]] · [[2026-11-30-adversarial-tests-expose-limits-of-model-unlearning]] · [[2026-04-06-researchers-from-mit-and-the-university-of-washington-publis]] · [[2026-09-21-johns-hopkins-llms-return-weaker-writing-for-woman-coded-pro]]
+**Related:** [[2026-05-02-a-new-arxiv-preprint-demonstrates-that-the-internal-geometri]] · [[2026-05-28-fine-tuning-dynamics-of-in-context-factual-recall-in-transfo]] · [[2026-11-30-adversarial-tests-expose-limits-of-model-unlearning]] · [[2026-12-04-google-s-commitment-tuning-trains-reasoning-models-without-a]] · [[2026-04-06-researchers-from-mit-and-the-university-of-washington-publis]]
 <!-- graph:end -->

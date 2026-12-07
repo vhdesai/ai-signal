@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-11-09-expanding-teen-account-protections-to-teens-around-the-world
 - 2026-08-27-meta-s-18b-child-safety-settlement-rests-on-unproven-age-ver
 - 2026-07-16-meta-says-it-will-alert-parents-when-teens-show-distress-in
+- 2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in
 - 2026-11-09-meta-expands-ai-age-estimation-worldwide-as-washington-press
-- 2026-10-11-chatgpt-for-teens-puts-openai-s-age-aware-safeguards-into-th
 embedding_id: 2026-06-02-meta-expands-teen-content-settings-globally
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Meta said it is rolling out stricter teen content controls more broadly across m
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-09-expanding-teen-account-protections-to-teens-around-the-world]] · [[2026-08-27-meta-s-18b-child-safety-settlement-rests-on-unproven-age-ver]] · [[2026-07-16-meta-says-it-will-alert-parents-when-teens-show-distress-in]] · [[2026-11-09-meta-expands-ai-age-estimation-worldwide-as-washington-press]] · [[2026-10-11-chatgpt-for-teens-puts-openai-s-age-aware-safeguards-into-th]]
+**Related:** [[2026-11-09-expanding-teen-account-protections-to-teens-around-the-world]] · [[2026-08-27-meta-s-18b-child-safety-settlement-rests-on-unproven-age-ver]] · [[2026-07-16-meta-says-it-will-alert-parents-when-teens-show-distress-in]] · [[2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in]] · [[2026-11-09-meta-expands-ai-age-estimation-worldwide-as-washington-press]]
 <!-- graph:end -->

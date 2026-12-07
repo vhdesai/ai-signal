@@ -21,9 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept
+- 2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele
 - 2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk
 - 2026-12-04-december-4-2026-neurips-blog
-- 2026-07-21-deezer-says-more-than-half-of-daily-uploads-are-ai-generated
+- 2026-12-04-bair-heads-to-neurips-2026-with-224-papers
 embedding_id: 2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80
 event_name: ''
 ---
@@ -36,5 +37,5 @@ The track received 3,757 valid submissions, compared with 2,064 for last year's 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept]] · [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-04-december-4-2026-neurips-blog]] · [[2026-07-21-deezer-says-more-than-half-of-daily-uploads-are-ai-generated]]
+**Related:** [[2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-04-december-4-2026-neurips-blog]] · [[2026-12-04-bair-heads-to-neurips-2026-with-224-papers]]
 <!-- graph:end -->

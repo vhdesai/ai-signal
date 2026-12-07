@@ -21,10 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in
+- 2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks
 - 2026-12-01-december-2-2026-cio-dive
 - 2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d
 - 2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a
-- 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
 embedding_id: 2026-12-01-cisa-warns-ai-agent-attack-frameworks-are-hitting-u-s-agenci
 event_name: ''
 ---
@@ -37,5 +38,5 @@ CISA published guidance naming ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeA
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-01-december-2-2026-cio-dive]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]] · [[2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]]
+**Related:** [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in]] · [[2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks]] · [[2026-12-01-december-2-2026-cio-dive]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]] · [[2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a]]
 <!-- graph:end -->

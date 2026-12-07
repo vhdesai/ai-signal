@@ -24,8 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-04-nvidia-and-crowdstrike-develop-new-cybersecurity-ai-models
 - 2026-09-02-nvidia-and-crowdstrike-develop-new-cybersecurity-ai-models
+- 2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks
+- 2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in
 - 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
-- 2026-09-01-nvidia-and-crowdstrike-deepen-partnership-on-agentic-cyberse
 embedding_id: 2026-10-29-crowdstrike-details-ai-driven-espionage-scaled-across-200-pl
 event_name: ''
 ---
@@ -39,5 +40,5 @@ CrowdStrike reports the VAPOR PANDA group used an AI-driven framework, ARTEX, re
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-04-nvidia-and-crowdstrike-develop-new-cybersecurity-ai-models]] · [[2026-09-02-nvidia-and-crowdstrike-develop-new-cybersecurity-ai-models]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-09-01-nvidia-and-crowdstrike-deepen-partnership-on-agentic-cyberse]]
+**Related:** [[2026-09-04-nvidia-and-crowdstrike-develop-new-cybersecurity-ai-models]] · [[2026-09-02-nvidia-and-crowdstrike-develop-new-cybersecurity-ai-models]] · [[2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks]] · [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]]
 <!-- graph:end -->

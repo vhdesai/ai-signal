@@ -4,8 +4,8 @@ title: Applied Computing raises $20 million for an oil-and-gas foundation model
 date: '2026-07-16'
 source: TechCrunch
 url_original: null
-url_canonical: https://techcrunch.com/2026/07/15/applied-computing-wants-to-give-oil-and-gas-operators-an-ai-model-for-the-entire-plant/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-16-daily-ai-news-digest.md
 content_hash: edbda47863f3618852eaafa122b208ab49c5f02be4eb4d3870ca9384bc171fef
 normalized_title_hash: 334d2dcc1d94140f

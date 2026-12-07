@@ -5,8 +5,8 @@ title: 'Amazon CTO: enterprises are shifting to cheaper open-source models to cu
 date: '2026-07-10'
 source: Fortune
 url_original: null
-url_canonical: https://fortune.com/2026/07/10/amazon-cto-companies-shifting-toward-cheaper-opensource-ai-models-werner-vogels/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-10_061000_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: bf17b262689f33ab66b001725f3c55218a80631a6d559ae4ed8cac727d76a62f

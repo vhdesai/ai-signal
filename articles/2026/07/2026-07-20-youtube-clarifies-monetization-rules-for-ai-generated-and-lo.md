@@ -4,8 +4,8 @@ title: YouTube clarifies monetization rules for AI-generated and low-quality con
 date: '2026-07-20'
 source: TechCrunch
 url_original: null
-url_canonical: https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-21-daily-ai-news-digest.md
 content_hash: b9891a2b21bc752d88be7e571afbe0b6be92abd46a6f28881038f02018a27050
 normalized_title_hash: 82a364295f0a7def
@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-05-youtube-cuts-fully-ai-generated-music-out-of-subscription-ro
 - 2026-08-01-techcrunch-reports-that-snap-updated-spotlight-monetization
 - 2026-05-27-hot-youtube-to-automatically-label-ai-generated-videos
 - 2026-07-17-patreon-blocks-ai-training-bots-instead-of-relying-on-robots
-- 2026-07-31-snapchat-stops-rewarding-fully-ai-generated-spotlight-videos
 embedding_id: 2026-07-20-youtube-clarifies-monetization-rules-for-ai-generated-and-lo
 event_name: ''
 ---
@@ -37,5 +37,5 @@ TechCrunch reports that YouTube clarified its policies around AI-generated and l
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-01-techcrunch-reports-that-snap-updated-spotlight-monetization]] · [[2026-05-27-hot-youtube-to-automatically-label-ai-generated-videos]] · [[2026-07-17-patreon-blocks-ai-training-bots-instead-of-relying-on-robots]] · [[2026-07-31-snapchat-stops-rewarding-fully-ai-generated-spotlight-videos]]
+**Related:** [[2026-12-05-youtube-cuts-fully-ai-generated-music-out-of-subscription-ro]] · [[2026-08-01-techcrunch-reports-that-snap-updated-spotlight-monetization]] · [[2026-05-27-hot-youtube-to-automatically-label-ai-generated-videos]] · [[2026-07-17-patreon-blocks-ai-training-bots-instead-of-relying-on-robots]]
 <!-- graph:end -->

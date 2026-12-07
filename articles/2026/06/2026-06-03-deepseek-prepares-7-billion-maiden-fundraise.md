@@ -4,8 +4,8 @@ title: DeepSeek Prepares $7 Billion Maiden Fundraise
 date: '2026-06-03'
 source: Reuters; CNBC; PYMNTS
 url_original: null
-url_canonical: https://www.cnbc.com/2026/06/03/deepseek-slated-to-draw-7-billion-in-maiden-fundraising-sources-say.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-03_060035_Daily-AI-News-Digest.md
 content_hash: 241575d8bb431231f64e6d1177229e0e20e53307762a6d1f9492350067e9b5a7
 normalized_title_hash: f9375cceb6229fb4

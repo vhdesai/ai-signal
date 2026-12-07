@@ -5,8 +5,8 @@ title: 'Reports: Gemini 3.5 Pro Targets July 17 GA After Full Rebuild; DeepSeek 
 date: '2026-07-08'
 source: Tech Times
 url_original: null
-url_canonical: https://www.techtimes.com/articles/319877/20260708/gemini-35-pro-targets-july-17-deepseeks-july-24-deadline-hits-developers-now.htm
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-08_060736_Inbox_Daily AI News Digest - July 8,
   2026.md
 content_hash: 81c464a9c6424ea7ebfe151009e027aa1566ebca2f7e3169274f1474bb5924ee

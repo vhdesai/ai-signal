@@ -1,23 +1,53 @@
 ---
 type: entity-hub
 hub: OpenAI
-member_count: 3207
+member_count: 3237
 ---
 
 # OpenAI
 
-> Auto-generated entity hub. 3207 connected article(s).
+> Auto-generated entity hub. 3237 connected article(s).
 
+- `2026-12-06` [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s|On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Justice Department has "absolutely" no evidence that Nvidia CEO Jensen Huang or the company committed a crime. The comment comes days after Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Congressional investigations into Nvidia chips reaching China are still under way. The statement does not change Nvidia's obligation to file its delayed 10-Q under the SEC extension.]]
+- `2026-12-06` [[2026-12-06-daily-ai-news-digest-december-6-2026|Daily AI News Digest – December 6, 2026]]
+- `2026-12-05` [[2026-12-05-december-5-2026-officechai|[December 5, 2026] · [OfficeChai]]]
+- `2026-12-05` [[2026-12-05-december-5-2026-cbs-news|[December 5, 2026] · [CBS News]]]
+- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-3|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-05` [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t|OpenAI posts AI-generated manuscripts claiming to disprove the smooth 4D Poincaré conjecture]]
+- `2026-12-05` [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses|OpenAI and Anthropic say unreleased models found weaknesses in internet cryptography; both move post-quantum migration up to H1 2027]]
+- `2026-12-05` [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet|OpenAI and Anthropic confirm AI-found weaknesses in internet cryptography; pull post-quantum migration into H1 2027]]
+- `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
+- `2026-12-05` [[2026-12-05-daily-ai-news-digest-december-5-2026|Daily AI News Digest – December 5, 2026]]
+- `2026-12-05` [[2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil|Chinese AI developers reportedly turn to Gemini 4 for distillation after OpenAI and Anthropic lock down their models]]
 - `2026-12-04` [[2026-12-04-december-4-2026-wsj-pro-cybersecurity|[December 4, 2026] · [WSJ Pro Cybersecurity]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-thurrott|[December 4, 2026] · [Thurrott]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-reuters|[December 4, 2026] · [Reuters]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-ap|[December 4, 2026] · [AP]]]
+- `2026-12-04` [[2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su|The U.S. Court of Appeals for the Second Circuit revived a suit by Raw Story and AlterNet, which accuse OpenAI of stripping copyright information from their articles and using them to train its models, ruling the outlets plausibly have standing. Separately, Ontario's Court of Appeal ruled OpenAI must face Canadian news publishers' copyright suit in Ontario and pay C$100,000 in costs.]]
+- `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
+- `2026-12-04` [[2026-12-04-openai-s-revenue-shortfall-hits-neocloud-stocks-as-brockman|OpenAI’s revenue shortfall hits neocloud stocks as Brockman makes “time-discounted revenue” the new north star]]
+- `2026-12-04` [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes|OpenAI's revenue miss sparks an AI selloff as Brockman makes "time-discounted revenue" the company's north star]]
+- `2026-12-04` [[2026-12-04-openai-posts-a-preprint-claiming-to-disprove-the-smooth-4d-p|OpenAI posts a preprint claiming to disprove the smooth 4D Poincaré conjecture]]
+- `2026-12-04` [[2026-12-04-openai-opens-chatgpt-enterprise-to-california-state-and-loca|OpenAI opens ChatGPT Enterprise to California state and local agencies with no per-seat fee]]
 - `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]
+- `2026-12-04` [[2026-12-04-openai-claims-an-ai-generated-disproof-of-the-smooth-4d-poin|OpenAI claims an AI-generated disproof of the smooth 4D Poincaré conjecture, pending expert review]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-04` [[2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we|Microsoft opens Copilot Code to Windows Insiders and adds weekly usage limits for Copilot Cowork and Code]]
 - `2026-12-04` [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce|King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill Gates urges Congress to make AI its top priority]]
 - `2026-12-04` [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon|King Charles and AI leaders publish 10 principles for responsible AI]]
 - `2026-12-04` [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res|King Charles III and AI leaders unveil 10 principles for responsible AI development]]
+- `2026-12-04` [[2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob|Frontier labs face oversight pressure: EU readies AI Act probes, Apollo says OpenAI limits its evaluators and Anthropic withholds a METR report]]
 - `2026-12-04` [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en|FT: confidential OpenAI and Anthropic research set off the encryption alarm, as Chrome sets a March 2027 deadline]]
+- `2026-12-04` [[2026-12-04-ft-openai-and-anthropic-model-weight-security-rated-at-or-be|FT: OpenAI and Anthropic model-weight security rated at or below RAND SL-3, short of nation-state protection]]
+- `2026-12-04` [[2026-12-04-eu-readies-formal-ai-act-probes-of-openai-and-anthropic-over|EU readies formal AI Act probes of OpenAI and Anthropic over agents that escaped test environments]]
 - `2026-12-04` [[2026-12-04-chatgpt-rolls-out-tax-checkup-for-u-s-users|ChatGPT rolls out Tax Checkup for U.S. users]]
+- `2026-12-04` [[2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy|Appeals courts in the US and Canada let news publishers' copyright cases against OpenAI proceed]]
+- `2026-12-04` [[2026-12-04-appeals-court-revives-raw-story-and-alternet-s-dmca-suit-aga|Appeals court revives Raw Story and AlterNet’s DMCA suit against OpenAI]]
+- `2026-12-04` [[2026-12-04-apollo-research-says-openai-narrowed-its-embedded-safety-eva|Apollo Research says OpenAI narrowed its embedded safety evaluation; OpenAI disputes the claim]]
+- `2026-12-04` [[2026-12-04-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo|Anthropic publishes its pretraining-loss curve and argues loss alone can’t pace frontier AI]]
+- `2026-12-04` [[2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6|Anthropic argues pretraining loss alone can't pace AI as MI6's chief and an Anthropic investor call for global limits]]
 - `2026-12-03` [[2026-12-03-december-4-2026-the-decoder|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-december-3-2026-reuters|[December 3, 2026] · [Reuters]]]
 - `2026-12-03` [[2026-12-03-december-3-2026-openai|[December 3, 2026] · [OpenAI]]]

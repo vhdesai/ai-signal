@@ -4,8 +4,8 @@ title: Apple sues OpenAI over alleged trade-secret theft tied to its AI hardware
 date: '2026-07-12'
 source: Forbes
 url_original: null
-url_canonical: https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-12_062259_Inbox_Daily AI News Digest - July 12,
   2026.md
 content_hash: 68e9e99f9b026224e2906f25684bdc92203ecefd67d27eef3007c35b32117f13

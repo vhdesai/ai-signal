@@ -5,8 +5,8 @@ title: PC motherboard sales are forecast to decline more than 25% year-over-year
 date: '2026-05-09'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://www.tomshardware.com/pc-components/motherboards/motherboard-sales-collapse-by-more-than-25-percent-as-chipmakers-strangle-enthusiast-pc-market-to-build-more-ai-chips-asus-projected-to-sell-5-million-fewer-boards-in-2025-gigabyte-msi-and-asrock-also-expected-to-see-reduced-sales-numbers
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-09_071239_Inbox_Daily AI News Digest – May 9, 2026.md
 content_hash: 2d1b922db8e91ba3fcdcb2e6a709f26fe88ba6c5b60a244c1c5134d0080e82e8
 normalized_title_hash: ae6117c7aff044e6

@@ -4,8 +4,8 @@ title: Sakana AI proposes DiffusionBlocks for modular denoising networks
 date: '2026-05-28'
 source: MarkTechPost
 url_original: null
-url_canonical: https://sakana.ai/diffusion-blocks/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-28_080341_Inbox_Daily AI News Digest –– May 28,
   2026.md
 content_hash: 7a79230ec9fcc401258e8c19c5bce6eb6cf142eb5a6c2b9f083a889a11239023
@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-05-11-sakana-ai-nvidia-introduce-twell-20-5-inference-and-21-9-tra
 - 2026-05-07-sakana-ai-trains-7b-model-to-orchestrate-gpt-5-claude-and-ge
 - 2026-05-29-nara-noise-aware-lora-for-parameter-efficient-fine-tuning-of
-- 2026-05-29-nara-introduces-noise-aware-lora-for-parameter-efficient-fin
+- 2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k
 embedding_id: 2026-05-28-sakana-ai-proposes-diffusionblocks-for-modular-denoising-net
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Sakana AI proposed DiffusionBlocks, a block-wise training framework that convert
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-11-sakana-ai-nvidia-introduce-twell-20-5-inference-and-21-9-tra]] · [[2026-05-07-sakana-ai-trains-7b-model-to-orchestrate-gpt-5-claude-and-ge]] · [[2026-05-29-nara-noise-aware-lora-for-parameter-efficient-fine-tuning-of]] · [[2026-05-29-nara-introduces-noise-aware-lora-for-parameter-efficient-fin]]
+**Related:** [[2026-05-11-sakana-ai-nvidia-introduce-twell-20-5-inference-and-21-9-tra]] · [[2026-05-07-sakana-ai-trains-7b-model-to-orchestrate-gpt-5-claude-and-ge]] · [[2026-05-29-nara-noise-aware-lora-for-parameter-efficient-fine-tuning-of]] · [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k]]
 <!-- graph:end -->

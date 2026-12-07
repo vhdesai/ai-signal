@@ -1,17 +1,43 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 5793
+member_count: 5819
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 5793 connected article(s).
+> Auto-generated topic hub. 5819 connected article(s).
 
+- `2026-12-06` [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s|On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Justice Department has "absolutely" no evidence that Nvidia CEO Jensen Huang or the company committed a crime. The comment comes days after Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Congressional investigations into Nvidia chips reaching China are still under way. The statement does not change Nvidia's obligation to file its delayed 10-Q under the SEC extension.]]
+- `2026-12-06` [[2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in|Meta said on Sunday it has blocked 1,536,000 Facebook and Instagram accounts belonging to Australians under 16 since the country's ban took effect in December 2025, about double its August count. The AFR reports that Meta relies on AI signals, such as an account going quiet during school hours, to identify likely minors. Australia's online safety regulator has found that many teens still keep or regain access.]]
+- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-05` [[2026-12-05-december-4-2026-cnbc|[December 4, 2026] · [CNBC]]]
+- `2026-12-05` [[2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene|YouTube stops paying subscription royalties on fully AI-generated songs and adds AI voice-clone detection]]
+- `2026-12-05` [[2026-12-05-youtube-cuts-fully-ai-generated-music-out-of-subscription-ro|YouTube cuts fully AI-generated music out of subscription royalty payouts]]
+- `2026-12-05` [[2026-12-05-pebble-s-75-index-01-ring-button-to-record-ai-note-taking-wi|Pebble's $75 Index 01 ring: button-to-record AI note-taking with agent hand-off]]
+- `2026-12-05` [[2026-12-05-huang-s-house-transcript-i-do-not-recall-138-times-as-commit|Huang's House transcript: "I do not recall" 138 times as committee chairs push for export-control legislation]]
+- `2026-12-05` [[2026-12-05-house-releases-jensen-huang-testimony-transcript-i-do-not-re|House releases Jensen Huang testimony transcript: “I do not recall” 138 times]]
+- `2026-12-05` [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use|Google's Antigravity coding tool passes 5 million weekly users; Gemini quotas reset for everyone]]
+- `2026-12-05` [[2026-12-05-daily-ai-news-digest-december-5-2026|Daily AI News Digest – December 5, 2026]]
+- `2026-12-05` [[2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil|Chinese AI developers reportedly turn to Gemini 4 for distillation after OpenAI and Anthropic lock down their models]]
+- `2026-12-05` [[2026-12-05-bitcoin-has-halved-in-a-month-as-ai-driven-encryption-fears|Bitcoin has halved in a month as AI-driven encryption fears spread]]
+- `2026-12-04` [[2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge|data center bond drought pushes developers to pricier bridge loans as TeraWulf readies a $5 billion bond for Anthropic]]
+- `2026-12-04` [[2026-12-04-december-5-2026-the-decoder|[December 5, 2026] · [The Decoder]]]
+- `2026-12-04` [[2026-12-04-december-4-2026-thurrott|[December 4, 2026] · [Thurrott]]]
 - `2026-12-04` [[2026-12-04-december-3-2026-techcrunch-2|[December 3, 2026] · [TechCrunch]]]
 - `2026-12-04` [[2026-12-04-december-3-2026-techcrunch|[December 3, 2026] · [TechCrunch]]]
+- `2026-12-04` [[2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su|The U.S. Court of Appeals for the Second Circuit revived a suit by Raw Story and AlterNet, which accuse OpenAI of stripping copyright information from their articles and using them to train its models, ruling the outlets plausibly have standing. Separately, Ontario's Court of Appeal ruled OpenAI must face Canadian news publishers' copyright suit in Ontario and pay C$100,000 in costs.]]
+- `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]
+- `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c|TSMC breaks ground on its fifth Arizona fab with Trump and chip CEOs, as Huang stays away]]
+- `2026-12-04` [[2026-12-04-openai-s-revenue-shortfall-hits-neocloud-stocks-as-brockman|OpenAI’s revenue shortfall hits neocloud stocks as Brockman makes “time-discounted revenue” the new north star]]
+- `2026-12-04` [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes|OpenAI's revenue miss sparks an AI selloff as Brockman makes "time-discounted revenue" the company's north star]]
+- `2026-12-04` [[2026-12-04-openai-opens-chatgpt-enterprise-to-california-state-and-loca|OpenAI opens ChatGPT Enterprise to California state and local agencies with no per-seat fee]]
 - `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]
+- `2026-12-04` [[2026-12-04-nvidia-delays-its-quarterly-filing-discloses-material-weakne|Nvidia delays its quarterly filing, discloses material weaknesses, and its shares fall 7.8%]]
+- `2026-12-04` [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn|Nvidia delays its quarterly filing and admits material weaknesses as Huang's closed-door transcript is released]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
+- `2026-12-04` [[2026-12-04-minimax-details-forge-v2-0-the-rl-system-that-scaled-agentic|MiniMax details Forge V2.0, the RL system that scaled agentic training to 3T parameters on 10,000 accelerators]]
+- `2026-12-04` [[2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we|Microsoft opens Copilot Code to Windows Insiders and adds weekly usage limits for Copilot Cowork and Code]]
 - `2026-12-04` [[2026-12-04-chatgpt-rolls-out-tax-checkup-for-u-s-users|ChatGPT rolls out Tax Checkup for U.S. users]]
 - `2026-12-03` [[2026-12-03-december-4-2026-the-decoder|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-december-3-2026-reuters|[December 3, 2026] · [Reuters]]]

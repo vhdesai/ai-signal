@@ -4,8 +4,8 @@ title: Sam Altman Admits Token Costs Are “a Huge Issue”; Rules Out 2026 Elec
 date: '2026-06-03'
 source: Tom’s Hardware; Axios; Bloomberg; Business Insider
 url_original: null
-url_canonical: https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-ceo-sam-altman-admits-ai-token-costs-are-becoming-a-huge-issue-company-seeks-improved-value-as-overspending-becomes-a-meme
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-04_072143_Inbox_Daily AI News Digest – June 4,
   2026 (Updated).md
 content_hash: 302d64ae0ad3b884941652b0d46b797bf37831a843875150bf3e61278d32defc

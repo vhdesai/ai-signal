@@ -24,11 +24,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil
 - 2026-09-09-us-government-accuses-six-chinese-ai-firms-of-large-scale-mo
 - 2026-09-11-combinator-s-garry-tan-urges-us-open-weight-labs-to-distill
 - 2026-08-05-bytedance-founder-rules-out-distillation-on-ai-models
 - 2026-09-12-chinese-ai-labs-reportedly-extracted-190m-claude-exchanges-a
-- 2026-09-09-nsa-cisa-and-fbi-name-six-chinese-labs-over-industrial-scale
 embedding_id: 2026-12-02-gemini-becomes-chinese-labs-hottest-distillation-target-afte
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Chinese AI developers are rushing to extract capabilities from Google's Gemini 4
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-09-us-government-accuses-six-chinese-ai-firms-of-large-scale-mo]] · [[2026-09-11-combinator-s-garry-tan-urges-us-open-weight-labs-to-distill]] · [[2026-08-05-bytedance-founder-rules-out-distillation-on-ai-models]] · [[2026-09-12-chinese-ai-labs-reportedly-extracted-190m-claude-exchanges-a]] · [[2026-09-09-nsa-cisa-and-fbi-name-six-chinese-labs-over-industrial-scale]]
+**Related:** [[2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil]] · [[2026-09-09-us-government-accuses-six-chinese-ai-firms-of-large-scale-mo]] · [[2026-09-11-combinator-s-garry-tan-urges-us-open-weight-labs-to-distill]] · [[2026-08-05-bytedance-founder-rules-out-distillation-on-ai-models]] · [[2026-09-12-chinese-ai-labs-reportedly-extracted-190m-claude-exchanges-a]]
 <!-- graph:end -->

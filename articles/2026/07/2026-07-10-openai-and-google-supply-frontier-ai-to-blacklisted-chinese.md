@@ -5,8 +5,8 @@ title: OpenAI and Google supply frontier AI to blacklisted Chinese firms via Sin
 date: '2026-07-10'
 source: The Next Web
 url_original: null
-url_canonical: https://thenextweb.com/news/openai-google-ai-china-singapore-export-controls
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-12_065854_Inbox_Daily AI News Digest - July 12,
   2026.md
 content_hash: 749c00a0239627e96aa54d4a3b3a2fc03ab9039486b655aa501dbe568f71fab8

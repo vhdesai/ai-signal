@@ -5,8 +5,8 @@ title: The real danger of AI isn't that it's wrong — it's that it could make u
 date: '2026-07-11'
 source: Business Insider
 url_original: null
-url_canonical: https://dnyuz.com/2026/07/11/the-real-danger-of-ai-isnt-that-its-wrong-its-that-it-could-make-us-stop-thinking-for-ourselves-a-professor-says/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-12_061123_Inbox_Daily AI News Digest - July 12,
   2026.md
 content_hash: 7713b0493e8c3c5c93528c5286dd584cd70a0ccdc15e7f6b398ea3510b47359d

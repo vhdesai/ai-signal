@@ -5,8 +5,8 @@ title: Anthropic Expands Claude Cowork to Web and Mobile, Adds Microsoft 365 Wri
 date: '2026-07-07'
 source: MacRumors
 url_original: null
-url_canonical: https://claude.com/resources/articles/cowork-web-mobile
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-08_074536_Inbox_Daily AI News Digest - July 8,
   2026.md
 content_hash: 853c46818636653f462995f51ed0a425104c76b75bf0bd63073c646e0864e539

@@ -5,8 +5,8 @@ title: DeepSeek cut V4-Pro prices 75% — but agentic token consumption undercut
 date: '2026-07-12'
 source: VentureBeat
 url_original: https://venturebeat.com/orchestration/deepseek-cut-prices-75-the-100x-problem-remains
-url_canonical: https://saassentinel.com/news/deepseek-made-its-75-price-cut-permanent-saas-vendors-still-face-a-margin-crisis
-url_status: repaired
+url_canonical: https://venturebeat.com/orchestration/deepseek-cut-prices-75-the-100x-problem-remains
+url_status: broken
 digest_source: digests\raw\2026-07-13_060615_Inbox_Daily AI News Digest - July 13,
   2026.md
 content_hash: a6edf47a59afd5d20f501381bb5e5ed0a332ba0f9cad1a0df742c034ea44e7da

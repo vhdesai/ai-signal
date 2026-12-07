@@ -4,8 +4,8 @@ title: Big Tech’s AI debt load doubles to $350 billion
 date: '2026-07-10'
 source: Yahoo Finance
 url_original: null
-url_canonical: https://finance.yahoo.com/technology/articles/big-tech-doubled-debt-350-194625784.html?fr=sycsrp_catchall
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-10_061000_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: a703dffc929365cbe0105e940f9413056746a4ceb469e7fa3ca0ac4f470c3821

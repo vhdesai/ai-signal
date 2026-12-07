@@ -4,8 +4,8 @@ title: ClickUp mass layoff signals the next wave of AI-driven workforce restruct
 date: '2026-05-25'
 source: TechCrunch
 url_original: https://www.marktechpost.com/
-url_canonical: https://www.techsuggest.io/blog/clickups-mass-layoff-shows-how-ai-is-rewriting-the-future-of-work/
-url_status: repaired
+url_canonical: https://www.marktechpost.com/
+url_status: broken
 digest_source: digests\raw\2026-05-26_071231_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 5aef7fcf91838ae385cf4f26a26cd98ae81e1622460a2a30bb34fb3722527d08

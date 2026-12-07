@@ -4,8 +4,8 @@ title: Venture Capital Concentrates on AI "Bottlenecks" — $3.37B in 10 Rounds
 date: '2026-06-22'
 source: TechStartups
 url_original: null
-url_canonical: https://techstartups.com/2026/08/06/venture-capital-startup-funding-roundup-august-6-2026-bessemer-venture-partners-gates-frontier-general-atlantic-google-ventures-gradient-ventures-menlo-ventures-y-combinator-more/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-23_070000_Final-Daily-AI-News-Digest.md
 content_hash: 6b86f2d061c78281dc5122a1daf45cf915937c64645051fa78c52bfab98e296f
 normalized_title_hash: 6c06a41e31cd8119

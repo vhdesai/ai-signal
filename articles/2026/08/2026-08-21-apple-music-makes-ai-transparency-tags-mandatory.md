@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-21-apple-music-will-label-ai-generated-songs-with-disclosure-ta
 - 2026-08-20-apple-music-to-apply-visible-made-with-ai-labels-to-generate
 - 2026-07-13-record-companies-push-streaming-platforms-to-label-ai-genera
-- 2026-08-11-spotify-will-label-ai-persona-profiles-and-exclude-them-from
+- 2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene
 embedding_id: 2026-08-21-apple-music-makes-ai-transparency-tags-mandatory
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Apple has told distribution partners that AI transparency tags are now required 
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-21-apple-music-will-label-ai-generated-songs-with-disclosure-ta]] · [[2026-08-20-apple-music-to-apply-visible-made-with-ai-labels-to-generate]] · [[2026-07-13-record-companies-push-streaming-platforms-to-label-ai-genera]] · [[2026-08-11-spotify-will-label-ai-persona-profiles-and-exclude-them-from]]
+**Related:** [[2026-08-21-apple-music-will-label-ai-generated-songs-with-disclosure-ta]] · [[2026-08-20-apple-music-to-apply-visible-made-with-ai-labels-to-generate]] · [[2026-07-13-record-companies-push-streaming-platforms-to-label-ai-genera]] · [[2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene]]
 <!-- graph:end -->

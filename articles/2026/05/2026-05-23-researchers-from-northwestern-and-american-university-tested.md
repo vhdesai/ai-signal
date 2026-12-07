@@ -5,8 +5,8 @@ title: Researchers from Northwestern and American University tested ChatGPT-5, G
 date: '2026-05-23'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://www.livemint.com/technology/tech-news/researchers-asked-chatgpt-gemini-and-claude-which-jobs-are-most-exposed-to-ai-the-chatbots-wildly-diagree-11778476586377.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-23_071015_Inbox_Daily AI News Digest – May 23,
   2026.md
 content_hash: 95443c7b45041e5e91dadbbbfb7bc4c749ad215d83bc4861fce5c9783180d536

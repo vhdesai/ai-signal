@@ -5,8 +5,8 @@ title: GPT-5.5 is OpenAI's most capable and first ground-up retrained model sinc
 date: '2026-05-23'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://openai.com/index/gpt-6-astra/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-23_071015_Inbox_Daily AI News Digest – May 23,
   2026.md
 content_hash: 1e98bee70e0c9862879d0e921865e311adc1643f2bbab4f20ecf999c5909b533

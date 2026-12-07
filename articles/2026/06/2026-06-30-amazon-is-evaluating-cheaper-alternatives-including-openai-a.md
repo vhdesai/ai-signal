@@ -5,8 +5,8 @@ title: Amazon is evaluating cheaper alternatives — including OpenAI — after 
 date: '2026-06-30'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://thenextweb.com/news/amazon-anthropic-token-pricing-openai-alternative
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-30_062533_Inbox_Daily AI News Digest - June 30,
   2026.md
 content_hash: 81318896fb9fcc5a4c727158e8b23a74c962e62cabf64baf232ddb04e7706460

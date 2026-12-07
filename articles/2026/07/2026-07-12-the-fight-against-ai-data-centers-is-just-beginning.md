@@ -4,8 +4,8 @@ title: The fight against AI data centers is just beginning
 date: '2026-07-12'
 source: The Verge
 url_original: null
-url_canonical: https://www.theverge.com/column/963346/ai-data-centers-fight
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-12_061123_Inbox_Daily AI News Digest - July 12,
   2026.md
 content_hash: 39cd8baf8806e0310997f05f9afcfd56144786acf2708d1cd4c415fdbcc0860e

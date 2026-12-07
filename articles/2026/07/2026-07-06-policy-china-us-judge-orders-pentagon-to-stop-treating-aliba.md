@@ -5,8 +5,8 @@ title: Policy China US judge orders Pentagon to stop treating Alibaba as a "Chin
 date: '2026-07-06'
 source: Daily AI News Digest
 url_original: null
-url_canonical: https://www.engadget.com/2208232/alibaba-gets-a-reprieve-from-us-chinese-military-ban/
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-07-06_060841_Inbox_Daily AI News Digest - July 6,
   2026.md
 content_hash: 8e9aa75796ae3530e62f7dee4e727c73eac9f6f9aa3d04e0d064701a066c575a

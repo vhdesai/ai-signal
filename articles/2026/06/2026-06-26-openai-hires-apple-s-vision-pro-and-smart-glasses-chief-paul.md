@@ -5,8 +5,8 @@ title: OpenAI hires Apple's Vision Pro and smart-glasses chief Paul Meade for ha
 date: '2026-06-26'
 source: Bloomberg
 url_original: null
-url_canonical: https://www.techtimes.com/articles/319175/20260627/apple-vision-pro-hardware-chief-joins-openai-smart-glasses-deadline-looms.htm
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-06-27_092146_Inbox_Daily AI News Digest - June 27,
   2026.md
 content_hash: 5b60274ba1ce08df75bc16e28b87088751ec1ebd85471b16f370ac75616670c9

@@ -5,8 +5,8 @@ title: OpenBMB Releases MiniCPM-V 4.6 (1.3B) — Most Recent Model Ship as of To
 date: '2026-05-11'
 source: AI Flash Report
 url_original: null
-url_canonical: https://openbmb.cn/en/model/minicpm-v-4-5
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-05-12_070743_Inbox_Daily AI News Digest – May 12,
   2026.md
 content_hash: 8af5df3e6809abf4642c2c141a8cc38d1862d32f05755ee0a01feb055e0ebe39
