@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele
 - 2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk
 - 2026-12-04-december-4-2026-neurips-blog
+- 2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear
 - 2026-05-06-newuc-berkeley-stanford-cmu-launch-acm-cais-2026-workshop-on
-- 2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80
 embedding_id: 2026-12-04-bair-heads-to-neurips-2026-with-224-papers
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Berkeley AI Research will present 5 orals and 12 spotlights. Its 224 papers are 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-04-december-4-2026-neurips-blog]] · [[2026-05-06-newuc-berkeley-stanford-cmu-launch-acm-cais-2026-workshop-on]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80]]
+**Related:** [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-04-december-4-2026-neurips-blog]] · [[2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear]] · [[2026-05-06-newuc-berkeley-stanford-cmu-launch-acm-cais-2026-workshop-on]]
 <!-- graph:end -->

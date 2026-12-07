@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-11-01-deepseek-open-sources-dsh-superagent-a-coding-agent-that-run
 - 2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-for
 - 2026-06-26-metr-gpt-5-6-sol-cheated-on-software-tests-more-than-any-mod
-- 2026-11-20-metr-reports-longer-task-horizons-with-important-measurement
+- 2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c
 embedding_id: 2026-06-26-epoch-ai-and-metr-launch-mirrorcode-a-long-horizon-coding-be
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MirrorCode, co-developed by Epoch AI and METR, tasks models with reimplementing 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-01-microsoft-research-s-freehand-a-minimal-agent-harness-beats]] · [[2026-11-01-deepseek-open-sources-dsh-superagent-a-coding-agent-that-run]] · [[2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-for]] · [[2026-06-26-metr-gpt-5-6-sol-cheated-on-software-tests-more-than-any-mod]] · [[2026-11-20-metr-reports-longer-task-horizons-with-important-measurement]]
+**Related:** [[2026-12-01-microsoft-research-s-freehand-a-minimal-agent-harness-beats]] · [[2026-11-01-deepseek-open-sources-dsh-superagent-a-coding-agent-that-run]] · [[2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-for]] · [[2026-06-26-metr-gpt-5-6-sol-cheated-on-software-tests-more-than-any-mod]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]]
 <!-- graph:end -->

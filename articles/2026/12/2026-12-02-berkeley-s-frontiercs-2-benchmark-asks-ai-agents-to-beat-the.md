@@ -32,9 +32,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5
 - 2026-09-27-scientists-download-a-frontier-ai-model-into-a-self-driving
+- 2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c
 - 2026-07-14-subject-daily-ai-news-digest-july-14-2026
 - 2026-11-25-november-25-2026-the-decoder
-- 2026-11-17-november-18-2026-the-information
 embedding_id: 2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the
 event_name: ''
 ---
@@ -48,5 +48,5 @@ FrontierCS 2 turns 48 published papers across 13 computer science domains into t
 
 **Entities:** [[Google]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Perplexity]] · [[Salesforce]] · [[Snowflake]] · [[Tesla]]
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]] · [[2026-09-27-scientists-download-a-frontier-ai-model-into-a-self-driving]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]] · [[2026-11-25-november-25-2026-the-decoder]] · [[2026-11-17-november-18-2026-the-information]]
+**Related:** [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]] · [[2026-09-27-scientists-download-a-frontier-ai-model-into-a-self-driving]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]] · [[2026-11-25-november-25-2026-the-decoder]]
 <!-- graph:end -->

@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-05-02-the-u-s-department-of-defense-has-expanded-its-ai-infrastruc
 - 2026-06-29-a-chinese-cybersecurity-company-is-building-offensive-and-de
 - 2026-05-03-2026-u-s-ai-laws-update-federal-litigation-task-force-on-sta
-- 2026-08-13-hackers-deploy-fully-autonomous-ai-agents-to-attack-taiwan-g
+- 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 embedding_id: 2026-05-26-newly-released-u-s-law-enforcement-documents-show-dhs-the-fb
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Newly released U.S. law-enforcement documents show DHS, the FBI, and other feder
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-02-the-u-s-department-of-defense-has-expanded-its-ai-infrastruc]] · [[2026-06-29-a-chinese-cybersecurity-company-is-building-offensive-and-de]] · [[2026-05-03-2026-u-s-ai-laws-update-federal-litigation-task-force-on-sta]] · [[2026-08-13-hackers-deploy-fully-autonomous-ai-agents-to-attack-taiwan-g]]
+**Related:** [[2026-05-02-the-u-s-department-of-defense-has-expanded-its-ai-infrastruc]] · [[2026-06-29-a-chinese-cybersecurity-company-is-building-offensive-and-de]] · [[2026-05-03-2026-u-s-ai-laws-update-federal-litigation-task-force-on-sta]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]]
 <!-- graph:end -->

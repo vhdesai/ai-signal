@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-02-xai-launches-no-code-grok-voice-agent-builder
+- 2026-12-07-december-7-2026-techcrunch
 - 2026-10-24-new-block-s-dessa-brings-full-duplex-voice-ai-onto-local-har
+- 2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p
 - 2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model
-- 2026-10-24-block-unveils-a-local-full-duplex-voice-model-for-real-time
-- 2026-09-24-apple-research-compresses-streaming-neural-audio-encoders-fo
 embedding_id: 2026-04-23-nothing-ships-ai-native-dictation-tool-across-its-phones
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Nothing launched an on-device dictation feature powered by a small speech-to-tex
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-02-xai-launches-no-code-grok-voice-agent-builder]] · [[2026-10-24-new-block-s-dessa-brings-full-duplex-voice-ai-onto-local-har]] · [[2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model]] · [[2026-10-24-block-unveils-a-local-full-duplex-voice-model-for-real-time]] · [[2026-09-24-apple-research-compresses-streaming-neural-audio-encoders-fo]]
+**Related:** [[2026-07-02-xai-launches-no-code-grok-voice-agent-builder]] · [[2026-12-07-december-7-2026-techcrunch]] · [[2026-10-24-new-block-s-dessa-brings-full-duplex-voice-ai-onto-local-har]] · [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p]] · [[2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model]]
 <!-- graph:end -->

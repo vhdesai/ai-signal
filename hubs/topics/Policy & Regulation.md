@@ -1,21 +1,33 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2650
+member_count: 2662
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2650 connected article(s).
+> Auto-generated topic hub. 2662 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-wsj-pro-cybersecurity|[December 7, 2026] · [WSJ Pro Cybersecurity]]]
+- `2026-12-07` [[2026-12-07-december-7-2026-mit-technology-review|[December 7, 2026] · [MIT Technology Review]]]
+- `2026-12-07` [[2026-12-07-december-6-2026-nbc-news|[December 6, 2026] · [NBC News]]]
+- `2026-12-07` [[2026-12-07-the-white-house-faces-an-ai-and-cyber-policy-void-after-susi|The White House faces an AI and cyber policy "void" after Susie Wiles' exit, and a federal review delayed GPT-6.2]]
+- `2026-12-07` [[2026-12-07-the-stockholm-international-peace-research-institute-said-re|The Stockholm International Peace Research Institute said revenue among the world’s 100 largest arms companies rose 7.7% in 2025 to a record $766 billion, and US military-AI firms Anduril Industries and Palantir Technologies entered the ranking for the first time, among its fastest growers. Their debut underscores how AI-native defense companies are becoming core suppliers to militaries.]]
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-sam-altman-backs-government-control-of-ai-cryptography-resea|Sam Altman backs government control of AI cryptography research]]
+- `2026-12-07` [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing|Altman, Pachocki, Amodei and Senator Slotkin lay out competing plans to slow frontier AI]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
+- `2026-12-06` [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research|NSA weighs restrictions on AI-powered cryptography research]]
+- `2026-12-06` [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o|NSA weighs broad curbs on AI code-breaking research; Google, OpenAI and Anthropic have already paused work]]
 - `2026-12-06` [[2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in|Meta said on Sunday it has blocked 1,536,000 Facebook and Instagram accounts belonging to Australians under 16 since the country's ban took effect in December 2025, about double its August count. The AFR reports that Meta relies on AI signals, such as an account going quiet during school hours, to identify likely minors. Australia's online safety regulator has found that many teens still keep or regain access.]]
 - `2026-12-05` [[2026-12-05-december-5-2026-cbs-news|[December 5, 2026] · [CBS News]]]
 - `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-3|[December 4, 2026] · [TechCrunch]]]
 - `2026-12-05` [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses|OpenAI and Anthropic say unreleased models found weaknesses in internet cryptography; both move post-quantum migration up to H1 2027]]
-- `2026-12-05` [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet|OpenAI and Anthropic confirm AI-found weaknesses in internet cryptography; pull post-quantum migration into H1 2027]]
+- `2026-12-05` [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet|OpenAI and Anthropic confirm AI-found weaknesses in internet cryptography as the NSA weighs clearance rules for the research]]
 - `2026-12-05` [[2026-12-05-mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-ask|MI6 chief warns of “potentially catastrophic” AI risks and asks labs for independent testing before release]]
 - `2026-12-05` [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in|FBI: threat actors using agentic AI frameworks to automate intrusions against government and critical infrastructure]]
 - `2026-12-05` [[2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks|FBI warns attackers are using ARTEX and other AI frameworks to automate intrusions against critical infrastructure]]
+- `2026-12-05` [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew|FBI and CISA warn that attackers are using agentic AI frameworks to automate intrusions]]
 - `2026-12-05` [[2026-12-05-daily-ai-news-digest-december-5-2026|Daily AI News Digest – December 5, 2026]]
 - `2026-12-04` [[2026-12-04-december-4-2026-wsj-pro-cybersecurity|[December 4, 2026] · [WSJ Pro Cybersecurity]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-the-new-york-times|[December 4, 2026] · [The New York Times]]]

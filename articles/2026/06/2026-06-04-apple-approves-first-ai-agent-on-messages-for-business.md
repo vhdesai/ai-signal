@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-04-apple-approves-first-ai-agent-on-messages-for-business-platf
+- 2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si
 - 2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr
 - 2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m
 - 2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi
@@ -40,5 +41,5 @@ Apple approved Poke as the first AI agent on Messages for Business, enabling con
 
 **Entities:** [[Apple]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-06-04-apple-approves-first-ai-agent-on-messages-for-business-platf]] · [[2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr]] · [[2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m]] · [[2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi]]
+**Related:** [[2026-06-04-apple-approves-first-ai-agent-on-messages-for-business-platf]] · [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr]] · [[2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m]] · [[2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi]]
 <!-- graph:end -->

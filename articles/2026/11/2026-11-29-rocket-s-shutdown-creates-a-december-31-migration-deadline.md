@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p
 - 2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl
 - 2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund
+- 2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a
 - 2026-10-30-ollie-a-privacy-focused-ai-assistant-is-shutting-down
 embedding_id: 2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline
 event_name: ''
@@ -41,5 +42,5 @@ Published November 29, 2026 at 7:36 PST. AI application-building startup Rocket 
 
 **Entities:** [[Tencent]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p]] · [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl]] · [[2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund]] · [[2026-10-30-ollie-a-privacy-focused-ai-assistant-is-shutting-down]]
+**Related:** [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p]] · [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl]] · [[2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund]] · [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a]] · [[2026-10-30-ollie-a-privacy-focused-ai-assistant-is-shutting-down]]
 <!-- graph:end -->

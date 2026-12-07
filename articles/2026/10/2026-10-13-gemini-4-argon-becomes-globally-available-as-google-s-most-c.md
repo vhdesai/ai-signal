@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-10-01-google-deepmind-releases-gemini-4-argon-only-vetted-cybersec
 - 2026-09-30-google-releases-gemini-4-argon-calling-it-its-most-powerful
 - 2026-10-07-google-deepmind-frames-gemini-4-argon-as-its-next-frontier-i
+- 2026-12-05-december-5-2026-9to5google
 - 2026-05-27-gemini-3-5-flash-reaches-general-availability-as-default-ai
-- 2026-10-10-gemini-4-carbon-reportedly-matches-claude-opus-5-5-coding-pe
 embedding_id: 2026-10-13-gemini-4-argon-becomes-globally-available-as-google-s-most-c
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Google made Gemini 4 Argon available globally through its API, Gemini app, and G
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-01-google-deepmind-releases-gemini-4-argon-only-vetted-cybersec]] · [[2026-09-30-google-releases-gemini-4-argon-calling-it-its-most-powerful]] · [[2026-10-07-google-deepmind-frames-gemini-4-argon-as-its-next-frontier-i]] · [[2026-05-27-gemini-3-5-flash-reaches-general-availability-as-default-ai]] · [[2026-10-10-gemini-4-carbon-reportedly-matches-claude-opus-5-5-coding-pe]]
+**Related:** [[2026-10-01-google-deepmind-releases-gemini-4-argon-only-vetted-cybersec]] · [[2026-09-30-google-releases-gemini-4-argon-calling-it-its-most-powerful]] · [[2026-10-07-google-deepmind-frames-gemini-4-argon-as-its-next-frontier-i]] · [[2026-12-05-december-5-2026-9to5google]] · [[2026-05-27-gemini-3-5-flash-reaches-general-availability-as-default-ai]]
 <!-- graph:end -->

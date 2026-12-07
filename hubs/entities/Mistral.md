@@ -1,13 +1,15 @@
 ---
 type: entity-hub
 hub: Mistral
-member_count: 313
+member_count: 315
 ---
 
 # Mistral
 
-> Auto-generated entity hub. 313 connected article(s).
+> Auto-generated entity hub. 315 connected article(s).
 
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-03` [[2026-12-03-december-3-2026-unite-ai|[December 3, 2026] · [Unite.AI]]]
 - `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]

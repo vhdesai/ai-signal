@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-30-princeton-shadow-evaluations-ai-agents-fail-to-make-research
+- 2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c
 - 2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5
 - 2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut
 - 2026-08-06-frontier-agents-breach-security-boundaries-openai-meta-and-u
-- 2026-10-10-agent-sandbox-escape-narratives-intensify-scrutiny-of-autono
 embedding_id: 2026-07-30-can-ai-agents-conduct-open-ended-ai-research-early-evidence
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A 24-author study led by Princeton (Kirgis, Kapoor, Narayanan) introduces “sha
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-30-princeton-shadow-evaluations-ai-agents-fail-to-make-research]] · [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]] · [[2026-08-06-frontier-agents-breach-security-boundaries-openai-meta-and-u]] · [[2026-10-10-agent-sandbox-escape-narratives-intensify-scrutiny-of-autono]]
+**Related:** [[2026-07-30-princeton-shadow-evaluations-ai-agents-fail-to-make-research]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]] · [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]] · [[2026-08-06-frontier-agents-breach-security-boundaries-openai-meta-and-u]]
 <!-- graph:end -->

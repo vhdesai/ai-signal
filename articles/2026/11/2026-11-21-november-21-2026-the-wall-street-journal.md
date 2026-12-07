@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
 - 2026-11-14-november-15-2026-cnbc
 - 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
-- 2026-10-02-us-arrests-man-for-smuggling-nvidia-chips-to-china-bloomberg
+- 2026-12-07-december-7-2026-the-information
 embedding_id: 2026-11-21-november-21-2026-the-wall-street-journal
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A Wall Street Journal investigation identifies Li Ming, a Chinese national in Si
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-11-14-november-15-2026-cnbc]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-10-02-us-arrests-man-for-smuggling-nvidia-chips-to-china-bloomberg]]
+**Related:** [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-11-14-november-15-2026-cnbc]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-12-07-december-7-2026-the-information]]
 <!-- graph:end -->

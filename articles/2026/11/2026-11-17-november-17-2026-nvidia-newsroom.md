@@ -30,9 +30,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in
+- 2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h
 - 2026-11-08-november-9-2026-wall-street-journal-wsj-politics
 - 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
-- 2026-11-09-november-9-2026-dealbook
 embedding_id: 2026-11-17-november-17-2026-nvidia-newsroom
 event_name: ''
 ---
@@ -46,5 +46,5 @@ NVIDIA established a standing board committee for national security and export-c
 
 **Entities:** [[Alibaba]] · [[Apple]] · [[Databricks]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-08-november-9-2026-wall-street-journal-wsj-politics]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-11-09-november-9-2026-dealbook]]
+**Related:** [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h]] · [[2026-11-08-november-9-2026-wall-street-journal-wsj-politics]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]]
 <!-- graph:end -->

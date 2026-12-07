@@ -26,9 +26,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-02-gemini-becomes-chinese-labs-hottest-distillation-target-afte
+- 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
+- 2026-12-05-december-5-2026-9to5google
 - 2026-07-08-us-china-ai-split-hardens-as-openai-clears-gpt-5-6-for-publi
-- 2026-09-11-combinator-s-garry-tan-urges-us-open-weight-labs-to-distill
-- 2026-09-09-us-government-accuses-six-chinese-ai-firms-of-large-scale-mo
 embedding_id: 2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil
 event_name: ''
 ---
@@ -42,5 +42,5 @@ According to The Information, Chinese developers are trying to copy the capabili
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-02-gemini-becomes-chinese-labs-hottest-distillation-target-afte]] · [[2026-07-08-us-china-ai-split-hardens-as-openai-clears-gpt-5-6-for-publi]] · [[2026-09-11-combinator-s-garry-tan-urges-us-open-weight-labs-to-distill]] · [[2026-09-09-us-government-accuses-six-chinese-ai-firms-of-large-scale-mo]]
+**Related:** [[2026-12-02-gemini-becomes-chinese-labs-hottest-distillation-target-afte]] · [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]] · [[2026-12-05-december-5-2026-9to5google]] · [[2026-07-08-us-china-ai-split-hardens-as-openai-clears-gpt-5-6-for-publi]]
 <!-- graph:end -->

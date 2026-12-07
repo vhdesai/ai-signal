@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk
 - 2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele
 - 2026-12-04-december-4-2026-neurips-blog
-- 2026-12-04-bair-heads-to-neurips-2026-with-224-papers
+- 2026-12-07-ai-audit-agent-finds-only-8-of-100-neurips-2025-papers-have
 embedding_id: 2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Valid submissions grew from 21,575 in 2025 to 30,709. The program accepted 7,899
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80]] · [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-04-december-4-2026-neurips-blog]] · [[2026-12-04-bair-heads-to-neurips-2026-with-224-papers]]
+**Related:** [[2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80]] · [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-04-december-4-2026-neurips-blog]] · [[2026-12-07-ai-audit-agent-finds-only-8-of-100-neurips-2025-papers-have]]
 <!-- graph:end -->

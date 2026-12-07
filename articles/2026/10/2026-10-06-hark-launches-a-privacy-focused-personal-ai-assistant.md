@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-08-05-hark-unveils-handoff-a-low-cost-computer-use-agent
 - 2026-05-07-new-perplexity-personal-computer-now-generally-available-for
 - 2026-05-25-everyone-is-navigating-ai-security-in-real-time-even-google
+- 2026-12-07-december-7-2026-meta
 embedding_id: 2026-10-06-hark-launches-a-privacy-focused-personal-ai-assistant
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Hark released a personal assistant positioned as a privacy-first operating syste
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-06-hark-releases-an-ai-personal-assistant-focused-on-privacy-an]] · [[2026-08-05-hark-unveils-handoff-a-low-cost-computer-use-agent]] · [[2026-05-07-new-perplexity-personal-computer-now-generally-available-for]] · [[2026-05-25-everyone-is-navigating-ai-security-in-real-time-even-google]]
+**Related:** [[2026-10-06-hark-releases-an-ai-personal-assistant-focused-on-privacy-an]] · [[2026-08-05-hark-unveils-handoff-a-low-cost-computer-use-agent]] · [[2026-05-07-new-perplexity-personal-computer-now-generally-available-for]] · [[2026-05-25-everyone-is-navigating-ai-security-in-real-time-even-google]] · [[2026-12-07-december-7-2026-meta]]
 <!-- graph:end -->

@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: Samsung
-member_count: 100
+member_count: 104
 ---
 
 # Samsung
 
-> Auto-generated entity hub. 100 connected article(s).
+> Auto-generated entity hub. 104 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
+- `2026-12-07` [[2026-12-07-december-5-2026-wccftech|[December 5, 2026] · [Wccftech]]]
+- `2026-12-07` [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut|The AI compute market splits: neocloud spending forecast cut 40% while large GPU clusters command a premium]]
+- `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
 - `2026-11-20` [[2026-11-20-november-20-2026-dealbook|[November 20, 2026] · [DealBook]]]
 - `2026-11-16` [[2026-11-16-november-16-2026-pitchbook|[November 16, 2026] · [PitchBook]]]
 - `2026-11-16` [[2026-11-16-nvidia-s-open-checkbook-era-is-ending-as-its-slump-rattles-a|Nvidia's open-checkbook era is ending as its slump rattles Asia's chipmakers and lifts equal-weight funds]]

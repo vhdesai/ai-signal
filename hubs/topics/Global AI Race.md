@@ -1,15 +1,28 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 1974
+member_count: 1987
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 1974 connected article(s).
+> Auto-generated topic hub. 1987 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-the-information|[December 7, 2026] · [The Information]]]
+- `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
+- `2026-12-07` [[2026-12-07-december-7-2026-mit-technology-review|[December 7, 2026] · [MIT Technology Review]]]
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
+- `2026-12-07` [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo|NVIDIA's Nemotron-Cascade wins a NeurIPS Best Paper: a 14B model trained with domain-by-domain RL]]
+- `2026-12-07` [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing|Altman, Pachocki, Amodei and Senator Slotkin lay out competing plans to slow frontier AI]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
+- `2026-12-06` [[2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan-jo|Pressure on Nvidia widens: DOJ examines Alice Huang, Taiwan joins the server-diversion inquiry and Citi cuts its target]]
 - `2026-12-06` [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s|On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Justice Department has "absolutely" no evidence that Nvidia CEO Jensen Huang or the company committed a crime. The comment comes days after Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Congressional investigations into Nvidia chips reaching China are still under way. The statement does not change Nvidia's obligation to file its delayed 10-Q under the SEC extension.]]
+- `2026-12-06` [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav|Google's Gemini 4 revival: enterprise adoption grows, Antigravity reaches 5 million weekly users and distillers take aim]]
 - `2026-12-06` [[2026-12-06-daily-ai-news-digest-december-6-2026|Daily AI News Digest – December 6, 2026]]
+- `2026-12-06` [[2026-12-06-attorney-general-blanche-no-evidence-nvidia-or-jensen-huang|Attorney General Blanche: no evidence Nvidia or Jensen Huang broke the law, but export probes continue]]
+- `2026-12-05` [[2026-12-05-december-5-2026-9to5google|[December 5, 2026] · [9to5Google]]]
+- `2026-12-05` [[2026-12-05-softbank-quietly-bought-and-sold-a-megaspeed-linked-data-cen|SoftBank quietly bought and sold a Megaspeed-linked data center firm involved in Stargate]]
 - `2026-12-05` [[2026-12-05-mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-ask|MI6 chief warns of “potentially catastrophic” AI risks and asks labs for independent testing before release]]
 - `2026-12-05` [[2026-12-05-huang-s-house-transcript-i-do-not-recall-138-times-as-commit|Huang's House transcript: "I do not recall" 138 times as committee chairs push for export-control legislation]]
 - `2026-12-05` [[2026-12-05-house-releases-jensen-huang-testimony-transcript-i-do-not-re|House releases Jensen Huang testimony transcript: “I do not recall” 138 times]]

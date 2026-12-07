@@ -22,6 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merger
+- 2026-12-07-december-7-2026-dealbook-2
+- 2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi
 - 2026-11-13-november-12-2026-wall-street-journal
 - 2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti
 embedding_id: 2026-11-30-november-29-2026-the-wall-street-journal
@@ -37,5 +39,5 @@ The Wall Street Journal reports that SpaceX, which absorbed xAI and its Grok cha
 
 **Entities:** [[Tesla]] · [[xAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merger]] · [[2026-11-13-november-12-2026-wall-street-journal]] · [[2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti]]
+**Related:** [[2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merger]] · [[2026-12-07-december-7-2026-dealbook-2]] · [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi]] · [[2026-11-13-november-12-2026-wall-street-journal]] · [[2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti]]
 <!-- graph:end -->

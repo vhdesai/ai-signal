@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Palantir
-member_count: 249
+member_count: 252
 ---
 
 # Palantir
 
-> Auto-generated entity hub. 249 connected article(s).
+> Auto-generated entity hub. 252 connected article(s).
 
+- `2026-12-07` [[2026-12-07-the-stockholm-international-peace-research-institute-said-re|The Stockholm International Peace Research Institute said revenue among the world’s 100 largest arms companies rose 7.7% in 2025 to a record $766 billion, and US military-AI firms Anduril Industries and Palantir Technologies entered the ranking for the first time, among its fastest growers. Their debut underscores how AI-native defense companies are becoming core suppliers to militaries.]]
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]

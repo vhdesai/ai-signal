@@ -1,14 +1,16 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2117
+member_count: 2119
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2117 connected article(s).
+> Auto-generated topic hub. 2119 connected article(s).
 
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]
+- `2026-12-05` [[2026-12-05-softbank-quietly-bought-and-sold-a-megaspeed-linked-data-cen|SoftBank quietly bought and sold a Megaspeed-linked data center firm involved in Stargate]]
 - `2026-12-04` [[2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge|data center bond drought pushes developers to pricier bridge loans as TeraWulf readies a $5 billion bond for Anthropic]]
 - `2026-12-04` [[2026-12-04-december-4-2026-reuters|[December 4, 2026] · [Reuters]]]
 - `2026-12-04` [[2026-12-04-december-3-2026-dcd|[December 3, 2026] · [DCD]]]

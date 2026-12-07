@@ -1,14 +1,23 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1115
+member_count: 1124
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1115 connected article(s).
+> Auto-generated entity hub. 1124 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
+- `2026-12-07` [[2026-12-07-december-7-2026-meta|[December 7, 2026] · [Meta]]]
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-06` [[2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in|Meta said on Sunday it has blocked 1,536,000 Facebook and Instagram accounts belonging to Australians under 16 since the country's ban took effect in December 2025, about double its August count. The AFR reports that Meta relies on AI signals, such as an account going quiet during school hours, to identify likely minors. Australia's online safety regulator has found that many teens still keep or regain access.]]
+- `2026-12-06` [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil|Meta FAIR's Mini-Frontier-Lab benchmark finds AI agents still can't run frontier-grade LLM training]]
+- `2026-12-06` [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c|Meta FAIR open-sources Mini-Frontier-Lab: the best AI agent clears expert bars on AI research tasks only 3.4% of the time]]
+- `2026-12-06` [[2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier|Meta FAIR and university partners open-source Mini-Frontier-Lab: AI agents still cannot run frontier LLM training]]
+- `2026-12-06` [[2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents|Agent platforms jostle: Apple weighs an App Store for agents, Meta brings Muse to the EU and Cursor goes multiplayer]]
 - `2026-12-05` [[2026-12-05-pebble-s-75-index-01-ring-button-to-record-ai-note-taking-wi|Pebble's $75 Index 01 ring: button-to-record AI note-taking with agent hand-off]]
 - `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]

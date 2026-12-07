@@ -5,7 +5,7 @@ date: '2026-12-04'
 source: '[Windows Report]'
 url_original: https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/
 url_canonical: https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-12-05_070139_Final-Daily-AI-News-Digest.md
 content_hash: f73dcd1d5f1f28a4630590cc0dad92af3be9dd588b48293fe2b4000f98c94f47
 normalized_title_hash: 2f717cbf571f2718

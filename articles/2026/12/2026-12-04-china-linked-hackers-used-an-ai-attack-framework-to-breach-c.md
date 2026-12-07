@@ -24,9 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-04-december-4-2026-the-new-york-times
+- 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 - 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
 - 2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h
-- 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
+- 2026-12-07-december-6-2026-nbc-news
 embedding_id: 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Citing US officials, the New York Times reports that hackers tied to China are s
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-04-december-4-2026-the-new-york-times]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]]
+**Related:** [[2026-12-04-december-4-2026-the-new-york-times]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h]] · [[2026-12-07-december-6-2026-nbc-news]]
 <!-- graph:end -->

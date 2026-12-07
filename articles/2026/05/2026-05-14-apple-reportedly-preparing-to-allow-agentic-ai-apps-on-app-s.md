@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-app-store-and-agent-policy
 - 2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea
-- 2026-05-17-google-i-o-2026-may-19-20-expected-gemini-3-x-updates-google
-- 2026-05-15-replit-returns-to-iphone-app-store-with-agent-4-after-4-mont
-- 2026-05-17-openai-announced-codex-is-coming-to-mobile-may-14-extending
+- 2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si
+- 2026-12-06-apple-has-discussed-an-app-store-for-ai-agents
+- 2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents
 embedding_id: 2026-05-14-apple-reportedly-preparing-to-allow-agentic-ai-apps-on-app-s
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Apple reportedly preparing to allow agentic AI apps on App Store — Engadget, M
 
 **Entities:** [[Apple]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-app-store-and-agent-policy]] · [[2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea]] · [[2026-05-17-google-i-o-2026-may-19-20-expected-gemini-3-x-updates-google]] · [[2026-05-15-replit-returns-to-iphone-app-store-with-agent-4-after-4-mont]] · [[2026-05-17-openai-announced-codex-is-coming-to-mobile-may-14-extending]]
+**Related:** [[event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-app-store-and-agent-policy]] · [[2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea]] · [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents]] · [[2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents]]
 <!-- graph:end -->

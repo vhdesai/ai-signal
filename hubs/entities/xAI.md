@@ -1,13 +1,19 @@
 ---
 type: entity-hub
 hub: xAI
-member_count: 486
+member_count: 492
 ---
 
 # xAI
 
-> Auto-generated entity hub. 486 connected article(s).
+> Auto-generated entity hub. 492 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-dealbook-2|[December 7, 2026] · [DealBook]]]
+- `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
+- `2026-12-06` [[2026-12-06-harvard-study-only-2-9-of-us-consumers-pay-for-a-major-gen-a|Harvard study: only 2.9% of US consumers pay for a major gen-AI service, and retention is weak]]
+- `2026-12-06` [[2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua|Harvard study: only 2.9% of U.S. consumers pay for AI, and annual subscriber retention runs 20–45%]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
 - `2026-12-02` [[2026-12-02-daily-ai-news-digest-december-2-2026|Daily AI News Digest – December 2, 2026]]

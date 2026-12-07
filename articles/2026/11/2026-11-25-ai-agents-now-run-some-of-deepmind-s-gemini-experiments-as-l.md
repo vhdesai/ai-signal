@@ -32,9 +32,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l
 - 2026-11-25-november-25-2026-the-decoder
+- 2026-12-05-december-5-2026-9to5google
 - 2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev
 - 2026-08-03-google-deepmind-frames-gemini-robotics-2-as-a-step-toward-ph
-- 2026-05-09-google-deepmind-published-detailed-results-for-alphaevolve-a
 embedding_id: 2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l
 event_name: ''
 ---
@@ -48,5 +48,5 @@ Google DeepMind VP of Research Koray Kavukcuoglu, who leads Gemini development, 
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Huawei]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l]] · [[2026-11-25-november-25-2026-the-decoder]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-08-03-google-deepmind-frames-gemini-robotics-2-as-a-step-toward-ph]] · [[2026-05-09-google-deepmind-published-detailed-results-for-alphaevolve-a]]
+**Related:** [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l]] · [[2026-11-25-november-25-2026-the-decoder]] · [[2026-12-05-december-5-2026-9to5google]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-08-03-google-deepmind-frames-gemini-robotics-2-as-a-step-toward-ph]]
 <!-- graph:end -->

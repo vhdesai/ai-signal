@@ -5,7 +5,7 @@ date: '2026-09-22'
 source: Microsoft On the Issues / Axios
 url_original: https://blogs.microsoft.com/on-the-issues/2026/09/22/disrupting-eviltokens-the-ai-chatbot-built-for-cybercrime/
 url_canonical: https://blogs.microsoft.com/on-the-issues/2026/09/22/disrupting-eviltokens-the-ai-chatbot-built-for-cybercrime/
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-09-23_060328_Inbox_Daily AI News Digest - September
   23, 2026.md
 content_hash: 30908d698b423125bc1089fb8ab72cd227221fd3ff24b42eb9a725626a9958d9
@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-09-23-microsoft-seizes-eviltokens-ai-powered-phishing-service-used
 - 2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc
 - 2026-10-06-axios-ai-tools-are-flooding-underground-cybercrime-markets
+- 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 - 2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co
-- 2026-12-01-december-2-2026-cio-dive
 embedding_id: 2026-09-22-microsoft-disrupts-eviltokens-an-ai-native-cybercrime-servic
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft's Digital Crimes Unit executed a court-authorized takedown of the infr
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-23-microsoft-seizes-eviltokens-ai-powered-phishing-service-used]] · [[2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc]] · [[2026-10-06-axios-ai-tools-are-flooding-underground-cybercrime-markets]] · [[2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co]] · [[2026-12-01-december-2-2026-cio-dive]]
+**Related:** [[2026-09-23-microsoft-seizes-eviltokens-ai-powered-phishing-service-used]] · [[2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc]] · [[2026-10-06-axios-ai-tools-are-flooding-underground-cybercrime-markets]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co]]
 <!-- graph:end -->

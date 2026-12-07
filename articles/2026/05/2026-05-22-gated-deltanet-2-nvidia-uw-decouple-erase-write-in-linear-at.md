@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-05-24-nvidia-ai-releases-gated-deltanet-2-linear-attention-layer-d
 - 2026-05-24-nvidia-ai-releases-gated-deltanet-2-for-efficient-long-conte
 - 2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42
-- 2026-04-23-cornell-and-purdue-publish-work-on-energy-efficient-attentio
+- 2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo
 embedding_id: 2026-05-22-gated-deltanet-2-nvidia-uw-decouple-erase-write-in-linear-at
 event_name: ''
 ---
@@ -38,5 +38,5 @@ NVIDIA Research and University of Washington's Yejin Choi introduce Gated DeltaN
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-24-nvidia-releases-gated-deltanet-2-linear-attention-with-decou]] · [[2026-05-24-nvidia-ai-releases-gated-deltanet-2-linear-attention-layer-d]] · [[2026-05-24-nvidia-ai-releases-gated-deltanet-2-for-efficient-long-conte]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-04-23-cornell-and-purdue-publish-work-on-energy-efficient-attentio]]
+**Related:** [[2026-05-24-nvidia-releases-gated-deltanet-2-linear-attention-with-decou]] · [[2026-05-24-nvidia-ai-releases-gated-deltanet-2-linear-attention-layer-d]] · [[2026-05-24-nvidia-ai-releases-gated-deltanet-2-for-efficient-long-conte]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]]
 <!-- graph:end -->

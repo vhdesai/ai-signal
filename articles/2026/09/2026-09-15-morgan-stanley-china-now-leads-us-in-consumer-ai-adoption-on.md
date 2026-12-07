@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-09-28-wsj-ai-usage-reaches-18-8-of-working-age-population-as-meta
 - 2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos
 - 2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of
-- 2026-03-31-ai-adoption-up-ai-trust-down-widening-gap-among-u-s-users
-- 2026-05-27-china-increasingly-retaining-its-top-ai-talent-at-home
+- 2026-12-06-harvard-study-only-2-9-of-us-consumers-pay-for-a-major-gen-a
+- 2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua
 embedding_id: 2026-09-15-morgan-stanley-china-now-leads-us-in-consumer-ai-adoption-on
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Morgan Stanley's new survey finds 80% of Chinese respondents used AI for persona
 
 **Entities:** [[Alibaba]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-28-wsj-ai-usage-reaches-18-8-of-working-age-population-as-meta]] · [[2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos]] · [[2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of]] · [[2026-03-31-ai-adoption-up-ai-trust-down-widening-gap-among-u-s-users]] · [[2026-05-27-china-increasingly-retaining-its-top-ai-talent-at-home]]
+**Related:** [[2026-09-28-wsj-ai-usage-reaches-18-8-of-working-age-population-as-meta]] · [[2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos]] · [[2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of]] · [[2026-12-06-harvard-study-only-2-9-of-us-consumers-pay-for-a-major-gen-a]] · [[2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua]]
 <!-- graph:end -->

@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-13-venturebeat-survey-shows-openai-ahead-among-agent-platform-r
 - 2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth
+- 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
 - 2026-08-11-gemini-app-crosses-1-billion-monthly-active-users
 - 2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci
-- 2026-11-09-chatgpt-s-growth-rebounds-as-it-holds-more-than-81-of-chatbo
 embedding_id: 2026-10-05-new-survey-puts-google-first-as-primary-ai-platform-with-sam
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google leads the survey’s primary-platform responses at 48%, combining Gemini 
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-13-venturebeat-survey-shows-openai-ahead-among-agent-platform-r]] · [[2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth]] · [[2026-08-11-gemini-app-crosses-1-billion-monthly-active-users]] · [[2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci]] · [[2026-11-09-chatgpt-s-growth-rebounds-as-it-holds-more-than-81-of-chatbo]]
+**Related:** [[2026-10-13-venturebeat-survey-shows-openai-ahead-among-agent-platform-r]] · [[2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth]] · [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]] · [[2026-08-11-gemini-app-crosses-1-billion-monthly-active-users]] · [[2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci]]
 <!-- graph:end -->

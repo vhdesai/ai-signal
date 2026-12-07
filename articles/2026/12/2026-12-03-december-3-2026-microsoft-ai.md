@@ -5,7 +5,7 @@ date: '2026-12-03'
 source: '[SiliconANGLE]'
 url_original: https://microsoft.ai/news/mai-transcribe-2-5/
 url_canonical: https://microsoft.ai/news/mai-transcribe-2-5/
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-12-04_070234_Final-Daily-AI-News-Digest.md
 content_hash: ea4b44c357981b5e2c9275da95c4243df37b1d3503aeb04f4cdb5cfd63ecc280
 normalized_title_hash: 5ce6eb6761c508c8

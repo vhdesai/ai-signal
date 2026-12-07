@@ -1,13 +1,14 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1529
+member_count: 1530
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1529 connected article(s).
+> Auto-generated topic hub. 1530 connected article(s).
 
+- `2026-12-06` [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a|Vibe-coding startup Anything shuts down its AI app builder a year after a $100M valuation]]
 - `2026-12-04` [[2026-12-04-december-3-2026-techcrunch-2|[December 3, 2026] · [TechCrunch]]]
 - `2026-12-04` [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes|OpenAI's revenue miss sparks an AI selloff as Brockman makes "time-discounted revenue" the company's north star]]
 - `2026-12-04` [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt|OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks, as Anthropic heads into the Nasdaq-100]]

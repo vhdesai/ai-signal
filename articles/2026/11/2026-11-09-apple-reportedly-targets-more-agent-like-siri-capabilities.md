@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-01-in-a-wired-interview-summarized-by-techcrunch-new-apple-ceo
+- 2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si
 - 2026-08-03-apple-s-long-delayed-siri-ai-overhaul-finally-ships
 - 2026-06-08-apple-unveils-siri-ai-ios-27-and-comprehensive-apple-intelli
 - event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-strategic-implications
-- 2026-05-27-apple-s-ios-27-siri-overhaul-and-ai-features-previewed
 embedding_id: 2026-11-09-apple-reportedly-targets-more-agent-like-siri-capabilities
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A report citing Bloomberg says Apple aims to add agent-style capabilities to Sir
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-01-in-a-wired-interview-summarized-by-techcrunch-new-apple-ceo]] · [[2026-08-03-apple-s-long-delayed-siri-ai-overhaul-finally-ships]] · [[2026-06-08-apple-unveils-siri-ai-ios-27-and-comprehensive-apple-intelli]] · [[event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-strategic-implications]] · [[2026-05-27-apple-s-ios-27-siri-overhaul-and-ai-features-previewed]]
+**Related:** [[2026-11-01-in-a-wired-interview-summarized-by-techcrunch-new-apple-ceo]] · [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-08-03-apple-s-long-delayed-siri-ai-overhaul-finally-ships]] · [[2026-06-08-apple-unveils-siri-ai-ios-27-and-comprehensive-apple-intelli]] · [[event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-strategic-implications]]
 <!-- graph:end -->

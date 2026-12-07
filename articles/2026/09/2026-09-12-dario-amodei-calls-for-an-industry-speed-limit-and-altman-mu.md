@@ -26,8 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-12-amodei-publishes-pace-the-frontier-plan-altman-musk-and-hass
 - 2026-09-20-is-the-ai-industry-really-ready-to-slow-down
+- 2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing
 - 2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an
-- 2026-09-20-techcrunch-is-the-ai-industry-really-ready-to-slow-down
 embedding_id: 2026-09-12-dario-amodei-calls-for-an-industry-speed-limit-and-altman-mu
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Amodei’s essay “We Must Pace the Frontier” proposes three steps to slow ca
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-12-amodei-publishes-pace-the-frontier-plan-altman-musk-and-hass]] · [[2026-09-20-is-the-ai-industry-really-ready-to-slow-down]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]] · [[2026-09-20-techcrunch-is-the-ai-industry-really-ready-to-slow-down]]
+**Related:** [[2026-09-12-amodei-publishes-pace-the-frontier-plan-altman-musk-and-hass]] · [[2026-09-20-is-the-ai-industry-really-ready-to-slow-down]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]]
 <!-- graph:end -->

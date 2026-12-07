@@ -1,13 +1,18 @@
 ---
 type: entity-hub
 hub: Tesla
-member_count: 72
+member_count: 77
 ---
 
 # Tesla
 
-> Auto-generated entity hub. 72 connected article(s).
+> Auto-generated entity hub. 77 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
+- `2026-12-07` [[2026-12-07-december-7-2026-dealbook-2|[December 7, 2026] · [DealBook]]]
+- `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
+- `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
+- `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
 - `2026-12-02` [[2026-12-02-tesla-scraps-its-ai4-5-self-driving-chip-after-memory-bandwi|Tesla scraps its AI4.5 self-driving chip after memory bandwidth problems]]
 - `2026-12-02` [[2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex-an|Musk's Terafab chip venture blurs the line between SpaceX and Tesla as delays threaten its timeline]]
 - `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]

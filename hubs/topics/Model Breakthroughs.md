@@ -1,15 +1,31 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 4062
+member_count: 4078
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 4062 connected article(s).
+> Auto-generated topic hub. 4078 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-techcrunch|[December 7, 2026] · [TechCrunch]]]
+- `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
+- `2026-12-07` [[2026-12-07-the-stockholm-international-peace-research-institute-said-re|The Stockholm International Peace Research Institute said revenue among the world’s 100 largest arms companies rose 7.7% in 2025 to a record $766 billion, and US military-AI firms Anduril Industries and Palantir Technologies entered the ranking for the first time, among its fastest growers. Their debut underscores how AI-native defense companies are becoming core suppliers to militaries.]]
+- `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
+- `2026-12-07` [[2026-12-07-neurips-awards-sejnowski-hinton-prize-to-deepmind-s-2017-cat|NeurIPS awards Sejnowski-Hinton Prize to DeepMind's 2017 "catastrophic forgetting" paper]]
+- `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
+- `2026-12-07` [[2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear|NeurIPS 2026 names four main-track Best Papers, spanning learning theory, RL reasoning, representation geometry and MIT conservation AI]]
+- `2026-12-07` [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo|NVIDIA's Nemotron-Cascade wins a NeurIPS Best Paper: a 14B model trained with domain-by-domain RL]]
+- `2026-12-07` [[2026-12-07-mit-led-movebench-wins-neurips-evaluations-datasets-track-mi|MIT-led MoveBench wins NeurIPS Evaluations & Datasets track; Microsoft Research–Stanford study on fragile bias evaluations is runner-up]]
+- `2026-12-07` [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p|Cohere releases open-weight Transcribe 2 and a 450-million-parameter Nano model for consumer devices]]
+- `2026-12-07` [[2026-12-07-ai-audit-agent-finds-only-8-of-100-neurips-2025-papers-have|AI audit agent finds only 8 of 100 NeurIPS 2025 papers have code for every tracked result]]
 - `2026-12-06` [[2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in|Meta said on Sunday it has blocked 1,536,000 Facebook and Instagram accounts belonging to Australians under 16 since the country's ban took effect in December 2025, about double its August count. The AFR reports that Meta relies on AI signals, such as an account going quiet during school hours, to identify likely minors. Australia's online safety regulator has found that many teens still keep or regain access.]]
+- `2026-12-06` [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil|Meta FAIR's Mini-Frontier-Lab benchmark finds AI agents still can't run frontier-grade LLM training]]
+- `2026-12-06` [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c|Meta FAIR open-sources Mini-Frontier-Lab: the best AI agent clears expert bars on AI research tasks only 3.4% of the time]]
+- `2026-12-06` [[2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier|Meta FAIR and university partners open-source Mini-Frontier-Lab: AI agents still cannot run frontier LLM training]]
 - `2026-12-06` [[2026-12-06-daily-ai-news-digest-december-6-2026|Daily AI News Digest – December 6, 2026]]
+- `2026-12-06` [[2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol|An anonymous 4.5-million-line Lean proof claims a 60-year-old geometry result as DeepMind formalizes about 28,000 papers]]
+- `2026-12-05` [[2026-12-05-december-6-2026-officechai|[December 6, 2026] · [OfficeChai]]]
 - `2026-12-05` [[2026-12-05-december-5-2026-officechai|[December 5, 2026] · [OfficeChai]]]
 - `2026-12-05` [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t|OpenAI posts AI-generated manuscripts claiming to disprove the smooth 4D Poincaré conjecture]]
 - `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]

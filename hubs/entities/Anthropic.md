@@ -1,19 +1,37 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 2863
+member_count: 2881
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 2863 connected article(s).
+> Auto-generated entity hub. 2881 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-wsj-pro-cybersecurity|[December 7, 2026] · [WSJ Pro Cybersecurity]]]
+- `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
+- `2026-12-07` [[2026-12-07-december-7-2026-mit-technology-review|[December 7, 2026] · [MIT Technology Review]]]
+- `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
+- `2026-12-07` [[2026-12-07-anthropic-pays-bloomsbury-9-3m-first-instalment-from-the-aut|Anthropic pays Bloomsbury $9.3M first instalment from the authors' copyright settlement]]
+- `2026-12-07` [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing|Altman, Pachocki, Amodei and Senator Slotkin lay out competing plans to slow frontier AI]]
+- `2026-12-06` [[2026-12-06-december-6-2026-the-information|[December 6, 2026] · [The Information]]]
+- `2026-12-06` [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen|Wall Street split on whether newly public Anthropic will generate or burn cash]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
+- `2026-12-06` [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research|NSA weighs restrictions on AI-powered cryptography research]]
+- `2026-12-06` [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o|NSA weighs broad curbs on AI code-breaking research; Google, OpenAI and Anthropic have already paused work]]
+- `2026-12-06` [[2026-12-06-harvard-study-only-2-9-of-us-consumers-pay-for-a-major-gen-a|Harvard study: only 2.9% of US consumers pay for a major gen-AI service, and retention is weak]]
+- `2026-12-06` [[2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua|Harvard study: only 2.9% of U.S. consumers pay for AI, and annual subscriber retention runs 20–45%]]
+- `2026-12-06` [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav|Google's Gemini 4 revival: enterprise adoption grows, Antigravity reaches 5 million weekly users and distillers take aim]]
 - `2026-12-06` [[2026-12-06-daily-ai-news-digest-december-6-2026|Daily AI News Digest – December 6, 2026]]
+- `2026-12-06` [[2026-12-06-anthropic-has-generated-5-65-billion-in-cash-this-year-as-op|Anthropic has generated $5.65 billion in cash this year as OpenAI braces for a $45 billion burn]]
 - `2026-12-05` [[2026-12-05-december-5-2026-cbs-news|[December 5, 2026] · [CBS News]]]
+- `2026-12-05` [[2026-12-05-december-5-2026-9to5google|[December 5, 2026] · [9to5Google]]]
 - `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-3|[December 4, 2026] · [TechCrunch]]]
 - `2026-12-05` [[2026-12-05-december-4-2026-techcrunch|[December 4, 2026] · [TechCrunch]]]
 - `2026-12-05` [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses|OpenAI and Anthropic say unreleased models found weaknesses in internet cryptography; both move post-quantum migration up to H1 2027]]
-- `2026-12-05` [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet|OpenAI and Anthropic confirm AI-found weaknesses in internet cryptography; pull post-quantum migration into H1 2027]]
+- `2026-12-05` [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet|OpenAI and Anthropic confirm AI-found weaknesses in internet cryptography as the NSA weighs clearance rules for the research]]
 - `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
 - `2026-12-05` [[2026-12-05-daily-ai-news-digest-december-5-2026|Daily AI News Digest – December 5, 2026]]
 - `2026-12-05` [[2026-12-05-clay-institute-holds-off-on-millennium-prize-money-for-the-c|Clay Institute holds off on Millennium Prize money for the Claude-assisted Riemann Hypothesis proof]]

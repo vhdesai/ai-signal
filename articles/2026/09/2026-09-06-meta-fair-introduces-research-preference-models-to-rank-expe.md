@@ -24,7 +24,8 @@ related_article_ids:
 - 2026-09-06-meta-fair-oxford-and-ucl-rank-ml-experiments-before-spending
 - 2026-09-06-meta-fair-oxford-and-ucl-introduce-research-preference-model
 - 2026-09-06-meta-fair-introduces-research-preference-models-to-rank-ml-e
-- 2026-06-29-stanford-ai-hiring-tools-show-racial-bias-that-hides-job-by
+- 2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil
+- 2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier
 embedding_id: 2026-09-06-meta-fair-introduces-research-preference-models-to-rank-expe
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Meta FAIR, with Oxford and UCL, released AI Research Preference Models — froze
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-06-meta-fair-oxford-and-ucl-rank-ml-experiments-before-spending]] · [[2026-09-06-meta-fair-oxford-and-ucl-introduce-research-preference-model]] · [[2026-09-06-meta-fair-introduces-research-preference-models-to-rank-ml-e]] · [[2026-06-29-stanford-ai-hiring-tools-show-racial-bias-that-hides-job-by]]
+**Related:** [[2026-09-06-meta-fair-oxford-and-ucl-rank-ml-experiments-before-spending]] · [[2026-09-06-meta-fair-oxford-and-ucl-introduce-research-preference-model]] · [[2026-09-06-meta-fair-introduces-research-preference-models-to-rank-ml-e]] · [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil]] · [[2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier]]
 <!-- graph:end -->

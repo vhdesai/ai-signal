@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-26-ai-infrastructure-financing-gets-creative-as-projected-needs
+- 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
 - 2026-09-22-opinion-why-america-s-ai-dream-is-failing-to-launch-130b-of
 - 2026-04-04-microsoft-announced-a-10-billion-ai-infrastructure-commitmen
-- 2026-11-06-november-6-2026-reuters
 embedding_id: 2026-11-05-microsoft-spent-5b-less-than-expected-on-ai-infrastructure-l
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft spent $5B less than expected on AI infrastructure last quarter. Satell
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-26-ai-infrastructure-financing-gets-creative-as-projected-needs]] · [[2026-09-22-opinion-why-america-s-ai-dream-is-failing-to-launch-130b-of]] · [[2026-04-04-microsoft-announced-a-10-billion-ai-infrastructure-commitmen]] · [[2026-11-06-november-6-2026-reuters]]
+**Related:** [[2026-07-26-ai-infrastructure-financing-gets-creative-as-projected-needs]] · [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]] · [[2026-09-22-opinion-why-america-s-ai-dream-is-failing-to-launch-130b-of]] · [[2026-04-04-microsoft-announced-a-10-billion-ai-infrastructure-commitmen]]
 <!-- graph:end -->

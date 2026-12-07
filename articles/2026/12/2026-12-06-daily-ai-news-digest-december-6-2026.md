@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-03-subject-daily-ai-news-digest-december-3-2026
+- 2026-12-07-subject-daily-ai-news-digest-december-7-2026
 - 2026-06-27-daily-ai-news-digest-june-27-2026
 - 2026-12-05-daily-ai-news-digest-december-5-2026
 - 2026-11-07-daily-ai-news-digest-november-9-2026
-- 2026-09-26-daily-ai-news-digest-september-27-2026
 embedding_id: 2026-12-06-daily-ai-news-digest-december-6-2026
 event_name: ''
 ---
@@ -42,5 +42,5 @@ A quiet weekend for launches, but a heavy one for security. OpenAI and Anthropic
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-03-subject-daily-ai-news-digest-december-3-2026]] · [[2026-06-27-daily-ai-news-digest-june-27-2026]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]] · [[2026-11-07-daily-ai-news-digest-november-9-2026]] · [[2026-09-26-daily-ai-news-digest-september-27-2026]]
+**Related:** [[2026-12-03-subject-daily-ai-news-digest-december-3-2026]] · [[2026-12-07-subject-daily-ai-news-digest-december-7-2026]] · [[2026-06-27-daily-ai-news-digest-june-27-2026]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]] · [[2026-11-07-daily-ai-news-digest-november-9-2026]]
 <!-- graph:end -->

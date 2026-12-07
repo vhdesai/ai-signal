@@ -1,13 +1,15 @@
 ---
 type: entity-hub
 hub: IBM
-member_count: 260
+member_count: 262
 ---
 
 # IBM
 
-> Auto-generated entity hub. 260 connected article(s).
+> Auto-generated entity hub. 262 connected article(s).
 
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-04` [[2026-12-04-december-4-2026-reuters|[December 4, 2026] · [Reuters]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-ibm-research|[December 4, 2026] · [IBM Research]]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]

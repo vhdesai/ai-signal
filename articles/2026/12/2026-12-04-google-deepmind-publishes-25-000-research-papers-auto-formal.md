@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-05-december-6-2026-officechai
 - 2026-08-26-google-deepmind-ships-gemini-3-5-transcribe-with-2-6-word-er
 - 2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec
+- 2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol
 - 2026-11-10-deepmind-s-alphaproof-code-formally-verifies-core-security-g
-- 2026-10-07-openai-publishes-372-ai-generated-mathematical-results-with
-- 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
 embedding_id: 2026-12-04-google-deepmind-publishes-25-000-research-papers-auto-formal
 event_name: ''
 ---
@@ -39,5 +39,5 @@ DeepMind's Formal Papers project, released across 42 GitHub repositories with bu
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-26-google-deepmind-ships-gemini-3-5-transcribe-with-2-6-word-er]] · [[2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec]] · [[2026-11-10-deepmind-s-alphaproof-code-formally-verifies-core-security-g]] · [[2026-10-07-openai-publishes-372-ai-generated-mathematical-results-with]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]]
+**Related:** [[2026-12-05-december-6-2026-officechai]] · [[2026-08-26-google-deepmind-ships-gemini-3-5-transcribe-with-2-6-word-er]] · [[2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec]] · [[2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol]] · [[2026-11-10-deepmind-s-alphaproof-code-formally-verifies-core-security-g]]
 <!-- graph:end -->

@@ -1,13 +1,18 @@
 ---
 type: entity-hub
 hub: DeepSeek
-member_count: 646
+member_count: 651
 ---
 
 # DeepSeek
 
-> Auto-generated entity hub. 646 connected article(s).
+> Auto-generated entity hub. 651 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
+- `2026-12-07` [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo|NVIDIA's Nemotron-Cascade wins a NeurIPS Best Paper: a 14B model trained with domain-by-domain RL]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-05` [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in|FBI: threat actors using agentic AI frameworks to automate intrusions against government and critical infrastructure]]
 - `2026-12-05` [[2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil|Chinese AI developers reportedly turn to Gemini 4 for distillation after OpenAI and Anthropic lock down their models]]
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]

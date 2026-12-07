@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america
 - 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f
 - 2026-11-08-november-9-2026-wall-street-journal-wsj-politics
-- 2026-12-01-december-1-2026-the-information
+- 2026-12-07-december-7-2026-the-information
 embedding_id: 2026-11-28-november-29-2026-the-wall-street-journal
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Jensen Huang is due to testify in closed sessions before three House committees 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]] · [[2026-11-08-november-9-2026-wall-street-journal-wsj-politics]] · [[2026-12-01-december-1-2026-the-information]]
+**Related:** [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]] · [[2026-11-08-november-9-2026-wall-street-journal-wsj-politics]] · [[2026-12-07-december-7-2026-the-information]]
 <!-- graph:end -->

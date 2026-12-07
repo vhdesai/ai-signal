@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-28-meta-pushes-to-monetize-ai-spending-through-business-custome
+- 2026-12-06-harvard-study-only-2-9-of-us-consumers-pay-for-a-major-gen-a
+- 2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua
 - 2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of
-- 2026-09-15-morgan-stanley-china-now-leads-us-in-consumer-ai-adoption-on
-- 2026-05-10-microsoft-global-ai-diffusion-report-17-8-of-working-age-pop
 embedding_id: 2026-09-28-wsj-ai-usage-reaches-18-8-of-working-age-population-as-meta
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The WSJ reported AI adoption at 18.8% among working-age people, alongside a sepa
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-28-meta-pushes-to-monetize-ai-spending-through-business-custome]] · [[2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of]] · [[2026-09-15-morgan-stanley-china-now-leads-us-in-consumer-ai-adoption-on]] · [[2026-05-10-microsoft-global-ai-diffusion-report-17-8-of-working-age-pop]]
+**Related:** [[2026-09-28-meta-pushes-to-monetize-ai-spending-through-business-custome]] · [[2026-12-06-harvard-study-only-2-9-of-us-consumers-pay-for-a-major-gen-a]] · [[2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua]] · [[2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of]]
 <!-- graph:end -->

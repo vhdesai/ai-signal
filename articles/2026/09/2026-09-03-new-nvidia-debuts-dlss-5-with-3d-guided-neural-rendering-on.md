@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-03-31-nvidia-launches-dlss-4-5-with-dynamic-multi-frame-generation
 - 2026-08-11-ltx-2-5-launches-as-an-nvidia-accelerated-open-weights-world
+- 2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo
 - 2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42
 - 2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language
-- 2026-08-20-nvidia-brings-geforce-now-to-the-firefox-browser
 embedding_id: 2026-09-03-new-nvidia-debuts-dlss-5-with-3d-guided-neural-rendering-on
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Nvidia launched DLSS 5, introducing “3D-Guided Neural Rendering,” with NBA 2
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-03-31-nvidia-launches-dlss-4-5-with-dynamic-multi-frame-generation]] · [[2026-08-11-ltx-2-5-launches-as-an-nvidia-accelerated-open-weights-world]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language]] · [[2026-08-20-nvidia-brings-geforce-now-to-the-firefox-browser]]
+**Related:** [[2026-03-31-nvidia-launches-dlss-4-5-with-dynamic-multi-frame-generation]] · [[2026-08-11-ltx-2-5-launches-as-an-nvidia-accelerated-open-weights-world]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language]]
 <!-- graph:end -->

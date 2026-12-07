@@ -1,14 +1,28 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 2012
+member_count: 2026
 ---
 
 # Google
 
-> Auto-generated entity hub. 2012 connected article(s).
+> Auto-generated entity hub. 2026 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-wsj-pro-cybersecurity|[December 7, 2026] · [WSJ Pro Cybersecurity]]]
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear|NeurIPS 2026 names four main-track Best Papers, spanning learning theory, RL reasoning, representation geometry and MIT conservation AI]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
+- `2026-12-06` [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research|NSA weighs restrictions on AI-powered cryptography research]]
+- `2026-12-06` [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o|NSA weighs broad curbs on AI code-breaking research; Google, OpenAI and Anthropic have already paused work]]
+- `2026-12-06` [[2026-12-06-harvard-study-only-2-9-of-us-consumers-pay-for-a-major-gen-a|Harvard study: only 2.9% of US consumers pay for a major gen-AI service, and retention is weak]]
+- `2026-12-06` [[2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua|Harvard study: only 2.9% of U.S. consumers pay for AI, and annual subscriber retention runs 20–45%]]
+- `2026-12-06` [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav|Google's Gemini 4 revival: enterprise adoption grows, Antigravity reaches 5 million weekly users and distillers take aim]]
 - `2026-12-06` [[2026-12-06-daily-ai-news-digest-december-6-2026|Daily AI News Digest – December 6, 2026]]
+- `2026-12-06` [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents|Apple has discussed an App Store for AI agents]]
+- `2026-12-06` [[2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol|An anonymous 4.5-million-line Lean proof claims a 60-year-old geometry result as DeepMind formalizes about 28,000 papers]]
+- `2026-12-05` [[2026-12-05-december-6-2026-officechai|[December 6, 2026] · [OfficeChai]]]
+- `2026-12-05` [[2026-12-05-december-5-2026-9to5google|[December 5, 2026] · [9to5Google]]]
+- `2026-12-05` [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet|OpenAI and Anthropic confirm AI-found weaknesses in internet cryptography as the NSA weighs clearance rules for the research]]
 - `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
 - `2026-12-05` [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use|Google's Antigravity coding tool passes 5 million weekly users; Gemini quotas reset for everyone]]
 - `2026-12-05` [[2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil|Chinese AI developers reportedly turn to Gemini 4 for distillation after OpenAI and Anthropic lock down their models]]

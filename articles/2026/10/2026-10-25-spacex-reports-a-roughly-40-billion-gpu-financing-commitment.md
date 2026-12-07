@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-08-05-spacex-falls-13-as-ai-capital-spending-rises-sixfold
 - 2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m
 - 2026-08-14-nvidia-500b-financing-draws-scrutiny-big-tech-commitments-ne
+- 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
 embedding_id: 2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment
 event_name: ''
 ---
@@ -36,5 +37,5 @@ CNBC reports Elon Musk said SpaceX closed $40 billion in financing for GPUs expe
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-05-spacex-falls-13-as-ai-capital-spending-rises-sixfold]] · [[2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m]] · [[2026-08-14-nvidia-500b-financing-draws-scrutiny-big-tech-commitments-ne]]
+**Related:** [[2026-08-05-spacex-falls-13-as-ai-capital-spending-rises-sixfold]] · [[2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m]] · [[2026-08-14-nvidia-500b-financing-draws-scrutiny-big-tech-commitments-ne]] · [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]]
 <!-- graph:end -->

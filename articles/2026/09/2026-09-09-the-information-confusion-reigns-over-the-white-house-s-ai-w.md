@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-05-lawmakers-criticize-ad-hoc-federal-ai-strategy-as-firms-nego
 - 2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy
 - 2026-09-09-white-house-trusted-partner-ai-whitelist-causes-confusion-in
-- 2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned
+- 2026-12-07-the-white-house-faces-an-ai-and-cyber-policy-void-after-susi
 embedding_id: 2026-09-09-the-information-confusion-reigns-over-the-white-house-s-ai-w
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Information reports growing confusion inside the tech industry over the scop
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]] · [[2026-08-05-lawmakers-criticize-ad-hoc-federal-ai-strategy-as-firms-nego]] · [[2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy]] · [[2026-09-09-white-house-trusted-partner-ai-whitelist-causes-confusion-in]] · [[2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned]]
+**Related:** [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]] · [[2026-08-05-lawmakers-criticize-ad-hoc-federal-ai-strategy-as-firms-nego]] · [[2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy]] · [[2026-09-09-white-house-trusted-partner-ai-whitelist-causes-confusion-in]] · [[2026-12-07-the-white-house-faces-an-ai-and-cyber-policy-void-after-susi]]
 <!-- graph:end -->

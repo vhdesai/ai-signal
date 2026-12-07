@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
+- 2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil
 - 2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific
 - 2026-11-10-google-s-mka-benchmark-evaluates-professional-deliverables-n
-- 2026-06-28-princeton-s-ceo-bench-only-three-models-survive-a-500-day-st
-- 2026-12-05-berkeley-led-fantasticml-benchmark-frontier-agents-beat-the
+- 2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier
 embedding_id: 2026-04-23-georgia-tech-and-ut-austin-release-open-benchmark-for-multi
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Researchers at Georgia Tech and UT Austin published MA-Bench, an evaluation suit
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific]] · [[2026-11-10-google-s-mka-benchmark-evaluates-professional-deliverables-n]] · [[2026-06-28-princeton-s-ceo-bench-only-three-models-survive-a-500-day-st]] · [[2026-12-05-berkeley-led-fantasticml-benchmark-frontier-agents-beat-the]]
+**Related:** [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil]] · [[2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific]] · [[2026-11-10-google-s-mka-benchmark-evaluates-professional-deliverables-n]] · [[2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier]]
 <!-- graph:end -->

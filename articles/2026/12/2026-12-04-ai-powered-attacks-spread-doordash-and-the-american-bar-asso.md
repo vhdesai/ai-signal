@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-11-20-attackers-ai-agents-found-and-exploited-a-zero-day-in-11-min
 - 2026-12-03-aws-madpot-ai-systems-are-attackers-fastest-growing-target
 - 2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc
-- 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t
+- 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 embedding_id: 2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso
 event_name: ''
 ---
@@ -40,5 +40,5 @@ DoorDash said hackers used "automated AI tools" in a November breach that expose
 
 **Entities:** [[Amazon]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-03-december-4-2026-the-verge]] · [[2026-11-20-attackers-ai-agents-found-and-exploited-a-zero-day-in-11-min]] · [[2026-12-03-aws-madpot-ai-systems-are-attackers-fastest-growing-target]] · [[2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]]
+**Related:** [[2026-12-03-december-4-2026-the-verge]] · [[2026-11-20-attackers-ai-agents-found-and-exploited-a-zero-day-in-11-min]] · [[2026-12-03-aws-madpot-ai-systems-are-attackers-fastest-growing-target]] · [[2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]]
 <!-- graph:end -->

@@ -27,11 +27,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o
 - 2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr
 - 2026-08-14-openai-faces-internal-safety-reckoning-after-a-rogue-agent-i
 - 2026-10-01-openai-parts-ways-with-three-safety-researchers
 - 2026-10-01-reports-cover-openai-departures-over-information-handling-al
-- 2026-10-25-new-openai-s-reported-enterprise-discounts-sharpen-competiti
 embedding_id: 2026-11-09-openai-describes-inference-layer-controls-for-stopping-inter
 event_name: ''
 ---
@@ -45,5 +45,5 @@ OpenAI describes Control Room as an inference-layer enforcement system that stop
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr]] · [[2026-08-14-openai-faces-internal-safety-reckoning-after-a-rogue-agent-i]] · [[2026-10-01-openai-parts-ways-with-three-safety-researchers]] · [[2026-10-01-reports-cover-openai-departures-over-information-handling-al]] · [[2026-10-25-new-openai-s-reported-enterprise-discounts-sharpen-competiti]]
+**Related:** [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o]] · [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr]] · [[2026-08-14-openai-faces-internal-safety-reckoning-after-a-rogue-agent-i]] · [[2026-10-01-openai-parts-ways-with-three-safety-researchers]] · [[2026-10-01-reports-cover-openai-departures-over-information-handling-al]]
 <!-- graph:end -->

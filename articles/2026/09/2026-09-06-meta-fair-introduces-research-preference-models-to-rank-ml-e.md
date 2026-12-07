@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-06-meta-fair-introduces-research-preference-models-to-rank-expe
+- 2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil
 - 2026-08-07-apple-compares-diffusion-and-autoregressive-language-model-p
-- 2026-09-02-meta-releases-more-powerful-ai-model-edging-closer-to-rivals
 embedding_id: 2026-09-06-meta-fair-introduces-research-preference-models-to-rank-ml-e
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Meta FAIR introduced Research Preference Models, or RPMs, which rank machine-lea
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-06-meta-fair-introduces-research-preference-models-to-rank-expe]] · [[2026-08-07-apple-compares-diffusion-and-autoregressive-language-model-p]] · [[2026-09-02-meta-releases-more-powerful-ai-model-edging-closer-to-rivals]]
+**Related:** [[2026-09-06-meta-fair-introduces-research-preference-models-to-rank-expe]] · [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil]] · [[2026-08-07-apple-compares-diffusion-and-autoregressive-language-model-p]]
 <!-- graph:end -->

@@ -27,6 +27,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
 - 2026-06-23-spacex-secures-a-6-3b-compute-deal-from-ai-startup-reflectio
 - 2026-06-05-google-signs-30b-deal-to-buy-compute-from-spacex-at-920m-mon
 - 2026-08-04-spacex-revenue-nearly-doubles-on-ai-compute-deals-and-starli
@@ -44,5 +45,5 @@ The Information reports SpaceX’s AI unit held talks over the summer about leas
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-23-spacex-secures-a-6-3b-compute-deal-from-ai-startup-reflectio]] · [[2026-06-05-google-signs-30b-deal-to-buy-compute-from-spacex-at-920m-mon]] · [[2026-08-04-spacex-revenue-nearly-doubles-on-ai-compute-deals-and-starli]] · [[2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment]]
+**Related:** [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]] · [[2026-06-23-spacex-secures-a-6-3b-compute-deal-from-ai-startup-reflectio]] · [[2026-06-05-google-signs-30b-deal-to-buy-compute-from-spacex-at-920m-mon]] · [[2026-08-04-spacex-revenue-nearly-doubles-on-ai-compute-deals-and-starli]] · [[2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment]]
 <!-- graph:end -->

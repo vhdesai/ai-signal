@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline
 - 2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund
+- 2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a
 - 2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl
 embedding_id: 2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p
 event_name: ''
@@ -38,5 +39,5 @@ Rocket New has told customers its hosted AI app-building platform will close on 
 
 **Entities:** [[Apple]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline]] · [[2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund]] · [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl]]
+**Related:** [[2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline]] · [[2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund]] · [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a]] · [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl]]
 <!-- graph:end -->

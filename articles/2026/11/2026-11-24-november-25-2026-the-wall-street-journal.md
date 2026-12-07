@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s
 - 2026-11-17-november-16-2026-wall-street-journal
 - 2026-11-18-november-18-2026-the-information
+- 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
 embedding_id: 2026-11-24-november-25-2026-the-wall-street-journal
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Dell's third-quarter revenue more than doubled to $54.9 billion as AI server rev
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s]] · [[2026-11-17-november-16-2026-wall-street-journal]] · [[2026-11-18-november-18-2026-the-information]]
+**Related:** [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s]] · [[2026-11-17-november-16-2026-wall-street-journal]] · [[2026-11-18-november-18-2026-the-information]] · [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]]
 <!-- graph:end -->

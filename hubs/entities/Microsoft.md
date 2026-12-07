@@ -1,14 +1,21 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1282
+member_count: 1289
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1282 connected article(s).
+> Auto-generated entity hub. 1289 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-meta|[December 7, 2026] · [Meta]]]
+- `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-mit-led-movebench-wins-neurips-evaluations-datasets-track-mi|MIT-led MoveBench wins NeurIPS Evaluations & Datasets track; Microsoft Research–Stanford study on fragile bias evaluations is runner-up]]
+- `2026-12-07` [[2026-12-07-cursor-launches-multiplayer-cloud-agents-across-slack-teams|Cursor launches multiplayer cloud agents across Slack, Teams, Linear, GitHub and Jira]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-06` [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s|On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Justice Department has "absolutely" no evidence that Nvidia CEO Jensen Huang or the company committed a crime. The comment comes days after Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Congressional investigations into Nvidia chips reaching China are still under way. The statement does not change Nvidia's obligation to file its delayed 10-Q under the SEC extension.]]
+- `2026-12-06` [[2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents|Agent platforms jostle: Apple weighs an App Store for agents, Meta brings Muse to the EU and Cursor goes multiplayer]]
 - `2026-12-04` [[2026-12-04-december-4-2026-thurrott|[December 4, 2026] · [Thurrott]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-the-new-york-times|[December 4, 2026] · [The New York Times]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-reuters|[December 4, 2026] · [Reuters]]]

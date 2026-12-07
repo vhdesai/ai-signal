@@ -1,13 +1,21 @@
 ---
 type: entity-hub
 hub: Apple
-member_count: 620
+member_count: 628
 ---
 
 # Apple
 
-> Auto-generated entity hub. 620 connected article(s).
+> Auto-generated entity hub. 628 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
+- `2026-12-07` [[2026-12-07-december-7-2026-meta|[December 7, 2026] · [Meta]]]
+- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
+- `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
+- `2026-12-06` [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si|Apple reportedly weighing an App Store for AI agents that Siri could call on]]
+- `2026-12-06` [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents|Apple has discussed an App Store for AI agents]]
+- `2026-12-06` [[2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents|Agent platforms jostle: Apple weighs an App Store for agents, Meta brings Muse to the EU and Cursor goes multiplayer]]
 - `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]
 - `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
 - `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]

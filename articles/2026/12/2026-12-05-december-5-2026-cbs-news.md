@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6
+- 2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing
 - 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
 - 2026-06-04-anthropic-calls-for-coordinated-global-pause-in-frontier-ai
-- 2026-11-23-november-24-2026-axios
 embedding_id: 2026-12-05-december-5-2026-cbs-news
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Responding to OpenAI chief scientist Jakub Pachocki's proposal to use pretrainin
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-06-04-anthropic-calls-for-coordinated-global-pause-in-frontier-ai]] · [[2026-11-23-november-24-2026-axios]]
+**Related:** [[2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-06-04-anthropic-calls-for-coordinated-global-pause-in-frontier-ai]]
 <!-- graph:end -->

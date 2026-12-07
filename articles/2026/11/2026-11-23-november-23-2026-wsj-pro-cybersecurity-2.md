@@ -5,7 +5,7 @@ date: '2026-11-23'
 source: '[CIO Dive]'
 url_original: https://www.thehansindia.com/news/international/race-to-fix-ai-exposed-security-flaws-risks-more-outages-warns-microsoft-1144910
 url_canonical: https://www.thehansindia.com/news/international/race-to-fix-ai-exposed-security-flaws-risks-more-outages-warns-microsoft-1144910
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-11-23_070343_Final-Daily-AI-News-Digest.md
 content_hash: 9901288e0509a576b5b28f96d1bf8d4b320b243cf4afe1f81e54b1dda626be30
 normalized_title_hash: dbddbcd19fa36710

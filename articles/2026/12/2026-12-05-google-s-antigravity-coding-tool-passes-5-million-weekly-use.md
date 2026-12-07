@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
+- 2026-12-05-december-5-2026-9to5google
 - 2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open
 - 2026-11-14-google-research-says-teams-using-gemini-4-models-and-antigra
 - 2026-08-12-google-s-gemini-app-crosses-1-billion-monthly-active-users
-- 2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access
-- 2026-08-11-gemini-app-crosses-1-billion-monthly-active-users
 embedding_id: 2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use
 event_name: ''
 ---
@@ -40,5 +40,5 @@ On Saturday Google said its Antigravity agentic coding tool has reached 5 millio
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open]] · [[2026-11-14-google-research-says-teams-using-gemini-4-models-and-antigra]] · [[2026-08-12-google-s-gemini-app-crosses-1-billion-monthly-active-users]] · [[2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access]] · [[2026-08-11-gemini-app-crosses-1-billion-monthly-active-users]]
+**Related:** [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]] · [[2026-12-05-december-5-2026-9to5google]] · [[2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open]] · [[2026-11-14-google-research-says-teams-using-gemini-4-models-and-antigra]] · [[2026-08-12-google-s-gemini-app-crosses-1-billion-monthly-active-users]]
 <!-- graph:end -->

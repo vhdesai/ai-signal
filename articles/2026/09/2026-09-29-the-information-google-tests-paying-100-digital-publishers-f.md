@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-07-31-google-search-referrals-to-publishers-fell-34-as-ai-answers
 - 2026-11-10-advertisers-say-ai-chatbots-are-starting-to-dent-google-s-22
 - 2026-06-03-uk-orders-google-to-allow-publishers-to-opt-out-of-ai-scrapi
-- 2026-11-10-google-faces-ai-s-impact-on-its-search-advertising-business
+- 2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua
 embedding_id: 2026-09-29-the-information-google-tests-paying-100-digital-publishers-f
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Google has been paying roughly 100 digital publishers for how much their content
 
 **Entities:** [[Google]] · [[Meta]] · [[OpenAI]] · [[Perplexity]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-31-google-search-referrals-to-publishers-fell-34-as-ai-answers]] · [[2026-11-10-advertisers-say-ai-chatbots-are-starting-to-dent-google-s-22]] · [[2026-06-03-uk-orders-google-to-allow-publishers-to-opt-out-of-ai-scrapi]] · [[2026-11-10-google-faces-ai-s-impact-on-its-search-advertising-business]]
+**Related:** [[2026-07-31-google-search-referrals-to-publishers-fell-34-as-ai-answers]] · [[2026-11-10-advertisers-say-ai-chatbots-are-starting-to-dent-google-s-22]] · [[2026-06-03-uk-orders-google-to-allow-publishers-to-opt-out-of-ai-scrapi]] · [[2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua]]
 <!-- graph:end -->

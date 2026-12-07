@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-06-meta-deploys-specialized-muse-and-meta-ai-models-with-active
 - 2026-05-14-poetiq-meta-system-improves-every-llm-tested-on-livecodebenc
+- 2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil
 - 2026-03-28-this-week-s-edition-of-the-batch-highlighted-emerging-resear
-- 2026-05-28-restoring-the-sweet-spot-pass-rate-weighted-self-distillatio
 embedding_id: 2026-11-19-meta-fair-s-self-improving-memory-lets-agents-write-then-lea
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Meta FAIR, with co-authors from the University of Washington and Johns Hopkins, 
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-06-meta-deploys-specialized-muse-and-meta-ai-models-with-active]] · [[2026-05-14-poetiq-meta-system-improves-every-llm-tested-on-livecodebenc]] · [[2026-03-28-this-week-s-edition-of-the-batch-highlighted-emerging-resear]] · [[2026-05-28-restoring-the-sweet-spot-pass-rate-weighted-self-distillatio]]
+**Related:** [[2026-11-06-meta-deploys-specialized-muse-and-meta-ai-models-with-active]] · [[2026-05-14-poetiq-meta-system-improves-every-llm-tested-on-livecodebenc]] · [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil]] · [[2026-03-28-this-week-s-edition-of-the-batch-highlighted-emerging-resear]]
 <!-- graph:end -->

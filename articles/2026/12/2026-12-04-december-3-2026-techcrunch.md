@@ -23,9 +23,9 @@ related_article_ids:
 - 2026-12-04-december-3-2026-techcrunch-2
 - 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
 - 2026-12-01-december-2-2026-dealbook
+- 2026-12-07-december-7-2026-the-information
 - 2026-11-28-november-29-2026-the-wall-street-journal
 - 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
-- 2026-12-01-december-1-2026-the-information
 embedding_id: 2026-12-04-december-3-2026-techcrunch
 event_name: ''
 ---
@@ -39,5 +39,5 @@ In three hours before the Senate Banking Committee, Jensen Huang acknowledged un
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-04-december-3-2026-techcrunch-2]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-11-28-november-29-2026-the-wall-street-journal]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-12-01-december-1-2026-the-information]]
+**Related:** [[2026-12-04-december-3-2026-techcrunch-2]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-12-07-december-7-2026-the-information]] · [[2026-11-28-november-29-2026-the-wall-street-journal]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]]
 <!-- graph:end -->

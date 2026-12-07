@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-13-dig-bench-isolates-rule-discovery-as-the-core-frontier-model
 - 2026-08-13-dig-bench-isolating-scientific-discovery-ability-in-llms
 - 2026-09-25-explorationbench-measuring-ai-exploration-in-verifiable-alie
-- 2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific
+- 2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c
 embedding_id: 2026-08-13-dig-bench-a-benchmark-isolating-scientific-discovery-ability
 event_name: ''
 ---
@@ -37,5 +37,5 @@ DiG-bench (Discovery in Games) comprises 70 interactive text games with undisclo
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-13-dig-bench-isolates-rule-discovery-as-the-core-frontier-model]] · [[2026-08-13-dig-bench-isolating-scientific-discovery-ability-in-llms]] · [[2026-09-25-explorationbench-measuring-ai-exploration-in-verifiable-alie]] · [[2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific]]
+**Related:** [[2026-08-13-dig-bench-isolates-rule-discovery-as-the-core-frontier-model]] · [[2026-08-13-dig-bench-isolating-scientific-discovery-ability-in-llms]] · [[2026-09-25-explorationbench-measuring-ai-exploration-in-verifiable-alie]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]]
 <!-- graph:end -->

@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-10-nature-frames-multimessenger-astronomy-as-a-training-ground
 - 2026-07-10-nature-the-multimessenger-universe-as-a-training-ground-for
+- 2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c
 - 2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate
 - 2026-10-27-debate-intensifies-over-claims-that-frontier-models-challeng
-- 2026-06-27-techcrunch-argues-the-ai-competitive-frame-has-broadened-wel
 embedding_id: 2026-07-10-nature-frames-multimessenger-astronomy-as-a-proving-ground-f
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A Nature Astronomy Perspective argues that multimessenger astronomy's coming dat
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-10-nature-frames-multimessenger-astronomy-as-a-training-ground]] · [[2026-07-10-nature-the-multimessenger-universe-as-a-training-ground-for]] · [[2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate]] · [[2026-10-27-debate-intensifies-over-claims-that-frontier-models-challeng]] · [[2026-06-27-techcrunch-argues-the-ai-competitive-frame-has-broadened-wel]]
+**Related:** [[2026-07-10-nature-frames-multimessenger-astronomy-as-a-training-ground]] · [[2026-07-10-nature-the-multimessenger-universe-as-a-training-ground-for]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]] · [[2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate]] · [[2026-10-27-debate-intensifies-over-claims-that-frontier-models-challeng]]
 <!-- graph:end -->

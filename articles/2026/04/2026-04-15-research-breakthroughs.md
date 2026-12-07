@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute
 - 2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5
 - 2026-12-05-berkeley-s-fantasticml-finds-ai-agents-beat-the-human-state
+- 2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c
 - 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
-- 2026-12-03-carnegie-mellon-benchmark-most-ai-agent-research-papers-fail
 embedding_id: 2026-04-15-research-breakthroughs
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Berkeley Researchers Break Every Major AI Agent Benchmark — Without Solving a 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute]] · [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]] · [[2026-12-05-berkeley-s-fantasticml-finds-ai-agents-beat-the-human-state]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-12-03-carnegie-mellon-benchmark-most-ai-agent-research-papers-fail]]
+**Related:** [[2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute]] · [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]] · [[2026-12-05-berkeley-s-fantasticml-finds-ai-agents-beat-the-human-state]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]]
 <!-- graph:end -->

@@ -1,19 +1,45 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 5819
+member_count: 5845
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 5819 connected article(s).
+> Auto-generated topic hub. 5845 connected article(s).
 
+- `2026-12-07` [[2026-12-07-december-7-2026-the-information|[December 7, 2026] · [The Information]]]
+- `2026-12-07` [[2026-12-07-december-7-2026-meta|[December 7, 2026] · [Meta]]]
+- `2026-12-07` [[2026-12-07-december-7-2026-dealbook-2|[December 7, 2026] · [DealBook]]]
+- `2026-12-07` [[2026-12-07-the-stockholm-international-peace-research-institute-said-re|The Stockholm International Peace Research Institute said revenue among the world’s 100 largest arms companies rose 7.7% in 2025 to a record $766 billion, and US military-AI firms Anduril Industries and Palantir Technologies entered the ranking for the first time, among its fastest growers. Their debut underscores how AI-native defense companies are becoming core suppliers to militaries.]]
+- `2026-12-07` [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut|The AI compute market splits: neocloud spending forecast cut 40% while large GPU clusters command a premium]]
+- `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
+- `2026-12-07` [[2026-12-07-cursor-makes-cloud-agents-multiplayer-across-slack-teams-git|Cursor makes cloud agents multiplayer across Slack, Teams, GitHub and Jira]]
+- `2026-12-07` [[2026-12-07-cursor-launches-multiplayer-cloud-agents-across-slack-teams|Cursor launches multiplayer cloud agents across Slack, Teams, Linear, GitHub and Jira]]
+- `2026-12-07` [[2026-12-07-anthropic-pays-bloomsbury-9-3m-first-instalment-from-the-aut|Anthropic pays Bloomsbury $9.3M first instalment from the authors' copyright settlement]]
+- `2026-12-06` [[2026-12-06-december-6-2026-the-information|[December 6, 2026] · [The Information]]]
+- `2026-12-06` [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen|Wall Street split on whether newly public Anthropic will generate or burn cash]]
+- `2026-12-06` [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a|Vibe-coding startup Anything shuts down its AI app builder a year after a $100M valuation]]
+- `2026-12-06` [[2026-12-06-satya-nadella-the-next-ai-contest-is-the-cost-to-outcome-fro|Satya Nadella: the next AI contest is the cost-to-outcome frontier, not just model capability]]
+- `2026-12-06` [[2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan-jo|Pressure on Nvidia widens: DOJ examines Alice Huang, Taiwan joins the server-diversion inquiry and Citi cuts its target]]
 - `2026-12-06` [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s|On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Justice Department has "absolutely" no evidence that Nvidia CEO Jensen Huang or the company committed a crime. The comment comes days after Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Congressional investigations into Nvidia chips reaching China are still under way. The statement does not change Nvidia's obligation to file its delayed 10-Q under the SEC extension.]]
+- `2026-12-06` [[2026-12-06-musk-says-bids-for-spacex-s-largest-gpu-clusters-are-eye-wat|Musk says bids for SpaceX's largest GPU clusters are "eye-wateringly high"]]
 - `2026-12-06` [[2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in|Meta said on Sunday it has blocked 1,536,000 Facebook and Instagram accounts belonging to Australians under 16 since the country's ban took effect in December 2025, about double its August count. The AFR reports that Meta relies on AI signals, such as an account going quiet during school hours, to identify likely minors. Australia's online safety regulator has found that many teens still keep or regain access.]]
+- `2026-12-06` [[2026-12-06-harvard-study-only-2-9-of-us-consumers-pay-for-a-major-gen-a|Harvard study: only 2.9% of US consumers pay for a major gen-AI service, and retention is weak]]
+- `2026-12-06` [[2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua|Harvard study: only 2.9% of U.S. consumers pay for AI, and annual subscriber retention runs 20–45%]]
+- `2026-12-06` [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav|Google's Gemini 4 revival: enterprise adoption grows, Antigravity reaches 5 million weekly users and distillers take aim]]
+- `2026-12-06` [[2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h|Attorney General says DOJ has no evidence Nvidia or Jensen Huang committed crimes]]
+- `2026-12-06` [[2026-12-06-attorney-general-blanche-no-evidence-nvidia-or-jensen-huang|Attorney General Blanche: no evidence Nvidia or Jensen Huang broke the law, but export probes continue]]
+- `2026-12-06` [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si|Apple reportedly weighing an App Store for AI agents that Siri could call on]]
+- `2026-12-06` [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents|Apple has discussed an App Store for AI agents]]
+- `2026-12-06` [[2026-12-06-anthropic-has-generated-5-65-billion-in-cash-this-year-as-op|Anthropic has generated $5.65 billion in cash this year as OpenAI braces for a $45 billion burn]]
+- `2026-12-06` [[2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents|Agent platforms jostle: Apple weighs an App Store for agents, Meta brings Muse to the EU and Cursor goes multiplayer]]
+- `2026-12-05` [[2026-12-05-december-5-2026-9to5google|[December 5, 2026] · [9to5Google]]]
 - `2026-12-05` [[2026-12-05-december-4-2026-techcrunch|[December 4, 2026] · [TechCrunch]]]
 - `2026-12-05` [[2026-12-05-december-4-2026-cnbc|[December 4, 2026] · [CNBC]]]
 - `2026-12-05` [[2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene|YouTube stops paying subscription royalties on fully AI-generated songs and adds AI voice-clone detection]]
 - `2026-12-05` [[2026-12-05-youtube-cuts-fully-ai-generated-music-out-of-subscription-ro|YouTube cuts fully AI-generated music out of subscription royalty payouts]]
+- `2026-12-05` [[2026-12-05-softbank-quietly-bought-and-sold-a-megaspeed-linked-data-cen|SoftBank quietly bought and sold a Megaspeed-linked data center firm involved in Stargate]]
 - `2026-12-05` [[2026-12-05-pebble-s-75-index-01-ring-button-to-record-ai-note-taking-wi|Pebble's $75 Index 01 ring: button-to-record AI note-taking with agent hand-off]]
 - `2026-12-05` [[2026-12-05-huang-s-house-transcript-i-do-not-recall-138-times-as-commit|Huang's House transcript: "I do not recall" 138 times as committee chairs push for export-control legislation]]
 - `2026-12-05` [[2026-12-05-house-releases-jensen-huang-testimony-transcript-i-do-not-re|House releases Jensen Huang testimony transcript: “I do not recall” 138 times]]
