@@ -1,17 +1,29 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1289
+member_count: 1301
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1289 connected article(s).
+> Auto-generated entity hub. 1301 connected article(s).
 
+- `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
+- `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne|Microsoft's “Hyenas” AI agents uncovered 225 new Windows vulnerabilities]]
+- `2026-12-08` [[2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la|Microsoft's Brad Smith asks Congress for a 2027 AI safety law that could halt dangerous model releases]]
+- `2026-12-08` [[2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th|Microsoft's "Hyenas" AI agents find 225 Windows CVEs inside the build pipeline]]
+- `2026-12-08` [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could|Microsoft urges Congress to pass an AI safety law that could halt frontier model releases]]
+- `2026-12-08` [[2026-12-08-eu-names-aws-and-microsoft-azure-the-first-cloud-gatekeepers|EU names AWS and Microsoft Azure the first cloud “gatekeepers” under the Digital Markets Act]]
+- `2026-12-08` [[2026-12-08-eu-designates-aws-and-microsoft-azure-as-the-first-cloud-gat|EU designates AWS and Microsoft Azure as the first cloud gatekeepers under the Digital Markets Act]]
 - `2026-12-07` [[2026-12-07-december-7-2026-meta|[December 7, 2026] · [Meta]]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co|Nvidia, Microsoft, OpenAI and Notion form the “Interoperable Context” consortium for portable agent context]]
+- `2026-12-07` [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age|Nvidia, Microsoft and OpenAI form a consortium to make AI agents interoperable]]
+- `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
 - `2026-12-07` [[2026-12-07-mit-led-movebench-wins-neurips-evaluations-datasets-track-mi|MIT-led MoveBench wins NeurIPS Evaluations & Datasets track; Microsoft Research–Stanford study on fragile bias evaluations is runner-up]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-07` [[2026-12-07-cursor-launches-multiplayer-cloud-agents-across-slack-teams|Cursor launches multiplayer cloud agents across Slack, Teams, Linear, GitHub and Jira]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-06` [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s|On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Justice Department has "absolutely" no evidence that Nvidia CEO Jensen Huang or the company committed a crime. The comment comes days after Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Congressional investigations into Nvidia chips reaching China are still under way. The statement does not change Nvidia's obligation to file its delayed 10-Q under the SEC extension.]]

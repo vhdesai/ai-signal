@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body
 - 2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d
+- 2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i
 - 2026-05-27-demis-hassabis-today-s-ai-agents-are-a-practice-run-for-agi
 - 2026-05-19-deepmind-ceo-demis-hassabis-at-google-i-o-agi-is-just-a-few
-- 2026-07-14-hassabis-proposes-a-finra-style-u-s-led-ai-watchdog-for-fron
 embedding_id: 2026-06-02-hassabis-companies-have-ai-backwards-on-jobs
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google DeepMind CEO Demis Hassabis argued that firms using AI productivity gains
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body]] · [[2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d]] · [[2026-05-27-demis-hassabis-today-s-ai-agents-are-a-practice-run-for-agi]] · [[2026-05-19-deepmind-ceo-demis-hassabis-at-google-i-o-agi-is-just-a-few]] · [[2026-07-14-hassabis-proposes-a-finra-style-u-s-led-ai-watchdog-for-fron]]
+**Related:** [[2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body]] · [[2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d]] · [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i]] · [[2026-05-27-demis-hassabis-today-s-ai-agents-are-a-practice-run-for-agi]] · [[2026-05-19-deepmind-ceo-demis-hassabis-at-google-i-o-agi-is-just-a-few]]
 <!-- graph:end -->

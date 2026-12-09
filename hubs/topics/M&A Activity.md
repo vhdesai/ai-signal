@@ -1,12 +1,12 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 611
+member_count: 612
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 611 connected article(s).
+> Auto-generated topic hub. 612 connected article(s).
 
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-dealbook-2|[December 7, 2026] · [DealBook]]]
@@ -15,6 +15,7 @@ member_count: 611
 - `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
+- `2026-12-07` [[2026-12-07-cbs-nvidia-s-secret-2020-pact-with-beijing-helped-chinese-fi|CBS: Nvidia's secret 2020 pact with Beijing helped Chinese firms, including DeepSeek, work around chip curbs]]
 - `2026-12-03` [[2026-12-03-december-3-2026-reuters|[December 3, 2026] · [Reuters]]]
 - `2026-12-02` [[2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with|OpenAI reverses its Grok Build cutoff after a new deal with SpaceX]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-user-data-for-10m-to-an|Bankrupt Character.AI poised to sell user data for $10M to an anonymous bidder]]

@@ -20,13 +20,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-07-december-7-2026-neurips-blog
-- 2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo
-- 2026-12-04-december-4-2026-neurips-blog
-- 2026-12-04-bair-heads-to-neurips-2026-with-224-papers
+dedupe_status: duplicate
+canonical_article_id: 2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper
+related_article_ids: []
 embedding_id: 2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear
 event_name: ''
 ---
@@ -40,5 +36,5 @@ NeurIPS, which opened in Sydney on Dec 6, announced its main-track Best Papers o
 
 **Entities:** [[Google]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-07-december-7-2026-neurips-blog]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]] · [[2026-12-04-december-4-2026-neurips-blog]] · [[2026-12-04-bair-heads-to-neurips-2026-with-224-papers]]
+**Canonical:** [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper]]
 <!-- graph:end -->

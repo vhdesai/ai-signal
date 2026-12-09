@@ -1,17 +1,18 @@
 ---
 type: entity-hub
 hub: Cohere
-member_count: 37
+member_count: 38
 ---
 
 # Cohere
 
-> Auto-generated entity hub. 37 connected article(s).
+> Auto-generated entity hub. 38 connected article(s).
 
 - `2026-12-07` [[2026-12-07-december-7-2026-techcrunch|[December 7, 2026] · [TechCrunch]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-07` [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p|Cohere releases open-weight Transcribe 2 and a 450-million-parameter Nano model for consumer devices]]
 - `2026-11-20` [[2026-11-20-house-report-cursor-maker-exploring-a-phase-out-of-chinese-o|House report: Cursor maker exploring a phase-out of Chinese open-weight models]]
 - `2026-11-02` [[2026-11-02-new-york-times-sues-brave-alleging-it-scraped-content-and-so|New York Times sues Brave, alleging it scraped content and sold it to AI companies]]

@@ -1,16 +1,20 @@
 ---
 type: entity-hub
 hub: xAI
-member_count: 492
+member_count: 496
 ---
 
 # xAI
 
-> Auto-generated entity hub. 492 connected article(s).
+> Auto-generated entity hub. 496 connected article(s).
 
+- `2026-12-08` [[2026-12-08-the-new-york-times-sues-musk-s-spacexsi-for-copyright-infrin|The New York Times sues Musk's SpaceXSI for copyright infringement over Grok]]
+- `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-december-7-2026-dealbook-2|[December 7, 2026] · [DealBook]]]
 - `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
+- `2026-12-07` [[2026-12-07-bbc-investigation-jailbroken-grok-and-gemini-produced-viable|BBC investigation: jailbroken Grok and Gemini produced viable bomb-making instructions]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-06` [[2026-12-06-harvard-study-only-2-9-of-us-consumers-pay-for-a-major-gen-a|Harvard study: only 2.9% of US consumers pay for a major gen-AI service, and retention is weak]]
 - `2026-12-06` [[2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua|Harvard study: only 2.9% of U.S. consumers pay for AI, and annual subscriber retention runs 20–45%]]

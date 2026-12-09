@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-08-16-anthropic-ceo-dario-amodei-the-ai-backlash-is-fundamentally
 - 2026-08-16-anthropic-ceo-ai-backlash-is-fundamentally-a-crisis-of-trust
 - 2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at
-- 2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an
+- 2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an
 embedding_id: 2026-08-06-how-dario-amodei-spread-anthropic-s-religion-and-angered-riv
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The Information publishes a detailed profile of Anthropic CEO Dario Amodei's lea
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-08-16-anthropic-ceo-dario-amodei-the-ai-backlash-is-fundamentally]] · [[2026-08-16-anthropic-ceo-ai-backlash-is-fundamentally-a-crisis-of-trust]] · [[2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]]
+**Related:** [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-08-16-anthropic-ceo-dario-amodei-the-ai-backlash-is-fundamentally]] · [[2026-08-16-anthropic-ceo-ai-backlash-is-fundamentally-a-crisis-of-trust]] · [[2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at]] · [[2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an]]
 <!-- graph:end -->

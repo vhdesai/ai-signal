@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-08-13-ibm-embeds-openai-models-across-its-consulting-delivery-plat
 - 2026-08-13-ibm-partners-with-openai-to-accelerate-its-enterprise-ai-pus
 - 2026-05-18-hot-openai-and-dell-partner-to-deploy-codex-in-enterprise-on
+- 2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age
 embedding_id: 2026-10-06-atlassian-and-openai-expand-partnership-to-turn-enterprise-k
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Atlassian and OpenAI expanded their partnership around turning enterprise knowle
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-08-13-ibm-embeds-openai-models-across-its-consulting-delivery-plat]] · [[2026-08-13-ibm-partners-with-openai-to-accelerate-its-enterprise-ai-pus]] · [[2026-05-18-hot-openai-and-dell-partner-to-deploy-codex-in-enterprise-on]]
+**Related:** [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-08-13-ibm-embeds-openai-models-across-its-consulting-delivery-plat]] · [[2026-08-13-ibm-partners-with-openai-to-accelerate-its-enterprise-ai-pus]] · [[2026-05-18-hot-openai-and-dell-partner-to-deploy-codex-in-enterprise-on]] · [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age]]
 <!-- graph:end -->

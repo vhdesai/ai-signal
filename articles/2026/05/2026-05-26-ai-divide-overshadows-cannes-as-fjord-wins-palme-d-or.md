@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-09-25-saturday-september-26-2026
 - 2026-06-20-nadella-warns-ai-industry-there-is-no-societal-permission-fo
 - 2026-08-01-how-openai-lost-its-ai-crown-and-the-fight-to-win-it-back
+- 2026-12-08-subject-daily-ai-news-digest-december-8-2026
 - 2026-06-29-the-pro-ai-coalition-splinters-over-security-vs-competitiven
-- 2026-10-29-october-28-2026-cnbc
 embedding_id: 2026-05-26-ai-divide-overshadows-cannes-as-fjord-wins-palme-d-or
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The 2026 Cannes Film Festival closed with the AI-disclosure debate dominating pr
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-saturday-september-26-2026]] · [[2026-06-20-nadella-warns-ai-industry-there-is-no-societal-permission-fo]] · [[2026-08-01-how-openai-lost-its-ai-crown-and-the-fight-to-win-it-back]] · [[2026-06-29-the-pro-ai-coalition-splinters-over-security-vs-competitiven]] · [[2026-10-29-october-28-2026-cnbc]]
+**Related:** [[2026-09-25-saturday-september-26-2026]] · [[2026-06-20-nadella-warns-ai-industry-there-is-no-societal-permission-fo]] · [[2026-08-01-how-openai-lost-its-ai-crown-and-the-fight-to-win-it-back]] · [[2026-12-08-subject-daily-ai-news-digest-december-8-2026]] · [[2026-06-29-the-pro-ai-coalition-splinters-over-security-vs-competitiven]]
 <!-- graph:end -->

@@ -1,77 +1,87 @@
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights:  25%|██▌       | 50/199 [00:00<00:00, 474.46it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1644.69it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 {
   "command": "run-daily",
   "stages": {
     "ingest": {
-      "digests_total": 1811,
-      "digests_changed": 1,
+      "digests_total": 1816,
+      "digests_changed": 6,
       "changed": [
-        "news\\2026-12-07_000000_Publication-Sources.md"
+        "news\\2026-12-07_000000_Publication-Sources.md",
+        "news\\2026-12-08_000000_Publication-Sources.md",
+        "news\\2026-12-08_060205_Inbox_Daily AI News Digest - December 8, 2026.md",
+        "news\\2026-12-08_061748_Inbox_Daily AI News Digest - December 8, 2026.md",
+        "news\\2026-12-08_065112_Inbox_ClawPilot - Daily AI News Digest - December 8, 2026.md",
+        "news\\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December 8, 2026.md"
       ]
     },
     "split": {
-      "digests_parsed": 1811,
-      "articles_written": 16816,
+      "digests_parsed": 1816,
+      "articles_written": 16852,
       "events_parsed": 144,
       "event_articles_written": 77,
-      "skipped_publication_sources": 93,
-      "skipped_thin_articles": 6712
+      "skipped_publication_sources": 94,
+      "skipped_thin_articles": 6772
     },
     "index": {
-      "articles_indexed": 12292,
+      "articles_indexed": 12328,
       "embeddings": {
         "enabled": true,
-        "added": 0,
-        "total": 12292,
-        "md_rewritten": 12288
+        "added": 36,
+        "total": 12328,
+        "md_rewritten": 12324
       }
     },
     "dedupe": {
-      "articles": 12292,
+      "articles": 12328,
       "exact_duplicates": 34,
-      "canonical": 9142,
-      "semantic_duplicates": 3116,
-      "related_links": 37463
+      "canonical": 9171,
+      "semantic_duplicates": 3123,
+      "related_links": 37568
     },
     "build-graph": {
       "status": "ok",
-      "articles_linked": 12292,
-      "wikilinks_emitted": 84790,
+      "articles_linked": 12328,
+      "wikilinks_emitted": 85060,
       "entity_hubs": 34,
       "topic_hubs": 8,
       "hubs_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\hubs"
     },
     "validate-urls": {
-      "checked": 5768,
-      "ok": 3745,
-      "broken": 2023,
-      "missing": 6500,
+      "checked": 5799,
+      "ok": 3716,
+      "broken": 2083,
+      "missing": 6505,
       "skipped": 24
     },
     "repair-urls": {
-      "attempted": 9,
+      "attempted": 0,
       "repaired": 0,
-      "unresolved": 9,
+      "unresolved": 0,
       "skipped": 0,
       "reverted": 0,
       "deferred": 0,
       "terminated": "completed",
-      "elapsed_s": 168.1,
+      "elapsed_s": 192.3,
       "max_workers": 10
     },
     "build-site-daily": {
-      "pages": 348,
-      "articles": 12292,
-      "canonical": 9142,
+      "pages": 349,
+      "articles": 12328,
+      "canonical": 9171,
       "site_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\site",
       "mode": "incremental",
-      "changed_articles": 24,
-      "written_files": 50,
-      "elapsed_s": 13.61
+      "changed_articles": 107,
+      "written_files": 98,
+      "elapsed_s": 14.36
     },
     "publish": {
       "status": "dry-run",
       "note": "site/ generated locally; no remote publish configured"
     }
   },
-  "run_log": "indexes\\runs\\run-20261207T185822+0000-b26a6e.json"
+  "run_log": "indexes\\runs\\run-20261209T100240+0000-105039.json"
 }

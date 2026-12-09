@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-05-17-openai-announced-codex-is-coming-to-mobile-may-14-extending
 - 2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb
 - 2026-04-22-openai-launches-workspace-agents-in-chatgpt-for-teams
+- 2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age
 - 2026-05-05-microsoft-s-agent-365-a-platform-for-discovering-governing-a
-- 2026-11-30-amazon-takes-agent-collaboration-into-documents-spreadsheets
 embedding_id: 2026-05-14-notion-turns-its-workspace-into-a-hub-for-ai-agents-techcrun
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Notion turns its workspace into a hub for AI agents — TechCrunch, May 13, 2026
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-17-openai-announced-codex-is-coming-to-mobile-may-14-extending]] · [[2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb]] · [[2026-04-22-openai-launches-workspace-agents-in-chatgpt-for-teams]] · [[2026-05-05-microsoft-s-agent-365-a-platform-for-discovering-governing-a]] · [[2026-11-30-amazon-takes-agent-collaboration-into-documents-spreadsheets]]
+**Related:** [[2026-05-17-openai-announced-codex-is-coming-to-mobile-may-14-extending]] · [[2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb]] · [[2026-04-22-openai-launches-workspace-agents-in-chatgpt-for-teams]] · [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age]] · [[2026-05-05-microsoft-s-agent-365-a-platform-for-discovering-governing-a]]
 <!-- graph:end -->

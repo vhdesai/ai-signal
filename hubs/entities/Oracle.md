@@ -1,14 +1,16 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 390
+member_count: 392
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 390 connected article(s).
+> Auto-generated entity hub. 392 connected article(s).
 
+- `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-05` [[2026-12-05-december-4-2026-techcrunch|[December 4, 2026] · [TechCrunch]]]
 - `2026-12-05` [[2026-12-05-softbank-quietly-bought-and-sold-a-megaspeed-linked-data-cen|SoftBank quietly bought and sold a Megaspeed-linked data center firm involved in Stargate]]

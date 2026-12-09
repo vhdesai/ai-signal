@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to
 - 2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron
 - 2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy
+- 2026-12-08-subject-daily-ai-news-digest-december-8-2026
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
-- 2026-09-14-monday-september-14-2026
 embedding_id: 2026-12-03-december-3-2026-bloomberg
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Meeting with the White House AI task force chaired by Director of National Intel
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to]] · [[2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron]] · [[2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-09-14-monday-september-14-2026]]
+**Related:** [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to]] · [[2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron]] · [[2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy]] · [[2026-12-08-subject-daily-ai-news-digest-december-8-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]]
 <!-- graph:end -->

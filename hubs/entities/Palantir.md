@@ -1,15 +1,17 @@
 ---
 type: entity-hub
 hub: Palantir
-member_count: 252
+member_count: 254
 ---
 
 # Palantir
 
-> Auto-generated entity hub. 252 connected article(s).
+> Auto-generated entity hub. 254 connected article(s).
 
+- `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-the-stockholm-international-peace-research-institute-said-re|The Stockholm International Peace Research Institute said revenue among the world’s 100 largest arms companies rose 7.7% in 2025 to a record $766 billion, and US military-AI firms Anduril Industries and Palantir Technologies entered the ranking for the first time, among its fastest growers. Their debut underscores how AI-native defense companies are becoming core suppliers to militaries.]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]

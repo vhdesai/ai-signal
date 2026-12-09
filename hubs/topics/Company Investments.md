@@ -1,13 +1,16 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1530
+member_count: 1533
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1530 connected article(s).
+> Auto-generated topic hub. 1533 connected article(s).
 
+- `2026-12-08` [[2026-12-08-five-state-finance-officials-ask-nasdaq-and-ftse-russell-to|Five state finance officials ask Nasdaq and FTSE Russell to delay adding Anthropic to their indexes]]
+- `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
+- `2026-12-07` [[2026-12-07-datologyai-raises-100m-at-a-1b-valuation-to-help-enterprises|DatologyAI raises $100M at a $1B valuation to help enterprises train their own models]]
 - `2026-12-06` [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a|Vibe-coding startup Anything shuts down its AI app builder a year after a $100M valuation]]
 - `2026-12-04` [[2026-12-04-december-3-2026-techcrunch-2|[December 3, 2026] · [TechCrunch]]]
 - `2026-12-04` [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes|OpenAI's revenue miss sparks an AI selloff as Brockman makes "time-discounted revenue" the company's north star]]

@@ -1,21 +1,31 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 5845
+member_count: 5855
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 5845 connected article(s).
+> Auto-generated topic hub. 5855 connected article(s).
 
+- `2026-12-08` [[2026-12-08-the-new-york-times-sues-musk-s-spacexsi-for-copyright-infrin|The New York Times sues Musk's SpaceXSI for copyright infringement over Grok]]
+- `2026-12-08` [[2026-12-08-millennium-signs-multiyear-deal-to-expand-chatgpt-and-codex|Millennium signs multiyear deal to expand ChatGPT and Codex use with OpenAI]]
+- `2026-12-08` [[2026-12-08-five-state-finance-officials-ask-nasdaq-and-ftse-russell-to|Five state finance officials ask Nasdaq and FTSE Russell to delay adding Anthropic to their indexes]]
 - `2026-12-07` [[2026-12-07-december-7-2026-the-information|[December 7, 2026] · [The Information]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-meta|[December 7, 2026] · [Meta]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-dealbook-2|[December 7, 2026] · [DealBook]]]
 - `2026-12-07` [[2026-12-07-the-stockholm-international-peace-research-institute-said-re|The Stockholm International Peace Research Institute said revenue among the world’s 100 largest arms companies rose 7.7% in 2025 to a record $766 billion, and US military-AI firms Anduril Industries and Palantir Technologies entered the ranking for the first time, among its fastest growers. Their debut underscores how AI-native defense companies are becoming core suppliers to militaries.]]
 - `2026-12-07` [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut|The AI compute market splits: neocloud spending forecast cut 40% while large GPU clusters command a premium]]
 - `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
+- `2026-12-07` [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co|Nvidia, Microsoft, OpenAI and Notion form the “Interoperable Context” consortium for portable agent context]]
+- `2026-12-07` [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age|Nvidia, Microsoft and OpenAI form a consortium to make AI agents interoperable]]
+- `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
+- `2026-12-07` [[2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu|Meta launches its Muse personal AI agent across the EU]]
+- `2026-12-07` [[2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an|In a long post on X, Anthropic CEO Dario Amodei wrote that an unnamed investor made “over-the-top, mafia-style threats” in 2024 demanding that Anthropic oppose California’s SB 1047 outright; he said the company instead pursued a compromise. The disclosure lands as California lawmakers open a new round of frontier-AI legislation.]]
+- `2026-12-07` [[2026-12-07-datologyai-raises-100m-at-a-1b-valuation-to-help-enterprises|DatologyAI raises $100M at a $1B valuation to help enterprises train their own models]]
 - `2026-12-07` [[2026-12-07-cursor-makes-cloud-agents-multiplayer-across-slack-teams-git|Cursor makes cloud agents multiplayer across Slack, Teams, GitHub and Jira]]
 - `2026-12-07` [[2026-12-07-cursor-launches-multiplayer-cloud-agents-across-slack-teams|Cursor launches multiplayer cloud agents across Slack, Teams, Linear, GitHub and Jira]]
+- `2026-12-07` [[2026-12-07-cbs-nvidia-s-secret-2020-pact-with-beijing-helped-chinese-fi|CBS: Nvidia's secret 2020 pact with Beijing helped Chinese firms, including DeepSeek, work around chip curbs]]
 - `2026-12-07` [[2026-12-07-anthropic-pays-bloomsbury-9-3m-first-instalment-from-the-aut|Anthropic pays Bloomsbury $9.3M first instalment from the authors' copyright settlement]]
 - `2026-12-06` [[2026-12-06-december-6-2026-the-information|[December 6, 2026] · [The Information]]]
 - `2026-12-06` [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen|Wall Street split on whether newly public Anthropic will generate or burn cash]]

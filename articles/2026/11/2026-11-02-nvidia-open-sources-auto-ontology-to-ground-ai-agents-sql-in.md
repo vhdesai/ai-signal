@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-11-02-nvidia-s-apache-2-0-auto-ontology-generates-a-starting-ontol
 - 2026-07-25-building-self-evolving-ai-agents-with-openspace-skill-lineag
 - 2026-08-21-autofigure-agentic-document-pipelines-for-generating-scienti
+- 2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age
 embedding_id: 2026-11-02-nvidia-open-sources-auto-ontology-to-ground-ai-agents-sql-in
 event_name: ''
 ---
@@ -37,5 +38,5 @@ According to MarkTechPost, Auto Ontology is an Apache 2.0 library that generates
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-02-nvidia-s-apache-2-0-auto-ontology-generates-a-starting-ontol]] · [[2026-07-25-building-self-evolving-ai-agents-with-openspace-skill-lineag]] · [[2026-08-21-autofigure-agentic-document-pipelines-for-generating-scienti]]
+**Related:** [[2026-11-02-nvidia-s-apache-2-0-auto-ontology-generates-a-starting-ontol]] · [[2026-07-25-building-self-evolving-ai-agents-with-openspace-skill-lineag]] · [[2026-08-21-autofigure-agentic-document-pipelines-for-generating-scienti]] · [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age]]
 <!-- graph:end -->

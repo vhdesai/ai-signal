@@ -22,8 +22,8 @@ related_article_ids:
 - 2026-05-03-harvard-study-openai-s-o1-beats-two-attending-physicians-on
 - 2026-05-02-hotharvard-study-ai-outperformed-two-human-er-doctors-on-dia
 - 2026-06-22-ai-reportedly-cracks-18-unsolved-rare-disease-cases-at-harva
+- 2026-12-07-princeton-benchmark-finds-ai-research-tools-often-misread-me
 - 2026-05-03-harvard-beth-israel-llms-vs-attending-physicians-science
-- 2026-04-11-princeton-s-center-for-information-technology-policy-publish
 embedding_id: 2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A new study from Harvard Medical School and Beth Israel Deaconess, published in 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-03-harvard-study-openai-s-o1-beats-two-attending-physicians-on]] · [[2026-05-02-hotharvard-study-ai-outperformed-two-human-er-doctors-on-dia]] · [[2026-06-22-ai-reportedly-cracks-18-unsolved-rare-disease-cases-at-harva]] · [[2026-05-03-harvard-beth-israel-llms-vs-attending-physicians-science]] · [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]]
+**Related:** [[2026-05-03-harvard-study-openai-s-o1-beats-two-attending-physicians-on]] · [[2026-05-02-hotharvard-study-ai-outperformed-two-human-er-doctors-on-dia]] · [[2026-06-22-ai-reportedly-cracks-18-unsolved-rare-disease-cases-at-harva]] · [[2026-12-07-princeton-benchmark-finds-ai-research-tools-often-misread-me]] · [[2026-05-03-harvard-beth-israel-llms-vs-attending-physicians-science]]
 <!-- graph:end -->

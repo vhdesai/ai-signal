@@ -1,14 +1,16 @@
 ---
 type: entity-hub
 hub: IBM
-member_count: 262
+member_count: 264
 ---
 
 # IBM
 
-> Auto-generated entity hub. 262 connected article(s).
+> Auto-generated entity hub. 264 connected article(s).
 
+- `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-04` [[2026-12-04-december-4-2026-reuters|[December 4, 2026] · [Reuters]]]
 - `2026-12-04` [[2026-12-04-december-4-2026-ibm-research|[December 4, 2026] · [IBM Research]]]

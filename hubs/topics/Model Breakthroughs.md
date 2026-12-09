@@ -1,23 +1,38 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 4078
+member_count: 4093
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 4078 connected article(s).
+> Auto-generated topic hub. 4093 connected article(s).
 
+- `2026-12-08` [[2026-12-08-vidu-s3-tops-hugging-face-s-daily-papers-with-open-real-time|Vidu S3 tops Hugging Face's daily papers with open, real-time 1080p interactive video generation]]
+- `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
+- `2026-12-08` [[2026-12-08-princeton-s-moplan-makes-image-to-video-models-move-objects|Princeton's MoPlan makes image-to-video models move objects more realistically]]
+- `2026-12-08` [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne|Microsoft's “Hyenas” AI agents uncovered 225 new Windows vulnerabilities]]
+- `2026-12-08` [[2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th|Microsoft's "Hyenas" AI agents find 225 Windows CVEs inside the build pipeline]]
+- `2026-12-08` [[2026-12-08-mit-economists-ai-written-job-applications-are-eroding-hirin|MIT economists: AI-written job applications are eroding hiring signals and entry-level hiring]]
+- `2026-12-08` [[2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th|Anthropic mathematician claims Claude-assisted results on the abc conjecture and related problems (unverified)]]
+- `2026-12-08` [[2026-12-08-alibaba-launches-happywan-a-video-generation-model-producing|Alibaba launches HappyWan, a video generation model producing clips up to 45 seconds]]
 - `2026-12-07` [[2026-12-07-december-7-2026-techcrunch|[December 7, 2026] · [TechCrunch]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
 - `2026-12-07` [[2026-12-07-the-stockholm-international-peace-research-institute-said-re|The Stockholm International Peace Research Institute said revenue among the world’s 100 largest arms companies rose 7.7% in 2025 to a record $766 billion, and US military-AI firms Anduril Industries and Palantir Technologies entered the ranking for the first time, among its fastest growers. Their debut underscores how AI-native defense companies are becoming core suppliers to militaries.]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
+- `2026-12-07` [[2026-12-07-princeton-benchmark-finds-ai-research-tools-often-misread-me|Princeton benchmark finds AI research tools often misread medical evidence]]
 - `2026-12-07` [[2026-12-07-neurips-awards-sejnowski-hinton-prize-to-deepmind-s-2017-cat|NeurIPS awards Sejnowski-Hinton Prize to DeepMind's 2017 "catastrophic forgetting" paper]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
 - `2026-12-07` [[2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear|NeurIPS 2026 names four main-track Best Papers, spanning learning theory, RL reasoning, representation geometry and MIT conservation AI]]
 - `2026-12-07` [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo|NVIDIA's Nemotron-Cascade wins a NeurIPS Best Paper: a 14B model trained with domain-by-domain RL]]
+- `2026-12-07` [[2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins|NVIDIA releases open models at NeurIPS; Nemotron-Cascade wins a best paper award]]
 - `2026-12-07` [[2026-12-07-mit-led-movebench-wins-neurips-evaluations-datasets-track-mi|MIT-led MoveBench wins NeurIPS Evaluations & Datasets track; Microsoft Research–Stanford study on fragile bias evaluations is runner-up]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
+- `2026-12-07` [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper|Full NeurIPS 2026 award list emerges: MIT wins two Best Paper awards alongside Nvidia's Nemotron-Cascade]]
+- `2026-12-07` [[2026-12-07-demis-hassabis-at-mit-ai-s-commercial-race-is-outpacing-care|Demis Hassabis at MIT: AI's commercial race is outpacing careful science]]
 - `2026-12-07` [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p|Cohere releases open-weight Transcribe 2 and a 450-million-parameter Nano model for consumer devices]]
+- `2026-12-07` [[2026-12-07-anthropic-mit-sloan-randomized-trial-claude-code-raised-proj|Anthropic–MIT Sloan randomized trial: Claude Code raised project starts 14%, but not paper output or quality]]
+- `2026-12-07` [[2026-12-07-anthropic-randomized-trial-free-claude-code-access-led-socia|Anthropic randomized trial: free Claude Code access led social scientists to start more projects, but not publish more]]
 - `2026-12-07` [[2026-12-07-ai-audit-agent-finds-only-8-of-100-neurips-2025-papers-have|AI audit agent finds only 8 of 100 NeurIPS 2025 papers have code for every tracked result]]
 - `2026-12-06` [[2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in|Meta said on Sunday it has blocked 1,536,000 Facebook and Instagram accounts belonging to Australians under 16 since the country's ban took effect in December 2025, about double its August count. The AFR reports that Meta relies on AI signals, such as an account going quiet during school hours, to identify likely minors. Australia's online safety regulator has found that many teens still keep or regain access.]]
 - `2026-12-06` [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil|Meta FAIR's Mini-Frontier-Lab benchmark finds AI agents still can't run frontier-grade LLM training]]

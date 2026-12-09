@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: AMD
-member_count: 186
+member_count: 187
 ---
 
 # AMD
 
-> Auto-generated entity hub. 186 connected article(s).
+> Auto-generated entity hub. 187 connected article(s).
 
+- `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
 - `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]
 - `2026-12-04` [[2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge|data center bond drought pushes developers to pricier bridge loans as TeraWulf readies a $5 billion bond for Anthropic]]
 - `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]

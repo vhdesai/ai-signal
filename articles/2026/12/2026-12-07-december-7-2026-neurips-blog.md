@@ -32,8 +32,8 @@ related_article_ids:
 - 2026-12-04-december-4-2026-neurips-blog
 - 2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata
 - 2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear
+- 2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper
 - 2026-12-07-neurips-awards-sejnowski-hinton-prize-to-deepmind-s-2017-cat
-- 2026-11-25-november-25-2026-the-decoder
 embedding_id: 2026-12-07-december-7-2026-neurips-blog
 event_name: ''
 ---
@@ -47,5 +47,5 @@ NeurIPS gave its 2026 Sejnowski-Hinton Prize to the 2017 DeepMind paper "Overcom
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Cohere]] · [[DeepSeek]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]] · [[Samsung]] · [[Tesla]]
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]] · [[Global AI Race]]
-**Related:** [[2026-12-04-december-4-2026-neurips-blog]] · [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata]] · [[2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear]] · [[2026-12-07-neurips-awards-sejnowski-hinton-prize-to-deepmind-s-2017-cat]] · [[2026-11-25-november-25-2026-the-decoder]]
+**Related:** [[2026-12-04-december-4-2026-neurips-blog]] · [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata]] · [[2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear]] · [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper]] · [[2026-12-07-neurips-awards-sejnowski-hinton-prize-to-deepmind-s-2017-cat]]
 <!-- graph:end -->

@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as
 - 2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c
 - 2026-07-07-meta-launches-muse-image-drawing-immediate-backlash-over-use
-- 2026-04-20-meta-ai-april-8-2026-updated-apr-19-meta-expanded-access-to
+- 2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu
 embedding_id: 2026-11-25-instagram-users-can-chat-with-meta-s-muse-assistant-in-direc
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Instagram users can chat with Meta’s Muse assistant in direct-message threads 
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-25-november-24-2026-walmart]] · [[2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as]] · [[2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c]] · [[2026-07-07-meta-launches-muse-image-drawing-immediate-backlash-over-use]] · [[2026-04-20-meta-ai-april-8-2026-updated-apr-19-meta-expanded-access-to]]
+**Related:** [[2026-11-25-november-24-2026-walmart]] · [[2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as]] · [[2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c]] · [[2026-07-07-meta-launches-muse-image-drawing-immediate-backlash-over-use]] · [[2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu]]
 <!-- graph:end -->

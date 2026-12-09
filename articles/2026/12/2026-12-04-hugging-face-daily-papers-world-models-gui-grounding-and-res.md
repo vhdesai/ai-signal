@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl
 - 2026-05-03-research-academic-arxiv-cs-ai-arxiv-cs-lg-arxiv-cs-cl-arxiv
+- 2026-12-08-vidu-s3-tops-hugging-face-s-daily-papers-with-open-real-time
 - 2026-08-28-hugging-face-s-answer-to-dystopian-humanoid-robots
 embedding_id: 2026-12-04-hugging-face-daily-papers-world-models-gui-grounding-and-res
 event_name: ''
@@ -35,5 +36,5 @@ Today's most popular papers include Seoul World Model 2 (an agentic simulation o
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl]] · [[2026-05-03-research-academic-arxiv-cs-ai-arxiv-cs-lg-arxiv-cs-cl-arxiv]] · [[2026-08-28-hugging-face-s-answer-to-dystopian-humanoid-robots]]
+**Related:** [[2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl]] · [[2026-05-03-research-academic-arxiv-cs-ai-arxiv-cs-lg-arxiv-cs-cl-arxiv]] · [[2026-12-08-vidu-s3-tops-hugging-face-s-daily-papers-with-open-real-time]] · [[2026-08-28-hugging-face-s-answer-to-dystopian-humanoid-robots]]
 <!-- graph:end -->

@@ -1,20 +1,32 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2662
+member_count: 2674
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2662 connected article(s).
+> Auto-generated topic hub. 2674 connected article(s).
 
+- `2026-12-08` [[2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen|UK consults on bringing standalone AI chatbots and media generators under the Online Safety Act]]
+- `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
+- `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di|OpenAI and Anthropic publish AI progress "speedometers" but disagree on when to slow down]]
+- `2026-12-08` [[2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la|Microsoft's Brad Smith asks Congress for a 2027 AI safety law that could halt dangerous model releases]]
+- `2026-12-08` [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could|Microsoft urges Congress to pass an AI safety law that could halt frontier model releases]]
+- `2026-12-08` [[2026-12-08-eu-names-aws-and-microsoft-azure-the-first-cloud-gatekeepers|EU names AWS and Microsoft Azure the first cloud “gatekeepers” under the Digital Markets Act]]
 - `2026-12-07` [[2026-12-07-december-7-2026-wsj-pro-cybersecurity|[December 7, 2026] · [WSJ Pro Cybersecurity]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-mit-technology-review|[December 7, 2026] · [MIT Technology Review]]]
 - `2026-12-07` [[2026-12-07-december-6-2026-nbc-news|[December 6, 2026] · [NBC News]]]
 - `2026-12-07` [[2026-12-07-the-white-house-faces-an-ai-and-cyber-policy-void-after-susi|The White House faces an AI and cyber policy "void" after Susie Wiles' exit, and a federal review delayed GPT-6.2]]
 - `2026-12-07` [[2026-12-07-the-stockholm-international-peace-research-institute-said-re|The Stockholm International Peace Research Institute said revenue among the world’s 100 largest arms companies rose 7.7% in 2025 to a record $766 billion, and US military-AI firms Anduril Industries and Palantir Technologies entered the ranking for the first time, among its fastest growers. Their debut underscores how AI-native defense companies are becoming core suppliers to militaries.]]
+- `2026-12-07` [[2026-12-07-state-officials-look-into-apple-watch-s-always-listening-ai|State officials look into Apple Watch's always-listening AI features in the watchOS 27.3 beta]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-sam-altman-backs-government-control-of-ai-cryptography-resea|Sam Altman backs government control of AI cryptography research]]
+- `2026-12-07` [[2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an|In a long post on X, Anthropic CEO Dario Amodei wrote that an unnamed investor made “over-the-top, mafia-style threats” in 2024 demanding that Anthropic oppose California’s SB 1047 outright; he said the company instead pursued a compromise. The disclosure lands as California lawmakers open a new round of frontier-AI legislation.]]
+- `2026-12-07` [[2026-12-07-california-introduces-two-frontier-ai-bills-including-ab-1-w|California introduces two frontier AI bills, including AB 1 with 24-hour incident reporting and on-site state testers]]
+- `2026-12-07` [[2026-12-07-bbc-investigation-jailbroken-grok-and-gemini-produced-viable|BBC investigation: jailbroken Grok and Gemini produced viable bomb-making instructions]]
+- `2026-12-07` [[2026-12-07-bbc-investigation-jailbroken-grok-and-gemini-gave-bomb-makin|BBC investigation: jailbroken Grok and Gemini gave bomb-making instructions that experts used to build a working device]]
 - `2026-12-07` [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing|Altman, Pachocki, Amodei and Senator Slotkin lay out competing plans to slow frontier AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-06` [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research|NSA weighs restrictions on AI-powered cryptography research]]

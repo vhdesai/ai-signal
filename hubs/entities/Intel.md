@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Intel
-member_count: 131
+member_count: 132
 ---
 
 # Intel
 
-> Auto-generated entity hub. 131 connected article(s).
+> Auto-generated entity hub. 132 connected article(s).
 
+- `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
 - `2026-12-02` [[2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex-an|Musk's Terafab chip venture blurs the line between SpaceX and Tesla as delays threaten its timeline]]
 - `2026-11-18` [[2026-11-18-intel-reports-an-outside-customer-for-its-18a-p-process|Intel reports an outside customer for its 18A-P process]]
 - `2026-11-04` [[2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu|Optics becomes the AI choke point: rival-bid talk for Lumentum and a fiber squeeze]]

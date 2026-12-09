@@ -1,13 +1,14 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2542
+member_count: 2543
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2542 connected article(s).
+> Auto-generated topic hub. 2543 connected article(s).
 
+- `2026-12-08` [[2026-12-08-eu-designates-aws-and-microsoft-azure-as-the-first-cloud-gat|EU designates AWS and Microsoft Azure as the first cloud gatekeepers under the Digital Markets Act]]
 - `2026-12-07` [[2026-12-07-december-5-2026-wccftech|[December 5, 2026] · [Wccftech]]]
 - `2026-12-06` [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s|On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Justice Department has "absolutely" no evidence that Nvidia CEO Jensen Huang or the company committed a crime. The comment comes days after Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Congressional investigations into Nvidia chips reaching China are still under way. The statement does not change Nvidia's obligation to file its delayed 10-Q under the SEC extension.]]
 - `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]

@@ -27,11 +27,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-princeton-benchmark-finds-ai-research-tools-often-misread-me
 - 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
 - 2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare
 - 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
 - 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
-- 2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er
 embedding_id: 2026-04-11-princeton-s-center-for-information-technology-policy-publish
 event_name: ''
 ---
@@ -44,5 +44,5 @@ UC San Diego AI Predicts Opioid Misuse Risk from Smartwatch Data with 87% Accura
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]]
+**Related:** [[2026-12-07-princeton-benchmark-finds-ai-research-tools-often-misread-me]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]]
 <!-- graph:end -->

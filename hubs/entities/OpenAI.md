@@ -1,20 +1,29 @@
 ---
 type: entity-hub
 hub: OpenAI
-member_count: 3256
+member_count: 3265
 ---
 
 # OpenAI
 
-> Auto-generated entity hub. 3256 connected article(s).
+> Auto-generated entity hub. 3265 connected article(s).
 
+- `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
+- `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di|OpenAI and Anthropic publish AI progress "speedometers" but disagree on when to slow down]]
+- `2026-12-08` [[2026-12-08-millennium-signs-multiyear-deal-to-expand-chatgpt-and-codex|Millennium signs multiyear deal to expand ChatGPT and Codex use with OpenAI]]
+- `2026-12-08` [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could|Microsoft urges Congress to pass an AI safety law that could halt frontier model releases]]
 - `2026-12-07` [[2026-12-07-december-7-2026-wsj-pro-cybersecurity|[December 7, 2026] · [WSJ Pro Cybersecurity]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-mit-technology-review|[December 7, 2026] · [MIT Technology Review]]]
 - `2026-12-07` [[2026-12-07-the-white-house-faces-an-ai-and-cyber-policy-void-after-susi|The White House faces an AI and cyber policy "void" after Susie Wiles' exit, and a federal review delayed GPT-6.2]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-princeton-benchmark-finds-ai-research-tools-often-misread-me|Princeton benchmark finds AI research tools often misread medical evidence]]
+- `2026-12-07` [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co|Nvidia, Microsoft, OpenAI and Notion form the “Interoperable Context” consortium for portable agent context]]
+- `2026-12-07` [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age|Nvidia, Microsoft and OpenAI form a consortium to make AI agents interoperable]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-07` [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing|Altman, Pachocki, Amodei and Senator Slotkin lay out competing plans to slow frontier AI]]
 - `2026-12-06` [[2026-12-06-december-6-2026-the-information|[December 6, 2026] · [The Information]]]
 - `2026-12-06` [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen|Wall Street split on whether newly public Anthropic will generate or burn cash]]

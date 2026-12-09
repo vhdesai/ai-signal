@@ -1,19 +1,27 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 1987
+member_count: 1995
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 1987 connected article(s).
+> Auto-generated topic hub. 1995 connected article(s).
 
+- `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
+- `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di|OpenAI and Anthropic publish AI progress "speedometers" but disagree on when to slow down]]
+- `2026-12-08` [[2026-12-08-alibaba-launches-happywan-a-video-generation-model-producing|Alibaba launches HappyWan, a video generation model producing clips up to 45 seconds]]
 - `2026-12-07` [[2026-12-07-december-7-2026-the-information|[December 7, 2026] · [The Information]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-mit-technology-review|[December 7, 2026] · [MIT Technology Review]]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
 - `2026-12-07` [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo|NVIDIA's Nemotron-Cascade wins a NeurIPS Best Paper: a 14B model trained with domain-by-domain RL]]
+- `2026-12-07` [[2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins|NVIDIA releases open models at NeurIPS; Nemotron-Cascade wins a best paper award]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
+- `2026-12-07` [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper|Full NeurIPS 2026 award list emerges: MIT wins two Best Paper awards alongside Nvidia's Nemotron-Cascade]]
+- `2026-12-07` [[2026-12-07-cbs-nvidia-s-secret-2020-pact-with-beijing-helped-chinese-fi|CBS: Nvidia's secret 2020 pact with Beijing helped Chinese firms, including DeepSeek, work around chip curbs]]
 - `2026-12-07` [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing|Altman, Pachocki, Amodei and Senator Slotkin lay out competing plans to slow frontier AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-06` [[2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan-jo|Pressure on Nvidia widens: DOJ examines Alice Huang, Taiwan joins the server-diversion inquiry and Citi cuts its target]]

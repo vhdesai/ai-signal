@@ -28,10 +28,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-14-senator-ossoff-calls-for-federal-inspectors-inside-frontier
+- 2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could
 - 2026-09-14-king-charles-to-host-ai-executives-as-safety-fears-mount
 - 2026-10-28-october-28-2026-house-science-committee-democrats
 - 2026-12-02-december-1-2026-dealbook
-- 2026-08-22-openai-asks-california-to-strengthen-its-ai-safety-bill
 embedding_id: 2026-09-14-ajc-com-reports-senator-jon-ossoff-has-called-for-federal-in
 event_name: ''
 ---
@@ -45,5 +45,5 @@ Filtered to items published between September 13, 2026 at 6:45 AM PDT and Septem
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-09-14-senator-ossoff-calls-for-federal-inspectors-inside-frontier]] · [[2026-09-14-king-charles-to-host-ai-executives-as-safety-fears-mount]] · [[2026-10-28-october-28-2026-house-science-committee-democrats]] · [[2026-12-02-december-1-2026-dealbook]] · [[2026-08-22-openai-asks-california-to-strengthen-its-ai-safety-bill]]
+**Related:** [[2026-09-14-senator-ossoff-calls-for-federal-inspectors-inside-frontier]] · [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could]] · [[2026-09-14-king-charles-to-host-ai-executives-as-safety-fears-mount]] · [[2026-10-28-october-28-2026-house-science-committee-democrats]] · [[2026-12-02-december-1-2026-dealbook]]
 <!-- graph:end -->

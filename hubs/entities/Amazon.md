@@ -1,14 +1,19 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 919
+member_count: 924
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 919 connected article(s).
+> Auto-generated entity hub. 924 connected article(s).
 
+- `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-eu-names-aws-and-microsoft-azure-the-first-cloud-gatekeepers|EU names AWS and Microsoft Azure the first cloud “gatekeepers” under the Digital Markets Act]]
+- `2026-12-08` [[2026-12-08-eu-designates-aws-and-microsoft-azure-as-the-first-cloud-gat|EU designates AWS and Microsoft Azure as the first cloud gatekeepers under the Digital Markets Act]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-05` [[2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k|HilbNets: a NeurIPS Spotlight framework that brings several kinds of graph neural networks under one design]]
 - `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]

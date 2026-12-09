@@ -1,19 +1,32 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 2881
+member_count: 2894
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 2881 connected article(s).
+> Auto-generated entity hub. 2894 connected article(s).
 
+- `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
+- `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di|OpenAI and Anthropic publish AI progress "speedometers" but disagree on when to slow down]]
+- `2026-12-08` [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could|Microsoft urges Congress to pass an AI safety law that could halt frontier model releases]]
+- `2026-12-08` [[2026-12-08-five-state-finance-officials-ask-nasdaq-and-ftse-russell-to|Five state finance officials ask Nasdaq and FTSE Russell to delay adding Anthropic to their indexes]]
+- `2026-12-08` [[2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th|Anthropic mathematician claims Claude-assisted results on the abc conjecture and related problems (unverified)]]
 - `2026-12-07` [[2026-12-07-december-7-2026-wsj-pro-cybersecurity|[December 7, 2026] · [WSJ Pro Cybersecurity]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-mit-technology-review|[December 7, 2026] · [MIT Technology Review]]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co|Nvidia, Microsoft, OpenAI and Notion form the “Interoperable Context” consortium for portable agent context]]
+- `2026-12-07` [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age|Nvidia, Microsoft and OpenAI form a consortium to make AI agents interoperable]]
+- `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
+- `2026-12-07` [[2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an|In a long post on X, Anthropic CEO Dario Amodei wrote that an unnamed investor made “over-the-top, mafia-style threats” in 2024 demanding that Anthropic oppose California’s SB 1047 outright; he said the company instead pursued a compromise. The disclosure lands as California lawmakers open a new round of frontier-AI legislation.]]
+- `2026-12-07` [[2026-12-07-anthropic-mit-sloan-randomized-trial-claude-code-raised-proj|Anthropic–MIT Sloan randomized trial: Claude Code raised project starts 14%, but not paper output or quality]]
+- `2026-12-07` [[2026-12-07-anthropic-randomized-trial-free-claude-code-access-led-socia|Anthropic randomized trial: free Claude Code access led social scientists to start more projects, but not publish more]]
 - `2026-12-07` [[2026-12-07-anthropic-pays-bloomsbury-9-3m-first-instalment-from-the-aut|Anthropic pays Bloomsbury $9.3M first instalment from the authors' copyright settlement]]
 - `2026-12-07` [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing|Altman, Pachocki, Amodei and Senator Slotkin lay out competing plans to slow frontier AI]]
 - `2026-12-06` [[2026-12-06-december-6-2026-the-information|[December 6, 2026] · [The Information]]]

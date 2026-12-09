@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-12-ethics-debate-over-autonomous-ai-weapons-intensifies-in-euro
+- 2026-12-08-eu-designates-aws-and-microsoft-azure-as-the-first-cloud-gat
+- 2026-12-08-eu-names-aws-and-microsoft-azure-the-first-cloud-gatekeepers
 - 2026-05-18-eu-softens-ai-act-compliance-obligations-under-industry-pres
-- 2026-05-01-pentagon-signs-ai-deployment-deals-with-nvidia-microsoft-aws
-- 2026-08-28-eu-ai-act-moves-from-rulebook-to-real-enforcement
 embedding_id: 2026-09-04-european-defense-officials-resist-the-eu-s-own-cloud-soverei
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Defense officials in several EU member states are pushing back on parts of the C
 
 **Entities:** [[Amazon]] · [[Google]] · [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-12-ethics-debate-over-autonomous-ai-weapons-intensifies-in-euro]] · [[2026-05-18-eu-softens-ai-act-compliance-obligations-under-industry-pres]] · [[2026-05-01-pentagon-signs-ai-deployment-deals-with-nvidia-microsoft-aws]] · [[2026-08-28-eu-ai-act-moves-from-rulebook-to-real-enforcement]]
+**Related:** [[2026-05-12-ethics-debate-over-autonomous-ai-weapons-intensifies-in-euro]] · [[2026-12-08-eu-designates-aws-and-microsoft-azure-as-the-first-cloud-gat]] · [[2026-12-08-eu-names-aws-and-microsoft-azure-the-first-cloud-gatekeepers]] · [[2026-05-18-eu-softens-ai-act-compliance-obligations-under-industry-pres]]
 <!-- graph:end -->

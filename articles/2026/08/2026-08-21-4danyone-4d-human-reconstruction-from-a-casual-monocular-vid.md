@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-20-4danyone-reconstructs-animatable-4d-humans-from-a-single-cas
 - 2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl
+- 2026-12-08-vidu-s3-tops-hugging-face-s-daily-papers-with-open-real-time
 - 2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi
 - 2026-12-04-hugging-face-daily-papers-world-models-gui-grounding-and-res
-- 2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones
 embedding_id: 2026-08-21-4danyone-4d-human-reconstruction-from-a-casual-monocular-vid
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The method reconstructs 4D human subjects from a single uncalibrated phone video
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-20-4danyone-reconstructs-animatable-4d-humans-from-a-single-cas]] · [[2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl]] · [[2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi]] · [[2026-12-04-hugging-face-daily-papers-world-models-gui-grounding-and-res]] · [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones]]
+**Related:** [[2026-08-20-4danyone-reconstructs-animatable-4d-humans-from-a-single-cas]] · [[2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl]] · [[2026-12-08-vidu-s3-tops-hugging-face-s-daily-papers-with-open-real-time]] · [[2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi]] · [[2026-12-04-hugging-face-daily-papers-world-models-gui-grounding-and-res]]
 <!-- graph:end -->

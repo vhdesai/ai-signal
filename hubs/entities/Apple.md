@@ -1,17 +1,21 @@
 ---
 type: entity-hub
 hub: Apple
-member_count: 628
+member_count: 632
 ---
 
 # Apple
 
-> Auto-generated entity hub. 628 connected article(s).
+> Auto-generated entity hub. 632 connected article(s).
 
+- `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-meta|[December 7, 2026] · [Meta]]]
+- `2026-12-07` [[2026-12-07-state-officials-look-into-apple-watch-s-always-listening-ai|State officials look into Apple Watch's always-listening AI features in the watchOS 27.3 beta]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
+- `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-06` [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si|Apple reportedly weighing an App Store for AI agents that Siri could call on]]
 - `2026-12-06` [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents|Apple has discussed an App Store for AI agents]]

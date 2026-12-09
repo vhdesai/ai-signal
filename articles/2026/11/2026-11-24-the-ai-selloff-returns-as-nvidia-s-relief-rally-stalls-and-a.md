@@ -29,9 +29,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-25-november-25-2026-the-wall-street-journal
 - 2026-11-17-november-16-2026-wall-street-journal
+- 2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8
 - 2026-11-16-november-16-2026-pitchbook
 - 2026-12-03-december-4-2026-the-decoder
-- 2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen
 embedding_id: 2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a
 event_name: ''
 ---
@@ -45,5 +45,5 @@ Nvidia fell 5.9% on Tuesday, leaving it more than 10% below where it traded befo
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-25-november-25-2026-the-wall-street-journal]] · [[2026-11-17-november-16-2026-wall-street-journal]] · [[2026-11-16-november-16-2026-pitchbook]] · [[2026-12-03-december-4-2026-the-decoder]] · [[2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen]]
+**Related:** [[2026-11-25-november-25-2026-the-wall-street-journal]] · [[2026-11-17-november-16-2026-wall-street-journal]] · [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8]] · [[2026-11-16-november-16-2026-pitchbook]] · [[2026-12-03-december-4-2026-the-decoder]]
 <!-- graph:end -->

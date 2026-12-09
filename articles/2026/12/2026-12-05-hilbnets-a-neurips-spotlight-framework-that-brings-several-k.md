@@ -30,8 +30,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata
 - 2026-12-07-december-7-2026-neurips-blog
+- 2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper
 - 2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo
-- 2026-05-28-sakana-ai-proposes-diffusionblocks-for-modular-denoising-net
 embedding_id: 2026-12-05-hilbnets-a-neurips-spotlight-framework-that-brings-several-k
 event_name: ''
 ---
@@ -45,5 +45,5 @@ Researchers from Sakana AI, the University of Pennsylvania, Northeastern, Harvar
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata]] · [[2026-12-07-december-7-2026-neurips-blog]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]] · [[2026-05-28-sakana-ai-proposes-diffusionblocks-for-modular-denoising-net]]
+**Related:** [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata]] · [[2026-12-07-december-7-2026-neurips-blog]] · [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]]
 <!-- graph:end -->

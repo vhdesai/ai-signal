@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-10-19-nvidia-releases-nemotron-models-for-enterprise-agents-and-lo
 - 2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo
 - 2026-08-11-nvidia-releases-nemotron-3-5-lightning-and-nemo-switchyard-f
+- 2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins
 - 2026-05-23-nvidia-ai-released-nemotron-labs-diffusion-a-tri-mode-langua
-- 2026-08-11-nvidia-is-building-a-1-trillion-parameter-open-model-nemotro
 embedding_id: 2026-03-24-nvidia-released-nemotron-cascade-2-an-open-30-billion-parame
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Nvidia released Nemotron-Cascade 2, an open 30-billion-parameter Mixture-of-Expe
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-10-19-nvidia-releases-nemotron-models-for-enterprise-agents-and-lo]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]] · [[2026-08-11-nvidia-releases-nemotron-3-5-lightning-and-nemo-switchyard-f]] · [[2026-05-23-nvidia-ai-released-nemotron-labs-diffusion-a-tri-mode-langua]] · [[2026-08-11-nvidia-is-building-a-1-trillion-parameter-open-model-nemotro]]
+**Related:** [[2026-10-19-nvidia-releases-nemotron-models-for-enterprise-agents-and-lo]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]] · [[2026-08-11-nvidia-releases-nemotron-3-5-lightning-and-nemo-switchyard-f]] · [[2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins]] · [[2026-05-23-nvidia-ai-released-nemotron-labs-diffusion-a-tri-mode-langua]]
 <!-- graph:end -->
