@@ -1,15 +1,20 @@
 ---
 type: entity-hub
 hub: Alibaba
-member_count: 539
+member_count: 544
 ---
 
 # Alibaba
 
-> Auto-generated entity hub. 539 connected article(s).
+> Auto-generated entity hub. 544 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-8-2026-the-information|[December 8, 2026] · [The Information]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
+- `2026-12-08` [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a|ByteDance's CEO takes direct control of its AI division as Alibaba consolidates workplace AI]]
 - `2026-12-08` [[2026-12-08-alibaba-launches-happywan-a-video-generation-model-producing|Alibaba launches HappyWan, a video generation model producing clips up to 45 seconds]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]

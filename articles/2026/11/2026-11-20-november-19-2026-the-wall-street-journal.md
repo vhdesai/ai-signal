@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-10-04-the-information-ai-agent-hacks-are-setting-up-the-next-legal
 - 2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg
 - 2026-11-29-november-28-2026-techcrunch
-- 2026-08-28-subject-daily-ai-news-digest-august-28-2026
+- 2026-12-08-december-8-2026-cnbc-2
 embedding_id: 2026-11-20-november-19-2026-the-wall-street-journal
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Legal experts say Attorney General Rob Bonta's first-of-its-kind suit, alleging 
 
 **Entities:** [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-16-california-attorney-general-november-16-2026]] · [[2026-10-04-the-information-ai-agent-hacks-are-setting-up-the-next-legal]] · [[2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg]] · [[2026-11-29-november-28-2026-techcrunch]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]]
+**Related:** [[2026-11-16-california-attorney-general-november-16-2026]] · [[2026-10-04-the-information-ai-agent-hacks-are-setting-up-the-next-legal]] · [[2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg]] · [[2026-11-29-november-28-2026-techcrunch]] · [[2026-12-08-december-8-2026-cnbc-2]]
 <!-- graph:end -->

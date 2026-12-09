@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-06-11-grok-still-hosting-sexualized-deepfakes-of-famous-women
 - 2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega
 - 2026-06-11-wired-grok-is-still-hosting-sexualized-deepfakes-of-famous-w
+- 2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai
 - 2026-06-07-over-100-campaigners-back-uk-mp-suing-xai-over-grok-deepfake
-- 2026-06-29-xai-s-grok-4-5-enters-private-beta-at-spacex-and-tesla-musk
 embedding_id: 2026-04-15-apple-s-grok-deepfake-standoff-disclosed-to-senators
 event_name: ''
 ---
@@ -43,5 +43,5 @@ A letter from Apple to U.S. senators revealed Apple privately threatened to pull
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Meta]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-11-grok-still-hosting-sexualized-deepfakes-of-famous-women]] · [[2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega]] · [[2026-06-11-wired-grok-is-still-hosting-sexualized-deepfakes-of-famous-w]] · [[2026-06-07-over-100-campaigners-back-uk-mp-suing-xai-over-grok-deepfake]] · [[2026-06-29-xai-s-grok-4-5-enters-private-beta-at-spacex-and-tesla-musk]]
+**Related:** [[2026-06-11-grok-still-hosting-sexualized-deepfakes-of-famous-women]] · [[2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega]] · [[2026-06-11-wired-grok-is-still-hosting-sexualized-deepfakes-of-famous-w]] · [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai]] · [[2026-06-07-over-100-campaigners-back-uk-mp-suing-xai-over-grok-deepfake]]
 <!-- graph:end -->

@@ -21,8 +21,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-06-mit-s-chemeleon-predicts-molecular-properties-when-lab-data
 - 2026-11-06-mit-reports-chemeleon-s-data-efficient-molecular-property-pr
+- 2026-12-09-mit-s-iceberg-2-0-identifies-unknown-molecules-from-mass-spe
 - 2026-08-27-looking-beyond-natural-sequences-mit-framework-for-computati
-- 2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials
 embedding_id: 2026-11-06-mit-s-chemeleon-model-predicts-molecular-properties-from-ver
 event_name: ''
 ---
@@ -35,5 +35,5 @@ CheMeleon is an open-source model from William Green's group at MIT, built with 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-06-mit-s-chemeleon-predicts-molecular-properties-when-lab-data]] · [[2026-11-06-mit-reports-chemeleon-s-data-efficient-molecular-property-pr]] · [[2026-08-27-looking-beyond-natural-sequences-mit-framework-for-computati]] · [[2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials]]
+**Related:** [[2026-11-06-mit-s-chemeleon-predicts-molecular-properties-when-lab-data]] · [[2026-11-06-mit-reports-chemeleon-s-data-efficient-molecular-property-pr]] · [[2026-12-09-mit-s-iceberg-2-0-identifies-unknown-molecules-from-mass-spe]] · [[2026-08-27-looking-beyond-natural-sequences-mit-framework-for-computati]]
 <!-- graph:end -->

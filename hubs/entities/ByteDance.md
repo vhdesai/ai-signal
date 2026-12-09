@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: ByteDance
-member_count: 113
+member_count: 117
 ---
 
 # ByteDance
 
-> Auto-generated entity hub. 113 connected article(s).
+> Auto-generated entity hub. 117 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-8-2026-the-information|[December 8, 2026] · [The Information]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
+- `2026-12-08` [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a|ByteDance's CEO takes direct control of its AI division as Alibaba consolidates workplace AI]]
 - `2026-12-03` [[2026-12-03-december-2-2026-the-information-2|[December 2, 2026] · [The Information]]]
 - `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
 - `2026-12-02` [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as|Chinese labs turn to Nvidia desktop chips for AI training, as a report ties Nvidia A800s to an Iran-linked satellite]]

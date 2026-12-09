@@ -1,16 +1,32 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 1995
+member_count: 2011
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 1995 connected article(s).
+> Auto-generated topic hub. 2011 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-9-2026-the-record|[December 9, 2026] · [The Record]]]
+- `2026-12-09` [[2026-12-09-december-9-2026-dealbook|[December 9, 2026] · [DealBook]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-the-information|[December 8, 2026] · [The Information]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-09` [[2026-12-09-december-7-2026-cbs-news|[December 7, 2026] · [CBS News]]]
+- `2026-12-09` [[2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil|Spies and AI: the CIA reportedly briefs US labs on China while the NSA warns foreign agents are targeting them]]
+- `2026-12-09` [[2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an|Malaysia plans two sovereign AI systems: one on IBM, Nvidia and AWS, one on Chinese technology]]
+- `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-08` [[2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di|OpenAI and Anthropic publish AI progress "speedometers" but disagree on when to slow down]]
+- `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
+- `2026-12-08` [[2026-12-08-doj-ties-megaspeed-to-nvidia-chip-diversion-in-superseding-i|DOJ ties Megaspeed to Nvidia chip diversion in superseding indictment]]
+- `2026-12-08` [[2026-12-08-doj-names-megaspeed-in-a-chip-diversion-indictment-as-nvidia|DOJ names Megaspeed in a chip-diversion indictment as Nvidia's general counsel contradicts Huang and the 10-Q comes due]]
+- `2026-12-08` [[2026-12-08-doj-charges-three-in-scheme-to-divert-nvidia-equipped-server|DOJ charges three in scheme to divert Nvidia-equipped servers to China for Megaspeed]]
+- `2026-12-08` [[2026-12-08-cia-reportedly-sharing-secret-intelligence-on-china-s-ai-wit|CIA reportedly sharing secret intelligence on China’s AI with leading US labs]]
+- `2026-12-08` [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a|ByteDance's CEO takes direct control of its AI division as Alibaba consolidates workplace AI]]
+- `2026-12-08` [[2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an|Anthropic bars Claude from cryptanalysis as the UK finds an open Chinese model hacks as well as Mythos]]
+- `2026-12-08` [[2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us|Anthropic bans using Claude to research attacks on widely used encryption]]
 - `2026-12-08` [[2026-12-08-alibaba-launches-happywan-a-video-generation-model-producing|Alibaba launches HappyWan, a video generation model producing clips up to 45 seconds]]
 - `2026-12-07` [[2026-12-07-december-7-2026-the-information|[December 7, 2026] · [The Information]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]

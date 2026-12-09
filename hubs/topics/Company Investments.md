@@ -1,13 +1,15 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1533
+member_count: 1535
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1533 connected article(s).
+> Auto-generated topic hub. 1535 connected article(s).
 
+- `2026-12-09` [[2026-12-09-former-openai-coo-brad-lightcap-in-talks-to-raise-300m-for-d|Former OpenAI COO Brad Lightcap in talks to raise ~$300M for data-center energy startup]]
+- `2026-12-08` [[2026-12-08-robot-training-data-startup-mecka-raises-126m-at-a-1-4b-valu|Robot-training-data startup Mecka raises $126M at a $1.4B valuation]]
 - `2026-12-08` [[2026-12-08-five-state-finance-officials-ask-nasdaq-and-ftse-russell-to|Five state finance officials ask Nasdaq and FTSE Russell to delay adding Anthropic to their indexes]]
 - `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
 - `2026-12-07` [[2026-12-07-datologyai-raises-100m-at-a-1b-valuation-to-help-enterprises|DatologyAI raises $100M at a $1B valuation to help enterprises train their own models]]

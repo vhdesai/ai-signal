@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: Samsung
-member_count: 104
+member_count: 108
 ---
 
 # Samsung
 
-> Auto-generated entity hub. 104 connected article(s).
+> Auto-generated entity hub. 108 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-8-2026-the-information-2|[December 8, 2026] · [The Information]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-08` [[2026-12-08-neocloud-funding-splits-blackstone-and-coatue-pass-on-lambda|Neocloud funding splits: Blackstone and Coatue pass on Lambda as CoreWeave locks in 2027 capital]]
+- `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
 - `2026-12-07` [[2026-12-07-december-5-2026-wccftech|[December 5, 2026] · [Wccftech]]]
 - `2026-12-07` [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut|The AI compute market splits: neocloud spending forecast cut 40% while large GPU clusters command a premium]]

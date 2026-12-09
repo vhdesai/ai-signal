@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-03-31-amazon-and-openai-build-stateful-model-runtime-on-amazon-bed
 - 2026-08-31-amazon-brings-openai-meta-and-anthropic-models-to-aws-govclo
 - 2026-06-30-amazon-is-evaluating-cheaper-alternatives-including-openai-a
+- 2026-12-07-nvidia-microsoft-openai-and-notion-launch-interoperable-cont
 - 2026-08-31-aws-broadens-third-party-model-catalog-with-anthropic-meta-a
-- 2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform
 embedding_id: 2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime
 event_name: ''
 ---
@@ -42,5 +42,5 @@ OpenAI and Amazon Web Services announced a stateful runtime integration that ena
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-03-31-amazon-and-openai-build-stateful-model-runtime-on-amazon-bed]] · [[2026-08-31-amazon-brings-openai-meta-and-anthropic-models-to-aws-govclo]] · [[2026-06-30-amazon-is-evaluating-cheaper-alternatives-including-openai-a]] · [[2026-08-31-aws-broadens-third-party-model-catalog-with-anthropic-meta-a]] · [[2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform]]
+**Related:** [[2026-03-31-amazon-and-openai-build-stateful-model-runtime-on-amazon-bed]] · [[2026-08-31-amazon-brings-openai-meta-and-anthropic-models-to-aws-govclo]] · [[2026-06-30-amazon-is-evaluating-cheaper-alternatives-including-openai-a]] · [[2026-12-07-nvidia-microsoft-openai-and-notion-launch-interoperable-cont]] · [[2026-08-31-aws-broadens-third-party-model-catalog-with-anthropic-meta-a]]
 <!-- graph:end -->

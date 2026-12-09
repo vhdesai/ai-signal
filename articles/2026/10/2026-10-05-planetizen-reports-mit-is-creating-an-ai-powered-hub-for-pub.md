@@ -26,8 +26,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-24-mit-researchers-assess-the-promise-and-peril-of-visual-ai-fo
+- 2026-12-09-december-8-2026-mit-news
 - 2026-10-18-mit-researchers-improve-weather-forecasts-two-to-six-weeks-o
-- 2026-10-30-mit-s-llm-election-observatory-tracks-how-chatbots-answer-mi
 embedding_id: 2026-10-05-planetizen-reports-mit-is-creating-an-ai-powered-hub-for-pub
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Publication window: items published Oct 4 – Oct 5, 2026 (last 24 hours). Compi
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-09-24-mit-researchers-assess-the-promise-and-peril-of-visual-ai-fo]] · [[2026-10-18-mit-researchers-improve-weather-forecasts-two-to-six-weeks-o]] · [[2026-10-30-mit-s-llm-election-observatory-tracks-how-chatbots-answer-mi]]
+**Related:** [[2026-09-24-mit-researchers-assess-the-promise-and-peril-of-visual-ai-fo]] · [[2026-12-09-december-8-2026-mit-news]] · [[2026-10-18-mit-researchers-improve-weather-forecasts-two-to-six-weeks-o]]
 <!-- graph:end -->

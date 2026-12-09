@@ -20,9 +20,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-google-launches-nano-banana-3-with-layer-decomposition-and-e
 - 2026-06-30-google-brings-nano-banana-2-lite-and-gemini-omni-flash-to-de
-- 2026-05-28-google-promotes-gemini-3-1-flash-image-and-gemini-3-pro-imag
-- 2026-06-30-google-extended-the-gemini-app-s-nano-banana-powered-persona
+- 2026-12-08-google-launches-nano-banana-3-an-image-model-built-for-preci
 embedding_id: 2026-10-06-google-s-nano-banana-2-1-improves-image-generation-economics
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Google released Nano Banana 2.1, an image model based on Gemini 3.6 Flash that b
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-30-google-brings-nano-banana-2-lite-and-gemini-omni-flash-to-de]] · [[2026-05-28-google-promotes-gemini-3-1-flash-image-and-gemini-3-pro-imag]] · [[2026-06-30-google-extended-the-gemini-app-s-nano-banana-powered-persona]]
+**Related:** [[2026-12-08-google-launches-nano-banana-3-with-layer-decomposition-and-e]] · [[2026-06-30-google-brings-nano-banana-2-lite-and-gemini-omni-flash-to-de]] · [[2026-12-08-google-launches-nano-banana-3-an-image-model-built-for-preci]]
 <!-- graph:end -->

@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-07-21-u-s-threatens-sanctions-against-chinese-ai-models-over-alleg
 - 2026-07-23-white-house-alleges-covert-distillation-of-anthropic-s-model
 - 2026-07-27-china-vows-response-to-us-sanctions-threat-against-its-ai-fi
-- 2026-07-26-silicon-valley-and-washington-continue-to-debate-chinese-ope
+- 2026-12-09-december-9-2026-the-record
 embedding_id: 2026-07-22-treasury-keeps-sanctions-on-table-after-white-house-claim-ab
 event_name: ''
 ---
@@ -43,5 +43,5 @@ TechCrunch reports that Treasury Secretary Scott Bessent reiterated that sanctio
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-07-22-treasury-threatens-sanctions-after-white-house-claims-moonsh]] · [[2026-07-21-u-s-threatens-sanctions-against-chinese-ai-models-over-alleg]] · [[2026-07-23-white-house-alleges-covert-distillation-of-anthropic-s-model]] · [[2026-07-27-china-vows-response-to-us-sanctions-threat-against-its-ai-fi]] · [[2026-07-26-silicon-valley-and-washington-continue-to-debate-chinese-ope]]
+**Related:** [[2026-07-22-treasury-threatens-sanctions-after-white-house-claims-moonsh]] · [[2026-07-21-u-s-threatens-sanctions-against-chinese-ai-models-over-alleg]] · [[2026-07-23-white-house-alleges-covert-distillation-of-anthropic-s-model]] · [[2026-07-27-china-vows-response-to-us-sanctions-threat-against-its-ai-fi]] · [[2026-12-09-december-9-2026-the-record]]
 <!-- graph:end -->

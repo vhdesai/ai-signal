@@ -23,11 +23,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-reflection-ai-completes-pretraining-of-839b-parameter-beam-2
 - 2026-10-06-reflection-debuts-beam-the-strongest-open-weight-model-built
 - 2026-10-06-nvidia-backed-reflection-ai-launches-beam-to-compete-with-de
 - 2026-10-05-beam-preview-targets-efficient-enterprise-coding-workloads
 - 2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse
-- 2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model
 embedding_id: 2026-10-05-reflection-ai-introduces-beam-a-501b-open-weight-moe-model-f
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Reflection AI introduced Beam, a 501B-parameter sparse mixture-of-experts model 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-06-reflection-debuts-beam-the-strongest-open-weight-model-built]] · [[2026-10-06-nvidia-backed-reflection-ai-launches-beam-to-compete-with-de]] · [[2026-10-05-beam-preview-targets-efficient-enterprise-coding-workloads]] · [[2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse]] · [[2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model]]
+**Related:** [[2026-12-08-reflection-ai-completes-pretraining-of-839b-parameter-beam-2]] · [[2026-10-06-reflection-debuts-beam-the-strongest-open-weight-model-built]] · [[2026-10-06-nvidia-backed-reflection-ai-launches-beam-to-compete-with-de]] · [[2026-10-05-beam-preview-targets-efficient-enterprise-coding-workloads]] · [[2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse]]
 <!-- graph:end -->

@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk
+- 2026-12-08-december-8-2026-gov-uk
 - 2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr
 - 2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors
 - 2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate
-- 2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm
-- 2026-09-11-california-enacts-adam-s-law-the-first-comprehensive-chatbot
 embedding_id: 2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The UK government opened a seven-week consultation on covering chatbots that do 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]] · [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate]] · [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]] · [[2026-09-11-california-enacts-adam-s-law-the-first-comprehensive-chatbot]]
+**Related:** [[2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk]] · [[2026-12-08-december-8-2026-gov-uk]] · [[2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]] · [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate]]
 <!-- graph:end -->

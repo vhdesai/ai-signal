@@ -33,9 +33,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-06-
 - 2026-11-20-november-19-2026-9to5mac
+- 2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide
 - 2026-07-10-the-industry-is-shifting-from-chatbots-to-fully-agentic-syst
 - 2026-05-03-google-gemini-ai-assistant-deployed-in-millions-of-vehicles
-- 2026-07-10-techcrunch-openai-launches-gpt-5-6-meta-enters-ai-coding-goo
 embedding_id: 2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r
 event_name: ''
 ---
@@ -49,5 +49,5 @@ event_name: ''
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Databricks]] · [[Google]] · [[Microsoft]] · [[OpenAI]] · [[Perplexity]] · [[Snowflake]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-06-]] · [[2026-11-20-november-19-2026-9to5mac]] · [[2026-07-10-the-industry-is-shifting-from-chatbots-to-fully-agentic-syst]] · [[2026-05-03-google-gemini-ai-assistant-deployed-in-millions-of-vehicles]] · [[2026-07-10-techcrunch-openai-launches-gpt-5-6-meta-enters-ai-coding-goo]]
+**Related:** [[2026-05-06-]] · [[2026-11-20-november-19-2026-9to5mac]] · [[2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide]] · [[2026-07-10-the-industry-is-shifting-from-chatbots-to-fully-agentic-syst]] · [[2026-05-03-google-gemini-ai-assistant-deployed-in-millions-of-vehicles]]
 <!-- graph:end -->

@@ -33,8 +33,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-03-december-3-2026-openai
 - 2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec
+- 2026-12-09-december-8-2026-openai
 - 2026-09-17-openai-publishes-misalignment-disclosure-framework-with-six
-- 2026-09-04-techcrunch-reports-that-independent-researchers-found-agents
 embedding_id: 2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy
 event_name: ''
 ---
@@ -48,5 +48,5 @@ OpenAI described its three-part approach to measuring alignment: static evaluati
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-03-december-3-2026-openai]] · [[2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec]] · [[2026-09-17-openai-publishes-misalignment-disclosure-framework-with-six]] · [[2026-09-04-techcrunch-reports-that-independent-researchers-found-agents]]
+**Related:** [[2026-12-03-december-3-2026-openai]] · [[2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec]] · [[2026-12-09-december-8-2026-openai]] · [[2026-09-17-openai-publishes-misalignment-disclosure-framework-with-six]]
 <!-- graph:end -->

@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-19-class-action-alleges-anthropic-openai-google-and-xai-illegal
+- 2026-12-08-december-8-2026-cnbc-2
 - 2026-10-29-october-28-2026-cnbc
 - 2026-09-15-amodei-s-pace-the-frontier-draws-endorsements-from-altman-mu
 - 2026-04-14-recent-northern-district-of-california-ruling-has-opened-sig
-- 2026-11-20-november-19-2026-the-wall-street-journal
 embedding_id: 2026-09-19-antitrust-suit-alleges-openai-anthropic-google-and-spacexai
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Four named plaintiffs who pay for ChatGPT, Claude, Grok or Gemini subscriptions 
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-19-class-action-alleges-anthropic-openai-google-and-xai-illegal]] · [[2026-10-29-october-28-2026-cnbc]] · [[2026-09-15-amodei-s-pace-the-frontier-draws-endorsements-from-altman-mu]] · [[2026-04-14-recent-northern-district-of-california-ruling-has-opened-sig]] · [[2026-11-20-november-19-2026-the-wall-street-journal]]
+**Related:** [[2026-09-19-class-action-alleges-anthropic-openai-google-and-xai-illegal]] · [[2026-12-08-december-8-2026-cnbc-2]] · [[2026-10-29-october-28-2026-cnbc]] · [[2026-09-15-amodei-s-pace-the-frontier-draws-endorsements-from-altman-mu]] · [[2026-04-14-recent-northern-district-of-california-ruling-has-opened-sig]]
 <!-- graph:end -->

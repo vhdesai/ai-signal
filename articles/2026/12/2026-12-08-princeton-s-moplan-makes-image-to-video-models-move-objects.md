@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi
 - 2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into
-- 2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins
+- 2026-12-08-caltech-s-dynatokens-keeps-generated-worlds-moving-when-the
 embedding_id: 2026-12-08-princeton-s-moplan-makes-image-to-video-models-move-objects
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MoPlan, from Princeton's Felix Heide with Nanjing University, UC San Diego and N
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi]] · [[2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into]] · [[2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins]]
+**Related:** [[2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi]] · [[2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into]] · [[2026-12-08-caltech-s-dynatokens-keeps-generated-worlds-moving-when-the]]
 <!-- graph:end -->

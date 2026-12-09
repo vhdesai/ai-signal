@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Palantir
-member_count: 254
+member_count: 255
 ---
 
 # Palantir
 
-> Auto-generated entity hub. 254 connected article(s).
+> Auto-generated entity hub. 255 connected article(s).
 
+- `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-the-stockholm-international-peace-research-institute-said-re|The Stockholm International Peace Research Institute said revenue among the world’s 100 largest arms companies rose 7.7% in 2025 to a record $766 billion, and US military-AI firms Anduril Industries and Palantir Technologies entered the ranking for the first time, among its fastest growers. Their debut underscores how AI-native defense companies are becoming core suppliers to militaries.]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]

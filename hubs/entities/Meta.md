@@ -1,15 +1,23 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1129
+member_count: 1137
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1129 connected article(s).
+> Auto-generated entity hub. 1137 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-8-2026-meta|[December 8, 2026] · [Meta]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-meta-ships-muse-ember-1-1-roughly-halving-per-task-cost-for|Meta ships Muse Ember 1.1, roughly halving per-task cost for agent subtasks]]
+- `2026-12-08` [[2026-12-08-meta-releases-muse-ember-1-1-cutting-per-task-cost-for-agent|Meta releases Muse Ember 1.1, cutting per-task cost for agents roughly in half]]
+- `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
+- `2026-12-08` [[2026-12-08-google-ships-nano-banana-3-for-layer-level-image-editing-and|Google ships Nano Banana 3 for layer-level image editing and Meta halves agent costs with Muse Ember 1.1]]
+- `2026-12-08` [[2026-12-08-cia-reportedly-sharing-secret-intelligence-on-china-s-ai-wit|CIA reportedly sharing secret intelligence on China’s AI with leading US labs]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-meta|[December 7, 2026] · [Meta]]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]

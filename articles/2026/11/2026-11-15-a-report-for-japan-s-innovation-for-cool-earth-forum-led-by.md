@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-15-november-14-2026-wall-street-journal
 - 2026-11-07-november-7-2026-techradar-via-yahoo-finance
-- 2026-05-13-techcrunch-reported-today-that-google-and-spacex-are-in-earl
+- 2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
 embedding_id: 2026-11-15-a-report-for-japan-s-innovation-for-cool-earth-forum-led-by
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A report for Japan's Innovation for Cool Earth Forum, led by Columbia University
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-15-november-14-2026-wall-street-journal]] · [[2026-11-07-november-7-2026-techradar-via-yahoo-finance]] · [[2026-05-13-techcrunch-reported-today-that-google-and-spacex-are-in-earl]]
+**Related:** [[2026-11-15-november-14-2026-wall-street-journal]] · [[2026-11-07-november-7-2026-techradar-via-yahoo-finance]] · [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]]
 <!-- graph:end -->

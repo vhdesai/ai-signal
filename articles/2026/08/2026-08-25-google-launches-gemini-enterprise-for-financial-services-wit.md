@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-26-google-cloud-expands-gemini-enterprise-into-legal-and-financ
 - 2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent
+- 2026-12-09-december-9-2026-cnbc
 - 2026-11-10-november-10-2026-openai
-- event-google-cloud-next-2026-enterprise-agent-platform-gemini-expa-google-cloud-next-2026-enterprise-agent-platform-gemini-expa
 embedding_id: 2026-08-25-google-launches-gemini-enterprise-for-financial-services-wit
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google Cloud launched Gemini Enterprise for Financial Services on August 25, wit
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-26-google-cloud-expands-gemini-enterprise-into-legal-and-financ]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]] · [[2026-11-10-november-10-2026-openai]] · [[event-google-cloud-next-2026-enterprise-agent-platform-gemini-expa-google-cloud-next-2026-enterprise-agent-platform-gemini-expa]]
+**Related:** [[2026-08-26-google-cloud-expands-gemini-enterprise-into-legal-and-financ]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]] · [[2026-12-09-december-9-2026-cnbc]] · [[2026-11-10-november-10-2026-openai]]
 <!-- graph:end -->

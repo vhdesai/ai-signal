@@ -1,87 +1,89 @@
 
 Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
-Loading weights:  25%|██▌       | 50/199 [00:00<00:00, 474.46it/s]
-Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1644.69it/s]
+Loading weights:  42%|████▏     | 84/199 [00:00<00:00, 831.75it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1885.55it/s]
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 {
   "command": "run-daily",
   "stages": {
     "ingest": {
-      "digests_total": 1816,
-      "digests_changed": 6,
+      "digests_total": 1823,
+      "digests_changed": 8,
       "changed": [
-        "news\\2026-12-07_000000_Publication-Sources.md",
         "news\\2026-12-08_000000_Publication-Sources.md",
-        "news\\2026-12-08_060205_Inbox_Daily AI News Digest - December 8, 2026.md",
-        "news\\2026-12-08_061748_Inbox_Daily AI News Digest - December 8, 2026.md",
-        "news\\2026-12-08_065112_Inbox_ClawPilot - Daily AI News Digest - December 8, 2026.md",
-        "news\\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December 8, 2026.md"
+        "news\\2026-12-09_000000_Publication-Sources.md",
+        "news\\2026-12-09_060201_Inbox_Daily AI News Digest - December 9, 2026.md",
+        "news\\2026-12-09_061649_Inbox_Daily AI News Digest - December 9, 2026.md",
+        "news\\2026-12-09_065056_Inbox_Fw Daily AI News Digest - December 9, 2026.md",
+        "news\\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest - December 9, 2026.md",
+        "news\\2026-12-09_070552_Final-Daily-AI-News-Digest.md",
+        "news\\2026-12-09_070829_Inbox_Daily AI News Digest - December 9, 2026.md"
       ]
     },
     "split": {
-      "digests_parsed": 1816,
-      "articles_written": 16852,
+      "digests_parsed": 1823,
+      "articles_written": 16932,
       "events_parsed": 144,
       "event_articles_written": 77,
-      "skipped_publication_sources": 94,
-      "skipped_thin_articles": 6772
+      "skipped_publication_sources": 95,
+      "skipped_thin_articles": 6829
     },
     "index": {
-      "articles_indexed": 12328,
+      "articles_indexed": 12392,
       "embeddings": {
         "enabled": true,
-        "added": 36,
-        "total": 12328,
-        "md_rewritten": 12324
+        "added": 64,
+        "total": 12392,
+        "md_rewritten": 12388
       }
     },
     "dedupe": {
-      "articles": 12328,
-      "exact_duplicates": 34,
-      "canonical": 9171,
-      "semantic_duplicates": 3123,
-      "related_links": 37568
+      "articles": 12392,
+      "exact_duplicates": 36,
+      "canonical": 9222,
+      "semantic_duplicates": 3134,
+      "related_links": 37756
     },
     "build-graph": {
       "status": "ok",
-      "articles_linked": 12328,
-      "wikilinks_emitted": 85060,
+      "articles_linked": 12392,
+      "wikilinks_emitted": 85524,
       "entity_hubs": 34,
       "topic_hubs": 8,
       "hubs_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\hubs"
     },
     "validate-urls": {
-      "checked": 5799,
-      "ok": 3716,
-      "broken": 2083,
-      "missing": 6505,
+      "checked": 5846,
+      "ok": 3806,
+      "broken": 2040,
+      "missing": 6522,
       "skipped": 24
     },
     "repair-urls": {
-      "attempted": 0,
-      "repaired": 0,
-      "unresolved": 0,
+      "attempted": 10,
+      "repaired": 1,
+      "unresolved": 9,
       "skipped": 0,
       "reverted": 0,
       "deferred": 0,
       "terminated": "completed",
-      "elapsed_s": 192.3,
+      "elapsed_s": 184.2,
       "max_workers": 10
     },
     "build-site-daily": {
-      "pages": 349,
-      "articles": 12328,
-      "canonical": 9171,
+      "pages": 350,
+      "articles": 12392,
+      "canonical": 9222,
       "site_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\site",
       "mode": "incremental",
-      "changed_articles": 107,
-      "written_files": 98,
-      "elapsed_s": 14.36
+      "changed_articles": 123,
+      "written_files": 91,
+      "elapsed_s": 15.11
     },
     "publish": {
       "status": "dry-run",
       "note": "site/ generated locally; no remote publish configured"
     }
   },
-  "run_log": "indexes\\runs\\run-20261209T100240+0000-105039.json"
+  "run_log": "indexes\\runs\\run-20261209T151431+0000-0ac075.json"
 }

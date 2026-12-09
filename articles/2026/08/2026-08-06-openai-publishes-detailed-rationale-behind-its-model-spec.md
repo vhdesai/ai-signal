@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-10-29-openai-updates-its-model-spec-and-details-layered-monitoring
 - 2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy
 - 2026-09-04-techcrunch-reports-that-independent-researchers-found-agents
+- 2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train
 - 2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut
-- 2026-07-31-openai-lays-out-abundant-intelligence-full-stack-strategy
 embedding_id: 2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI published an explainer on the design philosophy behind its Model Spec, th
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-29-openai-updates-its-model-spec-and-details-layered-monitoring]] · [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy]] · [[2026-09-04-techcrunch-reports-that-independent-researchers-found-agents]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]] · [[2026-07-31-openai-lays-out-abundant-intelligence-full-stack-strategy]]
+**Related:** [[2026-10-29-openai-updates-its-model-spec-and-details-layered-monitoring]] · [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy]] · [[2026-09-04-techcrunch-reports-that-independent-researchers-found-agents]] · [[2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]]
 <!-- graph:end -->

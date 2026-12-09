@@ -28,7 +28,6 @@ related_article_ids:
 - 2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc
 - 2026-11-14-november-13-2026-wsj-pro-cybersecurity
 - 2026-12-03-december-4-2026-the-verge
-- 2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co
 embedding_id: 2026-09-23-microsoft-seizes-eviltokens-ai-powered-phishing-service-used
 event_name: ''
 ---
@@ -42,5 +41,5 @@ Microsoft announced it helped dismantle EvilTokens, an AI chatbot designed to as
 
 **Entities:** [[Google]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-22-microsoft-disrupts-eviltokens-an-ai-native-cybercrime-servic]] · [[2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc]] · [[2026-11-14-november-13-2026-wsj-pro-cybersecurity]] · [[2026-12-03-december-4-2026-the-verge]] · [[2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co]]
+**Related:** [[2026-09-22-microsoft-disrupts-eviltokens-an-ai-native-cybercrime-servic]] · [[2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc]] · [[2026-11-14-november-13-2026-wsj-pro-cybersecurity]] · [[2026-12-03-december-4-2026-the-verge]]
 <!-- graph:end -->

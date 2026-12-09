@@ -1,22 +1,42 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 5855
+member_count: 5875
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 5855 connected article(s).
+> Auto-generated topic hub. 5875 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-9-2026-cnbc|[December 9, 2026] · [CNBC]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-the-information|[December 8, 2026] · [The Information]]]
+- `2026-12-09` [[2026-12-09-december-7-2026-siliconangle|[December 7, 2026] · [SiliconANGLE]]]
+- `2026-12-09` [[2026-12-09-december-7-2026-cbs-news|[December 7, 2026] · [CBS News]]]
+- `2026-12-09` [[2026-12-09-un-high-commissioner-for-human-rights-volker-t-rk-called-for|UN High Commissioner for Human Rights Volker Türk called for binding global regulation of AI rooted in human rights, a day after Microsoft asked Congress for a federal AI law. Separately, Nobel Peace laureate Dmitry Muratov and leaders of four Nobel-winning anti-nuclear groups published an open letter urging AI lab employees to define the “red lines” at which they would refuse further work.]]
+- `2026-12-09` [[2026-12-09-mit-s-iceberg-2-0-identifies-unknown-molecules-from-mass-spe|MIT's ICEBERG 2.0 identifies unknown molecules from mass-spectrometry data]]
+- `2026-12-09` [[2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide|Google rolls out Gemini agent and "minis" co-workers worldwide, with Claude inside, to challenge Copilot Cowork]]
+- `2026-12-09` [[2026-12-09-former-openai-coo-brad-lightcap-in-talks-to-raise-300m-for-d|Former OpenAI COO Brad Lightcap in talks to raise ~$300M for data-center energy startup]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-musk-s-spacexsi-for-copyright-infrin|The New York Times sues Musk's SpaceXSI for copyright infringement over Grok]]
+- `2026-12-08` [[2026-12-08-salesforce-s-fee-on-claude-and-other-outside-ai-tools-backfi|Salesforce's fee on Claude and other outside AI tools backfired with customers and stalled deals]]
+- `2026-12-08` [[2026-12-08-robot-training-data-startup-mecka-raises-126m-at-a-1-4b-valu|Robot-training-data startup Mecka raises $126M at a $1.4B valuation]]
+- `2026-12-08` [[2026-12-08-rapidus-unveils-dream-a-digital-twin-fab-platform-built-with|Rapidus unveils DREAM, a digital-twin fab platform built with Nvidia Omniverse]]
+- `2026-12-08` [[2026-12-08-openai-signs-multiyear-deal-with-millennium-keeping-applied|OpenAI signs multiyear deal with Millennium, keeping applied AI engineers embedded]]
+- `2026-12-08` [[2026-12-08-neocloud-funding-splits-blackstone-and-coatue-pass-on-lambda|Neocloud funding splits: Blackstone and Coatue pass on Lambda as CoreWeave locks in 2027 capital]]
 - `2026-12-08` [[2026-12-08-millennium-signs-multiyear-deal-to-expand-chatgpt-and-codex|Millennium signs multiyear deal to expand ChatGPT and Codex use with OpenAI]]
+- `2026-12-08` [[2026-12-08-harvard-led-medlog-protocol-tracks-medical-ai-in-real-hospit|Harvard-led MedLog protocol tracks medical AI in real hospitals (Nature)]]
+- `2026-12-08` [[2026-12-08-google-launches-nano-banana-3-an-image-model-built-for-preci|Google launches Nano Banana 3, an image model built for precise, layer-level editing]]
 - `2026-12-08` [[2026-12-08-five-state-finance-officials-ask-nasdaq-and-ftse-russell-to|Five state finance officials ask Nasdaq and FTSE Russell to delay adding Anthropic to their indexes]]
+- `2026-12-08` [[2026-12-08-doj-names-megaspeed-in-a-chip-diversion-indictment-as-nvidia|DOJ names Megaspeed in a chip-diversion indictment as Nvidia's general counsel contradicts Huang and the 10-Q comes due]]
+- `2026-12-08` [[2026-12-08-concordia-university-presents-three-neurips-2026-papers-on-s|Concordia University presents three NeurIPS 2026 papers on speech, recommenders and compute efficiency]]
+- `2026-12-08` [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a|ByteDance's CEO takes direct control of its AI division as Alibaba consolidates workplace AI]]
+- `2026-12-08` [[2026-12-08-apple-starts-a-developer-video-series-on-ai-coding-agents-in|Apple starts a developer video series on AI coding agents in Xcode]]
 - `2026-12-07` [[2026-12-07-december-7-2026-the-information|[December 7, 2026] · [The Information]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-meta|[December 7, 2026] · [Meta]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-dealbook-2|[December 7, 2026] · [DealBook]]]
 - `2026-12-07` [[2026-12-07-the-stockholm-international-peace-research-institute-said-re|The Stockholm International Peace Research Institute said revenue among the world’s 100 largest arms companies rose 7.7% in 2025 to a record $766 billion, and US military-AI firms Anduril Industries and Palantir Technologies entered the ranking for the first time, among its fastest growers. Their debut underscores how AI-native defense companies are becoming core suppliers to militaries.]]
 - `2026-12-07` [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut|The AI compute market splits: neocloud spending forecast cut 40% while large GPU clusters command a premium]]
 - `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
+- `2026-12-07` [[2026-12-07-nvidia-microsoft-openai-and-notion-launch-interoperable-cont|Nvidia, Microsoft, OpenAI and Notion launch "Interoperable Context" as AWS bets on guardrails for rogue agents]]
 - `2026-12-07` [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co|Nvidia, Microsoft, OpenAI and Notion form the “Interoperable Context” consortium for portable agent context]]
 - `2026-12-07` [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age|Nvidia, Microsoft and OpenAI form a consortium to make AI agents interoperable]]
 - `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]

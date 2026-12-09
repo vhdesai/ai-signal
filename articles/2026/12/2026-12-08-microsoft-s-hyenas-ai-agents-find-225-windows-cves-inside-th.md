@@ -18,13 +18,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne
-- 2026-07-24-xbow-s-autonomous-security-agent-finds-two-critical-bing-ima
-- 2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw
-- 2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis
+dedupe_status: duplicate
+canonical_article_id: 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
+related_article_ids: []
 embedding_id: 2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th
 event_name: ''
 ---
@@ -38,5 +34,5 @@ Microsoft, working with Arizona State University and UC San Diego, described Hye
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-07-24-xbow-s-autonomous-security-agent-finds-two-critical-bing-ima]] · [[2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw]] · [[2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis]]
+**Canonical:** [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]]
 <!-- graph:end -->

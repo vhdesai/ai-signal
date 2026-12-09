@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-01-google-pics-targets-canva-and-adobe-with-a-prompt-first-desi
 - 2026-09-01-google-launches-pics-an-ai-first-design-tool-aimed-at-canva
 - 2026-07-30-google-earth-gets-nano-banana-ai-image-generation-grounded-i
-- 2026-07-31-google-launches-then-quickly-pulls-an-ai-image-tool-in-googl
+- 2026-12-08-google-launches-nano-banana-3-with-layer-decomposition-and-e
 embedding_id: 2026-05-19-google-launches-pics-ai-native-design-app-embedded-in-google
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google announced Pics, a new AI design app powered by the Nano Banana 2 image mo
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-01-google-launches-google-pics-a-workspace-native-ai-image-crea]] · [[2026-09-01-google-pics-targets-canva-and-adobe-with-a-prompt-first-desi]] · [[2026-09-01-google-launches-pics-an-ai-first-design-tool-aimed-at-canva]] · [[2026-07-30-google-earth-gets-nano-banana-ai-image-generation-grounded-i]] · [[2026-07-31-google-launches-then-quickly-pulls-an-ai-image-tool-in-googl]]
+**Related:** [[2026-09-01-google-launches-google-pics-a-workspace-native-ai-image-crea]] · [[2026-09-01-google-pics-targets-canva-and-adobe-with-a-prompt-first-desi]] · [[2026-09-01-google-launches-pics-an-ai-first-design-tool-aimed-at-canva]] · [[2026-07-30-google-earth-gets-nano-banana-ai-image-generation-grounded-i]] · [[2026-12-08-google-launches-nano-banana-3-with-layer-decomposition-and-e]]
 <!-- graph:end -->

@@ -19,12 +19,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could
-- 2026-10-12-brad-smith-calls-for-binding-ai-safety-controls
-- 2026-10-12-microsoft-president-says-the-uk-is-best-positioned-to-lead-g
+dedupe_status: duplicate
+canonical_article_id: 2026-12-08-microsoft-asks-congress-for-binding-ai-safety-legislation-in
+related_article_ids: []
 embedding_id: 2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la
 event_name: ''
 ---
@@ -38,5 +35,5 @@ Microsoft President Brad Smith urged Congress to pass frontier AI legislation in
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could]] · [[2026-10-12-brad-smith-calls-for-binding-ai-safety-controls]] · [[2026-10-12-microsoft-president-says-the-uk-is-best-positioned-to-lead-g]]
+**Canonical:** [[2026-12-08-microsoft-asks-congress-for-binding-ai-safety-legislation-in]]
 <!-- graph:end -->

@@ -21,7 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai
 - 2026-11-23-november-22-2026-wired
+- 2026-12-08-december-8-2026-cnbc-2
 - 2026-07-29-xai-sues-minnesota-over-first-in-nation-ai-nudification-law
 embedding_id: 2026-12-08-the-new-york-times-sues-musk-s-spacexsi-for-copyright-infrin
 event_name: ''
@@ -36,5 +38,5 @@ The Times filed suit Monday in San Francisco federal court seeking billions of d
 
 **Entities:** [[xAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-23-november-22-2026-wired]] · [[2026-07-29-xai-sues-minnesota-over-first-in-nation-ai-nudification-law]]
+**Related:** [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai]] · [[2026-11-23-november-22-2026-wired]] · [[2026-12-08-december-8-2026-cnbc-2]] · [[2026-07-29-xai-sues-minnesota-over-first-in-nation-ai-nudification-law]]
 <!-- graph:end -->

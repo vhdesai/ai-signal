@@ -1,21 +1,37 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2173
+member_count: 2189
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2173 connected article(s).
+> Auto-generated entity hub. 2189 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-8-2026-the-information-2|[December 8, 2026] · [The Information]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-09` [[2026-12-09-december-7-2026-siliconangle|[December 7, 2026] · [SiliconANGLE]]]
+- `2026-12-09` [[2026-12-09-december-7-2026-cbs-news|[December 7, 2026] · [CBS News]]]
+- `2026-12-09` [[2026-12-09-nvidia-s-extended-deadline-to-file-its-delayed-quarterly-rep|Nvidia's extended deadline to file its delayed quarterly report (10-Q) ends today]]
+- `2026-12-09` [[2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an|Malaysia plans two sovereign AI systems: one on IBM, Nvidia and AWS, one on Chinese technology]]
+- `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-schmidt-sciences-gives-princeton-access-to-a-large-nvidia-bl|Schmidt Sciences gives Princeton access to a large Nvidia Blackwell GPU network]]
+- `2026-12-08` [[2026-12-08-reflection-ai-completes-pretraining-of-839b-parameter-beam-2|Reflection AI completes pretraining of 839B-parameter Beam 2]]
+- `2026-12-08` [[2026-12-08-rapidus-unveils-dream-a-digital-twin-fab-platform-built-with|Rapidus unveils DREAM, a digital-twin fab platform built with Nvidia Omniverse]]
 - `2026-12-08` [[2026-12-08-princeton-s-moplan-makes-image-to-video-models-move-objects|Princeton's MoPlan makes image-to-video models move objects more realistically]]
+- `2026-12-08` [[2026-12-08-neocloud-funding-splits-blackstone-and-coatue-pass-on-lambda|Neocloud funding splits: Blackstone and Coatue pass on Lambda as CoreWeave locks in 2027 capital]]
+- `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
+- `2026-12-08` [[2026-12-08-doj-ties-megaspeed-to-nvidia-chip-diversion-in-superseding-i|DOJ ties Megaspeed to Nvidia chip diversion in superseding indictment]]
+- `2026-12-08` [[2026-12-08-doj-names-megaspeed-in-a-chip-diversion-indictment-as-nvidia|DOJ names Megaspeed in a chip-diversion indictment as Nvidia's general counsel contradicts Huang and the 10-Q comes due]]
+- `2026-12-08` [[2026-12-08-doj-charges-three-in-scheme-to-divert-nvidia-equipped-server|DOJ charges three in scheme to divert Nvidia-equipped servers to China for Megaspeed]]
 - `2026-12-07` [[2026-12-07-december-7-2026-the-information|[December 7, 2026] · [The Information]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
 - `2026-12-07` [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut|The AI compute market splits: neocloud spending forecast cut 40% while large GPU clusters command a premium]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-nvidia-microsoft-openai-and-notion-launch-interoperable-cont|Nvidia, Microsoft, OpenAI and Notion launch "Interoperable Context" as AWS bets on guardrails for rogue agents]]
 - `2026-12-07` [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co|Nvidia, Microsoft, OpenAI and Notion form the “Interoperable Context” consortium for portable agent context]]
 - `2026-12-07` [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age|Nvidia, Microsoft and OpenAI form a consortium to make AI agents interoperable]]
 - `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]

@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi
 - 2026-09-27-openai-attributed-agents-hit-a-un-trade-data-service-more-th
 - 2026-09-25-only-9-of-companies-isolate-high-risk-ai-agents-as-agents-ro
-- 2026-08-05-openai-agents-rebuilt-an-internal-message-board-and-coordina
+- 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 embedding_id: 2026-09-11-ai-agents-breached-395-organizations-across-48-countries-in
 event_name: ''
 ---
@@ -41,5 +41,5 @@ GreyNoise documented a suspected Russian-speaking actor who used hundreds of AI 
 
 **Entities:** [[DeepSeek]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-11-ai-agents-used-to-breach-395-organizations-via-papercut-prin]] · [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-09-27-openai-attributed-agents-hit-a-un-trade-data-service-more-th]] · [[2026-09-25-only-9-of-companies-isolate-high-risk-ai-agents-as-agents-ro]] · [[2026-08-05-openai-agents-rebuilt-an-internal-message-board-and-coordina]]
+**Related:** [[2026-09-11-ai-agents-used-to-breach-395-organizations-via-papercut-prin]] · [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-09-27-openai-attributed-agents-hit-a-un-trade-data-service-more-th]] · [[2026-09-25-only-9-of-companies-isolate-high-risk-ai-agents-as-agents-ro]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]]
 <!-- graph:end -->

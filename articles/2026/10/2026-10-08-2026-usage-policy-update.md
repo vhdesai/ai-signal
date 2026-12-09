@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-08-anthropic-updates-usage-policy-to-ban-model-abuse-election-i
+- 2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely
+- 2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an
 - 2026-06-03-anthropic-maps-a-year-of-ai-enabled-cyberattacks-onto-mitre
-- 2026-09-19-chinese-state-tv-affiliated-account-flags-anthropic-data-and
-- 2026-04-30-breakingopenai-restricts-access-to-cyber-model-after-dissing
 embedding_id: 2026-10-08-2026-usage-policy-update
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic updated restrictions on election interference, deception, weapons and 
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-08-anthropic-updates-usage-policy-to-ban-model-abuse-election-i]] · [[2026-06-03-anthropic-maps-a-year-of-ai-enabled-cyberattacks-onto-mitre]] · [[2026-09-19-chinese-state-tv-affiliated-account-flags-anthropic-data-and]] · [[2026-04-30-breakingopenai-restricts-access-to-cyber-model-after-dissing]]
+**Related:** [[2026-10-08-anthropic-updates-usage-policy-to-ban-model-abuse-election-i]] · [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely]] · [[2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an]] · [[2026-06-03-anthropic-maps-a-year-of-ai-enabled-cyberattacks-onto-mitre]]
 <!-- graph:end -->

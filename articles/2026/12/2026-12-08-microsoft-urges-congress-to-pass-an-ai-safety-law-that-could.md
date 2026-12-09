@@ -22,7 +22,7 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la
+canonical_article_id: 2026-12-08-microsoft-asks-congress-for-binding-ai-safety-legislation-in
 related_article_ids: []
 embedding_id: 2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could
 event_name: ''
@@ -37,5 +37,5 @@ Microsoft President Brad Smith published a blog post and white paper asking Cong
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la]]
+**Canonical:** [[2026-12-08-microsoft-asks-congress-for-binding-ai-safety-legislation-in]]
 <!-- graph:end -->

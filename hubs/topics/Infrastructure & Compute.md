@@ -1,14 +1,25 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2543
+member_count: 2554
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2543 connected article(s).
+> Auto-generated topic hub. 2554 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-8-2026-the-information-2|[December 8, 2026] · [The Information]]]
+- `2026-12-09` [[2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an|Malaysia plans two sovereign AI systems: one on IBM, Nvidia and AWS, one on Chinese technology]]
+- `2026-12-09` [[2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
+- `2026-12-09` [[2026-12-09-mit-csail-s-network-of-theseus-moves-a-trained-model-into-a|MIT CSAIL's "Network of Theseus" moves a trained model into a leaner design for deployment]]
+- `2026-12-09` [[2026-12-09-former-openai-coo-brad-lightcap-in-talks-to-raise-300m-for-d|Former OpenAI COO Brad Lightcap in talks to raise ~$300M for data-center energy startup]]
+- `2026-12-08` [[2026-12-08-schmidt-sciences-gives-princeton-access-to-a-large-nvidia-bl|Schmidt Sciences gives Princeton access to a large Nvidia Blackwell GPU network]]
+- `2026-12-08` [[2026-12-08-robot-training-data-startup-mecka-raises-126m-at-a-1-4b-valu|Robot-training-data startup Mecka raises $126M at a $1.4B valuation]]
+- `2026-12-08` [[2026-12-08-rapidus-unveils-dream-a-digital-twin-fab-platform-built-with|Rapidus unveils DREAM, a digital-twin fab platform built with Nvidia Omniverse]]
 - `2026-12-08` [[2026-12-08-eu-designates-aws-and-microsoft-azure-as-the-first-cloud-gat|EU designates AWS and Microsoft Azure as the first cloud gatekeepers under the Digital Markets Act]]
+- `2026-12-08` [[2026-12-08-doj-ties-megaspeed-to-nvidia-chip-diversion-in-superseding-i|DOJ ties Megaspeed to Nvidia chip diversion in superseding indictment]]
+- `2026-12-08` [[2026-12-08-doj-charges-three-in-scheme-to-divert-nvidia-equipped-server|DOJ charges three in scheme to divert Nvidia-equipped servers to China for Megaspeed]]
+- `2026-12-08` [[2026-12-08-concordia-university-presents-three-neurips-2026-papers-on-s|Concordia University presents three NeurIPS 2026 papers on speech, recommenders and compute efficiency]]
 - `2026-12-07` [[2026-12-07-december-5-2026-wccftech|[December 5, 2026] · [Wccftech]]]
 - `2026-12-06` [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s|On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Justice Department has "absolutely" no evidence that Nvidia CEO Jensen Huang or the company committed a crime. The comment comes days after Nvidia delayed its quarterly report and disclosed material weaknesses in its internal controls. Congressional investigations into Nvidia chips reaching China are still under way. The statement does not change Nvidia's obligation to file its delayed 10-Q under the SEC extension.]]
 - `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]

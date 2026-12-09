@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-05-28-restoring-the-sweet-spot-pass-rate-weighted-self-distillatio
 - 2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu
 - 2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta
-- 2026-09-24-bottlecap-ai-releases-thinkingcap-qwen3-8-27b-37-2-fewer-rea
+- 2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train
 embedding_id: 2026-12-04-google-s-commitment-tuning-trains-reasoning-models-without-a
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google Research proposes a family of training losses with a single setting that 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-28-restoring-the-sweet-spot-pass-rate-weighted-self-distillatio]] · [[2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu]] · [[2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta]] · [[2026-09-24-bottlecap-ai-releases-thinkingcap-qwen3-8-27b-37-2-fewer-rea]]
+**Related:** [[2026-05-28-restoring-the-sweet-spot-pass-rate-weighted-self-distillatio]] · [[2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu]] · [[2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta]] · [[2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train]]
 <!-- graph:end -->

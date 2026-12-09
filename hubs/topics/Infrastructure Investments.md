@@ -1,13 +1,18 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2119
+member_count: 2124
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2119 connected article(s).
+> Auto-generated topic hub. 2124 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-8-2026-the-information-2|[December 8, 2026] · [The Information]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-09` [[2026-12-09-former-openai-coo-brad-lightcap-in-talks-to-raise-300m-for-d|Former OpenAI COO Brad Lightcap in talks to raise ~$300M for data-center energy startup]]
+- `2026-12-08` [[2026-12-08-rapidus-unveils-dream-a-digital-twin-fab-platform-built-with|Rapidus unveils DREAM, a digital-twin fab platform built with Nvidia Omniverse]]
+- `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]
 - `2026-12-05` [[2026-12-05-softbank-quietly-bought-and-sold-a-megaspeed-linked-data-cen|SoftBank quietly bought and sold a Megaspeed-linked data center firm involved in Stargate]]

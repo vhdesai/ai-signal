@@ -22,8 +22,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-18-openai-small-doses-of-beneficial-trait-training-make-models
 - 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
+- 2026-12-09-december-8-2026-openai
 - 2026-12-03-december-3-2026-openai
-- 2026-05-13-hot-history-anchors-one-instruction-can-flip-aligned-models
 embedding_id: 2026-06-18-openai-small-beneficial-trait-rl-training-makes-models-broad
 event_name: ''
 ---
@@ -37,5 +37,5 @@ event_name: ''
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-18-openai-small-doses-of-beneficial-trait-training-make-models]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-12-03-december-3-2026-openai]] · [[2026-05-13-hot-history-anchors-one-instruction-can-flip-aligned-models]]
+**Related:** [[2026-06-18-openai-small-doses-of-beneficial-trait-training-make-models]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-12-09-december-8-2026-openai]] · [[2026-12-03-december-3-2026-openai]]
 <!-- graph:end -->

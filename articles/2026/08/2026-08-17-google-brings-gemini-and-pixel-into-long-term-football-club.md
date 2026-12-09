@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan
 - 2026-06-04-ibm-and-google-cloud-announce-strategic-ai-partnership
 - 2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent
+- 2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide
 - 2026-07-16-eu-orders-google-to-open-android-and-share-search-data-with
-- 2026-07-29-google-and-kddi-launch-an-ai-startup-support-program-for-jap
 embedding_id: 2026-08-17-google-brings-gemini-and-pixel-into-long-term-football-club
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google announced long-term Gemini and Pixel partnerships with Arsenal FC, FC Bar
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]] · [[2026-06-04-ibm-and-google-cloud-announce-strategic-ai-partnership]] · [[2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent]] · [[2026-07-16-eu-orders-google-to-open-android-and-share-search-data-with]] · [[2026-07-29-google-and-kddi-launch-an-ai-startup-support-program-for-jap]]
+**Related:** [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]] · [[2026-06-04-ibm-and-google-cloud-announce-strategic-ai-partnership]] · [[2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent]] · [[2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide]] · [[2026-07-16-eu-orders-google-to-open-android-and-share-search-data-with]]
 <!-- graph:end -->

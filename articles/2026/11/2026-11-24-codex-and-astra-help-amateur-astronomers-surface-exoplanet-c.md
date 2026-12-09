@@ -20,6 +20,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working
+- 2026-12-08-claude-and-an-mit-team-independently-identify-a-dwarf-planet
 - 2026-09-25-openai-astra-and-anthropic-opus-help-crack-long-unsolved-eni
 - 2026-06-02-openai-codex-expands-beyond-coding-to-knowledge-workers
 - 2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate
@@ -36,5 +38,5 @@ OpenAI describes amateur astronomers using Codex and Astra to build searches acr
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-openai-astra-and-anthropic-opus-help-crack-long-unsolved-eni]] · [[2026-06-02-openai-codex-expands-beyond-coding-to-knowledge-workers]] · [[2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate]]
+**Related:** [[2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working]] · [[2026-12-08-claude-and-an-mit-team-independently-identify-a-dwarf-planet]] · [[2026-09-25-openai-astra-and-anthropic-opus-help-crack-long-unsolved-eni]] · [[2026-06-02-openai-codex-expands-beyond-coding-to-knowledge-workers]] · [[2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate]]
 <!-- graph:end -->

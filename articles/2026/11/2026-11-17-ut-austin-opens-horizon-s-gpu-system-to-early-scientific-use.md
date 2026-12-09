@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-16-nvidia-gpu-crunch-remains-broad-based-despite-alternative-ch
 - 2026-07-06-open-models-now-underpin-the-bulk-of-frontier-ai-research-at
+- 2026-12-08-schmidt-sciences-gives-princeton-access-to-a-large-nvidia-bl
 - 2026-04-12-purdue-university-announced-that-all-undergraduate-students
-- 2026-06-17-foxconn-reveals-closed-loop-physical-ai-stack-with-nvidia-ve
 embedding_id: 2026-11-17-ut-austin-opens-horizon-s-gpu-system-to-early-scientific-use
 event_name: ''
 ---
@@ -40,5 +40,5 @@ UT Austin’s Texas Advanced Computing Center opened Horizon to early users with
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-16-nvidia-gpu-crunch-remains-broad-based-despite-alternative-ch]] · [[2026-07-06-open-models-now-underpin-the-bulk-of-frontier-ai-research-at]] · [[2026-04-12-purdue-university-announced-that-all-undergraduate-students]] · [[2026-06-17-foxconn-reveals-closed-loop-physical-ai-stack-with-nvidia-ve]]
+**Related:** [[2026-07-16-nvidia-gpu-crunch-remains-broad-based-despite-alternative-ch]] · [[2026-07-06-open-models-now-underpin-the-bulk-of-frontier-ai-research-at]] · [[2026-12-08-schmidt-sciences-gives-princeton-access-to-a-large-nvidia-bl]] · [[2026-04-12-purdue-university-announced-that-all-undergraduate-students]]
 <!-- graph:end -->

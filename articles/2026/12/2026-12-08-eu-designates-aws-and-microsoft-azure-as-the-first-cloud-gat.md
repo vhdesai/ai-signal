@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-eu-names-aws-and-microsoft-azure-the-first-cloud-gatekeepers
+- 2026-12-08-december-8-2026-gov-uk
+- 2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk
 - 2026-09-04-european-defense-officials-resist-the-eu-s-own-cloud-soverei
 - 2026-05-04-trendingcloud-market-share-q1-2026-aws-microsoft-google-all
-- 2026-05-18-on-april-27-microsoft-and-openai-replaced-their-six-year-exc
-- 2026-09-02-aws-to-open-its-first-saudi-arabia-region-in-december-anchor
 embedding_id: 2026-12-08-eu-designates-aws-and-microsoft-azure-as-the-first-cloud-gat
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The European Commission designated Amazon Web Services and Microsoft Azure as ga
 
 **Entities:** [[Amazon]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-12-08-eu-names-aws-and-microsoft-azure-the-first-cloud-gatekeepers]] · [[2026-09-04-european-defense-officials-resist-the-eu-s-own-cloud-soverei]] · [[2026-05-04-trendingcloud-market-share-q1-2026-aws-microsoft-google-all]] · [[2026-05-18-on-april-27-microsoft-and-openai-replaced-their-six-year-exc]] · [[2026-09-02-aws-to-open-its-first-saudi-arabia-region-in-december-anchor]]
+**Related:** [[2026-12-08-eu-names-aws-and-microsoft-azure-the-first-cloud-gatekeepers]] · [[2026-12-08-december-8-2026-gov-uk]] · [[2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk]] · [[2026-09-04-european-defense-officials-resist-the-eu-s-own-cloud-soverei]] · [[2026-05-04-trendingcloud-market-share-q1-2026-aws-microsoft-google-all]]
 <!-- graph:end -->

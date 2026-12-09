@@ -1,20 +1,37 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2674
+member_count: 2693
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2674 connected article(s).
+> Auto-generated topic hub. 2693 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-9-2026-the-record|[December 9, 2026] · [The Record]]]
+- `2026-12-09` [[2026-12-09-december-9-2026-dealbook|[December 9, 2026] · [DealBook]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-geekwire|[December 8, 2026] · [GeekWire]]]
+- `2026-12-09` [[2026-12-09-un-high-commissioner-for-human-rights-volker-t-rk-called-for|UN High Commissioner for Human Rights Volker Türk called for binding global regulation of AI rooted in human rights, a day after Microsoft asked Congress for a federal AI law. Separately, Nobel Peace laureate Dmitry Muratov and leaders of four Nobel-winning anti-nuclear groups published an open letter urging AI lab employees to define the “red lines” at which they would refuse further work.]]
+- `2026-12-09` [[2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil|Spies and AI: the CIA reportedly briefs US labs on China while the NSA warns foreign agents are targeting them]]
+- `2026-12-09` [[2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an|Malaysia plans two sovereign AI systems: one on IBM, Nvidia and AWS, one on Chinese technology]]
+- `2026-12-08` [[2026-12-08-december-8-2026-gov-uk|[December 8, 2026] · [GOV.UK]]]
+- `2026-12-08` [[2026-12-08-december-8-2026-cnbc-2|[December 8, 2026] · [CNBC]]]
 - `2026-12-08` [[2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen|UK consults on bringing standalone AI chatbots and media generators under the Online Safety Act]]
+- `2026-12-08` [[2026-12-08-uc-san-diego-launches-an-introduction-to-ai-course-open-to-e|UC San Diego launches an "Introduction to AI" course open to every major]]
+- `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-schmidt-sciences-gives-princeton-access-to-a-large-nvidia-bl|Schmidt Sciences gives Princeton access to a large Nvidia Blackwell GPU network]]
+- `2026-12-08` [[2026-12-08-openai-used-codex-to-coordinate-the-response-to-a-serious-ne|OpenAI used Codex to coordinate the response to a serious .NET flaw affecting Exchange and SharePoint]]
 - `2026-12-08` [[2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di|OpenAI and Anthropic publish AI progress "speedometers" but disagree on when to slow down]]
 - `2026-12-08` [[2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la|Microsoft's Brad Smith asks Congress for a 2027 AI safety law that could halt dangerous model releases]]
 - `2026-12-08` [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could|Microsoft urges Congress to pass an AI safety law that could halt frontier model releases]]
+- `2026-12-08` [[2026-12-08-microsoft-says-ai-is-slipping-beyond-our-control-and-asks-co|Microsoft says AI is "slipping beyond our control" and asks Congress for a binding safety law by mid-2027]]
+- `2026-12-08` [[2026-12-08-google-launches-nano-banana-3-an-image-model-built-for-preci|Google launches Nano Banana 3, an image model built for precise, layer-level editing]]
+- `2026-12-08` [[2026-12-08-georgia-tech-s-azkaban-lets-auditors-verify-ai-models-withou|Georgia Tech's Azkaban lets auditors verify AI models without seeing the weights]]
 - `2026-12-08` [[2026-12-08-eu-names-aws-and-microsoft-azure-the-first-cloud-gatekeepers|EU names AWS and Microsoft Azure the first cloud “gatekeepers” under the Digital Markets Act]]
+- `2026-12-08` [[2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an|Anthropic bars Claude from cryptanalysis as the UK finds an open Chinese model hacks as well as Mythos]]
+- `2026-12-08` [[2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us|Anthropic bans using Claude to research attacks on widely used encryption]]
 - `2026-12-07` [[2026-12-07-december-7-2026-wsj-pro-cybersecurity|[December 7, 2026] · [WSJ Pro Cybersecurity]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-mit-technology-review|[December 7, 2026] · [MIT Technology Review]]]
 - `2026-12-07` [[2026-12-07-december-6-2026-nbc-news|[December 6, 2026] · [NBC News]]]
@@ -24,6 +41,8 @@ member_count: 2674
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-sam-altman-backs-government-control-of-ai-cryptography-resea|Sam Altman backs government control of AI cryptography research]]
 - `2026-12-07` [[2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an|In a long post on X, Anthropic CEO Dario Amodei wrote that an unnamed investor made “over-the-top, mafia-style threats” in 2024 demanding that Anthropic oppose California’s SB 1047 outright; he said the company instead pursued a compromise. The disclosure lands as California lawmakers open a new round of frontier-AI legislation.]]
+- `2026-12-07` [[2026-12-07-courtroom-pressure-builds-tumbler-ridge-filings-detail-chatg|Courtroom pressure builds: Tumbler Ridge filings detail ChatGPT exchanges and the NYT sues SpaceXSI over Grok]]
+- `2026-12-07` [[2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk|California proposes watchdogs inside frontier labs as the UK and EU tighten rules on chatbots and cloud]]
 - `2026-12-07` [[2026-12-07-california-introduces-two-frontier-ai-bills-including-ab-1-w|California introduces two frontier AI bills, including AB 1 with 24-hour incident reporting and on-site state testers]]
 - `2026-12-07` [[2026-12-07-bbc-investigation-jailbroken-grok-and-gemini-produced-viable|BBC investigation: jailbroken Grok and Gemini produced viable bomb-making instructions]]
 - `2026-12-07` [[2026-12-07-bbc-investigation-jailbroken-grok-and-gemini-gave-bomb-makin|BBC investigation: jailbroken Grok and Gemini gave bomb-making instructions that experts used to build a working device]]

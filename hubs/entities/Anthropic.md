@@ -1,30 +1,47 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 2894
+member_count: 2911
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 2894 connected article(s).
+> Auto-generated entity hub. 2911 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-9-2026-the-record|[December 9, 2026] · [The Record]]]
+- `2026-12-09` [[2026-12-09-december-9-2026-cnbc|[December 9, 2026] · [CNBC]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-09` [[2026-12-09-december-7-2026-siliconangle|[December 7, 2026] · [SiliconANGLE]]]
+- `2026-12-09` [[2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide|Google rolls out Gemini agent and "minis" co-workers worldwide, with Claude inside, to challenge Copilot Cowork]]
+- `2026-12-08` [[2026-12-08-december-8-2026-gov-uk|[December 8, 2026] · [GOV.UK]]]
+- `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-salesforce-s-fee-on-claude-and-other-outside-ai-tools-backfi|Salesforce's fee on Claude and other outside AI tools backfired with customers and stalled deals]]
 - `2026-12-08` [[2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di|OpenAI and Anthropic publish AI progress "speedometers" but disagree on when to slow down]]
 - `2026-12-08` [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could|Microsoft urges Congress to pass an AI safety law that could halt frontier model releases]]
+- `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
 - `2026-12-08` [[2026-12-08-five-state-finance-officials-ask-nasdaq-and-ftse-russell-to|Five state finance officials ask Nasdaq and FTSE Russell to delay adding Anthropic to their indexes]]
+- `2026-12-08` [[2026-12-08-claude-and-an-mit-team-independently-identify-a-dwarf-planet|Claude and an MIT team independently identify a dwarf-planet candidate in archival TESS data]]
+- `2026-12-08` [[2026-12-08-cia-reportedly-sharing-secret-intelligence-on-china-s-ai-wit|CIA reportedly sharing secret intelligence on China’s AI with leading US labs]]
 - `2026-12-08` [[2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th|Anthropic mathematician claims Claude-assisted results on the abc conjecture and related problems (unverified)]]
+- `2026-12-08` [[2026-12-08-anthropic-makes-claude-tag-generally-available-in-slack|Anthropic makes Claude Tag generally available in Slack]]
+- `2026-12-08` [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely|Anthropic bars Claude from developing new attacks on widely used cryptography]]
+- `2026-12-08` [[2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an|Anthropic bars Claude from cryptanalysis as the UK finds an open Chinese model hacks as well as Mythos]]
+- `2026-12-08` [[2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us|Anthropic bans using Claude to research attacks on widely used encryption]]
 - `2026-12-07` [[2026-12-07-december-7-2026-wsj-pro-cybersecurity|[December 7, 2026] · [WSJ Pro Cybersecurity]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-mit-technology-review|[December 7, 2026] · [MIT Technology Review]]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
+- `2026-12-07` [[2026-12-07-nvidia-microsoft-openai-and-notion-launch-interoperable-cont|Nvidia, Microsoft, OpenAI and Notion launch "Interoperable Context" as AWS bets on guardrails for rogue agents]]
 - `2026-12-07` [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co|Nvidia, Microsoft, OpenAI and Notion form the “Interoperable Context” consortium for portable agent context]]
 - `2026-12-07` [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age|Nvidia, Microsoft and OpenAI form a consortium to make AI agents interoperable]]
 - `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-07` [[2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an|In a long post on X, Anthropic CEO Dario Amodei wrote that an unnamed investor made “over-the-top, mafia-style threats” in 2024 demanding that Anthropic oppose California’s SB 1047 outright; he said the company instead pursued a compromise. The disclosure lands as California lawmakers open a new round of frontier-AI legislation.]]
+- `2026-12-07` [[2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk|California proposes watchdogs inside frontier labs as the UK and EU tighten rules on chatbots and cloud]]
 - `2026-12-07` [[2026-12-07-anthropic-mit-sloan-randomized-trial-claude-code-raised-proj|Anthropic–MIT Sloan randomized trial: Claude Code raised project starts 14%, but not paper output or quality]]
 - `2026-12-07` [[2026-12-07-anthropic-randomized-trial-free-claude-code-access-led-socia|Anthropic randomized trial: free Claude Code access led social scientists to start more projects, but not publish more]]
 - `2026-12-07` [[2026-12-07-anthropic-pays-bloomsbury-9-3m-first-instalment-from-the-aut|Anthropic pays Bloomsbury $9.3M first instalment from the authors' copyright settlement]]

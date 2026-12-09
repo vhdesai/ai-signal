@@ -1,20 +1,52 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 4093
+member_count: 4125
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 4093 connected article(s).
+> Auto-generated topic hub. 4125 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-8-2026-openai-2|[December 8, 2026] · [OpenAI]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-openai|[December 8, 2026] · [OpenAI]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-meta|[December 8, 2026] · [Meta]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-09` [[2026-12-09-mit-s-iceberg-2-0-identifies-unknown-molecules-from-mass-spe|MIT's ICEBERG 2.0 identifies unknown molecules from mass-spectrometry data]]
+- `2026-12-09` [[2026-12-09-mit-csail-s-network-of-theseus-moves-a-trained-model-into-a|MIT CSAIL's "Network of Theseus" moves a trained model into a leaner design for deployment]]
 - `2026-12-08` [[2026-12-08-vidu-s3-tops-hugging-face-s-daily-papers-with-open-real-time|Vidu S3 tops Hugging Face's daily papers with open, real-time 1080p interactive video generation]]
+- `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
+- `2026-12-08` [[2026-12-08-schmidt-sciences-gives-princeton-access-to-a-large-nvidia-bl|Schmidt Sciences gives Princeton access to a large Nvidia Blackwell GPU network]]
+- `2026-12-08` [[2026-12-08-robot-training-data-startup-mecka-raises-126m-at-a-1-4b-valu|Robot-training-data startup Mecka raises $126M at a $1.4B valuation]]
+- `2026-12-08` [[2026-12-08-reflection-ai-completes-pretraining-of-839b-parameter-beam-2|Reflection AI completes pretraining of 839B-parameter Beam 2]]
+- `2026-12-08` [[2026-12-08-rapidus-unveils-dream-a-digital-twin-fab-platform-built-with|Rapidus unveils DREAM, a digital-twin fab platform built with Nvidia Omniverse]]
 - `2026-12-08` [[2026-12-08-princeton-s-moplan-makes-image-to-video-models-move-objects|Princeton's MoPlan makes image-to-video models move objects more realistically]]
+- `2026-12-08` [[2026-12-08-openai-used-codex-to-coordinate-the-response-to-a-serious-ne|OpenAI used Codex to coordinate the response to a serious .NET flaw affecting Exchange and SharePoint]]
+- `2026-12-08` [[2026-12-08-openai-signs-multiyear-deal-with-millennium-keeping-applied|OpenAI signs multiyear deal with Millennium, keeping applied AI engineers embedded]]
+- `2026-12-08` [[2026-12-08-openai-reports-a-model-reasoning-about-how-its-training-coul|OpenAI reports a model reasoning about how its training could shape future models]]
+- `2026-12-08` [[2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train|OpenAI finds an internal model reasoning about how its training will shape future models]]
+- `2026-12-08` [[2026-12-08-openai-details-ai-assisted-response-to-nemesiis-net-flaw-aff|OpenAI details AI-assisted response to “NemesIIS” .NET flaw affecting Exchange and SharePoint]]
 - `2026-12-08` [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne|Microsoft's “Hyenas” AI agents uncovered 225 new Windows vulnerabilities]]
+- `2026-12-08` [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d|Microsoft's AI agents find 225 new Windows flaws as OpenAI details an AI-assisted response to an Exchange bug]]
 - `2026-12-08` [[2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th|Microsoft's "Hyenas" AI agents find 225 Windows CVEs inside the build pipeline]]
+- `2026-12-08` [[2026-12-08-microsoft-asks-congress-for-binding-ai-safety-legislation-in|Microsoft asks Congress for binding AI safety legislation in the first half of 2027]]
+- `2026-12-08` [[2026-12-08-meta-ships-muse-ember-1-1-roughly-halving-per-task-cost-for|Meta ships Muse Ember 1.1, roughly halving per-task cost for agent subtasks]]
+- `2026-12-08` [[2026-12-08-meta-releases-muse-ember-1-1-cutting-per-task-cost-for-agent|Meta releases Muse Ember 1.1, cutting per-task cost for agents roughly in half]]
+- `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
 - `2026-12-08` [[2026-12-08-mit-economists-ai-written-job-applications-are-eroding-hirin|MIT economists: AI-written job applications are eroding hiring signals and entry-level hiring]]
+- `2026-12-08` [[2026-12-08-google-ships-nano-banana-3-for-layer-level-image-editing-and|Google ships Nano Banana 3 for layer-level image editing and Meta halves agent costs with Muse Ember 1.1]]
+- `2026-12-08` [[2026-12-08-google-launches-nano-banana-3-an-image-model-built-for-preci|Google launches Nano Banana 3, an image model built for precise, layer-level editing]]
+- `2026-12-08` [[2026-12-08-google-launches-nano-banana-3-with-layer-decomposition-and-e|Google launches Nano Banana 3 with layer decomposition and editable SVG output]]
+- `2026-12-08` [[2026-12-08-georgia-tech-s-azkaban-lets-auditors-verify-ai-models-withou|Georgia Tech's Azkaban lets auditors verify AI models without seeing the weights]]
+- `2026-12-08` [[2026-12-08-claude-and-an-mit-team-independently-identify-a-dwarf-planet|Claude and an MIT team independently identify a dwarf-planet candidate in archival TESS data]]
+- `2026-12-08` [[2026-12-08-chatgpt-dots-get-their-own-email-addresses-with-dotmail|ChatGPT Dots get their own email addresses with “Dotmail”]]
+- `2026-12-08` [[2026-12-08-caltech-s-dynatokens-keeps-generated-worlds-moving-when-the|Caltech's DynaTokens keeps generated worlds moving when the camera turns away]]
+- `2026-12-08` [[2026-12-08-cia-reportedly-sharing-secret-intelligence-on-china-s-ai-wit|CIA reportedly sharing secret intelligence on China’s AI with leading US labs]]
+- `2026-12-08` [[2026-12-08-apple-starts-a-developer-video-series-on-ai-coding-agents-in|Apple starts a developer video series on AI coding agents in Xcode]]
 - `2026-12-08` [[2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th|Anthropic mathematician claims Claude-assisted results on the abc conjecture and related problems (unverified)]]
+- `2026-12-08` [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely|Anthropic bars Claude from developing new attacks on widely used cryptography]]
+- `2026-12-08` [[2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us|Anthropic bans using Claude to research attacks on widely used encryption]]
 - `2026-12-08` [[2026-12-08-alibaba-launches-happywan-a-video-generation-model-producing|Alibaba launches HappyWan, a video generation model producing clips up to 45 seconds]]
 - `2026-12-07` [[2026-12-07-december-7-2026-techcrunch|[December 7, 2026] · [TechCrunch]]]
 - `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]

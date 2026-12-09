@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-11-29-november-28-2026-the-information
 - 2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch
 - 2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa
-- 2026-12-03-gemini-api-lets-developers-change-an-agent-s-rules-and-tools
+- 2026-12-09-december-9-2026-cnbc
 embedding_id: 2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Two days before Thanksgiving, Google unveiled controls that will require AI agen
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-29-november-28-2026-the-information]] · [[2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch]] · [[2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa]] · [[2026-12-03-gemini-api-lets-developers-change-an-agent-s-rules-and-tools]]
+**Related:** [[2026-11-29-november-28-2026-the-information]] · [[2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch]] · [[2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa]] · [[2026-12-09-december-9-2026-cnbc]]
 <!-- graph:end -->

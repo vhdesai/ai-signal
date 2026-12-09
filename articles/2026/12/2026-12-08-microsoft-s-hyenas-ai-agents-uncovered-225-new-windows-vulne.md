@@ -18,7 +18,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th
+canonical_article_id: 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 related_article_ids: []
 embedding_id: 2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne
 event_name: ''
@@ -33,5 +33,5 @@ Microsoft's agentic vulnerability-hunting system produced 266 CVEs across Window
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th]]
+**Canonical:** [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]]
 <!-- graph:end -->

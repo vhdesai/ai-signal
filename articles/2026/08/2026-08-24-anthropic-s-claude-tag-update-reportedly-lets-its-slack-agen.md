@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-23-anthropic-launches-claude-tag-a-persistent-claude-teammate-i
+- 2026-12-08-anthropic-makes-claude-tag-generally-available-in-slack
 - 2026-06-26-anthropic-says-claude-now-writes-65-of-its-product-team-s-co
 - 2026-05-19-claude-agents-can-now-connect-to-enterprise-apis-without-lea
-- 2026-05-26-anthropic-has-released-a-curated-github-hosted-directory-of
 embedding_id: 2026-08-24-anthropic-s-claude-tag-update-reportedly-lets-its-slack-agen
 event_name: ''
 ---
@@ -38,5 +38,5 @@ VentureBeat reported that Anthropic's new Claude Tag update lets its Slack agent
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-06-23-anthropic-launches-claude-tag-a-persistent-claude-teammate-i]] · [[2026-06-26-anthropic-says-claude-now-writes-65-of-its-product-team-s-co]] · [[2026-05-19-claude-agents-can-now-connect-to-enterprise-apis-without-lea]] · [[2026-05-26-anthropic-has-released-a-curated-github-hosted-directory-of]]
+**Related:** [[2026-06-23-anthropic-launches-claude-tag-a-persistent-claude-teammate-i]] · [[2026-12-08-anthropic-makes-claude-tag-generally-available-in-slack]] · [[2026-06-26-anthropic-says-claude-now-writes-65-of-its-product-team-s-co]] · [[2026-05-19-claude-agents-can-now-connect-to-enterprise-apis-without-lea]]
 <!-- graph:end -->

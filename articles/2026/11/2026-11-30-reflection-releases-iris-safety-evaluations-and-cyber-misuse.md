@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-11-30-november-30-2026-siliconangle
 - 2026-10-05-reflection-ai-introduces-beam-a-501b-open-weight-moe-model-f
 - 2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym
-- 2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse
+- 2026-12-08-reflection-ai-completes-pretraining-of-839b-parameter-beam-2
 embedding_id: 2026-11-30-reflection-releases-iris-safety-evaluations-and-cyber-misuse
 event_name: ''
 ---
@@ -37,5 +37,5 @@ November 30, 2026 at 4:00 PST. Reflection released Iris Safety Evaluations along
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu]] · [[2026-11-30-november-30-2026-siliconangle]] · [[2026-10-05-reflection-ai-introduces-beam-a-501b-open-weight-moe-model-f]] · [[2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym]] · [[2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse]]
+**Related:** [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu]] · [[2026-11-30-november-30-2026-siliconangle]] · [[2026-10-05-reflection-ai-introduces-beam-a-501b-open-weight-moe-model-f]] · [[2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym]] · [[2026-12-08-reflection-ai-completes-pretraining-of-839b-parameter-beam-2]]
 <!-- graph:end -->

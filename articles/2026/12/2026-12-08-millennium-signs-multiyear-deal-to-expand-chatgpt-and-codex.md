@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-openai-signs-multiyear-deal-with-millennium-keeping-applied
 - 2026-05-18-openai-expands-codex-hybrid-on-prem-via-dell-launches-chatgp
 - 2026-06-02-openai-expands-codex-agent-beyond-software-to-finance-bankin
 embedding_id: 2026-12-08-millennium-signs-multiyear-deal-to-expand-chatgpt-and-codex
@@ -36,5 +37,5 @@ Global alternative investment firm Millennium signed a multiyear agreement with 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-18-openai-expands-codex-hybrid-on-prem-via-dell-launches-chatgp]] · [[2026-06-02-openai-expands-codex-agent-beyond-software-to-finance-bankin]]
+**Related:** [[2026-12-08-openai-signs-multiyear-deal-with-millennium-keeping-applied]] · [[2026-05-18-openai-expands-codex-hybrid-on-prem-via-dell-launches-chatgp]] · [[2026-06-02-openai-expands-codex-agent-beyond-software-to-finance-bankin]]
 <!-- graph:end -->

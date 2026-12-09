@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: Adobe
-member_count: 33
+member_count: 37
 ---
 
 # Adobe
 
-> Auto-generated entity hub. 33 connected article(s).
+> Auto-generated entity hub. 37 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-8-2026-meta|[December 8, 2026] · [Meta]]]
+- `2026-12-08` [[2026-12-08-google-ships-nano-banana-3-for-layer-level-image-editing-and|Google ships Nano Banana 3 for layer-level image editing and Meta halves agent costs with Muse Ember 1.1]]
+- `2026-12-08` [[2026-12-08-google-launches-nano-banana-3-an-image-model-built-for-preci|Google launches Nano Banana 3, an image model built for precise, layer-level editing]]
+- `2026-12-08` [[2026-12-08-google-launches-nano-banana-3-with-layer-decomposition-and-e|Google launches Nano Banana 3 with layer decomposition and editable SVG output]]
 - `2026-11-10` [[2026-11-10-november-10-2026-techcrunch-2|[November 10, 2026] · [TechCrunch]]]
 - `2026-11-10` [[2026-11-10-google-cloud-previews-gemini-for-healthcare-an-agent-that-co|Google Cloud previews Gemini for healthcare, an agent that coordinates work across health records, claims, and payer systems]]
 - `2026-11-10` [[2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini-ca|Adobe launches an MCP server so ChatGPT, Claude, and Gemini can use Creative Cloud features]]

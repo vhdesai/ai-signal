@@ -26,9 +26,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co
+- 2026-12-07-nvidia-microsoft-openai-and-notion-launch-interoperable-cont
+- 2026-12-09-december-7-2026-siliconangle
 - 2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl
-- 2026-09-07-nvidia-transfers-open-secure-ai-alliance-to-the-linux-founda
-- 2026-07-27-nvidia-forms-37-member-open-secure-ai-alliance-and-open-sour
 embedding_id: 2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age
 event_name: ''
 ---
@@ -42,5 +42,5 @@ According to a letter posted on the initiative's website, Nvidia, Microsoft and 
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co]] · [[2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl]] · [[2026-09-07-nvidia-transfers-open-secure-ai-alliance-to-the-linux-founda]] · [[2026-07-27-nvidia-forms-37-member-open-secure-ai-alliance-and-open-sour]]
+**Related:** [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co]] · [[2026-12-07-nvidia-microsoft-openai-and-notion-launch-interoperable-cont]] · [[2026-12-09-december-7-2026-siliconangle]] · [[2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl]]
 <!-- graph:end -->

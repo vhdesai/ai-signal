@@ -26,8 +26,8 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an
 - 2026-09-12-anthropic-threat-report-names-five-distinct-misuse-patterns
-- 2026-06-24-anthropic-accuses-alibaba-of-largest-known-distillation-atta
 embedding_id: 2026-09-11-anthropic-threat-report-bioweapon-attempts-blocked-chinese-d
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Anthropic's new ~150-page threat report says it disrupted attempts to use Claude
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[DeepSeek]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-12-anthropic-threat-report-names-five-distinct-misuse-patterns]] · [[2026-06-24-anthropic-accuses-alibaba-of-largest-known-distillation-atta]]
+**Related:** [[2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an]] · [[2026-09-12-anthropic-threat-report-names-five-distinct-misuse-patterns]]
 <!-- graph:end -->

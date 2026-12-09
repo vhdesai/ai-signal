@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-december-8-2026-cnbc-2
+- 2026-12-07-courtroom-pressure-builds-tumbler-ridge-filings-detail-chatg
 - 2026-09-21-british-columbia-sues-openai-and-sam-altman-over-the-tumbler
 - 2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s
 - 2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch
-- 2026-09-05-seattle-times-and-newsday-are-the-latest-publications-to-sue
-- 2026-10-18-eight-states-sue-openai-over-chatgpt-safety
 embedding_id: 2026-09-02-openai-faces-30-additional-lawsuits-over-the-tumbler-ridge-s
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Law firm Edelson PC is filing 30 new complaints against OpenAI this week, adding
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-21-british-columbia-sues-openai-and-sam-altman-over-the-tumbler]] · [[2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s]] · [[2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch]] · [[2026-09-05-seattle-times-and-newsday-are-the-latest-publications-to-sue]] · [[2026-10-18-eight-states-sue-openai-over-chatgpt-safety]]
+**Related:** [[2026-12-08-december-8-2026-cnbc-2]] · [[2026-12-07-courtroom-pressure-builds-tumbler-ridge-filings-detail-chatg]] · [[2026-09-21-british-columbia-sues-openai-and-sam-altman-over-the-tumbler]] · [[2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s]] · [[2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch]]
 <!-- graph:end -->

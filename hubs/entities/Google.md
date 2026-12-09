@@ -1,16 +1,27 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 2035
+member_count: 2047
 ---
 
 # Google
 
-> Auto-generated entity hub. 2035 connected article(s).
+> Auto-generated entity hub. 2047 connected article(s).
 
+- `2026-12-09` [[2026-12-09-december-9-2026-cnbc|[December 9, 2026] · [CNBC]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-meta|[December 8, 2026] · [Meta]]]
+- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-09` [[2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide|Google rolls out Gemini agent and "minis" co-workers worldwide, with Claude inside, to challenge Copilot Cowork]]
+- `2026-12-08` [[2026-12-08-december-8-2026-gov-uk|[December 8, 2026] · [GOV.UK]]]
+- `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-08` [[2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di|OpenAI and Anthropic publish AI progress "speedometers" but disagree on when to slow down]]
+- `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
+- `2026-12-08` [[2026-12-08-google-ships-nano-banana-3-for-layer-level-image-editing-and|Google ships Nano Banana 3 for layer-level image editing and Meta halves agent costs with Muse Ember 1.1]]
+- `2026-12-08` [[2026-12-08-google-launches-nano-banana-3-an-image-model-built-for-preci|Google launches Nano Banana 3, an image model built for precise, layer-level editing]]
+- `2026-12-08` [[2026-12-08-google-launches-nano-banana-3-with-layer-decomposition-and-e|Google launches Nano Banana 3 with layer decomposition and editable SVG output]]
 - `2026-12-08` [[2026-12-08-eu-names-aws-and-microsoft-azure-the-first-cloud-gatekeepers|EU names AWS and Microsoft Azure the first cloud “gatekeepers” under the Digital Markets Act]]
+- `2026-12-08` [[2026-12-08-cia-reportedly-sharing-secret-intelligence-on-china-s-ai-wit|CIA reportedly sharing secret intelligence on China’s AI with leading US labs]]
 - `2026-12-07` [[2026-12-07-december-7-2026-wsj-pro-cybersecurity|[December 7, 2026] · [WSJ Pro Cybersecurity]]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age|Nvidia, Microsoft and OpenAI form a consortium to make AI agents interoperable]]
@@ -18,6 +29,7 @@ member_count: 2035
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-07` [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper|Full NeurIPS 2026 award list emerges: MIT wins two Best Paper awards alongside Nvidia's Nemotron-Cascade]]
 - `2026-12-07` [[2026-12-07-demis-hassabis-at-mit-ai-s-commercial-race-is-outpacing-care|Demis Hassabis at MIT: AI's commercial race is outpacing careful science]]
+- `2026-12-07` [[2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk|California proposes watchdogs inside frontier labs as the UK and EU tighten rules on chatbots and cloud]]
 - `2026-12-07` [[2026-12-07-bbc-investigation-jailbroken-grok-and-gemini-produced-viable|BBC investigation: jailbroken Grok and Gemini produced viable bomb-making instructions]]
 - `2026-12-07` [[2026-12-07-bbc-investigation-jailbroken-grok-and-gemini-gave-bomb-makin|BBC investigation: jailbroken Grok and Gemini gave bomb-making instructions that experts used to build a working device]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]

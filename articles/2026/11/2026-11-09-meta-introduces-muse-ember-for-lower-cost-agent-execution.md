@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-11-09-meta-launches-muse-ember-a-0-10-per-million-token-multimodal
 - 2026-11-09-meta-releases-muse-ember-a-low-cost-hosted-model-for-repetit
 - 2026-11-09-meta-targets-repetitive-agent-work-with-lightweight-muse-emb
-- 2026-07-09-meta-enters-agentic-coding-with-muse-spark-1-1
+- 2026-12-08-meta-ships-muse-ember-1-1-roughly-halving-per-task-cost-for
 embedding_id: 2026-11-09-meta-introduces-muse-ember-for-lower-cost-agent-execution
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Meta has introduced Muse Ember, a lightweight model aimed at agent execution and
 
 **Entities:** [[Anthropic]] · [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-09-meta-s-muse-ember-pushes-agent-execution-pricing-to-0-10-per]] · [[2026-11-09-meta-launches-muse-ember-a-0-10-per-million-token-multimodal]] · [[2026-11-09-meta-releases-muse-ember-a-low-cost-hosted-model-for-repetit]] · [[2026-11-09-meta-targets-repetitive-agent-work-with-lightweight-muse-emb]] · [[2026-07-09-meta-enters-agentic-coding-with-muse-spark-1-1]]
+**Related:** [[2026-11-09-meta-s-muse-ember-pushes-agent-execution-pricing-to-0-10-per]] · [[2026-11-09-meta-launches-muse-ember-a-0-10-per-million-token-multimodal]] · [[2026-11-09-meta-releases-muse-ember-a-low-cost-hosted-model-for-repetit]] · [[2026-11-09-meta-targets-repetitive-agent-work-with-lightweight-muse-emb]] · [[2026-12-08-meta-ships-muse-ember-1-1-roughly-halving-per-task-cost-for]]
 <!-- graph:end -->

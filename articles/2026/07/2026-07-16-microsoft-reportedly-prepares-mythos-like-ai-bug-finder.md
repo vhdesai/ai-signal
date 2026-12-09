@@ -24,9 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis
 - 2026-05-19-mythos-reshapes-bug-bounty-work-as-ai-assisted-vulnerability
+- 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 - 2026-05-14-macos-privilege-escalation-vulnerability-discovered-using-ai
-- 2026-07-17-microsoft-reportedly-building-project-perception-multi-model
-- 2026-07-17-microsoft-readies-project-perception-a-multi-model-ai-securi
 embedding_id: 2026-07-16-microsoft-reportedly-prepares-mythos-like-ai-bug-finder
 event_name: ''
 ---
@@ -40,5 +39,5 @@ The Information reports that Microsoft is preparing a Mythos-like AI bug finder.
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis]] · [[2026-05-19-mythos-reshapes-bug-bounty-work-as-ai-assisted-vulnerability]] · [[2026-05-14-macos-privilege-escalation-vulnerability-discovered-using-ai]] · [[2026-07-17-microsoft-reportedly-building-project-perception-multi-model]] · [[2026-07-17-microsoft-readies-project-perception-a-multi-model-ai-securi]]
+**Related:** [[2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis]] · [[2026-05-19-mythos-reshapes-bug-bounty-work-as-ai-assisted-vulnerability]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-05-14-macos-privilege-escalation-vulnerability-discovered-using-ai]]
 <!-- graph:end -->

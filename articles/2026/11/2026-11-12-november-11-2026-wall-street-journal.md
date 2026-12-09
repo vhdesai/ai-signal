@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-11-11-inference-resellers-start-buying-their-own-gpus-as-coreweave
 - 2026-10-19-october-20-2026-the-information
 - 2026-12-01-december-1-2026-pitchbook
-- 2026-12-04-december-3-2026-dcd
 embedding_id: 2026-11-12-november-11-2026-wall-street-journal
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Inference startups that resell rented cloud capacity, including Fal, Together an
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-11-inference-resellers-start-buying-their-own-gpus-as-coreweave]] · [[2026-10-19-october-20-2026-the-information]] · [[2026-12-01-december-1-2026-pitchbook]] · [[2026-12-04-december-3-2026-dcd]]
+**Related:** [[2026-11-11-inference-resellers-start-buying-their-own-gpus-as-coreweave]] · [[2026-10-19-october-20-2026-the-information]] · [[2026-12-01-december-1-2026-pitchbook]]
 <!-- graph:end -->

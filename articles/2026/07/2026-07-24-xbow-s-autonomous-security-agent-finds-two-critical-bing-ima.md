@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th
 - 2026-04-04-an-autonomous-ai-agent-leveraging-claude-exploited-kernel-vu
 - 2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne
+- 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 - 2026-06-27-mozilla-researchers-show-ai-coding-agents-can-be-coerced-int
-- 2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw
 embedding_id: 2026-07-24-xbow-s-autonomous-security-agent-finds-two-critical-bing-ima
 event_name: ''
 ---
@@ -39,5 +39,5 @@ XBOW’s autonomous offensive-security agent uncovered two critical remote-code-
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th]] · [[2026-04-04-an-autonomous-ai-agent-leveraging-claude-exploited-kernel-vu]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-06-27-mozilla-researchers-show-ai-coding-agents-can-be-coerced-int]] · [[2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw]]
+**Related:** [[2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th]] · [[2026-04-04-an-autonomous-ai-agent-leveraging-claude-exploited-kernel-vu]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-06-27-mozilla-researchers-show-ai-coding-agents-can-be-coerced-int]]
 <!-- graph:end -->
