@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-03-amazon-and-meta-ai-bots-account-for-most-website-visits
 - 2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res
 - 2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd
-- 2026-04-01-amazon-s-rufus-ai-shopping-assistant-has-begun-incorporating
+- 2026-12-08-amazon-shoppers-using-ai-are-twice-as-likely-to-pick-chatgpt
 embedding_id: 2026-11-01-ai-shopping-agents-emerge-as-a-potential-rival-to-amazon-s-e
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Wall Street Journal reports that AI shopping bots are emerging as a potentia
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-18-retailers-prepare-for-bots-as-buyers]] · [[2026-09-03-amazon-and-meta-ai-bots-account-for-most-website-visits]] · [[2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res]] · [[2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd]] · [[2026-04-01-amazon-s-rufus-ai-shopping-assistant-has-begun-incorporating]]
+**Related:** [[2026-07-18-retailers-prepare-for-bots-as-buyers]] · [[2026-09-03-amazon-and-meta-ai-bots-account-for-most-website-visits]] · [[2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res]] · [[2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd]] · [[2026-12-08-amazon-shoppers-using-ai-are-twice-as-likely-to-pick-chatgpt]]
 <!-- graph:end -->

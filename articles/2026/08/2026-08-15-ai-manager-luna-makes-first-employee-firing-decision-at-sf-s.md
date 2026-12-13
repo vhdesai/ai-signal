@@ -20,10 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-andon-labs-gives-gpt-claude-and-gemini-agents-1-000-each-to
 - 2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str
-- 2026-11-07-november-8-2026-business-insider
+- 2026-05-21-meta-cuts-8-000-jobs-tells-employees-ai-agents-will-primaril
 - 2026-11-09-enterprises-chase-agentic-ai-value-as-workslop-sparks-a-back
-- 2026-12-09-december-9-2026-the-record
+- 2026-09-11-meta-ai-unit-s-attempt-to-train-models-on-employee-data-coll
 embedding_id: 2026-08-15-ai-manager-luna-makes-first-employee-firing-decision-at-sf-s
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Luna, the Claude-powered AI agent managing San Francisco's Andon Market, recomme
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str]] · [[2026-11-07-november-8-2026-business-insider]] · [[2026-11-09-enterprises-chase-agentic-ai-value-as-workslop-sparks-a-back]] · [[2026-12-09-december-9-2026-the-record]]
+**Related:** [[2026-12-12-andon-labs-gives-gpt-claude-and-gemini-agents-1-000-each-to]] · [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str]] · [[2026-05-21-meta-cuts-8-000-jobs-tells-employees-ai-agents-will-primaril]] · [[2026-11-09-enterprises-chase-agentic-ai-value-as-workslop-sparks-a-back]] · [[2026-09-11-meta-ai-unit-s-attempt-to-train-models-on-employee-data-coll]]
 <!-- graph:end -->

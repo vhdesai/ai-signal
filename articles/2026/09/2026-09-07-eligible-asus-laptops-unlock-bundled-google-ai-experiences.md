@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m
 - 2026-09-20-huawei-opens-10-000-npu-access-for-ai-developers-at-cloud-co
+- 2026-12-09-google-pilots-using-ai-ultra-subscriptions-to-run-gemini-4-i
 - event-google-android-show-2026-google-android-show-2026-strategic-implications
-- 2026-07-14-at-i-o-connect-india-google-expands-gemini-live-and-enterpri
-- 2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it
 embedding_id: 2026-09-07-eligible-asus-laptops-unlock-bundled-google-ai-experiences
 event_name: ''
 ---
@@ -37,5 +37,5 @@ BusinessMirror reported that ASUS Philippines and Google are bundling three mont
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-20-huawei-opens-10-000-npu-access-for-ai-developers-at-cloud-co]] · [[event-google-android-show-2026-google-android-show-2026-strategic-implications]] · [[2026-07-14-at-i-o-connect-india-google-expands-gemini-live-and-enterpri]] · [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it]]
+**Related:** [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-09-20-huawei-opens-10-000-npu-access-for-ai-developers-at-cloud-co]] · [[2026-12-09-google-pilots-using-ai-ultra-subscriptions-to-run-gemini-4-i]] · [[event-google-android-show-2026-google-android-show-2026-strategic-implications]]
 <!-- graph:end -->

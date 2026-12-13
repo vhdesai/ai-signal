@@ -22,10 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17
+- 2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks
 - 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 - 2026-05-27-visa-warns-ai-scam-artists-are-fueling-nearly-1b-in-fraud
-- 2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso
-- 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 embedding_id: 2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s
 event_name: ''
 ---
@@ -38,5 +37,5 @@ AI-driven attacks that began Friday have hit unemployment-insurance systems in a
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-05-27-visa-warns-ai-scam-artists-are-fueling-nearly-1b-in-fraud]] · [[2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]]
+**Related:** [[2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17]] · [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-05-27-visa-warns-ai-scam-artists-are-fueling-nearly-1b-in-fraud]]
 <!-- graph:end -->

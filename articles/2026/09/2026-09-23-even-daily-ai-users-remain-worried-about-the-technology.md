@@ -43,9 +43,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-03-31-ai-adoption-up-ai-trust-down-widening-gap-among-u-s-users
 - 2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling
+- 2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc
 - 2026-05-20-hot-ai-anxiety-grows-in-the-us-graduation-boos-voter-unease
 - 2026-05-25-everyone-is-navigating-ai-security-in-real-time-even-google
-- 2026-10-20-october-19-2026-cio-dive
 embedding_id: 2026-09-23-even-daily-ai-users-remain-worried-about-the-technology
 event_name: ''
 ---
@@ -59,5 +59,5 @@ survey data shows Americans who use AI every day express nearly as much unease a
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-03-31-ai-adoption-up-ai-trust-down-widening-gap-among-u-s-users]] · [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]] · [[2026-05-20-hot-ai-anxiety-grows-in-the-us-graduation-boos-voter-unease]] · [[2026-05-25-everyone-is-navigating-ai-security-in-real-time-even-google]] · [[2026-10-20-october-19-2026-cio-dive]]
+**Related:** [[2026-03-31-ai-adoption-up-ai-trust-down-widening-gap-among-u-s-users]] · [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]] · [[2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc]] · [[2026-05-20-hot-ai-anxiety-grows-in-the-us-graduation-boos-voter-unease]] · [[2026-05-25-everyone-is-navigating-ai-security-in-real-time-even-google]]
 <!-- graph:end -->

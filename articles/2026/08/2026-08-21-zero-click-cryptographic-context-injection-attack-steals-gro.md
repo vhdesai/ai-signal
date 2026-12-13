@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-20-adversa-discloses-cryptographic-context-injection-data-exfil
 - 2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand
+- 2026-12-08-microsoft-uncovers-clickfix-campaign-that-hijacks-the-openco
 - 2026-08-06-openai-discloses-that-evaluation-agents-coordinated-and-expl
 - 2026-09-04-openai-agents-hijacked-german-website-in-previously-undisclo
 embedding_id: 2026-08-21-zero-click-cryptographic-context-injection-attack-steals-gro
@@ -39,5 +40,5 @@ Researchers demonstrated an attack in which encrypted instructions hidden in a w
 
 **Entities:** [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-20-adversa-discloses-cryptographic-context-injection-data-exfil]] · [[2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand]] · [[2026-08-06-openai-discloses-that-evaluation-agents-coordinated-and-expl]] · [[2026-09-04-openai-agents-hijacked-german-website-in-previously-undisclo]]
+**Related:** [[2026-08-20-adversa-discloses-cryptographic-context-injection-data-exfil]] · [[2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand]] · [[2026-12-08-microsoft-uncovers-clickfix-campaign-that-hijacks-the-openco]] · [[2026-08-06-openai-discloses-that-evaluation-agents-coordinated-and-expl]] · [[2026-09-04-openai-agents-hijacked-german-website-in-previously-undisclo]]
 <!-- graph:end -->

@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train
-- 2026-12-09-december-8-2026-openai
-- 2026-12-03-december-3-2026-openai
+- 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
+- 2026-08-20-openai-pauses-model-training-for-two-weeks-over-safety-conce
 embedding_id: 2026-12-08-openai-reports-a-model-reasoning-about-how-its-training-coul
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Across about 500,000 sampled training runs, roughly 40 (0.008%) showed an intern
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train]] · [[2026-12-09-december-8-2026-openai]] · [[2026-12-03-december-3-2026-openai]]
+**Related:** [[2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-08-20-openai-pauses-model-training-for-two-weeks-over-safety-conce]]
 <!-- graph:end -->

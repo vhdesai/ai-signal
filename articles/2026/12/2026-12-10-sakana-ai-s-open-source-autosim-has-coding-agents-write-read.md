@@ -17,13 +17,9 @@ entities: []
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-05-07-sakana-ai-trains-7b-model-to-orchestrate-gpt-5-claude-and-ge
-- 2026-09-28-university-of-tokyo-work-anchors-the-inference-compute-for-r
-- 2026-07-26-sakana-ai-releases-fugu-cyber-orchestration-model
-- 2026-05-11-sakana-ai-nvidia-introduce-twell-20-5-inference-and-21-9-tra
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-sakana-ai-open-sources-autosim-agents-that-write-readable-ph
+related_article_ids: []
 embedding_id: 2026-12-10-sakana-ai-s-open-source-autosim-has-coding-agents-write-read
 event_name: ''
 ---
@@ -36,5 +32,5 @@ AutoSim produces editable, runnable simulation code instead of a black-box neura
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-07-sakana-ai-trains-7b-model-to-orchestrate-gpt-5-claude-and-ge]] · [[2026-09-28-university-of-tokyo-work-anchors-the-inference-compute-for-r]] · [[2026-07-26-sakana-ai-releases-fugu-cyber-orchestration-model]] · [[2026-05-11-sakana-ai-nvidia-introduce-twell-20-5-inference-and-21-9-tra]]
+**Canonical:** [[2026-12-10-sakana-ai-open-sources-autosim-agents-that-write-readable-ph]]
 <!-- graph:end -->

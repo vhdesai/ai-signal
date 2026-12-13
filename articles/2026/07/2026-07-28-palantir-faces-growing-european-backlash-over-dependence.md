@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-mistral-warns-european-lawmakers-against-relying-on-imported
 - 2026-05-28-france-s-mistral-warns-of-the-dangers-of-u-s-ai-tech-dominan
 - 2026-09-14-exclusive-nvidia-palantir-and-booz-allen-restrict-anthropic
 - 2026-07-21-microsoft-deepens-ties-with-mistral-targeting-europe-and-ent
 - 2026-09-03-trending-french-finance-minister-warns-europe-cannot-rest-so
-- 2026-04-20-palantir-wsj-april-19-2026-palantir-leadership-posted-a-publ
 embedding_id: 2026-07-28-palantir-faces-growing-european-backlash-over-dependence
 event_name: ''
 ---
@@ -39,5 +39,5 @@ European governments are reportedly shifting toward domestic intelligence platfo
 
 **Entities:** [[Palantir]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-28-france-s-mistral-warns-of-the-dangers-of-u-s-ai-tech-dominan]] · [[2026-09-14-exclusive-nvidia-palantir-and-booz-allen-restrict-anthropic]] · [[2026-07-21-microsoft-deepens-ties-with-mistral-targeting-europe-and-ent]] · [[2026-09-03-trending-french-finance-minister-warns-europe-cannot-rest-so]] · [[2026-04-20-palantir-wsj-april-19-2026-palantir-leadership-posted-a-publ]]
+**Related:** [[2026-12-12-mistral-warns-european-lawmakers-against-relying-on-imported]] · [[2026-05-28-france-s-mistral-warns-of-the-dangers-of-u-s-ai-tech-dominan]] · [[2026-09-14-exclusive-nvidia-palantir-and-booz-allen-restrict-anthropic]] · [[2026-07-21-microsoft-deepens-ties-with-mistral-targeting-europe-and-ent]] · [[2026-09-03-trending-french-finance-minister-warns-europe-cannot-rest-so]]
 <!-- graph:end -->

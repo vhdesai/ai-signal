@@ -18,12 +18,9 @@ entities: []
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-08-03-19-georgia-tech-to-lead-national-cloud-lab-for-advanced-manu
-- 2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai
-- 2026-08-26-georgia-tech-to-host-the-2026-mfem-scientific-computing-comm
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-georgia-tech-leads-navy-funded-muri-project-on-how-robots-ca
+related_article_ids: []
 embedding_id: 2026-12-10-georgia-tech-leads-navy-funded-muri-project-on-robots-that-l
 event_name: ''
 ---
@@ -36,5 +33,5 @@ The Office of Naval Research selected the project under its fiscal 2026 Multidis
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-03-19-georgia-tech-to-lead-national-cloud-lab-for-advanced-manu]] · [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-08-26-georgia-tech-to-host-the-2026-mfem-scientific-computing-comm]]
+**Canonical:** [[2026-12-10-georgia-tech-leads-navy-funded-muri-project-on-how-robots-ca]]
 <!-- graph:end -->

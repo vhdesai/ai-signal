@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-18-kimi-k3-intensifies-the-open-weight-challenge-to-u-s-frontie
-- 2026-07-27-moonshot-s-kimi-k3-intensifies-the-open-weight-model-race
+- 2026-12-08-uk-ai-security-institute-finds-open-weight-kimi-k3-1-pro-mat
 embedding_id: 2026-07-24-uk-aisi-and-us-caisi-find-moonshot-s-kimi-k3-well-behind-u-s
 event_name: ''
 ---
@@ -35,5 +35,5 @@ A joint preliminary evaluation by the UK AI Security Institute and the U.S. Cent
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-07-18-kimi-k3-intensifies-the-open-weight-challenge-to-u-s-frontie]] · [[2026-07-27-moonshot-s-kimi-k3-intensifies-the-open-weight-model-race]]
+**Related:** [[2026-07-18-kimi-k3-intensifies-the-open-weight-challenge-to-u-s-frontie]] · [[2026-12-08-uk-ai-security-institute-finds-open-weight-kimi-k3-1-pro-mat]]
 <!-- graph:end -->

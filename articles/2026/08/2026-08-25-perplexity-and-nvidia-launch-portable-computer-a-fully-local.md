@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-25-perplexity-partners-with-nvidia-to-launch-portable-computer
 - 2026-08-25-perplexity-ships-portable-computer-on-nvidia-dgx-spark
+- 2026-12-08-nvidia-rolls-out-perplexity-computer-to-employees-after-2-mi
 - 2026-09-01-perplexity-ships-hybrid-compute-that-keeps-confidential-file
 - 2026-09-02-perplexity-introduces-hybrid-compute-splitting-agent-tasks-b
-- 2026-08-11-nvidia-switchyard-mid-task-model-router-cuts-agent-costs-to
 embedding_id: 2026-08-25-perplexity-and-nvidia-launch-portable-computer-a-fully-local
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Perplexity, partnering with Nvidia, launched Portable Computer — an agent plat
 
 **Entities:** [[NVIDIA]] · [[Perplexity]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-25-perplexity-partners-with-nvidia-to-launch-portable-computer]] · [[2026-08-25-perplexity-ships-portable-computer-on-nvidia-dgx-spark]] · [[2026-09-01-perplexity-ships-hybrid-compute-that-keeps-confidential-file]] · [[2026-09-02-perplexity-introduces-hybrid-compute-splitting-agent-tasks-b]] · [[2026-08-11-nvidia-switchyard-mid-task-model-router-cuts-agent-costs-to]]
+**Related:** [[2026-08-25-perplexity-partners-with-nvidia-to-launch-portable-computer]] · [[2026-08-25-perplexity-ships-portable-computer-on-nvidia-dgx-spark]] · [[2026-12-08-nvidia-rolls-out-perplexity-computer-to-employees-after-2-mi]] · [[2026-09-01-perplexity-ships-hybrid-compute-that-keeps-confidential-file]] · [[2026-09-02-perplexity-introduces-hybrid-compute-splitting-agent-tasks-b]]
 <!-- graph:end -->

@@ -20,7 +20,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-08-millennium-signs-multiyear-deal-to-expand-chatgpt-and-codex
+canonical_article_id: 2026-12-08-millennium-signs-multiyear-agreement-to-expand-access-to-cha
 related_article_ids: []
 embedding_id: 2026-12-08-openai-signs-multiyear-deal-with-millennium-keeping-applied
 event_name: ''
@@ -35,5 +35,5 @@ Millennium is expanding access to ChatGPT, Codex and OpenAI expertise under a mu
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Canonical:** [[2026-12-08-millennium-signs-multiyear-deal-to-expand-chatgpt-and-codex]]
+**Canonical:** [[2026-12-08-millennium-signs-multiyear-agreement-to-expand-access-to-cha]]
 <!-- graph:end -->

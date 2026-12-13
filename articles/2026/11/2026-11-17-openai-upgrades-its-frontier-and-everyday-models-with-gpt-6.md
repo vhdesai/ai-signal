@@ -18,9 +18,13 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-11-17-november-17-2026-openai
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-17-openai-introduces-gpt-6-2-astra-and-sol-with-lower-stated-pr
+- 2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders
+- 2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag
+- 2026-09-04-openai-releases-gpt-6-astra-and-hints-the-agi-line-may-be-ne
 embedding_id: 2026-11-17-openai-upgrades-its-frontier-and-everyday-models-with-gpt-6
 event_name: ''
 ---
@@ -34,5 +38,5 @@ OpenAI is refreshing both its high-end and everyday-work offerings, with GPT-6.2
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-11-17-november-17-2026-openai]]
+**Related:** [[2026-11-17-openai-introduces-gpt-6-2-astra-and-sol-with-lower-stated-pr]] · [[2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders]] · [[2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag]] · [[2026-09-04-openai-releases-gpt-6-astra-and-hints-the-agi-line-may-be-ne]]
 <!-- graph:end -->

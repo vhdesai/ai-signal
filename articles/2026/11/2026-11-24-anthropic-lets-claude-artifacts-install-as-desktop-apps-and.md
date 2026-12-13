@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-25-anthropic-s-beta-lets-users-on-all-plans-install-artifacts-c
 - 2026-11-24-claude-artifacts-become-installable-mac-and-windows-apps
+- 2026-12-09-anthropic-launches-claude-explore-to-let-teams-find-and-remi
 - 2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation
-- 2026-12-09-anthropic-launches-explore-a-beta-hub-for-sharing-and-remixi
 embedding_id: 2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic's "Install as app" beta lets users on all plans turn artifacts built i
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-25-anthropic-s-beta-lets-users-on-all-plans-install-artifacts-c]] · [[2026-11-24-claude-artifacts-become-installable-mac-and-windows-apps]] · [[2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation]] · [[2026-12-09-anthropic-launches-explore-a-beta-hub-for-sharing-and-remixi]]
+**Related:** [[2026-11-25-anthropic-s-beta-lets-users-on-all-plans-install-artifacts-c]] · [[2026-11-24-claude-artifacts-become-installable-mac-and-windows-apps]] · [[2026-12-09-anthropic-launches-claude-explore-to-let-teams-find-and-remi]] · [[2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation]]
 <!-- graph:end -->

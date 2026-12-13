@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening
 - 2026-05-08-a-may-8-analysis-flags-mounting-structural-evidence-that-nvi
 - 2026-10-02-amazon-seeks-to-offload-8b-of-nvidia-chips-broadcom-amasses
-- 2026-06-15-inside-broadcom-s-bold-move-to-boost-demand-for-its-ai-chips
+- 2026-12-10-aws-ceo-matt-garman-says-switching-off-nvidia-is-getting-eas
 embedding_id: 2026-06-18-amazon-looks-to-sell-ai-chips-externally-challenging-nvidia
 event_name: ''
 ---
@@ -40,5 +40,5 @@ TechCrunch reported that Amazon is in talks to sell its AI chips to other data-c
 
 **Entities:** [[Amazon]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo]] · [[2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening]] · [[2026-05-08-a-may-8-analysis-flags-mounting-structural-evidence-that-nvi]] · [[2026-10-02-amazon-seeks-to-offload-8b-of-nvidia-chips-broadcom-amasses]] · [[2026-06-15-inside-broadcom-s-bold-move-to-boost-demand-for-its-ai-chips]]
+**Related:** [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo]] · [[2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening]] · [[2026-05-08-a-may-8-analysis-flags-mounting-structural-evidence-that-nvi]] · [[2026-10-02-amazon-seeks-to-offload-8b-of-nvidia-chips-broadcom-amasses]] · [[2026-12-10-aws-ceo-matt-garman-says-switching-off-nvidia-is-getting-eas]]
 <!-- graph:end -->

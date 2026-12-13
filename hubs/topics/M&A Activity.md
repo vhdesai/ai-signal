@@ -1,17 +1,32 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 604
+member_count: 619
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 604 connected article(s).
+> Auto-generated topic hub. 619 connected article(s).
 
+- `2026-12-11` [[2026-12-11-oura-closes-625-million-acquisition-of-ai-primary-care-start|Oura Closes $625 Million Acquisition of AI Primary Care Startup Counsel Health]]
+- `2026-12-11` [[2026-12-11-cisco-acquires-six-month-old-ai-security-startup-crimson-ray|Cisco Acquires Six-Month-Old AI Security Startup Crimson Ray to Bolster Splunk]]
+- `2026-12-10` [[2026-12-10-zoominfo-acquires-lavender-to-add-email-reply-prediction-to|ZoomInfo Acquires Lavender to Add Email Reply Prediction to Its Go-to-Market AI Agents]]
+- `2026-12-10` [[2026-12-10-salesforce-in-talks-to-buy-ai-security-startup-noma-security|Salesforce in Talks to Buy AI Security Startup Noma Security for Up to $1.7 Billion]]
+- `2026-12-10` [[2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl|Palo Alto Networks Completes Three Israeli Acquisitions Including AI Security Startup Beacon]]
+- `2026-12-10` [[2026-12-10-factorial-acquires-kenjo-and-agyn-and-launches-factorial-ai|Factorial Acquires Kenjo and Agyn and Launches Factorial AI Lab for Agentic HR Software]]
 - `2026-12-10` [[2026-12-10-black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal|Black Forest Labs buys mimic robotics in a nine-figure deal, moving FLUX into industrial robotics]]
+- `2026-12-10` [[2026-12-10-black-forest-labs-acquires-swiss-robotics-startup-mimic-in-n|Black Forest Labs Acquires Swiss Robotics Startup Mimic in Nine-Figure Physical AI Deal]]
 - `2026-12-09` [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop|Nscale pauses work on its $45B Anthropic data center and drops its Anyscale acquisition]]
 - `2026-12-09` [[2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45|Nscale pauses the West Virginia campus behind Anthropic's $45 billion compute deal as financing stalls]]
 - `2026-12-09` [[2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro|Nscale pauses its West Virginia campus behind its $45B Anthropic deal over financing delays]]
+- `2026-12-09` [[2026-12-09-nscale-and-anyscale-scrap-planned-acquisition-in-favor-of-an|Nscale and Anyscale Scrap Planned Acquisition in Favor of an Inference Partnership]]
+- `2026-12-09` [[2026-12-09-logicmonitor-acquires-openlayer-to-monitor-how-ai-agents-beh|LogicMonitor Acquires Openlayer to Monitor How AI Agents Behave in Production]]
+- `2026-12-09` [[2026-12-09-amd-completes-acquisition-of-robotics-simulation-firm-robote|AMD Completes Acquisition of Robotics Simulation Firm Robotec.ai]]
+- `2026-12-08` [[2026-12-08-teter-transcript-shows-lawmakers-pressing-nvidia-on-why-repo|Teter Transcript Shows Lawmakers Pressing Nvidia on Why Reporters Keep Uncovering Its Chip-Diversion Problems]]
+- `2026-12-08` [[2026-12-08-samsung-agrees-to-buy-data-center-cooling-maker-modexus-for|Samsung Agrees to Buy Data Center Cooling Maker Modexus for $14.5 Billion, Its Largest Acquisition Ever]]
+- `2026-12-08` [[2026-12-08-former-x-product-chief-nikita-bier-co-founds-foil-to-detect|Former X Product Chief Nikita Bier Co-Founds Foil to Detect Fraudulent AI Agents]]
+- `2026-12-08` [[2026-12-08-brex-acquires-seattle-ai-startup-logic-to-build-agents-for-f|Brex Acquires Seattle AI Startup Logic to Build Agents for Finance Teams]]
+- `2026-12-08` [[2026-12-08-adobe-acquires-seattle-ai-memory-startup-liminary|Adobe Acquires Seattle AI Memory Startup Liminary]]
 - `2026-12-07` [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut|The AI compute market splits: neocloud spending forecast cut 40% while large GPU clusters command a premium]]
 - `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]

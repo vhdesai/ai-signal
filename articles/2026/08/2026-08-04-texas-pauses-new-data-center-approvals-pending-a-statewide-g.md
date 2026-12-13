@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-04-texas-pauses-new-data-center-approvals-pending-statewide-gri
+- 2026-12-10-texas-grid-audit-delays-18-ai-projects-as-rowan-pauses-a-300
 - 2026-09-02-texas-halts-new-data-center-grid-connections-after-speculati
 - 2026-09-02-texas-halts-new-data-center-grid-connections-after-ghost-dem
 - 2026-09-02-texas-halts-new-data-center-grid-connections-over-ghost-dema
-- 2026-09-02-texas-keeps-new-data-center-grid-connections-frozen-over-gho
 embedding_id: 2026-08-04-texas-pauses-new-data-center-approvals-pending-a-statewide-g
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Texas directed regulators to audit data centers seeking grid interconnection, ef
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-08-04-texas-pauses-new-data-center-approvals-pending-statewide-gri]] · [[2026-09-02-texas-halts-new-data-center-grid-connections-after-speculati]] · [[2026-09-02-texas-halts-new-data-center-grid-connections-after-ghost-dem]] · [[2026-09-02-texas-halts-new-data-center-grid-connections-over-ghost-dema]] · [[2026-09-02-texas-keeps-new-data-center-grid-connections-frozen-over-gho]]
+**Related:** [[2026-08-04-texas-pauses-new-data-center-approvals-pending-statewide-gri]] · [[2026-12-10-texas-grid-audit-delays-18-ai-projects-as-rowan-pauses-a-300]] · [[2026-09-02-texas-halts-new-data-center-grid-connections-after-speculati]] · [[2026-09-02-texas-halts-new-data-center-grid-connections-after-ghost-dem]] · [[2026-09-02-texas-halts-new-data-center-grid-connections-over-ghost-dema]]
 <!-- graph:end -->

@@ -22,7 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-28-sakana-ai-and-the-university-of-tokyo-raise-robot-task-succe
 - 2026-05-07-sakana-ai-trains-7b-model-to-orchestrate-gpt-5-claude-and-ge
-- 2026-09-24-microsoft-research-finds-offloading-robot-inference-to-edge
+- 2026-12-10-sakana-ai-open-sources-autosim-agents-that-write-readable-ph
 embedding_id: 2026-09-28-university-of-tokyo-work-anchors-the-inference-compute-for-r
 event_name: ''
 ---
@@ -35,5 +35,5 @@ The SAIL authors are Makoto Sato and Yusuke Iwasawa (University of Tokyo) with Y
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-28-sakana-ai-and-the-university-of-tokyo-raise-robot-task-succe]] · [[2026-05-07-sakana-ai-trains-7b-model-to-orchestrate-gpt-5-claude-and-ge]] · [[2026-09-24-microsoft-research-finds-offloading-robot-inference-to-edge]]
+**Related:** [[2026-09-28-sakana-ai-and-the-university-of-tokyo-raise-robot-task-succe]] · [[2026-05-07-sakana-ai-trains-7b-model-to-orchestrate-gpt-5-claude-and-ge]] · [[2026-12-10-sakana-ai-open-sources-autosim-agents-that-write-readable-ph]]
 <!-- graph:end -->

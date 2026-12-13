@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-07-30-nadella-previews-a-unified-copilot-super-app-spanning-chat-c
 - 2026-09-25-microsoft-launches-all-in-one-copilot-with-home-code-and-aut
 - 2026-07-04-microsoft-is-reportedly-preparing-another-major-copilot-reva
-- 2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter
+- 2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory
 embedding_id: 2026-07-31-microsoft-confirms-a-unified-copilot-super-app-is-coming-thi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft confirmed it will launch a unified Copilot app this year that combines
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]] · [[2026-07-30-nadella-previews-a-unified-copilot-super-app-spanning-chat-c]] · [[2026-09-25-microsoft-launches-all-in-one-copilot-with-home-code-and-aut]] · [[2026-07-04-microsoft-is-reportedly-preparing-another-major-copilot-reva]] · [[2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter]]
+**Related:** [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]] · [[2026-07-30-nadella-previews-a-unified-copilot-super-app-spanning-chat-c]] · [[2026-09-25-microsoft-launches-all-in-one-copilot-with-home-code-and-aut]] · [[2026-07-04-microsoft-is-reportedly-preparing-another-major-copilot-reva]] · [[2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory]]
 <!-- graph:end -->

@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and
 - 2026-09-25-meta-muse-opens-early-access-program-gets-full-meta-marketin
 - 2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an
 - 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
-- 2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu
 embedding_id: 2026-12-09-meta-brings-its-muse-agent-to-messenger-and-facebook-chats
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Meta's Muse assistant now runs inside both of its messaging services. Meta says 
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-meta-muse-opens-early-access-program-gets-full-meta-marketin]] · [[2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu]]
+**Related:** [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]] · [[2026-09-25-meta-muse-opens-early-access-program-gets-full-meta-marketin]] · [[2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]]
 <!-- graph:end -->

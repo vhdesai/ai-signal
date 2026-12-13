@@ -23,10 +23,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-alibaba-launches-happywan-video-model-with-45-second-single
 - 2026-08-24-alibaba-releases-wan3-0-turning-pdfs-and-slide-decks-into-30
 - 2026-06-22-alibaba-ships-happyhorse-1-1-image-to-video-model
 - 2026-10-09-alibaba-qwen-releases-qwen-image-2-1-turbo-for-faster-2k-ima
-- 2026-11-16-alibaba-introduces-qwen4-max-smaller-open-weight-models-rema
 embedding_id: 2026-12-08-alibaba-launches-happywan-a-video-generation-model-producing
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Alibaba Cloud's Model Studio documentation for HappyWan, updated December 8, des
 
 **Entities:** [[Alibaba]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-08-24-alibaba-releases-wan3-0-turning-pdfs-and-slide-decks-into-30]] · [[2026-06-22-alibaba-ships-happyhorse-1-1-image-to-video-model]] · [[2026-10-09-alibaba-qwen-releases-qwen-image-2-1-turbo-for-faster-2k-ima]] · [[2026-11-16-alibaba-introduces-qwen4-max-smaller-open-weight-models-rema]]
+**Related:** [[2026-12-08-alibaba-launches-happywan-video-model-with-45-second-single]] · [[2026-08-24-alibaba-releases-wan3-0-turning-pdfs-and-slide-decks-into-30]] · [[2026-06-22-alibaba-ships-happyhorse-1-1-image-to-video-model]] · [[2026-10-09-alibaba-qwen-releases-qwen-image-2-1-turbo-for-faster-2k-ima]]
 <!-- graph:end -->

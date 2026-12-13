@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-06-ramp-data-shows-ai-token-use-rising-while-spending-stalls
+- 2026-12-09-citadel-securities-and-ramp-data-suggest-ai-s-jevons-paradox
 - 2026-10-02-ramp-ai-index-us-businesses-are-using-more-ai-and-paying-les
 - 2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu
 - 2026-11-06-ramp-data-challenges-the-link-between-ai-usage-and-revenue-g
@@ -39,5 +40,5 @@ Ramp's AI Index shows business spending on AI tokens grew only 1.5% across Augus
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-06-ramp-data-shows-ai-token-use-rising-while-spending-stalls]] · [[2026-10-02-ramp-ai-index-us-businesses-are-using-more-ai-and-paying-les]] · [[2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu]] · [[2026-11-06-ramp-data-challenges-the-link-between-ai-usage-and-revenue-g]]
+**Related:** [[2026-11-06-ramp-data-shows-ai-token-use-rising-while-spending-stalls]] · [[2026-12-09-citadel-securities-and-ramp-data-suggest-ai-s-jevons-paradox]] · [[2026-10-02-ramp-ai-index-us-businesses-are-using-more-ai-and-paying-les]] · [[2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu]] · [[2026-11-06-ramp-data-challenges-the-link-between-ai-usage-and-revenue-g]]
 <!-- graph:end -->

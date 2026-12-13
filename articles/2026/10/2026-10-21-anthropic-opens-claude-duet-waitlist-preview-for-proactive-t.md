@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-22-anthropic-introduces-claude-duet-for-professional-agent-work
 - 2026-12-10-anthropic-s-claude-duet-work-agent-leaves-research-preview-a
+- 2026-12-10-anthropic-takes-claude-duet-work-agent-out-of-research-previ
 - 2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag
-- 2026-12-10-claude-duet-exits-research-preview-with-no-waitlist
-- 2026-05-28-anthropic-launches-claude-opus-4-8-with-dynamic-workflows-an
+- 2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo
 embedding_id: 2026-10-21-anthropic-opens-claude-duet-waitlist-preview-for-proactive-t
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic announced a U.S. preview waitlist for Claude Duet focused on longer-ru
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-10-22-anthropic-introduces-claude-duet-for-professional-agent-work]] · [[2026-12-10-anthropic-s-claude-duet-work-agent-leaves-research-preview-a]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]] · [[2026-12-10-claude-duet-exits-research-preview-with-no-waitlist]] · [[2026-05-28-anthropic-launches-claude-opus-4-8-with-dynamic-workflows-an]]
+**Related:** [[2026-10-22-anthropic-introduces-claude-duet-for-professional-agent-work]] · [[2026-12-10-anthropic-s-claude-duet-work-agent-leaves-research-preview-a]] · [[2026-12-10-anthropic-takes-claude-duet-work-agent-out-of-research-previ]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]] · [[2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo]]
 <!-- graph:end -->

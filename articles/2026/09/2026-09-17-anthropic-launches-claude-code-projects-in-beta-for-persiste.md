@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-19-anthropic-brings-live-shareable-artifacts-to-claude-code
+- 2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c
 - 2026-08-07-claude-code-adds-cross-session-messaging-for-parallel-agent
 - 2026-05-26-anthropic-has-released-a-curated-github-hosted-directory-of
-- 2026-06-23-anthropic-launches-claude-tag-a-persistent-claude-teammate-i
 embedding_id: 2026-09-17-anthropic-launches-claude-code-projects-in-beta-for-persiste
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic rebuilt Projects in Claude Code: instead of a folder plus one chat, a 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-06-19-anthropic-brings-live-shareable-artifacts-to-claude-code]] · [[2026-08-07-claude-code-adds-cross-session-messaging-for-parallel-agent]] · [[2026-05-26-anthropic-has-released-a-curated-github-hosted-directory-of]] · [[2026-06-23-anthropic-launches-claude-tag-a-persistent-claude-teammate-i]]
+**Related:** [[2026-06-19-anthropic-brings-live-shareable-artifacts-to-claude-code]] · [[2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c]] · [[2026-08-07-claude-code-adds-cross-session-messaging-for-parallel-agent]] · [[2026-05-26-anthropic-has-released-a-curated-github-hosted-directory-of]]
 <!-- graph:end -->

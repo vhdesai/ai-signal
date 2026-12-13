@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-21-enterprise-ai-agents-keep-failing-because-they-forget-new-me
+- 2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness
 - 2026-08-07-tencent-open-sources-tencentdb-agent-memory-v2-0-team-level
 - 2026-08-07-tencent-open-sources-team-memory-for-shared-ai-agent-context
 - 2026-09-21-openai-publishes-v7-case-study-on-giving-ai-agents-instituti
-- 2026-05-27-o-reilly-your-ai-agent-already-forgot-half-of-what-you-told
 embedding_id: 2026-05-21-0-12-parameter-add-on-gives-ai-agents-the-working-memory-rag
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Researchers published a memory module that lets AI agents retain context across 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-21-enterprise-ai-agents-keep-failing-because-they-forget-new-me]] · [[2026-08-07-tencent-open-sources-tencentdb-agent-memory-v2-0-team-level]] · [[2026-08-07-tencent-open-sources-team-memory-for-shared-ai-agent-context]] · [[2026-09-21-openai-publishes-v7-case-study-on-giving-ai-agents-instituti]] · [[2026-05-27-o-reilly-your-ai-agent-already-forgot-half-of-what-you-told]]
+**Related:** [[2026-05-21-enterprise-ai-agents-keep-failing-because-they-forget-new-me]] · [[2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness]] · [[2026-08-07-tencent-open-sources-tencentdb-agent-memory-v2-0-team-level]] · [[2026-08-07-tencent-open-sources-team-memory-for-shared-ai-agent-context]] · [[2026-09-21-openai-publishes-v7-case-study-on-giving-ai-agents-instituti]]
 <!-- graph:end -->

@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-19-meta-launches-muse-for-mac-with-cross-app-files-mail-and-cal
 - 2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c
 - 2026-09-19-meta-launches-muse-for-mac-with-a-separate-agent-gating-all
-- 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
+- 2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and
 embedding_id: 2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Meta shipped Muse on macOS, extending the WhatsApp-hosted agent into a desktop a
 
 **Entities:** [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-09-19-meta-launches-muse-for-mac-with-cross-app-files-mail-and-cal]] · [[2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c]] · [[2026-09-19-meta-launches-muse-for-mac-with-a-separate-agent-gating-all]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]]
+**Related:** [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-09-19-meta-launches-muse-for-mac-with-cross-app-files-mail-and-cal]] · [[2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c]] · [[2026-09-19-meta-launches-muse-for-mac-with-a-separate-agent-gating-all]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]]
 <!-- graph:end -->

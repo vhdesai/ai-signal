@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-01-cloudflare-adds-hosted-and-downloadable-decision-models
+- 2026-12-12-cloudflare-releases-clef-2-an-open-weight-multimodal-decisio
 - 2026-10-01-aws-releases-a-self-hostable-decision-layer-for-agents
 - 2026-10-02-aws-strands-labs-releases-decider-2b-a-115ms-open-source-dec
 - 2026-10-11-cloudflare-clef-omni-brings-decision-scoring-to-text-images
-- 2026-10-10-microsoft-releases-decision-1-as-decision-scoring-models-bec
 embedding_id: 2026-10-01-aws-and-cloudflare-introduce-compact-decision-models
 event_name: ''
 ---
@@ -38,5 +38,5 @@ AWS released Strands Decider 2B; Cloudflare introduced Clef models. They select 
 
 **Entities:** [[Amazon]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-01-cloudflare-adds-hosted-and-downloadable-decision-models]] · [[2026-10-01-aws-releases-a-self-hostable-decision-layer-for-agents]] · [[2026-10-02-aws-strands-labs-releases-decider-2b-a-115ms-open-source-dec]] · [[2026-10-11-cloudflare-clef-omni-brings-decision-scoring-to-text-images]] · [[2026-10-10-microsoft-releases-decision-1-as-decision-scoring-models-bec]]
+**Related:** [[2026-10-01-cloudflare-adds-hosted-and-downloadable-decision-models]] · [[2026-12-12-cloudflare-releases-clef-2-an-open-weight-multimodal-decisio]] · [[2026-10-01-aws-releases-a-self-hostable-decision-layer-for-agents]] · [[2026-10-02-aws-strands-labs-releases-decider-2b-a-115ms-open-source-dec]] · [[2026-10-11-cloudflare-clef-omni-brings-decision-scoring-to-text-images]]
 <!-- graph:end -->

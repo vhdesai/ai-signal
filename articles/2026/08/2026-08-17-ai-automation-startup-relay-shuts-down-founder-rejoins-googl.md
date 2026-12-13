@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-08-17-ai-automation-startup-relay-shuts-down-team-joins-google-s-c
 - 2026-07-29-thinking-machines-co-founder-lilian-weng-departs-rejoins-ope
 - 2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a
-- 2026-08-05-jeff-dean-and-three-senior-google-researchers-depart-to-laun
+- 2026-12-10-google-engineer-jeff-klingner-resigns-saying-the-company-bro
 embedding_id: 2026-08-17-ai-automation-startup-relay-shuts-down-founder-rejoins-googl
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Relay, the AI workflow automation tool backed by a16z that aimed to become "the 
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-17-ai-automation-startup-relay-shuts-down-staff-join-google-s-c]] · [[2026-08-17-ai-automation-startup-relay-shuts-down-team-joins-google-s-c]] · [[2026-07-29-thinking-machines-co-founder-lilian-weng-departs-rejoins-ope]] · [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a]] · [[2026-08-05-jeff-dean-and-three-senior-google-researchers-depart-to-laun]]
+**Related:** [[2026-08-17-ai-automation-startup-relay-shuts-down-staff-join-google-s-c]] · [[2026-08-17-ai-automation-startup-relay-shuts-down-team-joins-google-s-c]] · [[2026-07-29-thinking-machines-co-founder-lilian-weng-departs-rejoins-ope]] · [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a]] · [[2026-12-10-google-engineer-jeff-klingner-resigns-saying-the-company-bro]]
 <!-- graph:end -->

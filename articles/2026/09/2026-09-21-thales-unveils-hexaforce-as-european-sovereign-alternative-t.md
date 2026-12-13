@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-10-mistral-and-cloudera-partner-on-sovereign-enterprise-ai
 - 2026-06-02-airbus-partners-with-mistral-ai-for-sovereign-ai-in-defense
 - 2026-09-12-nebius-and-palantir-announce-sovereign-ai-partnership-behind
-- 2026-06-29-palantir-announced-a-strategic-initiative-with-nvidia-to-del
+- 2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai
 embedding_id: 2026-09-21-thales-unveils-hexaforce-as-european-sovereign-alternative-t
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Cybernews reports Thales unveiled HexaForce, a European-sovereign alternative to
 
 **Entities:** [[Palantir]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-09-10-mistral-and-cloudera-partner-on-sovereign-enterprise-ai]] · [[2026-06-02-airbus-partners-with-mistral-ai-for-sovereign-ai-in-defense]] · [[2026-09-12-nebius-and-palantir-announce-sovereign-ai-partnership-behind]] · [[2026-06-29-palantir-announced-a-strategic-initiative-with-nvidia-to-del]]
+**Related:** [[2026-09-10-mistral-and-cloudera-partner-on-sovereign-enterprise-ai]] · [[2026-06-02-airbus-partners-with-mistral-ai-for-sovereign-ai-in-defense]] · [[2026-09-12-nebius-and-palantir-announce-sovereign-ai-partnership-behind]] · [[2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai]]
 <!-- graph:end -->

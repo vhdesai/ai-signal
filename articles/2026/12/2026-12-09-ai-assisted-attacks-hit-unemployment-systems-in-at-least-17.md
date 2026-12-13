@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s
+- 2026-12-09-ai-driven-attacks-hit-unemployment-systems-in-at-least-17-st
+- 2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks
+- 2026-12-10-thousands-of-ai-assisted-cyberattacks-far-exceed-public-disc
 - 2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso
-- 2026-05-27-visa-warns-ai-scam-artists-are-fueling-nearly-1b-in-fraud
-- 2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc
-- 2026-09-06-china-launches-ai-app-to-detect-online-fraud-schemes
 embedding_id: 2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The attacks began Friday. They included fraudulent claims filed in the names of 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso]] · [[2026-05-27-visa-warns-ai-scam-artists-are-fueling-nearly-1b-in-fraud]] · [[2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc]] · [[2026-09-06-china-launches-ai-app-to-detect-online-fraud-schemes]]
+**Related:** [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-09-ai-driven-attacks-hit-unemployment-systems-in-at-least-17-st]] · [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-10-thousands-of-ai-assisted-cyberattacks-far-exceed-public-disc]] · [[2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso]]
 <!-- graph:end -->

@@ -45,9 +45,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-07-subject-daily-ai-news-digest-december-7-2026
 - 2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing
+- 2026-12-08-sen-elissa-slotkin-presses-for-immediate-congressional-actio
 - 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
 - 2026-07-06-hardware-slips-and-governance-steps-up-as-frontier-models-pa
-- 2026-08-06-rep-ro-khanna-to-introduce-a-data-center-bill-of-rights
 embedding_id: 2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center
 event_name: ''
 ---
@@ -61,5 +61,5 @@ In an interview, Sen. Elissa Slotkin called for an immediate pause on developing
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-07-subject-daily-ai-news-digest-december-7-2026]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-07-06-hardware-slips-and-governance-steps-up-as-frontier-models-pa]] · [[2026-08-06-rep-ro-khanna-to-introduce-a-data-center-bill-of-rights]]
+**Related:** [[2026-12-07-subject-daily-ai-news-digest-december-7-2026]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]] · [[2026-12-08-sen-elissa-slotkin-presses-for-immediate-congressional-actio]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-07-06-hardware-slips-and-governance-steps-up-as-frontier-models-pa]]
 <!-- graph:end -->

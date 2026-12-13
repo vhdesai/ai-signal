@@ -28,6 +28,7 @@ related_article_ids:
 - 2026-05-16-cmu-first-benchmark-for-ai-autonomous-browser-exploitation-v
 - 2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur
 - 2026-04-23-cmu-and-princeton-propose-new-long-context-training-curricul
+- 2026-12-09-ut-austin-s-georgios-pavlakos-wins-nsf-career-award-to-teach
 - 2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking
 embedding_id: 2026-05-14-cmu-ece-honors-geeps-with-test-of-time-award-the-distributed
 event_name: ''
@@ -42,5 +43,5 @@ Carnegie Mellon's Electrical and Computer Engineering department awarded its Tes
 
 **Entities:** [[Google]] · [[Meta]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-16-cmu-first-benchmark-for-ai-autonomous-browser-exploitation-v]] · [[2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur]] · [[2026-04-23-cmu-and-princeton-propose-new-long-context-training-curricul]] · [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]]
+**Related:** [[2026-05-16-cmu-first-benchmark-for-ai-autonomous-browser-exploitation-v]] · [[2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur]] · [[2026-04-23-cmu-and-princeton-propose-new-long-context-training-curricul]] · [[2026-12-09-ut-austin-s-georgios-pavlakos-wins-nsf-career-award-to-teach]] · [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]]
 <!-- graph:end -->

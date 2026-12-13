@@ -22,7 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-19-november-20-2026-cio-dive
+- 2026-12-08-aws-adds-free-ai-cost-governance-to-billing-console-covering
 - 2026-12-01-aws-and-openai-deepen-ties-gpt-6-cyber-sol-and-luna-come-to
 - 2026-12-01-openai-brings-gpt-6-cyber-defense-models-to-amazon-bedrock-a
 - 2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo
@@ -39,5 +39,5 @@ AWS previewed Greenlight, which turns plain-language policies into fixed limits 
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-19-november-20-2026-cio-dive]] · [[2026-12-01-aws-and-openai-deepen-ties-gpt-6-cyber-sol-and-luna-come-to]] · [[2026-12-01-openai-brings-gpt-6-cyber-defense-models-to-amazon-bedrock-a]] · [[2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo]]
+**Related:** [[2026-12-08-aws-adds-free-ai-cost-governance-to-billing-console-covering]] · [[2026-12-01-aws-and-openai-deepen-ties-gpt-6-cyber-sol-and-luna-come-to]] · [[2026-12-01-openai-brings-gpt-6-cyber-defense-models-to-amazon-bedrock-a]] · [[2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo]]
 <!-- graph:end -->

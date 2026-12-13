@@ -18,13 +18,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-08-03-openai-previews-astra-ai-model-to-washington-officials
-- 2026-11-24-codex-and-astra-help-amateur-astronomers-surface-exoplanet-c
-- 2026-09-11-openai-publishes-cognition-case-study-devin-uses-gpt-6-astra
-- 2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st
+dedupe_status: duplicate
+canonical_article_id: 2026-12-09-mazda-and-openai-apply-astra-to-crash-safety-and-aerodynamic
+related_article_ids: []
 embedding_id: 2026-12-09-openai-s-astra-agents-redesign-a-mazda-crash-component-in-si
 event_name: ''
 ---
@@ -38,5 +34,5 @@ OpenAI and Mazda used Astra agents to iterate on a crash can, the part behind th
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-03-openai-previews-astra-ai-model-to-washington-officials]] · [[2026-11-24-codex-and-astra-help-amateur-astronomers-surface-exoplanet-c]] · [[2026-09-11-openai-publishes-cognition-case-study-devin-uses-gpt-6-astra]] · [[2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st]]
+**Canonical:** [[2026-12-09-mazda-and-openai-apply-astra-to-crash-safety-and-aerodynamic]]
 <!-- graph:end -->

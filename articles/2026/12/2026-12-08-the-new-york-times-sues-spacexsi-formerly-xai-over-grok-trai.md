@@ -41,10 +41,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-08-the-new-york-times-sues-musk-s-spacexsi-for-copyright-infrin
+- 2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train
 - 2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega
-- 2026-12-08-december-8-2026-cnbc-2
-- 2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai
+- 2026-12-12-skyhorse-publishing-sues-spacex-s-ai-unit-alleging-grok-was
 embedding_id: 2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai
 event_name: ''
 ---
@@ -58,5 +57,5 @@ The Times alleges SpaceXSI used millions of its articles without permission to t
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-08-the-new-york-times-sues-musk-s-spacexsi-for-copyright-infrin]] · [[2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega]] · [[2026-12-08-december-8-2026-cnbc-2]] · [[2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai]]
+**Related:** [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train]] · [[2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega]] · [[2026-12-12-skyhorse-publishing-sues-spacex-s-ai-unit-alleging-grok-was]]
 <!-- graph:end -->

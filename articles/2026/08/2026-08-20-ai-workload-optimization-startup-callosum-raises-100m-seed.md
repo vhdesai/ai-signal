@@ -20,6 +20,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-inco-ai-emerges-from-stealth-with-45m-seed-to-use-ai-agents
+- 2026-12-09-latentworlds-raises-31-million-seed-to-build-a-data-layer-fo
 - 2026-09-25-fireworks-and-fal-consider-new-rounds-as-inference-demand-so
 - 2026-05-28-general-compute-raises-15m-seed-for-ai-inference-neocloud
 embedding_id: 2026-08-20-ai-workload-optimization-startup-callosum-raises-100m-seed
@@ -34,5 +36,5 @@ London-based Callosum announced a $100 million seed round led by Atomico, with p
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]]
-**Related:** [[2026-09-25-fireworks-and-fal-consider-new-rounds-as-inference-demand-so]] · [[2026-05-28-general-compute-raises-15m-seed-for-ai-inference-neocloud]]
+**Related:** [[2026-12-08-inco-ai-emerges-from-stealth-with-45m-seed-to-use-ai-agents]] · [[2026-12-09-latentworlds-raises-31-million-seed-to-build-a-data-layer-fo]] · [[2026-09-25-fireworks-and-fal-consider-new-rounds-as-inference-demand-so]] · [[2026-05-28-general-compute-raises-15m-seed-for-ai-inference-neocloud]]
 <!-- graph:end -->

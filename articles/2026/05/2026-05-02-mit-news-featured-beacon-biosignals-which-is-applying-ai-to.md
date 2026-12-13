@@ -18,11 +18,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-mit-csail-model-detects-antidepressant-use-from-breathing-me
 - 2026-12-09-mit-csail-ai-detects-antidepressant-use-from-breathing-durin
 - 2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai
 - 2026-08-04-mit-study-benefits-of-medical-ai-assistance-vary-sharply-by
 - 2026-08-14-samsung-s-xmae-and-himae-show-foundation-model-approaches-fo
-- 2026-09-12-ai-could-help-clinicians-detect-schizophrenia-earlier-from-s
 embedding_id: 2026-05-02-mit-news-featured-beacon-biosignals-which-is-applying-ai-to
 event_name: ''
 ---
@@ -34,5 +34,5 @@ MIT News featured Beacon Biosignals, which is applying AI to neurological signal
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-12-09-mit-csail-ai-detects-antidepressant-use-from-breathing-durin]] · [[2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai]] · [[2026-08-04-mit-study-benefits-of-medical-ai-assistance-vary-sharply-by]] · [[2026-08-14-samsung-s-xmae-and-himae-show-foundation-model-approaches-fo]] · [[2026-09-12-ai-could-help-clinicians-detect-schizophrenia-earlier-from-s]]
+**Related:** [[2026-12-09-mit-csail-model-detects-antidepressant-use-from-breathing-me]] · [[2026-12-09-mit-csail-ai-detects-antidepressant-use-from-breathing-durin]] · [[2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai]] · [[2026-08-04-mit-study-benefits-of-medical-ai-assistance-vary-sharply-by]] · [[2026-08-14-samsung-s-xmae-and-himae-show-foundation-model-approaches-fo]]
 <!-- graph:end -->

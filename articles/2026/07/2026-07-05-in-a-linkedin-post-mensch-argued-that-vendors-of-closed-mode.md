@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-03-palantir-ceo-alex-karp-calls-the-ai-industry-marxist-after-s
+- 2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight
 - 2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode
 - 2026-09-04-techcrunch-reports-that-independent-researchers-found-agents
 - 2026-09-20-world-model-companies-are-keeping-a-lot-of-secrets
-- 2026-08-23-the-unsettled-law-of-training-models-on-copyrighted-books
 embedding_id: 2026-07-05-in-a-linkedin-post-mensch-argued-that-vendors-of-closed-mode
 event_name: ''
 ---
@@ -40,5 +40,5 @@ In a LinkedIn post, Mensch argued that vendors of closed models accumulate custo
 
 **Entities:** [[Mistral]] · [[Palantir]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-03-palantir-ceo-alex-karp-calls-the-ai-industry-marxist-after-s]] · [[2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode]] · [[2026-09-04-techcrunch-reports-that-independent-researchers-found-agents]] · [[2026-09-20-world-model-companies-are-keeping-a-lot-of-secrets]] · [[2026-08-23-the-unsettled-law-of-training-models-on-copyrighted-books]]
+**Related:** [[2026-08-03-palantir-ceo-alex-karp-calls-the-ai-industry-marxist-after-s]] · [[2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight]] · [[2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode]] · [[2026-09-04-techcrunch-reports-that-independent-researchers-found-agents]] · [[2026-09-20-world-model-companies-are-keeping-a-lot-of-secrets]]
 <!-- graph:end -->

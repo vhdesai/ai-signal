@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-31-pentagon-presses-battlefield-ai-as-military-leaders-urge-cau
 - 2026-09-19-trump-floats-a-federal-ai-czar-and-an-ai-force-modeled-on-sp
+- 2026-12-11-trump-signs-memo-directing-federal-agencies-to-use-ai-for-cy
 - 2026-06-02-trump-signs-ai-executive-order-cfr-publishes-assessment
 - 2026-07-17-spacex-reportedly-discusses-providing-compute-for-pentagon-a
-- 2026-09-14-trump-downplays-need-to-check-ai-development-citing-competit
 embedding_id: 2026-06-05-trump-calls-for-military-to-accelerate-use-of-ai
 event_name: ''
 ---
@@ -36,5 +36,5 @@ President Trump called for the military to accelerate its adoption of AI technol
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-31-pentagon-presses-battlefield-ai-as-military-leaders-urge-cau]] · [[2026-09-19-trump-floats-a-federal-ai-czar-and-an-ai-force-modeled-on-sp]] · [[2026-06-02-trump-signs-ai-executive-order-cfr-publishes-assessment]] · [[2026-07-17-spacex-reportedly-discusses-providing-compute-for-pentagon-a]] · [[2026-09-14-trump-downplays-need-to-check-ai-development-citing-competit]]
+**Related:** [[2026-05-31-pentagon-presses-battlefield-ai-as-military-leaders-urge-cau]] · [[2026-09-19-trump-floats-a-federal-ai-czar-and-an-ai-force-modeled-on-sp]] · [[2026-12-11-trump-signs-memo-directing-federal-agencies-to-use-ai-for-cy]] · [[2026-06-02-trump-signs-ai-executive-order-cfr-publishes-assessment]] · [[2026-07-17-spacex-reportedly-discusses-providing-compute-for-pentagon-a]]
 <!-- graph:end -->

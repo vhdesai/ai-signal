@@ -1,21 +1,25 @@
 ---
 type: entity-hub
 hub: Cerebras
-member_count: 269
+member_count: 273
 ---
 
 # Cerebras
 
-> Auto-generated entity hub. 269 connected article(s).
+> Auto-generated entity hub. 273 connected article(s).
 
+- `2026-12-11` [[2026-12-11-cerebras-opens-limited-preview-of-thinking-machines-inkling|Cerebras Opens Limited Preview of Thinking Machines’ Inkling 2 Small at Up to 2,000 Tokens per Second]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
+- `2026-12-09` [[2026-12-09-openai-cfo-reportedly-calls-chips-its-top-2027-investment-pr|OpenAI CFO Reportedly Calls Chips Its Top 2027 Investment Priority and Plans to Sell Them to Others]]
 - `2026-12-09` [[2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe|Cerebras teases a bigger AWS partnership for ultra-fast inference]]
+- `2026-12-09` [[2026-12-09-cerebras-expands-commercial-agreement-with-aws-for-cerebras|Cerebras Expands Commercial Agreement With AWS for Cerebras-Powered Cloud Servers]]
 - `2026-12-09` [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it|Broadcom's AI chip revenue jumps 245% to $22.3 billion and it lifts its 2027 AI outlook to $125 billion]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-cerebras-signs-scala-data-centers-deal-for-32-5-mw-ai-infere|Cerebras Signs Scala Data Centers Deal for 32.5 MW AI Inference Deployment in São Paulo, Its First in Brazil]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]

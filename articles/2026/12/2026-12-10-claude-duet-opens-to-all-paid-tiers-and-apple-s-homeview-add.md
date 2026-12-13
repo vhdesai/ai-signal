@@ -24,10 +24,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo
 - 2026-07-07-anthropic-expands-claude-cowork-to-iphone-and-the-web
-- 2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl
 - 2026-05-06-
-- 2026-12-10-anthropic-s-claude-duet-work-agent-leaves-research-preview-a
 embedding_id: 2026-12-10-claude-duet-opens-to-all-paid-tiers-and-apple-s-homeview-add
 event_name: ''
 ---
@@ -41,5 +40,5 @@ Anthropic's Claude Duet work agent left research preview and dropped its waitlis
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-07-anthropic-expands-claude-cowork-to-iphone-and-the-web]] · [[2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl]] · [[2026-05-06-]] · [[2026-12-10-anthropic-s-claude-duet-work-agent-leaves-research-preview-a]]
+**Related:** [[2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo]] · [[2026-07-07-anthropic-expands-claude-cowork-to-iphone-and-the-web]] · [[2026-05-06-]]
 <!-- graph:end -->

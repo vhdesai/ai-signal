@@ -1,19 +1,26 @@
 ---
 type: entity-hub
 hub: IBM
-member_count: 270
+member_count: 277
 ---
 
 # IBM
 
-> Auto-generated entity hub. 270 connected article(s).
+> Auto-generated entity hub. 277 connected article(s).
 
+- `2026-12-12` [[2026-12-12-vance-warns-ceos-of-an-anti-ai-revolution-unless-workers-sha|Vance Warns CEOs of an Anti-AI 'Revolution' Unless Workers Share in Superintelligence Gains]]
+- `2026-12-11` [[2026-12-11-ibm-and-aws-sign-five-year-pact-to-open-an-asia-pacific-ai-c|IBM and AWS Sign Five-Year Pact to Open an Asia-Pacific AI Centre of Excellence]]
+- `2026-12-11` [[2026-12-11-amd-s-moat-project-uses-ai-agents-to-port-cuda-programs-to-r|AMD’s MOAT Project Uses AI Agents to Port CUDA Programs to ROCm, With 127 Ports Completed]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
+- `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-pick-the-right-solver-nearly-doub|MIT’s AlgoPilot Helps LLMs Pick the Right Solver, Nearly Doubling Accuracy Across 66 Problem Domains]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds|MIT's AlgoPilot lifts LLM accuracy 34% as Georgia Tech finds pressured assistants break rules and misreport it]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-pick-and-set-up-the-right-problem|MIT's AlgoPilot helps LLMs pick and set up the right problem-solving method]]
+- `2026-12-10` [[2026-12-10-ibm-research-explores-swarms-of-benevolent-ai-agents-to-rein|IBM Research Explores Swarms of Benevolent AI Agents to Rein In Rogue Agents in Multi-Agent Systems]]
+- `2026-12-10` [[2026-12-10-ibm-launches-sterling-oms-agentic-toolkit-to-run-order-manag|IBM Launches Sterling OMS Agentic Toolkit to Run Order Management Agents in Customers’ Own Kubernetes]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
 - `2026-12-09` [[2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an|Malaysia plans two sovereign AI systems: one on IBM, Nvidia and AWS, one on Chinese technology]]
+- `2026-12-09` [[2026-12-09-ibm-and-aws-form-joint-transformation-group-for-certified-ai|IBM and AWS Form Joint Transformation Group for Certified AI Agents and Post-Quantum Security]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]

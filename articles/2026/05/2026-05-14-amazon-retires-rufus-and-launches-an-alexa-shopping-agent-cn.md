@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-18-amazon-reorganizes-shopping-ai-alexa-front-rufus-backstage
+- 2026-12-10-amazon-launches-alexa-for-shopping-and-ai-seller-workflows-i
 - 2026-09-18-google-reframes-cc-as-an-ai-agent-for-household-coordination
 - 2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res
 - 2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd
-- 2026-11-06-amazon-lets-shoppers-text-alexa-to-search-compare-and-buy
 embedding_id: 2026-05-14-amazon-retires-rufus-and-launches-an-alexa-shopping-agent-cn
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Amazon retires Rufus and launches an Alexa shopping agent — CNBC, May 13, 2026
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-18-amazon-reorganizes-shopping-ai-alexa-front-rufus-backstage]] · [[2026-09-18-google-reframes-cc-as-an-ai-agent-for-household-coordination]] · [[2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res]] · [[2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd]] · [[2026-11-06-amazon-lets-shoppers-text-alexa-to-search-compare-and-buy]]
+**Related:** [[2026-05-18-amazon-reorganizes-shopping-ai-alexa-front-rufus-backstage]] · [[2026-12-10-amazon-launches-alexa-for-shopping-and-ai-seller-workflows-i]] · [[2026-09-18-google-reframes-cc-as-an-ai-agent-for-household-coordination]] · [[2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res]] · [[2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd]]
 <!-- graph:end -->

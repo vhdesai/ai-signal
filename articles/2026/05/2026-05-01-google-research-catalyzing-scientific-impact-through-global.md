@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-google-org-launches-new-ai-collaboratives-for-global-health
 - 2026-05-09-a-new-analysis-highlighted-today-by-moneycontrol-and-amplifi
 - 2026-06-22-google-deepmind-and-a24-announce-research-partnership
 - 2026-10-09-stanford-opened-predoctoral-research-fellowship-opportunitie
 - 2026-08-31-planetary-prediction-engine-automating-global-models-via-ear
-- 2026-04-13-stanford-ai-index-world-ai-compute-grows-3-3-per-year-traini
 embedding_id: 2026-05-01-google-research-catalyzing-scientific-impact-through-global
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google Research published a new piece highlighting its strategy for catalyzing s
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-09-a-new-analysis-highlighted-today-by-moneycontrol-and-amplifi]] · [[2026-06-22-google-deepmind-and-a24-announce-research-partnership]] · [[2026-10-09-stanford-opened-predoctoral-research-fellowship-opportunitie]] · [[2026-08-31-planetary-prediction-engine-automating-global-models-via-ear]] · [[2026-04-13-stanford-ai-index-world-ai-compute-grows-3-3-per-year-traini]]
+**Related:** [[2026-12-08-google-org-launches-new-ai-collaboratives-for-global-health]] · [[2026-05-09-a-new-analysis-highlighted-today-by-moneycontrol-and-amplifi]] · [[2026-06-22-google-deepmind-and-a24-announce-research-partnership]] · [[2026-10-09-stanford-opened-predoctoral-research-fellowship-opportunitie]] · [[2026-08-31-planetary-prediction-engine-automating-global-models-via-ear]]
 <!-- graph:end -->

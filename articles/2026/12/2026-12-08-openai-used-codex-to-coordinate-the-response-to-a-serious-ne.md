@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-openai-details-ai-assisted-response-to-nemesiis-net-flaw-aff
+- 2026-12-08-openai-details-how-it-uses-codex-to-coordinate-response-to-c
 - 2026-05-13-openai-publishes-codex-windows-sandbox-architecture-and-tans
 - 2026-08-06-openai-launches-codex-security-in-research-preview
 - 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
@@ -40,5 +41,5 @@ Searchlight Cyber found the .NET vulnerability on Windows using Codex and OpenAI
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-08-openai-details-ai-assisted-response-to-nemesiis-net-flaw-aff]] · [[2026-05-13-openai-publishes-codex-windows-sandbox-architecture-and-tans]] · [[2026-08-06-openai-launches-codex-security-in-research-preview]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]]
+**Related:** [[2026-12-08-openai-details-ai-assisted-response-to-nemesiis-net-flaw-aff]] · [[2026-12-08-openai-details-how-it-uses-codex-to-coordinate-response-to-c]] · [[2026-05-13-openai-publishes-codex-windows-sandbox-architecture-and-tans]] · [[2026-08-06-openai-launches-codex-security-in-research-preview]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]]
 <!-- graph:end -->

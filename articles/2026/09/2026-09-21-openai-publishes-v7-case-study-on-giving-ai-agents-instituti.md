@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-21-enterprise-ai-agents-keep-failing-because-they-forget-new-me
+- 2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness
 - 2026-05-23-tencent-open-sources-tencentdb-agent-memory-4-tier-local-mem
 - 2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the
-- 2026-08-07-tencent-open-sources-tencentdb-agent-memory-v2-0-team-level
 embedding_id: 2026-09-21-openai-publishes-v7-case-study-on-giving-ai-agents-instituti
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI published a case study on how enterprise AI-labeling platform V7 gives it
 
 **Entities:** [[Databricks]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-21-enterprise-ai-agents-keep-failing-because-they-forget-new-me]] · [[2026-05-23-tencent-open-sources-tencentdb-agent-memory-4-tier-local-mem]] · [[2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the]] · [[2026-08-07-tencent-open-sources-tencentdb-agent-memory-v2-0-team-level]]
+**Related:** [[2026-05-21-enterprise-ai-agents-keep-failing-because-they-forget-new-me]] · [[2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness]] · [[2026-05-23-tencent-open-sources-tencentdb-agent-memory-4-tier-local-mem]] · [[2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the]]
 <!-- graph:end -->

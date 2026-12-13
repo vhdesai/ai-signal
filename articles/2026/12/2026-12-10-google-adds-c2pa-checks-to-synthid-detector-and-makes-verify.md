@@ -39,6 +39,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-google-s-synthid-detector-now-checks-c2pa-content-credential
 - 2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki
 - 2026-05-19-google-s-synthid-ai-watermarking-adopted-by-openai-nvidia-an
 - 2026-08-14-google-makes-visible-ai-watermarks-optional-keeps-invisible
@@ -56,5 +57,5 @@ SynthID Detector now checks uploaded images, video and audio for C2PA Content Cr
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki]] · [[2026-05-19-google-s-synthid-ai-watermarking-adopted-by-openai-nvidia-an]] · [[2026-08-14-google-makes-visible-ai-watermarks-optional-keeps-invisible]] · [[2026-05-22-ai-is-being-used-to-resurrect-the-voices-of-dead-pilots]]
+**Related:** [[2026-12-10-google-s-synthid-detector-now-checks-c2pa-content-credential]] · [[2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki]] · [[2026-05-19-google-s-synthid-ai-watermarking-adopted-by-openai-nvidia-an]] · [[2026-08-14-google-makes-visible-ai-watermarks-optional-keeps-invisible]] · [[2026-05-22-ai-is-being-used-to-resurrect-the-voices-of-dead-pilots]]
 <!-- graph:end -->

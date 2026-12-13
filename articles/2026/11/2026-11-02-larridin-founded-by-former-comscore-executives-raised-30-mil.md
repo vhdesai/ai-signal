@@ -22,9 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-02-larridin-raises-30-million-to-measure-what-companies-get-fro
+- 2026-12-09-ai-drug-discovery-startup-valkai-hits-1-5-billion-valuation
 - 2026-05-27-openai-foundation-commits-initial-250m-to-ai-workforce-disru
 - 2026-05-18-cerebras-the-ai-chip-startup-best-known-for-its-wafer-scale
-- 2026-09-01-sequoia-incubated-empirik-launches-with-21m-to-predict-infra
+- 2026-12-09-hercules-raises-41-million-series-a-to-challenge-salesforce
 embedding_id: 2026-11-02-larridin-founded-by-former-comscore-executives-raised-30-mil
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Larridin, founded by former Comscore executives, raised $30 million led by Pelio
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-02-larridin-raises-30-million-to-measure-what-companies-get-fro]] · [[2026-05-27-openai-foundation-commits-initial-250m-to-ai-workforce-disru]] · [[2026-05-18-cerebras-the-ai-chip-startup-best-known-for-its-wafer-scale]] · [[2026-09-01-sequoia-incubated-empirik-launches-with-21m-to-predict-infra]]
+**Related:** [[2026-11-02-larridin-raises-30-million-to-measure-what-companies-get-fro]] · [[2026-12-09-ai-drug-discovery-startup-valkai-hits-1-5-billion-valuation]] · [[2026-05-27-openai-foundation-commits-initial-250m-to-ai-workforce-disru]] · [[2026-05-18-cerebras-the-ai-chip-startup-best-known-for-its-wafer-scale]] · [[2026-12-09-hercules-raises-41-million-series-a-to-challenge-salesforce]]
 <!-- graph:end -->

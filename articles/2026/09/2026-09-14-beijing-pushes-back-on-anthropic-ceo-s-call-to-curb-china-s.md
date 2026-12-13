@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-09-14-beijing-formally-rebukes-amodei-s-call-to-curb-china-s-ai-de
 - 2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but
 - 2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a
-- 2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at
-- 2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di
+- 2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export
+- 2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha
 embedding_id: 2026-09-14-beijing-pushes-back-on-anthropic-ceo-s-call-to-curb-china-s
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AP reported that China's Foreign Ministry rejected Anthropic CEO Dario Amodei's 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-14-beijing-formally-rebukes-amodei-s-call-to-curb-china-s-ai-de]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a]] · [[2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at]] · [[2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di]]
+**Related:** [[2026-09-14-beijing-formally-rebukes-amodei-s-call-to-curb-china-s-ai-de]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a]] · [[2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export]] · [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]]
 <!-- graph:end -->

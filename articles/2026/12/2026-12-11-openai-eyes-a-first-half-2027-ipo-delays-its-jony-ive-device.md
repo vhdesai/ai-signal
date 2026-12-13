@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-openai-tells-the-ipo-industry-it-aims-to-go-public-in-the-fi
 - 2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on
+- 2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int
 - 2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to
 - 2026-05-16-trending-openai-and-anthropic-both-racing-toward-landmark-ip
-- 2026-09-13-sam-altman-confirms-openai-will-not-ipo-in-2026
-- 2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos
 embedding_id: 2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device
 event_name: ''
 ---
@@ -42,5 +42,5 @@ OpenAI is telling people in the IPO industry it is optimistic it can go public i
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on]] · [[2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to]] · [[2026-05-16-trending-openai-and-anthropic-both-racing-toward-landmark-ip]] · [[2026-09-13-sam-altman-confirms-openai-will-not-ipo-in-2026]] · [[2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos]]
+**Related:** [[2026-12-11-openai-tells-the-ipo-industry-it-aims-to-go-public-in-the-fi]] · [[2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on]] · [[2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int]] · [[2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to]] · [[2026-05-16-trending-openai-and-anthropic-both-racing-toward-landmark-ip]]
 <!-- graph:end -->

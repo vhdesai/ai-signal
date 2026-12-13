@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-28-venturebeat-outlines-a-three-layer-security-model-for-autono
 - 2026-08-06-openai-launches-codex-security-in-research-preview
+- 2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit
 - 2026-05-22-ai-direct-corpus-access-emerges-as-the-next-agent-primitive
 - 2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across
-- 2026-08-20-serval-debuts-catalyst-a-roving-agent-that-fixes-it-issues-p
 embedding_id: 2026-07-17-capital-one-open-sources-vulnhunter-an-agentic-tool-that-fin
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Capital One released VulnHunter as open source — an agentic AI security tool t
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-28-venturebeat-outlines-a-three-layer-security-model-for-autono]] · [[2026-08-06-openai-launches-codex-security-in-research-preview]] · [[2026-05-22-ai-direct-corpus-access-emerges-as-the-next-agent-primitive]] · [[2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across]] · [[2026-08-20-serval-debuts-catalyst-a-roving-agent-that-fixes-it-issues-p]]
+**Related:** [[2026-08-28-venturebeat-outlines-a-three-layer-security-model-for-autono]] · [[2026-08-06-openai-launches-codex-security-in-research-preview]] · [[2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit]] · [[2026-05-22-ai-direct-corpus-access-emerges-as-the-next-agent-primitive]] · [[2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across]]
 <!-- graph:end -->

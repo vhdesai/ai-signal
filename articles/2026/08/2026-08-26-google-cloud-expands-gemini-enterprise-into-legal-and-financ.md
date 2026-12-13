@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-25-google-expands-its-gemini-platform-for-law-firms-and-lawyers
+- 2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m
 - 2026-08-25-google-launches-gemini-enterprise-for-financial-services-wit
 - 2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses
-- 2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent
 embedding_id: 2026-08-26-google-cloud-expands-gemini-enterprise-into-legal-and-financ
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google rolled out industry-specific Gemini Enterprise packages, including pre-bu
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-25-google-expands-its-gemini-platform-for-law-firms-and-lawyers]] · [[2026-08-25-google-launches-gemini-enterprise-for-financial-services-wit]] · [[2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses]] · [[2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent]]
+**Related:** [[2026-08-25-google-expands-its-gemini-platform-for-law-firms-and-lawyers]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-08-25-google-launches-gemini-enterprise-for-financial-services-wit]] · [[2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses]]
 <!-- graph:end -->

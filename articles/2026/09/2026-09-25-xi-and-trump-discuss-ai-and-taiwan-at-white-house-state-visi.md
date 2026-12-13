@@ -21,6 +21,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-us-china-ai-safety-talks-stall-over-new-chip-export-curbs-ah
 - 2026-09-25-us-and-china-agree-to-open-a-super-intelligence-dialogue-cha
 - 2026-05-18-president-trump-confirmed-discussions-with-chinese-president
 embedding_id: 2026-09-25-xi-and-trump-discuss-ai-and-taiwan-at-white-house-state-visi
@@ -35,5 +36,5 @@ Xi Jinping used his White House meeting with Donald Trump to press for AI cooper
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-25-us-and-china-agree-to-open-a-super-intelligence-dialogue-cha]] · [[2026-05-18-president-trump-confirmed-discussions-with-chinese-president]]
+**Related:** [[2026-12-12-us-china-ai-safety-talks-stall-over-new-chip-export-curbs-ah]] · [[2026-09-25-us-and-china-agree-to-open-a-super-intelligence-dialogue-cha]] · [[2026-05-18-president-trump-confirmed-discussions-with-chinese-president]]
 <!-- graph:end -->

@@ -19,10 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-fda-technology-chief-signals-enhanced-postmarket-oversight-f
+- 2026-12-11-fda-ai-device-authorizations-grow-9-in-fiscal-2026-as-growth
 - 2026-05-23-ntsb-blocks-public-docket-access-after-researchers-used-ai-t
 - 2026-09-01-how-the-fda-is-building-a-secure-ai-ready-data-foundation-on
 - 2026-09-03-justice-department-backs-openai-and-microsoft-s-fair-use-def
-- 2026-09-03-doj-urges-judge-to-rule-for-openai-microsoft-in-new-york-tim
 embedding_id: 2026-08-18-fda-opens-public-docket-on-regulating-generative-ai-enabled
 event_name: ''
 ---
@@ -35,5 +36,5 @@ The US Food and Drug Administration issued a discussion paper and opened a publi
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-23-ntsb-blocks-public-docket-access-after-researchers-used-ai-t]] · [[2026-09-01-how-the-fda-is-building-a-secure-ai-ready-data-foundation-on]] · [[2026-09-03-justice-department-backs-openai-and-microsoft-s-fair-use-def]] · [[2026-09-03-doj-urges-judge-to-rule-for-openai-microsoft-in-new-york-tim]]
+**Related:** [[2026-12-10-fda-technology-chief-signals-enhanced-postmarket-oversight-f]] · [[2026-12-11-fda-ai-device-authorizations-grow-9-in-fiscal-2026-as-growth]] · [[2026-05-23-ntsb-blocks-public-docket-access-after-researchers-used-ai-t]] · [[2026-09-01-how-the-fda-is-building-a-secure-ai-ready-data-foundation-on]] · [[2026-09-03-justice-department-backs-openai-and-microsoft-s-fair-use-def]]
 <!-- graph:end -->

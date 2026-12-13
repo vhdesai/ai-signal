@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle
 - 2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc
+- 2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over
 - 2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai
 - 2026-05-14-meta-opens-whatsapp-api-to-ai-chatbot-rivals-siliconrepublic
 embedding_id: 2026-06-09-eu-orders-meta-to-reopen-whatsapp-to-rival-ai-chatbots-for-f
@@ -38,5 +39,5 @@ The EU ordered Meta to allow rival AI assistants back onto WhatsApp under Digita
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle]] · [[2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc]] · [[2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai]] · [[2026-05-14-meta-opens-whatsapp-api-to-ai-chatbot-rivals-siliconrepublic]]
+**Related:** [[2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle]] · [[2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc]] · [[2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over]] · [[2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai]] · [[2026-05-14-meta-opens-whatsapp-api-to-ai-chatbot-rivals-siliconrepublic]]
 <!-- graph:end -->

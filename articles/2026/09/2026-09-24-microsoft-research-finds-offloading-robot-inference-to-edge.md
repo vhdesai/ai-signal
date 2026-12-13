@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-08-23-the-custom-silicon-behind-waymo-s-robotaxi-economics
 - 2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu
 - 2026-09-28-university-of-tokyo-work-anchors-the-inference-compute-for-r
+- 2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl
 - 2026-07-28-nvidia-promotes-jetson-for-compact-physical-ai-development
-- 2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur
 embedding_id: 2026-09-24-microsoft-research-finds-offloading-robot-inference-to-edge
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft Research reported that moving physical-AI inference off onboard robot 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-23-the-custom-silicon-behind-waymo-s-robotaxi-economics]] · [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu]] · [[2026-09-28-university-of-tokyo-work-anchors-the-inference-compute-for-r]] · [[2026-07-28-nvidia-promotes-jetson-for-compact-physical-ai-development]] · [[2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur]]
+**Related:** [[2026-08-23-the-custom-silicon-behind-waymo-s-robotaxi-economics]] · [[2026-11-28-cloudbolt-describes-pod-level-attribution-for-kubernetes-gpu]] · [[2026-09-28-university-of-tokyo-work-anchors-the-inference-compute-for-r]] · [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]] · [[2026-07-28-nvidia-promotes-jetson-for-compact-physical-ai-development]]
 <!-- graph:end -->

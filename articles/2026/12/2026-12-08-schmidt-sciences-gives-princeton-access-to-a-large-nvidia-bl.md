@@ -22,8 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-01-princeton-expands-institutional-support-for-ai-and-data-scie
+- 2026-09-01-princeton-establishes-data-and-intelligent-systems-dais-as-a
 - event-nvidia-gtc-taipei-2026-blackwell-ultra-rubin-and-taiwan-ai-f-nvidia-gtc-taipei-2026-blackwell-ultra-rubin-and-taiwan-ai-f
-- 2026-07-02-nvidia-bets-on-neoclouds-with-a-gpu-financing-platform-strat
+- 2026-07-13-princeton-consolidates-five-units-into-a-new-ai-academic-uni
 embedding_id: 2026-12-08-schmidt-sciences-gives-princeton-access-to-a-large-nvidia-bl
 event_name: ''
 ---
@@ -37,5 +39,5 @@ Princeton receives a cluster with hundreds of Nvidia Blackwell 200 GPUs, plus fi
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[event-nvidia-gtc-taipei-2026-blackwell-ultra-rubin-and-taiwan-ai-f-nvidia-gtc-taipei-2026-blackwell-ultra-rubin-and-taiwan-ai-f]] · [[2026-07-02-nvidia-bets-on-neoclouds-with-a-gpu-financing-platform-strat]]
+**Related:** [[2026-09-01-princeton-expands-institutional-support-for-ai-and-data-scie]] · [[2026-09-01-princeton-establishes-data-and-intelligent-systems-dais-as-a]] · [[event-nvidia-gtc-taipei-2026-blackwell-ultra-rubin-and-taiwan-ai-f-nvidia-gtc-taipei-2026-blackwell-ultra-rubin-and-taiwan-ai-f]] · [[2026-07-13-princeton-consolidates-five-units-into-a-new-ai-academic-uni]]
 <!-- graph:end -->

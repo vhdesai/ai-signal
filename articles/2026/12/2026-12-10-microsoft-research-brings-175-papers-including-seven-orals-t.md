@@ -17,13 +17,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept
-- 2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk
-- 2026-12-07-ai-audit-agent-finds-only-8-of-100-neurips-2025-papers-have
-- 2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-microsoft-brings-175-accepted-papers-including-seven-orals-t
+related_article_ids: []
 embedding_id: 2026-12-10-microsoft-research-brings-175-papers-including-seven-orals-t
 event_name: ''
 ---
@@ -37,5 +33,5 @@ Microsoft researchers and collaborators have 175 accepted NeurIPS 2026 papers, s
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept]] · [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-07-ai-audit-agent-finds-only-8-of-100-neurips-2025-papers-have]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80]]
+**Canonical:** [[2026-12-10-microsoft-brings-175-accepted-papers-including-seven-orals-t]]
 <!-- graph:end -->

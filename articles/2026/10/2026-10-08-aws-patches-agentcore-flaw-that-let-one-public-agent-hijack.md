@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-aws-brings-strands-box-sandboxing-to-bedrock-agentcore-so-ag
+- 2026-11-20-agentic-commerce-scales-up-retail-shopping-agents-and-aws-ag
+- 2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r
 - 2026-09-21-cybernews-aws-agentcore-leaves-credentials-vulnerable-to-exf
-- 2026-11-19-november-20-2026-cio-dive
 - 2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici
-- 2026-08-07-aws-details-how-cohere-health-digitizes-clinical-policies-us
-- 2026-05-04-aws-openai-codex-and-managed-agents-land-on-amazon-bedrock
 embedding_id: 2026-10-08-aws-patches-agentcore-flaw-that-let-one-public-agent-hijack
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Zenity Labs found that one public-facing Amazon Bedrock AgentCore agent could re
 
 **Entities:** [[Amazon]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-21-cybernews-aws-agentcore-leaves-credentials-vulnerable-to-exf]] · [[2026-11-19-november-20-2026-cio-dive]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]] · [[2026-08-07-aws-details-how-cohere-health-digitizes-clinical-policies-us]] · [[2026-05-04-aws-openai-codex-and-managed-agents-land-on-amazon-bedrock]]
+**Related:** [[2026-12-08-aws-brings-strands-box-sandboxing-to-bedrock-agentcore-so-ag]] · [[2026-11-20-agentic-commerce-scales-up-retail-shopping-agents-and-aws-ag]] · [[2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r]] · [[2026-09-21-cybernews-aws-agentcore-leaves-credentials-vulnerable-to-exf]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]]
 <!-- graph:end -->

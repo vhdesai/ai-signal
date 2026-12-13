@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-hugging-face-releases-recall-eval-benchmark-for-testing-codi
+- 2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness
 - 2026-05-28-restoring-the-sweet-spot-pass-rate-weighted-self-distillatio
 - 2026-07-06-princeton-privileged-self-distillation-can-degrade-reasoning
-- 2026-09-04-september-4-2026-nvidia-developer-blog
 - 2026-11-19-meta-fair-s-self-improving-memory-lets-agents-write-then-lea
-- 2026-07-26-abbel-belief-state-memory-for-llm-agents
 embedding_id: 2026-08-21-memtrapbench-retrieved-memory-can-actively-degrade-llm-reaso
 event_name: ''
 ---
@@ -37,5 +37,5 @@ This benchmark of cognitive traps in LLM memory use finds that faithfully retrie
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-28-restoring-the-sweet-spot-pass-rate-weighted-self-distillatio]] · [[2026-07-06-princeton-privileged-self-distillation-can-degrade-reasoning]] · [[2026-09-04-september-4-2026-nvidia-developer-blog]] · [[2026-11-19-meta-fair-s-self-improving-memory-lets-agents-write-then-lea]] · [[2026-07-26-abbel-belief-state-memory-for-llm-agents]]
+**Related:** [[2026-12-09-hugging-face-releases-recall-eval-benchmark-for-testing-codi]] · [[2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness]] · [[2026-05-28-restoring-the-sweet-spot-pass-rate-weighted-self-distillatio]] · [[2026-07-06-princeton-privileged-self-distillation-can-degrade-reasoning]] · [[2026-11-19-meta-fair-s-self-improving-memory-lets-agents-write-then-lea]]
 <!-- graph:end -->

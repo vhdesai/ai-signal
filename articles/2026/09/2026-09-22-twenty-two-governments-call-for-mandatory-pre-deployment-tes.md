@@ -21,11 +21,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-10-november-9-2026-prime-minister-of-canada
-- 2026-11-22-november-22-2026-bloomberg
+- 2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac
+- 2026-11-10-australia-creates-an-ai-regulator-after-an-openai-agent-brea
+- 2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g
 - 2026-09-21-we-co-led-the-un-s-dialogue-on-safe-and-secure-ai-here-s-wha
 - 2026-05-18-political-pressure-is-intensifying-in-washington-and-brussel
-- 2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an
 embedding_id: 2026-09-22-twenty-two-governments-call-for-mandatory-pre-deployment-tes
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A declaration organized by Finnish President Alexander Stubb and Norwegian Prime
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-10-november-9-2026-prime-minister-of-canada]] · [[2026-11-22-november-22-2026-bloomberg]] · [[2026-09-21-we-co-led-the-un-s-dialogue-on-safe-and-secure-ai-here-s-wha]] · [[2026-05-18-political-pressure-is-intensifying-in-washington-and-brussel]] · [[2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an]]
+**Related:** [[2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac]] · [[2026-11-10-australia-creates-an-ai-regulator-after-an-openai-agent-brea]] · [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]] · [[2026-09-21-we-co-led-the-un-s-dialogue-on-safe-and-secure-ai-here-s-wha]] · [[2026-05-18-political-pressure-is-intensifying-in-washington-and-brussel]]
 <!-- graph:end -->

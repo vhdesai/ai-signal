@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-11-fidji-simo-joins-nscale-s-board-ahead-of-a-potential-us-list
 - 2026-09-11-former-openai-executive-fidji-simo-joins-nscale-s-board
 - 2026-04-06-openai-s-c-suite-experienced-significant-turbulence-this-wee
-- 2026-08-13-openai-replaces-cro-after-nine-months-hires-wiz-coo-dali-raj
+- 2026-12-12-openai-s-asia-pacific-head-kiran-mani-exits-less-than-six-mo
 embedding_id: 2026-07-09-fidji-simo-steps-down-from-openai-s-no-2-role
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Fidji Simo, OpenAI's CEO of Applications and effectively its No. 2 operating exe
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-04-openai-s-coo-shifted-into-a-new-role-and-fidji-simo-ceo-of-o]] · [[2026-09-11-fidji-simo-joins-nscale-s-board-ahead-of-a-potential-us-list]] · [[2026-09-11-former-openai-executive-fidji-simo-joins-nscale-s-board]] · [[2026-04-06-openai-s-c-suite-experienced-significant-turbulence-this-wee]] · [[2026-08-13-openai-replaces-cro-after-nine-months-hires-wiz-coo-dali-raj]]
+**Related:** [[2026-04-04-openai-s-coo-shifted-into-a-new-role-and-fidji-simo-ceo-of-o]] · [[2026-09-11-fidji-simo-joins-nscale-s-board-ahead-of-a-potential-us-list]] · [[2026-09-11-former-openai-executive-fidji-simo-joins-nscale-s-board]] · [[2026-04-06-openai-s-c-suite-experienced-significant-turbulence-this-wee]] · [[2026-12-12-openai-s-asia-pacific-head-kiran-mani-exits-less-than-six-mo]]
 <!-- graph:end -->

@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-31-citing-the-information-and-bloomberg-techcrunch-reports-nvid
+- 2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for
 - 2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale
 - 2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia
 - 2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin
@@ -40,5 +41,5 @@ The Information and Bloomberg report that Nvidia may provide a residual value gu
 
 **Entities:** [[Anthropic]] · [[Google]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-31-citing-the-information-and-bloomberg-techcrunch-reports-nvid]] · [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]] · [[2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin]]
+**Related:** [[2026-10-31-citing-the-information-and-bloomberg-techcrunch-reports-nvid]] · [[2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for]] · [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]] · [[2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin]]
 <!-- graph:end -->

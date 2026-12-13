@@ -18,13 +18,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and
-- 2026-05-18-anthropic-launches-claude-design-for-visual-collaboration
-- 2026-11-25-anthropic-s-beta-lets-users-on-all-plans-install-artifacts-c
-- 2026-08-27-anthropic-adds-a-native-browser-to-the-claude-cowork-desktop
+dedupe_status: duplicate
+canonical_article_id: 2026-12-09-anthropic-launches-claude-explore-to-let-teams-find-and-remi
+related_article_ids: []
 embedding_id: 2026-12-09-anthropic-launches-explore-a-beta-hub-for-sharing-and-remixi
 event_name: ''
 ---
@@ -38,5 +34,5 @@ Explore lets employees find artifacts that coworkers have shared, such as dashbo
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and]] · [[2026-05-18-anthropic-launches-claude-design-for-visual-collaboration]] · [[2026-11-25-anthropic-s-beta-lets-users-on-all-plans-install-artifacts-c]] · [[2026-08-27-anthropic-adds-a-native-browser-to-the-claude-cowork-desktop]]
+**Canonical:** [[2026-12-09-anthropic-launches-claude-explore-to-let-teams-find-and-remi]]
 <!-- graph:end -->

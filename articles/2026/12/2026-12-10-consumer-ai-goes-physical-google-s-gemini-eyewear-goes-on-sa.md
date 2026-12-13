@@ -26,11 +26,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-google-s-gemini-powered-intelligent-eyewear-goes-on-sale-thr
 - 2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain
 - 2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar
 - 2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for
 - 2026-09-25-meta-connect-1-300-meta-vr-glasses-with-eye-tracking-virtual
-- 2026-11-23-google-and-meta-push-personal-ai-further-as-ai-mode-taps-wal
 embedding_id: 2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Google's Gemini-powered Intelligent Eyewear, with hardware handled by Samsung an
 
 **Entities:** [[Amazon]] · [[Google]] · [[Meta]] · [[Samsung]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain]] · [[2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar]] · [[2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for]] · [[2026-09-25-meta-connect-1-300-meta-vr-glasses-with-eye-tracking-virtual]] · [[2026-11-23-google-and-meta-push-personal-ai-further-as-ai-mode-taps-wal]]
+**Related:** [[2026-12-10-google-s-gemini-powered-intelligent-eyewear-goes-on-sale-thr]] · [[2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain]] · [[2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar]] · [[2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for]] · [[2026-09-25-meta-connect-1-300-meta-vr-glasses-with-eye-tracking-virtual]]
 <!-- graph:end -->

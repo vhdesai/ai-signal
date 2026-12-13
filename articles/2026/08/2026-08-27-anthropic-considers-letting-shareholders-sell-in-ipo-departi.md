@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-08-14-investors-battle-for-anthropic-shares-on-secondary-markets-a
 - 2026-06-01-anthropic-confidentially-files-for-a-u-s-ipo
 - 2026-07-15-anthropic-moves-closer-to-a-mega-ipo-as-bankers-line-up-inve
-- 2026-11-10-anthropic-opens-an-australian-retail-channel-for-its-ipo
+- 2026-12-10-anthropic-faces-first-post-ipo-lockup-expiry-as-303-million
 embedding_id: 2026-08-27-anthropic-considers-letting-shareholders-sell-in-ipo-departi
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Anthropic is planning to let existing shareholders sell stock in its blockbuster
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
 **Canonical:** [[2026-08-27-anthropic-considers-letting-shareholders-sell-in-ipo]]
-**Related:** [[2026-08-14-investors-battle-for-anthropic-shares-on-secondary-markets-a]] · [[2026-06-01-anthropic-confidentially-files-for-a-u-s-ipo]] · [[2026-07-15-anthropic-moves-closer-to-a-mega-ipo-as-bankers-line-up-inve]] · [[2026-11-10-anthropic-opens-an-australian-retail-channel-for-its-ipo]]
+**Related:** [[2026-08-14-investors-battle-for-anthropic-shares-on-secondary-markets-a]] · [[2026-06-01-anthropic-confidentially-files-for-a-u-s-ipo]] · [[2026-07-15-anthropic-moves-closer-to-a-mega-ipo-as-bankers-line-up-inve]] · [[2026-12-10-anthropic-faces-first-post-ipo-lockup-expiry-as-303-million]]
 <!-- graph:end -->

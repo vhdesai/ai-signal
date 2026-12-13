@@ -20,9 +20,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-mit-s-iceberg-2-0-uses-physics-aware-deep-learning-to-identi
 - 2026-11-06-mit-s-chemeleon-model-predicts-molecular-properties-from-ver
 - 2026-08-27-looking-beyond-natural-sequences-mit-framework-for-computati
-- 2026-05-22-mit-technology-review-ai-in-science-is-shifting-from-special
 embedding_id: 2026-12-09-mit-s-iceberg-2-0-identifies-unknown-molecules-from-mass-spe
 event_name: ''
 ---
@@ -35,5 +35,5 @@ The model simulates how a molecule fragments so scientists can work backward to 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-06-mit-s-chemeleon-model-predicts-molecular-properties-from-ver]] · [[2026-08-27-looking-beyond-natural-sequences-mit-framework-for-computati]] · [[2026-05-22-mit-technology-review-ai-in-science-is-shifting-from-special]]
+**Related:** [[2026-12-09-mit-s-iceberg-2-0-uses-physics-aware-deep-learning-to-identi]] · [[2026-11-06-mit-s-chemeleon-model-predicts-molecular-properties-from-ver]] · [[2026-08-27-looking-beyond-natural-sequences-mit-framework-for-computati]]
 <!-- graph:end -->

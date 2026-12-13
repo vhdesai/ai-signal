@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier
 - 2026-12-03-salesforce-open-sources-sov-omni-1-mini-a-speech-to-action-m
 - 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech
-- 2026-12-03-december-3-2026-microsoft-ai
+- 2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and
 embedding_id: 2026-08-20-meet-s1-mini-superwhisper-s-462-mb-open-weights-text-normali
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Superwhisper released S1-mini, a 0.6B open-weights model that converts raw speec
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-20-s1-mini-a-462-mb-open-weights-text-normalizer-for-cleaning-a]] · [[2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier]] · [[2026-12-03-salesforce-open-sources-sov-omni-1-mini-a-speech-to-action-m]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]] · [[2026-12-03-december-3-2026-microsoft-ai]]
+**Related:** [[2026-08-20-s1-mini-a-462-mb-open-weights-text-normalizer-for-cleaning-a]] · [[2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier]] · [[2026-12-03-salesforce-open-sources-sov-omni-1-mini-a-speech-to-action-m]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]] · [[2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and]]
 <!-- graph:end -->

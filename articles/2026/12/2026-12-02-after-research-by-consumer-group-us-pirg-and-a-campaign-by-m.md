@@ -25,10 +25,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-amazon-and-ebay-pull-ai-chatbot-toy-listings-over-child-safe
 - 2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors
 - 2026-07-06-nvidia-s-next-gen-rack-slips-to-2028-amazon-winds-down-mecha
 - 2026-04-03-tennessee-governor-bill-lee-signed-sb-1580-passed-both-chamb
-- 2026-07-06-chinese-platforms-curb-ai-companion-features-ahead-of-july-1
 embedding_id: 2026-12-02-after-research-by-consumer-group-us-pirg-and-a-campaign-by-m
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Compiled by ClawPilot from public sources published in the 24 hours ending 6:45 
 
 **Entities:** [[Amazon]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]] · [[2026-07-06-nvidia-s-next-gen-rack-slips-to-2028-amazon-winds-down-mecha]] · [[2026-04-03-tennessee-governor-bill-lee-signed-sb-1580-passed-both-chamb]] · [[2026-07-06-chinese-platforms-curb-ai-companion-features-ahead-of-july-1]]
+**Related:** [[2026-12-08-amazon-and-ebay-pull-ai-chatbot-toy-listings-over-child-safe]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]] · [[2026-07-06-nvidia-s-next-gen-rack-slips-to-2028-amazon-winds-down-mecha]] · [[2026-04-03-tennessee-governor-bill-lee-signed-sb-1580-passed-both-chamb]]
 <!-- graph:end -->

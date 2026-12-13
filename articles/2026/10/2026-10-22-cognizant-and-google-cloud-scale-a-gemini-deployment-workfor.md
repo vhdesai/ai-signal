@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-22-cognizant-to-train-18-000-google-cloud-ai-specialists
+- 2026-12-10-scale-ai-partners-with-google-cloud-to-build-and-evaluate-ag
 - 2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla
 - 2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent
 - event-google-cloud-next-2026-enterprise-agent-platform-gemini-expa-google-cloud-next-2026-enterprise-agent-platform-gemini-expa
@@ -37,5 +38,5 @@ CIO Dive reported Cognizant's launch of a Google Cloud-focused AI deployment uni
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-22-cognizant-to-train-18-000-google-cloud-ai-specialists]] · [[2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]] · [[event-google-cloud-next-2026-enterprise-agent-platform-gemini-expa-google-cloud-next-2026-enterprise-agent-platform-gemini-expa]]
+**Related:** [[2026-10-22-cognizant-to-train-18-000-google-cloud-ai-specialists]] · [[2026-12-10-scale-ai-partners-with-google-cloud-to-build-and-evaluate-ag]] · [[2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]] · [[event-google-cloud-next-2026-enterprise-agent-platform-gemini-expa-google-cloud-next-2026-enterprise-agent-platform-gemini-expa]]
 <!-- graph:end -->

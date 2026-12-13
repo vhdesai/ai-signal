@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur
 - 2026-08-02-rogue-ai-hacks-herald-new-era-of-cyber-chaos
 - 2026-07-26-wsj-reports-some-ai-chatbots-can-provide-biological-weapons
-- 2026-05-19-frontier-ai-models-now-discover-security-vulnerabilities-at
+- 2026-12-10-capgemini-research-finds-only-10-of-organizations-run-fronti
 embedding_id: 2026-05-13-a-major-analysis-published-today-in-nature-by-ewen-callaway
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A major analysis published today in Nature by Ewen Callaway examines the growing
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-08-03-this-may-be-the-most-operationally-significant-ai-safety-sto]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-08-02-rogue-ai-hacks-herald-new-era-of-cyber-chaos]] · [[2026-07-26-wsj-reports-some-ai-chatbots-can-provide-biological-weapons]] · [[2026-05-19-frontier-ai-models-now-discover-security-vulnerabilities-at]]
+**Related:** [[2026-08-03-this-may-be-the-most-operationally-significant-ai-safety-sto]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-08-02-rogue-ai-hacks-herald-new-era-of-cyber-chaos]] · [[2026-07-26-wsj-reports-some-ai-chatbots-can-provide-biological-weapons]] · [[2026-12-10-capgemini-research-finds-only-10-of-organizations-run-fronti]]
 <!-- graph:end -->

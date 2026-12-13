@@ -25,6 +25,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b
 - 2026-07-31-mediatek-approves-5b-financing-to-expand-custom-ai-data-cent
 - 2026-07-28-multiverse-computing-raises-570m-series-c-at-1-7b-valuation
 embedding_id: 2026-09-10-ayar-labs-extends-round-to-650m-as-copper-interconnect-hits
@@ -40,5 +41,5 @@ Ayar Labs raised an additional $150M, extending its March Series E to $650M for 
 
 **Entities:** [[AMD]] · [[Intel]] · [[NVIDIA]] · [[Scale AI]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]]
-**Related:** [[2026-07-31-mediatek-approves-5b-financing-to-expand-custom-ai-data-cent]] · [[2026-07-28-multiverse-computing-raises-570m-series-c-at-1-7b-valuation]]
+**Related:** [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b]] · [[2026-07-31-mediatek-approves-5b-financing-to-expand-custom-ai-data-cent]] · [[2026-07-28-multiverse-computing-raises-570m-series-c-at-1-7b-valuation]]
 <!-- graph:end -->

@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil
 - 2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c
+- 2026-12-10-capgemini-research-finds-only-10-of-organizations-run-fronti
 - 2026-09-06-meta-fair-introduces-research-preference-models-to-rank-expe
 embedding_id: 2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier
 event_name: ''
@@ -38,5 +39,5 @@ Meta FAIR and Meta TBD, working with Stanford, UC Berkeley, Princeton and the Un
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]] · [[2026-09-06-meta-fair-introduces-research-preference-models-to-rank-expe]]
+**Related:** [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]] · [[2026-12-10-capgemini-research-finds-only-10-of-organizations-run-fronti]] · [[2026-09-06-meta-fair-introduces-research-preference-models-to-rank-expe]]
 <!-- graph:end -->

@@ -36,14 +36,9 @@ themes:
 - model-capabilities
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care
-- 2026-05-26-university-of-california-establishes-systemwide-ai-steering
-- 2026-12-08-uc-san-diego-launches-an-introduction-to-ai-course-open-to-e
-- 2026-05-19-trending-uc-san-diego-admits-first-cohort-for-new-undergradu
-- 2026-08-24-georgia-tech-ai-governance-through-a-visiting-scholar-s-lens
+dedupe_status: duplicate
+canonical_article_id: 2026-12-09-uc-san-diego-creates-chancellor-s-ai-council-and-showcases-c
+related_article_ids: []
 embedding_id: 2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council
 event_name: ''
 ---
@@ -57,5 +52,5 @@ At a campus AI town hall, Chancellor Khosla announced a council of Academic Sena
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care]] · [[2026-05-26-university-of-california-establishes-systemwide-ai-steering]] · [[2026-12-08-uc-san-diego-launches-an-introduction-to-ai-course-open-to-e]] · [[2026-05-19-trending-uc-san-diego-admits-first-cohort-for-new-undergradu]] · [[2026-08-24-georgia-tech-ai-governance-through-a-visiting-scholar-s-lens]]
+**Canonical:** [[2026-12-09-uc-san-diego-creates-chancellor-s-ai-council-and-showcases-c]]
 <!-- graph:end -->

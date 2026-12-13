@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-10-08-google-brings-agentic-ai-to-gemini-starting-with-businesses
 - 2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla
 - 2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent
-- 2026-09-24-google-tests-letting-gemini-call-businesses-for-users
+- 2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m
 embedding_id: 2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google is turning Gemini into an enterprise agent that can plan, execute tasks, 
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-08-google-brings-agentic-ai-to-gemini-starting-with-businesses]] · [[2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]] · [[2026-09-24-google-tests-letting-gemini-call-businesses-for-users]]
+**Related:** [[2026-10-08-google-brings-agentic-ai-to-gemini-starting-with-businesses]] · [[2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]]
 <!-- graph:end -->

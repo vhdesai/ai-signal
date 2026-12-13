@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-19-mit-microrobot-brings-sensing-and-flight-computation-onboard
 - 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
+- 2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl
 - 2026-11-14-at-a-fort-knox-exercise-last-month-under-darpa-s-racer-progr
 embedding_id: 2026-12-10-mit-s-meridian-lets-robots-localize-without-gps-using-aerial
 event_name: ''
@@ -35,5 +36,5 @@ Meridian matches what a ground robot sees with features in aerial imagery to det
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-19-mit-microrobot-brings-sensing-and-flight-computation-onboard]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-11-14-at-a-fort-knox-exercise-last-month-under-darpa-s-racer-progr]]
+**Related:** [[2026-11-19-mit-microrobot-brings-sensing-and-flight-computation-onboard]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]] · [[2026-11-14-at-a-fort-knox-exercise-last-month-under-darpa-s-racer-progr]]
 <!-- graph:end -->

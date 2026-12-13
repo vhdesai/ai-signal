@@ -21,9 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-mit-s-algopilot-helps-llms-pick-the-right-solver-nearly-doub
 - 2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds
 - 2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving
-- 2026-10-02-mit-technology-review-don-t-be-fooled-llms-don-t-reason
+- 2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl
 embedding_id: 2026-12-10-mit-s-algopilot-helps-llms-pick-and-set-up-the-right-problem
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Researchers from MIT, Harvard and the MIT-IBM lab built a system that teaches an
 
 **Entities:** [[IBM]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving]] · [[2026-10-02-mit-technology-review-don-t-be-fooled-llms-don-t-reason]]
+**Related:** [[2026-12-10-mit-s-algopilot-helps-llms-pick-the-right-solver-nearly-doub]] · [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving]] · [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]]
 <!-- graph:end -->

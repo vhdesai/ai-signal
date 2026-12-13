@@ -22,8 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it
-- 2026-11-30-anthropic-delays-frontier-training-and-proposes-enforceable
+- 2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased
 embedding_id: 2026-12-11-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it
 event_name: ''
 ---
@@ -37,5 +36,5 @@ Anthropic moved its misalignment risk rating from “very low” to “low” an
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it]] · [[2026-11-30-anthropic-delays-frontier-training-and-proposes-enforceable]]
+**Related:** [[2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased]]
 <!-- graph:end -->

@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-09-27-microsoft-consolidates-copilot-into-a-single-enterprise-ai-p
 - 2026-05-19-microsoft-365-copilot-adds-gpt-5-5-reasoning-in-may-2026-upd
 - 2026-09-25-microsoft-rebuilds-copilot-around-a-new-autopilot-agent-swit
+- 2026-12-09-microsoft-pushes-agentic-processes-in-dynamics-365-and-ties
 embedding_id: 2026-07-29-uk-cma-investigates-microsoft-over-copilot-linked-microsoft
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Britain's Competition and Markets Authority is probing whether Microsoft clearly
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-26-italy-opens-antitrust-probe-into-microsoft-365-price-hike-ti]] · [[2026-09-27-microsoft-consolidates-copilot-into-a-single-enterprise-ai-p]] · [[2026-05-19-microsoft-365-copilot-adds-gpt-5-5-reasoning-in-may-2026-upd]] · [[2026-09-25-microsoft-rebuilds-copilot-around-a-new-autopilot-agent-swit]]
+**Related:** [[2026-06-26-italy-opens-antitrust-probe-into-microsoft-365-price-hike-ti]] · [[2026-09-27-microsoft-consolidates-copilot-into-a-single-enterprise-ai-p]] · [[2026-05-19-microsoft-365-copilot-adds-gpt-5-5-reasoning-in-may-2026-upd]] · [[2026-09-25-microsoft-rebuilds-copilot-around-a-new-autopilot-agent-swit]] · [[2026-12-09-microsoft-pushes-agentic-processes-in-dynamics-365-and-ties]]
 <!-- graph:end -->

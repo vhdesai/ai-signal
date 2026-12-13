@@ -20,7 +20,7 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it
+canonical_article_id: 2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased
 related_article_ids: []
 embedding_id: 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in
 event_name: ''
@@ -35,5 +35,5 @@ Anthropic updated its August Risk Report. Misalignment risk moves from “very l
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it]]
+**Canonical:** [[2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased]]
 <!-- graph:end -->

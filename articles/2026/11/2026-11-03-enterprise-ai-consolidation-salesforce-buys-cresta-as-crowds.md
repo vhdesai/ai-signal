@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-11-02-salesforce-agrees-to-buy-contact-center-ai-startup-cresta-re
 - 2026-06-15-trending-salesforce-to-acquire-ai-customer-service-firm-fin
 - 2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b
-- 2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but
+- 2026-12-10-salesforce-in-talks-to-buy-ai-security-startup-noma-security
 embedding_id: 2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-as-crowds
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Salesforce agreed to acquire Cresta, the contact-center automation company that 
 
 **Entities:** [[Salesforce]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-crowdstri]] · [[2026-11-02-salesforce-agrees-to-buy-contact-center-ai-startup-cresta-re]] · [[2026-06-15-trending-salesforce-to-acquire-ai-customer-service-firm-fin]] · [[2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b]] · [[2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but]]
+**Related:** [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-crowdstri]] · [[2026-11-02-salesforce-agrees-to-buy-contact-center-ai-startup-cresta-re]] · [[2026-06-15-trending-salesforce-to-acquire-ai-customer-service-firm-fin]] · [[2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b]] · [[2026-12-10-salesforce-in-talks-to-buy-ai-security-startup-noma-security]]
 <!-- graph:end -->

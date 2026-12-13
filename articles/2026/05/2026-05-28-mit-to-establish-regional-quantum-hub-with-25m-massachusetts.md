@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-google-quantum-ai-signs-first-commercial-deal-to-install-an
 - 2026-12-09-google-quantum-ai-will-install-its-first-on-premises-quantum
 - 2026-09-02-from-mit-to-ibm-expediting-ai-and-quantum-deployment
 - 2026-05-23-ibm-and-the-u-s-government-commit-2b-to-a-new-quantum-foundr
 - 2026-08-04-nsf-commits-100m-to-regional-ai-infrastructure-hubs-with-nvi
-- 2026-06-04-nsf-renews-mit-led-ai-and-physics-institute-for-a-second-fiv
 embedding_id: 2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts
 event_name: ''
 ---
@@ -40,5 +40,5 @@ MIT announced on May 28 that it will establish a regional quantum hub backed by 
 
 **Entities:** [[IBM]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-12-09-google-quantum-ai-will-install-its-first-on-premises-quantum]] · [[2026-09-02-from-mit-to-ibm-expediting-ai-and-quantum-deployment]] · [[2026-05-23-ibm-and-the-u-s-government-commit-2b-to-a-new-quantum-foundr]] · [[2026-08-04-nsf-commits-100m-to-regional-ai-infrastructure-hubs-with-nvi]] · [[2026-06-04-nsf-renews-mit-led-ai-and-physics-institute-for-a-second-fiv]]
+**Related:** [[2026-12-09-google-quantum-ai-signs-first-commercial-deal-to-install-an]] · [[2026-12-09-google-quantum-ai-will-install-its-first-on-premises-quantum]] · [[2026-09-02-from-mit-to-ibm-expediting-ai-and-quantum-deployment]] · [[2026-05-23-ibm-and-the-u-s-government-commit-2b-to-a-new-quantum-foundr]] · [[2026-08-04-nsf-commits-100m-to-regional-ai-infrastructure-hubs-with-nvi]]
 <!-- graph:end -->

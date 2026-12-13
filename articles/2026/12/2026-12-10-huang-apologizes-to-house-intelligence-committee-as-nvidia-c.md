@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls
 - 2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv
 - 2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i
-- 2026-09-17-jensen-huang-says-nvidia-will-sell-twice-as-many-chips-next
+- 2026-12-09-nvidia-cuts-jensen-huang-s-salary-to-1-as-delayed-10-q-confi
 embedding_id: 2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c
 event_name: ''
 ---
@@ -41,5 +41,5 @@ In a classified interview, Jensen Huang apologized for poor judgment on security
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-10-nvidia-will-keep-ownership-of-systems-it-supplies-to-oversea]] · [[2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls]] · [[2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv]] · [[2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i]] · [[2026-09-17-jensen-huang-says-nvidia-will-sell-twice-as-many-chips-next]]
+**Related:** [[2026-12-10-nvidia-will-keep-ownership-of-systems-it-supplies-to-oversea]] · [[2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls]] · [[2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv]] · [[2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i]] · [[2026-12-09-nvidia-cuts-jensen-huang-s-salary-to-1-as-delayed-10-q-confi]]
 <!-- graph:end -->

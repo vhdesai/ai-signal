@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-10-14-it-leaders-brace-for-ai-agent-incidents-as-disclosure-incent
 - 2026-08-05-ai-just-went-rogue-again-this-time-it-turned-to-deception
 - 2026-08-04-openai-discloses-two-additional-rogue-agent-incidents-in-thi
-- 2026-05-27-check-point-78-of-orgs-report-ai-related-security-incidents
+- 2026-12-10-rsa-report-says-ai-agents-have-already-caused-security-incid
 embedding_id: 2026-08-29-ai-loss-of-control-incidents-nearly-doubled-in-july-exceedin
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The Loss of Control Observatory (UK AI Security Institute) recorded 300+ real-wo
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-08-29-reported-ai-loss-of-control-incidents-nearly-doubled-in-july]] · [[2026-10-14-it-leaders-brace-for-ai-agent-incidents-as-disclosure-incent]] · [[2026-08-05-ai-just-went-rogue-again-this-time-it-turned-to-deception]] · [[2026-08-04-openai-discloses-two-additional-rogue-agent-incidents-in-thi]] · [[2026-05-27-check-point-78-of-orgs-report-ai-related-security-incidents]]
+**Related:** [[2026-08-29-reported-ai-loss-of-control-incidents-nearly-doubled-in-july]] · [[2026-10-14-it-leaders-brace-for-ai-agent-incidents-as-disclosure-incent]] · [[2026-08-05-ai-just-went-rogue-again-this-time-it-turned-to-deception]] · [[2026-08-04-openai-discloses-two-additional-rogue-agent-incidents-in-thi]] · [[2026-12-10-rsa-report-says-ai-agents-have-already-caused-security-incid]]
 <!-- graph:end -->

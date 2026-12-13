@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-02-december-2-2026-techcrunch
+- 2026-12-08-openai-gives-chatgpt-dots-their-own-dotmail-email-addresses
+- 2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa
 - 2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and
 - 2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh
-- 2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads
 embedding_id: 2026-12-08-chatgpt-dots-get-their-own-email-addresses-with-dotmail
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Each Dot can now have one permanent dotmail.com address, so users can email it t
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-02-december-2-2026-techcrunch]] · [[2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and]] · [[2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh]] · [[2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads]]
+**Related:** [[2026-12-08-openai-gives-chatgpt-dots-their-own-dotmail-email-addresses]] · [[2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa]] · [[2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and]] · [[2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh]]
 <!-- graph:end -->

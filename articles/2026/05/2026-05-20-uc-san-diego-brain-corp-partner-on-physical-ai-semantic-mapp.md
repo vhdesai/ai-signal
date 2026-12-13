@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai
 - 2026-09-21-toward-physical-ai-nature-reviews-physics-survey-on-hardware
-- 2026-11-09-november-9-2026-mit-news
 - 2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai
+- 2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl
 - 2026-11-09-recent-advances-in-ai-are-creating-a-paradigm-shift-for-robo
 embedding_id: 2026-05-20-uc-san-diego-brain-corp-partner-on-physical-ai-semantic-mapp
 event_name: ''
@@ -38,5 +38,5 @@ UC San Diego's Jacobs School of Engineering and Brain Corp announced an expanded
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-09-21-toward-physical-ai-nature-reviews-physics-survey-on-hardware]] · [[2026-11-09-november-9-2026-mit-news]] · [[2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai]] · [[2026-11-09-recent-advances-in-ai-are-creating-a-paradigm-shift-for-robo]]
+**Related:** [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-09-21-toward-physical-ai-nature-reviews-physics-survey-on-hardware]] · [[2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai]] · [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]] · [[2026-11-09-recent-advances-in-ai-are-creating-a-paradigm-shift-for-robo]]
 <!-- graph:end -->

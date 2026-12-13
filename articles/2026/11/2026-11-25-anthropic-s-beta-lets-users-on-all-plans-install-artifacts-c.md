@@ -23,7 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and
 - 2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation
-- 2026-12-09-anthropic-launches-explore-a-beta-hub-for-sharing-and-remixi
+- 2026-12-09-anthropic-launches-claude-explore-to-let-teams-find-and-remi
+- 2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c
 embedding_id: 2026-11-25-anthropic-s-beta-lets-users-on-all-plans-install-artifacts-c
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Anthropic’s beta lets users on all plans install artifacts created in Claude c
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and]] · [[2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation]] · [[2026-12-09-anthropic-launches-explore-a-beta-hub-for-sharing-and-remixi]]
+**Related:** [[2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and]] · [[2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation]] · [[2026-12-09-anthropic-launches-claude-explore-to-let-teams-find-and-remi]] · [[2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c]]
 <!-- graph:end -->

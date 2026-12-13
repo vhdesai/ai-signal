@@ -1,16 +1,20 @@
 ---
 type: entity-hub
 hub: Salesforce
-member_count: 122
+member_count: 126
 ---
 
 # Salesforce
 
-> Auto-generated entity hub. 122 connected article(s).
+> Auto-generated entity hub. 126 connected article(s).
 
 - `2026-12-11` [[2026-12-11-google-introduces-gemini-minis-personal-and-team-agents-insi|Google introduces Gemini “minis,” personal and team agents inside Workspace]]
+- `2026-12-10` [[2026-12-10-salesforce-in-talks-to-buy-ai-security-startup-noma-security|Salesforce in Talks to Buy AI Security Startup Noma Security for Up to $1.7 Billion]]
+- `2026-12-10` [[2026-12-10-google-cloud-and-salesforce-launch-geminiforce-to-bring-sale|Google Cloud and Salesforce Launch Geminiforce to Bring Salesforce, Slack and Tableau Into Gemini]]
+- `2026-12-09` [[2026-12-09-hercules-raises-41-million-series-a-to-challenge-salesforce|Hercules Raises $41 Million Series A to Challenge Salesforce and SAP With AI-Built Software]]
 - `2026-12-09` [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it|Google takes its Gemini agent global, adds "minis" and opens it to Claude and OpenAI models]]
 - `2026-12-09` [[2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide|Google rolls out Gemini agent and "minis" co-workers worldwide, with Claude inside, to challenge Copilot Cowork]]
+- `2026-12-09` [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m|Google Rolls Out Gemini Agent to Businesses Worldwide With 'Minis' Coworkers and Rival AI Models]]
 - `2026-12-08` [[2026-12-08-salesforce-s-fee-on-claude-and-other-outside-ai-tools-backfi|Salesforce's fee on Claude and other outside AI tools backfired with customers and stalled deals]]
 - `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]

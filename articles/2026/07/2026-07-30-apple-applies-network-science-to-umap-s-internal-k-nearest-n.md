@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-09-dimensionality-reduction-meets-network-science-sensemaking-o
 - 2026-07-10-dimensionality-reduction-meets-network-science-sensemaking-o
+- 2026-12-10-apple-ml-research-publishes-knack-on-the-job-learning-astra
 - 2026-08-05-apple-research-targets-outlier-token-artifacts-in-diffusion
 - 2026-07-06-path-constrained-mixture-of-experts
-- 2026-08-03-apple-researchers-study-alignment-methods-for-multimodal-llm
 embedding_id: 2026-07-30-apple-applies-network-science-to-umap-s-internal-k-nearest-n
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Apple researchers showed how to mine the internal k-nearest-neighbor graph built
 
 **Entities:** [[Apple]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-09-dimensionality-reduction-meets-network-science-sensemaking-o]] · [[2026-07-10-dimensionality-reduction-meets-network-science-sensemaking-o]] · [[2026-08-05-apple-research-targets-outlier-token-artifacts-in-diffusion]] · [[2026-07-06-path-constrained-mixture-of-experts]] · [[2026-08-03-apple-researchers-study-alignment-methods-for-multimodal-llm]]
+**Related:** [[2026-07-09-dimensionality-reduction-meets-network-science-sensemaking-o]] · [[2026-07-10-dimensionality-reduction-meets-network-science-sensemaking-o]] · [[2026-12-10-apple-ml-research-publishes-knack-on-the-job-learning-astra]] · [[2026-08-05-apple-research-targets-outlier-token-artifacts-in-diffusion]] · [[2026-07-06-path-constrained-mixture-of-experts]]
 <!-- graph:end -->

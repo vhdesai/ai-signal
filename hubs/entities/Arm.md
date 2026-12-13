@@ -1,17 +1,18 @@
 ---
 type: entity-hub
 hub: Arm
-member_count: 43
+member_count: 44
 ---
 
 # Arm
 
-> Auto-generated entity hub. 43 connected article(s).
+> Auto-generated entity hub. 44 connected article(s).
 
+- `2026-12-08` [[2026-12-08-apple-pushes-to-launch-robotic-arm-version-of-homeview-smart|Apple Pushes to Launch Robotic-Arm Version of HomeView Smart Display by End of 2027]]
 - `2026-11-30` [[2026-11-30-ex-apple-chip-architects-nuvacore-hits-a-2-2-billion-valuati|Ex-Apple chip architects' Nuvacore hits a $2.2 billion valuation to build CPUs for the agent era]]
-- `2026-11-17` [[2026-11-17-november-16-2026-the-information|[November 16, 2026] · [The Information]]]
-- `2026-11-13` [[2026-11-13-november-13-2026-crypto-briefing-citing-the-financial-times|[November 13, 2026] · [Crypto Briefing, citing the Financial Times]]]
+- `2026-11-16` [[2026-11-16-nvidia-s-board-rules-out-a-huang-comeback-despite-an-employe|Nvidia's board rules out a Huang comeback despite an employee talent warning and Trump's nod]]
 - `2026-11-13` [[2026-11-13-nvidia-s-succession-search-turns-to-arm-s-rene-haas-as-earni|Nvidia's succession search turns to Arm's Rene Haas as earnings put Kress's financing stance to the test]]
+- `2026-11-12` [[2026-11-12-after-huang-nvidia-s-role-as-the-ai-economy-s-financier-is-i|After Huang, Nvidia's role as the AI economy's financier is in doubt as its board approaches Arm's Rene Haas]]
 - `2026-09-28` [[2026-09-28-nvidia-ships-an-open-agent-safety-stack-openshell-runtime-pl|Nvidia ships an open agent-safety stack: OpenShell runtime plus in-silicon Sentry watchdog]]
 - `2026-09-28` [[2026-09-28-nvidia-launches-open-agent-safety-platform-to-contain-agents|Nvidia launches Open Agent Safety Platform to contain agents in silicon]]
 - `2026-09-28` [[2026-09-28-nvidia-ships-open-agent-safety-platform-openshell-runtime-pl|Nvidia Ships Open Agent Safety Platform: OpenShell Runtime Plus Sentry Silicon Watchdog]]

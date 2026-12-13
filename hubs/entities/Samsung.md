@@ -1,14 +1,17 @@
 ---
 type: entity-hub
 hub: Samsung
-member_count: 104
+member_count: 107
 ---
 
 # Samsung
 
-> Auto-generated entity hub. 104 connected article(s).
+> Auto-generated entity hub. 107 connected article(s).
 
+- `2026-12-10` [[2026-12-10-google-s-gemini-powered-intelligent-eyewear-goes-on-sale-thr|Google’s Gemini-Powered Intelligent Eyewear Goes on Sale Through Warby Parker and Gentle Monster]]
 - `2026-12-10` [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa|Consumer AI goes physical: Google's Gemini eyewear goes on sale as Meta's Muse reaches 10 million users]]
+- `2026-12-09` [[2026-12-09-world-mechanics-launches-with-30-million-from-a16z-to-build|World Mechanics Launches With $30 Million From a16z to Build Interpretability for Physical-World AI]]
+- `2026-12-08` [[2026-12-08-samsung-agrees-to-buy-data-center-cooling-maker-modexus-for|Samsung Agrees to Buy Data Center Cooling Maker Modexus for $14.5 Billion, Its Largest Acquisition Ever]]
 - `2026-12-08` [[2026-12-08-neocloud-funding-splits-blackstone-and-coatue-pass-on-lambda|Neocloud funding splits: Blackstone and Coatue pass on Lambda as CoreWeave locks in 2027 capital]]
 - `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
 - `2026-12-07` [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut|The AI compute market splits: neocloud spending forecast cut 40% while large GPU clusters command a premium]]

@@ -23,7 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-06-anthropic-disclosed-it-has-reached-a-30-billion-annualized-r
-- 2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia
+- 2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b
 embedding_id: 2026-10-01-broadcom-to-lend-anthropic-up-to-42b-to-lease-its-chips-from
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Reuters’s exclusive from Anthropic’s leaked S-1 reveals Broadcom will extend
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-04-06-anthropic-disclosed-it-has-reached-a-30-billion-annualized-r]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]]
+**Related:** [[2026-04-06-anthropic-disclosed-it-has-reached-a-30-billion-annualized-r]] · [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b]]
 <!-- graph:end -->

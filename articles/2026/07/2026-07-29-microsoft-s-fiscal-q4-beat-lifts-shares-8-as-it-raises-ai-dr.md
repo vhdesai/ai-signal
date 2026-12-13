@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-30-microsoft-s-azure-tops-100b-as-fiscal-q4-beat-rewards-capex
 - 2026-07-29-microsoft-beats-on-fq4-as-azure-grows-43-shares-jump-8
+- 2026-12-08-microsoft-defends-ai-spending-at-shareholder-meeting-as-azur
 - 2026-07-30-microsoft-q4-blowout-profit-jumps-31-cloud-posts-fastest-gro
 - 2026-07-30-microsoft-fq4-azure-43-crosses-100b-run-rate-30m-copilot-sea
-- 2026-07-30-capex-reckoning-hyperscalers-split-on-ai-payoff
 embedding_id: 2026-07-29-microsoft-s-fiscal-q4-beat-lifts-shares-8-as-it-raises-ai-dr
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Microsoft reported fiscal Q4 revenue of roughly $90.0B, ahead of the ~$87.7B con
 
 **Entities:** [[Anthropic]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-30-microsoft-s-azure-tops-100b-as-fiscal-q4-beat-rewards-capex]] · [[2026-07-29-microsoft-beats-on-fq4-as-azure-grows-43-shares-jump-8]] · [[2026-07-30-microsoft-q4-blowout-profit-jumps-31-cloud-posts-fastest-gro]] · [[2026-07-30-microsoft-fq4-azure-43-crosses-100b-run-rate-30m-copilot-sea]] · [[2026-07-30-capex-reckoning-hyperscalers-split-on-ai-payoff]]
+**Related:** [[2026-07-30-microsoft-s-azure-tops-100b-as-fiscal-q4-beat-rewards-capex]] · [[2026-07-29-microsoft-beats-on-fq4-as-azure-grows-43-shares-jump-8]] · [[2026-12-08-microsoft-defends-ai-spending-at-shareholder-meeting-as-azur]] · [[2026-07-30-microsoft-q4-blowout-profit-jumps-31-cloud-posts-fastest-gro]] · [[2026-07-30-microsoft-fq4-azure-43-crosses-100b-run-rate-30m-copilot-sea]]
 <!-- graph:end -->

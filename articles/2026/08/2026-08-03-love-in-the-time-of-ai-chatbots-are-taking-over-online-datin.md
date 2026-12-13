@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-08-09-wsj-examines-the-rise-of-ai-therapy-use
 - 2026-08-16-bot-meets-bot-the-rise-of-ai-to-ai-interaction-loops
 - 2026-07-08-study-finds-relationships-with-ai-evolve-much-like-human-one
+- 2026-12-10-google-warns-ai-is-powering-romance-investment-and-copycat-s
 - 2026-04-01-a-new-stanford-study-published-this-week-outlines-specific-d
-- 2026-05-09-an-atlantic-feature-highlighted-by-the-decoder-today-reports
 embedding_id: 2026-08-03-love-in-the-time-of-ai-chatbots-are-taking-over-online-datin
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The WSJ reports on the rapid proliferation of AI chatbots in online dating, wher
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-09-wsj-examines-the-rise-of-ai-therapy-use]] · [[2026-08-16-bot-meets-bot-the-rise-of-ai-to-ai-interaction-loops]] · [[2026-07-08-study-finds-relationships-with-ai-evolve-much-like-human-one]] · [[2026-04-01-a-new-stanford-study-published-this-week-outlines-specific-d]] · [[2026-05-09-an-atlantic-feature-highlighted-by-the-decoder-today-reports]]
+**Related:** [[2026-08-09-wsj-examines-the-rise-of-ai-therapy-use]] · [[2026-08-16-bot-meets-bot-the-rise-of-ai-to-ai-interaction-loops]] · [[2026-07-08-study-finds-relationships-with-ai-evolve-much-like-human-one]] · [[2026-12-10-google-warns-ai-is-powering-romance-investment-and-copycat-s]] · [[2026-04-01-a-new-stanford-study-published-this-week-outlines-specific-d]]
 <!-- graph:end -->

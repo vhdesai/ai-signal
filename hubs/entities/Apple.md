@@ -1,27 +1,40 @@
 ---
 type: entity-hub
 hub: Apple
-member_count: 634
+member_count: 647
 ---
 
 # Apple
 
-> Auto-generated entity hub. 634 connected article(s).
+> Auto-generated entity hub. 647 connected article(s).
 
+- `2026-12-12` [[2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo|Anthropic's Claude Duet Work Agent Gains Apple CarPlay Support]]
 - `2026-12-11` [[2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to|OpenAI pushes the reveal of its Jony Ive-designed device to 2027]]
+- `2026-12-11` [[2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int|OpenAI Pushes First Look at Its Jony Ive-Designed Device Into 2027]]
 - `2026-12-11` [[2026-12-11-executive-ai-briefing|EXECUTIVE AI BRIEFING]]
+- `2026-12-11` [[2026-12-11-apple-proposes-a-second-data-center-at-its-waukee-iowa-campu|Apple Proposes a Second Data Center at Its Waukee, Iowa, Campus]]
+- `2026-12-10` [[2026-12-10-spacex-s-grok-bot-agent-app-arrives-on-apple-watch|SpaceX’s Grok Bot Agent App Arrives on Apple Watch]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips|Lam commits $25 million to Berkeley chip research as NeurIPS spotlights compact university models]]
+- `2026-12-10` [[2026-12-10-google-s-synthid-detector-now-checks-c2pa-content-credential|Google’s SynthID Detector Now Checks C2PA Content Credentials as Verify AI API Becomes Generally Available]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
 - `2026-12-10` [[2026-12-10-gemini-passes-70-connected-apps-with-apple-health-integratio|Gemini passes 70 connected apps, with Apple Health integration coming]]
 - `2026-12-10` [[2026-12-10-claude-duet-opens-to-all-paid-tiers-and-apple-s-homeview-add|Claude Duet opens to all paid tiers and Apple's HomeView adds rival chatbots as Meta shuts WhatsApp to outside assistants]]
+- `2026-12-10` [[2026-12-10-apple-ml-research-publishes-knack-on-the-job-learning-astra|Apple ML Research Publishes Knack On-the-Job Learning, ASTRA-Bench Agent Benchmark and Probability Estimation Work]]
 - `2026-12-10` [[2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl|Apple HomeView 27.3 lets users talk to ChatGPT, Gemini and Claude]]
+- `2026-12-10` [[2026-12-10-apple-homeview-27-3-brings-chatgpt-claude-and-gemini-apps-to|Apple HomeView 27.3 Brings ChatGPT, Claude and Gemini Apps to Its Smart Display]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
+- `2026-12-09` [[2026-12-09-chatgpt-is-apple-s-most-downloaded-free-iphone-app-in-the-us|ChatGPT Is Apple's Most Downloaded Free iPhone App in the US for a Second Straight Year]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
+- `2026-12-09` [[2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness|Apple Researchers Argue AI Agents Need Persistent Awareness, Not Just External Memory]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-meta-brings-its-muse-ai-agent-to-apple-carplay-joining-chatg|Meta Brings Its Muse AI Agent to Apple CarPlay, Joining ChatGPT, Claude and Gemini]]
+- `2026-12-08` [[2026-12-08-google-launches-nano-banana-3-image-model-in-gemini-and-sear|Google Launches Nano Banana 3 Image Model in Gemini and Search With Object-Level Editing and Transparent Backgrounds]]
+- `2026-12-08` [[2026-12-08-court-documents-allege-apple-expanded-scanning-of-physical-b|Court Documents Allege Apple Expanded Scanning of Physical Books to Train Its AI Models]]
 - `2026-12-08` [[2026-12-08-apple-starts-a-developer-video-series-on-ai-coding-agents-in|Apple starts a developer video series on AI coding agents in Xcode]]
+- `2026-12-08` [[2026-12-08-apple-pushes-to-launch-robotic-arm-version-of-homeview-smart|Apple Pushes to Launch Robotic-Arm Version of HomeView Smart Display by End of 2027]]
 - `2026-12-07` [[2026-12-07-state-officials-look-into-apple-watch-s-always-listening-ai|State officials look into Apple Watch's always-listening AI features in the watchOS 27.3 beta]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]

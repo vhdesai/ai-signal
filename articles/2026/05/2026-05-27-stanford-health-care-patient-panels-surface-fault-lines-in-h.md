@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare
 - 2026-10-27-unapproved-ai-tool-use-exposed-patient-data-at-johns-hopkins
+- 2026-12-08-state-medical-boards-group-says-autonomous-clinical-ai-shoul
 - 2026-09-26-insurers-say-ai-coding-tools-are-already-increasing-healthca
 - 2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care
-- 2026-09-12-healthcare-ai-progress-remains-constrained-by-the-research-t
 embedding_id: 2026-05-27-stanford-health-care-patient-panels-surface-fault-lines-in-h
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Stanford Health Care's 18-month experiment of running new AI tools past patient 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-10-27-unapproved-ai-tool-use-exposed-patient-data-at-johns-hopkins]] · [[2026-09-26-insurers-say-ai-coding-tools-are-already-increasing-healthca]] · [[2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care]] · [[2026-09-12-healthcare-ai-progress-remains-constrained-by-the-research-t]]
+**Related:** [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-10-27-unapproved-ai-tool-use-exposed-patient-data-at-johns-hopkins]] · [[2026-12-08-state-medical-boards-group-says-autonomous-clinical-ai-shoul]] · [[2026-09-26-insurers-say-ai-coding-tools-are-already-increasing-healthca]] · [[2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care]]
 <!-- graph:end -->

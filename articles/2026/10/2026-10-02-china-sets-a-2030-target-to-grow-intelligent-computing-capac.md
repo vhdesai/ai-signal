@@ -22,6 +22,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-japan-targets-more-than-20-gw-of-new-ai-data-center-capacity
 - 2026-05-13-huawei-is-projecting-roughly-12-billion-in-ai-chip-revenue-i
 - 2026-04-13-global-ai-compute-capacity-grows-3-3x-year-over-year-since-2
 - 2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev
@@ -39,5 +40,5 @@ Beijing formally set a five-year goal to expand intelligent-computing capacity b
 
 **Entities:** [[Alibaba]] · [[Huawei]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-05-13-huawei-is-projecting-roughly-12-billion-in-ai-chip-revenue-i]] · [[2026-04-13-global-ai-compute-capacity-grows-3-3x-year-over-year-since-2]] · [[2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev]] · [[2026-09-12-china-s-ai-industry-pivots-from-models-to-agents-inference-f]]
+**Related:** [[2026-12-08-japan-targets-more-than-20-gw-of-new-ai-data-center-capacity]] · [[2026-05-13-huawei-is-projecting-roughly-12-billion-in-ai-chip-revenue-i]] · [[2026-04-13-global-ai-compute-capacity-grows-3-3x-year-over-year-since-2]] · [[2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev]] · [[2026-09-12-china-s-ai-industry-pivots-from-models-to-agents-inference-f]]
 <!-- graph:end -->

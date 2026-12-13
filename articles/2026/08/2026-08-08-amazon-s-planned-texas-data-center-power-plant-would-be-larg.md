@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-08-08-planned-amazon-data-center-could-become-the-largest-u-s-clim
 - 2026-08-08-amazon-backs-a-7-65-gw-texas-gas-plant-to-power-a-hyperscale
 - 2026-08-07-amazon-behind-massive-private-gas-plant-for-new-data-centers
-- 2026-08-08-amazon-backs-7-65-gw-texas-gas-plant-to-power-hyperscale-ai
+- 2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal
 embedding_id: 2026-08-08-amazon-s-planned-texas-data-center-power-plant-would-be-larg
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Amazon is investing in an on-site natural gas power plant for a Pecos County, Te
 
 **Entities:** [[Amazon]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-08-planned-amazon-data-center-could-become-the-largest-climate]] · [[2026-08-08-planned-amazon-data-center-could-become-the-largest-u-s-clim]] · [[2026-08-08-amazon-backs-a-7-65-gw-texas-gas-plant-to-power-a-hyperscale]] · [[2026-08-07-amazon-behind-massive-private-gas-plant-for-new-data-centers]] · [[2026-08-08-amazon-backs-7-65-gw-texas-gas-plant-to-power-hyperscale-ai]]
+**Related:** [[2026-08-08-planned-amazon-data-center-could-become-the-largest-climate]] · [[2026-08-08-planned-amazon-data-center-could-become-the-largest-u-s-clim]] · [[2026-08-08-amazon-backs-a-7-65-gw-texas-gas-plant-to-power-a-hyperscale]] · [[2026-08-07-amazon-behind-massive-private-gas-plant-for-new-data-centers]] · [[2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal]]
 <!-- graph:end -->

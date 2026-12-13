@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-08-07-cloudflare-launches-kitesurf-a-browser-built-specifically-fo
 - 2026-08-06-cloudflare-introduces-kitesurf-an-agent-first-browser-runnin
 - 2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage
-- 2026-05-19-cloudflare-anthropic-s-mythos-preview-finds-exploit-chains-m
+- 2026-12-10-cloudflare-s-search-for-agents-gives-websites-a-search-endpo
 embedding_id: 2026-08-07-cloudflare-launches-kitesurf-a-browser-built-for-ai-agents
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Cloudflare launched Kitesurf, a cloud-hosted browser designed specifically for A
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-07-cloudflare-launches-kitesurf-a-browser-built-specifically-fo]] · [[2026-08-06-cloudflare-introduces-kitesurf-an-agent-first-browser-runnin]] · [[2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage]] · [[2026-05-19-cloudflare-anthropic-s-mythos-preview-finds-exploit-chains-m]]
+**Related:** [[2026-08-07-cloudflare-launches-kitesurf-a-browser-built-specifically-fo]] · [[2026-08-06-cloudflare-introduces-kitesurf-an-agent-first-browser-runnin]] · [[2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage]] · [[2026-12-10-cloudflare-s-search-for-agents-gives-websites-a-search-endpo]]
 <!-- graph:end -->

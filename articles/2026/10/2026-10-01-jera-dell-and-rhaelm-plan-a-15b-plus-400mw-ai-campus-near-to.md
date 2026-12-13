@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-japan-targets-more-than-20-gw-of-new-ai-data-center-capacity
 - 2026-06-29-south-korea-commits-1t-to-memory-fabs-ai-data-centers-and-hu
 - 2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion
 - 2026-08-24-uc-san-diego-to-test-novel-power-technology-for-ai-data-cent
-- 2026-04-03-microsoft-announced-a-10b-investment-in-japan-2026-2029-to-e
 embedding_id: 2026-10-01-jera-dell-and-rhaelm-plan-a-15b-plus-400mw-ai-campus-near-to
 event_name: ''
 ---
@@ -36,5 +36,5 @@ JERA, Dell and RHAELM proposed a 400MW Chiba AI campus. Expected investment exce
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-29-south-korea-commits-1t-to-memory-fabs-ai-data-centers-and-hu]] · [[2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion]] · [[2026-08-24-uc-san-diego-to-test-novel-power-technology-for-ai-data-cent]] · [[2026-04-03-microsoft-announced-a-10b-investment-in-japan-2026-2029-to-e]]
+**Related:** [[2026-12-08-japan-targets-more-than-20-gw-of-new-ai-data-center-capacity]] · [[2026-06-29-south-korea-commits-1t-to-memory-fabs-ai-data-centers-and-hu]] · [[2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion]] · [[2026-08-24-uc-san-diego-to-test-novel-power-technology-for-ai-data-cent]]
 <!-- graph:end -->

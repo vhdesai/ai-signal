@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-25-meta-opens-early-access-program-for-new-muse-features
+- 2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and
 - 2026-09-18-muse-overtakes-chatgpt-as-the-1-free-iphone-app-in-the-us
 - 2026-12-09-meta-brings-its-muse-agent-to-messenger-and-facebook-chats
 - 2026-09-20-meta-s-ai-agent-muse-hits-no-1-on-the-app-store-with-fewer-d
-- 2026-09-21-meta-s-muse-outpaces-chatgpt-s-early-mobile-launch-in-the-us
 embedding_id: 2026-09-25-meta-muse-opens-early-access-program-gets-full-meta-marketin
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Muse opened a new early-access program (users request the queue slot inside the 
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-meta-opens-early-access-program-for-new-muse-features]] · [[2026-09-18-muse-overtakes-chatgpt-as-the-1-free-iphone-app-in-the-us]] · [[2026-12-09-meta-brings-its-muse-agent-to-messenger-and-facebook-chats]] · [[2026-09-20-meta-s-ai-agent-muse-hits-no-1-on-the-app-store-with-fewer-d]] · [[2026-09-21-meta-s-muse-outpaces-chatgpt-s-early-mobile-launch-in-the-us]]
+**Related:** [[2026-09-25-meta-opens-early-access-program-for-new-muse-features]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]] · [[2026-09-18-muse-overtakes-chatgpt-as-the-1-free-iphone-app-in-the-us]] · [[2026-12-09-meta-brings-its-muse-agent-to-messenger-and-facebook-chats]] · [[2026-09-20-meta-s-ai-agent-muse-hits-no-1-on-the-app-store-with-fewer-d]]
 <!-- graph:end -->

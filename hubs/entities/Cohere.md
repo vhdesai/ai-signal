@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Cohere
-member_count: 37
+member_count: 38
 ---
 
 # Cohere
 
-> Auto-generated entity hub. 37 connected article(s).
+> Auto-generated entity hub. 38 connected article(s).
 
+- `2026-12-09` [[2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and|Cohere Releases Open-Weight Transcribe 2.0 Speech Model and a 450M Nano Variant]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]

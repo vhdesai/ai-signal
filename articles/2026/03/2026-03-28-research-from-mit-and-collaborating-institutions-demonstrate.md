@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl
 - 2026-08-05-mit-ai-automation-is-arriving-as-a-rising-tide-not-a-crashin
 - 2026-05-14-physical-ai-moves-closer-to-live-factory-floors-as-humanoid
 - 2026-09-24-microsoft-research-finds-offloading-robot-inference-to-edge
 - 2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou
-- 2026-11-09-mit-and-nyu-use-language-feedback-to-improve-robot-motion-pl
 embedding_id: 2026-03-28-research-from-mit-and-collaborating-institutions-demonstrate
 event_name: ''
 ---
@@ -37,5 +37,5 @@ research from MIT and collaborating institutions demonstrated a significant impr
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-05-mit-ai-automation-is-arriving-as-a-rising-tide-not-a-crashin]] · [[2026-05-14-physical-ai-moves-closer-to-live-factory-floors-as-humanoid]] · [[2026-09-24-microsoft-research-finds-offloading-robot-inference-to-edge]] · [[2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou]] · [[2026-11-09-mit-and-nyu-use-language-feedback-to-improve-robot-motion-pl]]
+**Related:** [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]] · [[2026-08-05-mit-ai-automation-is-arriving-as-a-rising-tide-not-a-crashin]] · [[2026-05-14-physical-ai-moves-closer-to-live-factory-floors-as-humanoid]] · [[2026-09-24-microsoft-research-finds-offloading-robot-inference-to-edge]] · [[2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou]]
 <!-- graph:end -->

@@ -25,7 +25,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res
-- 2026-12-04-december-4-2026-ap
+- 2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce
+- 2026-12-10-uk-ai-security-institute-publishes-first-voluntary-technical
 embedding_id: 2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon
 event_name: ''
 ---
@@ -39,5 +40,5 @@ The Ditchley Foundation published the guidelines with representatives from Googl
 
 **Entities:** [[Anthropic]] · [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res]] · [[2026-12-04-december-4-2026-ap]]
+**Related:** [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res]] · [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce]] · [[2026-12-10-uk-ai-security-institute-publishes-first-voluntary-technical]]
 <!-- graph:end -->

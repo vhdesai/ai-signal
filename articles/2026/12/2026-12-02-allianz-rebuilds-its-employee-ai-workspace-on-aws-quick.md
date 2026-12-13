@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-03-30-aws-launches-agent-plugin-for-serverless-and-100-000-learner
+- 2026-12-09-aws-introduces-quick-for-life-sciences-a-governed-agent-work
 embedding_id: 2026-12-02-allianz-rebuilds-its-employee-ai-workspace-on-aws-quick
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Allianz says more than 100,000 employees now use AllianzGPT 2.0 each month for w
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-03-30-aws-launches-agent-plugin-for-serverless-and-100-000-learner]]
+**Related:** [[2026-03-30-aws-launches-agent-plugin-for-serverless-and-100-000-learner]] · [[2026-12-09-aws-introduces-quick-for-life-sciences-a-governed-agent-work]]
 <!-- graph:end -->

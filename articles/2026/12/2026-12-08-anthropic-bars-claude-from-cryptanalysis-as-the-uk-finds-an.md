@@ -25,10 +25,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us
+- 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
 - 2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov
 - 2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr
-- 2026-08-21-anthropic-deploys-claude-mythos-5-in-claude-security-adds-35
 embedding_id: 2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an
 event_name: ''
 ---
@@ -42,5 +41,5 @@ Anthropic updated its Usage Policy to prohibit using Claude to develop new or im
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]] · [[2026-08-21-anthropic-deploys-claude-mythos-5-in-claude-security-adds-35]]
+**Related:** [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]]
 <!-- graph:end -->

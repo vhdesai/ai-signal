@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: SAP
-member_count: 24
+member_count: 25
 ---
 
 # SAP
 
-> Auto-generated entity hub. 24 connected article(s).
+> Auto-generated entity hub. 25 connected article(s).
 
+- `2026-12-09` [[2026-12-09-hercules-raises-41-million-series-a-to-challenge-salesforce|Hercules Raises $41 Million Series A to Challenge Salesforce and SAP With AI-Built Software]]
 - `2026-09-28` [[2026-09-28-nvidia-moves-agent-enforcement-into-silicon-with-the-open-ag|Nvidia Moves Agent Enforcement Into Silicon With the Open Agent Safety Platform]]
 - `2026-09-15` [[2026-09-15-prior-labs-tabpfn-3-5-beats-a-decade-old-kaggle-winner-with|Prior Labs' TabPFN-3.5 beats a decade-old Kaggle winner with default settings]]
 - `2026-09-08` [[2026-09-08-arm-doubles-its-semi-custom-server-ceiling-with-neoverse-css|Arm doubles its semi-custom server ceiling with Neoverse CSS N4 for agentic workloads]]

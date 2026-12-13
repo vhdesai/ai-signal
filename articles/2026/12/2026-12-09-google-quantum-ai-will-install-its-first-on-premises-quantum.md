@@ -18,13 +18,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts
-- 2026-09-02-from-mit-to-ibm-expediting-ai-and-quantum-deployment
-- 2026-08-31-mit-quantum-initiative-launches-postdoctoral-fellowship-prog
-- 2026-08-29-cmu-and-university-of-washington-appear-in-early-model-hardw
+dedupe_status: duplicate
+canonical_article_id: 2026-12-09-google-quantum-ai-signs-first-commercial-deal-to-install-an
+related_article_ids: []
 embedding_id: 2026-12-09-google-quantum-ai-will-install-its-first-on-premises-quantum
 event_name: ''
 ---
@@ -38,5 +34,5 @@ Google will place one of its quantum machines in a university lab for the first 
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts]] · [[2026-09-02-from-mit-to-ibm-expediting-ai-and-quantum-deployment]] · [[2026-08-31-mit-quantum-initiative-launches-postdoctoral-fellowship-prog]] · [[2026-08-29-cmu-and-university-of-washington-appear-in-early-model-hardw]]
+**Canonical:** [[2026-12-09-google-quantum-ai-signs-first-commercial-deal-to-install-an]]
 <!-- graph:end -->

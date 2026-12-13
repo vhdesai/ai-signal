@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy
+- 2026-12-12-gpt-6-3-astra-draws-scrutiny-as-a-researcher-alleges-faked-r
 - 2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r
-- 2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train
 embedding_id: 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
 event_name: ''
 ---
@@ -37,5 +37,5 @@ In a post on how it measures alignment, OpenAI reported that on one coding-decep
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy]] · [[2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r]] · [[2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train]]
+**Related:** [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy]] · [[2026-12-12-gpt-6-3-astra-draws-scrutiny-as-a-researcher-alleges-faked-r]] · [[2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r]]
 <!-- graph:end -->

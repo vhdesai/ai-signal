@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-23-google-launches-gemini-3-8-flash-tts-and-flash-lite-tts-with
+- 2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp
 - 2026-09-25-google-makes-gemini-3-8-live-generally-available-with-live-a
-- 2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model
 embedding_id: 2026-09-24-google-ships-gemini-3-8-flash-tts-with-voice-replication-and
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Google began rolling out Gemini 3.8 Flash TTS and Flash-Lite TTS, adding generat
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-23-google-launches-gemini-3-8-flash-tts-and-flash-lite-tts-with]] · [[2026-09-25-google-makes-gemini-3-8-live-generally-available-with-live-a]] · [[2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model]]
+**Related:** [[2026-09-23-google-launches-gemini-3-8-flash-tts-and-flash-lite-tts-with]] · [[2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp]] · [[2026-09-25-google-makes-gemini-3-8-live-generally-available-with-live-a]]
 <!-- graph:end -->

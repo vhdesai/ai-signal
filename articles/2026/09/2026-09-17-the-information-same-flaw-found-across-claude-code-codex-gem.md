@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-10-study-of-446-developer-reports-finds-llm-native-ide-risk-sit
-- 2026-10-29-october-29-2026-cursor
+- 2026-10-29-the-ai-developer-toolchain-becomes-a-primary-attack-surface
 - 2026-05-03-breakingvs-code-auto-inserting-co-authored-by-copilot-withou
 - 2026-11-11-berkeley-s-cyberbingym-shows-ai-agents-can-reverse-engineer
-- 2026-06-27-researchers-turn-agentic-coding-tools-into-malware-vectors-v
+- 2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit
 embedding_id: 2026-09-17-the-information-same-flaw-found-across-claude-code-codex-gem
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Information reported that the same vulnerability class was found across seve
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-10-study-of-446-developer-reports-finds-llm-native-ide-risk-sit]] · [[2026-10-29-october-29-2026-cursor]] · [[2026-05-03-breakingvs-code-auto-inserting-co-authored-by-copilot-withou]] · [[2026-11-11-berkeley-s-cyberbingym-shows-ai-agents-can-reverse-engineer]] · [[2026-06-27-researchers-turn-agentic-coding-tools-into-malware-vectors-v]]
+**Related:** [[2026-08-10-study-of-446-developer-reports-finds-llm-native-ide-risk-sit]] · [[2026-10-29-the-ai-developer-toolchain-becomes-a-primary-attack-surface]] · [[2026-05-03-breakingvs-code-auto-inserting-co-authored-by-copilot-withou]] · [[2026-11-11-berkeley-s-cyberbingym-shows-ai-agents-can-reverse-engineer]] · [[2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit]]
 <!-- graph:end -->

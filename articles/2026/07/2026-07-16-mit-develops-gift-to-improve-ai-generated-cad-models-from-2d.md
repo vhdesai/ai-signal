@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de
 - 2026-11-13-mit-s-ai-copilot-for-structural-design-asks-engineers-for-fe
+- 2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl
 - 2026-11-13-mit-s-design-copilot-lets-engineers-steer-ai-generated-struc
 - 2026-11-13-new-ai-copilot-helps-engineers-design-better-structures
-- 2026-06-03-mit-researchers-teach-ai-models-to-interpret-charts-and-visu
 embedding_id: 2026-07-16-mit-develops-gift-to-improve-ai-generated-cad-models-from-2d
 event_name: ''
 ---
@@ -38,5 +38,5 @@ MIT researchers introduced GIFT, a framework that helps vision-language models c
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de]] · [[2026-11-13-mit-s-ai-copilot-for-structural-design-asks-engineers-for-fe]] · [[2026-11-13-mit-s-design-copilot-lets-engineers-steer-ai-generated-struc]] · [[2026-11-13-new-ai-copilot-helps-engineers-design-better-structures]] · [[2026-06-03-mit-researchers-teach-ai-models-to-interpret-charts-and-visu]]
+**Related:** [[2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de]] · [[2026-11-13-mit-s-ai-copilot-for-structural-design-asks-engineers-for-fe]] · [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]] · [[2026-11-13-mit-s-design-copilot-lets-engineers-steer-ai-generated-struc]] · [[2026-11-13-new-ai-copilot-helps-engineers-design-better-structures]]
 <!-- graph:end -->

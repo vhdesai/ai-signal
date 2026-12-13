@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-01-google-research-and-nasa-jpl-map-global-methane-emissions-fr
 - 2026-09-01-mapping-global-methane-emissions-from-space-with-deep-learni
+- 2026-12-08-google-research-and-the-wmo-test-global-machine-learning-flo
 - 2026-07-30-google-earth-gets-nano-banana-ai-image-generation-grounded-i
 - 2026-07-31-google-launches-then-quickly-pulls-an-ai-image-tool-in-googl
-- 2026-09-03-new-trending-google-deepmind-introduces-weathernext-3-with-h
 embedding_id: 2026-08-31-planetary-prediction-engine-automating-global-models-via-ear
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google Research introduced a planetary prediction engine that automates geospati
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-01-google-research-and-nasa-jpl-map-global-methane-emissions-fr]] · [[2026-09-01-mapping-global-methane-emissions-from-space-with-deep-learni]] · [[2026-07-30-google-earth-gets-nano-banana-ai-image-generation-grounded-i]] · [[2026-07-31-google-launches-then-quickly-pulls-an-ai-image-tool-in-googl]] · [[2026-09-03-new-trending-google-deepmind-introduces-weathernext-3-with-h]]
+**Related:** [[2026-09-01-google-research-and-nasa-jpl-map-global-methane-emissions-fr]] · [[2026-09-01-mapping-global-methane-emissions-from-space-with-deep-learni]] · [[2026-12-08-google-research-and-the-wmo-test-global-machine-learning-flo]] · [[2026-07-30-google-earth-gets-nano-banana-ai-image-generation-grounded-i]] · [[2026-07-31-google-launches-then-quickly-pulls-an-ai-image-tool-in-googl]]
 <!-- graph:end -->

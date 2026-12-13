@@ -23,6 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-nvidia-will-keep-ownership-of-ai-systems-supplied-to-regiona
 - 2026-12-10-nvidia-will-keep-ownership-of-systems-it-supplies-to-oversea
 - 2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f
 - 2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c
@@ -40,5 +41,5 @@ In a classified House Intelligence Committee hearing, Jensen Huang apologized fo
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-10-nvidia-will-keep-ownership-of-systems-it-supplies-to-oversea]] · [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]] · [[2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c]] · [[2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl]]
+**Related:** [[2026-12-10-nvidia-will-keep-ownership-of-ai-systems-supplied-to-regiona]] · [[2026-12-10-nvidia-will-keep-ownership-of-systems-it-supplies-to-oversea]] · [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]] · [[2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c]] · [[2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl]]
 <!-- graph:end -->

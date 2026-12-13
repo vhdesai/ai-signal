@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-robotics-data-startup-mecka-raises-126m-at-1-4b-valuation-tw
 - 2026-09-11-mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush
 embedding_id: 2026-12-08-robot-training-data-startup-mecka-raises-126m-at-a-1-4b-valu
 event_name: ''
@@ -35,5 +36,5 @@ Lightspeed led the Series C roughly two months after a $60 million Series B led 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-11-mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush]]
+**Related:** [[2026-12-08-robotics-data-startup-mecka-raises-126m-at-1-4b-valuation-tw]] · [[2026-09-11-mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush]]
 <!-- graph:end -->

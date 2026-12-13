@@ -1,18 +1,24 @@
 ---
 type: entity-hub
 hub: Huawei
-member_count: 328
+member_count: 334
 ---
 
 # Huawei
 
-> Auto-generated entity hub. 328 connected article(s).
+> Auto-generated entity hub. 334 connected article(s).
 
 - `2026-12-12` [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in|Huawei says it shipped over 1 million Ascend AI products in 2026 and expects tenfold growth over five years]]
 - `2026-12-12` [[2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a|Huawei says Ascend AI shipments topped one million in 2026 and forecasts tenfold growth]]
 - `2026-12-12` [[2026-12-12-frontier-ai-moves-toward-state-oversight-as-gpt-6-3-astra-sh|Frontier AI moves toward state oversight as GPT-6.3 Astra ships]]
+- `2026-12-11` [[2026-12-11-pakistan-signs-three-ai-and-cybersecurity-agreements-with-hu|Pakistan Signs Three AI and Cybersecurity Agreements With Huawei]]
+- `2026-12-11` [[2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202|Huawei Says Ascend AI Chip Shipments Topped 1 Million in 2026, Projects Tenfold Growth in Five Years]]
+- `2026-12-10` [[2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin|US Air Force Restricts Platform One After AI Firm Finds Chinese-Linked Code in Vetted Military Software]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips|Lam commits $25 million to Berkeley chip research as NeurIPS spotlights compact university models]]
+- `2026-12-10` [[2026-12-10-huawei-s-ai-server-spinoff-xfusion-targets-up-to-12-billion|Huawei’s AI Server Spinoff xFusion Targets Up to $12 Billion Valuation in Shenzhen IPO]]
+- `2026-12-10` [[2026-12-10-huawei-cloud-launches-agentarts-based-enterprise-agent-platf|Huawei Cloud Launches AgentArts-Based Enterprise Agent Platforms and Partner Programs for Asia Pacific]]
+- `2026-12-10` [[2026-12-10-huawei-ascend-partners-crowd-china-telecom-and-china-mobile|Huawei Ascend Partners Crowd China Telecom and China Mobile AI Supernode Tenders Worth $8.3 Billion]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]

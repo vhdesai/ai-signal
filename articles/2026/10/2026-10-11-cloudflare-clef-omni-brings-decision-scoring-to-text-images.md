@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-cloudflare-releases-clef-2-an-open-weight-multimodal-decisio
 - 2026-10-01-cloudflare-adds-hosted-and-downloadable-decision-models
 - 2026-10-01-aws-and-cloudflare-introduce-compact-decision-models
 - 2026-10-20-new-coverage-cloudflare-previews-clairic-extraction-model
@@ -36,5 +37,5 @@ Cloudflare’s Clef-omni was covered as a multimodal decision-scoring model for 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-01-cloudflare-adds-hosted-and-downloadable-decision-models]] · [[2026-10-01-aws-and-cloudflare-introduce-compact-decision-models]] · [[2026-10-20-new-coverage-cloudflare-previews-clairic-extraction-model]] · [[2026-10-11-vllm-semantic-router-releases-decision-3-0-open-decision-mod]]
+**Related:** [[2026-12-12-cloudflare-releases-clef-2-an-open-weight-multimodal-decisio]] · [[2026-10-01-cloudflare-adds-hosted-and-downloadable-decision-models]] · [[2026-10-01-aws-and-cloudflare-introduce-compact-decision-models]] · [[2026-10-20-new-coverage-cloudflare-previews-clairic-extraction-model]] · [[2026-10-11-vllm-semantic-router-releases-decision-3-0-open-decision-mod]]
 <!-- graph:end -->

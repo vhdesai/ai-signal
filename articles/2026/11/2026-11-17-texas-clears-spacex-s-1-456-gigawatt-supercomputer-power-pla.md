@@ -22,9 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-18-texas-clears-spacex-s-1-456gw-supercomputer-power-plant-as-a
-- 2026-11-07-november-7-2026-the-information
+- 2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomputer
+- 2026-11-07-texas-becomes-the-proving-ground-for-post-midterm-data-cente
+- 2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal
 - 2026-11-12-spacex-plans-more-than-74-billion-in-texas-arizona-data-cent
-- 2026-07-31-spacex-says-xai-s-unpermitted-turbines-will-remain-for-anoth
 embedding_id: 2026-11-17-texas-clears-spacex-s-1-456-gigawatt-supercomputer-power-pla
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Texas environmental regulators approved an air permit for SpaceX's 1.456-gigawat
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-18-texas-clears-spacex-s-1-456gw-supercomputer-power-plant-as-a]] · [[2026-11-07-november-7-2026-the-information]] · [[2026-11-12-spacex-plans-more-than-74-billion-in-texas-arizona-data-cent]] · [[2026-07-31-spacex-says-xai-s-unpermitted-turbines-will-remain-for-anoth]]
+**Related:** [[2026-11-18-texas-clears-spacex-s-1-456gw-supercomputer-power-plant-as-a]] · [[2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomputer]] · [[2026-11-07-texas-becomes-the-proving-ground-for-post-midterm-data-cente]] · [[2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal]] · [[2026-11-12-spacex-plans-more-than-74-billion-in-texas-arizona-data-cent]]
 <!-- graph:end -->

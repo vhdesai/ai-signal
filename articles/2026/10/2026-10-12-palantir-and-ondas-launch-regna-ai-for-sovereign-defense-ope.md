@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-12-nebius-and-palantir-announce-sovereign-ai-partnership-behind
 - 2026-06-29-palantir-announced-a-strategic-initiative-with-nvidia-to-del
+- 2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai
 - 2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio
 - 2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f
-- 2026-08-04-palantir-stock-surges-as-u-s-enterprise-ai-sales-jump
 embedding_id: 2026-10-12-palantir-and-ondas-launch-regna-ai-for-sovereign-defense-ope
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Ondas and Palantir launched Regna AI, a venture focused on sovereign artificial 
 
 **Entities:** [[Palantir]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-12-nebius-and-palantir-announce-sovereign-ai-partnership-behind]] · [[2026-06-29-palantir-announced-a-strategic-initiative-with-nvidia-to-del]] · [[2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-08-04-palantir-stock-surges-as-u-s-enterprise-ai-sales-jump]]
+**Related:** [[2026-09-12-nebius-and-palantir-announce-sovereign-ai-partnership-behind]] · [[2026-06-29-palantir-announced-a-strategic-initiative-with-nvidia-to-del]] · [[2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai]] · [[2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]]
 <!-- graph:end -->

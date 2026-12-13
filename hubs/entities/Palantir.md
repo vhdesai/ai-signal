@@ -1,17 +1,25 @@
 ---
 type: entity-hub
 hub: Palantir
-member_count: 259
+member_count: 267
 ---
 
 # Palantir
 
-> Auto-generated entity hub. 259 connected article(s).
+> Auto-generated entity hub. 267 connected article(s).
 
+- `2026-12-11` [[2026-12-11-pentagon-picks-anduril-palantir-and-spacex-as-winners-of-aut|Pentagon Picks Anduril, Palantir and SpaceX as Winners of Autonomous Vehicle Orchestrator Challenge]]
+- `2026-12-11` [[2026-12-11-palantir-executive-s-nomination-to-lead-top-federal-cybersec|Palantir Executive’s Nomination to Lead Top Federal Cybersecurity Agency Advances to Full Senate]]
+- `2026-12-10` [[2026-12-10-palantir-s-nhs-data-platform-contract-now-expected-to-cost-5|Palantir’s NHS Data Platform Contract Now Expected to Cost £570 Million, More Than Triple the Estimate]]
+- `2026-12-10` [[2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight|Palantir and Thinking Machines Lab Bring Inkling Open-Weight Models and Tinker Fine-Tuning to AIP]]
+- `2026-12-10` [[2026-12-10-palantir-alumni-s-conduct-raises-100-million-at-1-35-billion|Palantir Alumni’s Conduct Raises $100 Million at $1.35 Billion Valuation for AI Software Modernization]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
+- `2026-12-09` [[2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai|Oracle and Palantir Help NATO's DIANA Accelerator Develop AI Tools for Operational Planning]]
+- `2026-12-09` [[2026-12-09-investigation-details-how-uae-s-presight-supplies-ai-surveil|Investigation Details How UAE's Presight Supplies AI Surveillance Tools to Governments]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
+- `2026-12-08` [[2026-12-08-usda-tracks-employees-daily-work-locations-with-palantir-run|USDA Tracks Employees’ Daily Work Locations With Palantir-Run ROOTS Platform]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-the-stockholm-international-peace-research-institute-said-re|The Stockholm International Peace Research Institute said revenue among the world’s 100 largest arms companies rose 7.7% in 2025 to a record $766 billion, and US military-AI firms Anduril Industries and Palantir Technologies entered the ranking for the first time, among its fastest growers. Their debut underscores how AI-native defense companies are becoming core suppliers to militaries.]]

@@ -23,6 +23,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202
 - 2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in
 - 2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev
 - 2026-05-13-huawei-is-projecting-roughly-12-billion-in-ai-chip-revenue-i
@@ -40,5 +41,5 @@ Huawei's shipments of Ascend AI computing products exceeded one million in 2026,
 
 **Entities:** [[Huawei]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in]] · [[2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev]] · [[2026-05-13-huawei-is-projecting-roughly-12-billion-in-ai-chip-revenue-i]] · [[2026-05-23-huawei-projects-its-ai-chip-revenue-will-grow-60-to-approxim]]
+**Related:** [[2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202]] · [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in]] · [[2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev]] · [[2026-05-13-huawei-is-projecting-roughly-12-billion-in-ai-chip-revenue-i]] · [[2026-05-23-huawei-projects-its-ai-chip-revenue-will-grow-60-to-approxim]]
 <!-- graph:end -->

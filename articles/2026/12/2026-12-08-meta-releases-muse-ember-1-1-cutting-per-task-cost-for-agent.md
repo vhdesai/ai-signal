@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-meta-ships-muse-ember-1-1-roughly-halving-per-task-cost-for
+- 2026-12-08-meta-releases-muse-ember-1-1-cutting-token-prices-30-for-its
 - 2026-11-09-meta-introduces-muse-ember-for-lower-cost-agent-execution
 embedding_id: 2026-12-08-meta-releases-muse-ember-1-1-cutting-per-task-cost-for-agent
 event_name: ''
@@ -35,5 +36,5 @@ Meta's updated small proprietary model posts higher scores on agentic, coding an
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-meta-ships-muse-ember-1-1-roughly-halving-per-task-cost-for]] · [[2026-11-09-meta-introduces-muse-ember-for-lower-cost-agent-execution]]
+**Related:** [[2026-12-08-meta-ships-muse-ember-1-1-roughly-halving-per-task-cost-for]] · [[2026-12-08-meta-releases-muse-ember-1-1-cutting-token-prices-30-for-its]] · [[2026-11-09-meta-introduces-muse-ember-for-lower-cost-agent-execution]]
 <!-- graph:end -->

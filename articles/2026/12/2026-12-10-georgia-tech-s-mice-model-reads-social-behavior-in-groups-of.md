@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips
 - 2026-07-26-induction-labs-photon-1-models-desktop-game-and-physics-task
+- 2026-12-10-georgia-tech-leads-navy-funded-muri-project-on-how-robots-ca
 embedding_id: 2026-12-10-georgia-tech-s-mice-model-reads-social-behavior-in-groups-of
 event_name: ''
 ---
@@ -34,5 +35,5 @@ MICE models both individual movement and interactions among mice, supporting beh
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips]] · [[2026-07-26-induction-labs-photon-1-models-desktop-game-and-physics-task]]
+**Related:** [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips]] · [[2026-07-26-induction-labs-photon-1-models-desktop-game-and-physics-task]] · [[2026-12-10-georgia-tech-leads-navy-funded-muri-project-on-how-robots-ca]]
 <!-- graph:end -->

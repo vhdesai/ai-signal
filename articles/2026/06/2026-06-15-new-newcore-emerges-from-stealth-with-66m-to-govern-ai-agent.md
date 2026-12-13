@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-07-15-oak-exits-stealth-with-60m-to-govern-identity-for-ai-agents
 - 2026-06-15-survey-85-of-it-teams-say-every-ai-agent-has-an-owner-only-4
 - 2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od
+- 2026-12-08-concept-emerges-from-stealth-with-18m-seed-led-by-a16z-to-te
 - 2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across
-- 2026-08-12-ai-coding-startup-cognition-in-talks-to-raise-at-a-40b-valua
 embedding_id: 2026-06-15-new-newcore-emerges-from-stealth-with-66m-to-govern-ai-agent
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Cybersecurity startup NewCore emerged from stealth with $66M to authenticate, go
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-07-15-oak-exits-stealth-with-60m-to-govern-identity-for-ai-agents]] · [[2026-06-15-survey-85-of-it-teams-say-every-ai-agent-has-an-owner-only-4]] · [[2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od]] · [[2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across]] · [[2026-08-12-ai-coding-startup-cognition-in-talks-to-raise-at-a-40b-valua]]
+**Related:** [[2026-07-15-oak-exits-stealth-with-60m-to-govern-identity-for-ai-agents]] · [[2026-06-15-survey-85-of-it-teams-say-every-ai-agent-has-an-owner-only-4]] · [[2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od]] · [[2026-12-08-concept-emerges-from-stealth-with-18m-seed-led-by-a16z-to-te]] · [[2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across]]
 <!-- graph:end -->

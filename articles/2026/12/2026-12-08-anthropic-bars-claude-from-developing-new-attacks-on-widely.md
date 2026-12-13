@@ -19,7 +19,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us
+canonical_article_id: 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
 related_article_ids: []
 embedding_id: 2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely
 event_name: ''
@@ -34,5 +34,5 @@ Anthropic’s Usage Policy now prohibits using Claude to develop novel or improv
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us]]
+**Canonical:** [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]]
 <!-- graph:end -->

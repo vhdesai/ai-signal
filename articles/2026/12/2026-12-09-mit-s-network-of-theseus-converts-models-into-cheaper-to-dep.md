@@ -20,8 +20,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-mit-csail-s-network-of-theseus-moves-a-trained-model-into-a
+- 2026-12-09-mit-s-network-of-theseus-transfers-large-models-into-efficie
 - 2026-11-22-mit-s-slic-trains-small-laptop-scale-models-to-design-analog
-- 2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des
 embedding_id: 2026-12-09-mit-s-network-of-theseus-converts-models-into-cheaper-to-dep
 event_name: ''
 ---
@@ -34,5 +34,5 @@ The method transforms one model architecture into another better suited for depl
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-09-mit-csail-s-network-of-theseus-moves-a-trained-model-into-a]] · [[2026-11-22-mit-s-slic-trains-small-laptop-scale-models-to-design-analog]] · [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des]]
+**Related:** [[2026-12-09-mit-csail-s-network-of-theseus-moves-a-trained-model-into-a]] · [[2026-12-09-mit-s-network-of-theseus-transfers-large-models-into-efficie]] · [[2026-11-22-mit-s-slic-trains-small-laptop-scale-models-to-design-analog]]
 <!-- graph:end -->

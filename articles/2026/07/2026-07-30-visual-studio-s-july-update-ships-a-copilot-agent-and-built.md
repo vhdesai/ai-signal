@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-25-microsoft-rebuilds-copilot-around-home-code-and-autopilot-na
+- 2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory
 - 2026-07-13-visual-studio-adds-copilot-usage-tracking-to-curb-bill-shock
 - event-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry
 - event-microsoft-build-2026-preview-microsoft-build-2026-preview-ai-native-windows
-- 2026-07-04-microsoft-is-reportedly-preparing-another-major-copilot-reva
 embedding_id: 2026-07-30-visual-studio-s-july-update-ships-a-copilot-agent-and-built
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft's July Visual Studio update adds preview agent mode to Copilot Chat, p
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-microsoft-rebuilds-copilot-around-home-code-and-autopilot-na]] · [[2026-07-13-visual-studio-adds-copilot-usage-tracking-to-curb-bill-shock]] · [[event-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry]] · [[event-microsoft-build-2026-preview-microsoft-build-2026-preview-ai-native-windows]] · [[2026-07-04-microsoft-is-reportedly-preparing-another-major-copilot-reva]]
+**Related:** [[2026-09-25-microsoft-rebuilds-copilot-around-home-code-and-autopilot-na]] · [[2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory]] · [[2026-07-13-visual-studio-adds-copilot-usage-tracking-to-curb-bill-shock]] · [[event-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry]] · [[event-microsoft-build-2026-preview-microsoft-build-2026-preview-ai-native-windows]]
 <!-- graph:end -->

@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-google-deepmind-s-first-asia-pacific-ai-for-the-planet-accel
 - 2026-08-25-superstep-capital-backs-zencore-to-build-independent-google
 - 2026-08-26-moonshot-ai-reportedly-in-revenue-share-talks-to-host-kimi-k
 - 2026-08-25-superstep-capital-invests-in-zencore-to-build-an-independent
 - 2026-03-31-google-launches-2026-india-ai-accelerator-cursor-kimi-contro
-- 2026-07-14-at-i-o-connect-india-google-expands-gemini-live-and-enterpri
 embedding_id: 2026-07-29-google-and-kddi-launch-an-ai-startup-support-program-for-jap
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The joint program offers equity investment, Google Cloud credits, and access to 
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-25-superstep-capital-backs-zencore-to-build-independent-google]] · [[2026-08-26-moonshot-ai-reportedly-in-revenue-share-talks-to-host-kimi-k]] · [[2026-08-25-superstep-capital-invests-in-zencore-to-build-an-independent]] · [[2026-03-31-google-launches-2026-india-ai-accelerator-cursor-kimi-contro]] · [[2026-07-14-at-i-o-connect-india-google-expands-gemini-live-and-enterpri]]
+**Related:** [[2026-12-09-google-deepmind-s-first-asia-pacific-ai-for-the-planet-accel]] · [[2026-08-25-superstep-capital-backs-zencore-to-build-independent-google]] · [[2026-08-26-moonshot-ai-reportedly-in-revenue-share-talks-to-host-kimi-k]] · [[2026-08-25-superstep-capital-invests-in-zencore-to-build-an-independent]] · [[2026-03-31-google-launches-2026-india-ai-accelerator-cursor-kimi-contro]]
 <!-- graph:end -->

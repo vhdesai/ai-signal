@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-crowdstri
 - 2026-06-15-trending-salesforce-to-acquire-ai-customer-service-firm-fin
 - 2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b
-- 2026-08-06-omilia-raises-67-million-to-scale-ai-customer-support-automa
+- 2026-12-10-salesforce-in-talks-to-buy-ai-security-startup-noma-security
 embedding_id: 2026-11-02-salesforce-agrees-to-buy-contact-center-ai-startup-cresta-re
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Salesforce announced Monday that it will acquire Cresta, a nine-year-old maker o
 
 **Entities:** [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-as-crowds]] · [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-crowdstri]] · [[2026-06-15-trending-salesforce-to-acquire-ai-customer-service-firm-fin]] · [[2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b]] · [[2026-08-06-omilia-raises-67-million-to-scale-ai-customer-support-automa]]
+**Related:** [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-as-crowds]] · [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-crowdstri]] · [[2026-06-15-trending-salesforce-to-acquire-ai-customer-service-firm-fin]] · [[2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b]] · [[2026-12-10-salesforce-in-talks-to-buy-ai-security-startup-noma-security]]
 <!-- graph:end -->

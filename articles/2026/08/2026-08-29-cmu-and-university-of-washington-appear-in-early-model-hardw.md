@@ -21,8 +21,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta
 - 2026-08-29-anthropic-s-mhs-preview-reports-early-lab-and-quantum-comput
+- 2026-12-10-carnegie-mellon-launches-conceptual-research-on-safe-ai-cent
 - 2026-04-20-mit-news-bair-cmu-april-17-19-2026-academic-labs-posted-new
-- 2026-08-27-anthropic-introduces-model-hardware-standard-for-agent-to-ma
 embedding_id: 2026-08-29-cmu-and-university-of-washington-appear-in-early-model-hardw
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Academic labs are part of the early MHS ecosystem, with Carnegie Mellon using th
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta]] · [[2026-08-29-anthropic-s-mhs-preview-reports-early-lab-and-quantum-comput]] · [[2026-04-20-mit-news-bair-cmu-april-17-19-2026-academic-labs-posted-new]] · [[2026-08-27-anthropic-introduces-model-hardware-standard-for-agent-to-ma]]
+**Related:** [[2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta]] · [[2026-08-29-anthropic-s-mhs-preview-reports-early-lab-and-quantum-comput]] · [[2026-12-10-carnegie-mellon-launches-conceptual-research-on-safe-ai-cent]] · [[2026-04-20-mit-news-bair-cmu-april-17-19-2026-academic-labs-posted-new]]
 <!-- graph:end -->

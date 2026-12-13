@@ -1,30 +1,26 @@
 ---
 type: entity-hub
 hub: Tesla
-member_count: 77
+member_count: 73
 ---
 
 # Tesla
 
-> Auto-generated entity hub. 77 connected article(s).
+> Auto-generated entity hub. 73 connected article(s).
 
-- `2026-12-07` [[2026-12-07-december-7-2026-neurips-blog|[December 7, 2026] · [NeurIPS Blog]]]
-- `2026-12-07` [[2026-12-07-december-7-2026-dealbook-2|[December 7, 2026] · [DealBook]]]
+- `2026-12-09` [[2026-12-09-rivian-unveils-d2-robotaxi-for-uber-and-brings-anthropic-s-c|Rivian Unveils D2 Robotaxi for Uber and Brings Anthropic's Claude to Its AI Assistant]]
 - `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
 - `2026-12-02` [[2026-12-02-tesla-scraps-its-ai4-5-self-driving-chip-after-memory-bandwi|Tesla scraps its AI4.5 self-driving chip after memory bandwidth problems]]
 - `2026-12-02` [[2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex-an|Musk's Terafab chip venture blurs the line between SpaceX and Tesla as delays threaten its timeline]]
 - `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
-- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
-- `2026-11-30` [[2026-11-30-november-29-2026-the-wall-street-journal|[November 29, 2026] · [The Wall Street Journal]]]
 - `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
 - `2026-11-29` [[2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merger|SpaceX and Tesla reportedly close in on an all-stock merger that would unite Musk's AI and robotics ambitions]]
 - `2026-11-15` [[2026-11-15-south-korea-s-top-tax-exam-scorer-admits-cheating-with-ai-da|South Korea's top tax-exam scorer admits cheating with AI days before the national college entrance exam]]
 - `2026-11-15` [[2026-11-15-select-customers-can-now-pre-order-the-29-990-cybercab-for-p|Select customers can now pre-order the $29,990 Cybercab for personal use, with delivery estimated for December 2026 in…]]
 - `2026-11-14` [[2026-11-14-tesla-opens-cybercab-pre-orders-for-personal-use-limited-to|Tesla opens Cybercab pre-orders for personal use, limited to robotaxi geofences with a $299 monthly fee]]
 - `2026-11-13` [[2026-11-13-xai-lays-off-most-of-the-grok-imagine-video-generation-team|xAI lays off most of the Grok Imagine video-generation team]]
-- `2026-11-13` [[2026-11-13-november-12-2026-wall-street-journal|[November 12, 2026] · [Wall Street Journal]]]
 - `2026-11-12` [[2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti|SpaceX's AI arm plans $74 billion of data centers while cutting most of the Grok video team]]
 - `2026-11-08` [[2026-11-08-agility-robotics-is-the-first-us-humanoid-robot-company-to-g|Agility Robotics is the first US humanoid robot company to go public, and it is still far from profitable]]
 - `2026-11-02` [[2026-11-02-an-independent-developer-released-qwengpu-mit-license-which|An independent developer released qwenGPU (MIT license), which adds 45 compiler-generated, untrained layers to…]]

@@ -26,7 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-08-google-launches-nano-banana-3-with-layer-decomposition-and-e
 - 2026-12-08-google-ships-nano-banana-3-for-layer-level-image-editing-and
-- 2026-12-09-december-8-2026-meta
+- 2026-12-08-google-launches-nano-banana-3-image-model-in-gemini-and-sear
 - 2026-10-06-google-s-nano-banana-2-1-improves-image-generation-economics
 embedding_id: 2026-12-08-google-launches-nano-banana-3-an-image-model-built-for-preci
 event_name: ''
@@ -41,5 +41,5 @@ Google DeepMind's new image model can isolate and edit a single object without c
 
 **Entities:** [[Adobe]] · [[Google]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-12-08-google-launches-nano-banana-3-with-layer-decomposition-and-e]] · [[2026-12-08-google-ships-nano-banana-3-for-layer-level-image-editing-and]] · [[2026-12-09-december-8-2026-meta]] · [[2026-10-06-google-s-nano-banana-2-1-improves-image-generation-economics]]
+**Related:** [[2026-12-08-google-launches-nano-banana-3-with-layer-decomposition-and-e]] · [[2026-12-08-google-ships-nano-banana-3-for-layer-level-image-editing-and]] · [[2026-12-08-google-launches-nano-banana-3-image-model-in-gemini-and-sear]] · [[2026-10-06-google-s-nano-banana-2-1-improves-image-generation-economics]]
 <!-- graph:end -->

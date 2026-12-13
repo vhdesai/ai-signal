@@ -25,7 +25,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon
-- 2026-12-04-december-4-2026-ap
+- 2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce
+- 2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g
 - 2026-08-12-ai-pioneers-argue-for-keeping-ai-open-as-safety-concerns-mou
 - 2026-09-27-anthropic-and-openai-sound-the-alarm-on-ai-safety-and-seek-t
 embedding_id: 2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res
@@ -41,5 +42,5 @@ With representatives from Google DeepMind, Nvidia, OpenAI and Anthropic present,
 
 **Entities:** [[Anthropic]] · [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon]] · [[2026-12-04-december-4-2026-ap]] · [[2026-08-12-ai-pioneers-argue-for-keeping-ai-open-as-safety-concerns-mou]] · [[2026-09-27-anthropic-and-openai-sound-the-alarm-on-ai-safety-and-seek-t]]
+**Related:** [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon]] · [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce]] · [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]] · [[2026-08-12-ai-pioneers-argue-for-keeping-ai-open-as-safety-concerns-mou]] · [[2026-09-27-anthropic-and-openai-sound-the-alarm-on-ai-safety-and-seek-t]]
 <!-- graph:end -->

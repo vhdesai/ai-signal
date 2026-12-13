@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-pentagon-picks-anduril-palantir-and-spacex-as-winners-of-aut
 - 2026-07-11-helsing-s-next-innovation-sits-on-a-sunbaked-airfield-90-min
 embedding_id: 2026-07-20-anduril-and-archer-unveil-thunder-a-jointly-developed-autono
 event_name: ''
@@ -33,5 +34,5 @@ Anduril and Archer unveiled Thunder at Farnborough — a Group 5 autonomous atta
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-11-helsing-s-next-innovation-sits-on-a-sunbaked-airfield-90-min]]
+**Related:** [[2026-12-11-pentagon-picks-anduril-palantir-and-spacex-as-winners-of-aut]] · [[2026-07-11-helsing-s-next-innovation-sits-on-a-sunbaked-airfield-90-min]]
 <!-- graph:end -->

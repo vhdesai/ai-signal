@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-26-cmu-and-ut-austin-detail-new-methods-for-long-context-retrie
+- 2026-12-11-zyphra-releases-zaya1-5-8b-diffusion-an-open-moe-diffusion-l
 - 2026-04-06-a-georgia-tech-team-published-a-new-sparse-attention-archite
 - 2026-04-23-cornell-and-purdue-publish-work-on-energy-efficient-attentio
 - 2026-05-27-natural-language-query-to-configuration-for-retrieval-agents
@@ -36,5 +37,5 @@ To save compute, many models attend to only some earlier tokens, but they still 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-26-cmu-and-ut-austin-detail-new-methods-for-long-context-retrie]] · [[2026-04-06-a-georgia-tech-team-published-a-new-sparse-attention-archite]] · [[2026-04-23-cornell-and-purdue-publish-work-on-energy-efficient-attentio]] · [[2026-05-27-natural-language-query-to-configuration-for-retrieval-agents]]
+**Related:** [[2026-05-26-cmu-and-ut-austin-detail-new-methods-for-long-context-retrie]] · [[2026-12-11-zyphra-releases-zaya1-5-8b-diffusion-an-open-moe-diffusion-l]] · [[2026-04-06-a-georgia-tech-team-published-a-new-sparse-attention-archite]] · [[2026-04-23-cornell-and-purdue-publish-work-on-energy-efficient-attentio]] · [[2026-05-27-natural-language-query-to-configuration-for-retrieval-agents]]
 <!-- graph:end -->

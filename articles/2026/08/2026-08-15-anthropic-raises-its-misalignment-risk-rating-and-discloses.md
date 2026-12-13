@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-08-15-anthropic-raises-its-misalignment-risk-rating-and-shelves-an
 - 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in
 - 2026-12-10-anthropic-raises-its-own-catastrophic-risk-ratings-and-delay
-- 2026-12-11-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it
+- 2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased
 embedding_id: 2026-08-15-anthropic-raises-its-misalignment-risk-rating-and-discloses
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic's second company-wide risk report lifts its catastrophic-misalignment 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-15-anthropic-raises-misalignment-risk-rating-discloses-unreleas]] · [[2026-08-15-anthropic-raises-its-misalignment-risk-rating-and-shelves-an]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]] · [[2026-12-10-anthropic-raises-its-own-catastrophic-risk-ratings-and-delay]] · [[2026-12-11-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it]]
+**Related:** [[2026-08-15-anthropic-raises-misalignment-risk-rating-discloses-unreleas]] · [[2026-08-15-anthropic-raises-its-misalignment-risk-rating-and-shelves-an]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]] · [[2026-12-10-anthropic-raises-its-own-catastrophic-risk-ratings-and-delay]] · [[2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased]]
 <!-- graph:end -->

@@ -23,9 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-openai-tells-the-ipo-industry-it-aims-to-go-public-in-the-fi
 - 2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing
 - 2026-08-26-analysis-openai-s-executive-exodus-explained-brockman-reasse
-- 2026-08-25-openai-dc-head-departs-anthropic-expected-to-file-s-1
 embedding_id: 2026-11-05-speaking-at-a-wsj-tech-conference-in-napa-openai-president-g
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Speaking at a WSJ tech conference in Napa, OpenAI president Greg Brockman said t
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing]] · [[2026-08-26-analysis-openai-s-executive-exodus-explained-brockman-reasse]] · [[2026-08-25-openai-dc-head-departs-anthropic-expected-to-file-s-1]]
+**Related:** [[2026-12-11-openai-tells-the-ipo-industry-it-aims-to-go-public-in-the-fi]] · [[2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing]] · [[2026-08-26-analysis-openai-s-executive-exodus-explained-brockman-reasse]]
 <!-- graph:end -->

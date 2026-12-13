@@ -26,9 +26,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide
+- 2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m
 - 2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it
 - 2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent
-- 2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r
 embedding_id: 2026-12-09-google-opens-its-gemini-work-agent-to-businesses-worldwide-a
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Sundar Pichai announced global availability of Google's Gemini agent for work, p
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide]] · [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]] · [[2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r]]
+**Related:** [[2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]]
 <!-- graph:end -->

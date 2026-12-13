@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-05-18-new-cornell-ai-initiative-opens-community-centered-ai-three
 - 2026-08-28-cornell-what-happened-when-we-put-ai-to-work
 - 2026-12-03-cornell-funds-ai-society-seed-grants
+- 2026-12-09-cornell-led-pnas-study-finds-human-ai-teams-best-balance-cre
 - 2026-05-27-princeton-s-sanjeev-arora-headlines-cornell-tech-frontiers-o
-- 2026-05-27-cornell-tech-hosts-inaugural-frontiers-of-ai-summit
 embedding_id: 2026-05-22-cornell-ai-initiative-hosts-civic-leaders-summit-on-ai-gover
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Cornell University's AI Initiative convened civic and technology leaders for a f
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-05-18-new-cornell-ai-initiative-opens-community-centered-ai-three]] · [[2026-08-28-cornell-what-happened-when-we-put-ai-to-work]] · [[2026-12-03-cornell-funds-ai-society-seed-grants]] · [[2026-05-27-princeton-s-sanjeev-arora-headlines-cornell-tech-frontiers-o]] · [[2026-05-27-cornell-tech-hosts-inaugural-frontiers-of-ai-summit]]
+**Related:** [[2026-05-18-new-cornell-ai-initiative-opens-community-centered-ai-three]] · [[2026-08-28-cornell-what-happened-when-we-put-ai-to-work]] · [[2026-12-03-cornell-funds-ai-society-seed-grants]] · [[2026-12-09-cornell-led-pnas-study-finds-human-ai-teams-best-balance-cre]] · [[2026-05-27-princeton-s-sanjeev-arora-headlines-cornell-tech-frontiers-o]]
 <!-- graph:end -->

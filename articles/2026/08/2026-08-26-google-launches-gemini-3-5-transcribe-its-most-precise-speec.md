@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model
+- 2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp
 - 2026-08-26-google-deepmind-ships-gemini-3-5-transcribe-with-2-6-word-er
 - 2026-12-10-google-launches-gemini-transcribe-speech-models-and-thinking
-- 2026-08-26-google-releases-gemini-3-5-transcribe-for-streaming-speech-t
 embedding_id: 2026-08-26-google-launches-gemini-3-5-transcribe-its-most-precise-speec
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google introduced Gemini 3.5 Transcribe, a speech-to-text model it says is subst
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model]] · [[2026-08-26-google-deepmind-ships-gemini-3-5-transcribe-with-2-6-word-er]] · [[2026-12-10-google-launches-gemini-transcribe-speech-models-and-thinking]] · [[2026-08-26-google-releases-gemini-3-5-transcribe-for-streaming-speech-t]]
+**Related:** [[2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model]] · [[2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp]] · [[2026-08-26-google-deepmind-ships-gemini-3-5-transcribe-with-2-6-word-er]] · [[2026-12-10-google-launches-gemini-transcribe-speech-models-and-thinking]]
 <!-- graph:end -->

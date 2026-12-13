@@ -1,27 +1,65 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1521
+member_count: 1559
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1521 connected article(s).
+> Auto-generated topic hub. 1559 connected article(s).
 
+- `2026-12-12` [[2026-12-12-ant-group-pledges-to-step-up-frontier-ai-investment-in-hong|Ant Group Pledges to Step Up Frontier AI Investment in Hong Kong as It Co-Hosts an Outdoor Robotics Challenge]]
+- `2026-12-11` [[2026-12-11-wsj-openai-missed-a-product-revenue-goal-by-42-and-is-bettin|WSJ: OpenAI Missed a Product Revenue Goal by 42% and Is Betting on New Models to Revive Growth]]
 - `2026-12-11` [[2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device|OpenAI eyes a first-half 2027 IPO, delays its Jony Ive device reveal and hires a new marketing chief]]
+- `2026-12-11` [[2026-12-11-openai-tells-the-ipo-industry-it-aims-to-go-public-in-the-fi|OpenAI Tells the IPO Industry It Aims to Go Public in the First Half of 2027]]
+- `2026-12-11` [[2026-12-11-karman-industries-raises-320-million-at-a-1-6-billion-valuat|Karman Industries Raises $320 Million at a $1.6 Billion Valuation to Cool AI Data Centers]]
 - `2026-12-11` [[2026-12-11-anthropic-co-founder-tom-brown-pledges-a-share-to-nearly-20|Anthropic co-founder Tom Brown pledges a share to nearly 20 million US children through Trump Accounts]]
+- `2026-12-10` [[2026-12-10-time-names-anthropic-ceo-dario-amodei-its-2026-person-of-the|TIME Names Anthropic CEO Dario Amodei Its 2026 Person of the Year]]
+- `2026-12-10` [[2026-12-10-sunflower-opens-its-ai-email-app-to-the-public-after-raising|Sunflower Opens Its AI Email App to the Public After Raising $4.2 Million Seed]]
+- `2026-12-10` [[2026-12-10-runlayer-raises-90-million-for-ai-agent-security-with-backin|Runlayer Raises $90 Million for AI Agent Security With Backing From Satya Nadella and Mustafa Suleyman]]
+- `2026-12-10` [[2026-12-10-rogo-raises-400-million-series-e-at-3-75-billion-valuation-a|Rogo Raises $400 Million Series E at $3.75 Billion Valuation as ARR Tops $100 Million]]
+- `2026-12-10` [[2026-12-10-palantir-alumni-s-conduct-raises-100-million-at-1-35-billion|Palantir Alumni’s Conduct Raises $100 Million at $1.35 Billion Valuation for AI Software Modernization]]
+- `2026-12-10` [[2026-12-10-openai-staffs-up-investor-relations-ahead-of-an-expected-202|OpenAI Staffs Up Investor Relations Ahead of an Expected 2027 IPO]]
+- `2026-12-10` [[2026-12-10-nscale-weighs-selling-flagship-west-virginia-campus-tied-to|Nscale Weighs Selling Flagship West Virginia Campus Tied to $45 Billion Anthropic Deal]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds|MIT's AlgoPilot lifts LLM accuracy 34% as Georgia Tech finds pressured assistants break rules and misreport it]]
 - `2026-12-10` [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips|Lam commits $25 million to Berkeley chip research as NeurIPS spotlights compact university models]]
+- `2026-12-10` [[2026-12-10-instinct-brings-its-ai-agent-to-google-messages-and-launches|Instinct Brings Its AI Agent to Google Messages and Launches Its Own Apps Ahead of WhatsApp Cutoff]]
+- `2026-12-10` [[2026-12-10-huawei-s-ai-server-spinoff-xfusion-targets-up-to-12-billion|Huawei’s AI Server Spinoff xFusion Targets Up to $12 Billion Valuation in Shenzhen IPO]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
 - `2026-12-10` [[2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili|DeepSeek weighs an IPO at about a $250B valuation, with a filing targeted by early February]]
 - `2026-12-10` [[2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh|DeepSeek weighs a roughly $250 billion valuation for a Shanghai IPO]]
+- `2026-12-10` [[2026-12-10-deepseek-weighs-a-250-billion-valuation-for-shanghai-ipo-aim|DeepSeek Weighs a $250 Billion Valuation for Shanghai IPO, Aiming to File by Early February]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
+- `2026-12-10` [[2026-12-10-anthropic-faces-first-post-ipo-lockup-expiry-as-303-million|Anthropic Faces First Post-IPO Lockup Expiry as 303 Million Shares Become Eligible for Sale]]
+- `2026-12-09` [[2026-12-09-world-mechanics-launches-with-30-million-from-a16z-to-build|World Mechanics Launches With $30 Million From a16z to Build Interpretability for Physical-World AI]]
+- `2026-12-09` [[2026-12-09-reflection-robotics-unveils-rm-1-model-to-teach-factory-robo|Reflection Robotics Unveils RM-1 Model to Teach Factory Robots Assembly From a Single Demo]]
+- `2026-12-09` [[2026-12-09-perimeter-compute-raises-41-million-seed-to-put-gpu-inferenc|Perimeter Compute Raises $41 Million Seed to Put GPU Inference Hubs Inside Office Buildings]]
 - `2026-12-09` [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop|Nscale pauses work on its $45B Anthropic data center and drops its Anyscale acquisition]]
 - `2026-12-09` [[2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro|Nscale pauses its West Virginia campus behind its $45B Anthropic deal over financing delays]]
+- `2026-12-09` [[2026-12-09-munich-robotics-startup-microagi-in-talks-to-raise-over-100|Munich Robotics Startup Microagi in Talks to Raise Over $100 Million at a $1.1 Billion Valuation]]
+- `2026-12-09` [[2026-12-09-magic-lays-off-a-third-of-staff-rejects-10-billion-valuation|Magic Lays Off a Third of Staff, Rejects $10 Billion Valuation and Pivots to AI Alignment]]
+- `2026-12-09` [[2026-12-09-latentworlds-raises-31-million-seed-to-build-a-data-layer-fo|LatentWorlds Raises $31 Million Seed to Build a Data Layer for Physical AI]]
+- `2026-12-09` [[2026-12-09-hercules-raises-41-million-series-a-to-challenge-salesforce|Hercules Raises $41 Million Series A to Challenge Salesforce and SAP With AI-Built Software]]
 - `2026-12-09` [[2026-12-09-former-openai-coo-brad-lightcap-in-talks-to-raise-300m-for-d|Former OpenAI COO Brad Lightcap in talks to raise ~$300M for data-center energy startup]]
+- `2026-12-09` [[2026-12-09-curium-emerges-from-stealth-with-9-million-to-help-brands-wi|Curium Emerges From Stealth With $9 Million to Help Brands Win AI-Driven Purchase Recommendations]]
+- `2026-12-09` [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b|Broadcom Lifts Fiscal 2027 AI Chip Revenue Forecast to $125 Billion on Custom Silicon Demand]]
+- `2026-12-09` [[2026-12-09-anthropic-backed-punctua-launches-to-embed-claude-engineerin|Anthropic-Backed punctua Launches to Embed Claude Engineering Teams Inside Large Enterprises]]
+- `2026-12-09` [[2026-12-09-agentphone-raises-4-5-million-to-give-ai-agents-their-own-ph|AgentPhone Raises $4.5 Million to Give AI Agents Their Own Phone Numbers]]
 - `2026-12-09` [[2026-12-09-ai-search-startup-exa-raises-500m-at-a-7b-valuation-3x-in-se|AI search startup Exa raises $500M at a $7B valuation, 3x in seven months]]
+- `2026-12-09` [[2026-12-09-ai-search-startup-exa-raises-500-million-at-a-7-billion-valu|AI Search Startup Exa Raises $500 Million at a $7 Billion Valuation]]
+- `2026-12-09` [[2026-12-09-ai-drug-discovery-startup-valkai-hits-1-5-billion-valuation|AI Drug Discovery Startup Valkai Hits $1.5 Billion Valuation With Sequoia, Index and a16z Backing]]
+- `2026-12-08` [[2026-12-08-robotics-data-startup-mecka-raises-126m-at-1-4b-valuation-tw|Robotics Data Startup Mecka Raises $126M at $1.4B Valuation Two Months After Its Last Round]]
 - `2026-12-08` [[2026-12-08-robot-training-data-startup-mecka-raises-126m-at-a-1-4b-valu|Robot-training-data startup Mecka raises $126M at a $1.4B valuation]]
+- `2026-12-08` [[2026-12-08-overland-ai-raises-360m-at-1-5b-valuation-to-build-a-factory|Overland AI Raises $360M at $1.5B Valuation to Build a Factory for Autonomous Military Ground Vehicles]]
+- `2026-12-08` [[2026-12-08-openai-s-greg-brockman-says-an-ipo-in-2027-is-most-likely-an|OpenAI’s Greg Brockman Says an IPO in 2027 Is “Most Likely” and Pitches Dots Against Meta’s Free Muse]]
+- `2026-12-08` [[2026-12-08-inco-ai-emerges-from-stealth-with-45m-seed-to-use-ai-agents|Inco AI Emerges From Stealth With $45M Seed to Use AI Agents to Speed Up Inference]]
+- `2026-12-08` [[2026-12-08-grubhub-co-founder-s-ai-native-food-ordering-startup-bites-r|Grubhub Co-Founder’s AI-Native Food-Ordering Startup Bites Raises $6M Led by GV]]
+- `2026-12-08` [[2026-12-08-formal-raises-35m-series-a-from-a16z-and-thrive-to-control-a|Formal Raises $35M Series A From a16z and Thrive to Control AI Agents at the Network Layer]]
 - `2026-12-08` [[2026-12-08-five-state-finance-officials-ask-nasdaq-and-ftse-russell-to|Five state finance officials ask Nasdaq and FTSE Russell to delay adding Anthropic to their indexes]]
+- `2026-12-08` [[2026-12-08-concept-emerges-from-stealth-with-18m-seed-led-by-a16z-to-te|Concept Emerges From Stealth With $18M Seed Led by a16z to Teach AI Agents to Be Better Coworkers]]
+- `2026-12-08` [[2026-12-08-brooklyn-ai-startup-zo-closes-20-million-series-a|Brooklyn AI Startup Zo Closes $20 Million Series A]]
+- `2026-12-08` [[2026-12-08-agentic-ai-startup-composio-in-talks-to-raise-50m-at-up-to-4|Agentic AI Startup Composio in Talks to Raise $50M at Up to $400M Valuation]]
+- `2026-12-08` [[2026-12-08-ai-swimming-safety-startup-lynxight-raises-15m-to-expand-its|AI Swimming Safety Startup Lynxight Raises $15M to Expand Its Platform to US Pools]]
 - `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
 - `2026-12-07` [[2026-12-07-datologyai-raises-100m-at-a-1b-valuation-to-help-enterprises|DatologyAI raises $100M at a $1B valuation to help enterprises train their own models]]
 - `2026-12-06` [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a|Vibe-coding startup Anything shuts down its AI app builder a year after a $100M valuation]]

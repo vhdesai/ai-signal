@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-01-afterquery-becomes-y-combinator-s-fastest-ever-unicorn-at-a
 - 2026-12-09-ai-search-startup-exa-raises-500m-at-a-7b-valuation-3x-in-se
+- 2026-12-09-ai-search-startup-exa-raises-500-million-at-a-7-billion-valu
 - 2026-09-02-enterprise-ai-startup-wonderful-raises-550m-at-a-5-billion-v
 embedding_id: 2026-09-15-aeo-startup-profound-hits-unicorn-status-with-180m-series-d
 event_name: ''
@@ -38,5 +39,5 @@ Profound, an Answer Engine Optimization (AEO) startup, raised a $180M Series D a
 
 **Entities:** [[Perplexity]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-01-afterquery-becomes-y-combinator-s-fastest-ever-unicorn-at-a]] · [[2026-12-09-ai-search-startup-exa-raises-500m-at-a-7b-valuation-3x-in-se]] · [[2026-09-02-enterprise-ai-startup-wonderful-raises-550m-at-a-5-billion-v]]
+**Related:** [[2026-09-01-afterquery-becomes-y-combinator-s-fastest-ever-unicorn-at-a]] · [[2026-12-09-ai-search-startup-exa-raises-500m-at-a-7b-valuation-3x-in-se]] · [[2026-12-09-ai-search-startup-exa-raises-500-million-at-a-7-billion-valu]] · [[2026-09-02-enterprise-ai-startup-wonderful-raises-550m-at-a-5-billion-v]]
 <!-- graph:end -->

@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates
 - 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
+- 2026-12-11-dell-shares-fall-9-as-investors-weigh-nvidia-s-shift-to-rent
 - 2026-06-01-dell-s-ai-server-surge-underscores-enterprise-demand-for-com
-- 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it
 embedding_id: 2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Dell's third-quarter revenue more than doubled to $54.9 billion as AI server rev
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates]] · [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]] · [[2026-06-01-dell-s-ai-server-surge-underscores-enterprise-demand-for-com]] · [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it]]
+**Related:** [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates]] · [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]] · [[2026-12-11-dell-shares-fall-9-as-investors-weigh-nvidia-s-shift-to-rent]] · [[2026-06-01-dell-s-ai-server-surge-underscores-enterprise-demand-for-com]]
 <!-- graph:end -->

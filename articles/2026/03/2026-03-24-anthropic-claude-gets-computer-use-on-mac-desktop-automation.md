@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-03-24-anthropic-has-launched-computer-use-capabilities-inside-clau
 - 2026-11-24-claude-artifacts-become-installable-mac-and-windows-apps
+- 2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo
 - 2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and
 - 2026-07-07-anthropic-brings-claude-cowork-to-mobile-and-web
-- 2026-08-27-anthropic-adds-a-native-browser-to-the-claude-cowork-desktop
 embedding_id: 2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic's Computer Use feature — in research preview for Claude Pro and Max 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-03-24-anthropic-has-launched-computer-use-capabilities-inside-clau]] · [[2026-11-24-claude-artifacts-become-installable-mac-and-windows-apps]] · [[2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and]] · [[2026-07-07-anthropic-brings-claude-cowork-to-mobile-and-web]] · [[2026-08-27-anthropic-adds-a-native-browser-to-the-claude-cowork-desktop]]
+**Related:** [[2026-03-24-anthropic-has-launched-computer-use-capabilities-inside-clau]] · [[2026-11-24-claude-artifacts-become-installable-mac-and-windows-apps]] · [[2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo]] · [[2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and]] · [[2026-07-07-anthropic-brings-claude-cowork-to-mobile-and-web]]
 <!-- graph:end -->

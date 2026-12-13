@@ -1,19 +1,24 @@
 ---
 type: entity-hub
 hub: Mistral
-member_count: 321
+member_count: 326
 ---
 
 # Mistral
 
-> Auto-generated entity hub. 321 connected article(s).
+> Auto-generated entity hub. 326 connected article(s).
 
+- `2026-12-12` [[2026-12-12-mistral-warns-european-lawmakers-against-relying-on-imported|Mistral Warns European Lawmakers Against Relying on Imported AI and Big Tech Infrastructure]]
+- `2026-12-12` [[2026-12-12-eu-launches-15-million-ai-cybersecurity-grand-challenge-focu|EU Launches €15 Million AI Cybersecurity Grand Challenge Focused on Vulnerability Remediation]]
+- `2026-12-10` [[2026-12-10-macron-calls-for-existential-ai-era-military-overhaul-and-ur|Macron Calls for ‘Existential’ AI-Era Military Overhaul and Urges Europe to Rally Behind Mistral]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
+- `2026-12-10` [[2026-12-10-ccdh-finds-seven-leading-ai-image-generators-produced-antise|CCDH Finds Seven Leading AI Image Generators Produced Antisemitic Imagery in at Least 75% of Tests]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
+- `2026-12-08` [[2026-12-08-tcs-becomes-first-systems-integrator-to-build-solutions-with|TCS Becomes First Systems Integrator to Build Solutions With Mistral’s Crash Dynamics Physics AI Model]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]

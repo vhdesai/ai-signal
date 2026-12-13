@@ -22,8 +22,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl
 - 2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across
-- 2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at
 embedding_id: 2026-11-04-agent-security-consolidates-palo-alto-networks-in-talks-to-b
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Palo Alto Networks is in talks to buy Clutch Security, a three-year-old Israeli 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across]] · [[2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at]]
+**Related:** [[2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl]] · [[2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across]]
 <!-- graph:end -->

@@ -21,14 +21,13 @@ themes:
 - infrastructure-investments
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-nvidia-will-keep-ownership-of-ai-systems-supplied-to-regiona
 related_article_ids:
 - 2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl
 - 2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv
 - 2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c
 - 2026-06-24-nvidia-s-huang-calls-smuggled-chip-data-centers-a-dead-end-s
-- 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 embedding_id: 2026-12-10-nvidia-will-keep-ownership-of-systems-it-supplies-to-oversea
 event_name: ''
 ---
@@ -42,5 +41,6 @@ In a classified House Intelligence Committee hearing, Jensen Huang apologized an
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl]] · [[2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv]] · [[2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c]] · [[2026-06-24-nvidia-s-huang-calls-smuggled-chip-data-centers-a-dead-end-s]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]]
+**Canonical:** [[2026-12-10-nvidia-will-keep-ownership-of-ai-systems-supplied-to-regiona]]
+**Related:** [[2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl]] · [[2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv]] · [[2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c]] · [[2026-06-24-nvidia-s-huang-calls-smuggled-chip-data-centers-a-dead-end-s]]
 <!-- graph:end -->

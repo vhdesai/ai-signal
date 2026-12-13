@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-google-adds-seven-connected-apps-to-gemini-taking-its-catalo
 - 2026-08-11-gemini-app-crosses-1-billion-monthly-active-users
 - 2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan
-- 2026-11-10-google-cloud-launches-gemini-for-healthcare-with-hca-highmar
 embedding_id: 2026-12-10-gemini-passes-70-connected-apps-with-apple-health-integratio
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Google says Gemini now has more than 70 connected apps. New additions include Re
 
 **Entities:** [[Apple]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-11-gemini-app-crosses-1-billion-monthly-active-users]] · [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]] · [[2026-11-10-google-cloud-launches-gemini-for-healthcare-with-hca-highmar]]
+**Related:** [[2026-12-10-google-adds-seven-connected-apps-to-gemini-taking-its-catalo]] · [[2026-08-11-gemini-app-crosses-1-billion-monthly-active-users]] · [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]]
 <!-- graph:end -->

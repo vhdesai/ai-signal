@@ -23,7 +23,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs
+canonical_article_id: 2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b
 related_article_ids: []
 embedding_id: 2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo
 event_name: ''
@@ -38,5 +38,5 @@ Fiscal Q4 revenue was $35.4B, up 97%, and AI semiconductor revenue was $22.3B. Q
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs]]
+**Canonical:** [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b]]
 <!-- graph:end -->

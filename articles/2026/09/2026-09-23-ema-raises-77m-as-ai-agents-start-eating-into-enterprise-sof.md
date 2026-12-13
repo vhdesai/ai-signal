@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-ai-search-startup-exa-raises-500-million-at-a-7-billion-valu
 - 2026-05-04-trendingsierra-raises-950m-as-enterprise-ai-competition-inte
 - 2026-07-29-encore-ai-raises-30-million-for-agents-that-learn-from-custo
 - 2026-09-01-air-emerges-from-stealth-with-50m-to-police-the-ai-agent-sof
-- 2026-07-08-prime-intellect-and-ollama-funding-point-to-enterprise-contr
 embedding_id: 2026-09-23-ema-raises-77m-as-ai-agents-start-eating-into-enterprise-sof
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Ema, which deploys teams of AI agents to automate corporate processes across HR,
 
 **Entities:** [[Google]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-04-trendingsierra-raises-950m-as-enterprise-ai-competition-inte]] · [[2026-07-29-encore-ai-raises-30-million-for-agents-that-learn-from-custo]] · [[2026-09-01-air-emerges-from-stealth-with-50m-to-police-the-ai-agent-sof]] · [[2026-07-08-prime-intellect-and-ollama-funding-point-to-enterprise-contr]]
+**Related:** [[2026-12-09-ai-search-startup-exa-raises-500-million-at-a-7-billion-valu]] · [[2026-05-04-trendingsierra-raises-950m-as-enterprise-ai-competition-inte]] · [[2026-07-29-encore-ai-raises-30-million-for-agents-that-learn-from-custo]] · [[2026-09-01-air-emerges-from-stealth-with-50m-to-police-the-ai-agent-sof]]
 <!-- graph:end -->

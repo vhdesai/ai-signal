@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch
+- 2026-12-10-anthropic-economists-say-ai-could-vastly-surpass-the-best-hu
 - 2026-08-01-the-anthropic-institute-published-an-analysis-arguing-that-a
 - 2026-11-05-metr-estimates-ai-help-is-roughly-doubling-the-pace-of-anthr
 - 2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode
@@ -39,5 +40,5 @@ An Anthropic research team estimates that AI may now be roughly doubling the com
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch]] · [[2026-08-01-the-anthropic-institute-published-an-analysis-arguing-that-a]] · [[2026-11-05-metr-estimates-ai-help-is-roughly-doubling-the-pace-of-anthr]] · [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode]]
+**Related:** [[2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch]] · [[2026-12-10-anthropic-economists-say-ai-could-vastly-surpass-the-best-hu]] · [[2026-08-01-the-anthropic-institute-published-an-analysis-arguing-that-a]] · [[2026-11-05-metr-estimates-ai-help-is-roughly-doubling-the-pace-of-anthr]] · [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode]]
 <!-- graph:end -->

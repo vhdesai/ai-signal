@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove
+- 2026-12-10-virginia-governor-spanberger-proposes-ai-package-including-e
 - 2026-09-13-two-year-law-school-study-banning-ai-in-the-classroom-leaves
 - 2026-03-31-white-house-ai-framework-vs-state-regulations-california-and
 - 2026-05-22-china-advances-comprehensive-ai-legislation-as-us-regulatory
-- 2026-06-04-bipartisan-great-american-ai-act-proposes-federal-governance
 embedding_id: 2026-05-05-virginia-s-joint-legislative-audit-and-review-commission-jla
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Virginia's Joint Legislative Audit and Review Commission (JLARC) began a year-lo
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove]] · [[2026-09-13-two-year-law-school-study-banning-ai-in-the-classroom-leaves]] · [[2026-03-31-white-house-ai-framework-vs-state-regulations-california-and]] · [[2026-05-22-china-advances-comprehensive-ai-legislation-as-us-regulatory]] · [[2026-06-04-bipartisan-great-american-ai-act-proposes-federal-governance]]
+**Related:** [[2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove]] · [[2026-12-10-virginia-governor-spanberger-proposes-ai-package-including-e]] · [[2026-09-13-two-year-law-school-study-banning-ai-in-the-classroom-leaves]] · [[2026-03-31-white-house-ai-framework-vs-state-regulations-california-and]] · [[2026-05-22-china-advances-comprehensive-ai-legislation-as-us-regulatory]]
 <!-- graph:end -->

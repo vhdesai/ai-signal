@@ -25,6 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-03-this-geoai-workflow-is-valuable-as-a-concrete-example-of-how
 - 2026-11-14-at-a-fort-knox-exercise-last-month-under-darpa-s-racer-progr
+- 2026-12-10-sakana-ai-open-sources-autosim-agents-that-write-readable-ph
 - 2026-09-24-mit-researchers-assess-the-promise-and-peril-of-visual-ai-fo
 - 2026-09-24-mit-senseable-city-lab-publishes-how-ai-sees-the-city-on-the
 embedding_id: 2026-05-12-samsara-launches-ai-powered-ground-intelligence-for-municipa
@@ -39,5 +40,5 @@ Fleet-management firm Samsara unveiled Ground Intelligence, an AI model trained 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-03-this-geoai-workflow-is-valuable-as-a-concrete-example-of-how]] · [[2026-11-14-at-a-fort-knox-exercise-last-month-under-darpa-s-racer-progr]] · [[2026-09-24-mit-researchers-assess-the-promise-and-peril-of-visual-ai-fo]] · [[2026-09-24-mit-senseable-city-lab-publishes-how-ai-sees-the-city-on-the]]
+**Related:** [[2026-08-03-this-geoai-workflow-is-valuable-as-a-concrete-example-of-how]] · [[2026-11-14-at-a-fort-knox-exercise-last-month-under-darpa-s-racer-progr]] · [[2026-12-10-sakana-ai-open-sources-autosim-agents-that-write-readable-ph]] · [[2026-09-24-mit-researchers-assess-the-promise-and-peril-of-visual-ai-fo]] · [[2026-09-24-mit-senseable-city-lab-publishes-how-ai-sees-the-city-on-the]]
 <!-- graph:end -->

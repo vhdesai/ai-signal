@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f
-- 2026-11-13-november-12-2026-ars-technica
-- 2026-10-28-october-29-2026-the-information
+- 2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for
+- 2026-12-08-google-doubles-input-token-prices-for-gemini-4-carbon-and-ar
 - 2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access
 embedding_id: 2026-11-12-new-google-introduces-gemini-4-hydrogen-its-fast-lower-cost
 event_name: ''
@@ -37,5 +37,5 @@ Hydrogen sits below Carbon and Argon and becomes the default model in Search AI 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]] · [[2026-11-13-november-12-2026-ars-technica]] · [[2026-10-28-october-29-2026-the-information]] · [[2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access]]
+**Related:** [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]] · [[2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for]] · [[2026-12-08-google-doubles-input-token-prices-for-gemini-4-carbon-and-ar]] · [[2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access]]
 <!-- graph:end -->

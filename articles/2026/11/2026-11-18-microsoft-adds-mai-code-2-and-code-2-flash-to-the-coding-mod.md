@@ -21,11 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-18-november-17-2026-microsoft-ai
-- 2026-11-17-microsoft-launches-mai-code-2-and-offers-licensed-model-weig
 - 2026-05-31-microsoft-to-unveil-homegrown-mai-models-at-build-2026-inclu
+- 2026-11-17-microsoft-launches-mai-code-2-and-licenses-model-weights-at
+- 2026-12-11-microsoft-s-upcoming-mai-code-2-1-matches-gpt-6-2-astra-on-a
 - 2026-11-17-microsoft-expands-mai-lineup-and-previews-licensed-weights
-- 2026-06-02-microsoft-set-to-debut-in-house-mai-model-family-at-build-20
 embedding_id: 2026-11-18-microsoft-adds-mai-code-2-and-code-2-flash-to-the-coding-mod
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Microsoft is distributing MAI Code 2 and Code 2 Flash through GitHub Copilot, po
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-18-november-17-2026-microsoft-ai]] · [[2026-11-17-microsoft-launches-mai-code-2-and-offers-licensed-model-weig]] · [[2026-05-31-microsoft-to-unveil-homegrown-mai-models-at-build-2026-inclu]] · [[2026-11-17-microsoft-expands-mai-lineup-and-previews-licensed-weights]] · [[2026-06-02-microsoft-set-to-debut-in-house-mai-model-family-at-build-20]]
+**Related:** [[2026-05-31-microsoft-to-unveil-homegrown-mai-models-at-build-2026-inclu]] · [[2026-11-17-microsoft-launches-mai-code-2-and-licenses-model-weights-at]] · [[2026-12-11-microsoft-s-upcoming-mai-code-2-1-matches-gpt-6-2-astra-on-a]] · [[2026-11-17-microsoft-expands-mai-lineup-and-previews-licensed-weights]]
 <!-- graph:end -->

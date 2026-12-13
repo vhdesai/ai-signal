@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-24-new-jersey-issues-record-1-07m-data-center-fine-over-62-unpe
+- 2026-12-09-new-jersey-homeowners-sue-microsoft-over-noise-from-62-unper
+- 2026-12-11-new-jersey-advances-bill-to-fine-ai-companies-up-to-5-millio
 - 2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat
 - 2026-05-15-elon-musk-s-xai-is-reportedly-operating-nearly-50-gas-turbin
-- 2026-11-09-power-and-politics-squeeze-data-centers-used-turbines-a-norw
-- 2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian
 embedding_id: 2026-09-24-new-jersey-fines-ai-data-center-operator-1-07m-over-62-unper
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Jersey’s Department of Environmental Protection assessed a record $1.07M penal
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-24-new-jersey-issues-record-1-07m-data-center-fine-over-62-unpe]] · [[2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat]] · [[2026-05-15-elon-musk-s-xai-is-reportedly-operating-nearly-50-gas-turbin]] · [[2026-11-09-power-and-politics-squeeze-data-centers-used-turbines-a-norw]] · [[2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian]]
+**Related:** [[2026-09-24-new-jersey-issues-record-1-07m-data-center-fine-over-62-unpe]] · [[2026-12-09-new-jersey-homeowners-sue-microsoft-over-noise-from-62-unper]] · [[2026-12-11-new-jersey-advances-bill-to-fine-ai-companies-up-to-5-millio]] · [[2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat]] · [[2026-05-15-elon-musk-s-xai-is-reportedly-operating-nearly-50-gas-turbin]]
 <!-- graph:end -->

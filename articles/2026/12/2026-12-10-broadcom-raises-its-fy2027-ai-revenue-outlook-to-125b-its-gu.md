@@ -23,10 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs
+- 2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b
 - 2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui
 - 2026-09-02-broadcom-posts-record-quarter-on-custom-ai-accelerators-guid
-- 2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai
 embedding_id: 2026-12-10-broadcom-raises-its-fy2027-ai-revenue-outlook-to-125b-its-gu
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Broadcom’s fiscal Q4 revenue rose 97% to $35.4B, and AI semiconductor revenue 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-09-02-broadcom-posts-record-quarter-on-custom-ai-accelerators-guid]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]]
+**Related:** [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-09-02-broadcom-posts-record-quarter-on-custom-ai-accelerators-guid]]
 <!-- graph:end -->

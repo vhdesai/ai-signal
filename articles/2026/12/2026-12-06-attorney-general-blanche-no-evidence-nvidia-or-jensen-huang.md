@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h
+- 2026-12-11-commerce-officials-say-huang-s-clout-with-trump-slowed-nvidi
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30
-- 2026-12-07-december-7-2026-the-information
 - 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
-- 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
+- 2026-12-11-trump-s-role-in-huang-s-reinstatement-draws-scrutiny-as-maxi
 embedding_id: 2026-12-06-attorney-general-blanche-no-evidence-nvidia-or-jensen-huang
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Speaking Sunday, Blanche said there is no evidence that Nvidia or its CEO violat
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30]] · [[2026-12-07-december-7-2026-the-information]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]]
+**Related:** [[2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h]] · [[2026-12-11-commerce-officials-say-huang-s-clout-with-trump-slowed-nvidi]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-12-11-trump-s-role-in-huang-s-reinstatement-draws-scrutiny-as-maxi]]
 <!-- graph:end -->

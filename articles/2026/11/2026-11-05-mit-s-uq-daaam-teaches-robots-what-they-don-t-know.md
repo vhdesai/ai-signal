@@ -20,6 +20,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-05-mit-spark-lab-researchers-added-uncertainty-quantification-t
+- 2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl
 - 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
 - 2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac
 embedding_id: 2026-11-05-mit-s-uq-daaam-teaches-robots-what-they-don-t-know
@@ -34,5 +35,5 @@ MIT SPARK Lab researchers added uncertainty quantification to DAAAM, a vision-la
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-05-mit-spark-lab-researchers-added-uncertainty-quantification-t]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]]
+**Related:** [[2026-11-05-mit-spark-lab-researchers-added-uncertainty-quantification-t]] · [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]]
 <!-- graph:end -->

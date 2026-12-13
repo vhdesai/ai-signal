@@ -27,8 +27,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-02-daily-ai-news-digest-december-2-2026
+- 2026-12-08-nvidia-optimizes-serving-of-amazon-s-1-1-trillion-parameter
 - 2026-07-28-nvidia-anchors-a-750b-compute-frenzy-as-opus-5-and-kimi-k3-r
-- 2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo
 embedding_id: 2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill
 event_name: ''
 ---
@@ -42,5 +42,5 @@ AWS re:Invent and Nvidia's GTC Washington dominated the last 24 hours: Amazon re
 
 **Entities:** [[Amazon]] · [[Cerebras]] · [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-02-daily-ai-news-digest-december-2-2026]] · [[2026-07-28-nvidia-anchors-a-750b-compute-frenzy-as-opus-5-and-kimi-k3-r]] · [[2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo]]
+**Related:** [[2026-12-02-daily-ai-news-digest-december-2-2026]] · [[2026-12-08-nvidia-optimizes-serving-of-amazon-s-1-1-trillion-parameter]] · [[2026-07-28-nvidia-anchors-a-750b-compute-frenzy-as-opus-5-and-kimi-k3-r]]
 <!-- graph:end -->

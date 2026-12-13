@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-33-advocacy-groups-back-the-bipartisan-safe-ai-act-as-cato-a
 - 2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio
 - 2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi
 - 2026-05-27-white-house-delays-ai-cybersecurity-executive-order-hhs-embe
 - 2026-07-17-ai-policy-groups-and-researchers-converge-on-regulation-effo
-- 2026-05-08-hot-behind-washington-s-ai-safety-pivot-what-changed-and-why
 embedding_id: 2026-07-17-bipartisan-lawmakers-push-human-oversight-of-ai-weapons
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Axios reports that bipartisan lawmakers are pushing for human oversight of AI we
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio]] · [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]] · [[2026-05-27-white-house-delays-ai-cybersecurity-executive-order-hhs-embe]] · [[2026-07-17-ai-policy-groups-and-researchers-converge-on-regulation-effo]] · [[2026-05-08-hot-behind-washington-s-ai-safety-pivot-what-changed-and-why]]
+**Related:** [[2026-12-11-33-advocacy-groups-back-the-bipartisan-safe-ai-act-as-cato-a]] · [[2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio]] · [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]] · [[2026-05-27-white-house-delays-ai-cybersecurity-executive-order-hhs-embe]] · [[2026-07-17-ai-policy-groups-and-researchers-converge-on-regulation-effo]]
 <!-- graph:end -->

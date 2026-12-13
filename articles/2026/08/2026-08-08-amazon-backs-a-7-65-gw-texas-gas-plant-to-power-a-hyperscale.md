@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-08-08-planned-amazon-data-center-could-become-the-largest-climate
 - 2026-08-08-amazon-s-planned-texas-data-center-power-plant-would-be-larg
 - 2026-08-08-amazon-backs-7-65-gw-texas-gas-plant-to-power-hyperscale-ai
-- 2026-08-08-planned-amazon-data-center-could-become-the-largest-u-s-clim
+- 2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal
 embedding_id: 2026-08-08-amazon-backs-a-7-65-gw-texas-gas-plant-to-power-a-hyperscale
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Amazon confirmed it is financing Pacifico Energy’s GW Ranch, a private 7.65-gi
 
 **Entities:** [[Amazon]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-07-amazon-behind-massive-private-gas-plant-for-new-data-centers]] · [[2026-08-08-planned-amazon-data-center-could-become-the-largest-climate]] · [[2026-08-08-amazon-s-planned-texas-data-center-power-plant-would-be-larg]] · [[2026-08-08-amazon-backs-7-65-gw-texas-gas-plant-to-power-hyperscale-ai]] · [[2026-08-08-planned-amazon-data-center-could-become-the-largest-u-s-clim]]
+**Related:** [[2026-08-07-amazon-behind-massive-private-gas-plant-for-new-data-centers]] · [[2026-08-08-planned-amazon-data-center-could-become-the-largest-climate]] · [[2026-08-08-amazon-s-planned-texas-data-center-power-plant-would-be-larg]] · [[2026-08-08-amazon-backs-7-65-gw-texas-gas-plant-to-power-hyperscale-ai]] · [[2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal]]
 <!-- graph:end -->

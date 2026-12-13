@@ -1,15 +1,18 @@
 ---
 type: entity-hub
 hub: Baidu
-member_count: 193
+member_count: 196
 ---
 
 # Baidu
 
-> Auto-generated entity hub. 193 connected article(s).
+> Auto-generated entity hub. 196 connected article(s).
 
+- `2026-12-12` [[2026-12-12-baidu-github-edits-point-to-a-hidden-cluster-of-6-144-export|Baidu GitHub Edits Point to a Hidden Cluster of 6,144 Export-Restricted Nvidia B300 GPUs]]
+- `2026-12-10` [[2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin|US Air Force Restricts Platform One After AI Firm Finds Chinese-Linked Code in Vetted Military Software]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
+- `2026-12-10` [[2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one|Baidu Unveils Five-Level Enterprise Agent Framework and One Million DuMate Seats With China Unicom]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]

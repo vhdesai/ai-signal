@@ -1,15 +1,17 @@
 ---
 type: entity-hub
 hub: AMD
-member_count: 187
+member_count: 184
 ---
 
 # AMD
 
-> Auto-generated entity hub. 187 connected article(s).
+> Auto-generated entity hub. 184 connected article(s).
 
+- `2026-12-11` [[2026-12-11-amd-s-moat-project-uses-ai-agents-to-port-cuda-programs-to-r|AMD’s MOAT Project Uses AI Agents to Port CUDA Programs to ROCm, With 127 Ports Completed]]
+- `2026-12-10` [[2026-12-10-amd-puts-fei-fei-li-in-charge-of-amd-research-in-broader-lea|AMD Puts Fei-Fei Li in Charge of AMD Research in Broader Leadership Reshuffle]]
+- `2026-12-09` [[2026-12-09-amd-completes-acquisition-of-robotics-simulation-firm-robote|AMD Completes Acquisition of Robotics Simulation Firm Robotec.ai]]
 - `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
-- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]
 - `2026-12-04` [[2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge|data center bond drought pushes developers to pricier bridge loans as TeraWulf readies a $5 billion bond for Anthropic]]
 - `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]
 - `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c|TSMC breaks ground on its fifth Arizona fab with Trump and chip CEOs, as Huang stays away]]
@@ -19,9 +21,6 @@ member_count: 187
 - `2026-11-23` [[2026-11-23-meta-s-tlx-gives-triton-kernels-cuda-level-control-on-nvidia|Meta's TLX gives Triton kernels CUDA-level control on Nvidia and AMD GPUs]]
 - `2026-11-23` [[2026-11-23-meta-s-tlx-gives-triton-cuda-level-control-on-nvidia-and-amd|Meta's TLX gives Triton CUDA-level control on Nvidia and AMD GPUs]]
 - `2026-11-22` [[2026-11-22-policy-authors-call-for-interoperable-ai-safety-practices|Policy authors call for interoperable AI safety practices]]
-- `2026-11-21` [[2026-11-21-november-21-2026-dealbook|[November 21, 2026] · [DealBook]]]
-- `2026-11-20` [[2026-11-20-november-20-2026-cnbc|[November 20, 2026] · [CNBC]]]
-- `2026-11-20` [[2026-11-20-november-20-2026-anthropic|[November 20, 2026] · [Anthropic]]]
 - `2026-11-20` [[2026-11-20-the-ai-trade-cracks-nasdaq-sheds-4-trillion-in-a-week-as-ant|The AI trade cracks: Nasdaq sheds $4 trillion in a week as Anthropic gives back its debut pop]]
 - `2026-11-20` [[2026-11-20-the-ai-trade-cracks-nasdaq-loses-more-than-4-trillion-in-a-w|The AI trade cracks: Nasdaq loses more than $4 trillion in a week as Anthropic slides on its second day]]
 - `2026-11-20` [[2026-11-20-nvidia-sinks-14-on-a-reported-sec-accounting-probe-extending|Nvidia sinks 14% on a reported SEC accounting probe, extending its longest losing streak since 2008]]
@@ -30,16 +29,17 @@ member_count: 187
 - `2026-11-20` [[2026-11-20-anthropic-falls-8-5-on-its-first-full-trading-day-as-tech-st|Anthropic falls 8.5% on its first full trading day as tech stocks sell off]]
 - `2026-11-20` [[2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-founder-controls|Anthropic closes its $93.5 billion IPO with founder controls that make leadership hard to oust]]
 - `2026-11-20` [[2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-a-dual-class-stru|Anthropic closes its $93.5 billion IPO with a dual-class structure that makes its founders hard to oust]]
-- `2026-11-19` [[2026-11-19-november-20-2026-cio-dive-2|[November 20, 2026] · [CIO Dive]]]
-- `2026-11-19` [[2026-11-19-november-19-2026-wsj-pro-cybersecurity|[November 19, 2026] · [WSJ Pro CyberSecurity]]]
+- `2026-11-20` [[2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white|AI deepfakes and hacking tools hit enterprises as the White House replaces its cyber chief]]
+- `2026-11-19` [[2026-11-19-washington-s-china-ai-scrutiny-widens-879-000-chip-approvals|Washington's China-AI scrutiny widens: 879,000 chip approvals, Cursor's Chinese models and AMD]]
 - `2026-11-19` [[2026-11-19-openai-says-its-models-improved-amd-s-flagship-gpu-design-by|OpenAI says its models improved AMD's flagship GPU design by up to 14% and shrank its own Jalapeno chip]]
 - `2026-11-19` [[2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th|MIT study traces data-center air-pollution effects across the grid]]
 - `2026-11-18` [[2026-11-18-openai-reports-model-written-optimizations-entering-chip-des|OpenAI reports model-written optimizations entering chip designs]]
-- `2026-11-18` [[2026-11-18-november-17-2026-anthropic-pbc|November 17, 2026 · Anthropic, PBC]]
+- `2026-11-18` [[2026-11-18-ai-speed-patching-is-behind-the-wave-of-outages-at-microsoft|AI-speed patching is behind the wave of outages at Microsoft, the FAA, Chase, Apple and the NSA]]
 - `2026-11-17` [[2026-11-17-google-s-open-source-torchtpu-takes-aim-at-nvidia-s-cuda-moa|Google's open-source TorchTPU takes aim at Nvidia's CUDA moat]]
 - `2026-11-17` [[2026-11-17-google-s-torchtpu-takes-aim-at-nvidia-s-cuda-moat|Google's TorchTPU takes aim at Nvidia's CUDA moat]]
+- `2026-11-17` [[2026-11-17-anthropic-approaches-ipo-pricing-final-terms-remain-unverifi|Anthropic approaches IPO pricing; final terms remain unverified]]
 - `2026-11-17` [[2026-11-17-amd-and-google-chip-away-at-nvidia-as-huang-s-exit-shakes-cu|AMD and Google chip away at Nvidia as Huang's exit shakes customers]]
-- `2026-11-16` [[2026-11-16-november-16-2026-bleepingcomputer|[November 16, 2026] · [BleepingComputer]]]
+- `2026-11-16` [[2026-11-16-google-warns-agentic-hacking-tools-have-hit-an-inflection-po|Google warns agentic hacking tools have hit an inflection point and shortens Project Zero's disclosure deadlines]]
 - `2026-11-15` [[2026-11-15-south-korea-s-top-tax-exam-scorer-admits-cheating-with-ai-da|South Korea's top tax-exam scorer admits cheating with AI days before the national college entrance exam]]
 - `2026-11-15` [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in|Megaspeed opens internal probe and says Alice Huang left in 2025]]
 - `2026-11-15` [[2026-11-15-anthropic-s-ipo-deck-says-claude-ported-its-stack-to-amd-mi3|Anthropic's IPO deck says Claude ported its stack to AMD MI355 in three days]]
@@ -47,21 +47,18 @@ member_count: 187
 - `2026-11-15` [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp|Anthropic heads into Thursday's Nasdaq debut with $900B+ in spending commitments]]
 - `2026-11-15` [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900-billio|Anthropic heads into Thursday's Nasdaq debut with $900 billion in commitments and a $104 billion nine-month loss]]
 - `2026-11-12` [[2026-11-12-openai-takes-15-billion-at-1-25-trillion-half-its-target-as|OpenAI takes $15 billion at $1.25 trillion, half its target, as Anthropic's IPO draws about six times demand]]
-- `2026-11-10` [[2026-11-10-november-10-2026-dealbook|[November 10, 2026] · [DealBook]]]
 - `2026-11-10` [[2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion|Anthropic’s proposed IPO could raise about $64.4 billion]]
 - `2026-11-10` [[2026-11-10-anthropic-sets-an-ipo-price-range-of-70-to-78-per-share-valu|Anthropic sets an IPO price range of $70 to $78 per share, valuing the company at up to $1.404 trillion]]
 - `2026-11-10` [[2026-11-10-anthropic-sets-a-70-78-ipo-range-valuing-it-at-up-to-1-4-tri|Anthropic sets a $70–$78 IPO range, valuing it at up to $1.4 trillion with a $26 billion strategic side deal]]
 - `2026-11-10` [[2026-11-10-anthropic-sets-ipo-range-at-70-78-implying-up-to-1-404-trill|Anthropic sets IPO range at $70–$78, implying up to $1.404 trillion valuation]]
-- `2026-11-09` [[2026-11-09-november-9-2026-google-blog|[November 9, 2026] · [Google Blog]]]
 - `2026-11-09` [[2026-11-09-the-first-shareholder-lawsuit-against-nvidia-over-jensen-hua|The first shareholder lawsuit against Nvidia over Jensen Huang's ties to Megaspeed is filed as rivals' shares rise]]
-- `2026-11-09` [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f|Nvidia's crisis turns legal and political: FBI interest, the first shareholder suit and a governance reckoning]]
 - `2026-11-09` [[2026-11-09-google-expands-its-tpu-portfolio-for-regulated-and-large-sca|Google expands its TPU portfolio for regulated and large-scale workloads]]
 - `2026-11-09` [[2026-11-09-google-adds-tpu-8tx-for-confidential-inference-and-tpu-8i-ma|Google adds TPU 8tx for confidential inference and TPU 8i Max for very long contexts]]
+- `2026-11-09` [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-to|Google adds TPU 8tx and TPU 8i Max as Nvidia opens NVLink to Korean chips]]
 - `2026-11-09` [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu|Google adds TPU 8tx and TPU 8i Max as Nvidia opens NVLink Fusion to Korean inference chips]]
 - `2026-11-09` [[2026-11-09-google-adds-tpu-8i-max-and-confidential-tpu-8tx-to-its-eight|Google adds TPU 8i Max and confidential TPU 8tx to its eighth-generation lineup]]
-- `2026-11-08` [[2026-11-08-november-9-2026-nvidia-blog|November 9, 2026 · NVIDIA Blog]]
 - `2026-11-08` [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as|Google adds confidential-computing and long-context TPUs as Nvidia opens NVLink to Korean chips]]
-- `2026-11-07` [[2026-11-07-november-7-2026-the-information-2|[November 7, 2026] · [The Information]]]
+- `2026-11-07` [[2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip|Dutch bank moves to shed Stargate loans as the AI trade whipsaws]]
 - `2026-11-04` [[2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu|Optics becomes the AI choke point: rival-bid talk for Lumentum and a fiber squeeze]]
 - `2026-11-03` [[2026-11-03-anthropic-tells-ipo-investors-that-claude-is-speeding-up-the|Anthropic tells IPO investors that Claude is speeding up the design of its own AI chips]]
 - `2026-10-12` [[2026-10-12-microsoft-s-maia-300-push-aims-to-reduce-nvidia-dependence-a|Microsoft’s Maia 300 push aims to reduce Nvidia dependence at scale]]

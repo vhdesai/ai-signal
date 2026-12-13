@@ -28,9 +28,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai
-- 2026-11-19-november-19-2026-wsj-pro-cybersecurity
-- 2026-11-23-november-23-2026-wsj-pro-cybersecurity-2
+- 2026-12-10-jpmorgan-and-microsoft-leaders-warn-congress-on-ai-cyberthre
 - 2026-07-09-microsoft-s-brad-smith-regulation-without-transparent-or-com
+- 2026-11-22-ai-supply-chain-risk-widens-openrouter-drops-three-inference
 embedding_id: 2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Compiled by ClawPilot from public sources published in the 24 hours ending 6:45 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai]] · [[2026-11-19-november-19-2026-wsj-pro-cybersecurity]] · [[2026-11-23-november-23-2026-wsj-pro-cybersecurity-2]] · [[2026-07-09-microsoft-s-brad-smith-regulation-without-transparent-or-com]]
+**Related:** [[2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai]] · [[2026-12-10-jpmorgan-and-microsoft-leaders-warn-congress-on-ai-cyberthre]] · [[2026-07-09-microsoft-s-brad-smith-regulation-without-transparent-or-com]] · [[2026-11-22-ai-supply-chain-risk-widens-openrouter-drops-three-inference]]
 <!-- graph:end -->

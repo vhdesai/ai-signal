@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-08-08-amazon-backs-a-7-65-gw-texas-gas-plant-to-power-a-hyperscale
 - 2026-08-08-planned-amazon-data-center-could-become-the-largest-climate
 - 2026-08-08-amazon-s-planned-texas-data-center-power-plant-would-be-larg
+- 2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal
 - 2026-08-08-planned-amazon-data-center-could-become-the-largest-u-s-clim
-- 2026-08-08-amazon-backs-7-65-gw-texas-gas-plant-to-power-hyperscale-ai
 embedding_id: 2026-08-07-amazon-behind-massive-private-gas-plant-for-new-data-centers
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Amazon confirmed it is financing GW Ranch, a 35-turbine, 7.65-gigawatt private g
 
 **Entities:** [[Amazon]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-08-amazon-backs-a-7-65-gw-texas-gas-plant-to-power-a-hyperscale]] · [[2026-08-08-planned-amazon-data-center-could-become-the-largest-climate]] · [[2026-08-08-amazon-s-planned-texas-data-center-power-plant-would-be-larg]] · [[2026-08-08-planned-amazon-data-center-could-become-the-largest-u-s-clim]] · [[2026-08-08-amazon-backs-7-65-gw-texas-gas-plant-to-power-hyperscale-ai]]
+**Related:** [[2026-08-08-amazon-backs-a-7-65-gw-texas-gas-plant-to-power-a-hyperscale]] · [[2026-08-08-planned-amazon-data-center-could-become-the-largest-climate]] · [[2026-08-08-amazon-s-planned-texas-data-center-power-plant-would-be-larg]] · [[2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal]] · [[2026-08-08-planned-amazon-data-center-could-become-the-largest-u-s-clim]]
 <!-- graph:end -->

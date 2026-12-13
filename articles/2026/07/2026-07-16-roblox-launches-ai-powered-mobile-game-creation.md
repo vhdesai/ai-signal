@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-roblox-launches-ai-game-creation-tool-build-in-the-us-after
 - 2026-08-20-meta-launches-pocket-a-vibe-coding-app-for-creating-and-shar
 - 2026-08-21-meta-launches-ai-game-creation-app-pocket-across-the-us
 - 2026-08-20-meta-launches-pocket-vibe-coding-app-for-games-in-u-s-contin
 - 2026-07-19-current-ai-races-to-build-public-interest-ai-infrastructure
-- 2026-08-20-meta-launches-pocket-vibe-coding-app-for-creating-and-sharin
 embedding_id: 2026-07-16-roblox-launches-ai-powered-mobile-game-creation
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Roblox announced Build, a mobile feature that turns text prompts into basic game
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-20-meta-launches-pocket-a-vibe-coding-app-for-creating-and-shar]] · [[2026-08-21-meta-launches-ai-game-creation-app-pocket-across-the-us]] · [[2026-08-20-meta-launches-pocket-vibe-coding-app-for-games-in-u-s-contin]] · [[2026-07-19-current-ai-races-to-build-public-interest-ai-infrastructure]] · [[2026-08-20-meta-launches-pocket-vibe-coding-app-for-creating-and-sharin]]
+**Related:** [[2026-12-08-roblox-launches-ai-game-creation-tool-build-in-the-us-after]] · [[2026-08-20-meta-launches-pocket-a-vibe-coding-app-for-creating-and-shar]] · [[2026-08-21-meta-launches-ai-game-creation-app-pocket-across-the-us]] · [[2026-08-20-meta-launches-pocket-vibe-coding-app-for-games-in-u-s-contin]] · [[2026-07-19-current-ai-races-to-build-public-interest-ai-infrastructure]]
 <!-- graph:end -->

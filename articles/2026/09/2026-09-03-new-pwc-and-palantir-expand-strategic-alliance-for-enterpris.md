@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight
 - 2026-08-04-palantir-stock-jumps-16-after-q2-blowout-as-aip-deployments
 - 2026-05-14-anthropic-launches-claude-for-small-business-and-expanded-pw
 - 2026-08-04-palantir-stock-surges-as-u-s-enterprise-ai-sales-jump
 - 2026-09-10-mistral-and-cloudera-partner-on-sovereign-enterprise-ai
-- 2026-08-03-10-palantir-posts-blowout-q2-2026-on-surging-ai-demand
 embedding_id: 2026-09-03-new-pwc-and-palantir-expand-strategic-alliance-for-enterpris
 event_name: ''
 ---
@@ -39,5 +39,5 @@ PwC US and Palantir announced an expanded alliance targeting enterprise AI scali
 
 **Entities:** [[Palantir]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-08-04-palantir-stock-jumps-16-after-q2-blowout-as-aip-deployments]] · [[2026-05-14-anthropic-launches-claude-for-small-business-and-expanded-pw]] · [[2026-08-04-palantir-stock-surges-as-u-s-enterprise-ai-sales-jump]] · [[2026-09-10-mistral-and-cloudera-partner-on-sovereign-enterprise-ai]] · [[2026-08-03-10-palantir-posts-blowout-q2-2026-on-surging-ai-demand]]
+**Related:** [[2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight]] · [[2026-08-04-palantir-stock-jumps-16-after-q2-blowout-as-aip-deployments]] · [[2026-05-14-anthropic-launches-claude-for-small-business-and-expanded-pw]] · [[2026-08-04-palantir-stock-surges-as-u-s-enterprise-ai-sales-jump]] · [[2026-09-10-mistral-and-cloudera-partner-on-sovereign-enterprise-ai]]
 <!-- graph:end -->

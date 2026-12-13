@@ -22,10 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met
+- 2026-12-08-japan-targets-more-than-20-gw-of-new-ai-data-center-capacity
 - 2026-09-11-microsoft-plans-38-gigawatts-of-data-center-capacity-by-2032
 - 2026-09-15-us-ai-data-centers-on-track-to-consume-more-natural-gas-than
 - 2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20
-- 2026-09-11-microsoft-targets-more-than-38-gigawatts-of-data-center-capa
 embedding_id: 2026-07-21-data-centers-expected-to-use-four-times-more-u-s-electricity
 event_name: ''
 ---
@@ -38,5 +39,5 @@ TechCrunch reports that BloombergNEF expects U.S. data centers to use one-fifth 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-11-microsoft-plans-38-gigawatts-of-data-center-capacity-by-2032]] · [[2026-09-15-us-ai-data-centers-on-track-to-consume-more-natural-gas-than]] · [[2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20]] · [[2026-09-11-microsoft-targets-more-than-38-gigawatts-of-data-center-capa]]
+**Related:** [[2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met]] · [[2026-12-08-japan-targets-more-than-20-gw-of-new-ai-data-center-capacity]] · [[2026-09-11-microsoft-plans-38-gigawatts-of-data-center-capacity-by-2032]] · [[2026-09-15-us-ai-data-centers-on-track-to-consume-more-natural-gas-than]] · [[2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20]]
 <!-- graph:end -->

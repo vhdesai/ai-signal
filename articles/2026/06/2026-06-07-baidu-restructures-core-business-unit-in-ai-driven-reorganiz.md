@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-06-08-alibaba-restructures-ai-organization-establishes-token-found
 - 2026-06-08-alibaba-restructures-ai-organization-token-foundry-unit-and
 - 2026-08-31-baidu-cloud-reportedly-separates-its-ai-agent-and-maas-busin
-- 2026-05-18-baidu-posts-ai-revenue-milestone-nextera-dominion-infrastruc
-- 2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending
+- 2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one
+- 2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt
 embedding_id: 2026-06-07-baidu-restructures-core-business-unit-in-ai-driven-reorganiz
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Baidu restructured its Mobile Ecosystem Group (MEG), merging its commerce and e-
 
 **Entities:** [[Alibaba]] · [[Baidu]] · [[Tencent]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-06-08-alibaba-restructures-ai-organization-establishes-token-found]] · [[2026-06-08-alibaba-restructures-ai-organization-token-foundry-unit-and]] · [[2026-08-31-baidu-cloud-reportedly-separates-its-ai-agent-and-maas-busin]] · [[2026-05-18-baidu-posts-ai-revenue-milestone-nextera-dominion-infrastruc]] · [[2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending]]
+**Related:** [[2026-06-08-alibaba-restructures-ai-organization-establishes-token-found]] · [[2026-06-08-alibaba-restructures-ai-organization-token-foundry-unit-and]] · [[2026-08-31-baidu-cloud-reportedly-separates-its-ai-agent-and-maas-busin]] · [[2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one]] · [[2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt]]
 <!-- graph:end -->

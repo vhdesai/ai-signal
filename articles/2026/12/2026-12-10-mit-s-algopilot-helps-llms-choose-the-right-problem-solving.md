@@ -40,9 +40,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds
+- 2026-12-10-mit-s-algopilot-helps-llms-pick-the-right-solver-nearly-doub
 - 2026-12-10-mit-s-algopilot-helps-llms-pick-and-set-up-the-right-problem
 - 2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu
-- 2026-10-30-mit-s-llm-election-observatory-tracks-how-chatbots-answer-mi
 embedding_id: 2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving
 event_name: ''
 ---
@@ -56,5 +56,5 @@ Researchers from MIT, Harvard and the MIT-IBM lab built AlgoPilot from three LLM
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-12-10-mit-s-algopilot-helps-llms-pick-and-set-up-the-right-problem]] · [[2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu]] · [[2026-10-30-mit-s-llm-election-observatory-tracks-how-chatbots-answer-mi]]
+**Related:** [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-12-10-mit-s-algopilot-helps-llms-pick-the-right-solver-nearly-doub]] · [[2026-12-10-mit-s-algopilot-helps-llms-pick-and-set-up-the-right-problem]] · [[2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu]]
 <!-- graph:end -->

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-07-cloudflare-launches-kitesurf-a-browser-built-for-ai-agents
 - 2026-08-07-cloudflare-launches-kitesurf-a-browser-built-specifically-fo
 - 2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage
-- 2026-10-11-cloudflare-clef-omni-brings-decision-scoring-to-text-images
+- 2026-12-10-cloudflare-s-search-for-agents-gives-websites-a-search-endpo
 embedding_id: 2026-08-06-cloudflare-introduces-kitesurf-an-agent-first-browser-runnin
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Cloudflare introduced Kitesurf, a stateless browser built for AI agents that run
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-06-cloudflare-introduces-kitesurf-an-agent-first-web-browser-ru]] · [[2026-08-07-cloudflare-launches-kitesurf-a-browser-built-for-ai-agents]] · [[2026-08-07-cloudflare-launches-kitesurf-a-browser-built-specifically-fo]] · [[2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage]] · [[2026-10-11-cloudflare-clef-omni-brings-decision-scoring-to-text-images]]
+**Related:** [[2026-08-06-cloudflare-introduces-kitesurf-an-agent-first-web-browser-ru]] · [[2026-08-07-cloudflare-launches-kitesurf-a-browser-built-for-ai-agents]] · [[2026-08-07-cloudflare-launches-kitesurf-a-browser-built-specifically-fo]] · [[2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage]] · [[2026-12-10-cloudflare-s-search-for-agents-gives-websites-a-search-endpo]]
 <!-- graph:end -->

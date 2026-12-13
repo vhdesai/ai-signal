@@ -1,13 +1,15 @@
 ---
 type: entity-hub
 hub: Scale AI
-member_count: 56
+member_count: 58
 ---
 
 # Scale AI
 
-> Auto-generated entity hub. 56 connected article(s).
+> Auto-generated entity hub. 58 connected article(s).
 
+- `2026-12-12` [[2026-12-12-study-maps-the-ai-training-data-supply-chain-finding-openai|Study Maps the AI Training-Data Supply Chain, Finding OpenAI, Google and Anthropic Share a Small Group of Suppliers]]
+- `2026-12-10` [[2026-12-10-scale-ai-partners-with-google-cloud-to-build-and-evaluate-ag|Scale AI Partners With Google Cloud to Build and Evaluate Agents for Gemini for Business Customers]]
 - `2026-12-01` [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies|PitchBook maps the post-Anthropic IPO pipeline: 339 companies worth about $826B]]
 - `2026-11-02` [[2026-11-02-netapp-completes-its-acquisition-of-peak-aio-for-ai-scale-st|NetApp completes its acquisition of PEAK:AIO for AI-scale storage]]
 - `2026-10-22` [[2026-10-22-cognizant-to-train-18-000-google-cloud-ai-specialists|Cognizant to train 18,000 Google Cloud AI specialists]]

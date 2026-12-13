@@ -19,12 +19,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag
-- 2026-09-04-gpt-6-astra-a-new-generation-of-intelligence
-- 2026-09-04-openai-releases-gpt-6-astra-and-hints-the-agi-line-may-be-ne
+dedupe_status: duplicate
+canonical_article_id: 2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders
+related_article_ids: []
 embedding_id: 2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate
 event_name: ''
 ---
@@ -38,5 +35,5 @@ OpenAI released GPT-6.3 Astra about a month after a lukewarm reception for GPT-6
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag]] · [[2026-09-04-gpt-6-astra-a-new-generation-of-intelligence]] · [[2026-09-04-openai-releases-gpt-6-astra-and-hints-the-agi-line-may-be-ne]]
+**Canonical:** [[2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders]]
 <!-- graph:end -->

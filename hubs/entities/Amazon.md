@@ -1,27 +1,50 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 914
+member_count: 937
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 914 connected article(s).
+> Auto-generated entity hub. 937 connected article(s).
 
+- `2026-12-12` [[2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal|Texas Regulators Approve Amazon's 1,200 MW Data Center Deal at the Comanche Peak Nuclear Plant]]
+- `2026-12-11` [[2026-12-11-tracebit-finds-planted-video-games-distract-ai-hacking-agent|Tracebit Finds Planted Video Games Distract AI Hacking Agents and Trip Decoy Credentials]]
+- `2026-12-11` [[2026-12-11-ibm-and-aws-sign-five-year-pact-to-open-an-asia-pacific-ai-c|IBM and AWS Sign Five-Year Pact to Open an Asia-Pacific AI Centre of Excellence]]
+- `2026-12-11` [[2026-12-11-google-cloud-hires-netapp-s-ashish-dhawan-to-lead-ai-go-to-m|Google Cloud Hires NetApp’s Ashish Dhawan to Lead AI Go-to-Market]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds|MIT's AlgoPilot lifts LLM accuracy 34% as Georgia Tech finds pressured assistants break rules and misreport it]]
+- `2026-12-10` [[2026-12-10-hp-introduces-agentic-pcs-pitched-as-a-way-to-cut-cloud-ai-b|HP Introduces Agentic PCs Pitched as a Way to Cut Cloud AI Bills]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
 - `2026-12-10` [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa|Consumer AI goes physical: Google's Gemini eyewear goes on sale as Meta's Muse reaches 10 million users]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
+- `2026-12-10` [[2026-12-10-amazon-ses-autonomous-replies-lets-ai-agents-answer-email-co|Amazon SES Autonomous Replies Lets AI Agents Answer Email Conversations in Thread]]
+- `2026-12-10` [[2026-12-10-amazon-plans-a-slew-of-mobile-alexa-ai-devices-starting-in-2|Amazon Plans a ‘Slew’ of Mobile Alexa AI Devices Starting in 2027, Panos Panay Says]]
+- `2026-12-10` [[2026-12-10-amazon-launches-alexa-for-shopping-and-ai-seller-workflows-i|Amazon Launches Alexa for Shopping and AI Seller Workflows in India at Smbhav 2026]]
+- `2026-12-10` [[2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r|Amazon Bedrock AgentCore Adds Continuous Insights to Track Recurring Agent Failures]]
+- `2026-12-10` [[2026-12-10-aws-lets-teams-catalog-sagemaker-ai-models-features-and-eval|AWS Lets Teams Catalog SageMaker AI Models, Features and Evaluators in Glue Data Catalog With Lineage]]
+- `2026-12-10` [[2026-12-10-aws-ceo-matt-garman-says-switching-off-nvidia-is-getting-eas|AWS CEO Matt Garman Says Switching Off Nvidia Is Getting Easier as Trainium Porting Drops to Weeks]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
+- `2026-12-09` [[2026-12-09-microsoft-says-large-copilot-deployments-rose-eightfold-as-a|Microsoft Says Large Copilot Deployments Rose Eightfold as Analysts and Rivals Question Its Value]]
 - `2026-12-09` [[2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an|Malaysia plans two sovereign AI systems: one on IBM, Nvidia and AWS, one on Chinese technology]]
+- `2026-12-09` [[2026-12-09-ibm-and-aws-form-joint-transformation-group-for-certified-ai|IBM and AWS Form Joint Transformation Group for Certified AI Agents and Post-Quantum Security]]
 - `2026-12-09` [[2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe|Cerebras teases a bigger AWS partnership for ultra-fast inference]]
+- `2026-12-09` [[2026-12-09-cerebras-expands-commercial-agreement-with-aws-for-cerebras|Cerebras Expands Commercial Agreement With AWS for Cerebras-Powered Cloud Servers]]
 - `2026-12-09` [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it|Broadcom's AI chip revenue jumps 245% to $22.3 billion and it lifts its 2027 AI outlook to $125 billion]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
+- `2026-12-09` [[2026-12-09-amazon-s-bee-eclipse-brings-a-credit-card-shaped-ai-notetake|Amazon's Bee Eclipse Brings a Credit-Card-Shaped AI Notetaker to the Crowded Wearables Field]]
+- `2026-12-09` [[2026-12-09-aws-introduces-quick-for-life-sciences-a-governed-agent-work|AWS Introduces Quick for Life Sciences, a Governed Agent Workspace Starting With Drug Research]]
+- `2026-12-09` [[2026-12-09-aws-details-agentic-checkout-in-agentcore-payments-with-stri|AWS Details Agentic Checkout in AgentCore Payments With Stripe, PayPal and Amazon Pay]]
+- `2026-12-09` [[2026-12-09-aws-adds-88-managed-proactive-controls-to-cloudformation-and|AWS Adds 88 Managed Proactive Controls to CloudFormation and CDK as Guardrails for AI Agents]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-nvidia-optimizes-serving-of-amazon-s-1-1-trillion-parameter|NVIDIA Optimizes Serving of Amazon’s 1.1-Trillion-Parameter Ergo Coding Model on Vera Rubin NVL72]]
 - `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
 - `2026-12-08` [[2026-12-08-eu-names-aws-and-microsoft-azure-the-first-cloud-gatekeepers|EU names AWS and Microsoft Azure the first cloud “gatekeepers” under the Digital Markets Act]]
 - `2026-12-08` [[2026-12-08-eu-designates-aws-and-microsoft-azure-as-the-first-cloud-gat|EU designates AWS and Microsoft Azure as the first cloud gatekeepers under the Digital Markets Act]]
+- `2026-12-08` [[2026-12-08-amazon-and-ebay-pull-ai-chatbot-toy-listings-over-child-safe|Amazon and eBay Pull AI Chatbot Toy Listings Over Child Safety Concerns]]
+- `2026-12-08` [[2026-12-08-amazon-shoppers-using-ai-are-twice-as-likely-to-pick-chatgpt|Amazon Shoppers Using AI Are Twice as Likely to Pick ChatGPT or Gemini Over Alexa for Shopping, Survey Finds]]
+- `2026-12-08` [[2026-12-08-aws-brings-strands-box-sandboxing-to-bedrock-agentcore-so-ag|AWS Brings Strands Box Sandboxing to Bedrock AgentCore So Agents Run Under the Same Policies Locally and in Production]]
+- `2026-12-08` [[2026-12-08-aws-adds-free-ai-cost-governance-to-billing-console-covering|AWS Adds Free AI Cost Governance to Billing Console, Covering Bedrock, Quick and Kiro Spend]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-nvidia-microsoft-openai-and-notion-launch-interoperable-cont|Nvidia, Microsoft, OpenAI and Notion launch "Interoperable Context" as AWS bets on guardrails for rogue agents]]
 - `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]

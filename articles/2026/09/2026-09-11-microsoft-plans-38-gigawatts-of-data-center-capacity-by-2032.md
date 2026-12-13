@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20
 - 2026-09-11-microsoft-aims-to-triple-azure-capacity-to-38gw-by-2032-amid
 - 2026-07-21-data-centers-expected-to-use-four-times-more-u-s-electricity
-- 2026-04-13-global-ai-compute-capacity-grows-3-3x-year-over-year-since-2
+- 2026-12-08-japan-targets-more-than-20-gw-of-new-ai-data-center-capacity
 embedding_id: 2026-09-11-microsoft-plans-38-gigawatts-of-data-center-capacity-by-2032
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Microsoft intends to more than triple its global data-center footprint from roug
 
 **Entities:** [[Microsoft]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-11-microsoft-targets-more-than-38-gigawatts-of-data-center-capa]] · [[2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20]] · [[2026-09-11-microsoft-aims-to-triple-azure-capacity-to-38gw-by-2032-amid]] · [[2026-07-21-data-centers-expected-to-use-four-times-more-u-s-electricity]] · [[2026-04-13-global-ai-compute-capacity-grows-3-3x-year-over-year-since-2]]
+**Related:** [[2026-09-11-microsoft-targets-more-than-38-gigawatts-of-data-center-capa]] · [[2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20]] · [[2026-09-11-microsoft-aims-to-triple-azure-capacity-to-38gw-by-2032-amid]] · [[2026-07-21-data-centers-expected-to-use-four-times-more-u-s-electricity]] · [[2026-12-08-japan-targets-more-than-20-gw-of-new-ai-data-center-capacity]]
 <!-- graph:end -->

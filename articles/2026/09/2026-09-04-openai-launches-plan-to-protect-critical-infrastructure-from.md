@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-08-28-openai-leads-new-call-for-cyberdefense-of-critical-infrastru
 - 2026-07-20-reports-say-an-ai-agent-carried-out-an-end-to-end-cyberattac
 - 2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at
-- 2026-08-07-openai-publishes-its-containment-posture-for-critical-cyber
+- 2026-12-09-trump-administration-recruits-ai-savvy-engineers-through-us
 embedding_id: 2026-09-04-openai-launches-plan-to-protect-critical-infrastructure-from
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Axios reported that OpenAI launched a plan aimed at protecting critical infrastr
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-28-openai-leads-new-call-for-cyberdefense-of-critical-infrastru]] · [[2026-07-20-reports-say-an-ai-agent-carried-out-an-end-to-end-cyberattac]] · [[2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at]] · [[2026-08-07-openai-publishes-its-containment-posture-for-critical-cyber]]
+**Related:** [[2026-08-28-openai-leads-new-call-for-cyberdefense-of-critical-infrastru]] · [[2026-07-20-reports-say-an-ai-agent-carried-out-an-end-to-end-cyberattac]] · [[2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at]] · [[2026-12-09-trump-administration-recruits-ai-savvy-engineers-through-us]]
 <!-- graph:end -->

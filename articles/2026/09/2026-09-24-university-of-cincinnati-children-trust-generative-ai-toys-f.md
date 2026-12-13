@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-09-04-nyc-parents-push-back-after-discovering-classroom-ai-use
 - 2026-09-21-ntnu-review-of-173-studies-generative-ai-cuts-both-ways-on-c
 - 2026-08-29-when-the-third-parent-is-ai-ai-s-growing-role-in-children-s
-- 2026-09-14-oecd-links-heavy-ai-use-in-schoolwork-to-sharp-learning-decl
+- 2026-12-08-uc-merced-study-finds-59-of-people-followed-a-flawed-ai-robo
 embedding_id: 2026-09-24-university-of-cincinnati-children-trust-generative-ai-toys-f
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Researchers Kelly Merrill Jr. and Nancy Jennings studied 41 children aged 5–10
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-04-nyc-parents-push-back-after-discovering-classroom-ai-use]] · [[2026-09-21-ntnu-review-of-173-studies-generative-ai-cuts-both-ways-on-c]] · [[2026-08-29-when-the-third-parent-is-ai-ai-s-growing-role-in-children-s]] · [[2026-09-14-oecd-links-heavy-ai-use-in-schoolwork-to-sharp-learning-decl]]
+**Related:** [[2026-09-04-nyc-parents-push-back-after-discovering-classroom-ai-use]] · [[2026-09-21-ntnu-review-of-173-studies-generative-ai-cuts-both-ways-on-c]] · [[2026-08-29-when-the-third-parent-is-ai-ai-s-growing-role-in-children-s]] · [[2026-12-08-uc-merced-study-finds-59-of-people-followed-a-flawed-ai-robo]]
 <!-- graph:end -->

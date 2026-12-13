@@ -19,13 +19,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in
-- 2026-12-10-anthropic-raises-its-own-catastrophic-risk-ratings-and-delay
-- 2026-12-11-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it
-- 2026-11-30-anthropic-delays-frontier-training-and-proposes-enforceable
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased
+related_article_ids: []
 embedding_id: 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it
 event_name: ''
 ---
@@ -39,5 +35,5 @@ Anthropic updated its August risk report, now rating the risk from automating AI
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]] · [[2026-12-10-anthropic-raises-its-own-catastrophic-risk-ratings-and-delay]] · [[2026-12-11-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it]] · [[2026-11-30-anthropic-delays-frontier-training-and-proposes-enforceable]]
+**Canonical:** [[2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased]]
 <!-- graph:end -->

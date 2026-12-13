@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-nvidia-cuts-jensen-huang-s-salary-to-1-as-delayed-10-q-confi
 - 2026-11-12-jensen-huang-resigns-as-nvidia-ceo-cfo-colette-kress-becomes
 - 2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an
 embedding_id: 2026-12-09-nvidia-sets-jensen-huang-s-salary-at-1-and-adds-retention-gr
@@ -37,5 +38,5 @@ An 8-K filed after Wednesday's close sets Huang's pay at $1, with no cash incent
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-12-jensen-huang-resigns-as-nvidia-ceo-cfo-colette-kress-becomes]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]]
+**Related:** [[2026-12-09-nvidia-cuts-jensen-huang-s-salary-to-1-as-delayed-10-q-confi]] · [[2026-11-12-jensen-huang-resigns-as-nvidia-ceo-cfo-colette-kress-becomes]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]]
 <!-- graph:end -->

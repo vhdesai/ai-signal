@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-07-30-google-connects-gemini-spark-to-chrome-for-autonomous-web-er
 - 2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan
 - 2026-08-20-google-completes-gemini-in-chrome-rollout-to-android-users-i
-- 2026-07-14-google-expands-gemini-in-chrome-to-the-uk-and-more-desktop-u
+- 2026-12-10-gemini-in-chrome-can-now-apply-saved-skills-automatically-an
 embedding_id: 2026-10-29-chrome-s-enhanced-autofill-can-suggest-flight-confirmations
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Chrome's enhanced autofill can suggest flight confirmations, order and tracking 
 ## Connections
 
 **Entities:** [[Google]] · [[OpenAI]]
-**Related:** [[2026-07-30-google-connects-gemini-spark-to-chrome-for-autonomous-web-er]] · [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]] · [[2026-08-20-google-completes-gemini-in-chrome-rollout-to-android-users-i]] · [[2026-07-14-google-expands-gemini-in-chrome-to-the-uk-and-more-desktop-u]]
+**Related:** [[2026-07-30-google-connects-gemini-spark-to-chrome-for-autonomous-web-er]] · [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]] · [[2026-08-20-google-completes-gemini-in-chrome-rollout-to-android-users-i]] · [[2026-12-10-gemini-in-chrome-can-now-apply-saved-skills-automatically-an]]
 <!-- graph:end -->

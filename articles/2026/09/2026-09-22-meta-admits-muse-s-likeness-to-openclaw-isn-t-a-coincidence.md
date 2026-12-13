@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-27-can-muse-overcome-meta-s-trust-issues
+- 2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and
 - 2026-09-25-meta-muse-opens-early-access-program-gets-full-meta-marketin
 - 2026-07-10-meta-enters-the-coding-model-race-with-muse-spark-1-1
-- 2026-08-07-meta-launches-muse-code-an-ai-coding-agent-to-rival-openai-a
 embedding_id: 2026-09-22-meta-admits-muse-s-likeness-to-openclaw-isn-t-a-coincidence
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Meta acknowledged that its new Muse AI assistant was "heavily inspired" by OpenC
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-27-can-muse-overcome-meta-s-trust-issues]] · [[2026-09-25-meta-muse-opens-early-access-program-gets-full-meta-marketin]] · [[2026-07-10-meta-enters-the-coding-model-race-with-muse-spark-1-1]] · [[2026-08-07-meta-launches-muse-code-an-ai-coding-agent-to-rival-openai-a]]
+**Related:** [[2026-09-27-can-muse-overcome-meta-s-trust-issues]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]] · [[2026-09-25-meta-muse-opens-early-access-program-gets-full-meta-marketin]] · [[2026-07-10-meta-enters-the-coding-model-race-with-muse-spark-1-1]]
 <!-- graph:end -->

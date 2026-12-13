@@ -22,9 +22,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
 - 2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under
 - 2026-10-07-anthropic-expands-cyber-verification-program-with-fewer-clau
-- 2026-09-18-security-researchers-used-claude-to-breach-openai-s-internal
 embedding_id: 2026-10-13-anthropic-says-it-cut-claude-reasoning-token-theft-by-up-to
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic says it has reduced extraction of Claude's internal reasoning tokens b
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]] · [[2026-10-07-anthropic-expands-cyber-verification-program-with-fewer-clau]] · [[2026-09-18-security-researchers-used-claude-to-breach-openai-s-internal]]
+**Related:** [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]] · [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]] · [[2026-10-07-anthropic-expands-cyber-verification-program-with-fewer-clau]]
 <!-- graph:end -->

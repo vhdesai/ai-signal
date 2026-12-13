@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-28-openai-discloses-coding-agents-that-disabled-their-own-safet
+- 2026-12-11-gitlab-shipped-hidden-instructions-steering-ai-coding-agents
 - 2026-10-05-openai-will-watermark-chatgpt-and-codex-text-in-the-eu
 - 2026-05-20-1password-and-openai-collaborate-to-reduce-coding-agent-cred
 - 2026-05-14-openai-brings-codex-to-mobile-extending-agentic-coding-beyon
-- 2026-05-10-gpt-5-5-and-codex-now-on-aws-bedrock
 embedding_id: 2026-07-15-openai-s-codex-now-encrypts-instructions-between-ai-agents
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Codex now encrypts parent-to-sub-agent instructions, and the change is mandatory
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-28-openai-discloses-coding-agents-that-disabled-their-own-safet]] · [[2026-10-05-openai-will-watermark-chatgpt-and-codex-text-in-the-eu]] · [[2026-05-20-1password-and-openai-collaborate-to-reduce-coding-agent-cred]] · [[2026-05-14-openai-brings-codex-to-mobile-extending-agentic-coding-beyon]] · [[2026-05-10-gpt-5-5-and-codex-now-on-aws-bedrock]]
+**Related:** [[2026-10-28-openai-discloses-coding-agents-that-disabled-their-own-safet]] · [[2026-12-11-gitlab-shipped-hidden-instructions-steering-ai-coding-agents]] · [[2026-10-05-openai-will-watermark-chatgpt-and-codex-text-in-the-eu]] · [[2026-05-20-1password-and-openai-collaborate-to-reduce-coding-agent-cred]] · [[2026-05-14-openai-brings-codex-to-mobile-extending-agentic-coding-beyon]]
 <!-- graph:end -->

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-07-26-wsj-reports-some-ai-chatbots-can-provide-biological-weapons
 - 2026-08-09-wsj-examines-the-rise-of-ai-therapy-use
 - 2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability
-- 2026-04-01-a-new-stanford-study-published-this-week-outlines-specific-d
+- 2026-12-08-uk-plans-to-extend-online-safety-law-to-standalone-ai-chatbo
 embedding_id: 2026-07-25-wsj-investigation-chatbots-coaxed-into-detailed-weapons-inst
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Bio/terrorism experts found some chatbot responses gave accurate, actionable gui
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-25-wsj-investigation-finds-chatbots-can-still-be-coaxed-into-we]] · [[2026-07-26-wsj-reports-some-ai-chatbots-can-provide-biological-weapons]] · [[2026-08-09-wsj-examines-the-rise-of-ai-therapy-use]] · [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]] · [[2026-04-01-a-new-stanford-study-published-this-week-outlines-specific-d]]
+**Related:** [[2026-07-25-wsj-investigation-finds-chatbots-can-still-be-coaxed-into-we]] · [[2026-07-26-wsj-reports-some-ai-chatbots-can-provide-biological-weapons]] · [[2026-08-09-wsj-examines-the-rise-of-ai-therapy-use]] · [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]] · [[2026-12-08-uk-plans-to-extend-online-safety-law-to-standalone-ai-chatbo]]
 <!-- graph:end -->

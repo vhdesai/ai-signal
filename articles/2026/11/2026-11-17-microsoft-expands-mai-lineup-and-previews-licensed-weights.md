@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-17-microsoft-launches-mai-code-2-and-offers-licensed-model-weig
-- 2026-11-18-november-17-2026-microsoft-ai
+- 2026-11-17-microsoft-launches-mai-code-2-and-licenses-model-weights-at
+- 2026-12-11-microsoft-s-upcoming-mai-code-2-1-matches-gpt-6-2-astra-on-a
 - 2026-05-10-hotmicrosoft-releases-mai-transcribe-1-mai-voice-1-and-mai-i
 - 2026-05-30-microsoft-lines-up-an-expanded-mai-model-family-for-build-20
-- 2026-04-10-microsoft-ai-released-three-proprietary-foundational-models
 embedding_id: 2026-11-17-microsoft-expands-mai-lineup-and-previews-licensed-weights
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft’s seven-model lineup spans coding, cybersecurity, image generation, 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-17-microsoft-launches-mai-code-2-and-offers-licensed-model-weig]] · [[2026-11-18-november-17-2026-microsoft-ai]] · [[2026-05-10-hotmicrosoft-releases-mai-transcribe-1-mai-voice-1-and-mai-i]] · [[2026-05-30-microsoft-lines-up-an-expanded-mai-model-family-for-build-20]] · [[2026-04-10-microsoft-ai-released-three-proprietary-foundational-models]]
+**Related:** [[2026-11-17-microsoft-launches-mai-code-2-and-offers-licensed-model-weig]] · [[2026-11-17-microsoft-launches-mai-code-2-and-licenses-model-weights-at]] · [[2026-12-11-microsoft-s-upcoming-mai-code-2-1-matches-gpt-6-2-astra-on-a]] · [[2026-05-10-hotmicrosoft-releases-mai-transcribe-1-mai-voice-1-and-mai-i]] · [[2026-05-30-microsoft-lines-up-an-expanded-mai-model-family-for-build-20]]
 <!-- graph:end -->

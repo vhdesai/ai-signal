@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-11-02-an-independent-developer-released-qwengpu-mit-license-which
 - 2026-08-12-nvidia-details-serving-alibaba-s-2-4t-parameter-qwen3-8-mode
 - 2026-05-17-an-open-source-project-called-orthrus-qwen3-claims-up-to-7-8
+- 2026-12-09-mythic-says-its-m1-analog-processor-runs-qwen-2-5-llms-at-gp
 - 2026-08-23-27b-open-model-reverse-engineered-a-licensed-app-in-30-minut
-- 2026-08-15-alibaba-releases-qwen3-8-27b-open-weights-with-long-context
 embedding_id: 2026-11-02-qwengpu-builds-a-working-gpu-into-qwen3-5-2b-s-weights-that
 event_name: ''
 ---
@@ -40,5 +40,5 @@ An independent developer added 45 untrained layers, with weights calculated by a
 
 **Entities:** [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-02-an-independent-developer-released-qwengpu-mit-license-which]] · [[2026-08-12-nvidia-details-serving-alibaba-s-2-4t-parameter-qwen3-8-mode]] · [[2026-05-17-an-open-source-project-called-orthrus-qwen3-claims-up-to-7-8]] · [[2026-08-23-27b-open-model-reverse-engineered-a-licensed-app-in-30-minut]] · [[2026-08-15-alibaba-releases-qwen3-8-27b-open-weights-with-long-context]]
+**Related:** [[2026-11-02-an-independent-developer-released-qwengpu-mit-license-which]] · [[2026-08-12-nvidia-details-serving-alibaba-s-2-4t-parameter-qwen3-8-mode]] · [[2026-05-17-an-open-source-project-called-orthrus-qwen3-claims-up-to-7-8]] · [[2026-12-09-mythic-says-its-m1-analog-processor-runs-qwen-2-5-llms-at-gp]] · [[2026-08-23-27b-open-model-reverse-engineered-a-licensed-app-in-30-minut]]
 <!-- graph:end -->

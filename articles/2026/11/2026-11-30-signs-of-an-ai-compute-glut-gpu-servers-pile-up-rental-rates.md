@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s
+- 2026-12-11-dell-shares-fall-9-as-investors-weigh-nvidia-s-shift-to-rent
 - 2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od
 - 2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n
-- 2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste
 embedding_id: 2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Sellers of Nvidia-powered servers are scrambling to offload inventory with faste
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s]] · [[2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od]] · [[2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n]] · [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]]
+**Related:** [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s]] · [[2026-12-11-dell-shares-fall-9-as-investors-weigh-nvidia-s-shift-to-rent]] · [[2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od]] · [[2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n]]
 <!-- graph:end -->

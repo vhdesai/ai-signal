@@ -25,8 +25,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-31-chinese-military-researchers-used-openai-and-anthropic-model
+- 2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin
 - 2026-09-11-anthropic-threat-report-chinese-labs-mined-claude-at-scale-f
-- 2026-07-07-china-flags-security-backdoor-in-anthropic-s-claude-code
 embedding_id: 2026-09-13-tom-s-hardware-chinese-military-researchers-built-16-air-def
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Tom's Hardware reports Chinese military researchers and tech giants were caught 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-07-31-chinese-military-researchers-used-openai-and-anthropic-model]] · [[2026-09-11-anthropic-threat-report-chinese-labs-mined-claude-at-scale-f]] · [[2026-07-07-china-flags-security-backdoor-in-anthropic-s-claude-code]]
+**Related:** [[2026-07-31-chinese-military-researchers-used-openai-and-anthropic-model]] · [[2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin]] · [[2026-09-11-anthropic-threat-report-chinese-labs-mined-claude-at-scale-f]]
 <!-- graph:end -->

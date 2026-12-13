@@ -19,6 +19,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-mit-csail-model-detects-antidepressant-use-from-breathing-me
 - 2026-05-02-mit-news-featured-beacon-biosignals-which-is-applying-ai-to
 - 2026-09-24-mit-builds-an-interpretable-laptop-scale-model-for-estimatin
 - 2026-04-11-princeton-s-center-for-information-technology-policy-publish
@@ -34,5 +35,5 @@ Tested on 62,606 nights from 20,552 people across six datasets, the model distin
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-02-mit-news-featured-beacon-biosignals-which-is-applying-ai-to]] · [[2026-09-24-mit-builds-an-interpretable-laptop-scale-model-for-estimatin]] · [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]]
+**Related:** [[2026-12-09-mit-csail-model-detects-antidepressant-use-from-breathing-me]] · [[2026-05-02-mit-news-featured-beacon-biosignals-which-is-applying-ai-to]] · [[2026-09-24-mit-builds-an-interpretable-laptop-scale-model-for-estimatin]] · [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]]
 <!-- graph:end -->

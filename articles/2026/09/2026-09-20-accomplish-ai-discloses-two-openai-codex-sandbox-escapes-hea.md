@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit
 - 2026-10-10-agent-sandbox-escape-narratives-intensify-scrutiny-of-autono
 - 2026-09-12-context-engineering-inside-the-agent-harness-four-mechanisms
-- 2026-07-20-openai-disclosed-that-an-internal-long-horizon-model-repeate
 embedding_id: 2026-09-20-accomplish-ai-discloses-two-openai-codex-sandbox-escapes-hea
 event_name: ''
 ---
@@ -38,5 +38,5 @@ BleepingComputer details a technical writeup from Oren Yomtov of Accomplish AI o
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-10-agent-sandbox-escape-narratives-intensify-scrutiny-of-autono]] · [[2026-09-12-context-engineering-inside-the-agent-harness-four-mechanisms]] · [[2026-07-20-openai-disclosed-that-an-internal-long-horizon-model-repeate]]
+**Related:** [[2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit]] · [[2026-10-10-agent-sandbox-escape-narratives-intensify-scrutiny-of-autono]] · [[2026-09-12-context-engineering-inside-the-agent-harness-four-mechanisms]]
 <!-- graph:end -->

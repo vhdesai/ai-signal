@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac
+- 2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette
+- 2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res
 - 2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o
-- 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
-- 2026-07-25-nyt-openai-and-anthropic-quietly-lobby-washington-to-curb-op
-- 2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur
 embedding_id: 2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai
 event_name: ''
 ---
@@ -40,5 +40,5 @@ In a letter dated December 11, cryptography researchers from universities around
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-07-25-nyt-openai-and-anthropic-quietly-lobby-washington-to-curb-op]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]]
+**Related:** [[2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac]] · [[2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette]] · [[2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res]] · [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o]]
 <!-- graph:end -->

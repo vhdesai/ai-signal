@@ -1,21 +1,26 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 388
+member_count: 393
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 388 connected article(s).
+> Auto-generated entity hub. 393 connected article(s).
 
+- `2026-12-10` [[2026-12-10-oracle-health-brings-ai-agent-clinical-note-capabilities-to|Oracle Health Brings AI Agent Clinical Note Capabilities to the UAE]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
 - `2026-12-10` [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp|Congress moves to cut off Chinese access to US-based AI compute as Beijing threatens countermeasures]]
+- `2026-12-10` [[2026-12-10-applied-digital-prices-1-49-billion-of-8-5-bonds-to-build-lo|Applied Digital Prices $1.49 Billion of 8.5% Bonds to Build Louisiana Data Center Leased to Meta]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
+- `2026-12-09` [[2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai|Oracle and Palantir Help NATO's DIANA Accelerator Develop AI Tools for Operational Planning]]
+- `2026-12-09` [[2026-12-09-oracle-denies-using-veterans-health-record-data-to-train-ai|Oracle Denies Using Veterans' Health Record Data to Train AI]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-stanford-scholars-document-rise-of-benchmark-gag-clauses-tha|Stanford Scholars Document Rise of “Benchmark Gag Clauses” That Bar Testing AI Products]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]

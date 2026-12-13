@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-12-09-new-pew-research-center-survey-found-americans-markedly-more
 - 2026-05-01-survey-9-in-10-u-s-and-european-policy-experts-say-ai-govern
 - 2026-10-05-quinnipiac-poll-77-of-americans-want-ai-development-slowed-o
-- 2026-05-08-hot-behind-washington-s-ai-safety-pivot-what-changed-and-why
+- 2026-12-09-reuters-ipsos-poll-finds-americans-souring-on-nvidia-s-huang
 embedding_id: 2026-10-07-reuters-ipsos-poll-finds-most-u-s-voters-say-leaders-are-not
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Reuters reported that most U.S. voters say President Trump and Congress are not 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-09-new-pew-research-center-survey-found-americans-markedly-more]] · [[2026-05-01-survey-9-in-10-u-s-and-european-policy-experts-say-ai-govern]] · [[2026-10-05-quinnipiac-poll-77-of-americans-want-ai-development-slowed-o]] · [[2026-05-08-hot-behind-washington-s-ai-safety-pivot-what-changed-and-why]]
+**Related:** [[2026-12-09-new-pew-research-center-survey-found-americans-markedly-more]] · [[2026-05-01-survey-9-in-10-u-s-and-european-policy-experts-say-ai-govern]] · [[2026-10-05-quinnipiac-poll-77-of-americans-want-ai-development-slowed-o]] · [[2026-12-09-reuters-ipsos-poll-finds-americans-souring-on-nvidia-s-huang]]
 <!-- graph:end -->

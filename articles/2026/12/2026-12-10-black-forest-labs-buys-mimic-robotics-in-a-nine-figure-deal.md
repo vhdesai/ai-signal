@@ -20,13 +20,9 @@ themes:
 - company-storylines
 - ma-activity
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-23-black-forest-labs-debuts-flux-3-action-an-open-weights-robot
-- 2026-09-24-black-forest-labs-releases-flux-3-action-a-7b-open-weight-wo
-- 2026-07-23-black-forest-labs-launches-flux-3-for-image-and-short-video
-- 2026-09-24-black-forest-labs-releases-flux-3-action-an-open-robotics-vi
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-black-forest-labs-acquires-swiss-robotics-startup-mimic-in-n
+related_article_ids: []
 embedding_id: 2026-12-10-black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal
 event_name: ''
 ---
@@ -39,5 +35,5 @@ Black Forest Labs, maker of the FLUX image and video models, has acquired Zurich
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-09-23-black-forest-labs-debuts-flux-3-action-an-open-weights-robot]] · [[2026-09-24-black-forest-labs-releases-flux-3-action-a-7b-open-weight-wo]] · [[2026-07-23-black-forest-labs-launches-flux-3-for-image-and-short-video]] · [[2026-09-24-black-forest-labs-releases-flux-3-action-an-open-robotics-vi]]
+**Canonical:** [[2026-12-10-black-forest-labs-acquires-swiss-robotics-startup-mimic-in-n]]
 <!-- graph:end -->

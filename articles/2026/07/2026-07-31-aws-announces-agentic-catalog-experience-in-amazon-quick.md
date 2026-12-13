@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-01-aws-announced-a-preview-of-an-agentic-catalog-experience-in
+- 2026-12-10-aws-lets-teams-catalog-sagemaker-ai-models-features-and-eval
 - 2026-09-04-aws-details-lifecycle-policies-for-long-running-agent-memory
 - 2026-08-03-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we
 - 2026-08-04-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we
-- 2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime
 embedding_id: 2026-07-31-aws-announces-agentic-catalog-experience-in-amazon-quick
 event_name: ''
 ---
@@ -41,5 +41,5 @@ AWS announced a preview of an agentic catalog experience in Amazon Quick that le
 
 **Entities:** [[Amazon]] · [[Databricks]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-01-aws-announced-a-preview-of-an-agentic-catalog-experience-in]] · [[2026-09-04-aws-details-lifecycle-policies-for-long-running-agent-memory]] · [[2026-08-03-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we]] · [[2026-08-04-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we]] · [[2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime]]
+**Related:** [[2026-08-01-aws-announced-a-preview-of-an-agentic-catalog-experience-in]] · [[2026-12-10-aws-lets-teams-catalog-sagemaker-ai-models-features-and-eval]] · [[2026-09-04-aws-details-lifecycle-policies-for-long-running-agent-memory]] · [[2026-08-03-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we]] · [[2026-08-04-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we]]
 <!-- graph:end -->

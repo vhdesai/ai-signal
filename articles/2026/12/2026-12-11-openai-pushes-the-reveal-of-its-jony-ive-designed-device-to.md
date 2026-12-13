@@ -20,14 +20,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device
-- 2026-07-28-openai-s-hardware-roadmap-sharpens-a-jony-ive-smart-speaker
-- 2026-06-30-openai-teases-its-first-hardware-codex-micro-a-codex-shortcu
-- 2026-08-06-reports-detail-openai-s-hardware-device-donut-shaped-300-400
-- 2026-09-13-sam-altman-confirms-openai-will-not-ipo-in-2026
+dedupe_status: duplicate
+canonical_article_id: 2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int
+related_article_ids: []
 embedding_id: 2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to
 event_name: ''
 ---
@@ -41,5 +36,5 @@ OpenAI confirmed to Fortune that it will not unveil its first consumer hardware 
 
 **Entities:** [[Apple]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device]] · [[2026-07-28-openai-s-hardware-roadmap-sharpens-a-jony-ive-smart-speaker]] · [[2026-06-30-openai-teases-its-first-hardware-codex-micro-a-codex-shortcu]] · [[2026-08-06-reports-detail-openai-s-hardware-device-donut-shaped-300-400]] · [[2026-09-13-sam-altman-confirms-openai-will-not-ipo-in-2026]]
+**Canonical:** [[2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int]]
 <!-- graph:end -->

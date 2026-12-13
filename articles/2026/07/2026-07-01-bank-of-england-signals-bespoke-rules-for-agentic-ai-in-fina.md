@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-06-30-bank-of-england-signals-bespoke-rules-for-agentic-ai-floats
 - 2026-06-30-bank-of-england-s-breeden-warns-agentic-ai-may-require-regul
 - 2026-07-07-ecb-asks-euro-area-banks-for-plans-to-address-ai-driven-cybe
+- 2026-12-11-dubai-financial-services-authority-deploys-ai-agents-across
 - 2026-11-16-fed-governor-barr-warns-about-herding-and-consent-risks-from
-- 2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial
 embedding_id: 2026-07-01-bank-of-england-signals-bespoke-rules-for-agentic-ai-in-fina
 event_name: ''
 ---
@@ -37,5 +37,5 @@ BoE Deputy Governor Sarah Breeden told the ECB Forum that existing frameworks "w
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-06-30-bank-of-england-signals-bespoke-rules-for-agentic-ai-floats]] · [[2026-06-30-bank-of-england-s-breeden-warns-agentic-ai-may-require-regul]] · [[2026-07-07-ecb-asks-euro-area-banks-for-plans-to-address-ai-driven-cybe]] · [[2026-11-16-fed-governor-barr-warns-about-herding-and-consent-risks-from]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]]
+**Related:** [[2026-06-30-bank-of-england-signals-bespoke-rules-for-agentic-ai-floats]] · [[2026-06-30-bank-of-england-s-breeden-warns-agentic-ai-may-require-regul]] · [[2026-07-07-ecb-asks-euro-area-banks-for-plans-to-address-ai-driven-cybe]] · [[2026-12-11-dubai-financial-services-authority-deploys-ai-agents-across]] · [[2026-11-16-fed-governor-barr-warns-about-herding-and-consent-risks-from]]
 <!-- graph:end -->

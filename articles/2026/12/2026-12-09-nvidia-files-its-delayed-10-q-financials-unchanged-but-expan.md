@@ -19,13 +19,10 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-12-09-nvidia-cuts-jensen-huang-s-salary-to-1-as-delayed-10-q-confi
 related_article_ids:
 - 2026-12-09-nvidia-s-delayed-10-q-keeps-its-numbers-but-details-federal
-- 2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn
-- 2026-12-09-nvidia-s-extended-deadline-to-file-its-delayed-quarterly-rep
-- 2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor
 embedding_id: 2026-12-09-nvidia-files-its-delayed-10-q-financials-unchanged-but-expan
 event_name: ''
 ---
@@ -39,5 +36,6 @@ Nvidia filed its October-quarter report after a five-day delay; the numbers matc
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-nvidia-s-delayed-10-q-keeps-its-numbers-but-details-federal]] · [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]] · [[2026-12-09-nvidia-s-extended-deadline-to-file-its-delayed-quarterly-rep]] · [[2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor]]
+**Canonical:** [[2026-12-09-nvidia-cuts-jensen-huang-s-salary-to-1-as-delayed-10-q-confi]]
+**Related:** [[2026-12-09-nvidia-s-delayed-10-q-keeps-its-numbers-but-details-federal]]
 <!-- graph:end -->

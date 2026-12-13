@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-19-google-s-synthid-ai-watermarking-adopted-by-openai-nvidia-an
 - 2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify
+- 2026-12-10-google-s-synthid-detector-now-checks-c2pa-content-credential
 - 2026-08-03-openai-s-gpt-live-update-combines-full-duplex-voice-interact
 - 2026-10-05-openai-will-watermark-chatgpt-and-codex-text-in-the-eu
-- 2026-08-04-openai-updates-gpt-live-after-synthid-audio-watermarking-rol
 embedding_id: 2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki
 event_name: ''
 ---
@@ -41,5 +41,5 @@ OpenAI announced three coordinated provenance moves: becoming a C2PA Conforming 
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-19-google-s-synthid-ai-watermarking-adopted-by-openai-nvidia-an]] · [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify]] · [[2026-08-03-openai-s-gpt-live-update-combines-full-duplex-voice-interact]] · [[2026-10-05-openai-will-watermark-chatgpt-and-codex-text-in-the-eu]] · [[2026-08-04-openai-updates-gpt-live-after-synthid-audio-watermarking-rol]]
+**Related:** [[2026-05-19-google-s-synthid-ai-watermarking-adopted-by-openai-nvidia-an]] · [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify]] · [[2026-12-10-google-s-synthid-detector-now-checks-c2pa-content-credential]] · [[2026-08-03-openai-s-gpt-live-update-combines-full-duplex-voice-interact]] · [[2026-10-05-openai-will-watermark-chatgpt-and-codex-text-in-the-eu]]
 <!-- graph:end -->

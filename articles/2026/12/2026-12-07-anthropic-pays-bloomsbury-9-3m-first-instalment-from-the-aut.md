@@ -22,7 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-07-20-anthropic-s-1-5-billion-copyright-settlement-receives-final
+- 2026-12-10-law-firm-seeks-share-of-101-million-fee-award-from-anthropic
 embedding_id: 2026-12-07-anthropic-pays-bloomsbury-9-3m-first-instalment-from-the-aut
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Bloomsbury disclosed receipt of £7.2m ($9.3m) as the first payment from the Bar
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-20-anthropic-s-1-5-billion-copyright-settlement-receives-final]]
+**Related:** [[2026-12-10-law-firm-seeks-share-of-101-million-fee-award-from-anthropic]]
 <!-- graph:end -->

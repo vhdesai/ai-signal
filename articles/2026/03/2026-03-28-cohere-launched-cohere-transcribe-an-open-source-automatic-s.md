@@ -22,7 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-07-december-7-2026-techcrunch
+- 2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and
 - 2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p
 - 2026-03-28-mistral-released-voxtral-tts-an-open-source-text-to-speech-m
 - 2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model
@@ -40,5 +40,5 @@ Cohere launched Cohere Transcribe, an open-source automatic speech recognition m
 
 **Entities:** [[Cohere]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-07-december-7-2026-techcrunch]] · [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p]] · [[2026-03-28-mistral-released-voxtral-tts-an-open-source-text-to-speech-m]] · [[2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model]] · [[2026-08-27-cohere-releases-parse-5-a-2-3b-vision-language-model-for-ent]]
+**Related:** [[2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and]] · [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p]] · [[2026-03-28-mistral-released-voxtral-tts-an-open-source-text-to-speech-m]] · [[2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model]] · [[2026-08-27-cohere-releases-parse-5-a-2-3b-vision-language-model-for-ent]]
 <!-- graph:end -->

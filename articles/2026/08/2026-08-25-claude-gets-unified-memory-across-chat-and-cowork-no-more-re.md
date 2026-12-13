@@ -22,6 +22,7 @@ dedupe_status: duplicate
 canonical_article_id: 2026-08-25-claude-gets-unified-memory-across-chat-and-cowork
 related_article_ids:
 - 2026-08-25-claude-cowork-finally-remembers-what-you-told-the-app-in-cha
+- 2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c
 - 2026-08-24-anthropic-s-claude-tag-update-reportedly-lets-its-slack-agen
 - 2026-09-17-anthropic-launches-claude-code-projects-in-beta-for-persiste
 embedding_id: 2026-08-25-claude-gets-unified-memory-across-chat-and-cowork-no-more-re
@@ -38,5 +39,5 @@ Anthropic merged Claude’s memory between Chat and Cowork so the AI retains con
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
 **Canonical:** [[2026-08-25-claude-gets-unified-memory-across-chat-and-cowork]]
-**Related:** [[2026-08-25-claude-cowork-finally-remembers-what-you-told-the-app-in-cha]] · [[2026-08-24-anthropic-s-claude-tag-update-reportedly-lets-its-slack-agen]] · [[2026-09-17-anthropic-launches-claude-code-projects-in-beta-for-persiste]]
+**Related:** [[2026-08-25-claude-cowork-finally-remembers-what-you-told-the-app-in-cha]] · [[2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c]] · [[2026-08-24-anthropic-s-claude-tag-update-reportedly-lets-its-slack-agen]] · [[2026-09-17-anthropic-launches-claude-code-projects-in-beta-for-persiste]]
 <!-- graph:end -->

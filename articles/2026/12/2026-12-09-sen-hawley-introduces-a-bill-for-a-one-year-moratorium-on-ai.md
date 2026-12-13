@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-senator-hawley-introduces-first-republican-bill-for-a-one-ye
 - 2026-12-09-sen-hawley-introduces-the-first-republican-ai-data-center-mo
 - 2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the
 - 2026-03-28-a-bipartisan-senate-coalition-introduced-legislation-requiri
 - 2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat
-- 2026-06-11-axios-congress-wants-in-on-the-data-center-backlash
 embedding_id: 2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Moratorium on AI Data Centers Act would pause new facilities of 20MW or more
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-09-sen-hawley-introduces-the-first-republican-ai-data-center-mo]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-03-28-a-bipartisan-senate-coalition-introduced-legislation-requiri]] · [[2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat]] · [[2026-06-11-axios-congress-wants-in-on-the-data-center-backlash]]
+**Related:** [[2026-12-09-senator-hawley-introduces-first-republican-bill-for-a-one-ye]] · [[2026-12-09-sen-hawley-introduces-the-first-republican-ai-data-center-mo]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-03-28-a-bipartisan-senate-coalition-introduced-legislation-requiri]] · [[2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat]]
 <!-- graph:end -->

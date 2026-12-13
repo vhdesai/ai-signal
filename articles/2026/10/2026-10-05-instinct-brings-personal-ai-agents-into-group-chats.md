@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m
+- 2026-12-10-instinct-brings-its-ai-agent-to-google-messages-and-launches
 - 2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi
 - 2026-09-24-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag
 - 2026-07-27-threads-users-can-now-chat-with-meta-ai-in-dms
-- 2026-09-25-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag
 embedding_id: 2026-10-05-instinct-brings-personal-ai-agents-into-group-chats
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Instinct launched group chats where friends can use an AI agent together for tra
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m]] · [[2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi]] · [[2026-09-24-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag]] · [[2026-07-27-threads-users-can-now-chat-with-meta-ai-in-dms]] · [[2026-09-25-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag]]
+**Related:** [[2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m]] · [[2026-12-10-instinct-brings-its-ai-agent-to-google-messages-and-launches]] · [[2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi]] · [[2026-09-24-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag]] · [[2026-07-27-threads-users-can-now-chat-with-meta-ai-in-dms]]
 <!-- graph:end -->

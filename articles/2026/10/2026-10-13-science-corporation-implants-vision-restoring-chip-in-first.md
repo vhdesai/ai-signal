@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-photonic-chip-startup-ceres-emerges-from-stealth-with-65m-fo
 - 2026-09-21-mit-an-ai-powered-barcode-identifies-senescent-cells-without
 embedding_id: 2026-10-13-science-corporation-implants-vision-restoring-chip-in-first
 event_name: ''
@@ -33,5 +34,5 @@ Science Corporation implanted its PRIMA vision-restoring chip in its first Starg
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-09-21-mit-an-ai-powered-barcode-identifies-senescent-cells-without]]
+**Related:** [[2026-12-08-photonic-chip-startup-ceres-emerges-from-stealth-with-65m-fo]] · [[2026-09-21-mit-an-ai-powered-barcode-identifies-senescent-cells-without]]
 <!-- graph:end -->

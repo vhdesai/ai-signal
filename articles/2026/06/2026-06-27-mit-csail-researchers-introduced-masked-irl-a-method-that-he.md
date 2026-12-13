@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-11-09-mit-s-flex-lets-robots-infer-the-intent-behind-spoken-instru
 - 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
 - 2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac
-- 2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des
+- 2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl
 embedding_id: 2026-06-27-mit-csail-researchers-introduced-masked-irl-a-method-that-he
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT CSAIL researchers introduced "Masked IRL," a method that helps robots learn 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-26-mit-s-masked-irl-uses-two-llms-to-help-robots-act-on-vague-i]] · [[2026-11-09-mit-s-flex-lets-robots-infer-the-intent-behind-spoken-instru]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]] · [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des]]
+**Related:** [[2026-06-26-mit-s-masked-irl-uses-two-llms-to-help-robots-act-on-vague-i]] · [[2026-11-09-mit-s-flex-lets-robots-infer-the-intent-behind-spoken-instru]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]] · [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]]
 <!-- graph:end -->

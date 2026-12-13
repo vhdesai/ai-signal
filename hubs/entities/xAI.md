@@ -1,22 +1,27 @@
 ---
 type: entity-hub
 hub: xAI
-member_count: 500
+member_count: 505
 ---
 
 # xAI
 
-> Auto-generated entity hub. 500 connected article(s).
+> Auto-generated entity hub. 505 connected article(s).
 
+- `2026-12-12` [[2026-12-12-skyhorse-publishing-sues-spacex-s-ai-unit-alleging-grok-was|Skyhorse Publishing Sues SpaceX's AI Unit, Alleging Grok Was Trained on Unauthorized Copies of Its Books]]
+- `2026-12-10` [[2026-12-10-uk-ai-security-institute-publishes-first-voluntary-technical|UK AI Security Institute Publishes First Voluntary Technical Best Practices for Frontier AI Developers]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
+- `2026-12-09` [[2026-12-09-muslim-activist-sues-xai-and-x-over-grok-deepfakes-depicting|Muslim Activist Sues xAI and X Over Grok Deepfakes Depicting Her Without a Hijab]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-musk-s-spacexsi-for-copyright-infrin|The New York Times sues Musk's SpaceXSI for copyright infringement over Grok]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
+- `2026-12-08` [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train|New York Times Sues SpaceX’s AI Unit, Alleging Grok Was Trained on and Reproduces Its Paywalled Journalism]]
 - `2026-12-08` [[2026-12-08-cia-reportedly-sharing-secret-intelligence-on-china-s-ai-wit|CIA reportedly sharing secret intelligence on China’s AI with leading US labs]]
+- `2026-12-08` [[2026-12-08-cia-is-sharing-top-secret-intelligence-on-china-with-leading|CIA Is Sharing Top-Secret Intelligence on China With Leading US AI Companies, Officials Say]]
 - `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]

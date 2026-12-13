@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-08-06-google-s-15b-india-ai-data-center-faces-water-and-wildlife-o
 - 2026-06-25-amazon-commits-an-additional-13b-to-india-ai-and-cloud
 - 2026-06-25-amazon-commits-an-additional-13b-to-ai-and-cloud-infrastruct
+- 2026-12-08-japan-targets-more-than-20-gw-of-new-ai-data-center-capacity
 - 2026-09-26-google-s-15bn-india-ai-hub-cleared-for-2-51gw-more-than-doub
-- 2026-05-19-microsoft-india-s-largest-data-center-on-track-for-mid-2026
 embedding_id: 2026-06-05-airtrunk-commits-30b-to-build-5gw-of-ai-data-centers-in-indi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AirTrunk committed $30B+ to build 5GW of AI data center capacity in India by 203
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-06-google-s-15b-india-ai-data-center-faces-water-and-wildlife-o]] · [[2026-06-25-amazon-commits-an-additional-13b-to-india-ai-and-cloud]] · [[2026-06-25-amazon-commits-an-additional-13b-to-ai-and-cloud-infrastruct]] · [[2026-09-26-google-s-15bn-india-ai-hub-cleared-for-2-51gw-more-than-doub]] · [[2026-05-19-microsoft-india-s-largest-data-center-on-track-for-mid-2026]]
+**Related:** [[2026-08-06-google-s-15b-india-ai-data-center-faces-water-and-wildlife-o]] · [[2026-06-25-amazon-commits-an-additional-13b-to-india-ai-and-cloud]] · [[2026-06-25-amazon-commits-an-additional-13b-to-ai-and-cloud-infrastruct]] · [[2026-12-08-japan-targets-more-than-20-gw-of-new-ai-data-center-capacity]] · [[2026-09-26-google-s-15bn-india-ai-hub-cleared-for-2-51gw-more-than-doub]]
 <!-- graph:end -->

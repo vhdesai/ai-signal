@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-26-cornell-cat-awards-support-seven-new-biotechnology-partnersh
 - 2026-12-04-cornell-leads-a-15-million-nsf-project-on-infinitesimal-comp
+- 2026-12-09-ut-austin-s-georgios-pavlakos-wins-nsf-career-award-to-teach
 - 2026-12-10-purdue-joins-the-15m-nsf-cascade-expedition-led-by-uc-berkel
 - 2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows
-- 2026-09-17-cornell-launches-ai-integration-pilots-with-2m-dake-family-g
 embedding_id: 2026-07-29-thirteen-early-career-cornell-professors-win-nsf-career-awar
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Thirteen early-career Cornell faculty received NSF Faculty Early Career Developm
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-26-cornell-cat-awards-support-seven-new-biotechnology-partnersh]] · [[2026-12-04-cornell-leads-a-15-million-nsf-project-on-infinitesimal-comp]] · [[2026-12-10-purdue-joins-the-15m-nsf-cascade-expedition-led-by-uc-berkel]] · [[2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows]] · [[2026-09-17-cornell-launches-ai-integration-pilots-with-2m-dake-family-g]]
+**Related:** [[2026-08-26-cornell-cat-awards-support-seven-new-biotechnology-partnersh]] · [[2026-12-04-cornell-leads-a-15-million-nsf-project-on-infinitesimal-comp]] · [[2026-12-09-ut-austin-s-georgios-pavlakos-wins-nsf-career-award-to-teach]] · [[2026-12-10-purdue-joins-the-15m-nsf-cascade-expedition-led-by-uc-berkel]] · [[2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows]]
 <!-- graph:end -->

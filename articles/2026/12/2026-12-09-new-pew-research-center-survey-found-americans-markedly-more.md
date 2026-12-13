@@ -24,10 +24,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-pew-survey-finds-americans-views-of-ai-turned-sharply-more-n
 - 2026-10-07-reuters-ipsos-poll-finds-most-u-s-voters-say-leaders-are-not
 - 2026-08-19-ai-was-supposed-to-win-people-over-by-now-it-hasn-t
 - 2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p
-- 2026-05-01-survey-9-in-10-u-s-and-european-policy-experts-say-ai-govern
 embedding_id: 2026-12-09-new-pew-research-center-survey-found-americans-markedly-more
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Compiled by ClawPilot from public reporting published between Dec 9, 6:45 AM PT 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-07-reuters-ipsos-poll-finds-most-u-s-voters-say-leaders-are-not]] · [[2026-08-19-ai-was-supposed-to-win-people-over-by-now-it-hasn-t]] · [[2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p]] · [[2026-05-01-survey-9-in-10-u-s-and-european-policy-experts-say-ai-govern]]
+**Related:** [[2026-12-09-pew-survey-finds-americans-views-of-ai-turned-sharply-more-n]] · [[2026-10-07-reuters-ipsos-poll-finds-most-u-s-voters-say-leaders-are-not]] · [[2026-08-19-ai-was-supposed-to-win-people-over-by-now-it-hasn-t]] · [[2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p]]
 <!-- graph:end -->

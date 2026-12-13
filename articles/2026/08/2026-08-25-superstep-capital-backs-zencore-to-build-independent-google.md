@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-25-superstep-capital-invests-in-zencore-to-build-an-independent
+- 2026-12-10-scale-ai-partners-with-google-cloud-to-build-and-evaluate-ag
 - 2026-07-29-google-and-kddi-launch-an-ai-startup-support-program-for-jap
 embedding_id: 2026-08-25-superstep-capital-backs-zencore-to-build-independent-google
 event_name: ''
@@ -36,5 +37,5 @@ Superstep Capital announced a growth investment in Zencore, positioning it as an
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-08-25-superstep-capital-invests-in-zencore-to-build-an-independent]] · [[2026-07-29-google-and-kddi-launch-an-ai-startup-support-program-for-jap]]
+**Related:** [[2026-08-25-superstep-capital-invests-in-zencore-to-build-an-independent]] · [[2026-12-10-scale-ai-partners-with-google-cloud-to-build-and-evaluate-ag]] · [[2026-07-29-google-and-kddi-launch-an-ai-startup-support-program-for-jap]]
 <!-- graph:end -->

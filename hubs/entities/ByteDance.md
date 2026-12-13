@@ -1,24 +1,25 @@
 ---
 type: entity-hub
 hub: ByteDance
-member_count: 117
+member_count: 118
 ---
 
 # ByteDance
 
-> Auto-generated entity hub. 117 connected article(s).
+> Auto-generated entity hub. 118 connected article(s).
 
-- `2026-12-09` [[2026-12-09-december-8-2026-the-information|[December 8, 2026] · [The Information]]]
-- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-11` [[2026-12-11-chinese-tech-firms-race-to-hire-ai-safety-researchers-with-b|Chinese Tech Firms Race to Hire AI Safety Researchers, With ByteDance Offering Up to $588,000]]
+- `2026-12-10` [[2026-12-10-meta-adds-paid-plan-with-more-storage-and-higher-ai-limits-t|Meta Adds Paid Plan With More Storage and Higher AI Limits to Its Edits Video App]]
 - `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
 - `2026-12-08` [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a|ByteDance's CEO takes direct control of its AI division as Alibaba consolidates workplace AI]]
-- `2026-12-03` [[2026-12-03-december-2-2026-the-information-2|[December 2, 2026] · [The Information]]]
-- `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
+- `2026-12-08` [[2026-12-08-bytedance-ceo-liang-rubo-takes-direct-control-of-seed-model|ByteDance CEO Liang Rubo Takes Direct Control of Seed Model Unit in AI Reorganization]]
+- `2026-12-08` [[2026-12-08-alibaba-launches-happywan-video-model-with-45-second-single|Alibaba Launches HappyWan Video Model With 45-Second Single-Pass Clips and Native Audio to Challenge ByteDance]]
+- `2026-12-08` [[2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt|Alibaba Forms Enterprise AI Unit Combining Qwen Office, DingTalk, Qoder and Lingyang Teams]]
 - `2026-12-02` [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as|Chinese labs turn to Nvidia desktop chips for AI training, as a report ties Nvidia A800s to an Iran-linked satellite]]
 - `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
+- `2026-11-18` [[2026-11-18-openai-director-paul-christiano-now-puts-the-risk-of-ai-take|OpenAI director Paul Christiano now puts the risk of AI takeover within a year near 10%]]
 - `2026-11-18` [[2026-11-18-house-panel-questions-reported-microsoft-bytedance-ai-discus|House panel questions reported Microsoft–ByteDance AI discussions]]
 - `2026-11-18` [[2026-11-18-bytedance-nears-a-500-million-azure-deal-for-openai-models-i|ByteDance nears a $500 million Azure deal for OpenAI models, irking OpenAI]]
-- `2026-11-17` [[2026-11-17-november-18-2026-the-information|[November 18, 2026] · [The Information]]]
 - `2026-10-20` [[2026-10-20-supply-hotchinese-technology-firms-place-more-than-35-billio|SUPPLY HOTChinese technology firms place more than $35 billion in Nvidia chip orders]]
 - `2026-10-20` [[2026-10-20-exclusive-bytedance-alibaba-tencent-place-over-35-billion-wo|EXCLUSIVE: ByteDance, Alibaba, Tencent place over $35 billion worth of Nvidia chip orders]]
 - `2026-10-12` [[2026-10-12-deepseek-s-memory-saving-technique-may-hurt-model-accuracy-r|DeepSeek's memory-saving technique may hurt model accuracy, researchers find]]

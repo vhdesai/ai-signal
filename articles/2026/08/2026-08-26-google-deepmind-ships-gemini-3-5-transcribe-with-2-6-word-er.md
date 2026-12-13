@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model
 - 2026-08-27-google-releases-gemini-3-5-transcribe-with-2-6-average-word
 - 2026-08-26-google-releases-gemini-3-5-transcribe-for-streaming-and-pre
+- 2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp
 - 2026-08-26-google-releases-gemini-3-5-transcribe-for-streaming-speech-t
-- 2026-08-26-google-launches-gemini-3-5-transcribe-its-most-precise-speec
 embedding_id: 2026-08-26-google-deepmind-ships-gemini-3-5-transcribe-with-2-6-word-er
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Gemini 3.5 Transcribe is a speech-to-text model with built-in self-correction ha
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model]] · [[2026-08-27-google-releases-gemini-3-5-transcribe-with-2-6-average-word]] · [[2026-08-26-google-releases-gemini-3-5-transcribe-for-streaming-and-pre]] · [[2026-08-26-google-releases-gemini-3-5-transcribe-for-streaming-speech-t]] · [[2026-08-26-google-launches-gemini-3-5-transcribe-its-most-precise-speec]]
+**Related:** [[2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model]] · [[2026-08-27-google-releases-gemini-3-5-transcribe-with-2-6-average-word]] · [[2026-08-26-google-releases-gemini-3-5-transcribe-for-streaming-and-pre]] · [[2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp]] · [[2026-08-26-google-releases-gemini-3-5-transcribe-for-streaming-speech-t]]
 <!-- graph:end -->

@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-17-robotics-technical-potential-outpaces-its-economic-viability
+- 2026-12-08-anthropic-job-listing-reveals-in-house-robot-builds-before-t
 - 2026-10-18-anthropic-says-junior-hiring-has-fallen-as-ai-agents-log-6x
 - 2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch
 - 2026-11-23-anthropic-customer-interviews-suggest-workflow-redesign-matt
-- 2026-06-26-anthropic-economic-index-about-half-of-claude-users-say-ai-a
 embedding_id: 2026-09-30-anthropic-robots-can-do-34-of-us-work-hours-but-are-cheaper
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic estimates robotic capability covers 34% of working hours. Only 0.3% of
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-17-robotics-technical-potential-outpaces-its-economic-viability]] · [[2026-10-18-anthropic-says-junior-hiring-has-fallen-as-ai-agents-log-6x]] · [[2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch]] · [[2026-11-23-anthropic-customer-interviews-suggest-workflow-redesign-matt]] · [[2026-06-26-anthropic-economic-index-about-half-of-claude-users-say-ai-a]]
+**Related:** [[2026-10-17-robotics-technical-potential-outpaces-its-economic-viability]] · [[2026-12-08-anthropic-job-listing-reveals-in-house-robot-builds-before-t]] · [[2026-10-18-anthropic-says-junior-hiring-has-fallen-as-ai-agents-log-6x]] · [[2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch]] · [[2026-11-23-anthropic-customer-interviews-suggest-workflow-redesign-matt]]
 <!-- graph:end -->

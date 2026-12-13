@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-08-25-google-expands-its-gemini-platform-for-law-firms-and-lawyers
 - 2026-08-26-google-cloud-expands-gemini-enterprise-into-legal-and-financ
 - 2026-06-04-ibm-and-google-cloud-announce-strategic-ai-partnership
-- 2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla
+- 2026-12-10-scale-ai-partners-with-google-cloud-to-build-and-evaluate-ag
 embedding_id: 2026-08-25-relativity-integrates-google-cloud-s-gemini-enterprise-for-l
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Relativity’s RelativityOne now integrates with Google Cloud’s Gemini Enterpr
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-25-google-expands-its-gemini-platform-for-law-firms-and-lawyers]] · [[2026-08-26-google-cloud-expands-gemini-enterprise-into-legal-and-financ]] · [[2026-06-04-ibm-and-google-cloud-announce-strategic-ai-partnership]] · [[2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla]]
+**Related:** [[2026-08-25-google-expands-its-gemini-platform-for-law-firms-and-lawyers]] · [[2026-08-26-google-cloud-expands-gemini-enterprise-into-legal-and-financ]] · [[2026-06-04-ibm-and-google-cloud-announce-strategic-ai-partnership]] · [[2026-12-10-scale-ai-partners-with-google-cloud-to-build-and-evaluate-ag]]
 <!-- graph:end -->

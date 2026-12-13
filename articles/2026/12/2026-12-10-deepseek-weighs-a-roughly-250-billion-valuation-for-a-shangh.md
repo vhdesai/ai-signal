@@ -22,14 +22,9 @@ themes:
 - company-investments
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-05-06-new-deepseek-targeting-45-billion-valuation-in-first-ever-in
-- 2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili
-- 2026-05-28-china-s-state-ai-fund-backs-deepseek-in-up-to-4b-round-at-50
-- 2026-10-07-china-s-ai-leaders-prepare-for-public-market-tests
-- 2026-05-22-alibaba-and-tencent-in-advanced-talks-to-invest-in-deepseek
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-deepseek-weighs-a-250-billion-valuation-for-shanghai-ipo-aim
+related_article_ids: []
 embedding_id: 2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh
 event_name: ''
 ---
@@ -43,5 +38,5 @@ Chinese AI lab DeepSeek is seeking a valuation of around $250 billion in an init
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-06-new-deepseek-targeting-45-billion-valuation-in-first-ever-in]] · [[2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili]] · [[2026-05-28-china-s-state-ai-fund-backs-deepseek-in-up-to-4b-round-at-50]] · [[2026-10-07-china-s-ai-leaders-prepare-for-public-market-tests]] · [[2026-05-22-alibaba-and-tencent-in-advanced-talks-to-invest-in-deepseek]]
+**Canonical:** [[2026-12-10-deepseek-weighs-a-250-billion-valuation-for-shanghai-ipo-aim]]
 <!-- graph:end -->

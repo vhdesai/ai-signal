@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-09-10-ayar-labs-extends-round-to-650m-as-copper-interconnect-hits
 - 2026-07-27-multiverse-computing-raises-570m-series-c-at-a-1-7b-valuatio
 - 2026-09-02-ipronics-raises-125m-with-nvidia-participation-for-optical-a
+- 2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b
 - 2026-08-21-broadcom-backed-vehicle-seeks-up-to-70-billion-in-debt-for-a
 embedding_id: 2026-07-29-eliyan-hits-unicorn-status-with-145m-series-c-for-ai-chip-in
 event_name: ''
@@ -38,5 +39,5 @@ Chip-connectivity startup Eliyan reached unicorn status with a $145M Series C le
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-10-ayar-labs-extends-round-to-650m-as-copper-interconnect-hits]] · [[2026-07-27-multiverse-computing-raises-570m-series-c-at-a-1-7b-valuatio]] · [[2026-09-02-ipronics-raises-125m-with-nvidia-participation-for-optical-a]] · [[2026-08-21-broadcom-backed-vehicle-seeks-up-to-70-billion-in-debt-for-a]]
+**Related:** [[2026-09-10-ayar-labs-extends-round-to-650m-as-copper-interconnect-hits]] · [[2026-07-27-multiverse-computing-raises-570m-series-c-at-a-1-7b-valuatio]] · [[2026-09-02-ipronics-raises-125m-with-nvidia-participation-for-optical-a]] · [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b]] · [[2026-08-21-broadcom-backed-vehicle-seeks-up-to-70-billion-in-debt-for-a]]
 <!-- graph:end -->

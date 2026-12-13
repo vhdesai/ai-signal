@@ -18,13 +18,9 @@ themes:
 - company-storylines
 - company-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-05-20-ai-search-startups-surge-exa-labs-at-2-2b-parallel-web-at-2b
-- 2026-09-18-manus-seeks-500m-at-a-4b-valuation-as-it-resumes-independent
-- 2026-09-15-aeo-startup-profound-hits-unicorn-status-with-180m-series-d
-- 2026-09-23-ema-raises-77m-as-ai-agents-start-eating-into-enterprise-sof
+dedupe_status: duplicate
+canonical_article_id: 2026-12-09-ai-search-startup-exa-raises-500-million-at-a-7-billion-valu
+related_article_ids: []
 embedding_id: 2026-12-09-ai-search-startup-exa-raises-500m-at-a-7b-valuation-3x-in-se
 event_name: ''
 ---
@@ -37,5 +33,5 @@ Menlo Ventures led the Series D, which follows a $250M Series C at a $2.2B valua
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-20-ai-search-startups-surge-exa-labs-at-2-2b-parallel-web-at-2b]] · [[2026-09-18-manus-seeks-500m-at-a-4b-valuation-as-it-resumes-independent]] · [[2026-09-15-aeo-startup-profound-hits-unicorn-status-with-180m-series-d]] · [[2026-09-23-ema-raises-77m-as-ai-agents-start-eating-into-enterprise-sof]]
+**Canonical:** [[2026-12-09-ai-search-startup-exa-raises-500-million-at-a-7-billion-valu]]
 <!-- graph:end -->

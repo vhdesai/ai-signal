@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-rivian-unveils-d2-robotaxi-for-uber-and-brings-anthropic-s-c
 - 2026-05-06-
 - 2026-07-13-anthropic-extends-claude-fable-5-access-after-openai-s-gpt-5
 - 2026-05-19-andrej-karpathy-joins-anthropic-pretraining-team-to-work-on
@@ -37,5 +38,5 @@ Rivian is integrating OpenAI's GPT-Live voice model and Anthropic's Claude into 
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-06-]] · [[2026-07-13-anthropic-extends-claude-fable-5-access-after-openai-s-gpt-5]] · [[2026-05-19-andrej-karpathy-joins-anthropic-pretraining-team-to-work-on]]
+**Related:** [[2026-12-09-rivian-unveils-d2-robotaxi-for-uber-and-brings-anthropic-s-c]] · [[2026-05-06-]] · [[2026-07-13-anthropic-extends-claude-fable-5-access-after-openai-s-gpt-5]] · [[2026-05-19-andrej-karpathy-joins-anthropic-pretraining-team-to-work-on]]
 <!-- graph:end -->

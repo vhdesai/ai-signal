@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele
 - 2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk
 - 2026-12-07-ai-audit-agent-finds-only-8-of-100-neurips-2025-papers-have
-- 2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear
+- 2026-12-10-microsoft-brings-175-accepted-papers-including-seven-orals-t
 embedding_id: 2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The track received 3,757 valid submissions, compared with 2,064 for last year's 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-07-ai-audit-agent-finds-only-8-of-100-neurips-2025-papers-have]] · [[2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear]]
+**Related:** [[2026-12-04-neurips-2026-main-track-30-709-submissions-and-a-25-7-accept]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-07-ai-audit-agent-finds-only-8-of-100-neurips-2025-papers-have]] · [[2026-12-10-microsoft-brings-175-accepted-papers-including-seven-orals-t]]
 <!-- graph:end -->

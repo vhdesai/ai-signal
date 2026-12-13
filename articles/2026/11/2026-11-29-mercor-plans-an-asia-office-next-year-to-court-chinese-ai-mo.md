@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre
 - 2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi
+- 2026-12-11-google-pauses-work-with-20-billion-data-labeler-mercor-after
 - 2026-04-04-mercor-the-10b-ai-startup-serving-anthropic-openai-and-meta
 - 2026-08-20-ai-data-startup-micro1-hits-500m-gross-run-rate-as-training
-- 2026-09-18-rhodium-top-chinese-ai-models-generate-10-of-openai-anthropi
 embedding_id: 2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo
 event_name: ''
 ---
@@ -41,5 +41,5 @@ AI training-data startup Mercor, which supplies data and services to OpenAI and 
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre]] · [[2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi]] · [[2026-04-04-mercor-the-10b-ai-startup-serving-anthropic-openai-and-meta]] · [[2026-08-20-ai-data-startup-micro1-hits-500m-gross-run-rate-as-training]] · [[2026-09-18-rhodium-top-chinese-ai-models-generate-10-of-openai-anthropi]]
+**Related:** [[2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre]] · [[2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi]] · [[2026-12-11-google-pauses-work-with-20-billion-data-labeler-mercor-after]] · [[2026-04-04-mercor-the-10b-ai-startup-serving-anthropic-openai-and-meta]] · [[2026-08-20-ai-data-startup-micro1-hits-500m-gross-run-rate-as-training]]
 <!-- graph:end -->

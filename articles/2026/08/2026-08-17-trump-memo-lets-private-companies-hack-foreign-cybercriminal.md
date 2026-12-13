@@ -20,8 +20,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-trump-signs-memo-directing-federal-agencies-to-use-ai-for-cy
 - 2026-08-12-white-house-authorizes-vetted-private-firms-for-offensive-cy
-- 2026-11-09-november-9-2026-reuters-2
 - 2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard
 - 2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a
 - 2026-05-10-white-house-mulls-executive-order-banning-private-sector-int
@@ -37,5 +37,5 @@ President Trump's August 12 memo gives federal agencies 60 days to create a prog
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-12-white-house-authorizes-vetted-private-firms-for-offensive-cy]] · [[2026-11-09-november-9-2026-reuters-2]] · [[2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard]] · [[2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a]] · [[2026-05-10-white-house-mulls-executive-order-banning-private-sector-int]]
+**Related:** [[2026-12-11-trump-signs-memo-directing-federal-agencies-to-use-ai-for-cy]] · [[2026-08-12-white-house-authorizes-vetted-private-firms-for-offensive-cy]] · [[2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard]] · [[2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a]] · [[2026-05-10-white-house-mulls-executive-order-banning-private-sector-int]]
 <!-- graph:end -->

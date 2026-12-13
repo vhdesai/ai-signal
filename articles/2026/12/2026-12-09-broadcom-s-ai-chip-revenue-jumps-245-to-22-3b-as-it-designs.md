@@ -19,14 +19,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo
-- 2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai
-- 2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui
-- 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it
-- 2026-12-10-broadcom-raises-its-fy2027-ai-revenue-outlook-to-125b-its-gu
+dedupe_status: duplicate
+canonical_article_id: 2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b
+related_article_ids: []
 embedding_id: 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs
 event_name: ''
 ---
@@ -40,5 +35,5 @@ Broadcom reported fiscal Q4 revenue of $35.4 billion, nearly double a year ago, 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it]] · [[2026-12-10-broadcom-raises-its-fy2027-ai-revenue-outlook-to-125b-its-gu]]
+**Canonical:** [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b]]
 <!-- graph:end -->

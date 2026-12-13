@@ -23,8 +23,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-openai-publishes-per-query-water-and-electricity-figures
+- 2026-12-09-openai-publishes-per-query-water-and-energy-estimates-findin
 - 2026-07-30-openai-cuts-gpt-5-6-api-pricing-up-to-80-and-adds-sol-fast
-- 2026-08-22-openai-cuts-gpt-5-6-sol-api-pricing-by-more-than-20
 embedding_id: 2026-12-09-openai-publishes-measured-electricity-water-and-carbon-figur
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI reports a median of 0.33 watt-hours of electricity per ChatGPT query, abo
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-12-09-openai-publishes-per-query-water-and-electricity-figures]] · [[2026-07-30-openai-cuts-gpt-5-6-api-pricing-up-to-80-and-adds-sol-fast]] · [[2026-08-22-openai-cuts-gpt-5-6-sol-api-pricing-by-more-than-20]]
+**Related:** [[2026-12-09-openai-publishes-per-query-water-and-electricity-figures]] · [[2026-12-09-openai-publishes-per-query-water-and-energy-estimates-findin]] · [[2026-07-30-openai-cuts-gpt-5-6-api-pricing-up-to-80-and-adds-sol-fast]]
 <!-- graph:end -->

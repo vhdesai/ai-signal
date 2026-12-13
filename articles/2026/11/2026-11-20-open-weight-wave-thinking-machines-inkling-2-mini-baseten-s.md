@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-thinking-machines-releases-inkling-2-mini-base-a-26-4b-open
 - 2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo
 - 2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m
 - 2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t
@@ -38,5 +39,5 @@ Thinking Machines Lab released Inkling 2 Mini under Apache 2.0, a 26.4-billion-p
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo]] · [[2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m]] · [[2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t]]
+**Related:** [[2026-12-11-thinking-machines-releases-inkling-2-mini-base-a-26-4b-open]] · [[2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo]] · [[2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m]] · [[2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t]]
 <!-- graph:end -->

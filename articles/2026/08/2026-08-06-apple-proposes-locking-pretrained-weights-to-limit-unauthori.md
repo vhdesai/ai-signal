@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-apple-ml-research-publishes-knack-on-the-job-learning-astra
 - 2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h
 - 2026-08-05-apple-research-targets-outlier-token-artifacts-in-diffusion
 - 2026-08-03-apple-researchers-study-alignment-methods-for-multimodal-llm
-- 2026-09-24-apple-research-compresses-streaming-neural-audio-encoders-fo
 embedding_id: 2026-08-06-apple-proposes-locking-pretrained-weights-to-limit-unauthori
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Apple researchers published DLR-Lock, a method that replaces pretrained MLP laye
 
 **Entities:** [[Apple]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h]] · [[2026-08-05-apple-research-targets-outlier-token-artifacts-in-diffusion]] · [[2026-08-03-apple-researchers-study-alignment-methods-for-multimodal-llm]] · [[2026-09-24-apple-research-compresses-streaming-neural-audio-encoders-fo]]
+**Related:** [[2026-12-10-apple-ml-research-publishes-knack-on-the-job-learning-astra]] · [[2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h]] · [[2026-08-05-apple-research-targets-outlier-token-artifacts-in-diffusion]] · [[2026-08-03-apple-researchers-study-alignment-methods-for-multimodal-llm]]
 <!-- graph:end -->

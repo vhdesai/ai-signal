@@ -19,6 +19,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-caltech-lab-develops-methods-for-ai-generated-worlds-that-st
 - 2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into
 embedding_id: 2026-12-08-caltech-s-dynatokens-keeps-generated-worlds-moving-when-the
 event_name: ''
@@ -32,5 +33,5 @@ Many AI world models freeze objects once the virtual camera looks away. DynaToke
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into]]
+**Related:** [[2026-12-08-caltech-lab-develops-methods-for-ai-generated-worlds-that-st]] · [[2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into]]
 <!-- graph:end -->

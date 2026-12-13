@@ -19,14 +19,9 @@ themes:
 - model-capabilities
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely
-- 2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an
-- 2026-12-09-december-9-2026-the-record
-- 2026-05-23-anthropic-launches-claude-security-public-beta-cyber-verific
-- 2026-09-18-security-researchers-used-claude-to-breach-openai-s-internal
+dedupe_status: duplicate
+canonical_article_id: 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
+related_article_ids: []
 embedding_id: 2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us
 event_name: ''
 ---
@@ -40,5 +35,5 @@ Anthropic updated its usage policy so Claude cannot be used to develop new ways 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely]] · [[2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an]] · [[2026-12-09-december-9-2026-the-record]] · [[2026-05-23-anthropic-launches-claude-security-public-beta-cyber-verific]] · [[2026-09-18-security-researchers-used-claude-to-breach-openai-s-internal]]
+**Canonical:** [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]]
 <!-- graph:end -->

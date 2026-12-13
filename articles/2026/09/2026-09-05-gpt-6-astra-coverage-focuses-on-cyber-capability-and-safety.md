@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-05-gpt-6-astra-draws-scrutiny-over-cybersecurity-capability-sco
 - 2026-09-04-gpt-6-astra-a-new-generation-of-intelligence
+- 2026-12-11-gpt-6-3-astra-system-card-rates-the-model-at-openai-s-critic
 embedding_id: 2026-09-05-gpt-6-astra-coverage-focuses-on-cyber-capability-and-safety
 event_name: ''
 ---
@@ -36,5 +37,5 @@ The Tech Edvocate reported continued scrutiny of OpenAI's GPT-6 Astra after the 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-05-gpt-6-astra-draws-scrutiny-over-cybersecurity-capability-sco]] · [[2026-09-04-gpt-6-astra-a-new-generation-of-intelligence]]
+**Related:** [[2026-09-05-gpt-6-astra-draws-scrutiny-over-cybersecurity-capability-sco]] · [[2026-09-04-gpt-6-astra-a-new-generation-of-intelligence]] · [[2026-12-11-gpt-6-3-astra-system-card-rates-the-model-at-openai-s-critic]]
 <!-- graph:end -->

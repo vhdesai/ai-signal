@@ -27,11 +27,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-future-of-life-institute-safety-index-finds-leading-ai-labs
 - 2026-08-09-fli-summer-2026-ai-safety-index-no-lab-scores-better-than-a
 - 2026-08-09-fli-summer-2026-ai-safety-index-no-lab-scores-better-than-c
 - 2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe
 - 2026-08-22-study-frontier-labs-still-publish-almost-no-plans-for-contai
-- 2026-08-22-study-frontier-labs-have-few-published-plans-for-containing
 embedding_id: 2026-07-07-future-of-life-institute-top-ai-labs-retreat-from-safety-ple
 event_name: ''
 ---
@@ -45,5 +45,5 @@ A new FLI AI Safety Index found leading labs have weakened or eliminated commitm
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Mistral]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-08-09-fli-summer-2026-ai-safety-index-no-lab-scores-better-than-a]] · [[2026-08-09-fli-summer-2026-ai-safety-index-no-lab-scores-better-than-c]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-08-22-study-frontier-labs-still-publish-almost-no-plans-for-contai]] · [[2026-08-22-study-frontier-labs-have-few-published-plans-for-containing]]
+**Related:** [[2026-12-10-future-of-life-institute-safety-index-finds-leading-ai-labs]] · [[2026-08-09-fli-summer-2026-ai-safety-index-no-lab-scores-better-than-a]] · [[2026-08-09-fli-summer-2026-ai-safety-index-no-lab-scores-better-than-c]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-08-22-study-frontier-labs-still-publish-almost-no-plans-for-contai]]
 <!-- graph:end -->

@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-05-14-anthropic-acknowledges-claude-code-quality-regression-rolls
 - 2026-05-26-anthropic-has-released-a-curated-github-hosted-directory-of
 - 2026-06-23-anthropic-launches-claude-tag-embedding-claude-as-a-teammate
+- 2026-12-09-anthropic-launches-claude-explore-to-let-teams-find-and-remi
 embedding_id: 2026-06-19-anthropic-brings-live-shareable-artifacts-to-claude-code
 event_name: ''
 ---
@@ -36,5 +37,5 @@ An AI coding session can now be published as a self-contained, interactive HTML 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-14-anthropic-acknowledges-claude-code-quality-regression-rolls]] · [[2026-05-26-anthropic-has-released-a-curated-github-hosted-directory-of]] · [[2026-06-23-anthropic-launches-claude-tag-embedding-claude-as-a-teammate]]
+**Related:** [[2026-05-14-anthropic-acknowledges-claude-code-quality-regression-rolls]] · [[2026-05-26-anthropic-has-released-a-curated-github-hosted-directory-of]] · [[2026-06-23-anthropic-launches-claude-tag-embedding-claude-as-a-teammate]] · [[2026-12-09-anthropic-launches-claude-explore-to-let-teams-find-and-remi]]
 <!-- graph:end -->

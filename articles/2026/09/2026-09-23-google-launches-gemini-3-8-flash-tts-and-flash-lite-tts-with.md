@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-09-24-google-ships-gemini-3-8-flash-tts-with-voice-replication-and
 - 2026-09-23-google-ships-gemini-3-8-flash-tts-and-flash-lite-tts-with-pr
 - 2026-09-23-google-releases-gemini-3-8-flash-tts-and-flash-lite-tts
+- 2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp
 - 2026-08-26-google-launches-gemini-3-5-transcribe-its-most-precise-speec
-- 2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model
 embedding_id: 2026-09-23-google-launches-gemini-3-8-flash-tts-and-flash-lite-tts-with
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Google shipped two new Gemini 3.8 TTS models covering 100+ languages, with Flash
 
 **Entities:** [[Alibaba]] · [[Google]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-09-24-google-ships-gemini-3-8-flash-tts-with-voice-replication-and]] · [[2026-09-23-google-ships-gemini-3-8-flash-tts-and-flash-lite-tts-with-pr]] · [[2026-09-23-google-releases-gemini-3-8-flash-tts-and-flash-lite-tts]] · [[2026-08-26-google-launches-gemini-3-5-transcribe-its-most-precise-speec]] · [[2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model]]
+**Related:** [[2026-09-24-google-ships-gemini-3-8-flash-tts-with-voice-replication-and]] · [[2026-09-23-google-ships-gemini-3-8-flash-tts-and-flash-lite-tts-with-pr]] · [[2026-09-23-google-releases-gemini-3-8-flash-tts-and-flash-lite-tts]] · [[2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp]] · [[2026-08-26-google-launches-gemini-3-5-transcribe-its-most-precise-speec]]
 <!-- graph:end -->

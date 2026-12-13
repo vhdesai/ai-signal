@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-13-open-inference-plumbing-matures-google-open-sources-tpu-sync
 - 2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as
-- 2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu
+- 2026-12-09-minimax-open-sources-mflashkv-an-ssd-based-kv-cache-engine-t
 embedding_id: 2026-11-13-google-open-sources-tpu-sync-to-move-kv-caches-and-weights-b
 event_name: ''
 ---
@@ -37,5 +37,5 @@ TPU Sync is an open-source C++ library that moves KV caches and model weights be
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-13-open-inference-plumbing-matures-google-open-sources-tpu-sync]] · [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as]] · [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu]]
+**Related:** [[2026-11-13-open-inference-plumbing-matures-google-open-sources-tpu-sync]] · [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as]] · [[2026-12-09-minimax-open-sources-mflashkv-an-ssd-based-kv-cache-engine-t]]
 <!-- graph:end -->

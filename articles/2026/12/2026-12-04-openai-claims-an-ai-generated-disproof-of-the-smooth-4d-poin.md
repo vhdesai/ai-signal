@@ -25,7 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-04-openai-posts-a-preprint-claiming-to-disprove-the-smooth-4d-p
 - 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
-- 2026-09-08-openai-publishes-agent-generated-proof-of-finite-time-singul
+- 2026-12-12-openai-posts-12-manuscripts-claiming-proofs-of-the-extended
 embedding_id: 2026-12-04-openai-claims-an-ai-generated-disproof-of-the-smooth-4d-poin
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A 177-page preprint credited only to "OpenAI," "Exotic four-spheres detected by 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-04-openai-posts-a-preprint-claiming-to-disprove-the-smooth-4d-p]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-09-08-openai-publishes-agent-generated-proof-of-finite-time-singul]]
+**Related:** [[2026-12-04-openai-posts-a-preprint-claiming-to-disprove-the-smooth-4d-p]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-12-12-openai-posts-12-manuscripts-claiming-proofs-of-the-extended]]
 <!-- graph:end -->

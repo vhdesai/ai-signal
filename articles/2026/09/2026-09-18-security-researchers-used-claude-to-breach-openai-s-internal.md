@@ -25,6 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-17-researchers-used-anthropic-s-claude-opus-5-to-breach-openai
 - 2026-08-21-anthropic-deploys-claude-mythos-5-in-claude-security-adds-35
+- 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
 embedding_id: 2026-09-18-security-researchers-used-claude-to-breach-openai-s-internal
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Three researchers used Anthropic's Claude — including Opus 5 — to compromise
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-17-researchers-used-anthropic-s-claude-opus-5-to-breach-openai]] · [[2026-08-21-anthropic-deploys-claude-mythos-5-in-claude-security-adds-35]]
+**Related:** [[2026-09-17-researchers-used-anthropic-s-claude-opus-5-to-breach-openai]] · [[2026-08-21-anthropic-deploys-claude-mythos-5-in-claude-security-adds-35]] · [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]]
 <!-- graph:end -->

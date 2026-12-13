@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-06-openai-launches-codex-security-in-research-preview-for-autom
 - 2026-07-29-openai-open-sources-the-codex-security-cli-and-sdk
+- 2026-12-08-openai-details-how-it-uses-codex-to-coordinate-response-to-c
 - 2026-06-02-openai-codex-expands-beyond-coding-to-knowledge-workers
 - 2026-05-22-openai-released-codex-version-0-133-0-today-enabling-goals-b
-- 2026-05-14-openai-brings-codex-to-mobile-extending-agentic-coding-beyon
 embedding_id: 2026-08-06-openai-launches-codex-security-in-research-preview
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI released Codex Security, an open-source CLI and code-review tool that ana
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-06-openai-launches-codex-security-in-research-preview-for-autom]] · [[2026-07-29-openai-open-sources-the-codex-security-cli-and-sdk]] · [[2026-06-02-openai-codex-expands-beyond-coding-to-knowledge-workers]] · [[2026-05-22-openai-released-codex-version-0-133-0-today-enabling-goals-b]] · [[2026-05-14-openai-brings-codex-to-mobile-extending-agentic-coding-beyon]]
+**Related:** [[2026-08-06-openai-launches-codex-security-in-research-preview-for-autom]] · [[2026-07-29-openai-open-sources-the-codex-security-cli-and-sdk]] · [[2026-12-08-openai-details-how-it-uses-codex-to-coordinate-response-to-c]] · [[2026-06-02-openai-codex-expands-beyond-coding-to-knowledge-workers]] · [[2026-05-22-openai-released-codex-version-0-133-0-today-enabling-goals-b]]
 <!-- graph:end -->

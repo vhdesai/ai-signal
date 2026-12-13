@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-19-pentagon-official-vows-export-controls-if-ai-labs-do-not-coo
 - 2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co
+- 2026-12-11-white-house-weighs-an-industry-funded-ai-safety-institute
 - 2026-05-10-white-house-mulls-executive-order-banning-private-sector-int
 - 2026-07-15-white-house-not-ruling-out-action-on-open-source-ai-models
-- 2026-09-22-trump-announces-an-ai-force-signals-new-ai-czar-to-coordinat
 embedding_id: 2026-11-05-pentagon-cto-emil-michael-vice-chair-of-the-white-house-s-su
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Pentagon CTO Emil Michael, vice chair of the White House's Super Intelligence Ta
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-10-19-pentagon-official-vows-export-controls-if-ai-labs-do-not-coo]] · [[2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co]] · [[2026-05-10-white-house-mulls-executive-order-banning-private-sector-int]] · [[2026-07-15-white-house-not-ruling-out-action-on-open-source-ai-models]] · [[2026-09-22-trump-announces-an-ai-force-signals-new-ai-czar-to-coordinat]]
+**Related:** [[2026-10-19-pentagon-official-vows-export-controls-if-ai-labs-do-not-coo]] · [[2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co]] · [[2026-12-11-white-house-weighs-an-industry-funded-ai-safety-institute]] · [[2026-05-10-white-house-mulls-executive-order-banning-private-sector-int]] · [[2026-07-15-white-house-not-ruling-out-action-on-open-source-ai-models]]
 <!-- graph:end -->

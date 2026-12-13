@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-08-06-openai-smart-speaker-reportedly-targets-a-300-400-price-poin
 - 2026-08-06-reports-detail-openai-s-hardware-device-donut-shaped-300-400
 - 2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to
-- 2026-08-07-openai-s-first-device-reported-as-a-300-plus-screenless-spea
+- 2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int
 embedding_id: 2026-07-28-openai-s-hardware-roadmap-sharpens-a-jony-ive-smart-speaker
 event_name: ''
 ---
@@ -42,5 +42,5 @@ A supply-chain roundup detailed OpenAI’s device plans: a screenless smart spea
 
 **Entities:** [[Apple]] · [[OpenAI]] · [[TSMC]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-08-06-openai-s-smart-speaker-reportedly-targets-a-300-400-price-po]] · [[2026-08-06-openai-smart-speaker-reportedly-targets-a-300-400-price-poin]] · [[2026-08-06-reports-detail-openai-s-hardware-device-donut-shaped-300-400]] · [[2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to]] · [[2026-08-07-openai-s-first-device-reported-as-a-300-plus-screenless-spea]]
+**Related:** [[2026-08-06-openai-s-smart-speaker-reportedly-targets-a-300-400-price-po]] · [[2026-08-06-openai-smart-speaker-reportedly-targets-a-300-400-price-poin]] · [[2026-08-06-reports-detail-openai-s-hardware-device-donut-shaped-300-400]] · [[2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to]] · [[2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int]]
 <!-- graph:end -->

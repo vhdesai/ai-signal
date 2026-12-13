@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-08-minimax-plans-a-2-7-trillion-parameter-open-weight-model
 - 2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m
+- 2026-12-08-minimax-delays-open-weight-release-of-m4-model-over-cryptogr
 - 2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho
 - 2026-07-27-moonshot-s-kimi-k3-becomes-the-largest-open-weight-model-eve
 embedding_id: 2026-07-07-minimax-releases-2-7t-parameter-open-weight-model
@@ -36,5 +37,5 @@ MiniMax released its 2.7-trillion parameter open-weight model, the largest open 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-08-minimax-plans-a-2-7-trillion-parameter-open-weight-model]] · [[2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m]] · [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho]] · [[2026-07-27-moonshot-s-kimi-k3-becomes-the-largest-open-weight-model-eve]]
+**Related:** [[2026-07-08-minimax-plans-a-2-7-trillion-parameter-open-weight-model]] · [[2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m]] · [[2026-12-08-minimax-delays-open-weight-release-of-m4-model-over-cryptogr]] · [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho]] · [[2026-07-27-moonshot-s-kimi-k3-becomes-the-largest-open-weight-model-eve]]
 <!-- graph:end -->

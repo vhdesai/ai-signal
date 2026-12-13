@@ -24,7 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks
-- 2026-12-07-december-6-2026-nbc-news
+- 2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic
 - 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 - 2026-12-01-cisa-warns-ai-agent-attack-frameworks-are-hitting-u-s-agenci
 - 2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d
@@ -41,5 +41,5 @@ Public service announcement I-120526-PSA says actors are using ARTEX and similar
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks]] · [[2026-12-07-december-6-2026-nbc-news]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-01-cisa-warns-ai-agent-attack-frameworks-are-hitting-u-s-agenci]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]]
+**Related:** [[2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks]] · [[2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-01-cisa-warns-ai-agent-attack-frameworks-are-hitting-u-s-agenci]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]]
 <!-- graph:end -->

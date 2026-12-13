@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-21-cmu-cleveland-clinic-develop-cmr-clip-cardiac-mri-foundation
+- 2026-12-10-georgia-tech-researchers-use-ai-on-cardiac-ct-scans-to-spot
 - 2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai
 - 2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare
 - 2026-03-30-ai-cardiac-platform-wins-first-ever-acc-global-digital-healt
-- 2026-09-05-ai-model-flags-colorectal-cancer-on-routine-noncontrast-ct-s
 embedding_id: 2026-05-21-cmu-cleveland-clinic-ai-interprets-cardiac-mri-without-label
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Carnegie Mellon and Cleveland Clinic's Cardiovascular Innovation Research Center
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-21-cmu-cleveland-clinic-develop-cmr-clip-cardiac-mri-foundation]] · [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-03-30-ai-cardiac-platform-wins-first-ever-acc-global-digital-healt]] · [[2026-09-05-ai-model-flags-colorectal-cancer-on-routine-noncontrast-ct-s]]
+**Related:** [[2026-05-21-cmu-cleveland-clinic-develop-cmr-clip-cardiac-mri-foundation]] · [[2026-12-10-georgia-tech-researchers-use-ai-on-cardiac-ct-scans-to-spot]] · [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-03-30-ai-cardiac-platform-wins-first-ever-acc-global-digital-healt]]
 <!-- graph:end -->

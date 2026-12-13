@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-adobe-brings-photoshop-express-lightroom-and-acrobat-to-meta
+- 2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete
 - 2026-09-01-google-launches-pics-an-ai-first-design-tool-aimed-at-canva
-- 2026-11-09-november-10-2026-techcrunch
 - 2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v
 - 2026-07-10-meta-pulls-controversial-instagram-ai-photo-editing-feature
-- 2026-05-19-google-launches-pics-ai-native-design-app-embedded-in-google
 embedding_id: 2026-07-20-adobe-s-project-indigo-adds-ai-photo-critique-and-editing-gu
 event_name: ''
 ---
@@ -40,5 +40,5 @@ TechCrunch reports that Adobe is adding AI-powered critique, editing suggestions
 
 **Entities:** [[Adobe]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-01-google-launches-pics-an-ai-first-design-tool-aimed-at-canva]] · [[2026-11-09-november-10-2026-techcrunch]] · [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-07-10-meta-pulls-controversial-instagram-ai-photo-editing-feature]] · [[2026-05-19-google-launches-pics-ai-native-design-app-embedded-in-google]]
+**Related:** [[2026-12-10-adobe-brings-photoshop-express-lightroom-and-acrobat-to-meta]] · [[2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete]] · [[2026-09-01-google-launches-pics-an-ai-first-design-tool-aimed-at-canva]] · [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-07-10-meta-pulls-controversial-instagram-ai-photo-editing-feature]]
 <!-- graph:end -->

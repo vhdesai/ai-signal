@@ -23,8 +23,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-04-gimlet-labs-raises-300m-for-disaggregated-multi-silicon-infe
+- 2026-12-08-cerebras-signs-scala-data-centers-deal-for-32-5-mw-ai-infere
 - 2026-09-06-cerebras-announces-200mw-european-ai-compute-expansion
-- 2026-08-19-cerebras-launches-cs-4-its-first-multi-wafer-inference-syste
 embedding_id: 2026-09-28-cerebras-and-gimlet-labs-plan-100-mw-of-inference-capacity-t
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Cerebras (NASDAQ: CBRS) and Gimlet Labs announced a collaboration bringing Cereb
 
 **Entities:** [[Cerebras]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-04-gimlet-labs-raises-300m-for-disaggregated-multi-silicon-infe]] · [[2026-09-06-cerebras-announces-200mw-european-ai-compute-expansion]] · [[2026-08-19-cerebras-launches-cs-4-its-first-multi-wafer-inference-syste]]
+**Related:** [[2026-09-04-gimlet-labs-raises-300m-for-disaggregated-multi-silicon-infe]] · [[2026-12-08-cerebras-signs-scala-data-centers-deal-for-32-5-mw-ai-infere]] · [[2026-09-06-cerebras-announces-200mw-european-ai-compute-expansion]]
 <!-- graph:end -->

@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-ai-app-builder-anything-shuts-down-a-year-after-reaching-a-1
 - 2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p
 - 2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund
 - 2026-08-08-shuts-down-creator-revenue-sharing-to-curb-ai-generated-spam
 - 2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline
-- 2026-09-25-lovable-says-annualized-revenue-crossed-600m-as-vibe-coding
 embedding_id: 2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anything, which raised $11M at a $100M valuation about a year ago, is closing it
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p]] · [[2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund]] · [[2026-08-08-shuts-down-creator-revenue-sharing-to-curb-ai-generated-spam]] · [[2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline]] · [[2026-09-25-lovable-says-annualized-revenue-crossed-600m-as-vibe-coding]]
+**Related:** [[2026-12-08-ai-app-builder-anything-shuts-down-a-year-after-reaching-a-1]] · [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p]] · [[2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund]] · [[2026-08-08-shuts-down-creator-revenue-sharing-to-curb-ai-generated-spam]] · [[2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline]]
 <!-- graph:end -->

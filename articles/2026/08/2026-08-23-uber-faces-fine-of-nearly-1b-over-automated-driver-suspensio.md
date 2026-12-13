@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-23-uber-faces-fine-of-nearly-825m-over-automated-driver-suspens
+- 2026-12-11-new-jersey-advances-bill-to-fine-ai-companies-up-to-5-millio
 - 2026-05-25-eu-ai-act-full-enforcement-begins-august-2-2026-70-days-out
 - 2026-05-05-trendingeu-ai-act-full-enforcement-approaches-august-2026-hi
 - 2026-08-30-osha-data-shows-robotaxi-test-drivers-injured-by-sudden-auto
-- 2026-08-14-applied-materials-record-9-12b-quarter-uber-pony-ai-2-000-eu
 embedding_id: 2026-08-23-uber-faces-fine-of-nearly-1b-over-automated-driver-suspensio
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The Dutch Data Protection Authority is fining Uber EUR 825 million over its auto
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-08-23-uber-faces-fine-of-nearly-825m-over-automated-driver-suspens]] · [[2026-05-25-eu-ai-act-full-enforcement-begins-august-2-2026-70-days-out]] · [[2026-05-05-trendingeu-ai-act-full-enforcement-approaches-august-2026-hi]] · [[2026-08-30-osha-data-shows-robotaxi-test-drivers-injured-by-sudden-auto]] · [[2026-08-14-applied-materials-record-9-12b-quarter-uber-pony-ai-2-000-eu]]
+**Related:** [[2026-08-23-uber-faces-fine-of-nearly-825m-over-automated-driver-suspens]] · [[2026-12-11-new-jersey-advances-bill-to-fine-ai-companies-up-to-5-millio]] · [[2026-05-25-eu-ai-act-full-enforcement-begins-august-2-2026-70-days-out]] · [[2026-05-05-trendingeu-ai-act-full-enforcement-approaches-august-2026-hi]] · [[2026-08-30-osha-data-shows-robotaxi-test-drivers-injured-by-sudden-auto]]
 <!-- graph:end -->

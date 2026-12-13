@@ -22,12 +22,9 @@ themes:
 - model-capabilities
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil
-- 2026-12-09-december-9-2026-dealbook
-- 2026-07-27-china-vows-all-necessary-measures-against-us-ai-sanctions-th
+dedupe_status: duplicate
+canonical_article_id: 2026-12-08-cia-is-sharing-top-secret-intelligence-on-china-with-leading
+related_article_ids: []
 embedding_id: 2026-12-08-cia-reportedly-sharing-secret-intelligence-on-china-s-ai-wit
 event_name: ''
 ---
@@ -41,5 +38,5 @@ According to one current and two former US officials cited by the Post, a new CI
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil]] · [[2026-12-09-december-9-2026-dealbook]] · [[2026-07-27-china-vows-all-necessary-measures-against-us-ai-sanctions-th]]
+**Canonical:** [[2026-12-08-cia-is-sharing-top-secret-intelligence-on-china-with-leading]]
 <!-- graph:end -->

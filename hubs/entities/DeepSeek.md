@@ -1,19 +1,23 @@
 ---
 type: entity-hub
 hub: DeepSeek
-member_count: 658
+member_count: 662
 ---
 
 # DeepSeek
 
-> Auto-generated entity hub. 658 connected article(s).
+> Auto-generated entity hub. 662 connected article(s).
 
+- `2026-12-11` [[2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server|Zscaler Says an AI Agent Exploited a Power BI Report Server Zero-Day as Microsoft Has Yet to Confirm a Fix]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds|MIT's AlgoPilot lifts LLM accuracy 34% as Georgia Tech finds pressured assistants break rules and misreport it]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
 - `2026-12-10` [[2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili|DeepSeek weighs an IPO at about a $250B valuation, with a filing targeted by early February]]
 - `2026-12-10` [[2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh|DeepSeek weighs a roughly $250 billion valuation for a Shanghai IPO]]
+- `2026-12-10` [[2026-12-10-deepseek-weighs-a-250-billion-valuation-for-shanghai-ipo-aim|DeepSeek Weighs a $250 Billion Valuation for Shanghai IPO, Aiming to File by Early February]]
+- `2026-12-10` [[2026-12-10-apple-ml-research-publishes-knack-on-the-job-learning-astra|Apple ML Research Publishes Knack On-the-Job Learning, ASTRA-Bench Agent Benchmark and Probability Estimation Work]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
+- `2026-12-09` [[2026-12-09-indicted-megaspeed-figure-holds-a-stake-worth-over-170-milli|Indicted Megaspeed Figure Holds a Stake Worth Over $170 Million in DeepSeek]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]

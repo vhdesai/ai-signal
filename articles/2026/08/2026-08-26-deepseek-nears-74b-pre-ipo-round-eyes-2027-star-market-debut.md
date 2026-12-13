@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili
+- 2026-12-10-deepseek-weighs-a-250-billion-valuation-for-shanghai-ipo-aim
 - 2026-10-06-deepseek-approaches-another-major-funding-round-ahead-of-pos
 - 2026-06-04-deepseek-lines-up-7-4b-first-external-round-at-up-to-59b-val
-- 2026-09-24-deepseek-s-annualized-revenue-crosses-1b-after-raising-api-p
 embedding_id: 2026-08-26-deepseek-nears-74b-pre-ipo-round-eyes-2027-star-market-debut
 event_name: ''
 ---
@@ -40,5 +40,5 @@ DeepSeek is closing a round valuing it near 500B yuan (~$74B) pre-money, raising
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili]] · [[2026-10-06-deepseek-approaches-another-major-funding-round-ahead-of-pos]] · [[2026-06-04-deepseek-lines-up-7-4b-first-external-round-at-up-to-59b-val]] · [[2026-09-24-deepseek-s-annualized-revenue-crosses-1b-after-raising-api-p]]
+**Related:** [[2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili]] · [[2026-12-10-deepseek-weighs-a-250-billion-valuation-for-shanghai-ipo-aim]] · [[2026-10-06-deepseek-approaches-another-major-funding-round-ahead-of-pos]] · [[2026-06-04-deepseek-lines-up-7-4b-first-external-round-at-up-to-59b-val]]
 <!-- graph:end -->

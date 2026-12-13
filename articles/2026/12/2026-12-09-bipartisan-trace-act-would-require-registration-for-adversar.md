@@ -43,9 +43,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-bipartisan-trace-act-would-require-id-checks-to-download-ope
+- 2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus
 - 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
 - 2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face
-- 2026-07-23-house-lawmakers-introduce-bipartisan-ai-kill-switch-bill-aft
 embedding_id: 2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar
 event_name: ''
 ---
@@ -59,5 +60,5 @@ Reps. Gottheimer (D-NJ) and Moolenaar (R-MI) introduced H.R. 11301. It would req
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Cohere]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face]] · [[2026-07-23-house-lawmakers-introduce-bipartisan-ai-kill-switch-bill-aft]]
+**Related:** [[2026-12-09-bipartisan-trace-act-would-require-id-checks-to-download-ope]] · [[2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face]]
 <!-- graph:end -->

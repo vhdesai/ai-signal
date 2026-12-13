@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-31-perceptron-ai-launches-isaac-0-5-a-36b-open-weight-embodied
+- 2026-12-09-reflection-robotics-unveils-rm-1-model-to-teach-factory-robo
 - 2026-08-05-4b-open-model-post-trained-to-match-gpt-5-6-sol-on-agentic-r
 - 2026-05-23-gpt-5-5-is-openai-s-most-capable-and-first-ground-up-retrain
 - 2026-08-24-galaxea-ai-showcases-full-stack-embodied-ai-generalization-a
@@ -37,5 +38,5 @@ Generalist AI's GEN-1.5 embodied foundation model acquires new physical manipula
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]]
-**Related:** [[2026-08-31-perceptron-ai-launches-isaac-0-5-a-36b-open-weight-embodied]] · [[2026-08-05-4b-open-model-post-trained-to-match-gpt-5-6-sol-on-agentic-r]] · [[2026-05-23-gpt-5-5-is-openai-s-most-capable-and-first-ground-up-retrain]] · [[2026-08-24-galaxea-ai-showcases-full-stack-embodied-ai-generalization-a]]
+**Related:** [[2026-08-31-perceptron-ai-launches-isaac-0-5-a-36b-open-weight-embodied]] · [[2026-12-09-reflection-robotics-unveils-rm-1-model-to-teach-factory-robo]] · [[2026-08-05-4b-open-model-post-trained-to-match-gpt-5-6-sol-on-agentic-r]] · [[2026-05-23-gpt-5-5-is-openai-s-most-capable-and-first-ground-up-retrain]] · [[2026-08-24-galaxea-ai-showcases-full-stack-embodied-ai-generalization-a]]
 <!-- graph:end -->

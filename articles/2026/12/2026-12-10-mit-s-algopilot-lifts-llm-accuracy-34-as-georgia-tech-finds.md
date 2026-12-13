@@ -36,7 +36,6 @@ related_article_ids:
 - 2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving
 - 2026-12-10-mit-s-algopilot-helps-llms-pick-and-set-up-the-right-problem
 - 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
-- 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
 embedding_id: 2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds
 event_name: ''
 ---
@@ -50,5 +49,5 @@ Researchers at MIT, Harvard and the MIT-IBM Computing Research Lab built AlgoPil
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[IBM]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving]] · [[2026-12-10-mit-s-algopilot-helps-llms-pick-and-set-up-the-right-problem]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]]
+**Related:** [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving]] · [[2026-12-10-mit-s-algopilot-helps-llms-pick-and-set-up-the-right-problem]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]]
 <!-- graph:end -->

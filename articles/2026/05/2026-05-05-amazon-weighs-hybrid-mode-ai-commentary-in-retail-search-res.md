@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-05-18-amazon-reorganizes-shopping-ai-alexa-front-rufus-backstage
 - 2026-04-01-amazon-s-rufus-ai-shopping-assistant-has-begun-incorporating
 - 2026-11-01-ai-shopping-agents-emerge-as-a-potential-rival-to-amazon-s-e
-- 2026-05-28-meta-and-amazon-move-to-monetize-ai-assistants-more-directly
+- 2026-12-08-amazon-shoppers-using-ai-are-twice-as-likely-to-pick-chatgpt
 embedding_id: 2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Amazon is leaving the door open to blending its Rufus AI assistant directly into
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd]] · [[2026-05-18-amazon-reorganizes-shopping-ai-alexa-front-rufus-backstage]] · [[2026-04-01-amazon-s-rufus-ai-shopping-assistant-has-begun-incorporating]] · [[2026-11-01-ai-shopping-agents-emerge-as-a-potential-rival-to-amazon-s-e]] · [[2026-05-28-meta-and-amazon-move-to-monetize-ai-assistants-more-directly]]
+**Related:** [[2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd]] · [[2026-05-18-amazon-reorganizes-shopping-ai-alexa-front-rufus-backstage]] · [[2026-04-01-amazon-s-rufus-ai-shopping-assistant-has-begun-incorporating]] · [[2026-11-01-ai-shopping-agents-emerge-as-a-potential-rival-to-amazon-s-e]] · [[2026-12-08-amazon-shoppers-using-ai-are-twice-as-likely-to-pick-chatgpt]]
 <!-- graph:end -->

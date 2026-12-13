@@ -20,14 +20,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-10-claude-duet-opens-to-all-paid-tiers-and-apple-s-homeview-add
-- 2026-04-01-openai-has-expanded-chatgpt-s-reach-to-apple-carplay-enablin
-- 2026-05-02-trendingxai-bringing-grok-voice-mode-to-apple-carplay
-- 2026-10-11-apple-s-reported-homeview-hub-would-put-siri-back-at-the-cen
-- 2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-apple-homeview-27-3-brings-chatgpt-claude-and-gemini-apps-to
+related_article_ids: []
 embedding_id: 2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl
 event_name: ''
 ---
@@ -41,5 +36,5 @@ The HomeView 27.3 software update lets users use third-party AI assistants. Any 
 
 **Entities:** [[Apple]] · [[Meta]] · [[Perplexity]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-10-claude-duet-opens-to-all-paid-tiers-and-apple-s-homeview-add]] · [[2026-04-01-openai-has-expanded-chatgpt-s-reach-to-apple-carplay-enablin]] · [[2026-05-02-trendingxai-bringing-grok-voice-mode-to-apple-carplay]] · [[2026-10-11-apple-s-reported-homeview-hub-would-put-siri-back-at-the-cen]] · [[2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own]]
+**Canonical:** [[2026-12-10-apple-homeview-27-3-brings-chatgpt-claude-and-gemini-apps-to]]
 <!-- graph:end -->

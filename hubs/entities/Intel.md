@@ -1,23 +1,22 @@
 ---
 type: entity-hub
 hub: Intel
-member_count: 133
+member_count: 132
 ---
 
 # Intel
 
-> Auto-generated entity hub. 133 connected article(s).
+> Auto-generated entity hub. 132 connected article(s).
 
+- `2026-12-10` [[2026-12-10-huawei-s-ai-server-spinoff-xfusion-targets-up-to-12-billion|Huawei’s AI Server Spinoff xFusion Targets Up to $12 Billion Valuation in Shenzhen IPO]]
 - `2026-12-09` [[2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil|Spies and AI: the CIA reportedly briefs US labs on China while the NSA warns foreign agents are targeting them]]
 - `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]
 - `2026-12-02` [[2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex-an|Musk's Terafab chip venture blurs the line between SpaceX and Tesla as delays threaten its timeline]]
 - `2026-11-18` [[2026-11-18-intel-reports-an-outside-customer-for-its-18a-p-process|Intel reports an outside customer for its 18A-P process]]
 - `2026-11-04` [[2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu|Optics becomes the AI choke point: rival-bid talk for Lumentum and a fiber squeeze]]
-- `2026-11-01` [[2026-11-01-november-1-2026-the-tactical-allocation-letter|[November 1, 2026] · [The Tactical Allocation Letter]]]
 - `2026-11-01` [[2026-11-01-money-leaves-the-ai-trade-as-financing-becomes-the-build-out|Money leaves the AI trade as financing becomes the build-out's binding constraint]]
 - `2026-10-31` [[2026-10-31-intel-guided-q4-revenue-to-15-16-billion-versus-about-17-bil|Intel guided Q4 revenue to $15–16 billion versus about $17 billion expected, with gross margin falling to 37% from 43%…]]
 - `2026-10-31` [[2026-10-31-daily-ai-news-digest-october-31-2026|Daily AI News Digest – October 31, 2026]]
-- `2026-10-30` [[2026-10-30-october-30-2026-wall-street-journal|[October 30, 2026] · [Wall Street Journal]]]
 - `2026-10-30` [[2026-10-30-mit-s-llm-election-observatory-tracks-how-chatbots-answer-mi|MIT's LLM Election Observatory tracks how chatbots answer midterm questions]]
 - `2026-10-30` [[2026-10-30-intel-shares-fall-as-ai-demand-for-components-pushes-up-pc-c|Intel shares fall as AI demand for components pushes up PC costs]]
 - `2026-10-30` [[2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market|Intel plunges as AI demand for memory squeezes the PC market]]

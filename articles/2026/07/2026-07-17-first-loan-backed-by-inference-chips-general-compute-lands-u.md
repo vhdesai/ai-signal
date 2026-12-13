@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-07-17-inference-chips-pledged-as-loan-collateral-in-a-400m-financi
 - 2026-07-17-general-compute-lands-400-million-loan-backed-by-inference-c
 - 2026-05-28-general-compute-raises-15m-seed-for-ai-inference-neocloud
-- 2026-06-23-groq-confirms-650m-funding-round
+- 2026-12-09-perimeter-compute-raises-41-million-seed-to-put-gpu-inferenc
 embedding_id: 2026-07-17-first-loan-backed-by-inference-chips-general-compute-lands-u
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AI inference-cloud startup General Compute secured a debt facility scaling to $4
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-17-inference-chips-pledged-as-loan-collateral-in-a-400m-financi]] · [[2026-07-17-general-compute-lands-400-million-loan-backed-by-inference-c]] · [[2026-05-28-general-compute-raises-15m-seed-for-ai-inference-neocloud]] · [[2026-06-23-groq-confirms-650m-funding-round]]
+**Related:** [[2026-07-17-inference-chips-pledged-as-loan-collateral-in-a-400m-financi]] · [[2026-07-17-general-compute-lands-400-million-loan-backed-by-inference-c]] · [[2026-05-28-general-compute-raises-15m-seed-for-ai-inference-neocloud]] · [[2026-12-09-perimeter-compute-raises-41-million-seed-to-put-gpu-inferenc]]
 <!-- graph:end -->

@@ -19,14 +19,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-24-codex-and-astra-help-amateur-astronomers-surface-exoplanet-c
-- 2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working
-- 2026-08-01-anthropic-published-a-project-glasswing-update-describing-cl
-- 2026-09-17-anthropic-claude-is-taking-an-extraordinarily-active-role-in
-- 2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap
+dedupe_status: duplicate
+canonical_article_id: 2026-12-08-anthropic-says-claude-helped-a-phd-student-find-a-new-dwarf
+related_article_ids: []
 embedding_id: 2026-12-08-claude-and-an-mit-team-independently-identify-a-dwarf-planet
 event_name: ''
 ---
@@ -40,5 +35,5 @@ University of Toronto PhD student Nolan Koblischke prompted Claude Fable 5.2 to 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-24-codex-and-astra-help-amateur-astronomers-surface-exoplanet-c]] · [[2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working]] · [[2026-08-01-anthropic-published-a-project-glasswing-update-describing-cl]] · [[2026-09-17-anthropic-claude-is-taking-an-extraordinarily-active-role-in]] · [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap]]
+**Canonical:** [[2026-12-08-anthropic-says-claude-helped-a-phd-student-find-a-new-dwarf]]
 <!-- graph:end -->

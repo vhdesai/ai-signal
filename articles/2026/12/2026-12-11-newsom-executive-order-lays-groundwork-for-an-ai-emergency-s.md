@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-newsom-orders-california-agencies-to-prepare-ai-emergency-sh
 - 2026-12-11-newsom-orders-groundwork-for-an-ai-emergency-shutoff-and-lim
 - 2026-04-01-governor-gavin-newsom-signed-an-executive-order-on-march-30
 embedding_id: 2026-12-11-newsom-executive-order-lays-groundwork-for-an-ai-emergency-s
@@ -35,5 +36,5 @@ Executive Order N-16-26 directs California agencies to prepare guidance for an e
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-11-newsom-orders-groundwork-for-an-ai-emergency-shutoff-and-lim]] · [[2026-04-01-governor-gavin-newsom-signed-an-executive-order-on-march-30]]
+**Related:** [[2026-12-11-newsom-orders-california-agencies-to-prepare-ai-emergency-sh]] · [[2026-12-11-newsom-orders-groundwork-for-an-ai-emergency-shutoff-and-lim]] · [[2026-04-01-governor-gavin-newsom-signed-an-executive-order-on-march-30]]
 <!-- graph:end -->

@@ -22,8 +22,8 @@ related_article_ids:
 - 2026-08-31-pentagon-adopts-xai-s-grok-and-openai-s-chatgpt-for-unclassi
 - 2026-09-01-pentagon-deploys-chatgpt-mil-and-grok-for-government-to-gena
 - 2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr
+- 2026-12-12-pentagon-s-genai-mil-users-built-more-than-600-000-ai-agents
 - 2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a
-- 2026-11-02-november-2-2026-techcrunch
 embedding_id: 2026-09-01-pentagon-deploys-chatgpt-and-grok-on-the-genai-mil-platform
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The Department of Defense added secured versions of ChatGPT and Grok to GenAI.mi
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-31-pentagon-adopts-xai-s-grok-and-openai-s-chatgpt-for-unclassi]] · [[2026-09-01-pentagon-deploys-chatgpt-mil-and-grok-for-government-to-gena]] · [[2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr]] · [[2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a]] · [[2026-11-02-november-2-2026-techcrunch]]
+**Related:** [[2026-08-31-pentagon-adopts-xai-s-grok-and-openai-s-chatgpt-for-unclassi]] · [[2026-09-01-pentagon-deploys-chatgpt-mil-and-grok-for-government-to-gena]] · [[2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr]] · [[2026-12-12-pentagon-s-genai-mil-users-built-more-than-600-000-ai-agents]] · [[2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a]]
 <!-- graph:end -->

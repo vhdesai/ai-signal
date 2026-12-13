@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-12-04-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo
 - 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
 - 2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing
+- 2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased
 - 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in
 embedding_id: 2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6
 event_name: ''
@@ -40,5 +41,5 @@ Responding to OpenAI chief scientist Jakub Pachocki's proposal to use pretrainin
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]]
+**Related:** [[2026-12-04-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]] · [[2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]]
 <!-- graph:end -->

@@ -21,7 +21,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-03-31-white-house-ai-framework-vs-state-regulations-california-and
 - 2026-05-10-us-state-ai-legislation-surpasses-1-561-bills-across-45-stat
-- 2026-06-21-six-months-after-president-trump-warned-states-not-to-regula
+- 2026-12-11-newsom-orders-california-agencies-to-prepare-ai-emergency-sh
 embedding_id: 2026-09-04-lawmakers-behind-the-strictest-state-ai-laws-urge-tech-compa
 event_name: ''
 ---
@@ -34,5 +34,5 @@ NBC News reports that lawmakers behind stricter state AI laws are urging technol
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-03-31-white-house-ai-framework-vs-state-regulations-california-and]] · [[2026-05-10-us-state-ai-legislation-surpasses-1-561-bills-across-45-stat]] · [[2026-06-21-six-months-after-president-trump-warned-states-not-to-regula]]
+**Related:** [[2026-03-31-white-house-ai-framework-vs-state-regulations-california-and]] · [[2026-05-10-us-state-ai-legislation-surpasses-1-561-bills-across-45-stat]] · [[2026-12-11-newsom-orders-california-agencies-to-prepare-ai-emergency-sh]]
 <!-- graph:end -->

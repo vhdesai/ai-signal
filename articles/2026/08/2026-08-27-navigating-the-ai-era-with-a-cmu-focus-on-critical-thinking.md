@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-04-10-the-national-science-foundation-has-funded-a-new-ai-research
 - 2026-04-20-carnegie-mellon-university-april-18-2026-cmu-opened-its-forg
 - 2026-05-04-cmu-reflection-prompts-can-slow-down-ai-assisted-learning
-- 2026-08-24-carnegie-mellon-spotlights-its-neuroai-pushnew
+- 2026-12-10-carnegie-mellon-launches-conceptual-research-on-safe-ai-cent
 embedding_id: 2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking
 event_name: ''
 ---
@@ -37,5 +37,5 @@ CMU instructors across disciplines have redesigned courses to incorporate AI as 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-05-cmu-and-nature-publish-on-ai-s-effect-on-research-apprentice]] · [[2026-04-10-the-national-science-foundation-has-funded-a-new-ai-research]] · [[2026-04-20-carnegie-mellon-university-april-18-2026-cmu-opened-its-forg]] · [[2026-05-04-cmu-reflection-prompts-can-slow-down-ai-assisted-learning]] · [[2026-08-24-carnegie-mellon-spotlights-its-neuroai-pushnew]]
+**Related:** [[2026-05-05-cmu-and-nature-publish-on-ai-s-effect-on-research-apprentice]] · [[2026-04-10-the-national-science-foundation-has-funded-a-new-ai-research]] · [[2026-04-20-carnegie-mellon-university-april-18-2026-cmu-opened-its-forg]] · [[2026-05-04-cmu-reflection-prompts-can-slow-down-ai-assisted-learning]] · [[2026-12-10-carnegie-mellon-launches-conceptual-research-on-safe-ai-cent]]
 <!-- graph:end -->

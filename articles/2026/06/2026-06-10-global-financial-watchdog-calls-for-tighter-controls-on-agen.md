@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial
+- 2026-12-11-dubai-financial-services-authority-deploys-ai-agents-across
 - 2026-05-18-eu-softens-ai-act-compliance-obligations-under-industry-pres
 - 2026-08-07-eu-ai-act-enforcement-moves-from-deadline-to-audit
 - 2026-08-01-most-us-companies-lack-mature-ai-governance-frameworks
-- 2026-07-07-ecb-asks-euro-area-banks-for-plans-to-address-ai-driven-cybe
 embedding_id: 2026-06-10-global-financial-watchdog-calls-for-tighter-controls-on-agen
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Global financial regulators are calling for tighter controls on agentic AI in fi
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-05-18-eu-softens-ai-act-compliance-obligations-under-industry-pres]] · [[2026-08-07-eu-ai-act-enforcement-moves-from-deadline-to-audit]] · [[2026-08-01-most-us-companies-lack-mature-ai-governance-frameworks]] · [[2026-07-07-ecb-asks-euro-area-banks-for-plans-to-address-ai-driven-cybe]]
+**Related:** [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-12-11-dubai-financial-services-authority-deploys-ai-agents-across]] · [[2026-05-18-eu-softens-ai-act-compliance-obligations-under-industry-pres]] · [[2026-08-07-eu-ai-act-enforcement-moves-from-deadline-to-audit]] · [[2026-08-01-most-us-companies-lack-mature-ai-governance-frameworks]]
 <!-- graph:end -->

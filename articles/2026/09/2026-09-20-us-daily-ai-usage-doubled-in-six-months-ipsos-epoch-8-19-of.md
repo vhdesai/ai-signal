@@ -19,10 +19,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc
+- 2026-12-11-oecd-survey-of-70-000-adults-finds-generative-ai-widely-used
 - 2026-09-28-wsj-ai-usage-reaches-18-8-of-working-age-population-as-meta
 - 2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua
-- 2026-09-15-morgan-stanley-china-now-leads-us-in-consumer-ai-adoption-on
-- 2026-08-03-this-study-is-important-because-it-examines-real-world-usage
 embedding_id: 2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Ipsos and Epoch AI polling shows the share of US adults using AI almost daily ro
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-28-wsj-ai-usage-reaches-18-8-of-working-age-population-as-meta]] · [[2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua]] · [[2026-09-15-morgan-stanley-china-now-leads-us-in-consumer-ai-adoption-on]] · [[2026-08-03-this-study-is-important-because-it-examines-real-world-usage]]
+**Related:** [[2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc]] · [[2026-12-11-oecd-survey-of-70-000-adults-finds-generative-ai-widely-used]] · [[2026-09-28-wsj-ai-usage-reaches-18-8-of-working-age-population-as-meta]] · [[2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua]]
 <!-- graph:end -->

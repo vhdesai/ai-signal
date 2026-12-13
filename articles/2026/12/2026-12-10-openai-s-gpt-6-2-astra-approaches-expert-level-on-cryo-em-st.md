@@ -17,14 +17,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal
-- 2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate
-- 2026-09-04-gpt-6-astra-hallucinates-less-but-remains-vulnerable-to-hidd
-- 2026-09-04-gpt-6-astra-a-new-generation-of-intelligence
-- 2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-openai-and-ligo-biosciences-launch-cryoanalysisbench-as-gpt
+related_article_ids: []
 embedding_id: 2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st
 event_name: ''
 ---
@@ -38,5 +33,5 @@ OpenAI and Ligo Biosciences built CryoAnalysisBench, a 100-task benchmark coveri
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal]] · [[2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate]] · [[2026-09-04-gpt-6-astra-hallucinates-less-but-remains-vulnerable-to-hidd]] · [[2026-09-04-gpt-6-astra-a-new-generation-of-intelligence]] · [[2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate]]
+**Canonical:** [[2026-12-10-openai-and-ligo-biosciences-launch-cryoanalysisbench-as-gpt]]
 <!-- graph:end -->

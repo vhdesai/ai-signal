@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo
+- 2026-12-11-thinking-machines-releases-inkling-2-mini-base-a-26-4b-open
 - 2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m
-- 2026-11-20-november-21-2026-marktechpost
 embedding_id: 2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Thinking Machines Lab released Inkling 2 Mini under Apache 2.0. It is a 26.4B-pa
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo]] · [[2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m]] · [[2026-11-20-november-21-2026-marktechpost]]
+**Related:** [[2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo]] · [[2026-12-11-thinking-machines-releases-inkling-2-mini-base-a-26-4b-open]] · [[2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m]]
 <!-- graph:end -->

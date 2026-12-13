@@ -22,7 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-13-meta-is-testing-a-meta-ai-integration-on-threads-that-mimics
 - 2026-08-10-meta-ai-research-details-the-distillation-and-quantization-s
-- 2026-09-06-meta-migrates-internal-communications-from-google-chat-to-sl
+- 2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and
 embedding_id: 2026-07-27-threads-users-can-now-chat-with-meta-ai-in-dms
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Meta is rolling out Meta AI inside Threads direct messages, giving users another
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-13-meta-is-testing-a-meta-ai-integration-on-threads-that-mimics]] · [[2026-08-10-meta-ai-research-details-the-distillation-and-quantization-s]] · [[2026-09-06-meta-migrates-internal-communications-from-google-chat-to-sl]]
+**Related:** [[2026-05-13-meta-is-testing-a-meta-ai-integration-on-threads-that-mimics]] · [[2026-08-10-meta-ai-research-details-the-distillation-and-quantization-s]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]]
 <!-- graph:end -->

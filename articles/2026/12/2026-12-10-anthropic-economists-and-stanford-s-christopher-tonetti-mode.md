@@ -43,6 +43,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-anthropic-economists-say-ai-could-vastly-surpass-the-best-hu
 - 2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch
 - 2026-12-10-anthropic-economists-model-ai-accelerating-its-own-capabilit
 - 2026-05-17-trending-stanford-ai-index-2026-us-china-lead-evaporates-ai
@@ -60,5 +61,5 @@ Five Anthropic economists and Stanford GSB's Christopher Tonetti built an AI cap
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch]] · [[2026-12-10-anthropic-economists-model-ai-accelerating-its-own-capabilit]] · [[2026-05-17-trending-stanford-ai-index-2026-us-china-lead-evaporates-ai]] · [[2026-05-14-stanford-2026-ai-index-updates-u-s-china-gap-narrows-to-2-7]]
+**Related:** [[2026-12-10-anthropic-economists-say-ai-could-vastly-surpass-the-best-hu]] · [[2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch]] · [[2026-12-10-anthropic-economists-model-ai-accelerating-its-own-capabilit]] · [[2026-05-17-trending-stanford-ai-index-2026-us-china-lead-evaporates-ai]] · [[2026-05-14-stanford-2026-ai-index-updates-u-s-china-gap-narrows-to-2-7]]
 <!-- graph:end -->

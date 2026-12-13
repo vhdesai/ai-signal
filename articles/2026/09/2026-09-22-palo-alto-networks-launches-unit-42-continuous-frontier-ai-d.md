@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-09-palo-alto-networks-announced-frontier-ai-defense-a-new-secur
 - 2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at
-- 2026-06-23-openai-ships-full-gpt-5-5-cyber-and-expands-its-daybreak-sec
+- 2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl
 embedding_id: 2026-09-22-palo-alto-networks-launches-unit-42-continuous-frontier-ai-d
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Palo Alto Networks introduced a service that continuously tests deployed AI syst
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-09-palo-alto-networks-announced-frontier-ai-defense-a-new-secur]] · [[2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at]] · [[2026-06-23-openai-ships-full-gpt-5-5-cyber-and-expands-its-daybreak-sec]]
+**Related:** [[2026-05-09-palo-alto-networks-announced-frontier-ai-defense-a-new-secur]] · [[2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at]] · [[2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl]]
 <!-- graph:end -->

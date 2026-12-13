@@ -21,9 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-microsoft-brings-azure-resiliency-agent-to-github-copilot-in
+- 2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory
 - event-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry
-- 2026-05-01-microsoft-agent-365-launches-as-dedicated-enterprise-ai-agen
-- event-microsoft-build-2026-microsoft-build-2026-agents-agent-platforms-and-agent-lifecy
+- 2026-12-09-microsoft-pushes-agentic-processes-in-dynamics-365-and-ties
 embedding_id: 2026-11-16-microsoft-expands-agentic-azure-operations-with-distinct-ava
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Microsoft described Azure Resource Manager MCP capabilities that let agents crea
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[event-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry]] · [[2026-05-01-microsoft-agent-365-launches-as-dedicated-enterprise-ai-agen]] · [[event-microsoft-build-2026-microsoft-build-2026-agents-agent-platforms-and-agent-lifecy]]
+**Related:** [[2026-12-10-microsoft-brings-azure-resiliency-agent-to-github-copilot-in]] · [[2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory]] · [[event-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry]] · [[2026-12-09-microsoft-pushes-agentic-processes-in-dynamics-365-and-ties]]
 <!-- graph:end -->

@@ -1,18 +1,24 @@
 ---
 type: entity-hub
 hub: Databricks
-member_count: 237
+member_count: 243
 ---
 
 # Databricks
 
-> Auto-generated entity hub. 237 connected article(s).
+> Auto-generated entity hub. 243 connected article(s).
 
+- `2026-12-11` [[2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc|Databricks Releases Instructed-Retriever-2, a Dedicated Search Model for Enterprise AI Agents]]
+- `2026-12-11` [[2026-12-11-bosch-brings-manufacturing-co-intelligence-to-databricks-in|Bosch Brings Manufacturing Co-Intelligence to Databricks in Data and AI Partnership]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
+- `2026-12-10` [[2026-12-10-databricks-makes-genie-code-cli-generally-available-as-a-loc|Databricks Makes Genie Code CLI Generally Available as a Local Coding Agent for Data and AI]]
+- `2026-12-10` [[2026-12-10-databricks-launches-genie-for-financial-services-with-five-c|Databricks Launches Genie for Financial Services With Five Context Engines for Banks and Insurers]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
+- `2026-12-09` [[2026-12-09-latentworlds-raises-31-million-seed-to-build-a-data-layer-fo|LatentWorlds Raises $31 Million Seed to Build a Data Layer for Physical AI]]
 - `2026-12-09` [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it|Google takes its Gemini agent global, adds "minis" and opens it to Claude and OpenAI models]]
+- `2026-12-09` [[2026-12-09-databricks-says-unity-gateway-smart-router-cut-its-coding-ag|Databricks Says Unity Gateway Smart Router Cut Its Coding Agent Costs by Up to 50%]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]

@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-08-30-anthropic-forcibly-signs-out-claude-users-after-infostealer
 - 2026-04-06-anthropic-has-terminated-the-ability-to-use-claude-subscript
 - 2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely
-- 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
+- 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
 embedding_id: 2026-08-31-anthropic-forcibly-signs-out-claude-users-after-infostealer
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic has begun locking users out of Claude accounts after commodity infoste
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-30-anthropic-forcibly-signs-out-claude-users-after-infostealer]] · [[2026-04-06-anthropic-has-terminated-the-ability-to-use-claude-subscript]] · [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]]
+**Related:** [[2026-08-30-anthropic-forcibly-signs-out-claude-users-after-infostealer]] · [[2026-04-06-anthropic-has-terminated-the-ability-to-use-claude-subscript]] · [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely]] · [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]]
 <!-- graph:end -->

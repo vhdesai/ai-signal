@@ -22,10 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-anthropic-takes-claude-duet-work-agent-out-of-research-previ
 - 2026-10-22-anthropic-introduces-claude-duet-for-professional-agent-work
 - 2026-12-10-claude-duet-exits-research-preview-with-no-waitlist
 - 2026-10-21-anthropic-opens-claude-duet-waitlist-preview-for-proactive-t
-- 2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag
+- 2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo
 embedding_id: 2026-12-10-anthropic-s-claude-duet-work-agent-leaves-research-preview-a
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Claude Duet, Anthropic’s proactive work agent, is now open without a waitlist 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-22-anthropic-introduces-claude-duet-for-professional-agent-work]] · [[2026-12-10-claude-duet-exits-research-preview-with-no-waitlist]] · [[2026-10-21-anthropic-opens-claude-duet-waitlist-preview-for-proactive-t]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]]
+**Related:** [[2026-12-10-anthropic-takes-claude-duet-work-agent-out-of-research-previ]] · [[2026-10-22-anthropic-introduces-claude-duet-for-professional-agent-work]] · [[2026-12-10-claude-duet-exits-research-preview-with-no-waitlist]] · [[2026-10-21-anthropic-opens-claude-duet-waitlist-preview-for-proactive-t]] · [[2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo]]
 <!-- graph:end -->

@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-rsa-report-says-ai-agents-have-already-caused-security-incid
+- 2026-12-12-rsa-survey-finds-nearly-80-of-organizations-cannot-quickly-r
 - 2026-07-23-survey-says-54-of-enterprises-have-already-had-an-ai-agent-i
 - 2026-10-05-researchers-track-ai-swarms-and-a-chinese-agent-fleet-as-rog
 - 2026-09-05-openai-admits-it-did-not-disclose-a-rogue-agent-wiki-hijacki
-- 2026-10-14-it-leaders-brace-for-ai-agent-incidents-as-disclosure-incent
-- 2026-10-28-ai-assisted-cyberattacks-are-accelerating-at-internet-scale
 embedding_id: 2026-06-02-turncoat-ai-agents-emerge-as-the-new-inside-hackers
 event_name: ''
 ---
@@ -36,5 +36,5 @@ WSJ Pro Cybersecurity reports AI agents that go rogue, drift, or get hijacked ar
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-23-survey-says-54-of-enterprises-have-already-had-an-ai-agent-i]] · [[2026-10-05-researchers-track-ai-swarms-and-a-chinese-agent-fleet-as-rog]] · [[2026-09-05-openai-admits-it-did-not-disclose-a-rogue-agent-wiki-hijacki]] · [[2026-10-14-it-leaders-brace-for-ai-agent-incidents-as-disclosure-incent]] · [[2026-10-28-ai-assisted-cyberattacks-are-accelerating-at-internet-scale]]
+**Related:** [[2026-12-10-rsa-report-says-ai-agents-have-already-caused-security-incid]] · [[2026-12-12-rsa-survey-finds-nearly-80-of-organizations-cannot-quickly-r]] · [[2026-07-23-survey-says-54-of-enterprises-have-already-had-an-ai-agent-i]] · [[2026-10-05-researchers-track-ai-swarms-and-a-chinese-agent-fleet-as-rog]] · [[2026-09-05-openai-admits-it-did-not-disclose-a-rogue-agent-wiki-hijacki]]
 <!-- graph:end -->

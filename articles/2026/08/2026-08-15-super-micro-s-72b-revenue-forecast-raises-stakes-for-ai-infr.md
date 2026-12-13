@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-07-22-super-micro-surges-on-record-q4-orders-and-a-surprise-margin
 - 2026-05-04-hotbig-tech-2026-ai-capex-tracks-to-roughly-725b
 - 2026-04-02-source-all-about-lawyer-the-neuron
+- 2026-12-08-microsoft-defends-ai-spending-at-shareholder-meeting-as-azur
 - 2026-07-09-can-ai-answer-the-3-trillion-question
-- 2026-05-24-amazon-s-2026-ai-infrastructure-capex-pegged-at-200b-highest
 embedding_id: 2026-08-15-super-micro-s-72b-revenue-forecast-raises-stakes-for-ai-infr
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Super Micro Computer's forward revenue forecast of $72B has intensified discussi
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-22-super-micro-surges-on-record-q4-orders-and-a-surprise-margin]] · [[2026-05-04-hotbig-tech-2026-ai-capex-tracks-to-roughly-725b]] · [[2026-04-02-source-all-about-lawyer-the-neuron]] · [[2026-07-09-can-ai-answer-the-3-trillion-question]] · [[2026-05-24-amazon-s-2026-ai-infrastructure-capex-pegged-at-200b-highest]]
+**Related:** [[2026-07-22-super-micro-surges-on-record-q4-orders-and-a-surprise-margin]] · [[2026-05-04-hotbig-tech-2026-ai-capex-tracks-to-roughly-725b]] · [[2026-04-02-source-all-about-lawyer-the-neuron]] · [[2026-12-08-microsoft-defends-ai-spending-at-shareholder-meeting-as-azur]] · [[2026-07-09-can-ai-answer-the-3-trillion-question]]
 <!-- graph:end -->

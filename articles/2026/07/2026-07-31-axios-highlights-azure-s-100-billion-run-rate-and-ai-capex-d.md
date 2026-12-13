@@ -26,6 +26,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-24-amazon-s-2026-ai-infrastructure-capex-pegged-at-200b-highest
+- 2026-12-08-microsoft-defends-ai-spending-at-shareholder-meeting-as-azur
 - 2026-07-30-microsoft-shows-ai-capex-with-operating-leverage-while-meta
 - 2026-05-03-microsoft-openai-exclusivity-officially-ends-ai-run-rate-hit
 embedding_id: 2026-07-31-axios-highlights-azure-s-100-billion-run-rate-and-ai-capex-d
@@ -41,5 +42,5 @@ Axios AI+ highlighted Microsoft's Azure crossing a $100 billion annual revenue r
 
 **Entities:** [[Meta]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-24-amazon-s-2026-ai-infrastructure-capex-pegged-at-200b-highest]] · [[2026-07-30-microsoft-shows-ai-capex-with-operating-leverage-while-meta]] · [[2026-05-03-microsoft-openai-exclusivity-officially-ends-ai-run-rate-hit]]
+**Related:** [[2026-05-24-amazon-s-2026-ai-infrastructure-capex-pegged-at-200b-highest]] · [[2026-12-08-microsoft-defends-ai-spending-at-shareholder-meeting-as-azur]] · [[2026-07-30-microsoft-shows-ai-capex-with-operating-leverage-while-meta]] · [[2026-05-03-microsoft-openai-exclusivity-officially-ends-ai-run-rate-hit]]
 <!-- graph:end -->

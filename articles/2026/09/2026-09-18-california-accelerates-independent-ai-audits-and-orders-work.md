@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-09-18-california-orders-faster-ai-oversight-and-explores-a-frontie
 - 2026-09-18-california-orders-faster-ai-oversight-work-and-explores-a-fr
 - 2026-09-18-newsom-signs-california-executive-order-demanding-kill-switc
+- 2026-12-11-newsom-orders-california-agencies-to-prepare-ai-emergency-sh
 - 2026-09-11-california-enacts-the-first-state-ai-auditing-framework-and
-- 2026-08-22-openai-says-california-should-strengthen-its-ai-safety-bill
 embedding_id: 2026-09-18-california-accelerates-independent-ai-audits-and-orders-work
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Executive Order N-9-26 directs the Government Operations Agency and the Office o
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-18-california-orders-faster-ai-oversight-and-explores-a-frontie]] · [[2026-09-18-california-orders-faster-ai-oversight-work-and-explores-a-fr]] · [[2026-09-18-newsom-signs-california-executive-order-demanding-kill-switc]] · [[2026-09-11-california-enacts-the-first-state-ai-auditing-framework-and]] · [[2026-08-22-openai-says-california-should-strengthen-its-ai-safety-bill]]
+**Related:** [[2026-09-18-california-orders-faster-ai-oversight-and-explores-a-frontie]] · [[2026-09-18-california-orders-faster-ai-oversight-work-and-explores-a-fr]] · [[2026-09-18-newsom-signs-california-executive-order-demanding-kill-switc]] · [[2026-12-11-newsom-orders-california-agencies-to-prepare-ai-emergency-sh]] · [[2026-09-11-california-enacts-the-first-state-ai-auditing-framework-and]]
 <!-- graph:end -->

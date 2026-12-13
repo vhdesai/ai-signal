@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center
 - 2026-09-02-cerebras-breaks-ground-on-a-165mw-data-center-in-mikkeli-fin
 - 2026-09-06-cerebras-announces-200mw-european-ai-compute-expansion
+- 2026-12-08-cerebras-signs-scala-data-centers-deal-for-32-5-mw-ai-infere
 - 2026-07-09-cerebras-accelerates-european-expansion-with-200mw-of-ai-com
 embedding_id: 2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da
 event_name: ''
@@ -39,5 +40,5 @@ StorageNewsletter reports that Cerebras and Compute Nordic Finland announced a 1
 
 **Entities:** [[Cerebras]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center]] · [[2026-09-02-cerebras-breaks-ground-on-a-165mw-data-center-in-mikkeli-fin]] · [[2026-09-06-cerebras-announces-200mw-european-ai-compute-expansion]] · [[2026-07-09-cerebras-accelerates-european-expansion-with-200mw-of-ai-com]]
+**Related:** [[2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center]] · [[2026-09-02-cerebras-breaks-ground-on-a-165mw-data-center-in-mikkeli-fin]] · [[2026-09-06-cerebras-announces-200mw-european-ai-compute-expansion]] · [[2026-12-08-cerebras-signs-scala-data-centers-deal-for-32-5-mw-ai-infere]] · [[2026-07-09-cerebras-accelerates-european-expansion-with-200mw-of-ai-com]]
 <!-- graph:end -->

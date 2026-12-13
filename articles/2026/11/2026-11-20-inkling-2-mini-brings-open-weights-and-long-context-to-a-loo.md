@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-11-20-thinking-machines-open-sources-inkling-2-mini-a-looped-model
 - 2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t
 - 2026-11-20-open-weight-wave-thinking-machines-inkling-2-mini-baseten-s
+- 2026-12-11-thinking-machines-releases-inkling-2-mini-base-a-26-4b-open
 - 2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m
-- 2026-11-21-inkling-2-mini-analysis-examines-prospects-for-local-ai-codi
 embedding_id: 2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo
 event_name: ''
 ---
@@ -41,5 +41,5 @@ event_name: ''
 
 **Entities:** [[Apple]] · [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-20-thinking-machines-open-sources-inkling-2-mini-a-looped-model]] · [[2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t]] · [[2026-11-20-open-weight-wave-thinking-machines-inkling-2-mini-baseten-s]] · [[2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m]] · [[2026-11-21-inkling-2-mini-analysis-examines-prospects-for-local-ai-codi]]
+**Related:** [[2026-11-20-thinking-machines-open-sources-inkling-2-mini-a-looped-model]] · [[2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t]] · [[2026-11-20-open-weight-wave-thinking-machines-inkling-2-mini-baseten-s]] · [[2026-12-11-thinking-machines-releases-inkling-2-mini-base-a-26-4b-open]] · [[2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m]]
 <!-- graph:end -->

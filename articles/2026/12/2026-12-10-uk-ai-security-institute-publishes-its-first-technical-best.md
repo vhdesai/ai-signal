@@ -21,13 +21,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-06-08-eu-publishes-draft-guidelines-on-high-risk-ai-under-the-ai-a
-- 2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm
-- 2026-11-02-uk-ai-security-institute-researcher-says-ai-models-are-getti
-- 2026-09-22-openai-calls-for-international-standards-on-recursive-self-i
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-uk-ai-security-institute-publishes-first-voluntary-technical
+related_article_ids: []
 embedding_id: 2026-12-10-uk-ai-security-institute-publishes-its-first-technical-best
 event_name: ''
 ---
@@ -41,5 +37,5 @@ AISI released three voluntary draft best practices. They cover monitoring of hig
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-08-eu-publishes-draft-guidelines-on-high-risk-ai-under-the-ai-a]] · [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]] · [[2026-11-02-uk-ai-security-institute-researcher-says-ai-models-are-getti]] · [[2026-09-22-openai-calls-for-international-standards-on-recursive-self-i]]
+**Canonical:** [[2026-12-10-uk-ai-security-institute-publishes-first-voluntary-technical]]
 <!-- graph:end -->

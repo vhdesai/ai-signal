@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-12-after-huang-nvidia-s-role-as-the-ai-economy-s-financier-is-i
+- 2026-12-09-nvidia-cuts-jensen-huang-s-salary-to-1-as-delayed-10-q-confi
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab
 - 2026-11-13-nvidia-s-startup-financing-role-faces-uncertainty-after-huan
 - 2026-12-09-nvidia-sets-jensen-huang-s-salary-at-1-and-adds-retention-gr
-- 2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is
 embedding_id: 2026-11-18-nvidia-hands-out-raises-to-hold-staff-as-shorts-and-ackman-c
 event_name: ''
 ---
@@ -42,5 +42,5 @@ At Nvidia's first all-hands since Huang's exit, interim CEO Colette Kress promis
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Global AI Race]]
-**Related:** [[2026-11-12-after-huang-nvidia-s-role-as-the-ai-economy-s-financier-is-i]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-13-nvidia-s-startup-financing-role-faces-uncertainty-after-huan]] · [[2026-12-09-nvidia-sets-jensen-huang-s-salary-at-1-and-adds-retention-gr]] · [[2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is]]
+**Related:** [[2026-11-12-after-huang-nvidia-s-role-as-the-ai-economy-s-financier-is-i]] · [[2026-12-09-nvidia-cuts-jensen-huang-s-salary-to-1-as-delayed-10-q-confi]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-13-nvidia-s-startup-financing-role-faces-uncertainty-after-huan]] · [[2026-12-09-nvidia-sets-jensen-huang-s-salary-at-1-and-adds-retention-gr]]
 <!-- graph:end -->

@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-26-insurers-say-ai-coding-tools-are-already-increasing-healthca
+- 2026-12-08-state-medical-boards-group-says-autonomous-clinical-ai-shoul
 - 2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare
 - 2026-09-26-insurers-claim-ai-has-added-942m-to-us-healthcare-costs-in-t
 - 2026-09-26-insurers-say-ai-has-already-added-942-million-to-us-healthca
-- 2026-08-31-ai-giants-lean-into-health-care-to-stall-public-backlash
 embedding_id: 2026-05-13-a-landmark-policy-shift-reported-today-medicare-has-introduc
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A landmark policy shift reported today: Medicare has introduced a new payment mo
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-09-26-insurers-say-ai-coding-tools-are-already-increasing-healthca]] · [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-09-26-insurers-claim-ai-has-added-942m-to-us-healthcare-costs-in-t]] · [[2026-09-26-insurers-say-ai-has-already-added-942-million-to-us-healthca]] · [[2026-08-31-ai-giants-lean-into-health-care-to-stall-public-backlash]]
+**Related:** [[2026-09-26-insurers-say-ai-coding-tools-are-already-increasing-healthca]] · [[2026-12-08-state-medical-boards-group-says-autonomous-clinical-ai-shoul]] · [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-09-26-insurers-claim-ai-has-added-942m-to-us-healthcare-costs-in-t]] · [[2026-09-26-insurers-say-ai-has-already-added-942-million-to-us-healthca]]
 <!-- graph:end -->

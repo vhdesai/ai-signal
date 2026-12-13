@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-05-23-tencent-open-sources-tencentdb-agent-memory-4-tier-local-mem
 - 2026-07-11-choosing-the-right-ai-agent-memory-strategy-a-decision-tree
 - 2026-08-27-benchmarking-agent-sandboxes-cold-start-per-second-pricing-n
-- 2026-08-24-arxiv-agentweave-routing-before-reasoning-for-efficient-func
+- 2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness
 embedding_id: 2026-08-10-practitioner-explainer-prompt-caching-versus-fine-tuning-for
 event_name: ''
 ---
@@ -36,5 +36,5 @@ A technical decision framework weighing prompt caching against fine-tuning on co
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-stanford-and-nvidia-release-clm-8b-caching-reusable-agent-ac]] · [[2026-05-23-tencent-open-sources-tencentdb-agent-memory-4-tier-local-mem]] · [[2026-07-11-choosing-the-right-ai-agent-memory-strategy-a-decision-tree]] · [[2026-08-27-benchmarking-agent-sandboxes-cold-start-per-second-pricing-n]] · [[2026-08-24-arxiv-agentweave-routing-before-reasoning-for-efficient-func]]
+**Related:** [[2026-09-25-stanford-and-nvidia-release-clm-8b-caching-reusable-agent-ac]] · [[2026-05-23-tencent-open-sources-tencentdb-agent-memory-4-tier-local-mem]] · [[2026-07-11-choosing-the-right-ai-agent-memory-strategy-a-decision-tree]] · [[2026-08-27-benchmarking-agent-sandboxes-cold-start-per-second-pricing-n]] · [[2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness]]
 <!-- graph:end -->

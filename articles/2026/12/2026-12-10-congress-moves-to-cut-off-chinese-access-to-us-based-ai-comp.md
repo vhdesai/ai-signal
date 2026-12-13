@@ -27,9 +27,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing
+- 2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen
 - 2026-08-28-trump-administration-working-on-ai-rule-to-curb-china-s-remo
-- 2026-11-11-commerce-moves-to-close-china-s-remote-chip-access-loophole
-- 2026-11-17-commerce-closes-the-remote-access-loophole-as-nvidia-forms-a
+- 2026-12-10-house-vote-failure-imperils-ai-chip-export-curbs-in-defense
 embedding_id: 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Both the House and Senate versions of the annual defense bill contain an identic
 
 **Entities:** [[Microsoft]] · [[NVIDIA]] · [[Oracle]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing]] · [[2026-08-28-trump-administration-working-on-ai-rule-to-curb-china-s-remo]] · [[2026-11-11-commerce-moves-to-close-china-s-remote-chip-access-loophole]] · [[2026-11-17-commerce-closes-the-remote-access-loophole-as-nvidia-forms-a]]
+**Related:** [[2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing]] · [[2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen]] · [[2026-08-28-trump-administration-working-on-ai-rule-to-curb-china-s-remo]] · [[2026-12-10-house-vote-failure-imperils-ai-chip-export-curbs-in-defense]]
 <!-- graph:end -->

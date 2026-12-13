@@ -24,7 +24,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-18-google-rebuilds-cc-as-a-shared-household-agent-with-its-own
-- 2026-12-09-google-opens-its-gemini-work-agent-to-businesses-worldwide-a
 embedding_id: 2026-12-11-google-introduces-gemini-minis-personal-and-team-agents-insi
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Team minis get their own @agents email address, Drive and Calendar, and they sta
 
 **Entities:** [[Google]] · [[Microsoft]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-18-google-rebuilds-cc-as-a-shared-household-agent-with-its-own]] · [[2026-12-09-google-opens-its-gemini-work-agent-to-businesses-worldwide-a]]
+**Related:** [[2026-09-18-google-rebuilds-cc-as-a-shared-household-agent-with-its-own]]
 <!-- graph:end -->

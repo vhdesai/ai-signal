@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-10-google-widens-gemini-4-carbon-to-paying-api-customers-at-2-p
-- 2026-10-28-october-29-2026-the-information
 - 2026-11-18-gemini-4-neon-sharpens-the-model-price-performance-contest
-- 2026-10-29-google-ships-gemini-4-carbon-weeks-after-argon-leading-with
+- 2026-12-08-google-doubles-input-token-prices-for-gemini-4-carbon-and-ar
 - 2026-11-10-google-broadens-paid-access-to-gemini-4-carbon
+- 2026-10-29-google-ships-gemini-4-carbon-weeks-after-argon-leading-with
 embedding_id: 2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google is opening Carbon to paying API customers and beginning access for AI Ult
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-10-google-widens-gemini-4-carbon-to-paying-api-customers-at-2-p]] · [[2026-10-28-october-29-2026-the-information]] · [[2026-11-18-gemini-4-neon-sharpens-the-model-price-performance-contest]] · [[2026-10-29-google-ships-gemini-4-carbon-weeks-after-argon-leading-with]] · [[2026-11-10-google-broadens-paid-access-to-gemini-4-carbon]]
+**Related:** [[2026-11-10-google-widens-gemini-4-carbon-to-paying-api-customers-at-2-p]] · [[2026-11-18-gemini-4-neon-sharpens-the-model-price-performance-contest]] · [[2026-12-08-google-doubles-input-token-prices-for-gemini-4-carbon-and-ar]] · [[2026-11-10-google-broadens-paid-access-to-gemini-4-carbon]] · [[2026-10-29-google-ships-gemini-4-carbon-weeks-after-argon-leading-with]]
 <!-- graph:end -->

@@ -28,6 +28,7 @@ related_article_ids:
 - event-microsoft-build-2026-preview-microsoft-build-2026-preview-copilot-and-microsoft-365-agent
 - event-microsoft-build-2026-microsoft-build-2026-overview
 - event-microsoft-build-2026-preview-microsoft-build-2026-preview-ai-native-windows
+- 2026-12-10-microsoft-brings-azure-resiliency-agent-to-github-copilot-in
 - event-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry
 embedding_id: event-microsoft-build-2026-microsoft-build-2026-github-and-developer-workflow
 event_name: Microsoft Build 2026
@@ -42,5 +43,5 @@ GitHub Copilot app: Preview of a native desktop app for agentic development. It 
 
 **Entities:** [[AMD]] · [[Intel]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[event-microsoft-build-2026-preview-microsoft-build-2026-preview-copilot-and-microsoft-365-agent]] · [[event-microsoft-build-2026-microsoft-build-2026-overview]] · [[event-microsoft-build-2026-preview-microsoft-build-2026-preview-ai-native-windows]] · [[event-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry]]
+**Related:** [[event-microsoft-build-2026-preview-microsoft-build-2026-preview-copilot-and-microsoft-365-agent]] · [[event-microsoft-build-2026-microsoft-build-2026-overview]] · [[event-microsoft-build-2026-preview-microsoft-build-2026-preview-ai-native-windows]] · [[2026-12-10-microsoft-brings-azure-resiliency-agent-to-github-copilot-in]] · [[event-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry-microsoft-build-2026-preview-agents-copilot-azure-ai-foundry]]
 <!-- graph:end -->

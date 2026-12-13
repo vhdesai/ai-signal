@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-08-31-pentagon-adopts-xai-s-grok-and-openai-s-chatgpt-for-unclassi
 - 2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr
 - 2026-05-28-grok-v9-medium-completes-training-1-5t-parameter-model-targe
+- 2026-12-12-pentagon-s-genai-mil-users-built-more-than-600-000-ai-agents
 - 2026-05-18-xai-s-grok-v9-finishes-pre-training-at-1-5-trillion-paramete
-- 2026-09-01-pentagon-deploys-chatgpt-and-grok-on-the-genai-mil-platform
 embedding_id: 2026-05-14-marines-mandate-servicewide-ai-training-by-year-s-end-marine
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Marines mandate servicewide AI training by year's end — Marine Corps Times, Ma
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-31-pentagon-adopts-xai-s-grok-and-openai-s-chatgpt-for-unclassi]] · [[2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr]] · [[2026-05-28-grok-v9-medium-completes-training-1-5t-parameter-model-targe]] · [[2026-05-18-xai-s-grok-v9-finishes-pre-training-at-1-5-trillion-paramete]] · [[2026-09-01-pentagon-deploys-chatgpt-and-grok-on-the-genai-mil-platform]]
+**Related:** [[2026-08-31-pentagon-adopts-xai-s-grok-and-openai-s-chatgpt-for-unclassi]] · [[2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr]] · [[2026-05-28-grok-v9-medium-completes-training-1-5t-parameter-model-targe]] · [[2026-12-12-pentagon-s-genai-mil-users-built-more-than-600-000-ai-agents]] · [[2026-05-18-xai-s-grok-v9-finishes-pre-training-at-1-5-trillion-paramete]]
 <!-- graph:end -->

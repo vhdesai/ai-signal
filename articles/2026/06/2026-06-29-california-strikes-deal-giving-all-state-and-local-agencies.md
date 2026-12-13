@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-06-30-california-signs-anthropic-deal-giving-state-and-local-agenc
 - 2026-08-03-california-agencies-expand-access-to-anthropic-claude-accord
 - 2026-10-01-anthropic-launches-claude-for-government-on-fedramp-high-pen
+- 2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha
 - 2026-08-05-anthropic-confirms-in-house-custom-chip-design-team-for-clau
-- 2026-08-05-anthropic-builds-an-in-house-ai-chip-design-team-for-claude
 embedding_id: 2026-06-29-california-strikes-deal-giving-all-state-and-local-agencies
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Governor Gavin Newsom and Anthropic signed an agreement giving all California st
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-06-30-california-signs-anthropic-deal-giving-state-and-local-agenc]] · [[2026-08-03-california-agencies-expand-access-to-anthropic-claude-accord]] · [[2026-10-01-anthropic-launches-claude-for-government-on-fedramp-high-pen]] · [[2026-08-05-anthropic-confirms-in-house-custom-chip-design-team-for-clau]] · [[2026-08-05-anthropic-builds-an-in-house-ai-chip-design-team-for-claude]]
+**Related:** [[2026-06-30-california-signs-anthropic-deal-giving-state-and-local-agenc]] · [[2026-08-03-california-agencies-expand-access-to-anthropic-claude-accord]] · [[2026-10-01-anthropic-launches-claude-for-government-on-fedramp-high-pen]] · [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]] · [[2026-08-05-anthropic-confirms-in-house-custom-chip-design-team-for-clau]]
 <!-- graph:end -->

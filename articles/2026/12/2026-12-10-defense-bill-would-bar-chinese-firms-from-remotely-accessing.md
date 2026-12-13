@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
 - 2026-11-11-commerce-moves-to-close-china-s-remote-chip-access-loophole
 - 2026-08-19-chinese-ai-firms-tap-restricted-nvidia-compute-offshore-as-u
+- 2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen
 embedding_id: 2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Overwatch Act language in both House and Senate versions of the NDAA would heavi
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-11-11-commerce-moves-to-close-china-s-remote-chip-access-loophole]] · [[2026-08-19-chinese-ai-firms-tap-restricted-nvidia-compute-offshore-as-u]]
+**Related:** [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-11-11-commerce-moves-to-close-china-s-remote-chip-access-loophole]] · [[2026-08-19-chinese-ai-firms-tap-restricted-nvidia-compute-offshore-as-u]] · [[2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen]]
 <!-- graph:end -->

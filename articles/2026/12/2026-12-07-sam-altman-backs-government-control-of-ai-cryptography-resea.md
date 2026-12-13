@@ -20,8 +20,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-07-december-7-2026-wsj-pro-cybersecurity
 - 2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research
+- 2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac
 - 2026-06-04-altman-urges-congress-to-fund-ai-testing-not-require-model-a
 - 2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o
 embedding_id: 2026-12-07-sam-altman-backs-government-control-of-ai-cryptography-resea
@@ -36,5 +36,5 @@ On an episode of The a16z Show released Sunday, Altman called code-breaking rese
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-07-december-7-2026-wsj-pro-cybersecurity]] · [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-06-04-altman-urges-congress-to-fund-ai-testing-not-require-model-a]] · [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o]]
+**Related:** [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac]] · [[2026-06-04-altman-urges-congress-to-fund-ai-testing-not-require-model-a]] · [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o]]
 <!-- graph:end -->

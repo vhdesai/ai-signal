@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-nothing-launches-199-ai-note-taking-earbuds-its-first-ai-pro
 - 2026-10-12-ambi-raises-26m-for-an-always-listening-ai-assistant
 - 2026-09-20-vocci-ships-an-ai-meeting-notes-ring-at-249-new-form-factor
 - 2026-10-12-former-plaud-executive-raises-26m-for-ambi-an-always-listeni
 - 2026-09-20-vocci-s-ring-adds-a-new-form-factor-to-meeting-note-taking
-- 2026-12-05-pebble-s-75-index-01-ring-button-to-record-ai-note-taking-wi
 embedding_id: 2026-08-27-plaud-launches-ai-note-taking-earphones-with-esim-enabled-ca
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Plaud, which reports over 2.5 million users of its hardware and software, introd
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-12-ambi-raises-26m-for-an-always-listening-ai-assistant]] · [[2026-09-20-vocci-ships-an-ai-meeting-notes-ring-at-249-new-form-factor]] · [[2026-10-12-former-plaud-executive-raises-26m-for-ambi-an-always-listeni]] · [[2026-09-20-vocci-s-ring-adds-a-new-form-factor-to-meeting-note-taking]] · [[2026-12-05-pebble-s-75-index-01-ring-button-to-record-ai-note-taking-wi]]
+**Related:** [[2026-12-08-nothing-launches-199-ai-note-taking-earbuds-its-first-ai-pro]] · [[2026-10-12-ambi-raises-26m-for-an-always-listening-ai-assistant]] · [[2026-09-20-vocci-ships-an-ai-meeting-notes-ring-at-249-new-form-factor]] · [[2026-10-12-former-plaud-executive-raises-26m-for-ambi-an-always-listeni]] · [[2026-09-20-vocci-s-ring-adds-a-new-form-factor-to-meeting-note-taking]]
 <!-- graph:end -->

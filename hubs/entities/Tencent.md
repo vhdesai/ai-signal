@@ -1,19 +1,25 @@
 ---
 type: entity-hub
 hub: Tencent
-member_count: 306
+member_count: 312
 ---
 
 # Tencent
 
-> Auto-generated entity hub. 306 connected article(s).
+> Auto-generated entity hub. 312 connected article(s).
 
+- `2026-12-10` [[2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin|US Air Force Restricts Platform One After AI Firm Finds Chinese-Linked Code in Vetted Military Software]]
+- `2026-12-10` [[2026-12-10-tencent-launches-carbonx-3-0-to-back-ai-solutions-for-climat|Tencent Launches CarbonX 3.0 to Back AI Solutions for Climate Challenges]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
+- `2026-12-09` [[2026-12-09-tencent-s-wechat-vision-team-releases-wemm-embedding-omni-mu|Tencent's WeChat Vision Team Releases WeMM-Embedding-Omni Multimodal Embedding Models]]
+- `2026-12-09` [[2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports|Senator Cotton Flags US Data Center Loophole as WSJ Reports Chinese Tech Seeking Nvidia Chips in America]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
+- `2026-12-08` [[2026-12-08-tencent-says-its-open-hy4-model-solved-52-previously-open-ma|Tencent Says Its Open Hy4 Model Solved 52 Previously Open Math Research Problems]]
+- `2026-12-08` [[2026-12-08-tencent-cloud-partners-with-nexusguard-on-ai-driven-ddos-and|Tencent Cloud Partners With Nexusguard on AI-Driven DDoS and Cybersecurity Services]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]

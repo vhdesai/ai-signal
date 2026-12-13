@@ -23,9 +23,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi
 - 2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee
 - 2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-pen
-- 2026-11-14-november-15-2026-the-economic-times-citing-the-financial-tim
 - 2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings
 - 2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus
 embedding_id: 2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo
@@ -41,5 +41,5 @@ Axios reports Treasury Secretary Scott Bessent pointed responsibility for the Me
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee]] · [[2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-pen]] · [[2026-11-14-november-15-2026-the-economic-times-citing-the-financial-tim]] · [[2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings]] · [[2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus]]
+**Related:** [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee]] · [[2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-pen]] · [[2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings]] · [[2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus]]
 <!-- graph:end -->

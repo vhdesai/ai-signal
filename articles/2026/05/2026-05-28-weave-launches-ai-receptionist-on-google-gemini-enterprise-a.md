@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft
+- 2026-11-10-enterprise-agents-ride-existing-channels-ibm-microsoft-imagi
 - 2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla
 - 2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses
-- 2026-11-10-november-10-2026-openai
-- 2026-10-08-google-brings-agentic-ai-to-gemini-starting-with-businesses
+- 2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m
 embedding_id: 2026-05-28-weave-launches-ai-receptionist-on-google-gemini-enterprise-a
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Weave unveiled an enterprise-grade omnichannel AI receptionist for healthcare fr
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]] · [[2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla]] · [[2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses]] · [[2026-11-10-november-10-2026-openai]] · [[2026-10-08-google-brings-agentic-ai-to-gemini-starting-with-businesses]]
+**Related:** [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]] · [[2026-11-10-enterprise-agents-ride-existing-channels-ibm-microsoft-imagi]] · [[2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla]] · [[2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]]
 <!-- graph:end -->

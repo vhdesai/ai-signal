@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-18-nvidia-has-committed-more-than-40b-to-equity-investments-in
+- 2026-12-10-salesforce-in-talks-to-buy-ai-security-startup-noma-security
 embedding_id: 2026-11-16-noeri-launches-with-110-million-and-an-enterprise-owned-ai-p
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Noeri, founded by Stanford professors Yejin Choi and Carlos Guestrin, launched w
 
 **Entities:** [[NVIDIA]] · [[Snowflake]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-18-nvidia-has-committed-more-than-40b-to-equity-investments-in]]
+**Related:** [[2026-05-18-nvidia-has-committed-more-than-40b-to-equity-investments-in]] · [[2026-12-10-salesforce-in-talks-to-buy-ai-security-startup-noma-security]]
 <!-- graph:end -->

@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-07-27-claude-shared-chats-and-artifacts-appeared-in-google-search
 - 2026-09-07-simultaneous-outages-hit-chatgpt-claude-and-grok
 - 2026-09-07-chatgpt-claude-and-grok-degrade-simultaneously
-- 2026-07-31-openai-disrupts-cambodia-based-scam-operation-using-chatgpt
+- 2026-12-09-openai-adds-in-chat-warnings-and-account-pauses-to-curb-viol
 embedding_id: 2026-05-30-llmshare-campaign-abuses-shared-chatgpt-and-claude-links-to
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Researchers at Push Security detailed a live campaign, dubbed "LLMShare," that a
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-27-claude-shared-chats-and-artifacts-appeared-in-google-search]] · [[2026-09-07-simultaneous-outages-hit-chatgpt-claude-and-grok]] · [[2026-09-07-chatgpt-claude-and-grok-degrade-simultaneously]] · [[2026-07-31-openai-disrupts-cambodia-based-scam-operation-using-chatgpt]]
+**Related:** [[2026-07-27-claude-shared-chats-and-artifacts-appeared-in-google-search]] · [[2026-09-07-simultaneous-outages-hit-chatgpt-claude-and-grok]] · [[2026-09-07-chatgpt-claude-and-grok-degrade-simultaneously]] · [[2026-12-09-openai-adds-in-chat-warnings-and-account-pauses-to-curb-viol]]
 <!-- graph:end -->

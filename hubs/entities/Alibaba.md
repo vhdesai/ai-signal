@@ -1,23 +1,31 @@
 ---
 type: entity-hub
 hub: Alibaba
-member_count: 540
+member_count: 548
 ---
 
 # Alibaba
 
-> Auto-generated entity hub. 540 connected article(s).
+> Auto-generated entity hub. 548 connected article(s).
 
+- `2026-12-10` [[2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin|US Air Force Restricts Platform One After AI Firm Finds Chinese-Linked Code in Vetted Military Software]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
+- `2026-12-10` [[2026-12-10-alibaba-s-qwen-team-unveils-qwen-svg-generating-images-video|Alibaba’s Qwen Team Unveils Qwen-SVG, Generating Images, Video, Text and Audio as Code in One SVG]]
 - `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
+- `2026-12-09` [[2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports|Senator Cotton Flags US Data Center Loophole as WSJ Reports Chinese Tech Seeking Nvidia Chips in America]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
+- `2026-12-08` [[2026-12-08-upstage-says-solar-mini-4-5-ties-alibaba-s-qwen4-among-model|Upstage Says Solar Mini 4.5 Ties Alibaba’s Qwen4 Among Models Under 150 Billion Parameters]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
+- `2026-12-08` [[2026-12-08-emaar-signs-multi-year-alibaba-cloud-deal-to-run-systems-and|Emaar Signs Multi-Year Alibaba Cloud Deal to Run Systems and Deploy Qwen Models]]
 - `2026-12-08` [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a|ByteDance's CEO takes direct control of its AI division as Alibaba consolidates workplace AI]]
+- `2026-12-08` [[2026-12-08-alibaba-s-qwen4-35b-a3b-gets-faster-locally-with-new-mtp-wei|Alibaba’s Qwen4-35B-A3B Gets Faster Locally With New MTP Weights and a Magnitude Engine Update Hitting 710 Tokens/s]]
 - `2026-12-08` [[2026-12-08-alibaba-launches-happywan-a-video-generation-model-producing|Alibaba launches HappyWan, a video generation model producing clips up to 45 seconds]]
+- `2026-12-08` [[2026-12-08-alibaba-launches-happywan-video-model-with-45-second-single|Alibaba Launches HappyWan Video Model With 45-Second Single-Pass Clips and Native Audio to Challenge ByteDance]]
+- `2026-12-08` [[2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt|Alibaba Forms Enterprise AI Unit Combining Qwen Office, DingTalk, Qoder and Lingyang Teams]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
