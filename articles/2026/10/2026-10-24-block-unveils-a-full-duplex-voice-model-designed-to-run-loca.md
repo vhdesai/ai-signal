@@ -2,7 +2,7 @@
 article_id: 2026-10-24-block-unveils-a-full-duplex-voice-model-designed-to-run-loca
 title: Block unveils a full-duplex voice model designed to run locally
 date: '2026-10-24'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

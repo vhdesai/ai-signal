@@ -2,7 +2,7 @@
 article_id: 2026-08-04-apple-tells-court-its-openai-trade-secrets-probe-has-widened
 title: Apple tells court its OpenAI trade secrets probe has widened to more ex-employees
 date: '2026-08-04'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/04/apple-says-more-ex-employees-may-have-taken-confidential-data-to-openai/
 url_canonical: https://techcrunch.com/2026/08/04/apple-says-more-ex-employees-may-have-taken-confidential-data-to-openai/
 url_status: ok

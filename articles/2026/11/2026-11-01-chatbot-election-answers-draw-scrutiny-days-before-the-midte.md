@@ -2,7 +2,7 @@
 article_id: 2026-11-01-chatbot-election-answers-draw-scrutiny-days-before-the-midte
 title: Chatbot election answers draw scrutiny days before the midterms
 date: '2026-11-01'
-source: '[AFP via France 24]'
+source: AFP via France 24
 url_original: null
 url_canonical: null
 url_status: missing

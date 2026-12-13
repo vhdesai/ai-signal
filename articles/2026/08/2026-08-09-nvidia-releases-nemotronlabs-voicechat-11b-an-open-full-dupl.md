@@ -3,7 +3,7 @@ article_id: 2026-08-09-nvidia-releases-nemotronlabs-voicechat-11b-an-open-full-d
 title: NVIDIA releases NemotronLabs VoiceChat 11B, an open full-duplex speech model
   with tool calling
 date: '2026-08-09'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/08/09/nvidia-releases-nemotronlabs-voicechat-11b-an-open-full-duplex-speech-to-speech-model-with-450-ms-turn-taking-and-live-tool-calling/
 url_canonical: https://www.marktechpost.com/2026/08/09/nvidia-releases-nemotronlabs-voicechat-11b-an-open-full-duplex-speech-to-speech-model-with-450-ms-turn-taking-and-live-tool-calling/
 url_status: broken

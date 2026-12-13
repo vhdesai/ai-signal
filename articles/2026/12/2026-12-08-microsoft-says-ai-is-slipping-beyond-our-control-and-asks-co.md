@@ -3,8 +3,8 @@ article_id: 2026-12-08-microsoft-says-ai-is-slipping-beyond-our-control-and-asks
 title: Microsoft says AI is "slipping beyond our control" and asks Congress for a
   binding safety law by mid-2027
 date: '2026-12-08'
-source: '[Microsoft]; [December 8, 2026] · [CNBC]; [December 8, 2026] · [GeekWire];
-  [December 9, 2026] · [International Business Times]'
+source: Microsoft]; [December 8, 2026] · [CNBC]; [December 8, 2026] · [GeekWire];
+  [December 9, 2026] · [International Business Times
 url_original: null
 url_canonical: null
 url_status: missing

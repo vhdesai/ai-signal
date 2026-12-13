@@ -3,7 +3,7 @@ article_id: 2026-11-06-censys-finds-more-than-800-instances-of-the-ai-hacking-to
 title: Censys finds more than 800 instances of the AI hacking tool Artex open to the
   internet without a password
 date: '2026-11-06'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/
 url_canonical: https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/
 url_status: ok

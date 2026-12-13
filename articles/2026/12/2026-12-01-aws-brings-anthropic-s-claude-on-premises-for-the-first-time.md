@@ -3,7 +3,7 @@ article_id: 2026-12-01-aws-brings-anthropic-s-claude-on-premises-for-the-first-t
 title: AWS brings Anthropic's Claude on-premises for the first time, with hardware
   isolation so neither company sees customer data
 date: '2026-12-01'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

@@ -2,7 +2,7 @@
 article_id: 2026-11-07-buoyant-open-sources-kinference-a-routing-layer-for-running
 title: Buoyant open-sources Kinference, a routing layer for running vLLM on Kubernetes
 date: '2026-11-07'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/07/buoyant-kinference-open-source-inference-control-plane-kubernetes-vllm/
 url_canonical: https://www.marktechpost.com/2026/11/07/buoyant-kinference-open-source-inference-control-plane-kubernetes-vllm/
 url_status: broken
@@ -20,7 +20,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-06-november-7-2026-marktechpost
 - 2026-11-07-inference-plumbing-matures-buoyant-open-sources-kinference-a
 - 2026-10-11-vllm-semantic-router-releases-decision-3-0-open-decision-mod
 embedding_id: 2026-11-07-buoyant-open-sources-kinference-a-routing-layer-for-running
@@ -36,5 +35,5 @@ Buoyant, the maker of Linkerd, released Kinference, an early alpha written in Ru
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-06-november-7-2026-marktechpost]] · [[2026-11-07-inference-plumbing-matures-buoyant-open-sources-kinference-a]] · [[2026-10-11-vllm-semantic-router-releases-decision-3-0-open-decision-mod]]
+**Related:** [[2026-11-07-inference-plumbing-matures-buoyant-open-sources-kinference-a]] · [[2026-10-11-vllm-semantic-router-releases-decision-3-0-open-decision-mod]]
 <!-- graph:end -->

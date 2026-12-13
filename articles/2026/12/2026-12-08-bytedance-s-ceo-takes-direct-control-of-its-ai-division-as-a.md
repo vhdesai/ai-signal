@@ -3,7 +3,7 @@ article_id: 2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-a
 title: ByteDance's CEO takes direct control of its AI division as Alibaba consolidates
   workplace AI
 date: '2026-12-08'
-source: '[The Information]; [December 9, 2026] · [South China Morning Post]'
+source: The Information]; [December 9, 2026] · [South China Morning Post
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,11 +24,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-09-december-8-2026-the-information
 - 2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models
 - 2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending
 - 2026-08-10-beijing-forces-bytedance-alibaba-and-tencent-to-pull-ai-comp
 - 2026-07-05-bytedance-and-alibaba-pull-ai-companion-features-ahead-of-ch
+- 2026-05-26-bytedance-offers-core-ai-team-special-equity-to-fend-off-poa
 embedding_id: 2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a
 event_name: ''
 ---
@@ -42,5 +42,5 @@ ByteDance CEO Rubo Liang is taking over as head of Seed, the company's AI unit, 
 
 **Entities:** [[Alibaba]] · [[ByteDance]] · [[DeepSeek]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-09-december-8-2026-the-information]] · [[2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models]] · [[2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending]] · [[2026-08-10-beijing-forces-bytedance-alibaba-and-tencent-to-pull-ai-comp]] · [[2026-07-05-bytedance-and-alibaba-pull-ai-companion-features-ahead-of-ch]]
+**Related:** [[2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models]] · [[2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending]] · [[2026-08-10-beijing-forces-bytedance-alibaba-and-tencent-to-pull-ai-comp]] · [[2026-07-05-bytedance-and-alibaba-pull-ai-companion-features-ahead-of-ch]] · [[2026-05-26-bytedance-offers-core-ai-team-special-equity-to-fend-off-poa]]
 <!-- graph:end -->

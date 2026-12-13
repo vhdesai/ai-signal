@@ -3,7 +3,7 @@ article_id: 2026-09-30-the-information-silicon-valley-and-wall-street-split-on-a
 title: 'The Information: Silicon Valley and Wall Street Split on AI IPOs — Public
   Investors Push Anthropic to $1.5T From $2T'
 date: '2026-09-30'
-source: The Information (Exclusive)]
+source: The Information (Exclusive)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Wall+Street+Silicon+Valley+Anthropic+IPO+valuation
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Wall+Street+Silicon+Valley+Anthropic+IPO+valuation
 url_status: broken
@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-06-november-6-2026-the-information
-- 2026-11-13-november-13-2026-wall-street-journal-2
 - 2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos
+- 2026-04-02-despite-the-record-raise-openai-s-secondary-market-position
+- 2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-read
 embedding_id: 2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Information reports shifting economic forces are driving a widening divide b
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-06-november-6-2026-the-information]] · [[2026-11-13-november-13-2026-wall-street-journal-2]] · [[2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos]]
+**Related:** [[2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos]] · [[2026-04-02-despite-the-record-raise-openai-s-secondary-market-position]] · [[2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-read]]
 <!-- graph:end -->

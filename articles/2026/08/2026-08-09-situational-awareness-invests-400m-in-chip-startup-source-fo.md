@@ -3,7 +3,7 @@ article_id: 2026-08-09-situational-awareness-invests-400m-in-chip-startup-source
 title: Situational Awareness invests $400M in chip startup Source Foundry despite
   portfolio losses
 date: '2026-08-09'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/09/embattled-hedge-fund-situational-awareness-invests-400m-in-chip-startup-source-foundry/
 url_canonical: https://techcrunch.com/2026/08/09/embattled-hedge-fund-situational-awareness-invests-400m-in-chip-startup-source-foundry/
 url_status: ok

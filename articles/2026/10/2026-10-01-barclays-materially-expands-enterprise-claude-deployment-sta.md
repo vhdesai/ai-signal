@@ -3,7 +3,7 @@ article_id: 2026-10-01-barclays-materially-expands-enterprise-claude-deployment-
 title: Barclays Materially Expands Enterprise Claude Deployment — Standardizes on
   Anthropic for Research, Legal, Operations
 date: '2026-10-01'
-source: Bloomberg]
+source: Bloomberg
 url_original: https://www.bloomberg.com/news/articles/2026-10-01/barclays-expands-claude-anthropic-enterprise-deployment
 url_canonical: https://www.bloomberg.com/news/articles/2026-10-01/barclays-expands-claude-anthropic-enterprise-deployment
 url_status: broken
@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-01-barclays-expands-claude-across-banking-operations
-- 2026-10-29-october-28-2026-techcrunch
 - 2026-09-14-anthropic-preparing-claude-money-for-personal-finance
 - 2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag
+- 2026-10-31-anthropic-s-s-1-makes-life-sciences-central-to-its-ipo-pitch
 embedding_id: 2026-10-01-barclays-materially-expands-enterprise-claude-deployment-sta
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Bloomberg reports Barclays is materially expanding its enterprise use of Claude 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-10-01-barclays-expands-claude-across-banking-operations]] · [[2026-10-29-october-28-2026-techcrunch]] · [[2026-09-14-anthropic-preparing-claude-money-for-personal-finance]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]]
+**Related:** [[2026-10-01-barclays-expands-claude-across-banking-operations]] · [[2026-09-14-anthropic-preparing-claude-money-for-personal-finance]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]] · [[2026-10-31-anthropic-s-s-1-makes-life-sciences-central-to-its-ipo-pitch]]
 <!-- graph:end -->

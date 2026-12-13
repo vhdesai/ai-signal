@@ -2,7 +2,7 @@
 article_id: 2026-11-08-staff-at-the-us-ai-safety-center-now-report-to-the-white-hou
 title: Staff at the US AI safety center now report to the White House
 date: '2026-11-08'
-source: '[AP (via The Boston Globe)]'
+source: AP (via The Boston Globe)
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-trump-signals-openness-to-ai-guardrails-as-federal-safety-te
-- 2026-11-08-november-9-2026-semafor
 - 2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model
 - 2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to
+- 2026-07-21-white-house-plans-to-redirect-billions-in-research-funds-tow
 embedding_id: 2026-11-08-staff-at-the-us-ai-safety-center-now-report-to-the-white-hou
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Associated Press reports that staff at the federal AI safety center now repo
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-09-trump-signals-openness-to-ai-guardrails-as-federal-safety-te]] · [[2026-11-08-november-9-2026-semafor]] · [[2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model]] · [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to]]
+**Related:** [[2026-11-09-trump-signals-openness-to-ai-guardrails-as-federal-safety-te]] · [[2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model]] · [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to]] · [[2026-07-21-white-house-plans-to-redirect-billions-in-research-funds-tow]]
 <!-- graph:end -->

@@ -3,7 +3,7 @@ article_id: 2026-11-20-house-report-maps-us-reliance-on-chinese-open-models-as-a
 title: House report maps US reliance on Chinese open models as a top senator faults
   Commerce over chip smuggling
 date: '2026-11-20'
-source: '[Unite.AI]; [November 20, 2026] · [The Wall Street Journal]'
+source: Unite.AI]; [November 20, 2026] · [The Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,9 +22,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-20-november-20-2026-unite-ai
 - 2026-11-20-house-report-cursor-maker-exploring-a-phase-out-of-chinese-o
 - 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
+- 2026-05-23-the-us-house-of-representatives-has-opened-an-inquiry-into-a
+- 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
 embedding_id: 2026-11-20-house-report-maps-us-reliance-on-chinese-open-models-as-a-to
 event_name: ''
 ---
@@ -38,5 +39,5 @@ A joint report from the House Homeland Security and China select committees foun
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-20-november-20-2026-unite-ai]] · [[2026-11-20-house-report-cursor-maker-exploring-a-phase-out-of-chinese-o]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]]
+**Related:** [[2026-11-20-house-report-cursor-maker-exploring-a-phase-out-of-chinese-o]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-05-23-the-us-house-of-representatives-has-opened-an-inquiry-into-a]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]]
 <!-- graph:end -->

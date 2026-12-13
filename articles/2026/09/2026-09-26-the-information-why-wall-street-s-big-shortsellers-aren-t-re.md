@@ -3,7 +3,7 @@ article_id: 2026-09-26-the-information-why-wall-street-s-big-shortsellers-aren-t
 title: 'The Information: Why Wall Street’s Big Shortsellers Aren’t Ready to Bet Against
   AI — Yet'
 date: '2026-09-26'
-source: The Information (Exclusive)]
+source: The Information (Exclusive)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Eisman+shortsellers+AI+Nvidia+Anthropic+OpenAI
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Eisman+shortsellers+AI+Nvidia+Anthropic+OpenAI
 url_status: broken

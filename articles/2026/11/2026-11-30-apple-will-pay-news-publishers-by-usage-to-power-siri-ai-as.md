@@ -3,7 +3,7 @@ article_id: 2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-
 title: Apple will pay news publishers by usage to power Siri AI as Condé Nast signs
   an AI licensing deal with Meta
 date: '2026-11-30'
-source: '[BBC]; [November 30, 2026] · [Crypto Briefing]; [November 30, 2026] · [Digiday]'
+source: BBC]; [November 30, 2026] · [Crypto Briefing]; [November 30, 2026] · [Digiday
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,9 +24,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-30-november-30-2026-crypto-briefing
 - 2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-ai-siri
 - 2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu
+- 2026-08-13-apple-in-talks-to-pay-publishers-nine-figure-budget-to-power
 embedding_id: 2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Apple announced partnerships with publishers including the Associated Press, the
 
 **Entities:** [[Apple]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-30-november-30-2026-crypto-briefing]] · [[2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-ai-siri]] · [[2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu]]
+**Related:** [[2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-ai-siri]] · [[2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu]] · [[2026-08-13-apple-in-talks-to-pay-publishers-nine-figure-budget-to-power]]
 <!-- graph:end -->

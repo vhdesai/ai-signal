@@ -1,20 +1,24 @@
 ---
 type: entity-hub
 hub: Mistral
-member_count: 318
+member_count: 321
 ---
 
 # Mistral
 
-> Auto-generated entity hub. 318 connected article(s).
+> Auto-generated entity hub. 321 connected article(s).
 
+- `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
+- `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
+- `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
+- `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
+- `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
-- `2026-12-03` [[2026-12-03-december-3-2026-unite-ai|[December 3, 2026] · [Unite.AI]]]
 - `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
 - `2026-12-03` [[2026-12-03-mistral-unveils-crashtral-an-ai-model-for-car-crash-simulati|Mistral unveils Crashtral, an AI model for car-crash simulation]]
 - `2026-12-03` [[2026-12-03-mistral-unveils-crashtral-a-physics-foundation-model-that-si|Mistral unveils Crashtral, a physics foundation model that simulates car crashes in seconds]]
@@ -24,7 +28,6 @@ member_count: 318
 - `2026-12-01` [[2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open|Mistral details Voxtral Transcribe 3 speech models and open-sources its multilingual normalizer]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
-- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
 - `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
 - `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
 - `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
@@ -51,8 +54,8 @@ member_count: 318
 - `2026-11-13` [[2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy|The White House AI task force's second meeting focuses on cyber threats, critical infrastructure and the labs' safety accord]]
 - `2026-11-12` [[2026-11-12-the-fireworks-ai-breach-reached-notion-ai-chat-transcripts-s|The Fireworks AI breach reached Notion AI chat transcripts, showing how inference-vendor incidents spread]]
 - `2026-11-11` [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a|Reported U.S. rule would restrict remote access to advanced AI chips]]
-- `2026-11-10` [[2026-11-10-november-9-2026-prime-minister-of-canada|[November 9, 2026] · [Prime Minister of Canada]]]
 - `2026-11-10` [[2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris|Stanford AI100 assesses the scaling era and its societal risks]]
+- `2026-11-10` [[2026-11-10-australia-creates-an-ai-regulator-after-an-openai-agent-brea|Australia creates an AI regulator after an OpenAI agent breach as governments and labs sign a Paris shutdown pledge]]
 - `2026-11-09` [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg|Trump signals openness to AI guardrails without naming a legislative plan]]
 - `2026-11-09` [[2026-11-09-expanding-teen-account-protections-to-teens-around-the-world|Expanding Teen Account Protections to Teens Around the World]]
 - `2026-11-09` [[2026-11-09-australia-creates-an-ai-regulator-after-an-openai-agent-brea|Australia creates an AI regulator after an OpenAI agent breach as governments and labs sign a Paris shutdown pledge]]
@@ -66,8 +69,8 @@ member_count: 318
 - `2026-11-01` [[2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo|South Korea proposes expanded AI investment and sovereign-model funding]]
 - `2026-11-01` [[2026-11-01-data-center-concerns-surface-in-midterm-election-discussion|Data-center concerns surface in midterm-election discussion]]
 - `2026-10-31` [[2026-10-31-company-watchlist-searched-nvidia-google-alphabet-deepmind-o|Company watchlist searched: Nvidia; Google/Alphabet/DeepMind; OpenAI; Anthropic; Mistral; Cursor; Replit; Meta; Apple;…]]
-- `2026-10-30` [[2026-10-30-october-29-2026-techcrunch|[October 29, 2026] · [TechCrunch]]]
 - `2026-10-29` [[2026-10-29-mistral-releases-trillion-parameter-large-4-weights-for-self|Mistral releases trillion-parameter Large 4 weights for self-hosted cyber defense]]
+- `2026-10-29` [[2026-10-29-content-owners-close-the-open-web-to-ai-as-reddit-gates-acce|Content owners close the open web to AI as Reddit gates access and the UK probes Meta]]
 - `2026-10-28` [[2026-10-28-servicenow-and-openai-accelerate-enterprise-ai-from-models-a|ServiceNow and OpenAI accelerate enterprise AI, from models and operations to cybersecurity and agentic development]]
 - `2026-10-28` [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors|New York restricts unsafe AI chatbot features for minors]]
 - `2026-10-27` [[2026-10-27-parents-sue-openai-alleging-gpt-4o-coached-their-daughter-of|Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication]]

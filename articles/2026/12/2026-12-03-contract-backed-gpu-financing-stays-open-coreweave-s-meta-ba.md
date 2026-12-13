@@ -3,7 +3,7 @@ article_id: 2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta
 title: 'Contract-backed GPU financing stays open: CoreWeave''s Meta-backed loan draws
   $10 billion in orders as Meta eyes 375MW of TPUs'
 date: '2026-12-03'
-source: '[Bloomberg]; [December 3, 2026] · [DCD]; [December 4, 2026] · [PitchBook]'
+source: Bloomberg]; [December 3, 2026] · [DCD]; [December 4, 2026] · [PitchBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,11 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-04-december-3-2026-dcd
 - 2026-12-03-coreweave-tightens-pricing-on-4-3b-meta-backed-gpu-loan-as-o
 - 2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge
-- 2026-10-19-october-20-2026-the-information
-- 2026-10-20-financingcredit-riskcoreweave-s-debt-puts-ai-infrastructure
+- 2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru
 embedding_id: 2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba
 event_name: ''
 ---
@@ -41,5 +39,5 @@ CoreWeave cut pricing on a $4.3 billion investment-grade loan backed by AI chips
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-04-december-3-2026-dcd]] · [[2026-12-03-coreweave-tightens-pricing-on-4-3b-meta-backed-gpu-loan-as-o]] · [[2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge]] · [[2026-10-19-october-20-2026-the-information]] · [[2026-10-20-financingcredit-riskcoreweave-s-debt-puts-ai-infrastructure]]
+**Related:** [[2026-12-03-coreweave-tightens-pricing-on-4-3b-meta-backed-gpu-loan-as-o]] · [[2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge]] · [[2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru]]
 <!-- graph:end -->

@@ -3,9 +3,8 @@ article_id: 2026-12-08-doj-names-megaspeed-in-a-chip-diversion-indictment-as-nvi
 title: DOJ names Megaspeed in a chip-diversion indictment as Nvidia's general counsel
   contradicts Huang and the 10-Q comes due
 date: '2026-12-08'
-source: '[US Department of Justice]; [December 9, 2026] · [WSJ Pro Cybersecurity];
-  [December 8, 2026] · [DealBook]; [December 7, 2026] · [CBS News]; [December 9, 2026]
-  · [MarketWatch]'
+source: US Department of Justice]; [December 9, 2026] · [WSJ Pro Cybersecurity]; [December
+  8, 2026] · [DealBook]; [December 7, 2026] · [CBS News]; [December 9, 2026] · [MarketWatch
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,9 +24,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-09-december-7-2026-cbs-news
 - 2026-12-08-doj-charges-three-in-scheme-to-divert-nvidia-equipped-server
-- 2026-11-14-november-15-2026-cnbc
+- 2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in
+- 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
+- 2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h
 embedding_id: 2026-12-08-doj-names-megaspeed-in-a-chip-diversion-indictment-as-nvidia
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A superseding indictment unsealed Tuesday charges Chinese executive Shuwei "Sam"
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-09-december-7-2026-cbs-news]] · [[2026-12-08-doj-charges-three-in-scheme-to-divert-nvidia-equipped-server]] · [[2026-11-14-november-15-2026-cnbc]]
+**Related:** [[2026-12-08-doj-charges-three-in-scheme-to-divert-nvidia-equipped-server]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h]]
 <!-- graph:end -->

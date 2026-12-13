@@ -23,9 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-03-december-2-2026-the-guardian
 - 2026-09-14-monday-september-14-2026
 - 2026-08-05-lawmakers-criticize-ad-hoc-federal-ai-strategy-as-firms-nego
+- 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
+- 2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections
+- 2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the
 embedding_id: 2026-11-23-hochul-vetoed-legislation-that-would-have-required-ai-platfo
 event_name: ''
 ---
@@ -38,5 +40,5 @@ Compiled by ClawPilot from public sources published in the 24 hours ending 6:45 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-03-december-2-2026-the-guardian]] · [[2026-09-14-monday-september-14-2026]] · [[2026-08-05-lawmakers-criticize-ad-hoc-federal-ai-strategy-as-firms-nego]]
+**Related:** [[2026-09-14-monday-september-14-2026]] · [[2026-08-05-lawmakers-criticize-ad-hoc-federal-ai-strategy-as-firms-nego]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]]
 <!-- graph:end -->

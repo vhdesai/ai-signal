@@ -2,7 +2,7 @@
 article_id: 2026-11-23-mit-s-slic-uses-a-small-language-model-to-speed-up-analog-ch
 title: MIT's SLIC uses a small language model to speed up analog chip design
 date: '2026-11-23'
-source: '[MIT News]'
+source: MIT News
 url_original: null
 url_canonical: null
 url_status: missing

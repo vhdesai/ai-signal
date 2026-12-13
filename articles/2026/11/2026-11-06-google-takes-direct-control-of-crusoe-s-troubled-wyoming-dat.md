@@ -2,7 +2,7 @@
 article_id: 2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-wyoming-dat
 title: Google takes direct control of Crusoe's troubled Wyoming data-center campus
 date: '2026-11-06'
-source: '[Crusoe] [November 6, 2026] · [TechCrunch]'
+source: Crusoe] [November 6, 2026] · [TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

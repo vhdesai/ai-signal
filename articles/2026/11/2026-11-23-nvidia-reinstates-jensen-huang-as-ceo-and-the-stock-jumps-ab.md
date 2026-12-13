@@ -2,8 +2,8 @@
 article_id: 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab
 title: Nvidia reinstates Jensen Huang as CEO, and the stock jumps about 29%
 date: '2026-11-23'
-source: '[The Information]; [November 23, 2026] · [The Wall Street Journal]; [November
-  23, 2026] · [CNBC]; [November 23, 2026] · [DealBook]'
+source: The Information]; [November 23, 2026] · [The Wall Street Journal]; [November
+  23, 2026] · [CNBC]; [November 23, 2026] · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,7 +22,7 @@ themes:
 cross_cutting_topics:
 - china-compete
 dedupe_status: duplicate
-canonical_article_id: 2026-11-23-november-23-2026-cnbc
+canonical_article_id: 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs
 related_article_ids: []
 embedding_id: 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab
 event_name: ''
@@ -37,5 +37,5 @@ Nvidia's board voted unanimously to reinstate Jensen Huang as president, CEO and
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Canonical:** [[2026-11-23-november-23-2026-cnbc]]
+**Canonical:** [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]]
 <!-- graph:end -->

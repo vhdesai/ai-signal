@@ -3,7 +3,7 @@ article_id: 2026-12-07-the-white-house-faces-an-ai-and-cyber-policy-void-after-s
 title: The White House faces an AI and cyber policy "void" after Susie Wiles' exit,
   and a federal review delayed GPT-6.2
 date: '2026-12-07'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

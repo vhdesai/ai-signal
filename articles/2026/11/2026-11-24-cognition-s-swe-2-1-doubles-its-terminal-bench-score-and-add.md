@@ -3,7 +3,7 @@ article_id: 2026-11-24-cognition-s-swe-2-1-doubles-its-terminal-bench-score-and-
 title: Cognition's SWE-2.1 doubles its Terminal-Bench score and adds fast and cybersecurity
   variants
 date: '2026-11-24'
-source: '[Unite.AI]'
+source: Unite.AI
 url_original: https://www.unite.ai/cognition-releases-swe-2-1-with-major-coding-and-cybersecurity-gains/
 url_canonical: https://www.unite.ai/cognition-releases-swe-2-1-with-major-coding-and-cybersecurity-gains/
 url_status: ok

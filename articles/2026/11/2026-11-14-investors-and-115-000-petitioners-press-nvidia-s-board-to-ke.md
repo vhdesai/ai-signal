@@ -3,8 +3,8 @@ article_id: 2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to
 title: Investors and 115,000 petitioners press Nvidia's board to keep Huang's return
   open after a $573 billion wipeout
 date: '2026-11-14'
-source: '[CNBC] [November 14, 2026] · [TechCrunch] [November 15, 2026] · [Business
-  Insider] [November 14, 2026] · [The Information] [November 15, 2026] · [Axios]'
+source: CNBC] [November 14, 2026] · [TechCrunch] [November 15, 2026] · [Business Insider]
+  [November 14, 2026] · [The Information] [November 15, 2026] · [Axios
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-15-november-14-2026-the-information
 - 2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab
-- 2026-11-23-november-23-2026-cnbc
 - 2026-11-15-a-petition-asking-nvidia-s-board-to-bring-back-jensen-huang
+- 2026-11-14-major-nvidia-shareholders-urge-the-board-not-to-rush-huang-s
+- 2026-11-17-nvidia-s-board-shuts-the-door-on-huang-s-return-as-the-sec-o
 embedding_id: 2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Altimeter's Brad Gerstner and Atreides' Gavin Baker urged Nvidia's board to run 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-15-november-14-2026-the-information]] · [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-23-november-23-2026-cnbc]] · [[2026-11-15-a-petition-asking-nvidia-s-board-to-bring-back-jensen-huang]]
+**Related:** [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-15-a-petition-asking-nvidia-s-board-to-bring-back-jensen-huang]] · [[2026-11-14-major-nvidia-shareholders-urge-the-board-not-to-rush-huang-s]] · [[2026-11-17-nvidia-s-board-shuts-the-door-on-huang-s-return-as-the-sec-o]]
 <!-- graph:end -->

@@ -3,7 +3,7 @@ article_id: 2026-09-30-anthropic-s-1-explicitly-names-ai-existential-risk-50-of-
 title: Anthropic S-1 Explicitly Names AI Existential Risk — ~50% of Revenue Flows
   Through Amazon and Google
 date: '2026-09-30'
-source: LA Times / Mashable / Calcalist]
+source: LA Times / Mashable / Calcalist
 url_original: https://www.latimes.com/business/story/2026-09-30/anthropic-ipo-filing-ai-existential-risk
 url_canonical: https://www.latimes.com/business/story/2026-09-30/anthropic-ipo-filing-ai-existential-risk
 url_status: broken

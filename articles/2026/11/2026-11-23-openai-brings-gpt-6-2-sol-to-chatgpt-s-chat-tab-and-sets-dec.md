@@ -3,7 +3,7 @@ article_id: 2026-11-23-openai-brings-gpt-6-2-sol-to-chatgpt-s-chat-tab-and-sets-
 title: OpenAI brings GPT-6.2 Sol to ChatGPT's Chat tab and sets December 23 retirements
   for GPT-5.6 models
 date: '2026-11-23'
-source: '[9to5Mac]'
+source: 9to5Mac
 url_original: null
 url_canonical: null
 url_status: missing

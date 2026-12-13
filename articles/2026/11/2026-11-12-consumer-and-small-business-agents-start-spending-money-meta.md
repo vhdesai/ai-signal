@@ -3,7 +3,7 @@ article_id: 2026-11-12-consumer-and-small-business-agents-start-spending-money-m
 title: 'Consumer and small-business agents start spending money: Meta''s Muse places
   calls and Replit Agent makes purchases'
 date: '2026-11-12'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/
 url_canonical: https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/
 url_status: ok

@@ -22,10 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met
 - 2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
 - 2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
+- 2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss
 - 2026-09-07-ai-data-center-water-consumption-returns-as-an-infrastructur
-- 2026-11-12-mit-explores-more-data-efficient-training-for-ai-climate-emu
 embedding_id: 2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th
 event_name: ''
 ---
@@ -39,5 +40,5 @@ MIT researchers modeled how data-center electricity demand changes generation ac
 
 **Entities:** [[AMD]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-09-07-ai-data-center-water-consumption-returns-as-an-infrastructur]] · [[2026-11-12-mit-explores-more-data-efficient-training-for-ai-climate-emu]]
+**Related:** [[2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met]] · [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss]] · [[2026-09-07-ai-data-center-water-consumption-returns-as-an-infrastructur]]
 <!-- graph:end -->

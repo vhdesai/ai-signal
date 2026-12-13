@@ -3,7 +3,7 @@ article_id: 2026-11-20-trump-threatens-a-tremendous-tax-on-us-companies-that-bui
 title: Trump threatens a "tremendous tax" on US companies that build data centers
   abroad
 date: '2026-11-20'
-source: '[CNBC]'
+source: CNBC
 url_original: null
 url_canonical: null
 url_status: missing

@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-21-openai-models-are-coming-to-google-cloud-marketplace
-- 2026-11-10-november-10-2026-openai
+- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
 - 2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft
 - 2026-08-13-ibm-embeds-openai-models-across-its-consulting-delivery-plat
 embedding_id: 2026-10-21-openai-expands-enterprise-distribution-through-google-cloud
@@ -38,5 +38,5 @@ OpenAI announced that its models are coming to Google Cloud pathways including M
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-21-openai-models-are-coming-to-google-cloud-marketplace]] · [[2026-11-10-november-10-2026-openai]] · [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]] · [[2026-08-13-ibm-embeds-openai-models-across-its-consulting-delivery-plat]]
+**Related:** [[2026-10-21-openai-models-are-coming-to-google-cloud-marketplace]] · [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]] · [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]] · [[2026-08-13-ibm-embeds-openai-models-across-its-consulting-delivery-plat]]
 <!-- graph:end -->

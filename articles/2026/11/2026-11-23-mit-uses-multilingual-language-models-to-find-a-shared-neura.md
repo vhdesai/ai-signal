@@ -3,7 +3,7 @@ article_id: 2026-11-23-mit-uses-multilingual-language-models-to-find-a-shared-ne
 title: MIT uses multilingual language models to find a shared neural code across 21
   languages
 date: '2026-11-23'
-source: '[MIT News]'
+source: MIT News
 url_original: null
 url_canonical: null
 url_status: missing

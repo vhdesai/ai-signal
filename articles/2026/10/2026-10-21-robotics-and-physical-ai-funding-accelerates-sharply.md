@@ -2,7 +2,7 @@
 article_id: 2026-10-21-robotics-and-physical-ai-funding-accelerates-sharply
 title: Robotics and physical-AI funding accelerates sharply
 date: '2026-10-21'
-source: '[Business Insider]'
+source: Business Insider
 url_original: null
 url_canonical: null
 url_status: missing

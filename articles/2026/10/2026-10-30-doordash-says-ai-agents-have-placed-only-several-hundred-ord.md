@@ -2,7 +2,7 @@
 article_id: 2026-10-30-doordash-says-ai-agents-have-placed-only-several-hundred-ord
 title: DoorDash says AI agents have placed only "several hundred" orders
 date: '2026-10-30'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/30/doordash-said-its-only-received-several-hundred-orders-from-ai-agents/
 url_canonical: https://techcrunch.com/2026/10/30/doordash-said-its-only-received-several-hundred-orders-from-ai-agents/
 url_status: ok

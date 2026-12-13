@@ -2,7 +2,7 @@
 article_id: 2026-10-23-kyutai-releases-cadre-video-autoencoders-to-reduce-world-mod
 title: Kyutai releases CADRE video autoencoders to reduce world-model latency
 date: '2026-10-23'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/23/kyutai-cadre-video-autoencoders-interactive-world-models/
 url_canonical: https://www.marktechpost.com/2026/10/23/kyutai-cadre-video-autoencoders-interactive-world-models/
 url_status: broken

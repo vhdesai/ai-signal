@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
 - 2026-09-26-ppc-land-chatgpt-loses-20-points-of-us-ai-prompt-share-to-ge
 - 2026-09-15-typesafe-ai-exits-stealth-with-system-one-typed-output-model
 - 2026-05-04-deepseek-v4-three-chinese-labs-drop-open-weights-frontier-mo
 - 2026-07-23-daily-ai-news-digest-july-24-2026
-- 2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr
 embedding_id: 2026-04-01-yupp-ai-an-andreessen-horowitz-backed-platform-that-aggregat
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Yupp AI, an Andreessen Horowitz-backed platform that aggregated responses from o
 
 **Entities:** [[Mistral]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-26-ppc-land-chatgpt-loses-20-points-of-us-ai-prompt-share-to-ge]] · [[2026-09-15-typesafe-ai-exits-stealth-with-system-one-typed-output-model]] · [[2026-05-04-deepseek-v4-three-chinese-labs-drop-open-weights-frontier-mo]] · [[2026-07-23-daily-ai-news-digest-july-24-2026]] · [[2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr]]
+**Related:** [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]] · [[2026-09-26-ppc-land-chatgpt-loses-20-points-of-us-ai-prompt-share-to-ge]] · [[2026-09-15-typesafe-ai-exits-stealth-with-system-one-typed-output-model]] · [[2026-05-04-deepseek-v4-three-chinese-labs-drop-open-weights-frontier-mo]] · [[2026-07-23-daily-ai-news-digest-july-24-2026]]
 <!-- graph:end -->

@@ -3,8 +3,8 @@ article_id: 2026-11-23-google-and-meta-push-personal-ai-further-as-ai-mode-taps-
 title: Google and Meta push personal AI further as AI Mode taps Wallet and Meta's
   Muse agent reaches the UK
 date: '2026-11-23'
-source: '[TechCrunch]; [November 23, 2026] · [Google]; [November 24, 2026] · [The
-  Guardian]; [November 23, 2026] · [Meta]'
+source: TechCrunch]; [November 23, 2026] · [Google]; [November 24, 2026] · [The Guardian];
+  [November 23, 2026] · [Meta
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,9 +24,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-23-november-24-2026-the-guardian
 - 2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode
 - 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
+- 2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an
 embedding_id: 2026-11-23-google-and-meta-push-personal-ai-further-as-ai-mode-taps-wal
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google began an opt-in rollout connecting Google Wallet to Personal Intelligence
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-23-november-24-2026-the-guardian]] · [[2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]]
+**Related:** [[2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an]]
 <!-- graph:end -->

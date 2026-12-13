@@ -2,7 +2,7 @@
 article_id: 2026-11-11-new-york-names-leaders-for-an-independent-ai-safety-evaluati
 title: New York names leaders for an independent AI-safety evaluation center
 date: '2026-11-11'
-source: '[Cornell Chronicle]'
+source: Cornell Chronicle
 url_original: null
 url_canonical: null
 url_status: missing

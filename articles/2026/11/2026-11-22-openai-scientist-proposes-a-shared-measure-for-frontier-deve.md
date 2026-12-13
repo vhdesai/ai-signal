@@ -2,7 +2,7 @@
 article_id: 2026-11-22-openai-scientist-proposes-a-shared-measure-for-frontier-deve
 title: OpenAI scientist proposes a shared measure for frontier-development limits
 date: '2026-11-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/
 url_canonical: https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/
 url_status: ok

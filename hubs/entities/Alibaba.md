@@ -1,15 +1,17 @@
 ---
 type: entity-hub
 hub: Alibaba
-member_count: 544
+member_count: 540
 ---
 
 # Alibaba
 
-> Auto-generated entity hub. 544 connected article(s).
+> Auto-generated entity hub. 540 connected article(s).
 
-- `2026-12-09` [[2026-12-09-december-8-2026-the-information|[December 8, 2026] · [The Information]]]
-- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
+- `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
+- `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
+- `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-subject-daily-ai-news-digest-december-8-2026|Subject: Daily AI News Digest – December 8, 2026]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
@@ -19,16 +21,13 @@ member_count: 544
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
-- `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
 - `2026-12-04` [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho|Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs building open models around their constraints]]
 - `2026-12-04` [[2026-12-04-alibaba-releases-open-weight-qwen4-35b-a3b-with-a-1m-token-c|Alibaba releases open-weight Qwen4-35B-A3B with a 1M-token context window]]
 - `2026-12-04` [[2026-12-04-alibaba-releases-qwen4-35b-a3b-the-first-open-weight-model-i|Alibaba releases Qwen4-35B-A3B, the first open-weight model in the Qwen4 series]]
-- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder-2|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
 - `2026-12-03` [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to|MiniMax launches M4, a 2.74-trillion-parameter model built to run on Huawei and Alibaba chips]]
-- `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
 - `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
 - `2026-12-01` [[2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours|AI in the lab: NUS finds hidden DNA-repair defects in tumours; VIB/KU Leuven decode the taste of alcohol]]
@@ -37,32 +36,29 @@ member_count: 544
 - `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
 - `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
-- `2026-11-24` [[2026-11-24-november-23-2026-reuters|[November 23, 2026] · [Reuters]]]
 - `2026-11-24` [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r|VentureBeat: AI-written code increasingly returns to AI for review]]
 - `2026-11-24` [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs|The U.S. Commerce Department added Megaspeed and Alibaba subsidiary Apex Enterprise Solutions to its trade blacklist amid scrutiny of access to advanced Nvidia chips, according to Reuters. Alibaba disputed the action and said Apex had not diverted controlled advanced-computing chips. The development adds intermediary and export-control exposure to the due-diligence questions facing buyers of regional AI computing capacity.]]
 - `2026-11-24` [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr|Frontier-safety alarm grows as Axios says lab staff fear unreleased models and Nadella says "I don't see alignment"]]
-- `2026-11-23` [[2026-11-23-november-24-2026-axios|[November 24, 2026] · [Axios]]]
 - `2026-11-23` [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des|MIT presents a smaller, locally run model for analog-chip design]]
 - `2026-11-23` [[2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th|Commerce blacklists Megaspeed and six related entities as The Information ties Nvidia to an Alibaba introduction]]
 - `2026-11-22` [[2026-11-22-policy-authors-call-for-interoperable-ai-safety-practices|Policy authors call for interoperable AI safety practices]]
 - `2026-11-21` [[2026-11-21-signal-expands-screenshot-blocking-to-limit-exposure-to-plat|Signal expands screenshot blocking to limit exposure to platform AI agents]]
-- `2026-11-20` [[2026-11-20-november-20-2026-cnbc|[November 20, 2026] · [CNBC]]]
-- `2026-11-20` [[2026-11-20-november-19-2026-global-times|[November 19, 2026] · [Global Times]]]
 - `2026-11-20` [[2026-11-20-trump-threatens-tax-on-u-s-companies-building-data-centers-a|Trump threatens tax on U.S. companies building data centers abroad]]
+- `2026-11-20` [[2026-11-20-china-s-ai-squeeze-tightens-on-both-chips-and-cash|China's AI squeeze tightens on both chips and cash]]
+- `2026-11-19` [[2026-11-19-washington-s-china-ai-scrutiny-widens-879-000-chip-approvals|Washington's China-AI scrutiny widens: 879,000 chip approvals, Cursor's Chinese models and AMD]]
 - `2026-11-19` [[2026-11-19-alibaba-reports-accelerating-ai-cloud-growth-alongside-heavy|Alibaba reports accelerating AI-cloud growth alongside heavy investment]]
+- `2026-11-18` [[2026-11-18-openai-director-paul-christiano-now-puts-the-risk-of-ai-take|OpenAI director Paul Christiano now puts the risk of AI takeover within a year near 10%]]
 - `2026-11-18` [[2026-11-18-nadella-highlights-the-security-exposure-of-hard-to-patch-in|Nadella highlights the security exposure of hard-to-patch infrastructure]]
 - `2026-11-18` [[2026-11-18-military-ai-safeguards-face-scrutiny-over-oversight-and-evid|Military AI safeguards face scrutiny over oversight and evidence]]
 - `2026-11-18` [[2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym|Microsoft keeps its next cyber model on a restricted deployment path]]
 - `2026-11-18` [[2026-11-18-anthropic-prices-its-offering-at-83-a-share|Anthropic prices its offering at $83 a share]]
-- `2026-11-17` [[2026-11-17-november-18-2026-the-information|[November 18, 2026] · [The Information]]]
-- `2026-11-17` [[2026-11-17-november-17-2026-the-information|[November 17, 2026] · [The Information]]]
-- `2026-11-17` [[2026-11-17-november-17-2026-nvidia-newsroom|November 17, 2026 · NVIDIA Newsroom]]
+- `2026-11-17` [[2026-11-17-the-megaspeed-web-widens-to-alibaba-introductions-nvidia-s-f|The Megaspeed web widens to Alibaba introductions, Nvidia's former sales chief and a $2.8 billion bank loan]]
 - `2026-11-17` [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web|New reporting widens the Nvidia–Megaspeed export-control web, from Alibaba introductions to bank loans]]
-- `2026-11-16` [[2026-11-16-november-16-2026-theprint-citing-bloomberg|[November 16, 2026] · [ThePrint, citing Bloomberg]]]
+- `2026-11-17` [[2026-11-17-nvidia-creates-board-export-control-oversight-as-doj-leads-m|NVIDIA creates board export-control oversight as DOJ leads Megaspeed investigation]]
 - `2026-11-16` [[2026-11-16-reported-u-s-ai-export-initiative-would-back-selected-nation|Reported U.S. AI export initiative would back selected national champions]]
 - `2026-11-16` [[2026-11-16-qwen4-max-brings-a-larger-multimodal-model-to-alibaba-s-clou|Qwen4-Max brings a larger multimodal model to Alibaba’s cloud]]
 - `2026-11-16` [[2026-11-16-corma-raises-125-million-for-defensive-ai-agents-as-the-fire|Corma raises $125 million for defensive AI agents as the Fireworks breach reaches Uber drivers]]
-- `2026-11-16` [[2026-11-16-california-attorney-general-november-16-2026|California Attorney General · November 16, 2026]]
+- `2026-11-16` [[2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse|California attorney general sues OpenAI over alleged cybersecurity safeguard failures]]
 - `2026-11-16` [[2026-11-16-alibaba-launches-qwen4-max-and-tencent-ships-hy4-flash-both|Alibaba launches Qwen4-Max and Tencent ships Hy4 flash, both with million-token context]]
 - `2026-11-16` [[2026-11-16-alibaba-introduces-qwen4-max-smaller-open-weight-models-rema|Alibaba introduces Qwen4-Max; smaller open-weight models remain planned]]
 - `2026-11-16` [[2026-11-16-alibaba-introduces-qwen4-max-with-a-one-million-token-contex|Alibaba introduces Qwen4-Max with a one-million-token context window]]

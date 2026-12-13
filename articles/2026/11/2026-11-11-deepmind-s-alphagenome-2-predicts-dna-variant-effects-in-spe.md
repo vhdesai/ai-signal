@@ -2,7 +2,7 @@
 article_id: 2026-11-11-deepmind-s-alphagenome-2-predicts-dna-variant-effects-in-spe
 title: DeepMind's AlphaGenome 2 predicts DNA-variant effects in specific cell types
 date: '2026-11-11'
-source: '[Google DeepMind]'
+source: Google DeepMind
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,7 +3,7 @@ article_id: 2026-10-30-openai-and-microsoft-give-publishers-separate-controls-fo
 title: OpenAI and Microsoft give publishers separate controls for AI training and
   grounding
 date: '2026-10-30'
-source: '[Microsoft Bing Blog]; [October 30, 2026] · [OpenAI]'
+source: Microsoft Bing Blog]; [October 30, 2026] · [OpenAI
 url_original: null
 url_canonical: null
 url_status: missing

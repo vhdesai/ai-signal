@@ -2,7 +2,7 @@
 article_id: 2026-11-06-amazon-lets-shoppers-text-alexa-to-search-compare-and-buy
 title: Amazon lets shoppers text Alexa to search, compare and buy
 date: '2026-11-06'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/
 url_canonical: https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/
 url_status: ok

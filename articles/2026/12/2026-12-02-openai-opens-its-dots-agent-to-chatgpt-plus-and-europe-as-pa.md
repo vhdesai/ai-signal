@@ -3,7 +3,7 @@ article_id: 2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as
 title: OpenAI opens its Dots agent to ChatGPT Plus and Europe as paid subscribers
   top 100 million
 date: '2026-12-02'
-source: '[TechCrunch]; [December 2, 2026] · [Business Insider]'
+source: TechCrunch]; [December 2, 2026] · [Business Insider
 url_original: null
 url_canonical: null
 url_status: missing
@@ -19,9 +19,13 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-02-december-2-2026-techcrunch
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and
+- 2026-08-25-openai-details-chatgpt-work-agent-strategy-cites-20-million
+- 2026-07-29-chatgpt-nears-1-billion-weekly-active-users
+- 2026-09-30-openai-dev-day-dots-agents-gpt-6-1-sol-chatgpt-space-and-a-5
 embedding_id: 2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa
 event_name: ''
 ---
@@ -35,5 +39,5 @@ Dots, OpenAI's agent with its own virtual computer and more than 10,000 plugins 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-12-02-december-2-2026-techcrunch]]
+**Related:** [[2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and]] · [[2026-08-25-openai-details-chatgpt-work-agent-strategy-cites-20-million]] · [[2026-07-29-chatgpt-nears-1-billion-weekly-active-users]] · [[2026-09-30-openai-dev-day-dots-agents-gpt-6-1-sol-chatgpt-space-and-a-5]]
 <!-- graph:end -->

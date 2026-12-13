@@ -2,7 +2,7 @@
 article_id: 2026-08-26-anthropic-strikes-45-billion-cloud-deal-with-nscale
 title: Anthropic strikes $45 billion cloud deal with Nscale
 date: '2026-08-26'
-source: '[CNBC]'
+source: CNBC
 url_original: https://www.cnbc.com/2026/08/26/anthropic-and-nscale-strike-45-billion-cloud-deal-sources-say.html
 url_canonical: https://www.cnbc.com/2026/08/26/anthropic-and-nscale-strike-45-billion-cloud-deal-sources-say.html
 url_status: ok

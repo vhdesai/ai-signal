@@ -2,8 +2,8 @@
 article_id: 2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with
 title: OpenAI reverses its Grok Build cutoff after a new deal with SpaceX
 date: '2026-12-02'
-source: '[TechCrunch]; [December 3, 2026] · [Reuters]; [December 3, 2026] · [Business
-  Insider]'
+source: TechCrunch]; [December 3, 2026] · [Reuters]; [December 3, 2026] · [Business
+  Insider
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,7 +23,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-03-december-3-2026-reuters
 - 2026-08-28-openai-moves-to-cut-cursor-off-from-its-models-after-spacex
 - 2026-09-05-openai-will-reportedly-cut-off-models-for-spacex-owned-curso
 - 2026-08-29-openai-to-cut-off-model-access-for-spacex-owned-cursor
@@ -41,5 +40,5 @@ OpenAI said in August it would cut off Cursor's access to its models after Space
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-12-03-december-3-2026-reuters]] · [[2026-08-28-openai-moves-to-cut-cursor-off-from-its-models-after-spacex]] · [[2026-09-05-openai-will-reportedly-cut-off-models-for-spacex-owned-curso]] · [[2026-08-29-openai-to-cut-off-model-access-for-spacex-owned-cursor]] · [[2026-08-31-openai-moves-to-cut-cursor-s-access-to-its-models-following]]
+**Related:** [[2026-08-28-openai-moves-to-cut-cursor-off-from-its-models-after-spacex]] · [[2026-09-05-openai-will-reportedly-cut-off-models-for-spacex-owned-curso]] · [[2026-08-29-openai-to-cut-off-model-access-for-spacex-owned-cursor]] · [[2026-08-31-openai-moves-to-cut-cursor-s-access-to-its-models-following]]
 <!-- graph:end -->

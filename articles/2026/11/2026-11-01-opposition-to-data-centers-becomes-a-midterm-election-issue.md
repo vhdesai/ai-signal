@@ -2,7 +2,7 @@
 article_id: 2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue
 title: Opposition to data centers becomes a midterm election issue
 date: '2026-11-01'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/31/data-centers-are-now-a-midterm-issue-even-in-brooklyn/
 url_canonical: https://techcrunch.com/2026/10/31/data-centers-are-now-a-midterm-issue-even-in-brooklyn/
 url_status: ok

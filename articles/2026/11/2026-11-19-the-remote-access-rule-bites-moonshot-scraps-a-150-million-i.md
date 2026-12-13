@@ -3,7 +3,7 @@ article_id: 2026-11-19-the-remote-access-rule-bites-moonshot-scraps-a-150-millio
 title: 'The remote-access rule bites: Moonshot scraps a $150 million Indonesia deal
   and Tencent says it sets China back'
 date: '2026-11-19'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Moonshot+Indonesia+Nvidia
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Moonshot+Indonesia+Nvidia
 url_status: broken

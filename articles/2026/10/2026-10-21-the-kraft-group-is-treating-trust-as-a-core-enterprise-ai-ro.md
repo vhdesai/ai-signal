@@ -2,7 +2,7 @@
 article_id: 2026-10-21-the-kraft-group-is-treating-trust-as-a-core-enterprise-ai-ro
 title: The Kraft Group is treating trust as a core enterprise AI rollout lever
 date: '2026-10-21'
-source: '[CIO Dive]'
+source: CIO Dive
 url_original: null
 url_canonical: null
 url_status: missing

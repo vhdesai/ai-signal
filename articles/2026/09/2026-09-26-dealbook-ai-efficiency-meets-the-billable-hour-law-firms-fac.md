@@ -3,7 +3,7 @@ article_id: 2026-09-26-dealbook-ai-efficiency-meets-the-billable-hour-law-firms-
 title: 'DealBook: AI Efficiency Meets the Billable Hour — Law Firms Face 20–30% Client
   Discount Requests'
 date: '2026-09-26'
-source: The New York Times DealBook]
+source: The New York Times DealBook
 url_original: https://www.nytimes.com/2026/09/26/business/dealbook/law-firms-ai-billable-hour.html
 url_canonical: https://www.nytimes.com/2026/09/26/business/dealbook/law-firms-ai-billable-hour.html
 url_status: broken
@@ -27,10 +27,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-20-dealbook-what-s-behind-the-a-i-deals-spree
-- 2026-11-07-november-7-2026-dealbook
 - 2026-09-30-pitchbook-software-dealmaking-goes-underground-ai-native-mul
 - 2026-10-10-dealbook-frames-ai-s-verification-tax-as-a-human-bottleneck
 - 2026-07-26-pitchbook-warns-pe-firms-lack-frameworks-for-ai-costs-and-qu
+- 2026-09-22-software-firms-discount-ai-to-keep-customers-from-anthropic
 embedding_id: 2026-09-26-dealbook-ai-efficiency-meets-the-billable-hour-law-firms-fac
 event_name: ''
 ---
@@ -44,5 +44,5 @@ After OpenAI released a lawyer-specific version of its model last week, Sullivan
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-20-dealbook-what-s-behind-the-a-i-deals-spree]] · [[2026-11-07-november-7-2026-dealbook]] · [[2026-09-30-pitchbook-software-dealmaking-goes-underground-ai-native-mul]] · [[2026-10-10-dealbook-frames-ai-s-verification-tax-as-a-human-bottleneck]] · [[2026-07-26-pitchbook-warns-pe-firms-lack-frameworks-for-ai-costs-and-qu]]
+**Related:** [[2026-08-20-dealbook-what-s-behind-the-a-i-deals-spree]] · [[2026-09-30-pitchbook-software-dealmaking-goes-underground-ai-native-mul]] · [[2026-10-10-dealbook-frames-ai-s-verification-tax-as-a-human-bottleneck]] · [[2026-07-26-pitchbook-warns-pe-firms-lack-frameworks-for-ai-costs-and-qu]] · [[2026-09-22-software-firms-discount-ai-to-keep-customers-from-anthropic]]
 <!-- graph:end -->

@@ -3,7 +3,7 @@ article_id: 2026-09-29-the-information-google-tests-paying-100-digital-publisher
 title: 'The Information: Google Tests Paying ~100 Digital Publishers for Content That
   Improves AI Answers'
 date: '2026-09-29'
-source: The Information (Exclusive)]
+source: The Information (Exclusive)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Google+pays+publishers+AI+Overviews+pilot
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Google+pays+publishers+AI+Overviews+pilot
 url_status: broken

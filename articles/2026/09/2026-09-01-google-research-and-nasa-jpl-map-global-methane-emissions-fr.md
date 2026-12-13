@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-01-mapping-global-methane-emissions-from-space-with-deep-learni
 - 2026-08-31-planetary-prediction-engine-automating-global-models-via-ear
+- 2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss
 - 2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
 - 2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
-- 2026-05-01-google-research-catalyzing-scientific-impact-through-global
 embedding_id: 2026-09-01-google-research-and-nasa-jpl-map-global-methane-emissions-fr
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google Research, in collaboration with NASA's Jet Propulsion Laboratory, publish
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-01-mapping-global-methane-emissions-from-space-with-deep-learni]] · [[2026-08-31-planetary-prediction-engine-automating-global-models-via-ear]] · [[2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-05-01-google-research-catalyzing-scientific-impact-through-global]]
+**Related:** [[2026-09-01-mapping-global-methane-emissions-from-space-with-deep-learni]] · [[2026-08-31-planetary-prediction-engine-automating-global-models-via-ear]] · [[2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss]] · [[2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]]
 <!-- graph:end -->

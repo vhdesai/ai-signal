@@ -2,7 +2,7 @@
 article_id: 2026-10-30-nvidia-reportedly-in-talks-to-guarantee-debt-for-nscale-s-an
 title: Nvidia reportedly in talks to guarantee debt for Nscale's Anthropic data center
 date: '2026-10-30'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/
 url_canonical: https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/
 url_status: ok
@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-31-citing-the-information-and-bloomberg-techcrunch-reports-nvid
 - 2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale
+- 2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia
 - 2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin
-- 2026-09-14-rumble-shares-rise-after-anthropic-is-identified-behind-larg
 embedding_id: 2026-10-30-nvidia-reportedly-in-talks-to-guarantee-debt-for-nscale-s-an
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Information and Bloomberg report that Nvidia may provide a residual value gu
 
 **Entities:** [[Anthropic]] · [[Google]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-31-citing-the-information-and-bloomberg-techcrunch-reports-nvid]] · [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale]] · [[2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin]] · [[2026-09-14-rumble-shares-rise-after-anthropic-is-identified-behind-larg]]
+**Related:** [[2026-10-31-citing-the-information-and-bloomberg-techcrunch-reports-nvid]] · [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]] · [[2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin]]
 <!-- graph:end -->

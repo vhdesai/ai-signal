@@ -25,8 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research
-- 2026-12-07-december-7-2026-wsj-pro-cybersecurity
+- 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 - 2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a
+- 2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai
 - 2026-09-27-openai-and-anthropic-probing-tens-of-thousands-of-agent-secu
 embedding_id: 2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o
 event_name: ''
@@ -41,5 +42,5 @@ Rules under consideration include requiring security clearances for sensitive AI
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-12-07-december-7-2026-wsj-pro-cybersecurity]] · [[2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a]] · [[2026-09-27-openai-and-anthropic-probing-tens-of-thousands-of-agent-secu]]
+**Related:** [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a]] · [[2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai]] · [[2026-09-27-openai-and-anthropic-probing-tens-of-thousands-of-agent-secu]]
 <!-- graph:end -->

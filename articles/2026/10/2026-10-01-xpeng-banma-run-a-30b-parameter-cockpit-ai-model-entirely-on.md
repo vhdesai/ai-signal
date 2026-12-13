@@ -3,7 +3,7 @@ article_id: 2026-10-01-xpeng-banma-run-a-30b-parameter-cockpit-ai-model-entirely
 title: XPeng + Banma Run a 30B-Parameter Cockpit AI Model Entirely On-Device on a
   750-TOPS Turing Chip
 date: '2026-10-01'
-source: Pandaily]
+source: Pandaily
 url_original: https://pandaily.com/xpeng-banma-30b-cockpit-ai-model-turing-chip-on-device/
 url_canonical: https://pandaily.com/xpeng-banma-30b-cockpit-ai-model-turing-chip-on-device/
 url_status: broken

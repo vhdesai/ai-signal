@@ -3,7 +3,7 @@ article_id: 2026-11-13-google-s-teamwork-multi-agent-system-helps-settle-long-op
 title: Google's /teamwork multi-agent system helps settle long-open math problems,
   with proofs checked in Lean 4
 date: '2026-11-13'
-source: '[Google Research Blog]'
+source: Google Research Blog
 url_original: https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/
 url_canonical: https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/
 url_status: ok

@@ -2,7 +2,7 @@
 article_id: 2026-10-26-ai-valuation-concerns-hit-the-ipo-market-as-sk-hynix-pauses
 title: AI valuation concerns hit the IPO market as SK Hynix pauses Solidigm listing
 date: '2026-10-26'
-source: '[Wall Street Journal]'
+source: Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing

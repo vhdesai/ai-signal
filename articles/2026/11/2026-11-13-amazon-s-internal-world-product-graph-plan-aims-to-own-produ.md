@@ -3,7 +3,7 @@ article_id: 2026-11-13-amazon-s-internal-world-product-graph-plan-aims-to-own-pr
 title: Amazon's internal "World Product Graph" plan aims to own product data for every
   item sold and blunt AI shopping agents
 date: '2026-11-13'
-source: '[Reuters]'
+source: Reuters
 url_original: https://www.usnews.com/news/top-news/articles/2026-11-13/exclusive-amazons-plan-to-own-the-worlds-product-data-and-fight-ai-shopping-agents
 url_canonical: https://www.usnews.com/news/top-news/articles/2026-11-13/exclusive-amazons-plan-to-own-the-worlds-product-data-and-fight-ai-shopping-agents
 url_status: broken

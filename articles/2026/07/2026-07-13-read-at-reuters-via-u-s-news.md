@@ -3,7 +3,7 @@ article_id: 2026-07-13-read-at-reuters-via-u-s-news
 title: Read at Reuters via U.S. News →
 date: '2026-07-13'
 source: GEOPOLITICS Xi Jinping to keynote World AI Conference in Shanghai for the
-  first time [July 13, 2026]
+  first time [July 13, 2026
 url_original: null
 url_canonical: null
 url_status: missing

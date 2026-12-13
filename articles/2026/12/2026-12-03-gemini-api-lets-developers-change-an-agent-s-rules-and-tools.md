@@ -2,7 +2,7 @@
 article_id: 2026-12-03-gemini-api-lets-developers-change-an-agent-s-rules-and-tools
 title: Gemini API lets developers change an agent's rules and tools mid-conversation
 date: '2026-12-03'
-source: '[Google]; [December 3, 2026] · [The Next Web]'
+source: Google]; [December 3, 2026] · [The Next Web
 url_original: null
 url_canonical: null
 url_status: missing
@@ -18,13 +18,14 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-03-december-3-2026-google-2
+dedupe_status: canonical
+canonical_article_id: null
 related_article_ids:
-- 2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for
 - 2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r
 - 2026-06-24-google-builds-computer-use-into-gemini-3-5-flash
 - 2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar
+- 2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us
+- 2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for
 embedding_id: 2026-12-03-gemini-api-lets-developers-change-an-agent-s-rules-and-tools
 event_name: ''
 ---
@@ -38,6 +39,5 @@ A new preview feature in the Gemini API lets apps add instructions and turn tool
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-12-03-december-3-2026-google-2]]
-**Related:** [[2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for]] · [[2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r]] · [[2026-06-24-google-builds-computer-use-into-gemini-3-5-flash]] · [[2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar]]
+**Related:** [[2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r]] · [[2026-06-24-google-builds-computer-use-into-gemini-3-5-flash]] · [[2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar]] · [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us]] · [[2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for]]
 <!-- graph:end -->

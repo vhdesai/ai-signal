@@ -2,7 +2,7 @@
 article_id: 2026-10-23-virginia-directs-ai-related-cyber-response-planning
 title: Virginia directs AI-related cyber-response planning
 date: '2026-10-23'
-source: '[Governor of Virginia]'
+source: Governor of Virginia
 url_original: https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releases/name-1127607-en.html
 url_canonical: https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releases/name-1127607-en.html
 url_status: ok

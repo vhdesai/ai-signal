@@ -2,7 +2,7 @@
 article_id: 2026-09-24-oracle-issues-force-majeure-notice-on-its-165b-stargate-camp
 title: Oracle Issues Force Majeure Notice on Its $165B Stargate Campus in New Mexico
 date: '2026-09-24'
-source: TechCrunch]
+source: TechCrunch
 url_original: https://techcrunch.com/2026/09/24/oracle-sends-force-majeure-notice-on-its-new-mexico-stargate-data-center/
 url_canonical: https://techcrunch.com/2026/09/24/oracle-sends-force-majeure-notice-on-its-new-mexico-stargate-data-center/
 url_status: ok

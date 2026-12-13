@@ -3,7 +3,7 @@ article_id: 2026-11-06-meta-launches-spaces-letting-muse-build-trackers-and-plan
 title: Meta launches Spaces, letting Muse build trackers and planners that update
   automatically
 date: '2026-11-06'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/
 url_canonical: https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/
 url_status: ok
@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the
 - 2026-11-06-meta-introduces-spaces-for-project-based-muse-collaboration
 - 2026-09-25-meta-muse-gives-every-user-a-full-ubuntu-linux-cloud-compute
-- 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
+- 2026-12-09-meta-brings-its-muse-agent-to-messenger-and-facebook-chats
 embedding_id: 2026-11-06-meta-launches-spaces-letting-muse-build-trackers-and-planner
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Spaces are project workspaces inside Muse: users describe an idea, and the agent
 
 **Entities:** [[Amazon]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the]] · [[2026-11-06-meta-introduces-spaces-for-project-based-muse-collaboration]] · [[2026-09-25-meta-muse-gives-every-user-a-full-ubuntu-linux-cloud-compute]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]]
+**Related:** [[2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the]] · [[2026-11-06-meta-introduces-spaces-for-project-based-muse-collaboration]] · [[2026-09-25-meta-muse-gives-every-user-a-full-ubuntu-linux-cloud-compute]] · [[2026-12-09-meta-brings-its-muse-agent-to-messenger-and-facebook-chats]]
 <!-- graph:end -->

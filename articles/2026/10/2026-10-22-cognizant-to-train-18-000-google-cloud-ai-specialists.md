@@ -2,7 +2,7 @@
 article_id: 2026-10-22-cognizant-to-train-18-000-google-cloud-ai-specialists
 title: Cognizant to train 18,000 Google Cloud AI specialists
 date: '2026-10-22'
-source: '[CIO Dive]'
+source: CIO Dive
 url_original: null
 url_canonical: null
 url_status: missing

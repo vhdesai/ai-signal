@@ -2,7 +2,7 @@
 article_id: 2026-09-21-meta-s-iris-ai-accelerator-mtia-gen-3-enters-mass-production
 title: Meta's Iris AI Accelerator (MTIA Gen 3) Enters Mass Production at TSMC 3nm
 date: '2026-09-21'
-source: The Eastern Herald]
+source: The Eastern Herald
 url_original: https://www.easternherald.com/2026/09/21/meta-iris-mtia-gen3-mass-production-tsmc-3nm/
 url_canonical: https://www.easternherald.com/2026/09/21/meta-iris-mtia-gen3-mass-production-tsmc-3nm/
 url_status: broken

@@ -3,7 +3,7 @@ article_id: 2026-12-01-openai-brings-gpt-6-cyber-defense-models-to-amazon-bedroc
 title: OpenAI brings GPT-6 cyber-defense models to Amazon Bedrock and funds up to
   $25 million in AWS credits
 date: '2026-12-01'
-source: '[OpenAI]'
+source: OpenAI
 url_original: null
 url_canonical: null
 url_status: missing

@@ -19,8 +19,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss
 - 2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
-- 2026-12-09-december-8-2026-mit-news
 - 2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th
 - 2026-11-20-meta-reconsiders-its-2030-net-zero-goal-as-ai-data-center-em
 embedding_id: 2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
@@ -35,5 +35,5 @@ MIT AeroAstro and Carbon Mapper used satellite data to measure nitrogen-oxide em
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-09-december-8-2026-mit-news]] · [[2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th]] · [[2026-11-20-meta-reconsiders-its-2030-net-zero-goal-as-ai-data-center-em]]
+**Related:** [[2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss]] · [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th]] · [[2026-11-20-meta-reconsiders-its-2030-net-zero-goal-as-ai-data-center-em]]
 <!-- graph:end -->

@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-05-14-cisco-shares-jump-18-as-cloud-providers-increase-ai-product
 - 2026-05-14-cisco-cuts-4-000-jobs-while-posting-record-quarterly-revenue
 - 2026-05-15-cisco-announced-it-is-cutting-nearly-4-000-positions-while-s
-- 2026-05-14-cisco-beats-on-q3-posts-surging-ai-orders-plans-4-000-layoff
+- 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs
 embedding_id: 2026-08-13-cisco-ai-product-orders-hit-4b-in-a-single-quarter
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Cisco reported $4 billion in AI product orders in fiscal Q4, after $5.3 billion 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-14-cisco-shares-jump-18-as-cloud-providers-increase-ai-product]] · [[2026-05-14-cisco-cuts-4-000-jobs-while-posting-record-quarterly-revenue]] · [[2026-05-15-cisco-announced-it-is-cutting-nearly-4-000-positions-while-s]] · [[2026-05-14-cisco-beats-on-q3-posts-surging-ai-orders-plans-4-000-layoff]]
+**Related:** [[2026-05-14-cisco-shares-jump-18-as-cloud-providers-increase-ai-product]] · [[2026-05-14-cisco-cuts-4-000-jobs-while-posting-record-quarterly-revenue]] · [[2026-05-15-cisco-announced-it-is-cutting-nearly-4-000-positions-while-s]] · [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs]]
 <!-- graph:end -->

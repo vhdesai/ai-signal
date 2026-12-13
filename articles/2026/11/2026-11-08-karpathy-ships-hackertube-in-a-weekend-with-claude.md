@@ -2,7 +2,7 @@
 article_id: 2026-11-08-karpathy-ships-hackertube-in-a-weekend-with-claude
 title: Karpathy ships HackerTube in a weekend with Claude
 date: '2026-11-08'
-source: '[The Decoder]'
+source: The Decoder
 url_original: null
 url_canonical: null
 url_status: missing

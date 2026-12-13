@@ -2,7 +2,7 @@
 article_id: 2026-09-25-goldman-sachs-lifts-hyperscaler-ai-capex-trajectory-toward-1
 title: Goldman Sachs Lifts Hyperscaler AI Capex Trajectory Toward $1.2–1.4T by 2027
 date: '2026-09-25'
-source: Crypto Briefing]
+source: Crypto Briefing
 url_original: https://cryptobriefing.com/goldman-sachs-ai-capex-1-2-trillion-2027/
 url_canonical: https://cryptobriefing.com/goldman-sachs-ai-capex-1-2-trillion-2027/
 url_status: ok

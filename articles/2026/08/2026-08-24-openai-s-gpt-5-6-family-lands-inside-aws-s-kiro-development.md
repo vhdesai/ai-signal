@@ -2,7 +2,7 @@
 article_id: 2026-08-24-openai-s-gpt-5-6-family-lands-inside-aws-s-kiro-development
 title: OpenAI's GPT-5.6 family lands inside AWS's Kiro development environment
 date: '2026-08-24'
-source: '[Unite.AI]'
+source: Unite.AI
 url_original: https://www.unite.ai/openai-brings-gpt-5-6-model-family-to-awss-kiro/
 url_canonical: https://www.unite.ai/openai-brings-gpt-5-6-model-family-to-awss-kiro/
 url_status: ok

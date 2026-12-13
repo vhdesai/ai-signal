@@ -3,7 +3,7 @@ article_id: 2026-09-27-pitchbook-weekend-pitch-should-pe-partners-actually-know-
 title: 'PitchBook Weekend Pitch: Should PE Partners Actually Know How to Use AI? Carlyle
   Says 90% of Employees Now Do'
 date: '2026-09-27'
-source: PitchBook]
+source: PitchBook
 url_original: https://pitchbook.com/news/articles/should-pe-partners-know-how-to-use-ai-2026-09
 url_canonical: https://pitchbook.com/news/articles/should-pe-partners-know-how-to-use-ai-2026-09
 url_status: broken

@@ -3,7 +3,7 @@ article_id: 2026-11-02-openai-launches-grid-protectors-committing-future-campuse
 title: OpenAI launches Grid Protectors, committing future campuses to cut power use
   when the grid is strained
 date: '2026-11-02'
-source: '[OpenAI Blog]'
+source: OpenAI Blog
 url_original: https://openai.com/index/grid-protectors-program
 url_canonical: https://openai.com/index/grid-protectors-program
 url_status: ok
@@ -26,7 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-01-data-centers-on-the-ballot-as-openai-pledges-grid-relief
 - 2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam
-- 2026-11-02-november-1-2026-the-information
+- 2026-11-02-openai-proposes-emergency-power-curtailment-in-georgia
 embedding_id: 2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Under the national program, OpenAI will work out agreements with utilities and r
 
 **Entities:** [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-01-data-centers-on-the-ballot-as-openai-pledges-grid-relief]] · [[2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam]] · [[2026-11-02-november-1-2026-the-information]]
+**Related:** [[2026-11-01-data-centers-on-the-ballot-as-openai-pledges-grid-relief]] · [[2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam]] · [[2026-11-02-openai-proposes-emergency-power-curtailment-in-georgia]]
 <!-- graph:end -->

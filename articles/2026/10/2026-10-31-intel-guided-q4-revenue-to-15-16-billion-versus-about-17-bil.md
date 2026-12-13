@@ -26,6 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market
 - 2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui
+- 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs
+- 2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo
 embedding_id: 2026-10-31-intel-guided-q4-revenue-to-15-16-billion-versus-about-17-bil
 event_name: ''
 ---
@@ -39,5 +41,5 @@ Intel guided Q4 revenue to $15–16 billion versus about $17 billion expected, w
 
 **Entities:** [[Intel]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]]
+**Related:** [[2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs]] · [[2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo]]
 <!-- graph:end -->

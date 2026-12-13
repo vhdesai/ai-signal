@@ -2,7 +2,7 @@
 article_id: 2026-10-31-factory-releases-droid-1-0-a-coding-agent-harness-that-works
 title: Factory releases Droid 1.0, a coding-agent harness that works with any model
 date: '2026-10-31'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/31/factory-droid-1-0-frontier-harness/
 url_canonical: https://www.marktechpost.com/2026/10/31/factory-droid-1-0-frontier-harness/
 url_status: broken

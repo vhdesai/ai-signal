@@ -2,7 +2,7 @@
 article_id: 2026-09-24-google-ships-gemini-3-8-flash-tts-with-voice-replication-and
 title: Google Ships Gemini 3.8 Flash TTS With Voice Replication and Directed Performance
 date: '2026-09-24'
-source: Android Authority]
+source: Android Authority
 url_original: https://www.androidauthority.com/gemini-3-8-flash-text-to-speech-rolling-out-3714915/
 url_canonical: https://www.androidauthority.com/gemini-3-8-flash-text-to-speech-rolling-out-3714915/
 url_status: ok

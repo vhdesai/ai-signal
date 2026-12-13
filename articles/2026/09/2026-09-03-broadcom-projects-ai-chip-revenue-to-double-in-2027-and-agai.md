@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs
+- 2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo
 - 2026-09-05-broadcom-ai-revenue-soars-but-investor-expectations-keep-ris
 - 2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui
 - 2026-09-02-broadcom-s-ai-revenue-surge-reinforces-the-non-gpu-infrastru
-- 2026-09-02-broadcom-posts-record-quarter-on-custom-ai-accelerators-guid
-- 2026-06-15-inside-broadcom-s-bold-move-to-boost-demand-for-its-ai-chips
 embedding_id: 2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Broadcom reported sharply higher AI chip revenue and projected that its AI busin
 
 **Entities:** [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-05-broadcom-ai-revenue-soars-but-investor-expectations-keep-ris]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-09-02-broadcom-s-ai-revenue-surge-reinforces-the-non-gpu-infrastru]] · [[2026-09-02-broadcom-posts-record-quarter-on-custom-ai-accelerators-guid]] · [[2026-06-15-inside-broadcom-s-bold-move-to-boost-demand-for-its-ai-chips]]
+**Related:** [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs]] · [[2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo]] · [[2026-09-05-broadcom-ai-revenue-soars-but-investor-expectations-keep-ris]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-09-02-broadcom-s-ai-revenue-surge-reinforces-the-non-gpu-infrastru]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-11-15-apple-launches-a-research-study-of-ai-assisted-health-inform
 title: Apple launches a research study of AI-assisted health information
 date: '2026-11-15'
-source: '[Apple Newsroom]'
+source: Apple Newsroom
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,7 +22,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-15-apple-launches-an-openevidence-powered-app-to-study-how-200
-- 2026-11-15-november-15-2026-apple-newsroom
 - 2026-11-15-apple-uses-a-large-health-ai-study-to-examine-real-world-use
 - 2026-07-23-openai-chatgpt-health-now-available-to-all-u-s-adults-with-a
 embedding_id: 2026-11-15-apple-launches-a-research-study-of-ai-assisted-health-inform
@@ -38,5 +37,5 @@ Apple launched an OpenEvidence-backed research app offering clinically grounded 
 
 **Entities:** [[Apple]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-15-apple-launches-an-openevidence-powered-app-to-study-how-200]] · [[2026-11-15-november-15-2026-apple-newsroom]] · [[2026-11-15-apple-uses-a-large-health-ai-study-to-examine-real-world-use]] · [[2026-07-23-openai-chatgpt-health-now-available-to-all-u-s-adults-with-a]]
+**Related:** [[2026-11-15-apple-launches-an-openevidence-powered-app-to-study-how-200]] · [[2026-11-15-apple-uses-a-large-health-ai-study-to-examine-real-world-use]] · [[2026-07-23-openai-chatgpt-health-now-available-to-all-u-s-adults-with-a]]
 <!-- graph:end -->

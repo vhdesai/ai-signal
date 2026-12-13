@@ -3,7 +3,7 @@ article_id: 2026-10-24-study-finds-strong-partisan-divergence-between-api-level-
 title: Study finds strong partisan divergence between API-level model recommendations
   in U.S. midterm race prompts
 date: '2026-10-24'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,7 +3,7 @@ article_id: 2026-11-09-trump-says-his-administration-once-threatened-a-leader-of
 title: Trump says his administration once threatened a leader of a major AI company
   with jail
 date: '2026-11-09'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/trump-administration-jail-leader-big-ai-company-2026-11
 url_canonical: https://www.businessinsider.com/trump-administration-jail-leader-big-ai-company-2026-11
 url_status: ok
@@ -28,9 +28,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-08-november-9-2026-semafor
-- 2026-11-09-november-9-2026-reuters-2
 - 2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg
+- 2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard
+- 2026-05-20-president-trump-disclosed-he-discussed-potential-ai-guardrai
+- 2026-08-28-subject-daily-ai-news-digest-august-28-2026
 embedding_id: 2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a
 event_name: ''
 ---
@@ -44,5 +45,5 @@ On "60 Minutes" Sunday, President Trump said his team called an unnamed leader o
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-08-november-9-2026-semafor]] · [[2026-11-09-november-9-2026-reuters-2]] · [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg]]
+**Related:** [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg]] · [[2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard]] · [[2026-05-20-president-trump-disclosed-he-discussed-potential-ai-guardrai]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]]
 <!-- graph:end -->

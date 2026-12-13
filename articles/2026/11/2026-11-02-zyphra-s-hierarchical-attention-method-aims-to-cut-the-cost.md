@@ -3,7 +3,7 @@ article_id: 2026-11-02-zyphra-s-hierarchical-attention-method-aims-to-cut-the-co
 title: Zyphra's hierarchical attention method aims to cut the cost of long-context
   inference
 date: '2026-11-02'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/02/zyphra-hierarchical-attention-zha-sparse-attention/
 url_canonical: https://www.marktechpost.com/2026/11/02/zyphra-hierarchical-attention-zha-sparse-attention/
 url_status: broken

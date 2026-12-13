@@ -2,7 +2,7 @@
 article_id: 2026-10-24-microsoft-agensh-surfaces-a-harness-pattern-for-large-multi
 title: Microsoft Agensh surfaces a harness pattern for large multi-agent orchestration
 date: '2026-10-24'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

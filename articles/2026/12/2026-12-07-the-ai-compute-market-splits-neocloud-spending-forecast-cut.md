@@ -3,8 +3,8 @@ article_id: 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-c
 title: 'The AI compute market splits: neocloud spending forecast cut 40% while large
   GPU clusters command a premium'
 date: '2026-12-07'
-source: '[Yahoo Finance]; [December 5, 2026] · [Wccftech]; [December 7, 2026] · [Investor''s
-  Business Daily]'
+source: Yahoo Finance]; [December 5, 2026] · [Wccftech]; [December 7, 2026] · [Investor's
+  Business Daily
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,9 +22,12 @@ themes:
 - company-storylines
 - ma-activity
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-07-december-5-2026-wccftech
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m
+- 2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste
+- 2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s
 embedding_id: 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
 event_name: ''
 ---
@@ -38,5 +41,5 @@ Bloomberg Intelligence cut its 2027–2030 forecast for neocloud capital spendin
 
 **Entities:** [[NVIDIA]] · [[Samsung]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Canonical:** [[2026-12-07-december-5-2026-wccftech]]
+**Related:** [[2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m]] · [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]] · [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s]]
 <!-- graph:end -->

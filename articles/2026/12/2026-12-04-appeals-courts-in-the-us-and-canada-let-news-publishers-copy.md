@@ -3,7 +3,7 @@ article_id: 2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-c
 title: Appeals courts in the US and Canada let news publishers' copyright cases against
   OpenAI proceed
 date: '2026-12-04'
-source: '[Reuters]; [December 4, 2026] · [Crypto Briefing]'
+source: Reuters]; [December 4, 2026] · [Crypto Briefing
 url_original: null
 url_canonical: null
 url_status: missing
@@ -28,7 +28,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su
-- 2026-12-04-december-4-2026-reuters
 - 2026-12-04-appeals-court-revives-raw-story-and-alternet-s-dmca-suit-aga
 - 2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in
 embedding_id: 2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy
@@ -44,5 +43,5 @@ The US Court of Appeals for the Second Circuit revived a suit by Raw Story and A
 
 **Entities:** [[Anthropic]] · [[IBM]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[TSMC]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su]] · [[2026-12-04-december-4-2026-reuters]] · [[2026-12-04-appeals-court-revives-raw-story-and-alternet-s-dmca-suit-aga]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]]
+**Related:** [[2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su]] · [[2026-12-04-appeals-court-revives-raw-story-and-alternet-s-dmca-suit-aga]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]]
 <!-- graph:end -->

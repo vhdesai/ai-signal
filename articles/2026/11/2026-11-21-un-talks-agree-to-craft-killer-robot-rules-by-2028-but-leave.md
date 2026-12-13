@@ -3,7 +3,7 @@ article_id: 2026-11-21-un-talks-agree-to-craft-killer-robot-rules-by-2028-but-le
 title: UN talks agree to craft "killer robot" rules by 2028 but leave binding status
   open
 date: '2026-11-21'
-source: '[CNBC]'
+source: CNBC
 url_original: null
 url_canonical: null
 url_status: missing

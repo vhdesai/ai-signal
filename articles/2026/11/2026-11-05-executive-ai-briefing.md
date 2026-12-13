@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-07-30-openai-advances-the-price-performance-frontier-with-gpt-5-6
 - 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
 - 2026-09-04-daily-ai-news-digest-september-5-2026
-- 2026-07-14-subject-daily-ai-news-digest-july-14-2026
+- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
 embedding_id: 2026-11-05-executive-ai-briefing
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The midterm verdict on data centers is now being priced: neoclouds absorbed the 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-07-executive-ai-briefing]] · [[2026-07-30-openai-advances-the-price-performance-frontier-with-gpt-5-6]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-09-04-daily-ai-news-digest-september-5-2026]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]]
+**Related:** [[2026-11-07-executive-ai-briefing]] · [[2026-07-30-openai-advances-the-price-performance-frontier-with-gpt-5-6]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-09-04-daily-ai-news-digest-september-5-2026]] · [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]]
 <!-- graph:end -->

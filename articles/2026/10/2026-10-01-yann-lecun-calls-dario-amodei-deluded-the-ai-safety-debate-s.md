@@ -3,7 +3,7 @@ article_id: 2026-10-01-yann-lecun-calls-dario-amodei-deluded-the-ai-safety-debat
 title: Yann LeCun Calls Dario Amodei "Deluded" — the AI-Safety Debate Spills Into
   Open Lab-Chief Combat
 date: '2026-10-01'
-source: Fortune]
+source: Fortune
 url_original: https://fortune.com/2026/10/01/yann-lecun-dario-amodei-deluded-ai-safety-anthropic-meta/
 url_canonical: https://fortune.com/2026/10/01/yann-lecun-dario-amodei-deluded-ai-safety-anthropic-meta/
 url_status: broken

@@ -2,7 +2,7 @@
 article_id: 2026-10-28-former-doj-antitrust-leaders-launch-fluxcap-an-ai-platform-f
 title: Former DOJ antitrust leaders launch FluxCap, an AI platform for litigation
 date: '2026-10-28'
-source: '[DealBook]'
+source: DealBook
 url_original: https://www.nytimes.com/section/dealbook
 url_canonical: https://www.nytimes.com/section/dealbook
 url_status: broken
@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-23-legal-tech-startups-put-ai-disruption-in-a-risky-new-wrapper
 - 2026-06-27-the-industry-that-funded-deregulation-now-lobbies-for-formal
 - 2026-08-07-eu-ai-act-enforcement-moves-from-deadline-to-audit
-- 2026-10-26-big-tech-s-litigation-exposure-offers-a-warning-for-ai-deplo
+- 2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp
 embedding_id: 2026-10-28-former-doj-antitrust-leaders-launch-fluxcap-an-ai-platform-f
 event_name: ''
 ---
@@ -37,5 +37,5 @@ FluxCap’s launch illustrates a clear pattern: AI applications in regulated, hi
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-23-legal-tech-startups-put-ai-disruption-in-a-risky-new-wrapper]] · [[2026-06-27-the-industry-that-funded-deregulation-now-lobbies-for-formal]] · [[2026-08-07-eu-ai-act-enforcement-moves-from-deadline-to-audit]] · [[2026-10-26-big-tech-s-litigation-exposure-offers-a-warning-for-ai-deplo]]
+**Related:** [[2026-08-23-legal-tech-startups-put-ai-disruption-in-a-risky-new-wrapper]] · [[2026-06-27-the-industry-that-funded-deregulation-now-lobbies-for-formal]] · [[2026-08-07-eu-ai-act-enforcement-moves-from-deadline-to-audit]] · [[2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp]]
 <!-- graph:end -->

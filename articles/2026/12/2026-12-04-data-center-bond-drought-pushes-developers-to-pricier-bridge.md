@@ -3,7 +3,7 @@ article_id: 2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bri
 title: data center bond drought pushes developers to pricier bridge loans as TeraWulf
   readies a $5 billion bond for Anthropic
 date: '2026-12-04'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

@@ -2,7 +2,7 @@
 article_id: 2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
 title: MIT measures an AI data center's pollution from space for the first time
 date: '2026-12-08'
-source: '[MIT News]; [December 9, 2026] · [CNET]'
+source: MIT News]; [December 9, 2026] · [CNET
 url_original: null
 url_canonical: null
 url_status: missing
@@ -34,7 +34,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
-- 2026-12-09-december-8-2026-mit-news
+- 2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss
 - 2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th
 - 2026-05-15-elon-musk-s-xai-is-reportedly-operating-nearly-50-gas-turbin
 - 2026-11-15-a-report-for-japan-s-innovation-for-cool-earth-forum-led-by
@@ -51,5 +51,5 @@ MIT engineers used NASA's TEMPO satellite to estimate nitrogen-oxide emissions f
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[ByteDance]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Salesforce]] · [[Samsung]]
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-09-december-8-2026-mit-news]] · [[2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th]] · [[2026-05-15-elon-musk-s-xai-is-reportedly-operating-nearly-50-gas-turbin]] · [[2026-11-15-a-report-for-japan-s-innovation-for-cool-earth-forum-led-by]]
+**Related:** [[2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss]] · [[2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th]] · [[2026-05-15-elon-musk-s-xai-is-reportedly-operating-nearly-50-gas-turbin]] · [[2026-11-15-a-report-for-japan-s-innovation-for-cool-earth-forum-led-by]]
 <!-- graph:end -->

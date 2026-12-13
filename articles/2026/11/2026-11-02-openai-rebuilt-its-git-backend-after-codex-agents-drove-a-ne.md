@@ -3,7 +3,7 @@ article_id: 2026-11-02-openai-rebuilt-its-git-backend-after-codex-agents-drove-a
 title: OpenAI rebuilt its Git backend after Codex agents drove a nearly 15-fold rise
   in commits
 date: '2026-11-02'
-source: '[OpenAI Blog]'
+source: OpenAI Blog
 url_original: https://openai.com/index/scaling-git-at-openai
 url_canonical: https://openai.com/index/scaling-git-at-openai
 url_status: ok

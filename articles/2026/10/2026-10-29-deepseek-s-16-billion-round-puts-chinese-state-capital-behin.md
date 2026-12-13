@@ -3,7 +3,7 @@ article_id: 2026-10-29-deepseek-s-16-billion-round-puts-chinese-state-capital-be
 title: DeepSeek's $16 billion round puts Chinese state capital behind a national AI
   champion
 date: '2026-10-29'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=DeepSeek+funding
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=DeepSeek+funding
 url_status: broken

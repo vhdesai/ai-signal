@@ -3,7 +3,7 @@ article_id: 2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human
 title: King Charles marks 10 "Dumfries House Principles" for human-centred AI as Bill
   Gates urges Congress to make AI its top priority
 date: '2026-12-04'
-source: '[The Next Web]; [December 4, 2026] · [AP]; [December 4, 2026] · [DealBook]'
+source: The Next Web]; [December 4, 2026] · [AP]; [December 4, 2026] · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,9 +23,14 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-04-december-4-2026-ap
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon
+- 2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res
+- 2026-09-14-king-charles-to-host-ai-executives-as-safety-fears-mount
+- 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
+- 2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could
 embedding_id: 2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce
 event_name: ''
 ---
@@ -39,5 +44,5 @@ The Ditchley Foundation, which organized King Charles's September AI summit, pub
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-12-04-december-4-2026-ap]]
+**Related:** [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon]] · [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res]] · [[2026-09-14-king-charles-to-host-ai-executives-as-safety-fears-mount]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could]]
 <!-- graph:end -->

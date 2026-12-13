@@ -3,7 +3,7 @@ article_id: 2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-code
 title: 'Agent compute gets rationed: ChatGPT pools usage with Codex as Musk throttles
   Grok Bot'
 date: '2026-11-02'
-source: '[TechCrunch] [November 2, 2026] · [Business Insider]'
+source: TechCrunch] [November 2, 2026] · [Business Insider
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-02-november-2-2026-techcrunch
 - 2026-11-02-openai-told-users-it-will-combine-the-chat-and-work-tabs-in
 - 2026-11-02-chatgpt-s-unified-workspace-brings-shared-usage-budgeting-in
 - 2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatgpt
 - 2026-04-04-openai-released-gpt-5-4-on-april-3-described-as-shifting-ai
+- 2026-04-23-gpt-5-5-spud-rolls-out-to-chatgpt-and-codex-first-full-retra
 embedding_id: 2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a
 event_name: ''
 ---
@@ -42,5 +42,5 @@ OpenAI is merging ChatGPT's Chat and Work tabs, and ChatGPT and Codex will now d
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-11-02-november-2-2026-techcrunch]] · [[2026-11-02-openai-told-users-it-will-combine-the-chat-and-work-tabs-in]] · [[2026-11-02-chatgpt-s-unified-workspace-brings-shared-usage-budgeting-in]] · [[2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatgpt]] · [[2026-04-04-openai-released-gpt-5-4-on-april-3-described-as-shifting-ai]]
+**Related:** [[2026-11-02-openai-told-users-it-will-combine-the-chat-and-work-tabs-in]] · [[2026-11-02-chatgpt-s-unified-workspace-brings-shared-usage-budgeting-in]] · [[2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatgpt]] · [[2026-04-04-openai-released-gpt-5-4-on-april-3-described-as-shifting-ai]] · [[2026-04-23-gpt-5-5-spud-rolls-out-to-chatgpt-and-codex-first-full-retra]]
 <!-- graph:end -->

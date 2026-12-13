@@ -2,7 +2,7 @@
 article_id: 2026-10-27-anthropic-s-ipo-filing-exposes-frontier-ai-economics-and-com
 title: Anthropic’s IPO filing exposes frontier AI economics and compute intensity
 date: '2026-10-27'
-source: '[PitchBook]'
+source: PitchBook
 url_original: null
 url_canonical: null
 url_status: missing

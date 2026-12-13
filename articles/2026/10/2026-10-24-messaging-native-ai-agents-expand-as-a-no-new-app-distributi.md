@@ -2,7 +2,7 @@
 article_id: 2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi
 title: Messaging-native AI agents expand as a no-new-app distribution strategy
 date: '2026-10-24'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

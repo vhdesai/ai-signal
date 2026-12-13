@@ -22,8 +22,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-13-google-releases-gemini-3-7-flash-as-a-coding-and-agent-model
 - 2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg
+- 2026-12-10-google-launches-gemini-transcribe-speech-models-and-thinking
 - 2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl
-- 2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for
 - 2026-12-01-microsoft-research-s-freehand-a-minimal-agent-harness-beats
 embedding_id: 2026-05-14-needle-open-source-project-distills-gemini-tool-calling-into
 event_name: ''
@@ -37,5 +37,5 @@ Needle: open-source project distills Gemini tool calling into a 26M-parameter mo
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-13-google-releases-gemini-3-7-flash-as-a-coding-and-agent-model]] · [[2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg]] · [[2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl]] · [[2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for]] · [[2026-12-01-microsoft-research-s-freehand-a-minimal-agent-harness-beats]]
+**Related:** [[2026-08-13-google-releases-gemini-3-7-flash-as-a-coding-and-agent-model]] · [[2026-05-19-alphaevolve-paper-gemini-powered-agent-scales-scientific-alg]] · [[2026-12-10-google-launches-gemini-transcribe-speech-models-and-thinking]] · [[2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl]] · [[2026-12-01-microsoft-research-s-freehand-a-minimal-agent-harness-beats]]
 <!-- graph:end -->

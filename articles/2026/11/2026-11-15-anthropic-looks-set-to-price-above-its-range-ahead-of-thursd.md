@@ -3,8 +3,8 @@ article_id: 2026-11-15-anthropic-looks-set-to-price-above-its-range-ahead-of-thu
 title: Anthropic looks set to price above its range ahead of Thursday's 'Grandthropic'
   debut as crypto loses out
 date: '2026-11-15'
-source: '[The Information] [November 16, 2026] · [Business Insider] [November 16,
-  2026] · [DealBook]'
+source: The Information] [November 16, 2026] · [Business Insider] [November 16, 2026]
+  · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,7 +24,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-16-november-16-2026-business-insider
 - 2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion
 embedding_id: 2026-11-15-anthropic-looks-set-to-price-above-its-range-ahead-of-thursd
 event_name: ''
@@ -39,5 +38,5 @@ The Information says demand suggests Anthropic will price above its $70 to $78 r
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-11-16-november-16-2026-business-insider]] · [[2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion]]
+**Related:** [[2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion]]
 <!-- graph:end -->

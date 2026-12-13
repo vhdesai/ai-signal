@@ -2,7 +2,7 @@
 article_id: 2026-11-20-mit-keeps-ai-models-of-chaotic-systems-within-physically-pos
 title: MIT keeps AI models of chaotic systems within physically possible bounds
 date: '2026-11-20'
-source: '[MIT News]'
+source: MIT News
 url_original: null
 url_canonical: null
 url_status: missing

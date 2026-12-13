@@ -2,7 +2,7 @@
 article_id: 2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi
 title: 'Democrats line up an AI agenda: power costs, pre-release testing and liability'
 date: '2026-11-06'
-source: '[Reuters] [November 6, 2026] · [TechCrunch] [November 7, 2026] · [CIO Dive]'
+source: Reuters] [November 6, 2026] · [TechCrunch] [November 7, 2026] · [CIO Dive
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,8 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co
 - 2026-11-06-voters-back-data-center-restrictions-in-40-of-41-ballot-meas
-- 2026-12-03-december-2-2026-the-guardian
+- 2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the
 - 2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue
+- 2026-08-10-house-democrats-call-on-ai-companies-to-testify-before-congr
 embedding_id: 2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Reuters reports Democrats will introduce a wave of AI bills when they take contr
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co]] · [[2026-11-06-voters-back-data-center-restrictions-in-40-of-41-ballot-meas]] · [[2026-12-03-december-2-2026-the-guardian]] · [[2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue]]
+**Related:** [[2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co]] · [[2026-11-06-voters-back-data-center-restrictions-in-40-of-41-ballot-meas]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue]] · [[2026-08-10-house-democrats-call-on-ai-companies-to-testify-before-congr]]
 <!-- graph:end -->

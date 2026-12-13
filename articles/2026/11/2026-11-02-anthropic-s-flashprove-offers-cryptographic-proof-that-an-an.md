@@ -3,7 +3,7 @@ article_id: 2026-11-02-anthropic-s-flashprove-offers-cryptographic-proof-that-an
 title: Anthropic's FlashProve offers cryptographic proof that an answer came from
   a specific model
 date: '2026-11-02'
-source: '[Anthropic]'
+source: Anthropic
 url_original: null
 url_canonical: null
 url_status: missing

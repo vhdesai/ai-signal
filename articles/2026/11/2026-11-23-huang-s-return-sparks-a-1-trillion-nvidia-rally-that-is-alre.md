@@ -2,8 +2,8 @@
 article_id: 2026-11-23-huang-s-return-sparks-a-1-trillion-nvidia-rally-that-is-alre
 title: Huang's return sparks a $1 trillion Nvidia rally that is already fading
 date: '2026-11-23'
-source: '[The Wall Street Journal]; [November 24, 2026] · [DealBook]; [November 24,
-  2026] · [Business Insider]; [November 24, 2026] · [Yahoo Finance]'
+source: The Wall Street Journal]; [November 24, 2026] · [DealBook]; [November 24,
+  2026] · [Business Insider]; [November 24, 2026] · [Yahoo Finance
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-24-november-24-2026-business-insider
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab
-- 2026-11-23-november-23-2026-cnbc
-- 2026-11-17-november-16-2026-wall-street-journal
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs
+- 2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a
+- 2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke
+- 2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins
 embedding_id: 2026-11-23-huang-s-return-sparks-a-1-trillion-nvidia-rally-that-is-alre
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Nvidia shares jumped about 31% on Monday, their best day since 2003, adding roug
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-24-november-24-2026-business-insider]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-23-november-23-2026-cnbc]] · [[2026-11-17-november-16-2026-wall-street-journal]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]]
+**Related:** [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]] · [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a]] · [[2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke]] · [[2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins]]
 <!-- graph:end -->

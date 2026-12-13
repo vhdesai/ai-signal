@@ -2,7 +2,7 @@
 article_id: 2026-08-25-openai-discloses-disruption-of-an-elaborate-russian-covert-i
 title: OpenAI discloses disruption of an elaborate Russian covert influence operation
 date: '2026-08-25'
-source: '[OpenAI]'
+source: OpenAI
 url_original: https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia/
 url_canonical: https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia/
 url_status: ok

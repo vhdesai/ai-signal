@@ -3,9 +3,9 @@ article_id: 2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the
 title: California proposes watchdogs inside frontier labs as the UK and EU tighten
   rules on chatbots and cloud
 date: '2026-12-07'
-source: '[California Assembly]; [December 8, 2026] · [WSJ Pro Cybersecurity]; [December
+source: California Assembly]; [December 8, 2026] · [WSJ Pro Cybersecurity]; [December
   8, 2026] · [Interesting Engineering]; [December 8, 2026] · [GOV.UK]; [December 8,
-  2026] · [European Commission]'
+  2026] · [European Commission
 url_original: null
 url_canonical: null
 url_status: missing
@@ -27,9 +27,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-08-december-8-2026-gov-uk
 - 2026-04-22-major-analysis-published-today-in-the-bulletin-of-the-atomic
-- 2026-11-16-california-attorney-general-november-16-2026
+- 2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen
+- 2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob
 embedding_id: 2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk
 event_name: ''
 ---
@@ -43,5 +43,5 @@ California's AB 1, the ASSURE Act from Assemblymember Rebecca Bauer-Kahan and At
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-december-8-2026-gov-uk]] · [[2026-04-22-major-analysis-published-today-in-the-bulletin-of-the-atomic]] · [[2026-11-16-california-attorney-general-november-16-2026]]
+**Related:** [[2026-04-22-major-analysis-published-today-in-the-bulletin-of-the-atomic]] · [[2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen]] · [[2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob]]
 <!-- graph:end -->

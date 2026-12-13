@@ -3,7 +3,7 @@ article_id: 2026-08-11-anthropic-begins-watermarking-claude-generated-text-and-i
 title: Anthropic Begins Watermarking Claude-Generated Text and Images Under the EU
   AI Act
 date: '2026-08-11'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

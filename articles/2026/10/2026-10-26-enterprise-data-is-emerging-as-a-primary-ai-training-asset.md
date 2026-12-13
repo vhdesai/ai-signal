@@ -2,7 +2,7 @@
 article_id: 2026-10-26-enterprise-data-is-emerging-as-a-primary-ai-training-asset
 title: Enterprise data is emerging as a primary AI training asset
 date: '2026-10-26'
-source: '[Business Insider]'
+source: Business Insider
 url_original: null
 url_canonical: null
 url_status: missing

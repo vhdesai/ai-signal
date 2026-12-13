@@ -2,7 +2,7 @@
 article_id: 2026-10-20-amazon-s-ai-buildout-is-draining-cash
 title: Amazon's AI buildout is draining cash
 date: '2026-10-20'
-source: '[Business Insider]'
+source: Business Insider
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,8 +3,8 @@ article_id: 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-
 title: On the eve of Huang's testimony, the White House concedes "a few" advanced
   chips may have reached "bad hands"
 date: '2026-11-30'
-source: '[DealBook]; [November 30, 2026] · [The Wall Street Journal]; [November 30,
-  2026] · [The Independent]'
+source: DealBook]; [November 30, 2026] · [The Wall Street Journal]; [November 30,
+  2026] · [The Independent
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,11 +23,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-28-november-29-2026-the-wall-street-journal
-- 2026-11-13-november-14-2026-dealbook
 - 2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america
-- 2026-12-01-december-2-2026-dealbook
-- 2026-12-01-december-1-2026-the-information
+- 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12
+- 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
+- 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
+- 2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a
 embedding_id: 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f
 event_name: ''
 ---
@@ -41,5 +41,5 @@ White House economic adviser Kevin Hassett told CNN that if advanced Nvidia chip
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-28-november-29-2026-the-wall-street-journal]] · [[2026-11-13-november-14-2026-dealbook]] · [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-12-01-december-1-2026-the-information]]
+**Related:** [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a]]
 <!-- graph:end -->

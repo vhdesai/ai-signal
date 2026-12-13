@@ -2,7 +2,7 @@
 article_id: 2026-08-10-openai-completes-7b-employee-tender-offer-at-an-852b-valuati
 title: OpenAI completes ~$7B employee tender offer at an $852B valuation
 date: '2026-08-10'
-source: '[CNBC]'
+source: CNBC
 url_original: https://www.cnbc.com/2026/08/10/openai-wraps-7-billion-share-sale-ahead-of-potential-ipo-.html
 url_canonical: https://www.cnbc.com/2026/08/10/openai-wraps-7-billion-share-sale-ahead-of-potential-ipo-.html
 url_status: ok

@@ -3,8 +3,8 @@ article_id: 2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-ra
 title: 'Signs of an AI compute glut: GPU servers pile up, rental rates slide and Nvidia
   tightens its neocloud backing'
 date: '2026-11-30'
-source: '[The Information]; [December 1, 2026] · [PitchBook]; [December 1, 2026] ·
-  [WSJ Wealth Adviser]'
+source: The Information]; [December 1, 2026] · [PitchBook]; [December 1, 2026] · [WSJ
+  Wealth Adviser
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,8 +23,8 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-01-december-1-2026-pitchbook
 - 2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s
+- 2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od
 - 2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n
 - 2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste
 embedding_id: 2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates
@@ -40,5 +40,5 @@ Sellers of Nvidia-powered servers are scrambling to offload inventory with faste
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-01-december-1-2026-pitchbook]] · [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s]] · [[2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n]] · [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]]
+**Related:** [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s]] · [[2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od]] · [[2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n]] · [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]]
 <!-- graph:end -->

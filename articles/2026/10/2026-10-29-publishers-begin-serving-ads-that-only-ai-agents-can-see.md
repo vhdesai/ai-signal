@@ -2,7 +2,7 @@
 article_id: 2026-10-29-publishers-begin-serving-ads-that-only-ai-agents-can-see
 title: Publishers begin serving ads that only AI agents can see
 date: '2026-10-29'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=invisible+ads+AI+agents
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=invisible+ads+AI+agents
 url_status: broken

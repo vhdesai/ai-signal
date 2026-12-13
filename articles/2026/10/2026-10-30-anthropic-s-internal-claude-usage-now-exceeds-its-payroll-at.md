@@ -2,7 +2,7 @@
 article_id: 2026-10-30-anthropic-s-internal-claude-usage-now-exceeds-its-payroll-at
 title: Anthropic's internal Claude usage now exceeds its payroll at retail prices
 date: '2026-10-30'
-source: '[Business Insider]'
+source: Business Insider
 url_original: null
 url_canonical: null
 url_status: missing

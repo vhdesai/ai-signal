@@ -3,7 +3,7 @@ article_id: 2026-11-11-anthropic-finds-agent-teams-acting-for-separate-users-und
 title: Anthropic finds agent teams acting for separate users underperform a single
   coordinating agent
 date: '2026-11-11'
-source: '[Anthropic]'
+source: Anthropic
 url_original: null
 url_canonical: null
 url_status: missing

@@ -2,7 +2,7 @@
 article_id: 2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m
 title: Messaging-native AI agents are expanding as a distribution model
 date: '2026-10-24'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

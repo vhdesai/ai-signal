@@ -2,7 +2,7 @@
 article_id: 2026-10-22-cios-are-being-warned-that-ai-may-never-be-cheaper-than-it-i
 title: CIOs are being warned that AI may never be cheaper than it is now
 date: '2026-10-22'
-source: '[CIO Dive]'
+source: CIO Dive
 url_original: null
 url_canonical: null
 url_status: missing
@@ -20,7 +20,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-22-cios-are-warned-that-current-ai-pricing-may-be-a-temporary-l
-- 2026-10-20-october-19-2026-cio-dive
+- 2026-10-19-ai-spending-outpaces-value-and-workforce-preparation-gartner
 - 2026-07-27-cios-grapple-with-ai-costs-as-tools-sprawl-across-the-enterp
 embedding_id: 2026-10-22-cios-are-being-warned-that-ai-may-never-be-cheaper-than-it-i
 event_name: ''
@@ -34,5 +34,5 @@ CIO Dive reports enterprise leaders are preparing for memory-cost pressure in 20
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-10-22-cios-are-warned-that-current-ai-pricing-may-be-a-temporary-l]] · [[2026-10-20-october-19-2026-cio-dive]] · [[2026-07-27-cios-grapple-with-ai-costs-as-tools-sprawl-across-the-enterp]]
+**Related:** [[2026-10-22-cios-are-warned-that-current-ai-pricing-may-be-a-temporary-l]] · [[2026-10-19-ai-spending-outpaces-value-and-workforce-preparation-gartner]] · [[2026-07-27-cios-grapple-with-ai-costs-as-tools-sprawl-across-the-enterp]]
 <!-- graph:end -->

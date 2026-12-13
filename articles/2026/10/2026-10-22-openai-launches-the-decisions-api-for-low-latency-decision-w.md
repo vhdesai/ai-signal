@@ -2,7 +2,7 @@
 article_id: 2026-10-22-openai-launches-the-decisions-api-for-low-latency-decision-w
 title: OpenAI launches the Decisions API for low-latency decision workflows
 date: '2026-10-22'
-source: '[OpenAI Blog]'
+source: OpenAI Blog
 url_original: https://openai.com/index/decisions-api
 url_canonical: https://openai.com/index/decisions-api
 url_status: ok

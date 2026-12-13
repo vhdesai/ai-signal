@@ -2,7 +2,7 @@
 article_id: 2026-11-24-openai-preps-an-athena-data-platform-to-make-its-enterprise
 title: OpenAI preps an "Athena" data platform to make its enterprise agents more accurate
 date: '2026-11-24'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

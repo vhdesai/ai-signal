@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-05-19-the-american-rebellion-against-ai-gains-steam
 - 2026-06-07-wsj-the-artificial-intelligence-backlash
 - 2026-05-20-hot-ai-anxiety-grows-in-the-us-graduation-boos-voter-unease
+- 2026-12-09-new-pew-research-center-survey-found-americans-markedly-more
 - 2026-09-07-wsj-data-center-backlash-gets-a-partisan-reframe
-- 2026-05-29-ai-labor-displacement-debate-sharpens-as-public-opposition-r
 embedding_id: 2026-05-19-the-american-rebellion-against-ai-is-gaining-steam
 event_name: ''
 ---
@@ -37,5 +37,5 @@ WSJ documents a growing US backlash against AI across labor, education, and cons
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-19-the-american-rebellion-against-ai-gains-steam]] · [[2026-06-07-wsj-the-artificial-intelligence-backlash]] · [[2026-05-20-hot-ai-anxiety-grows-in-the-us-graduation-boos-voter-unease]] · [[2026-09-07-wsj-data-center-backlash-gets-a-partisan-reframe]] · [[2026-05-29-ai-labor-displacement-debate-sharpens-as-public-opposition-r]]
+**Related:** [[2026-05-19-the-american-rebellion-against-ai-gains-steam]] · [[2026-06-07-wsj-the-artificial-intelligence-backlash]] · [[2026-05-20-hot-ai-anxiety-grows-in-the-us-graduation-boos-voter-unease]] · [[2026-12-09-new-pew-research-center-survey-found-americans-markedly-more]] · [[2026-09-07-wsj-data-center-backlash-gets-a-partisan-reframe]]
 <!-- graph:end -->

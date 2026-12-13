@@ -3,8 +3,8 @@ article_id: 2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump
 title: Calls for Jensen Huang's return grow, including from Trump, as Nvidia faces
   an engineer-exodus risk
 date: '2026-11-21'
-source: '[The Information]; [November 21, 2026] · [The Wall Street Journal]; [November
-  22, 2026] · [Business Insider]; [November 21, 2026] · [TechCrunch]'
+source: The Information]; [November 21, 2026] · [The Wall Street Journal]; [November
+  22, 2026] · [Business Insider]; [November 21, 2026] · [TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,11 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-21-november-22-2026-business-insider
-- 2026-11-17-november-16-2026-the-information
 - 2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a
-- 2026-11-18-november-17-2026-business-insider
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab
+- 2026-11-16-nvidia-s-board-rules-out-a-huang-comeback-despite-an-employe
+- 2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke
 embedding_id: 2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as
 event_name: ''
 ---
@@ -41,5 +40,5 @@ President Trump said Friday that Nvidia should give Jensen Huang his job back ("
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-21-november-22-2026-business-insider]] · [[2026-11-17-november-16-2026-the-information]] · [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a]] · [[2026-11-18-november-17-2026-business-insider]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]]
+**Related:** [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-16-nvidia-s-board-rules-out-a-huang-comeback-despite-an-employe]] · [[2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-08-04-texas-pauses-new-data-center-approvals-pending-statewide-gri
 title: Texas pauses new data center approvals pending statewide grid audit
 date: '2026-08-04'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/04/texas-halts-new-data-centers-as-governor-calls-for-audits/
 url_canonical: https://techcrunch.com/2026/08/04/texas-halts-new-data-centers-as-governor-calls-for-audits/
 url_status: ok

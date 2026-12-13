@@ -3,7 +3,7 @@ article_id: 2026-11-24-uk-cyber-agency-sees-a-marked-rise-in-ai-driven-attacks-a
 title: UK cyber agency sees a "marked rise" in AI-driven attacks as Palmer Luckey
   warns defenses are falling behind
 date: '2026-11-24'
-source: '[TechCrunch]; [November 24, 2026] · [DealBook]'
+source: TechCrunch]; [November 24, 2026] · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -17,9 +17,14 @@ entities: []
 themes:
 - datacenter-infrastructure
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-11-24-november-24-2026-techcrunch-2
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
+- 2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h
+- 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t
+- 2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a
+- 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 embedding_id: 2026-11-24-uk-cyber-agency-sees-a-marked-rise-in-ai-driven-attacks-as-p
 event_name: ''
 ---
@@ -32,5 +37,5 @@ The UK's National Cyber Security Centre says that since September it has seen se
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Canonical:** [[2026-11-24-november-24-2026-techcrunch-2]]
+**Related:** [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]]
 <!-- graph:end -->

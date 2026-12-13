@@ -2,7 +2,7 @@
 article_id: 2026-10-23-you-com-launches-inference-router-for-open-weight-and-fronti
 title: You.com launches Inference Router for open-weight and frontier-model access
 date: '2026-10-23'
-source: '[AiThority]'
+source: AiThority
 url_original: https://aithority.com/machine-learning/you-com-launches-inference-router-bringing-enterprise-grade-reliability-to-open-weight-ai-models-on-demand/
 url_canonical: https://aithority.com/machine-learning/you-com-launches-inference-router-bringing-enterprise-grade-reliability-to-open-weight-ai-models-on-demand/
 url_status: ok

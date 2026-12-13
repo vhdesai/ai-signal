@@ -2,7 +2,7 @@
 article_id: 2026-10-31-isomorphic-labs-pushes-ai-first-drug-discovery-toward-cancer
 title: Isomorphic Labs pushes AI-first drug discovery toward cancer targets
 date: '2026-10-31'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/isomorphic-labs-discover-cancer-beating-drugs-ai-max-jaderberg-google-2026-10
 url_canonical: https://www.businessinsider.com/isomorphic-labs-discover-cancer-beating-drugs-ai-max-jaderberg-google-2026-10
 url_status: ok

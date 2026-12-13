@@ -3,7 +3,7 @@ article_id: 2026-11-30-google-deepmind-and-molecule-one-s-ai-run-lab-designs-and
 title: Google DeepMind and Molecule.one's AI-run lab designs and tests a new drug-relevant
   chemical reaction in about a month
 date: '2026-11-30'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,9 +3,8 @@ article_id: 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the
 title: 'FT: confidential OpenAI and Anthropic research set off the encryption alarm,
   as Chrome sets a March 2027 deadline'
 date: '2026-12-04'
-source: '[The Decoder]; [December 4, 2026] · [DealBook]; [December 4, 2026] · [CIO
-  Dive]; [December 4, 2026] · [WSJ Pro Cybersecurity]; [December 4, 2026] · [Help
-  Net Security]'
+source: The Decoder]; [December 4, 2026] · [DealBook]; [December 4, 2026] · [CIO Dive];
+  [December 4, 2026] · [WSJ Pro Cybersecurity]; [December 4, 2026] · [Help Net Security
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,9 +22,14 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-04-december-4-2026-wsj-pro-cybersecurity
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses
+- 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet
+- 2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat
+- 2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research
+- 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
 embedding_id: 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 event_name: ''
 ---
@@ -39,5 +43,5 @@ Confidential research from OpenAI and Anthropic, not Anthropic's published latti
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-12-04-december-4-2026-wsj-pro-cybersecurity]]
+**Related:** [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]] · [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat]] · [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]]
 <!-- graph:end -->

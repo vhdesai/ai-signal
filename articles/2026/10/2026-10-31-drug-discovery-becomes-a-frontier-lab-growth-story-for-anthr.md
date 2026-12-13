@@ -3,7 +3,7 @@ article_id: 2026-10-31-drug-discovery-becomes-a-frontier-lab-growth-story-for-an
 title: Drug discovery becomes a frontier-lab growth story for Anthropic and Isomorphic
   Labs
 date: '2026-10-31'
-source: '[Business Insider]'
+source: Business Insider
 url_original: null
 url_canonical: null
 url_status: missing

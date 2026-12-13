@@ -1,13 +1,19 @@
 ---
 type: entity-hub
 hub: Cerebras
-member_count: 265
+member_count: 269
 ---
 
 # Cerebras
 
-> Auto-generated entity hub. 265 connected article(s).
+> Auto-generated entity hub. 269 connected article(s).
 
+- `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
+- `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
+- `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
+- `2026-12-09` [[2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe|Cerebras teases a bigger AWS partnership for ultra-fast inference]]
+- `2026-12-09` [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it|Broadcom's AI chip revenue jumps 245% to $22.3 billion and it lifts its 2027 AI outlook to $125 billion]]
+- `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
@@ -17,8 +23,6 @@ member_count: 265
 - `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
 - `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
 - `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
-- `2026-12-01` [[2026-12-01-december-1-2026-cerebras|[December 1, 2026] · [Cerebras]]]
-- `2026-12-01` [[2026-12-01-december-1-2026-aws|[December 1, 2026] · [AWS]]]
 - `2026-12-01` [[2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a|Nvidia teams with Cerebras on split-architecture inference and with SpaceX on Vera Rubin computers for orbit]]
 - `2026-12-01` [[2026-12-01-cerebras-and-nvidia-team-up-on-disaggregated-inference-acros|Cerebras and Nvidia team up on disaggregated inference across GB300 and CS-3]]
 - `2026-12-01` [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast|Cerebras and Nvidia partner on split-stage inference infrastructure]]
@@ -41,8 +45,6 @@ member_count: 265
 - `2026-11-18` [[2026-11-18-military-ai-safeguards-face-scrutiny-over-oversight-and-evid|Military AI safeguards face scrutiny over oversight and evidence]]
 - `2026-11-18` [[2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym|Microsoft keeps its next cyber model on a restricted deployment path]]
 - `2026-11-16` [[2026-11-16-reported-u-s-ai-export-initiative-would-back-selected-nation|Reported U.S. AI export initiative would back selected national champions]]
-- `2026-11-14` [[2026-11-14-november-13-2026-wsj-pro-cybersecurity|[November 13, 2026] · [WSJ Pro CyberSecurity]]]
-- `2026-11-14` [[2026-11-14-november-12-2026-techcrunch|[November 12, 2026] · [TechCrunch]]]
 - `2026-11-14` [[2026-11-14-scotland-s-ai-build-out-faces-organized-public-opposition|Scotland’s AI build-out faces organized public opposition]]
 - `2026-11-14` [[2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-sch|Cerebras says its next-generation WSE-5 chip is ahead of schedule, with CS-5 systems due in early summer 2027]]
 - `2026-11-14` [[2026-11-14-analysis-nvidia-controversy-raises-executive-security-govern|Analysis: Nvidia controversy raises executive-security governance questions]]
@@ -51,7 +53,9 @@ member_count: 265
 - `2026-11-13` [[2026-11-13-microsoft-s-roughly-18-hour-outage-spreads-from-outlook-and|Microsoft's roughly 18-hour outage spreads from Outlook and Teams to Copilot, Defender, and Intune]]
 - `2026-11-13` [[2026-11-13-cerebras-signs-microsoft-as-its-third-hyperscaler-customer-a|Cerebras signs Microsoft as its third hyperscaler customer and raises guidance, but its OpenAI capacity is late]]
 - `2026-11-13` [[2026-11-13-ai-infrastructure-finance-matures-compute-futures-near-appro|AI infrastructure finance matures: compute futures near approval, Cerebras pulls in WSE-5 and capital chases off-grid power]]
+- `2026-11-12` [[2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak|Free Chinese models, a Fireworks key leak and AI-made deepfakes raise the stakes in cybersecurity]]
 - `2026-11-12` [[2026-11-12-cerebras-surges-17-after-beating-on-quarterly-revenue-and-an|Cerebras surges 17% after beating on quarterly revenue and announcing Microsoft deal]]
+- `2026-11-12` [[2026-11-12-cerebras-lands-microsoft-and-raises-guidance-as-neoclouds-fi|Cerebras lands Microsoft and raises guidance as neoclouds find delivery, not demand, is the bottleneck]]
 - `2026-11-12` [[2026-11-12-cerebras-lands-microsoft-and-raises-guidance-as-delivery-not|Cerebras lands Microsoft and raises guidance as delivery, not demand, becomes the bottleneck for neoclouds]]
 - `2026-11-11` [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a|Reported U.S. rule would restrict remote access to advanced AI chips]]
 - `2026-11-10` [[2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris|Stanford AI100 assesses the scaling era and its societal risks]]

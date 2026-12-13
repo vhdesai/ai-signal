@@ -28,9 +28,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-13-deepseek-in-talks-to-raise-fresh-funds-at-a-71b-valuation
 - 2026-07-15-deepseek-nears-500m-revenue-raises-at-74b-and-preps-a-shangh
+- 2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili
 - 2026-07-26-deepseek-pauses-71b-funding-round-after-founder-s-leaked-rem
 - 2026-06-03-deepseek-prepares-7-billion-maiden-fundraise
-- 2026-07-26-deepseek-pauses-roughly-71b-funding-round-after-founder-rema
 embedding_id: 2026-06-04-deepseek-lines-up-7-4b-first-external-round-at-up-to-59b-val
 event_name: ''
 ---
@@ -44,5 +44,5 @@ DeepSeek is raising ~50B yuan (~$7.4B) in its first-ever outside funding at $49�
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[OpenAI]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-07-13-deepseek-in-talks-to-raise-fresh-funds-at-a-71b-valuation]] · [[2026-07-15-deepseek-nears-500m-revenue-raises-at-74b-and-preps-a-shangh]] · [[2026-07-26-deepseek-pauses-71b-funding-round-after-founder-s-leaked-rem]] · [[2026-06-03-deepseek-prepares-7-billion-maiden-fundraise]] · [[2026-07-26-deepseek-pauses-roughly-71b-funding-round-after-founder-rema]]
+**Related:** [[2026-07-13-deepseek-in-talks-to-raise-fresh-funds-at-a-71b-valuation]] · [[2026-07-15-deepseek-nears-500m-revenue-raises-at-74b-and-preps-a-shangh]] · [[2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili]] · [[2026-07-26-deepseek-pauses-71b-funding-round-after-founder-s-leaked-rem]] · [[2026-06-03-deepseek-prepares-7-billion-maiden-fundraise]]
 <!-- graph:end -->

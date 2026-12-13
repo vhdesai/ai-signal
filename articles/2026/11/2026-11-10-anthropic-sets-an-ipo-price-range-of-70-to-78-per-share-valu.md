@@ -3,7 +3,7 @@ article_id: 2026-11-10-anthropic-sets-an-ipo-price-range-of-70-to-78-per-share-v
 title: Anthropic sets an IPO price range of $70 to $78 per share, valuing the company
   at up to $1.404 trillion
 date: '2026-11-10'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/
 url_canonical: https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/
 url_status: ok
@@ -28,8 +28,7 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion
-related_article_ids:
-- 2026-11-10-november-10-2026-dealbook
+related_article_ids: []
 embedding_id: 2026-11-10-anthropic-sets-an-ipo-price-range-of-70-to-78-per-share-valu
 event_name: ''
 ---
@@ -44,5 +43,4 @@ Anthropic's updated filing offers 825 million Class A shares, which would raise 
 **Entities:** [[AMD]] · [[Anthropic]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[TSMC]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
 **Canonical:** [[2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion]]
-**Related:** [[2026-11-10-november-10-2026-dealbook]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-11-02-openai-signs-magnite-and-pubmatic-to-fill-unused-chatgpt-ad
 title: OpenAI signs Magnite and PubMatic to fill unused ChatGPT ad space
 date: '2026-11-02'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/briefings/exclusive-openai-sign-deals-magnite-pubmatic-fill-unused-chatgpt-ad-space
 url_canonical: https://www.theinformation.com/briefings/exclusive-openai-sign-deals-magnite-pubmatic-fill-unused-chatgpt-ad-space
 url_status: broken

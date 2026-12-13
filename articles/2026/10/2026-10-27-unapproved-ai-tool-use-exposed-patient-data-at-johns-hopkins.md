@@ -2,7 +2,7 @@
 article_id: 2026-10-27-unapproved-ai-tool-use-exposed-patient-data-at-johns-hopkins
 title: Unapproved AI-tool use exposed patient data at Johns Hopkins Bayview
 date: '2026-10-27'
-source: '[WSJ Pro Cybersecurity]'
+source: WSJ Pro Cybersecurity
 url_original: https://www.beckershospitalreview.com/healthcare-information-technology/ai/johns-hopkins-alerts-3182-patients-after-worker-uploads-data-to-unapproved-ai-tool/
 url_canonical: https://www.beckershospitalreview.com/healthcare-information-technology/ai/johns-hopkins-alerts-3182-patients-after-worker-uploads-data-to-unapproved-ai-tool/
 url_status: broken

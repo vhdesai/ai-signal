@@ -2,7 +2,7 @@
 article_id: 2026-10-26-meta-s-muse-passes-10-million-users-putting-monetization-in
 title: Meta's Muse passes 10 million users, putting monetization in focus
 date: '2026-10-26'
-source: '[Wall Street Journal]; [October 26, 2026] · [Meta Investor Relations]'
+source: Wall Street Journal]; [October 26, 2026] · [Meta Investor Relations
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-26-meta-s-muse-reaches-10-million-downloads-shifting-focus-to-m
-- 2026-10-22-meta-reshapes-financing-as-ai-spend-surges-and-muse-monetiza
-- 2026-10-21-october-22-2026-dealbook
 - 2026-10-20-meta-s-muse-reaches-10-million-u-s-downloads-in-40-days
+- 2026-10-22-meta-reshapes-financing-as-ai-spend-surges-and-muse-monetiza
 - 2026-09-25-meta-shares-extend-rally-as-muse-outpaces-chatgpt-s-launch-c
+- 2026-08-10-meta-shares-rise-2-4-on-the-muse-glimmer-open-weight-launch
 embedding_id: 2026-10-26-meta-s-muse-passes-10-million-users-putting-monetization-in
 event_name: ''
 ---
@@ -39,5 +39,5 @@ WSJ reports that Muse reached roughly 10 million users in just over a month; Met
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-26-meta-s-muse-reaches-10-million-downloads-shifting-focus-to-m]] · [[2026-10-22-meta-reshapes-financing-as-ai-spend-surges-and-muse-monetiza]] · [[2026-10-21-october-22-2026-dealbook]] · [[2026-10-20-meta-s-muse-reaches-10-million-u-s-downloads-in-40-days]] · [[2026-09-25-meta-shares-extend-rally-as-muse-outpaces-chatgpt-s-launch-c]]
+**Related:** [[2026-10-26-meta-s-muse-reaches-10-million-downloads-shifting-focus-to-m]] · [[2026-10-20-meta-s-muse-reaches-10-million-u-s-downloads-in-40-days]] · [[2026-10-22-meta-reshapes-financing-as-ai-spend-surges-and-muse-monetiza]] · [[2026-09-25-meta-shares-extend-rally-as-muse-outpaces-chatgpt-s-launch-c]] · [[2026-08-10-meta-shares-rise-2-4-on-the-muse-glimmer-open-weight-launch]]
 <!-- graph:end -->

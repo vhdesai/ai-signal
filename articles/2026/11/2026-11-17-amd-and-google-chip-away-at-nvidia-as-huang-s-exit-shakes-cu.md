@@ -2,7 +2,7 @@
 article_id: 2026-11-17-amd-and-google-chip-away-at-nvidia-as-huang-s-exit-shakes-cu
 title: AMD and Google chip away at Nvidia as Huang's exit shakes customers
 date: '2026-11-17'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=AMD+Google+Nvidia+customers
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=AMD+Google+Nvidia+customers
 url_status: broken
@@ -25,10 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-28-october-27-2026-the-information
+- 2026-10-27-google-will-sell-tpus-to-openai-and-oracle-challenging-nvidi
 - 2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening
-- 2026-11-14-november-15-2026-cnbc
 - 2026-08-06-nvidia-still-dominates-ai-chips-but-bofa-sees-amd-closing-in
+- 2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i
+- 2026-09-17-jensen-huang-says-nvidia-will-sell-twice-as-many-chips-next
 embedding_id: 2026-11-17-amd-and-google-chip-away-at-nvidia-as-huang-s-exit-shakes-cu
 event_name: ''
 ---
@@ -42,5 +43,5 @@ Even before Huang resigned, AMD chips were winning converts for inference, and c
 
 **Entities:** [[AMD]] · [[Google]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-28-october-27-2026-the-information]] · [[2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening]] · [[2026-11-14-november-15-2026-cnbc]] · [[2026-08-06-nvidia-still-dominates-ai-chips-but-bofa-sees-amd-closing-in]]
+**Related:** [[2026-10-27-google-will-sell-tpus-to-openai-and-oracle-challenging-nvidi]] · [[2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening]] · [[2026-08-06-nvidia-still-dominates-ai-chips-but-bofa-sees-amd-closing-in]] · [[2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i]] · [[2026-09-17-jensen-huang-says-nvidia-will-sell-twice-as-many-chips-next]]
 <!-- graph:end -->

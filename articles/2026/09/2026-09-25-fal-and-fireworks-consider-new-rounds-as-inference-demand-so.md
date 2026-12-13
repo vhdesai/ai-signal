@@ -3,7 +3,7 @@ article_id: 2026-09-25-fal-and-fireworks-consider-new-rounds-as-inference-demand
 title: Fal and Fireworks Consider New Rounds as Inference Demand Soars — $15–30B Valuations
   on the Table
 date: '2026-09-25'
-source: The Information (Exclusive)]
+source: The Information (Exclusive)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Fireworks+Fal+inference+funding+valuation
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Fireworks+Fal+inference+funding+valuation
 url_status: broken

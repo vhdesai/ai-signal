@@ -3,7 +3,7 @@ article_id: 2026-11-16-openai-signs-lvmh-s-media-group-bringing-les-echos-and-le
 title: OpenAI signs LVMH's media group, bringing Les Echos and Le Parisien journalism
   into ChatGPT
 date: '2026-11-16'
-source: '[OpenAI]'
+source: OpenAI
 url_original: null
 url_canonical: null
 url_status: missing

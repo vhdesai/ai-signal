@@ -2,7 +2,7 @@
 article_id: 2026-10-21-fireworks-ai-reportedly-seeks-funding-at-a-30b-40b-valuation
 title: Fireworks AI reportedly seeks funding at a $30B-$40B valuation
 date: '2026-10-21'
-source: '[Business Insider]'
+source: Business Insider
 url_original: null
 url_canonical: null
 url_status: missing

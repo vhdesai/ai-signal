@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-06-10-openai-models-and-codex-now-available-through-oracle-cloud
 - 2026-05-08-hotoracle-oci-adds-xai-grok-4-3-and-nvidia-nemotron-3-nano-o
 - 2026-04-20-openai-april-18-2026-openai-expanded-codex-with-new-desktop
+- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
 embedding_id: 2026-09-04-oracle-expands-oci-enterprise-ai-model-catalog-in-its-septem
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Oracle published its September AI update, adding new models and capabilities to 
 
 **Entities:** [[Oracle]]
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-04-what-s-new-in-oracle-ai-september-2026-edition]] · [[2026-06-10-openai-models-and-codex-now-available-through-oracle-cloud]] · [[2026-05-08-hotoracle-oci-adds-xai-grok-4-3-and-nvidia-nemotron-3-nano-o]] · [[2026-04-20-openai-april-18-2026-openai-expanded-codex-with-new-desktop]]
+**Related:** [[2026-09-04-what-s-new-in-oracle-ai-september-2026-edition]] · [[2026-06-10-openai-models-and-codex-now-available-through-oracle-cloud]] · [[2026-05-08-hotoracle-oci-adds-xai-grok-4-3-and-nvidia-nemotron-3-nano-o]] · [[2026-04-20-openai-april-18-2026-openai-expanded-codex-with-new-desktop]] · [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]]
 <!-- graph:end -->

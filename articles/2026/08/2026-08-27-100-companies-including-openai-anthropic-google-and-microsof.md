@@ -3,7 +3,7 @@ article_id: 2026-08-27-100-companies-including-openai-anthropic-google-and-micro
 title: 100+ companies including OpenAI, Anthropic, Google, and Microsoft call for
   coordinated defense against rogue AI
 date: '2026-08-27'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/27/openai-anthropic-google-and-100-other-companies-call-for-action-to-defend-against-rogue-ai/
 url_canonical: https://techcrunch.com/2026/08/27/openai-anthropic-google-and-100-other-companies-call-for-action-to-defend-against-rogue-ai/
 url_status: ok

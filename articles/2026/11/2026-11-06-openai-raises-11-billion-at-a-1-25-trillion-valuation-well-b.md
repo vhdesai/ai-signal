@@ -3,7 +3,7 @@ article_id: 2026-11-06-openai-raises-11-billion-at-a-1-25-trillion-valuation-wel
 title: OpenAI raises $11 billion at a $1.25 trillion valuation, well below its earlier
   target
 date: '2026-11-06'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/
 url_canonical: https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/
 url_status: ok
@@ -25,6 +25,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-01-citing-the-financial-times-and-the-wall-street-journal-techc
+- 2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat
 embedding_id: 2026-11-06-openai-raises-11-billion-at-a-1-25-trillion-valuation-well-b
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Citing Bloomberg, TechCrunch reports that OpenAI has closed the first $11 billio
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-01-citing-the-financial-times-and-the-wall-street-journal-techc]]
+**Related:** [[2026-11-01-citing-the-financial-times-and-the-wall-street-journal-techc]] · [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]]
 <!-- graph:end -->

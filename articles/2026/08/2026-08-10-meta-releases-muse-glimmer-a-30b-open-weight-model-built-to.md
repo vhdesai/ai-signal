@@ -3,7 +3,7 @@ article_id: 2026-08-10-meta-releases-muse-glimmer-a-30b-open-weight-model-built-
 title: Meta releases Muse Glimmer, a 30B open-weight model built to run on one consumer
   GPU
 date: '2026-08-10'
-source: '[Fortune India]'
+source: Fortune India
 url_original: https://www.fortuneindia.com/technology/meta-launches-muse-glimmer-a-30b-open-weight-ai-model-designed-to-run-locally/153062
 url_canonical: https://www.fortuneindia.com/technology/meta-launches-muse-glimmer-a-30b-open-weight-ai-model-designed-to-run-locally/153062
 url_status: ok

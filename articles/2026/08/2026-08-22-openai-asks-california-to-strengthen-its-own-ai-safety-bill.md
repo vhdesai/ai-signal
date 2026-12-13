@@ -2,7 +2,7 @@
 article_id: 2026-08-22-openai-asks-california-to-strengthen-its-own-ai-safety-bill
 title: OpenAI Asks California to Strengthen Its Own AI Safety Bill
 date: '2026-08-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/22/openai-says-california-should-strengthen-its-ai-safety-bill/
 url_canonical: https://techcrunch.com/2026/08/22/openai-says-california-should-strengthen-its-ai-safety-bill/
 url_status: ok

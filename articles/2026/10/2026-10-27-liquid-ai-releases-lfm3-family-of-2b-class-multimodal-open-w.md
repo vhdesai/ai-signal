@@ -2,7 +2,7 @@
 article_id: 2026-10-27-liquid-ai-releases-lfm3-family-of-2b-class-multimodal-open-w
 title: Liquid AI releases LFM3 family of 2B-class multimodal open-weight models
 date: '2026-10-27'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/27/liquid-ai-lfm3-open-weight-2b-multimodal-models/
 url_canonical: https://www.marktechpost.com/2026/10/27/liquid-ai-lfm3-open-weight-2b-multimodal-models/
 url_status: broken

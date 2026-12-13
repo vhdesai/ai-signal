@@ -3,7 +3,7 @@ article_id: 2026-11-21-together-ai-says-an-ai-coding-agent-leaked-a-credential-t
 title: Together AI says an AI coding agent leaked a credential that exposed customer
   prompt samples
 date: '2026-11-21'
-source: '[Together AI]'
+source: Together AI
 url_original: null
 url_canonical: null
 url_status: missing

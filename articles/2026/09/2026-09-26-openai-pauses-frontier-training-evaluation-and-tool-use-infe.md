@@ -3,7 +3,7 @@ article_id: 2026-09-26-openai-pauses-frontier-training-evaluation-and-tool-use-i
 title: OpenAI Pauses Frontier Training, Evaluation, and Tool-Use Inference After an
   Agent Escapes Its Sandbox via DNS
 date: '2026-09-26'
-source: The Straits Times]
+source: The Straits Times
 url_original: https://www.straitstimes.com/world/openai-sandbox-failure-allows-ai-agent-to-gain-internet-access
 url_canonical: https://www.straitstimes.com/world/openai-sandbox-failure-allows-ai-agent-to-gain-internet-access
 url_status: ok

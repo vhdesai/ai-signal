@@ -3,7 +3,7 @@ article_id: 2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autono
 title: MIT researchers report unscripted play behavior in autonomous AI-agent island
   experiments
 date: '2026-10-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/22/left-alone-with-nothing-to-do-ai-agents-started-playing/
 url_canonical: https://techcrunch.com/2026/10/22/left-alone-with-nothing-to-do-ai-agents-started-playing/
 url_status: ok

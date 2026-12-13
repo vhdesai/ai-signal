@@ -2,7 +2,7 @@
 article_id: 2026-10-27-debate-intensifies-over-claims-that-frontier-models-challeng
 title: Debate intensifies over claims that frontier models challenged ETH assumptions
 date: '2026-10-27'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/
 url_canonical: https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/
 url_status: ok

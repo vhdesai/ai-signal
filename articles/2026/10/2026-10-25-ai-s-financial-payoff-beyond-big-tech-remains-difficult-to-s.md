@@ -3,7 +3,7 @@ article_id: 2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-t
 title: AI's financial payoff beyond big tech remains difficult to see in aggregate
   data
 date: '2026-10-25'
-source: '[TechCrunch]; [October 26, 2026] · [Business Insider]'
+source: TechCrunch]; [October 26, 2026] · [Business Insider
 url_original: null
 url_canonical: null
 url_status: missing

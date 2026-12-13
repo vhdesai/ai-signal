@@ -3,7 +3,7 @@ article_id: 2026-11-11-ai-services-find-business-models-sequoia-backs-ai-holding
 title: 'AI services find business models: Sequoia backs AI holding company Sequence
   as Anthropic''s Ode adds performance fees'
 date: '2026-11-11'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

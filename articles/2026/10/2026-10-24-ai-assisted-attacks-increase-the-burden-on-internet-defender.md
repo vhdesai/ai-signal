@@ -2,7 +2,7 @@
 article_id: 2026-10-24-ai-assisted-attacks-increase-the-burden-on-internet-defender
 title: AI-assisted attacks increase the burden on internet defenders
 date: '2026-10-24'
-source: '[Wall Street Journal]'
+source: Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing

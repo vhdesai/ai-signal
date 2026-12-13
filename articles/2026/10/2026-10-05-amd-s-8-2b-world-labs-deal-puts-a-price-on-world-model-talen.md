@@ -27,6 +27,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-28-amd-to-acquire-fei-fei-li-s-world-labs-for-8-2-billion
 - 2026-08-07-amd-acquires-taalas-to-etch-ai-models-directly-into-silicon
+- 2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh
 embedding_id: 2026-10-05-amd-s-8-2b-world-labs-deal-puts-a-price-on-world-model-talen
 event_name: ''
 ---
@@ -40,5 +41,5 @@ PitchBook reports AMD agreed to acquire Fei-Fei Li's World Labs for $8.2B in sto
 
 **Entities:** [[AMD]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-28-amd-to-acquire-fei-fei-li-s-world-labs-for-8-2-billion]] · [[2026-08-07-amd-acquires-taalas-to-etch-ai-models-directly-into-silicon]]
+**Related:** [[2026-09-28-amd-to-acquire-fei-fei-li-s-world-labs-for-8-2-billion]] · [[2026-08-07-amd-acquires-taalas-to-etch-ai-models-directly-into-silicon]] · [[2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh]]
 <!-- graph:end -->

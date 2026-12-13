@@ -2,7 +2,7 @@
 article_id: 2026-08-09-anthropic-makes-claude-code-s-auto-mode-the-default-for-pro
 title: Anthropic makes Claude Code's auto mode the default for Pro, Max and Team accounts
 date: '2026-08-09'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/09/anthropic-is-turning-claude-codes-auto-mode-on-by-default/
 url_canonical: https://techcrunch.com/2026/08/09/anthropic-is-turning-claude-codes-auto-mode-on-by-default/
 url_status: ok

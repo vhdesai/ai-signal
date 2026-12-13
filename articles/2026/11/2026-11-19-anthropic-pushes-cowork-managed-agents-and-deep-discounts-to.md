@@ -2,7 +2,7 @@
 article_id: 2026-11-19-anthropic-pushes-cowork-managed-agents-and-deep-discounts-to
 title: Anthropic pushes Cowork, Managed Agents and deep discounts to grow beyond coding
 date: '2026-11-19'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Anthropic+Cowork+discounts
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Anthropic+Cowork+discounts
 url_status: broken

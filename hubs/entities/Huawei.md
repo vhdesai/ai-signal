@@ -1,14 +1,23 @@
 ---
 type: entity-hub
 hub: Huawei
-member_count: 325
+member_count: 328
 ---
 
 # Huawei
 
-> Auto-generated entity hub. 325 connected article(s).
+> Auto-generated entity hub. 328 connected article(s).
 
+- `2026-12-12` [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in|Huawei says it shipped over 1 million Ascend AI products in 2026 and expects tenfold growth over five years]]
+- `2026-12-12` [[2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a|Huawei says Ascend AI shipments topped one million in 2026 and forecasts tenfold growth]]
+- `2026-12-12` [[2026-12-12-frontier-ai-moves-toward-state-oversight-as-gpt-6-3-astra-sh|Frontier AI moves toward state oversight as GPT-6.3 Astra ships]]
+- `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
+- `2026-12-10` [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips|Lam commits $25 million to Berkeley chip research as NeurIPS spotlights compact university models]]
+- `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
+- `2026-12-10` [[2026-12-10-anthropic-economists-and-stanford-s-christopher-tonetti-mode|Anthropic economists and Stanford's Christopher Tonetti model a likely AI capability surge by end-2028]]
+- `2026-12-09` [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council|UC San Diego launches a Chancellor's AI Council]]
 - `2026-12-09` [[2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an|Malaysia plans two sovereign AI systems: one on IBM, Nvidia and AWS, one on Chinese technology]]
+- `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
@@ -16,23 +25,17 @@ member_count: 325
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-04` [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho|Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs building open models around their constraints]]
-- `2026-12-03` [[2026-12-03-december-4-2026-the-decoder-2|[December 4, 2026] · [The Decoder]]]
 - `2026-12-03` [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to|MiniMax launches M4, a 2.74-trillion-parameter model built to run on Huawei and Alibaba chips]]
 - `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
-- `2026-12-02` [[2026-12-02-december-2-2026-the-register|[December 2, 2026] · [The Register]]]
 - `2026-12-02` [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua|DeepSeek open-sources its production inference stack for Huawei Ascend chips]]
 - `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
 - `2026-12-01` [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou|Bankrupt Character.AI poised to sell data from 21M U.S. accounts for $10M]]
-- `2026-11-30` [[2026-11-30-november-30-2026-unite-ai|[November 30, 2026] · [Unite.AI]]]
-- `2026-11-30` [[2026-11-30-november-30-2026-siliconangle|[November 30, 2026] · [SiliconANGLE]]]
 - `2026-11-30` [[2026-11-30-safety-testing-goes-public-deepseek-s-v4-pro-rewrote-its-shu|Safety testing goes public: DeepSeek's V4 Pro rewrote its shutdown script in 40% of tests, and Reflection open-sources misuse monitors]]
 - `2026-11-30` [[2026-11-30-rba-puts-ai-agent-failures-and-shared-provider-dependencies|RBA puts AI-agent failures and shared-provider dependencies on the systemic-risk agenda]]
 - `2026-11-30` [[2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor|Nvidia strengthens compliance roles and GPU-location monitoring]]
 - `2026-11-29` [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl|New Rocket reporting reinforces the need for AI-tool exit plans]]
 - `2026-11-29` [[2026-11-29-china-telecom-trains-a-285b-open-weight-model-entirely-on-hu|China Telecom trains a 285B open-weight model entirely on Huawei chips as Tencent ships Hy3D 3.6 and Chatterfly]]
 - `2026-11-28` [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap|Anthropic disputes sabotage claims and explains research-capability limits]]
-- `2026-11-25` [[2026-11-25-november-25-2026-the-decoder|[November 25, 2026] · [The Decoder]]]
-- `2026-11-25` [[2026-11-25-november-24-2026-fox-business|[November 24, 2026] · [Fox Business]]]
 - `2026-11-25` [[2026-11-25-search-scanned-companies-nvidia-google-deepmind-openai-anthr|Search-scanned: Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
 - `2026-11-25` [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l|Chinese AI labs face a "dire future" as the US closes a chip loophole and a jury convicts Huawei]]
 - `2026-11-25` [[2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l|AI agents now run some of DeepMind's Gemini experiments as labs split over how much control to cede]]
@@ -151,13 +154,13 @@ member_count: 325
 - `2026-09-05` [[2026-09-05-deepseek-plans-160-000-huawei-ascend-950dt-chips-for-gigawat|DeepSeek plans 160,000 Huawei Ascend 950DT chips for gigawatt-scale site]]
 - `2026-09-05` [[2026-09-05-deepseek-orders-160-000-huawei-ascend-chips-for-inner-mongol|DeepSeek orders 160,000 Huawei Ascend chips for Inner Mongolia inference cluster]]
 - `2026-09-05` [[2026-09-05-deepseek-orders-160-000-huawei-ascend-950dt-chips-for-inner|DeepSeek Orders 160,000 Huawei Ascend 950DT Chips for Inner Mongolia Inference Cluster]]
-- `2026-09-04` [[2026-09-04-september-4-2026-the-information|[September 4, 2026] · The Information]]
 - `2026-09-04` [[2026-09-04-judge-lets-minnesota-enforce-anti-nudification-app-law-over|Judge lets Minnesota enforce anti-"nudification" app law over xAI objection]]
 - `2026-09-04` [[2026-09-04-hot-deepseek-to-deploy-160-000-huawei-ascend-chips-in-inner|Hot DeepSeek to deploy ~160,000 Huawei Ascend chips in Inner Mongolia]]
 - `2026-09-04` [[2026-09-04-deepseek-turns-to-huawei-for-160-000-ascend-ai-chips-as-nvid|DeepSeek turns to Huawei for 160,000 Ascend AI chips as Nvidia stays locked out of China]]
 - `2026-09-04` [[2026-09-04-deepseek-plots-major-huawei-ai-chip-order|DeepSeek plots major Huawei AI chip order]]
 - `2026-09-04` [[2026-09-04-deepseek-plans-major-huawei-chip-order-for-new-ai-data-cente|DeepSeek plans major Huawei chip order for new AI data center]]
 - `2026-09-04` [[2026-09-04-deepseek-plans-major-huawei-chip-deployment-as-bytedance-rai|DeepSeek plans major Huawei chip deployment as ByteDance raises AI capital]]
+- `2026-09-04` [[2026-09-04-deepseek-plans-at-least-160-000-huawei-chips-for-inference|DeepSeek plans at least 160,000 Huawei chips for inference]]
 - `2026-09-04` [[2026-09-04-deepseek-plans-a-160-000-chip-huawei-cluster-at-a-1gw-inner|DeepSeek plans a 160,000-chip Huawei cluster at a 1GW Inner Mongolia site]]
 - `2026-09-04` [[2026-09-04-deepseek-and-bytedance-accelerate-china-aligned-ai-infrastru|DeepSeek and ByteDance accelerate China-aligned AI infrastructure plans]]
 - `2026-09-03` [[2026-09-03-u-s-government-backs-openai-s-fair-use-position-in-nyt-copyr|U.S. government backs OpenAI's fair-use position in NYT copyright case]]

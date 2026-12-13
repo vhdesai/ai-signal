@@ -2,7 +2,7 @@
 article_id: 2026-09-22-software-firms-discount-ai-to-keep-customers-from-anthropic
 title: Software Firms Discount AI to Keep Customers from Anthropic and OpenAI
 date: '2026-09-22'
-source: The Information (Exclusive)]
+source: The Information (Exclusive)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=software+firms+discount+AI+customers+anthropic+openai
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=software+firms+discount+AI+customers+anthropic+openai
 url_status: broken

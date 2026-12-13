@@ -3,7 +3,7 @@ article_id: 2026-10-01-alibaba-launches-the-zhenwu-v900-ai-chip-huawei-debuts-gr
 title: Alibaba Launches the Zhenwu V900 AI Chip; Huawei Debuts Grid-Interactive AIDC
   1.0; CoreWeave Adds the Nvidia Vera CPU
 date: '2026-10-01'
-source: Pluang / Seeking Alpha / Pandaily / Engineering.com]
+source: Pluang / Seeking Alpha / Pandaily / Engineering.com
 url_original: https://seekingalpha.com/news/alibaba-zhenwu-v900-ai-chip-launch-2026-10-01
 url_canonical: https://seekingalpha.com/news/alibaba-zhenwu-v900-ai-chip-launch-2026-10-01
 url_status: broken

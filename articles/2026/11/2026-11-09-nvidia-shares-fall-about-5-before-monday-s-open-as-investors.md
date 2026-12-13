@@ -3,7 +3,7 @@ article_id: 2026-11-09-nvidia-shares-fall-about-5-before-monday-s-open-as-invest
 title: Nvidia shares fall about 5% before Monday's open as investors weigh key-person
   risk
 date: '2026-11-09'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/nvidia-stock-share-price-ceo-jensen-huang-affair-reports-2026-11
 url_canonical: https://www.businessinsider.com/nvidia-stock-share-price-ceo-jensen-huang-affair-reports-2026-11
 url_status: ok
@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen
-- 2026-11-25-november-25-2026-the-wall-street-journal
+- 2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do
 - 2026-11-15-axios-estimates-the-cost-of-nvidia-s-near-30-share-decline-o
+- 2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins
 - 2026-11-09-nvidia-s-share-decline-puts-governance-and-litigation-risk-i
-- 2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a
 embedding_id: 2026-11-09-nvidia-shares-fall-about-5-before-monday-s-open-as-investors
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Just after 8 a.m. ET, Nvidia was down about 5% in premarket trading, pointing to
 
 **Entities:** [[Meta]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen]] · [[2026-11-25-november-25-2026-the-wall-street-journal]] · [[2026-11-15-axios-estimates-the-cost-of-nvidia-s-near-30-share-decline-o]] · [[2026-11-09-nvidia-s-share-decline-puts-governance-and-litigation-risk-i]] · [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a]]
+**Related:** [[2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen]] · [[2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do]] · [[2026-11-15-axios-estimates-the-cost-of-nvidia-s-near-30-share-decline-o]] · [[2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins]] · [[2026-11-09-nvidia-s-share-decline-puts-governance-and-litigation-risk-i]]
 <!-- graph:end -->

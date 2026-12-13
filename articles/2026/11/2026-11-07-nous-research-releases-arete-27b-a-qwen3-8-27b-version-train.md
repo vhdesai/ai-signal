@@ -3,7 +3,7 @@ article_id: 2026-11-07-nous-research-releases-arete-27b-a-qwen3-8-27b-version-tr
 title: Nous Research releases Arete-27B, a Qwen3.8-27B version trained to drop Chinese
   state framing
 date: '2026-11-07'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/07/nous-research-arete-27b-qwen3-8-27b-propaganda-fine-tune/
 url_canonical: https://www.marktechpost.com/2026/11/07/nous-research-arete-27b-qwen3-8-27b-propaganda-fine-tune/
 url_status: broken

@@ -3,7 +3,7 @@ article_id: 2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-drive
 title: Google releases Gemini 4 Hydrogen as its fast "daily driver" for agents and
   puts it in Search worldwide
 date: '2026-11-12'
-source: '[Google Blog]'
+source: Google Blog
 url_original: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
 url_canonical: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
 url_status: ok
@@ -23,10 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-12-google-s-gemini-4-hydrogen-becomes-the-fast-default-for-sear
-- 2026-11-13-november-12-2026-ars-technica
 - 2026-11-12-new-google-introduces-gemini-4-hydrogen-its-fast-lower-cost
-- 2026-10-28-october-29-2026-the-information
+- 2026-11-12-google-makes-gemini-4-hydrogen-the-fast-default-as-perplexit
+- 2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for
 - 2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access
 embedding_id: 2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f
 event_name: ''
@@ -41,5 +40,5 @@ Hydrogen is a closed-weight model adapted from Gemini 4 Carbon. It has a 1M-toke
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-12-google-s-gemini-4-hydrogen-becomes-the-fast-default-for-sear]] · [[2026-11-13-november-12-2026-ars-technica]] · [[2026-11-12-new-google-introduces-gemini-4-hydrogen-its-fast-lower-cost]] · [[2026-10-28-october-29-2026-the-information]] · [[2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access]]
+**Related:** [[2026-11-12-new-google-introduces-gemini-4-hydrogen-its-fast-lower-cost]] · [[2026-11-12-google-makes-gemini-4-hydrogen-the-fast-default-as-perplexit]] · [[2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for]] · [[2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-10-27-google-deepmind-s-genie-4-adds-native-audio-and-longer-real
 title: Google DeepMind’s Genie 4 adds native audio and longer real-time world consistency
 date: '2026-10-27'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/
 url_canonical: https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/
 url_status: ok

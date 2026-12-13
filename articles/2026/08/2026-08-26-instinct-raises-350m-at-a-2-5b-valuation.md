@@ -2,7 +2,7 @@
 article_id: 2026-08-26-instinct-raises-350m-at-a-2-5b-valuation
 title: Instinct raises $350M at a $2.5B valuation
 date: '2026-08-26'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2-5-billion-valuation/
 url_canonical: https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2-5-billion-valuation/
 url_status: ok

@@ -3,7 +3,7 @@ article_id: 2026-09-30-coreweave-ships-nvidia-vera-rubin-nvl72-at-production-sca
 title: CoreWeave Ships Nvidia Vera Rubin NVL72 at Production Scale — Cognition Is
   the Launch Customer
 date: '2026-09-30'
-source: Morningstar / CoreWeave]
+source: Morningstar / CoreWeave
 url_original: https://www.morningstar.com/news/coreweave-vera-rubin-nvl72-cognition
 url_canonical: https://www.morningstar.com/news/coreweave-vera-rubin-nvl72-cognition
 url_status: broken

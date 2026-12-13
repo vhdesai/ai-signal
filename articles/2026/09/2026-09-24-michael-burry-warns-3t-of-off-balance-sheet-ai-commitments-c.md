@@ -3,7 +3,7 @@ article_id: 2026-09-24-michael-burry-warns-3t-of-off-balance-sheet-ai-commitment
 title: Michael Burry Warns ~$3T of Off-Balance-Sheet AI Commitments Could "Blow a
   Hole" in Big Tech Revenues
 date: '2026-09-24'
-source: Yahoo Finance / Bloomberg]
+source: Yahoo Finance / Bloomberg
 url_original: https://finance.yahoo.com/news/michael-burry-3-trillion-ai-off-balance-sheet-big-tech
 url_canonical: https://finance.yahoo.com/news/michael-burry-3-trillion-ai-off-balance-sheet-big-tech
 url_status: broken

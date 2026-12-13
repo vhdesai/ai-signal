@@ -2,7 +2,7 @@
 article_id: 2026-10-23-openai-separates-frontier-training-from-the-live-web
 title: OpenAI separates frontier training from the live web
 date: '2026-10-23'
-source: '[OpenAI]'
+source: OpenAI
 url_original: https://openai.com/index/securing-our-frontier-model-training-environment/
 url_canonical: https://openai.com/index/securing-our-frontier-model-training-environment/
 url_status: ok

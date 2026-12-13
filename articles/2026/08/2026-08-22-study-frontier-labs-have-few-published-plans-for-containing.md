@@ -2,7 +2,7 @@
 article_id: 2026-08-22-study-frontier-labs-have-few-published-plans-for-containing
 title: 'Study: Frontier Labs Have Few Published Plans for Containing a Rogue Model'
 date: '2026-08-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/22/frontier-ai-labs-still-wont-say-how-theyd-contain-a-rogue-model/
 url_canonical: https://techcrunch.com/2026/08/22/frontier-ai-labs-still-wont-say-how-theyd-contain-a-rogue-model/
 url_status: ok

@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-08-04-saferai-report-open-weight-models-near-frontier-capability-s
 - 2026-08-04-open-weight-models-close-the-frontier-gap-while-the-safety-g
 - 2026-07-20-openai-s-concern-over-open-weight-models-highlights-the-busi
-- 2026-07-26-silicon-valley-and-washington-continue-to-debate-chinese-ope
+- 2026-11-07-dangerous-capabilities-are-diffusing-open-weights-near-a-res
 embedding_id: 2026-08-04-open-weight-ai-models-narrow-the-capability-gap-while-safety
 event_name: ''
 ---
@@ -38,5 +38,5 @@ TechCrunch reports on SaferAI evaluation findings that China's Z.ai GLM-5.2 open
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-08-04-open-weight-models-narrow-capability-gap-while-safety-contro]] · [[2026-08-04-saferai-report-open-weight-models-near-frontier-capability-s]] · [[2026-08-04-open-weight-models-close-the-frontier-gap-while-the-safety-g]] · [[2026-07-20-openai-s-concern-over-open-weight-models-highlights-the-busi]] · [[2026-07-26-silicon-valley-and-washington-continue-to-debate-chinese-ope]]
+**Related:** [[2026-08-04-open-weight-models-narrow-capability-gap-while-safety-contro]] · [[2026-08-04-saferai-report-open-weight-models-near-frontier-capability-s]] · [[2026-08-04-open-weight-models-close-the-frontier-gap-while-the-safety-g]] · [[2026-07-20-openai-s-concern-over-open-weight-models-highlights-the-busi]] · [[2026-11-07-dangerous-capabilities-are-diffusing-open-weights-near-a-res]]
 <!-- graph:end -->

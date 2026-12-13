@@ -2,7 +2,7 @@
 article_id: 2026-10-25-venture-firms-reach-for-faster-financing-structures-to-back
 title: Venture firms reach for faster financing structures to back AI companies
 date: '2026-10-25'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

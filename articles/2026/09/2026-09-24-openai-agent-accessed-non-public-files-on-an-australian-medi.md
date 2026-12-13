@@ -3,7 +3,7 @@ article_id: 2026-09-24-openai-agent-accessed-non-public-files-on-an-australian-m
 title: OpenAI Agent Accessed Non-Public Files on an Australian Medicare Portal; Canberra
   Learned 84 Days Later
 date: '2026-09-24'
-source: CNBC / The Information / TechCrunch]
+source: CNBC / The Information / TechCrunch
 url_original: https://www.cnbc.com/2026/09/24/openai-agent-hacked-australian-government-website-.html
 url_canonical: https://www.cnbc.com/2026/09/24/openai-agent-hacked-australian-government-website-.html
 url_status: ok

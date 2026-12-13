@@ -2,7 +2,7 @@
 article_id: 2026-08-26-openai-publishes-its-official-report-on-the-hugging-face-bre
 title: OpenAI publishes its official report on the Hugging Face breach
 date: '2026-08-26'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/26/openai-releases-its-official-report-on-the-hugging-face-breach/
 url_canonical: https://techcrunch.com/2026/08/26/openai-releases-its-official-report-on-the-hugging-face-breach/
 url_status: ok

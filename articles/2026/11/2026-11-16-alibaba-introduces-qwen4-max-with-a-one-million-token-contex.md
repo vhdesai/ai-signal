@@ -2,7 +2,7 @@
 article_id: 2026-11-16-alibaba-introduces-qwen4-max-with-a-one-million-token-contex
 title: Alibaba introduces Qwen4-Max with a one-million-token context window
 date: '2026-11-16'
-source: '[Alibaba Cloud]'
+source: Alibaba Cloud
 url_original: null
 url_canonical: null
 url_status: missing

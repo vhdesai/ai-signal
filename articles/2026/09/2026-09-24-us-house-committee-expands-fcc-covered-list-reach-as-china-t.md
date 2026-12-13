@@ -21,6 +21,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
 - 2026-09-11-fcc-s-finalized-transceiver-rule-lets-chinese-optical-vendor
 - 2026-08-05-u-s-moves-to-ban-chinese-data-center-components
 - 2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device
@@ -37,5 +38,5 @@ The House Energy and Commerce Committee unveiled the Communications and Technolo
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-11-fcc-s-finalized-transceiver-rule-lets-chinese-optical-vendor]] · [[2026-08-05-u-s-moves-to-ban-chinese-data-center-components]] · [[2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device]] · [[2026-08-27-u-s-weighs-a-broader-semiconductor-tariff-regime-covering-se]]
+**Related:** [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-09-11-fcc-s-finalized-transceiver-rule-lets-chinese-optical-vendor]] · [[2026-08-05-u-s-moves-to-ban-chinese-data-center-components]] · [[2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device]] · [[2026-08-27-u-s-weighs-a-broader-semiconductor-tariff-regime-covering-se]]
 <!-- graph:end -->

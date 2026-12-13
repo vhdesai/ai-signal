@@ -2,7 +2,7 @@
 article_id: 2026-11-22-sam-altman-s-home-struck-by-gunfire-two-days-after-a-molotov
 title: Sam Altman's home struck by gunfire two days after a Molotov cocktail attack
 date: '2026-11-22'
-source: '[ABC News]'
+source: ABC News
 url_original: null
 url_canonical: null
 url_status: missing

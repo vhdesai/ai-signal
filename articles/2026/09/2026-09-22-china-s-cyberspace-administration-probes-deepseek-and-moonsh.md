@@ -3,7 +3,7 @@ article_id: 2026-09-22-china-s-cyberspace-administration-probes-deepseek-and-moo
 title: China's Cyberspace Administration Probes DeepSeek and Moonshot Over Anthropic's
   Data-Routing Allegations
 date: '2026-09-22'
-source: The Information (Exclusive)]
+source: The Information (Exclusive)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=china+probes+deepseek+moonshot+anthropic
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=china+probes+deepseek+moonshot+anthropic
 url_status: broken

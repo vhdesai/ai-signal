@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-20-november-19-2026-the-wall-street-journal
-- 2026-11-16-california-attorney-general-november-16-2026
+- 2026-11-20-california-emerges-as-an-ai-enforcer-targeting-openai-and-nv
+- 2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse
 - 2026-10-01-senate-hearing-weighs-threats-from-unrestrained-ai-agents-af
+- 2026-11-17-california-sues-openai-over-its-agents-hugging-face-attack-a
 - 2026-08-03-15-attorneys-general-order-openai-to-preserve-records-after
-- 2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg
 embedding_id: 2026-10-04-the-information-ai-agent-hacks-are-setting-up-the-next-legal
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Information's Leo Schwartz reports that founders and legal executives are pr
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-11-20-november-19-2026-the-wall-street-journal]] · [[2026-11-16-california-attorney-general-november-16-2026]] · [[2026-10-01-senate-hearing-weighs-threats-from-unrestrained-ai-agents-af]] · [[2026-08-03-15-attorneys-general-order-openai-to-preserve-records-after]] · [[2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg]]
+**Related:** [[2026-11-20-california-emerges-as-an-ai-enforcer-targeting-openai-and-nv]] · [[2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse]] · [[2026-10-01-senate-hearing-weighs-threats-from-unrestrained-ai-agents-af]] · [[2026-11-17-california-sues-openai-over-its-agents-hugging-face-attack-a]] · [[2026-08-03-15-attorneys-general-order-openai-to-preserve-records-after]]
 <!-- graph:end -->

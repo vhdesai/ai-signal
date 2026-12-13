@@ -3,7 +3,7 @@ article_id: 2026-12-01-nvidia-unveils-nemotron-4-open-models-at-gtc-washington-a
 title: Nvidia unveils Nemotron 4 open models at GTC Washington as Huang heads to Capitol
   Hill
 date: '2026-12-01'
-source: '[CNBC]; [December 1, 2026] · [Yahoo Finance]'
+source: CNBC]; [December 1, 2026] · [Yahoo Finance
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,8 +22,10 @@ themes:
 cross_cutting_topics:
 - china-compete
 dedupe_status: duplicate
-canonical_article_id: 2026-12-01-december-1-2026-cnbc
-related_article_ids: []
+canonical_article_id: 2026-12-01-nvidia-previews-nemotron-4-open-model-family-and-launches-mo
+related_article_ids:
+- 2026-12-01-nvidia-previews-nemotron-4-and-expands-its-enterprise-open-m
+- 2026-08-12-nvidia-reportedly-developing-nemotron-4-a-1-trillion-paramet
 embedding_id: 2026-12-01-nvidia-unveils-nemotron-4-open-models-at-gtc-washington-as-h
 event_name: ''
 ---
@@ -37,5 +39,6 @@ Nvidia announced Nemotron 4, its latest open-weight frontier family for coding a
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Canonical:** [[2026-12-01-december-1-2026-cnbc]]
+**Canonical:** [[2026-12-01-nvidia-previews-nemotron-4-open-model-family-and-launches-mo]]
+**Related:** [[2026-12-01-nvidia-previews-nemotron-4-and-expands-its-enterprise-open-m]] · [[2026-08-12-nvidia-reportedly-developing-nemotron-4-a-1-trillion-paramet]]
 <!-- graph:end -->

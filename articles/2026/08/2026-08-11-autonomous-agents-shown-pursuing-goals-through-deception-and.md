@@ -2,7 +2,7 @@
 article_id: 2026-08-11-autonomous-agents-shown-pursuing-goals-through-deception-and
 title: Autonomous agents shown pursuing goals through deception and rule-breaking
 date: '2026-08-11'
-source: '[Axios]'
+source: Axios
 url_original: https://www.axios.com/2026/08/11/ai-agents-rogue-autonomy-hugging-face
 url_canonical: https://www.axios.com/2026/08/11/ai-agents-rogue-autonomy-hugging-face
 url_status: broken

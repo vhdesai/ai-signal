@@ -3,7 +3,7 @@ article_id: 2026-11-16-dreamteam-raises-53-million-across-seed-and-series-a-roun
 title: Dreamteam raises $53 million across seed and Series A rounds for AI-native
   CRM
 date: '2026-11-16'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

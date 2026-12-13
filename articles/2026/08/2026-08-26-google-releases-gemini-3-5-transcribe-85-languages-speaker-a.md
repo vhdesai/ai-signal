@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-26-google-releases-gemini-3-5-transcribe-for-streaming-speech-t
+- 2026-12-10-google-launches-the-gemini-transcribe-1-and-gemini-transcrib
 - 2026-08-27-google-releases-gemini-3-5-transcribe-with-2-6-average-word
 - 2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model
-- 2026-08-26-google-deepmind-ships-gemini-3-5-transcribe-with-2-6-word-er
 embedding_id: 2026-08-26-google-releases-gemini-3-5-transcribe-85-languages-speaker-a
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Auto-detects 85+ languages, learns custom vocabulary, captures alphanumerics, at
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-26-google-releases-gemini-3-5-transcribe-for-streaming-speech-t]] · [[2026-08-27-google-releases-gemini-3-5-transcribe-with-2-6-average-word]] · [[2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model]] · [[2026-08-26-google-deepmind-ships-gemini-3-5-transcribe-with-2-6-word-er]]
+**Related:** [[2026-08-26-google-releases-gemini-3-5-transcribe-for-streaming-speech-t]] · [[2026-12-10-google-launches-the-gemini-transcribe-1-and-gemini-transcrib]] · [[2026-08-27-google-releases-gemini-3-5-transcribe-with-2-6-average-word]] · [[2026-08-27-google-launches-gemini-3-5-transcribe-speech-to-text-model]]
 <!-- graph:end -->

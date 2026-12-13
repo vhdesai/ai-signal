@@ -2,7 +2,7 @@
 article_id: 2026-09-27-openai-says-80-90-of-its-research-already-targets-gpt-7-and
 title: OpenAI Says 80–90% of Its Research Already Targets GPT-7 and Beyond
 date: '2026-09-27'
-source: THE DECODER]
+source: THE DECODER
 url_original: https://the-decoder.com/openai-says-80-to-90-percent-of-its-research-already-targets-gpt-7-and-beyond/
 url_canonical: https://the-decoder.com/openai-says-80-to-90-percent-of-its-research-already-targets-gpt-7-and-beyond/
 url_status: ok

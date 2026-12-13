@@ -2,7 +2,7 @@
 article_id: 2026-10-28-openai-and-anthropic-both-claim-ai-models-disproved-the-expo
 title: OpenAI and Anthropic both claim AI models disproved the exponential time hypothesis
 date: '2026-10-28'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=OpenAI+Anthropic+cryptography
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=OpenAI+Anthropic+cryptography
 url_status: broken

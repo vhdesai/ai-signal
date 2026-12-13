@@ -3,7 +3,7 @@ article_id: 2026-09-24-oracle-sends-force-majeure-notice-on-project-jupiter-its-
 title: Oracle Sends Force-Majeure Notice on Project Jupiter, Its Flagship Stargate
   Campus in New Mexico
 date: '2026-09-24'
-source: CNBC]
+source: CNBC
 url_original: https://www.cnbc.com/2026/09/24/oracle-data-center-force-majeure.html
 url_canonical: https://www.cnbc.com/2026/09/24/oracle-data-center-force-majeure.html
 url_status: ok

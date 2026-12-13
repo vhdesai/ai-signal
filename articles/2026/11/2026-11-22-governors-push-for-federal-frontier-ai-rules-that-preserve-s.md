@@ -3,7 +3,7 @@ article_id: 2026-11-22-governors-push-for-federal-frontier-ai-rules-that-preserv
 title: Governors push for federal frontier-AI rules that preserve state power as a
   UN-backed safety summit convenes
 date: '2026-11-22'
-source: '[Bloomberg]; [November 22, 2026] · [Bulletin of the Atomic Scientists]'
+source: Bloomberg]; [November 22, 2026] · [Bulletin of the Atomic Scientists
 url_original: null
 url_canonical: null
 url_status: missing
@@ -20,9 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-22-november-22-2026-bloomberg
 - 2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate
-- 2026-12-02-december-1-2026-dealbook
 - 2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio
 - 2026-09-12-thune-cruz-and-klobuchar-move-ai-safety-from-voluntary-pledg
 embedding_id: 2026-11-22-governors-push-for-federal-frontier-ai-rules-that-preserve-s
@@ -37,5 +35,5 @@ A bipartisan group of US governors is urging Washington to set rules for the mos
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-22-november-22-2026-bloomberg]] · [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]] · [[2026-12-02-december-1-2026-dealbook]] · [[2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio]] · [[2026-09-12-thune-cruz-and-klobuchar-move-ai-safety-from-voluntary-pledg]]
+**Related:** [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]] · [[2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio]] · [[2026-09-12-thune-cruz-and-klobuchar-move-ai-safety-from-voluntary-pledg]]
 <!-- graph:end -->

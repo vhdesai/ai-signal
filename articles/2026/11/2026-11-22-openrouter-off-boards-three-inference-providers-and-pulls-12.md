@@ -3,7 +3,7 @@ article_id: 2026-11-22-openrouter-off-boards-three-inference-providers-and-pulls
 title: OpenRouter off-boards three inference providers and pulls 125 endpoints from
   zero-data-retention eligibility
 date: '2026-11-22'
-source: '[OpenRouter]'
+source: OpenRouter
 url_original: https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/
 url_canonical: https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/
 url_status: ok

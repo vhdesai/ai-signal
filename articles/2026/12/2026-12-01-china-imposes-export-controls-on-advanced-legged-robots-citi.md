@@ -2,7 +2,7 @@
 article_id: 2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi
 title: China imposes export controls on advanced legged robots, citing national security
 date: '2026-12-01'
-source: '[The Information]; [December 1, 2026] · [WSJ Pro Cybersecurity]'
+source: The Information]; [December 1, 2026] · [WSJ Pro Cybersecurity
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-retai
 - 2026-07-29-fcc-bars-import-of-chinese-humanoid-robots-and-grid-connecte
 - 2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t
+- 2026-07-30-beijing-threatens-retaliation-over-u-s-proposal-to-block-chi
 embedding_id: 2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi
 event_name: ''
 ---
@@ -35,5 +36,5 @@ China's Ministry of Commerce will restrict exports of high-performance robots th
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-retai]] · [[2026-07-29-fcc-bars-import-of-chinese-humanoid-robots-and-grid-connecte]] · [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t]]
+**Related:** [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-retai]] · [[2026-07-29-fcc-bars-import-of-chinese-humanoid-robots-and-grid-connecte]] · [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t]] · [[2026-07-30-beijing-threatens-retaliation-over-u-s-proposal-to-block-chi]]
 <!-- graph:end -->

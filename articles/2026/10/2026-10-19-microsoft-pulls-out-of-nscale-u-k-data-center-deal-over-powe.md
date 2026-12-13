@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-18-microsoft-pulls-out-of-u-k-s-largest-ai-data-center-deal-wit
 - 2026-10-18-power-constraints-disrupt-microsoft-s-nscale-essex-project
-- 2026-07-25-one-fallen-power-line-exposes-a-growing-ai-data-center-probl
+- 2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop
 embedding_id: 2026-10-19-microsoft-pulls-out-of-nscale-u-k-data-center-deal-over-powe
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Microsoft's exit from Nscale's U.K. data-center project continued to reverberate
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-18-microsoft-pulls-out-of-u-k-s-largest-ai-data-center-deal-wit]] · [[2026-10-18-power-constraints-disrupt-microsoft-s-nscale-essex-project]] · [[2026-07-25-one-fallen-power-line-exposes-a-growing-ai-data-center-probl]]
+**Related:** [[2026-10-18-microsoft-pulls-out-of-u-k-s-largest-ai-data-center-deal-wit]] · [[2026-10-18-power-constraints-disrupt-microsoft-s-nscale-essex-project]] · [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop]]
 <!-- graph:end -->

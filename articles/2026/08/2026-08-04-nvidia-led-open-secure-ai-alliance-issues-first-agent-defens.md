@@ -3,7 +3,7 @@ article_id: 2026-08-04-nvidia-led-open-secure-ai-alliance-issues-first-agent-def
 title: Nvidia-led Open Secure AI Alliance issues first agent-defense proposals within
   a week
 date: '2026-08-04'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/04/nvidia-doesnt-mess-around-a-week-after-open-ai-industry-group-formed-its-already-showing-progress/
 url_canonical: https://techcrunch.com/2026/08/04/nvidia-doesnt-mess-around-a-week-after-open-ai-industry-group-formed-its-already-showing-progress/
 url_status: ok

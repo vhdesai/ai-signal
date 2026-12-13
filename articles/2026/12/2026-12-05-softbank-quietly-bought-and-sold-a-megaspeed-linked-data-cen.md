@@ -3,7 +3,7 @@ article_id: 2026-12-05-softbank-quietly-bought-and-sold-a-megaspeed-linked-data-
 title: SoftBank quietly bought and sold a Megaspeed-linked data center firm involved
   in Stargate
 date: '2026-12-05'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web
 - 2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in
 - 2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l
-- 2026-11-14-november-15-2026-cnbc
+- 2026-11-17-nvidia-creates-board-export-control-oversight-as-doj-leads-m
 embedding_id: 2026-12-05-softbank-quietly-bought-and-sold-a-megaspeed-linked-data-cen
 event_name: ''
 ---
@@ -42,5 +42,5 @@ SoftBank Group bought the US arm of SkyVault AI earlier this year, a young data 
 
 **Entities:** [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l]] · [[2026-11-14-november-15-2026-cnbc]]
+**Related:** [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l]] · [[2026-11-17-nvidia-creates-board-export-control-oversight-as-doj-leads-m]]
 <!-- graph:end -->

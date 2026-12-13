@@ -3,7 +3,7 @@ article_id: 2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with
 title: DeepMind agent teams find cheaper quantum algorithms, with every gain proved
   in Lean
 date: '2026-11-23'
-source: '[Google DeepMind]'
+source: Google DeepMind
 url_original: null
 url_canonical: null
 url_status: missing

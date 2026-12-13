@@ -3,7 +3,7 @@ article_id: 2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting
 title: Google prepares chat-targeted ads in Gemini while letting users keep Search
   history without feeding AI training
 date: '2026-12-01'
-source: '[The Bureau of Investigative Journalism]; [November 30, 2026] · [TechCrunch]'
+source: The Bureau of Investigative Journalism]; [November 30, 2026] · [TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-30-december-1-2026-the-bureau-of-investigative-journalism
 - 2026-12-01-google-deepmind-job-listing-signals-ads-coming-to-the-gemini
-- 2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for
 - 2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months
 - 2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us
+- 2026-11-30-google-separates-saved-search-history-from-generative-ai-tra
+- 2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r
 embedding_id: 2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us
 event_name: ''
 ---
@@ -40,5 +40,5 @@ A Google job listing for a "Director, Engineering, GeminiApp Ads" describes buil
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-30-december-1-2026-the-bureau-of-investigative-journalism]] · [[2026-12-01-google-deepmind-job-listing-signals-ads-coming-to-the-gemini]] · [[2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for]] · [[2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months]] · [[2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us]]
+**Related:** [[2026-12-01-google-deepmind-job-listing-signals-ads-coming-to-the-gemini]] · [[2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months]] · [[2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us]] · [[2026-11-30-google-separates-saved-search-history-from-generative-ai-tra]] · [[2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-10-27-bank-of-america-warns-customers-against-giving-ai-assistants
 title: Bank of America warns customers against giving AI assistants banking passwords
 date: '2026-10-27'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/27/bank-of-america-kindly-asks-that-you-dont-share-your-banking-password-with-your-ai-assistant/
 url_canonical: https://techcrunch.com/2026/10/27/bank-of-america-kindly-asks-that-you-dont-share-your-banking-password-with-your-ai-assistant/
 url_status: ok
@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-10-22-1password-launches-delegated-agent-login-without-exposing-us
 - 2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial
 - 2026-11-16-banks-race-to-keep-up-as-ai-agents-use-credit-cards-and-the
-- 2026-11-16-november-16-2026-federal-reserve
+- 2026-07-25-avoiding-ai-workshops-go-viral-at-public-libraries
 embedding_id: 2026-10-27-bank-of-america-warns-customers-against-giving-ai-assistants
 event_name: ''
 ---
@@ -36,5 +36,5 @@ TechCrunch reports Bank of America publicly reminded customers not to share cred
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris]] · [[2026-10-22-1password-launches-delegated-agent-login-without-exposing-us]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-11-16-banks-race-to-keep-up-as-ai-agents-use-credit-cards-and-the]] · [[2026-11-16-november-16-2026-federal-reserve]]
+**Related:** [[2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris]] · [[2026-10-22-1password-launches-delegated-agent-login-without-exposing-us]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-11-16-banks-race-to-keep-up-as-ai-agents-use-credit-cards-and-the]] · [[2026-07-25-avoiding-ai-workshops-go-viral-at-public-libraries]]
 <!-- graph:end -->

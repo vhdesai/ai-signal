@@ -2,7 +2,7 @@
 article_id: 2026-08-11-anthropic-targets-a-september-october-ipo-moving-ahead-of-op
 title: Anthropic Targets a September–October IPO, Moving Ahead of OpenAI
 date: '2026-08-11'
-source: '[The Wall Street Journal]'
+source: The Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing

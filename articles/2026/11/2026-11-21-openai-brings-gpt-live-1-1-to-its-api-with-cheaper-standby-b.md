@@ -3,7 +3,7 @@ article_id: 2026-11-21-openai-brings-gpt-live-1-1-to-its-api-with-cheaper-standb
 title: OpenAI brings GPT-Live-1.1 to its API with cheaper standby billing for voice
   agents
 date: '2026-11-21'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

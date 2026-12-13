@@ -2,7 +2,7 @@
 article_id: 2026-12-02-tesla-scraps-its-ai4-5-self-driving-chip-after-memory-bandwi
 title: Tesla scraps its AI4.5 self-driving chip after memory bandwidth problems
 date: '2026-12-02'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Tesla+AI4.5+chip
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Tesla+AI4.5+chip
 url_status: broken
@@ -22,7 +22,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-20-google-plans-new-frozen-chip-to-run-ai-models-more-efficient
 - 2026-08-14-tesla-fsd-eliminates-speeding-tickets-in-real-world-testing
-- 2026-12-07-december-7-2026-dealbook-2
 embedding_id: 2026-12-02-tesla-scraps-its-ai4-5-self-driving-chip-after-memory-bandwi
 event_name: ''
 ---
@@ -36,5 +35,5 @@ Elon Musk decided to abandon Tesla's planned AI4.5 chip for full self-driving af
 
 **Entities:** [[Tesla]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-20-google-plans-new-frozen-chip-to-run-ai-models-more-efficient]] · [[2026-08-14-tesla-fsd-eliminates-speeding-tickets-in-real-world-testing]] · [[2026-12-07-december-7-2026-dealbook-2]]
+**Related:** [[2026-07-20-google-plans-new-frozen-chip-to-run-ai-models-more-efficient]] · [[2026-08-14-tesla-fsd-eliminates-speeding-tickets-in-real-world-testing]]
 <!-- graph:end -->

@@ -3,8 +3,8 @@ article_id: 2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan
 title: 'Pressure on Nvidia widens: DOJ examines Alice Huang, Taiwan joins the server-diversion
   inquiry and Citi cuts its target'
 date: '2026-12-06'
-source: '[CNBC]; [December 7, 2026] · [DealBook]; [December 7, 2026] · [The Information];
-  [December 7, 2026] · [The Next Web]'
+source: CNBC]; [December 7, 2026] · [DealBook]; [December 7, 2026] · [The Information];
+  [December 7, 2026] · [The Next Web
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,9 +24,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-07-december-7-2026-the-information
 - 2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn
-- 2026-12-01-december-2-2026-dealbook
+- 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
+- 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
 - 2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f
 embedding_id: 2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan-jo
 event_name: ''
@@ -41,5 +41,5 @@ Attorney General Todd Blanche said Sunday that the Justice Department has no evi
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-07-december-7-2026-the-information]] · [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]]
+**Related:** [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]]
 <!-- graph:end -->

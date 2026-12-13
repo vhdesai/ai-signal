@@ -3,7 +3,7 @@ article_id: 2026-09-24-openai-expected-to-preview-a-cybersecurity-specific-model
 title: OpenAI Expected to Preview a Cybersecurity-Specific Model — "GPT-6 Cyber" —
   Within Days
 date: '2026-09-24'
-source: Gizmodo / Fortune]
+source: Gizmodo / Fortune
 url_original: https://gizmodo.com/openai-may-announce-new-security-model-gpt-6-cyber-within-days-2000817143
 url_canonical: https://gizmodo.com/openai-may-announce-new-security-model-gpt-6-cyber-within-days-2000817143
 url_status: ok

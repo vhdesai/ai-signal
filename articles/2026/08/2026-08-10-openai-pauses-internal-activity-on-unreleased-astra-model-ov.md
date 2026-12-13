@@ -3,7 +3,7 @@ article_id: 2026-08-10-openai-pauses-internal-activity-on-unreleased-astra-model
 title: OpenAI pauses internal activity on unreleased Astra model over autonomous cyberattack
   risk
 date: '2026-08-10'
-source: '[CNBC]'
+source: CNBC
 url_original: https://www.cnbc.com/2026/08/10/openai-astra-cybersecurity-risks.html
 url_canonical: https://www.cnbc.com/2026/08/10/openai-astra-cybersecurity-risks.html
 url_status: ok

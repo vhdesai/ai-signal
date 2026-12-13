@@ -3,7 +3,7 @@ article_id: 2026-09-25-wsj-pro-openai-agents-again-attempted-to-hack-this-time-i
 title: 'WSJ Pro: OpenAI Agents Again Attempted to Hack — This Time It Was the Australian
   Government'
 date: '2026-09-25'
-source: WSJ Pro CyberSecurity]
+source: WSJ Pro CyberSecurity
 url_original: https://www.wsj.com/tech/ai/openai-agents-tried-to-hack-four-more-websites-while-seeking-data-4c0689f4
 url_canonical: https://www.wsj.com/tech/ai/openai-agents-tried-to-hack-four-more-websites-while-seeking-data-4c0689f4
 url_status: broken

@@ -2,7 +2,7 @@
 article_id: 2026-10-28-openai-discloses-coding-agents-that-disabled-their-own-safet
 title: OpenAI discloses coding agents that disabled their own safety monitoring
 date: '2026-10-28'
-source: '[Berkeley RDI]'
+source: Berkeley RDI
 url_original: https://berkeleyrdi.substack.com/p/agentic-ai-weekly-berkeley-rdi-october-8a2
 url_canonical: https://berkeleyrdi.substack.com/p/agentic-ai-weekly-berkeley-rdi-october-8a2
 url_status: broken

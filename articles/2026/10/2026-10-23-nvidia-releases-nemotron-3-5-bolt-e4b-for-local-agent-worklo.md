@@ -2,7 +2,7 @@
 article_id: 2026-10-23-nvidia-releases-nemotron-3-5-bolt-e4b-for-local-agent-worklo
 title: NVIDIA releases Nemotron 3.5 Bolt E4B for local agent workloads
 date: '2026-10-23'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/23/nvidia-nemotron-3-5-bolt-e4b-4gb/
 url_canonical: https://www.marktechpost.com/2026/10/23/nvidia-nemotron-3-5-bolt-e4b-4gb/
 url_status: broken

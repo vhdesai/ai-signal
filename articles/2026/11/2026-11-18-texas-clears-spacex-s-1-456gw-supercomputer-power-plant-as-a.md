@@ -3,7 +3,7 @@ article_id: 2026-11-18-texas-clears-spacex-s-1-456gw-supercomputer-power-plant-a
 title: Texas clears SpaceX's 1.456GW supercomputer power plant as Abbott lifts a data-center
   permit freeze
 date: '2026-11-18'
-source: '[The Information, citing the Texas Tribune]'
+source: The Information, citing the Texas Tribune
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Texas+SpaceX+power+plant
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Texas+SpaceX+power+plant
 url_status: broken
@@ -22,7 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-17-texas-clears-spacex-s-1-456-gigawatt-supercomputer-power-pla
-- 2026-11-07-november-7-2026-the-information
+- 2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomputer
+- 2026-11-07-texas-becomes-the-proving-ground-for-post-midterm-data-cente
 - 2026-11-12-spacex-plans-more-than-74-billion-in-texas-arizona-data-cent
 embedding_id: 2026-11-18-texas-clears-spacex-s-1-456gw-supercomputer-power-plant-as-a
 event_name: ''
@@ -36,5 +37,5 @@ Texas regulators approved an air permit for SpaceX's 1.456-gigawatt gas plant to
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-17-texas-clears-spacex-s-1-456-gigawatt-supercomputer-power-pla]] · [[2026-11-07-november-7-2026-the-information]] · [[2026-11-12-spacex-plans-more-than-74-billion-in-texas-arizona-data-cent]]
+**Related:** [[2026-11-17-texas-clears-spacex-s-1-456-gigawatt-supercomputer-power-pla]] · [[2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomputer]] · [[2026-11-07-texas-becomes-the-proving-ground-for-post-midterm-data-cente]] · [[2026-11-12-spacex-plans-more-than-74-billion-in-texas-arizona-data-cent]]
 <!-- graph:end -->

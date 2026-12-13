@@ -3,9 +3,9 @@ article_id: 2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-mig
 title: NSA and eight tech giants urge immediate post-quantum migration after AI labs
   disclose cryptographic discoveries, and Bitcoin hits a two-year low
 date: '2026-12-03'
-source: '[The Wall Street Journal]; [December 3, 2026] · [WSJ Pro Cybersecurity];
-  [December 3, 2026] · [DealBook]; [December 2, 2026] · [OpenAI]; [December 3, 2026]
-  · [Yahoo Finance]'
+source: The Wall Street Journal]; [December 3, 2026] · [WSJ Pro Cybersecurity]; [December
+  3, 2026] · [DealBook]; [December 2, 2026] · [OpenAI]; [December 3, 2026] · [Yahoo
+  Finance
 url_original: null
 url_canonical: null
 url_status: missing
@@ -27,9 +27,14 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-03-december-2-2026-openai
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
+- 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet
+- 2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan
+- 2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses
+- 2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research
 embedding_id: 2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat
 event_name: ''
 ---
@@ -43,5 +48,5 @@ The National Security Agency told operators of national security systems to "imm
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Google]] · [[Microsoft]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-12-03-december-2-2026-openai]]
+**Related:** [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]] · [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]] · [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses]] · [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]]
 <!-- graph:end -->

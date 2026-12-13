@@ -3,7 +3,7 @@ article_id: 2026-10-23-openai-says-frontier-training-will-use-cached-simulated-w
 title: OpenAI says frontier training will use cached/simulated web instead of live
   internet
 date: '2026-10-23'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks/
 url_canonical: https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks/
 url_status: ok

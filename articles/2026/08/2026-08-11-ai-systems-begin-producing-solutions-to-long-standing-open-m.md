@@ -2,7 +2,7 @@
 article_id: 2026-08-11-ai-systems-begin-producing-solutions-to-long-standing-open-m
 title: AI systems begin producing solutions to long-standing open mathematics problems
 date: '2026-08-11'
-source: '[The Verge]'
+source: The Verge
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,7 +3,7 @@ article_id: 2026-11-06-consumer-agents-get-persistent-meta-launches-muse-spaces-
 title: 'Consumer agents get persistent: Meta launches Muse Spaces as Amazon lets shoppers
   text Alexa'
 date: '2026-11-06'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

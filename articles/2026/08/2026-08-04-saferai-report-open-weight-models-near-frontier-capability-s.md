@@ -3,7 +3,7 @@ article_id: 2026-08-04-saferai-report-open-weight-models-near-frontier-capabilit
 title: 'SaferAI report: open-weight models near frontier capability, still trail on
   safety mitigations'
 date: '2026-08-04'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/04/open-weight-ai-models-are-catching-up-to-the-frontier-the-safety-gap-remains/
 url_canonical: https://techcrunch.com/2026/08/04/open-weight-ai-models-are-catching-up-to-the-frontier-the-safety-gap-remains/
 url_status: ok

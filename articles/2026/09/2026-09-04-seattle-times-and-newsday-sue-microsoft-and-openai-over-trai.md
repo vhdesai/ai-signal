@@ -2,7 +2,7 @@
 article_id: 2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai
 title: Seattle Times and Newsday sue Microsoft and OpenAI over training data
 date: '2026-09-04'
-source: '[September 4, 2026; updated September 5]'
+source: September 4, 2026; updated September 5
 url_original: https://www.geekwire.com/2026/seattle-times-sues-microsoft-and-openai-alleging-they-trained-their-ai-on-its-journalism/
 url_canonical: https://www.geekwire.com/2026/seattle-times-sues-microsoft-and-openai-alleging-they-trained-their-ai-on-its-journalism/
 url_status: broken

@@ -3,7 +3,7 @@ article_id: 2026-09-21-grok-4-7-ships-at-2-6-pricing-but-real-cost-per-task-runs
 title: Grok 4.7 Ships at $2/$6 Pricing — But Real Cost-per-Task Runs ~2× Higher Than
   GPT-6 Astra
 date: '2026-09-21'
-source: VentureBeat / Dataconomy / The Decoder]
+source: VentureBeat / Dataconomy / The Decoder
 url_original: https://the-decoder.com/xai-launches-grok-4-7-at-bargain-prices-but-benchmarks-reveal-a-wide-gap-to-claude-and-gpt-6/
 url_canonical: https://the-decoder.com/xai-launches-grok-4-7-at-bargain-prices-but-benchmarks-reveal-a-wide-gap-to-claude-and-gpt-6/
 url_status: ok

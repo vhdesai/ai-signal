@@ -2,7 +2,7 @@
 article_id: 2026-10-31-openai-s-latest-round-reportedly-falls-well-short-of-its-30
 title: OpenAI's latest round reportedly falls well short of its $30 billion goal
 date: '2026-10-31'
-source: '[Wall Street Journal]'
+source: Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,7 +21,7 @@ themes:
 - company-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-31-october-31-2026-wall-street-journal
+canonical_article_id: 2026-10-31-openai-cuts-its-round-target-to-20-billion-after-raising-abo
 related_article_ids: []
 embedding_id: 2026-10-31-openai-s-latest-round-reportedly-falls-well-short-of-its-30
 event_name: ''
@@ -36,5 +36,5 @@ The Wall Street Journal reports that OpenAI raised less than half of the $30 bil
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Canonical:** [[2026-10-31-october-31-2026-wall-street-journal]]
+**Canonical:** [[2026-10-31-openai-cuts-its-round-target-to-20-billion-after-raising-abo]]
 <!-- graph:end -->

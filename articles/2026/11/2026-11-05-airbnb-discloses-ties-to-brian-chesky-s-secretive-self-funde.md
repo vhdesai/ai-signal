@@ -2,7 +2,7 @@
 article_id: 2026-11-05-airbnb-discloses-ties-to-brian-chesky-s-secretive-self-funde
 title: Airbnb discloses ties to Brian Chesky's secretive, self-funded AI lab
 date: '2026-11-05'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Chesky+AI+startup
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Chesky+AI+startup
 url_status: broken

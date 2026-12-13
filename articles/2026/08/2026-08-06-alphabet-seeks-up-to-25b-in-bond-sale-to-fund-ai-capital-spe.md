@@ -2,7 +2,7 @@
 article_id: 2026-08-06-alphabet-seeks-up-to-25b-in-bond-sale-to-fund-ai-capital-spe
 title: Alphabet Seeks Up to $25B in Bond Sale to Fund AI Capital Spending
 date: '2026-08-06'
-source: '[Invezz]'
+source: Invezz
 url_original: https://invezz.com/news/2026/08/06/alphabet-plans-up-to-25b-us-bond-sale-to-fund-ai-spending-attracts-115b-in-orders/
 url_canonical: https://invezz.com/news/2026/08/06/alphabet-plans-up-to-25b-us-bond-sale-to-fund-ai-spending-attracts-115b-in-orders/
 url_status: broken

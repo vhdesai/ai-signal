@@ -2,7 +2,7 @@
 article_id: 2026-08-07-legal-ai-firm-harvey-reportedly-raising-500m-at-a-15-5b-valu
 title: Legal AI Firm Harvey Reportedly Raising $500M at a $15.5B Valuation
 date: '2026-08-07'
-source: '[SiliconANGLE]'
+source: SiliconANGLE
 url_original: https://siliconangle.com/2026/08/07/legal-ai-startup-harvey-reportedly-raising-500m-15-5b-valuation/
 url_canonical: https://siliconangle.com/2026/08/07/legal-ai-startup-harvey-reportedly-raising-500m-15-5b-valuation/
 url_status: ok

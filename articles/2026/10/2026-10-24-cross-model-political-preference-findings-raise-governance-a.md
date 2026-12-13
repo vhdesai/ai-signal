@@ -2,7 +2,7 @@
 article_id: 2026-10-24-cross-model-political-preference-findings-raise-governance-a
 title: Cross-model political-preference findings raise governance and evaluation questions
 date: '2026-10-24'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,7 +3,7 @@ article_id: 2026-11-09-meta-builds-an-enterprise-ai-sales-team-and-courts-accent
 title: Meta builds an enterprise AI sales team and courts Accenture, Deloitte and
   IBM
 date: '2026-11-09'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

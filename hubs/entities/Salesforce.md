@@ -1,44 +1,39 @@
 ---
 type: entity-hub
 hub: Salesforce
-member_count: 127
+member_count: 122
 ---
 
 # Salesforce
 
-> Auto-generated entity hub. 127 connected article(s).
+> Auto-generated entity hub. 122 connected article(s).
 
-- `2026-12-09` [[2026-12-09-december-9-2026-cnbc|[December 9, 2026] · [CNBC]]]
-- `2026-12-09` [[2026-12-09-december-8-2026-mit-news|[December 8, 2026] · [MIT News]]]
+- `2026-12-11` [[2026-12-11-google-introduces-gemini-minis-personal-and-team-agents-insi|Google introduces Gemini “minis,” personal and team agents inside Workspace]]
+- `2026-12-09` [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it|Google takes its Gemini agent global, adds "minis" and opens it to Claude and OpenAI models]]
 - `2026-12-09` [[2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide|Google rolls out Gemini agent and "minis" co-workers worldwide, with Claude inside, to challenge Copilot Cowork]]
 - `2026-12-08` [[2026-12-08-salesforce-s-fee-on-claude-and-other-outside-ai-tools-backfi|Salesforce's fee on Claude and other outside AI tools backfired with customers and stalled deals]]
 - `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
-- `2026-12-04` [[2026-12-04-december-4-2026-neurips-blog|[December 4, 2026] · [NeurIPS Blog]]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
-- `2026-12-03` [[2026-12-03-december-3-2026-microsoft-ai|[December 3, 2026] · [Microsoft AI]]]
 - `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
 - `2026-12-03` [[2026-12-03-salesforce-open-sources-sov-omni-1-mini-a-speech-to-action-m|Salesforce open-sources SOV-Omni-1-Mini, a speech-to-action model built on Google's Gemma 4]]
 - `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
 - `2026-12-03` [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech|Microsoft's MAI-Transcribe 2.5 and Salesforce's open speech-to-action model target enterprise voice agents]]
-- `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-2|[December 3, 2026] · [The Wall Street Journal]]]
 - `2026-12-02` [[2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but|Salesforce brings its CRM into ChatGPT with "ChatGPTforce," but its stock sinks as Snowflake rides AI demand]]
 - `2026-12-02` [[2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce|OpenAI and Salesforce expand partnership with "ChatGPTforce"]]
 - `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
 - `2026-11-29` [[2026-11-29-big-week-for-the-ai-trade-aws-re-invent-nvidia-s-gtc-in-wash|big week for the AI trade: AWS re:Invent, Nvidia's GTC in Washington and Salesforce earnings amid "SaaSpocalypse" fears]]
 - `2026-11-29` [[2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund|Vibe-coding startup Rocket New will shut down after its funding round collapsed]]
 - `2026-11-29` [[2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapore|Apple pulls MiniMax's Talkie chatbot worldwide as Singapore seeks to keep access to US chips]]
-- `2026-11-18` [[2026-11-18-november-18-2026-the-information-2|[November 18, 2026] · [The Information]]]
+- `2026-11-18` [[2026-11-18-openai-director-paul-christiano-now-puts-the-risk-of-ai-take|OpenAI director Paul Christiano now puts the risk of AI takeover within a year near 10%]]
 - `2026-11-18` [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str|Enterprises put a leash on AI spend as chief AI officers struggle for budget sway]]
-- `2026-11-17` [[2026-11-17-november-18-2026-the-information|[November 18, 2026] · [The Information]]]
+- `2026-11-17` [[2026-11-17-enterprises-leash-ai-spending-as-salesforce-caps-employee-to|Enterprises leash AI spending as Salesforce caps employee tokens and chief AI officers lack budget sway]]
 - `2026-11-14` [[2026-11-14-capitalg-led-the-round-with-gic-dfj-growth-ivp-and-sapphire|CapitalG led the round, with GIC, DFJ Growth, IVP and Sapphire participating; the valuation is more than double the…]]
 - `2026-11-13` [[2026-11-13-langchain-raises-300-million-at-a-3-billion-valuation-on-its|LangChain raises $300 million at a $3 billion valuation on its pitch that enterprises should own their agents]]
-- `2026-11-11` [[2026-11-11-november-12-2026-cio-dive-2|[November 12, 2026] · [CIO Dive]]]
 - `2026-11-11` [[2026-11-11-databricks-turns-genie-into-an-always-on-business-agent-as-t|Databricks turns Genie into an always-on business agent as the Linux Foundation backs an agent naming standard]]
-- `2026-11-03` [[2026-11-03-november-3-2026-the-information|[November 3, 2026] · [The Information]]]
+- `2026-11-11` [[2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found|Databricks makes Genie an always-on agent as the Linux Foundation backs agent naming and Northern Trust leans on Microsoft engineers]]
 - `2026-11-03` [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-crowdstri|Enterprise AI consolidation: Salesforce buys Cresta; CrowdStrike buys two AI-security startups]]
 - `2026-11-03` [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-as-crowds|Enterprise AI consolidation: Salesforce buys Cresta as CrowdStrike buys two AI-security startups]]
 - `2026-11-03` [[2026-11-03-copyright-pressure-moves-down-the-ai-supply-chain-eu-adviser|Copyright pressure moves down the AI supply chain: EU adviser on Gemini, NYT sues Brave]]
-- `2026-11-02` [[2026-11-02-november-3-2026-the-next-web|[November 3, 2026] · [The Next Web]]]
 - `2026-11-02` [[2026-11-02-salesforce-agrees-to-buy-contact-center-ai-startup-cresta-re|Salesforce agrees to buy contact-center AI startup Cresta, reportedly for $2.7 billion]]
 - `2026-10-06` [[2026-10-06-google-amazon-and-oracle-push-deeper-into-enterprise-agent-t|Google, Amazon and Oracle push deeper into enterprise-agent tooling]]
 - `2026-09-30` [[2026-09-30-oracle-shares-slip-on-an-unconfirmed-wisconsin-ai-mega-campu|Oracle Shares Slip on an Unconfirmed Wisconsin AI Mega-Campus Delay — Stargate Story Widens]]

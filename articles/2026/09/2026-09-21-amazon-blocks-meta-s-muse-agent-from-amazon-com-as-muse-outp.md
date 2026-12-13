@@ -3,7 +3,7 @@ article_id: 2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com-as-muse-o
 title: Amazon Blocks Meta's Muse Agent from Amazon.com as Muse Outpaces ChatGPT's
   Early Mobile Curve
 date: '2026-09-21'
-source: TechCrunch / The Information]
+source: TechCrunch / The Information
 url_original: https://techcrunch.com/2026/09/21/amazon-blocks-metas-muse-ai-agent-from-shopping/
 url_canonical: https://techcrunch.com/2026/09/21/amazon-blocks-metas-muse-ai-agent-from-shopping/
 url_status: broken

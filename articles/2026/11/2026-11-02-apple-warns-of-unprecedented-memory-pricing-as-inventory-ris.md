@@ -3,7 +3,7 @@ article_id: 2026-11-02-apple-warns-of-unprecedented-memory-pricing-as-inventory-
 title: Apple warns of "unprecedented" memory pricing as inventory rises 154% and margin
   guidance falls
 date: '2026-11-02'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/02/apples-inventory-surges-154-as-memory-chip-costs-climb/
 url_canonical: https://techcrunch.com/2026/11/02/apples-inventory-surges-154-as-memory-chip-costs-climb/
 url_status: ok
@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-30-apple-beats-on-revenue-but-guides-weak-as-memory-crunch-bite
 - 2026-11-02-the-ai-bill-comes-due-oracle-raises-20-billion-memory-costs
-- 2026-11-03-november-3-2026-dealbook
 - 2026-08-11-memory-prices-quadruple-in-a-year-pushing-costs-into-consume
 - 2026-08-22-nvidia-customers-reportedly-warned-about-ai-related-price-hi
+- 2026-08-10-memory-chip-crunch-driven-by-ai-demand-pushes-costs-into-con
 embedding_id: 2026-11-02-apple-warns-of-unprecedented-memory-pricing-as-inventory-ris
 event_name: ''
 ---
@@ -39,5 +39,5 @@ On CEO John Ternus's first earnings call, Apple reported $14.54 billion in inven
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-30-apple-beats-on-revenue-but-guides-weak-as-memory-crunch-bite]] · [[2026-11-02-the-ai-bill-comes-due-oracle-raises-20-billion-memory-costs]] · [[2026-11-03-november-3-2026-dealbook]] · [[2026-08-11-memory-prices-quadruple-in-a-year-pushing-costs-into-consume]] · [[2026-08-22-nvidia-customers-reportedly-warned-about-ai-related-price-hi]]
+**Related:** [[2026-07-30-apple-beats-on-revenue-but-guides-weak-as-memory-crunch-bite]] · [[2026-11-02-the-ai-bill-comes-due-oracle-raises-20-billion-memory-costs]] · [[2026-08-11-memory-prices-quadruple-in-a-year-pushing-costs-into-consume]] · [[2026-08-22-nvidia-customers-reportedly-warned-about-ai-related-price-hi]] · [[2026-08-10-memory-chip-crunch-driven-by-ai-demand-pushes-costs-into-con]]
 <!-- graph:end -->

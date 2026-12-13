@@ -3,7 +3,7 @@ article_id: 2026-11-07-us-intelligence-memo-reportedly-says-china-recruited-a-te
 title: US intelligence memo reportedly says China recruited a tech executive to spy
   on Nvidia's Jensen Huang
 date: '2026-11-07'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/
 url_canonical: https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/
 url_status: ok
@@ -22,11 +22,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an
 - 2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo
+- 2026-11-08-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an
 - 2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite
 - 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
-- 2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit
-- 2026-11-08-nvidia-s-board-opens-an-independent-investigation-after-repo
 embedding_id: 2026-11-07-us-intelligence-memo-reportedly-says-china-recruited-a-tech
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Citing The New York Times and the Financial Times, TechCrunch reports that a mem
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo]] · [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit]] · [[2026-11-08-nvidia-s-board-opens-an-independent-investigation-after-repo]]
+**Related:** [[2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo]] · [[2026-11-08-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]]
 <!-- graph:end -->

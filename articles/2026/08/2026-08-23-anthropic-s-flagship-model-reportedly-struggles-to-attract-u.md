@@ -3,7 +3,7 @@ article_id: 2026-08-23-anthropic-s-flagship-model-reportedly-struggles-to-attrac
 title: Anthropic's Flagship Model Reportedly Struggles to Attract Users as Cheaper
   Tools Gain
 date: '2026-08-23'
-source: '[Financial Times]'
+source: Financial Times
 url_original: null
 url_canonical: null
 url_status: missing

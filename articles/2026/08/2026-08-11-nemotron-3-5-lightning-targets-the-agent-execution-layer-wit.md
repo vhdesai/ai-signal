@@ -3,7 +3,7 @@ article_id: 2026-08-11-nemotron-3-5-lightning-targets-the-agent-execution-layer-
 title: Nemotron 3.5 Lightning Targets the Agent Execution Layer With 30B Total / 3B
   Active Parameters
 date: '2026-08-11'
-source: '[Interesting Engineering]'
+source: Interesting Engineering
 url_original: null
 url_canonical: null
 url_status: missing

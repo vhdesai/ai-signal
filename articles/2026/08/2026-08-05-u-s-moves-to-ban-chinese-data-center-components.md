@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device
 - 2026-08-04-washington-drafting-ban-on-new-chinese-data-center-component
 - 2026-09-11-fcc-s-finalized-transceiver-rule-lets-chinese-optical-vendor
+- 2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing
 embedding_id: 2026-08-05-u-s-moves-to-ban-chinese-data-center-components
 event_name: ''
 ---
@@ -37,5 +38,5 @@ WSJ Pro Cybersecurity reports that the U.S. government is advancing plans to ban
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device]] · [[2026-08-04-washington-drafting-ban-on-new-chinese-data-center-component]] · [[2026-09-11-fcc-s-finalized-transceiver-rule-lets-chinese-optical-vendor]]
+**Related:** [[2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device]] · [[2026-08-04-washington-drafting-ban-on-new-chinese-data-center-component]] · [[2026-09-11-fcc-s-finalized-transceiver-rule-lets-chinese-optical-vendor]] · [[2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing]]
 <!-- graph:end -->

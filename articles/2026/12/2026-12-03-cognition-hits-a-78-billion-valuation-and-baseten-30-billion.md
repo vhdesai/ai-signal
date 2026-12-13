@@ -3,7 +3,7 @@ article_id: 2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-bill
 title: Cognition hits a $78 billion valuation and Baseten $30 billion as investors
   pile into coding agents and inference
 date: '2026-12-03'
-source: '[TechCrunch]; [December 4, 2026] · [PitchBook]'
+source: TechCrunch]; [December 4, 2026] · [PitchBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft
+- 2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation
 embedding_id: 2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Cognition, maker of the Devin coding agent, raised more than $3 billion at a $78
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft]]
+**Related:** [[2026-12-03-cognition-raises-over-3b-at-a-78b-valuation-three-months-aft]] · [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-10-23-security-leaders-warn-of-faster-flaw-discovery
 title: Security leaders warn of faster flaw discovery
 date: '2026-10-23'
-source: '[The Guardian]'
+source: The Guardian
 url_original: https://www.theguardian.com/technology/2026/oct/23/cybersecurity-ai-hacking-php-vulnerability
 url_canonical: https://www.theguardian.com/technology/2026/oct/23/cybersecurity-ai-hacking-php-vulnerability
 url_status: ok
@@ -22,11 +22,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-29-october-28-2026-the-information
-- 2026-10-21-october-22-2026-wsj-pro-cybersecurity
-- 2026-10-22-ai-assisted-discovery-of-critical-php-flaws-triggers-broad-p
-- 2026-11-16-november-16-2026-google-threat-intelligence-group
+- 2026-10-29-ai-speed-vulnerability-discovery-is-overwhelming-incident-re
 - 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr
+- 2026-11-18-ai-speed-patching-is-behind-the-wave-of-outages-at-microsoft
+- 2026-10-24-washington-s-message-to-ai-execs-please-shut-up
 embedding_id: 2026-10-23-security-leaders-warn-of-faster-flaw-discovery
 event_name: ''
 ---
@@ -40,5 +39,5 @@ The Guardian’s reaction reporting warns AI-assisted flaw discovery may strain 
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-10-29-october-28-2026-the-information]] · [[2026-10-21-october-22-2026-wsj-pro-cybersecurity]] · [[2026-10-22-ai-assisted-discovery-of-critical-php-flaws-triggers-broad-p]] · [[2026-11-16-november-16-2026-google-threat-intelligence-group]] · [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr]]
+**Related:** [[2026-10-29-ai-speed-vulnerability-discovery-is-overwhelming-incident-re]] · [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr]] · [[2026-11-18-ai-speed-patching-is-behind-the-wave-of-outages-at-microsoft]] · [[2026-10-24-washington-s-message-to-ai-execs-please-shut-up]]
 <!-- graph:end -->

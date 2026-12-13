@@ -3,7 +3,7 @@ article_id: 2026-10-22-connectwise-breach-reportedly-enabled-ai-assisted-intrusi
 title: ConnectWise breach reportedly enabled AI-assisted intrusion attempts across
   thousands of organizations
 date: '2026-10-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/22/chinese-hackers-spied-on-thousands-of-companies-after-breaching-it-giant-connectwise/
 url_canonical: https://techcrunch.com/2026/10/22/chinese-hackers-spied-on-thousands-of-companies-after-breaching-it-giant-connectwise/
 url_status: ok

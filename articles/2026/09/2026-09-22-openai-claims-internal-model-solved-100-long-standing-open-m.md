@@ -3,7 +3,7 @@ article_id: 2026-09-22-openai-claims-internal-model-solved-100-long-standing-ope
 title: OpenAI Claims Internal Model Solved 100+ Long-Standing Open Math Problems in
   One Month
 date: '2026-09-22'
-source: The Decoder / OpenAI Blog]
+source: The Decoder / OpenAI Blog
 url_original: https://the-decoder.com/openai-says-its-internal-model-solved-over-100-long-standing-math-problems-after-just-a-month-of-training/
 url_canonical: https://the-decoder.com/openai-says-its-internal-model-solved-over-100-long-standing-math-problems-after-just-a-month-of-training/
 url_status: ok

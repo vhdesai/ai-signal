@@ -2,7 +2,7 @@
 article_id: 2026-10-01-broadcom-to-lend-anthropic-up-to-42b-to-lease-its-chips-from
 title: Broadcom to Lend Anthropic Up to $42B to Lease Its Chips (From the S-1)
 date: '2026-10-01'
-source: Reuters / Barron’s]
+source: Reuters / Barron’s
 url_original: https://www.reuters.com/technology/artificial-intelligence/broadcom-lend-anthropic-up-to-42-billion-chips-2026-10-01/
 url_canonical: https://www.reuters.com/technology/artificial-intelligence/broadcom-lend-anthropic-up-to-42-billion-chips-2026-10-01/
 url_status: broken
@@ -23,7 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-06-anthropic-disclosed-it-has-reached-a-30-billion-annualized-r
-- 2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp
+- 2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia
 embedding_id: 2026-10-01-broadcom-to-lend-anthropic-up-to-42b-to-lease-its-chips-from
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Reuters’s exclusive from Anthropic’s leaked S-1 reveals Broadcom will extend
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-04-06-anthropic-disclosed-it-has-reached-a-30-billion-annualized-r]] · [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp]]
+**Related:** [[2026-04-06-anthropic-disclosed-it-has-reached-a-30-billion-annualized-r]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]]
 <!-- graph:end -->

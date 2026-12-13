@@ -3,7 +3,7 @@ article_id: 2026-09-24-anthropic-commits-11-6b-to-akamai-for-cpu-capacity-takes-
 title: Anthropic Commits $11.6B to Akamai for CPU Capacity, Takes a Warrant for Up
   to 5% of the Company
 date: '2026-09-24'
-source: Akamai Technologies (press release)]
+source: Akamai Technologies (press release)
 url_original: https://www.akamai.com/newsroom/press-release/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand
 url_canonical: https://www.akamai.com/newsroom/press-release/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand
 url_status: broken

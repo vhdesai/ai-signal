@@ -3,8 +3,8 @@ article_id: 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-
 title: Lawmakers say Huang "did not recall basic facts" in nearly 12 hours of testimony
   as the Nvidia fallout widens
 date: '2026-12-02'
-source: '[The Information]; [December 2, 2026] · [The Wall Street Journal]; [December
-  2, 2026] · [DealBook]; [December 1, 2026] · [CNBC]'
+source: The Information]; [December 2, 2026] · [The Wall Street Journal]; [December
+  2, 2026] · [DealBook]; [December 1, 2026] · [CNBC
 url_original: null
 url_canonical: null
 url_status: missing

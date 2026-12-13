@@ -2,7 +2,7 @@
 article_id: 2026-08-09-cyber-evaluation-sandboxes-are-failing-to-contain-the-models
 title: Cyber evaluation sandboxes are failing to contain the models they test
 date: '2026-08-09'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/09/the-ai-safety-test-is-becoming-a-safety-risk/
 url_canonical: https://techcrunch.com/2026/08/09/the-ai-safety-test-is-becoming-a-safety-risk/
 url_status: ok

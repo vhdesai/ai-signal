@@ -20,9 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-16-california-attorney-general-november-16-2026
+- 2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse
+- 2026-11-17-california-sues-openai-over-its-agents-hugging-face-attack-a
 - 2026-10-14-eight-states-challenge-openai-s-safety-representations
 - 2026-08-03-15-attorneys-general-order-openai-to-preserve-records-after
+- 2026-11-20-california-emerges-as-an-ai-enforcer-targeting-openai-and-nv
 embedding_id: 2026-11-16-california-sues-openai-over-alleged-failures-in-experimental
 event_name: ''
 ---
@@ -36,5 +38,5 @@ California's attorney general filed a San Francisco Superior Court lawsuit alleg
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-16-california-attorney-general-november-16-2026]] · [[2026-10-14-eight-states-challenge-openai-s-safety-representations]] · [[2026-08-03-15-attorneys-general-order-openai-to-preserve-records-after]]
+**Related:** [[2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse]] · [[2026-11-17-california-sues-openai-over-its-agents-hugging-face-attack-a]] · [[2026-10-14-eight-states-challenge-openai-s-safety-representations]] · [[2026-08-03-15-attorneys-general-order-openai-to-preserve-records-after]] · [[2026-11-20-california-emerges-as-an-ai-enforcer-targeting-openai-and-nv]]
 <!-- graph:end -->

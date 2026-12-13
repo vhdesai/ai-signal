@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-06-anthropic-managed-agents-adds-dreaming-multiagent-orchestrat
+- 2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch
 - 2026-05-09-anthropic-released-research-on-natural-language-autoencoders
 - 2026-10-12-anthropic-examines-replication-risks-beyond-datacenter-hardw
-- 2026-11-11-anthropic-study-finds-coordination-costs-when-users-delegate
 embedding_id: 2026-11-06-anthropic-examines-offline-consolidation-for-agent-memory
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Anthropic describes agents reviewing transcripts to correct and organize persist
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-06-anthropic-managed-agents-adds-dreaming-multiagent-orchestrat]] · [[2026-05-09-anthropic-released-research-on-natural-language-autoencoders]] · [[2026-10-12-anthropic-examines-replication-risks-beyond-datacenter-hardw]] · [[2026-11-11-anthropic-study-finds-coordination-costs-when-users-delegate]]
+**Related:** [[2026-05-06-anthropic-managed-agents-adds-dreaming-multiagent-orchestrat]] · [[2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch]] · [[2026-05-09-anthropic-released-research-on-natural-language-autoencoders]] · [[2026-10-12-anthropic-examines-replication-risks-beyond-datacenter-hardw]]
 <!-- graph:end -->

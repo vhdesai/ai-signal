@@ -2,7 +2,7 @@
 article_id: 2026-11-23-the-ai-build-out-is-driving-us-growth-while-crowding-out-the
 title: The AI build-out is driving US growth while crowding out the rest of the economy
 date: '2026-11-23'
-source: '[The Wall Street Journal]; [November 24, 2026] · [WSJ Wealth Adviser]'
+source: The Wall Street Journal]; [November 24, 2026] · [WSJ Wealth Adviser
 url_original: null
 url_canonical: null
 url_status: missing
@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-24-november-23-2026-the-wall-street-journal-2
 - 2026-08-15-big-manufacturers-find-new-demand-equipping-ai-data-centers
 - 2026-10-20-amazon-s-ai-buildout-is-draining-cash
 - 2026-09-24-pension-giants-sound-the-alarm-texas-teacher-s-cio-compares
+- 2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom
 embedding_id: 2026-11-23-the-ai-build-out-is-driving-us-growth-while-crowding-out-the
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The Wall Street Journal reports that the AI build-out has become the main force 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-24-november-23-2026-the-wall-street-journal-2]] · [[2026-08-15-big-manufacturers-find-new-demand-equipping-ai-data-centers]] · [[2026-10-20-amazon-s-ai-buildout-is-draining-cash]] · [[2026-09-24-pension-giants-sound-the-alarm-texas-teacher-s-cio-compares]]
+**Related:** [[2026-08-15-big-manufacturers-find-new-demand-equipping-ai-data-centers]] · [[2026-10-20-amazon-s-ai-buildout-is-draining-cash]] · [[2026-09-24-pension-giants-sound-the-alarm-texas-teacher-s-cio-compares]] · [[2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom]]
 <!-- graph:end -->

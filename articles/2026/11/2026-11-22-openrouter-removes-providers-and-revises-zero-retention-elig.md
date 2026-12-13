@@ -2,7 +2,7 @@
 article_id: 2026-11-22-openrouter-removes-providers-and-revises-zero-retention-elig
 title: OpenRouter removes providers and revises zero-retention eligibility
 date: '2026-11-22'
-source: '[OpenRouter]'
+source: OpenRouter
 url_original: https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/
 url_canonical: https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/
 url_status: ok

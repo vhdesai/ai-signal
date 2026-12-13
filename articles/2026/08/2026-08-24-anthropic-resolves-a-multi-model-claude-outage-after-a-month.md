@@ -2,7 +2,7 @@
 article_id: 2026-08-24-anthropic-resolves-a-multi-model-claude-outage-after-a-month
 title: Anthropic resolves a multi-model Claude outage after a month of incidents
 date: '2026-08-24'
-source: '[Android Authority]'
+source: Android Authority
 url_original: https://www.androidauthority.com/claude-outage-august-24-3702012/
 url_canonical: https://www.androidauthority.com/claude-outage-august-24-3702012/
 url_status: ok

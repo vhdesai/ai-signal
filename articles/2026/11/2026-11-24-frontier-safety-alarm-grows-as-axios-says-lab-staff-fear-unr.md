@@ -3,7 +3,7 @@ article_id: 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-
 title: Frontier-safety alarm grows as Axios says lab staff fear unreleased models
   and Nadella says "I don't see alignment"
 date: '2026-11-24'
-source: '[Axios]; [November 23, 2026] · [DealBook]'
+source: Axios]; [November 23, 2026] · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -31,11 +31,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-23-november-24-2026-axios
 - 2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe
 - 2026-10-07-subject-daily-ai-news-digest-october-7-2026
 - 2026-10-09-subject-daily-ai-news-digest-october-9-2026
 - 2026-10-06-subject-daily-ai-news-digest-october-6-2026
+- 2026-11-24-axios-reports-growing-internal-concern-over-releasing-fronti
 embedding_id: 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr
 event_name: ''
 ---
@@ -49,5 +49,5 @@ Citing more than two dozen people familiar with the matter, Axios reports that e
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[Baidu]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-23-november-24-2026-axios]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]] · [[2026-10-07-subject-daily-ai-news-digest-october-7-2026]] · [[2026-10-09-subject-daily-ai-news-digest-october-9-2026]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]]
+**Related:** [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]] · [[2026-10-07-subject-daily-ai-news-digest-october-7-2026]] · [[2026-10-09-subject-daily-ai-news-digest-october-9-2026]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-11-24-axios-reports-growing-internal-concern-over-releasing-fronti]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-11-14-gemini-4-carbon-takes-the-matharena-crown-but-at-15-times-gp
 title: Gemini 4 Carbon takes the MathArena crown, but at 15 times GPT-6.1 Sol's cost
 date: '2026-11-14'
-source: '[The Decoder]'
+source: The Decoder
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,7 +3,7 @@ article_id: 2026-11-14-stanford-s-open-source-memorilla-compresses-a-whole-docum
 title: Stanford's open-source Memorilla compresses a whole document collection into
   16 tokens a frozen LLM can read
 date: '2026-11-14'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/14/stanford-memorilla-memory-system-16-memory-tokens/
 url_canonical: https://www.marktechpost.com/2026/11/14/stanford-memorilla-memory-system-16-memory-tokens/
 url_status: broken

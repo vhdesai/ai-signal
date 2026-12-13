@@ -3,8 +3,8 @@ article_id: 2026-11-23-openai-and-cisco-open-source-shirudo-to-shield-running-li
 title: OpenAI and Cisco open-source Shirudo to shield running Linux systems until
   patches land
 date: '2026-11-23'
-source: '[OpenAI]; [November 24, 2026] · [WSJ Pro CyberSecurity]; [November 24, 2026]
-  · [MarkTechPost]'
+source: OpenAI]; [November 24, 2026] · [WSJ Pro CyberSecurity]; [November 24, 2026]
+  · [MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

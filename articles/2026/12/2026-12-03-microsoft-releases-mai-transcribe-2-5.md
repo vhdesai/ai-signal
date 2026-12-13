@@ -5,7 +5,7 @@ date: '2026-12-03'
 source: 'Source: Microsoft AI Blog'
 url_original: https://microsoft.ai/news/mai-transcribe-2-5/
 url_canonical: https://microsoft.ai/news/mai-transcribe-2-5/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-04_060028_Inbox_Daily AI News Digest - December
   4, 2026.md
 content_hash: 3c9d20e8d128d69c8f78993e486a5c0199913470c815726720bc661dbcfdf97c
@@ -18,9 +18,12 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-03-december-3-2026-microsoft-ai
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te
+- 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech
+- 2026-09-03-microsoft-ai-s-mai-transcribe-2-undercuts-rivals-at-0-10-per
 embedding_id: 2026-12-03-microsoft-releases-mai-transcribe-2-5
 event_name: ''
 ---
@@ -34,5 +37,5 @@ Microsoft AI's new speech-to-text model covers 65 languages, supports up to 10,0
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-12-03-december-3-2026-microsoft-ai]]
+**Related:** [[2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]] · [[2026-09-03-microsoft-ai-s-mai-transcribe-2-undercuts-rivals-at-0-10-per]]
 <!-- graph:end -->

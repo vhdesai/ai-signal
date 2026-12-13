@@ -3,8 +3,8 @@ article_id: 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-h
 title: OpenAI is running nearly 20% behind its revenue forecast, hitting AI stocks,
   as Anthropic heads into the Nasdaq-100
 date: '2026-12-04'
-source: '[The Wall Street Journal]; [December 4, 2026] · [DealBook]; [December 4,
-  2026] · [The Decoder]; [December 3, 2026] · [CNBC]'
+source: The Wall Street Journal]; [December 4, 2026] · [DealBook]; [December 4, 2026]
+  · [The Decoder]; [December 3, 2026] · [CNBC
 url_original: null
 url_canonical: null
 url_status: missing
@@ -27,11 +27,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-03-december-4-2026-the-decoder
 - 2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes
-- 2026-12-05-december-4-2026-techcrunch
-- 2026-11-30-november-30-2026-the-wall-street-journal
 - 2026-05-22-curated-executive-briefing-on-the-most-significant-developme
+- 2026-09-12-anthropic-and-openai-now-capture-89-of-ai-startup-revenues
+- 2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r
 embedding_id: 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt
 event_name: ''
 ---
@@ -45,5 +44,5 @@ The Wall Street Journal reports OpenAI's annualized revenue was about $50 billio
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-03-december-4-2026-the-decoder]] · [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes]] · [[2026-12-05-december-4-2026-techcrunch]] · [[2026-11-30-november-30-2026-the-wall-street-journal]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]]
+**Related:** [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]] · [[2026-09-12-anthropic-and-openai-now-capture-89-of-ai-startup-revenues]] · [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]]
 <!-- graph:end -->

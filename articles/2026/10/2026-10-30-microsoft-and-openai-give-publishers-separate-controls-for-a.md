@@ -3,7 +3,7 @@ article_id: 2026-10-30-microsoft-and-openai-give-publishers-separate-controls-fo
 title: Microsoft and OpenAI give publishers separate controls for AI training and
   grounding
 date: '2026-10-30'
-source: '[Microsoft Bing Blog] [October 30, 2026] · [OpenAI]'
+source: Microsoft Bing Blog] [October 30, 2026] · [OpenAI
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-30-openai-and-microsoft-give-publishers-separate-controls-for-a
-- 2026-10-30-october-30-2026-microsoft-bing-blog
 - 2026-07-15-microsoft-reportedly-trains-sales-teams-to-compete-more-dire
 - 2026-10-17-meta-removes-disputed-ai-training-language-from-business-ter
+- 2026-07-30-microsoft-is-openly-competing-with-openai-and-anthropic
 embedding_id: 2026-10-30-microsoft-and-openai-give-publishers-separate-controls-for-a
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft is adopting the shared IETF-drafted AI training preference in robots.t
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-30-openai-and-microsoft-give-publishers-separate-controls-for-a]] · [[2026-10-30-october-30-2026-microsoft-bing-blog]] · [[2026-07-15-microsoft-reportedly-trains-sales-teams-to-compete-more-dire]] · [[2026-10-17-meta-removes-disputed-ai-training-language-from-business-ter]]
+**Related:** [[2026-10-30-openai-and-microsoft-give-publishers-separate-controls-for-a]] · [[2026-07-15-microsoft-reportedly-trains-sales-teams-to-compete-more-dire]] · [[2026-10-17-meta-removes-disputed-ai-training-language-from-business-ter]] · [[2026-07-30-microsoft-is-openly-competing-with-openai-and-anthropic]]
 <!-- graph:end -->

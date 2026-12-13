@@ -3,7 +3,7 @@ article_id: 2026-11-06-meta-deploys-specialized-muse-and-meta-ai-models-with-act
 title: Meta deploys specialized Muse and Meta AI models with Active Memory and Active
   Focus
 date: '2026-11-06'
-source: '[Meta AI Research]'
+source: Meta AI Research
 url_original: null
 url_canonical: null
 url_status: missing

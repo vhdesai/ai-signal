@@ -3,7 +3,7 @@ article_id: 2026-09-24-google-nears-release-of-flagship-gemini-4-deepmind-chief-
 title: Google Nears Release of Flagship Gemini 4; DeepMind Chief Says It Could Ship
   "Much Earlier" Than Year-End
 date: '2026-09-24'
-source: The Information (Exclusive)]
+source: The Information (Exclusive)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Google+Gemini+4+DeepMind+Kavukcuoglu+release
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Google+Gemini+4+DeepMind+Kavukcuoglu+release
 url_status: broken

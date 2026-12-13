@@ -2,7 +2,7 @@
 article_id: 2026-08-10-tsmc-july-revenue-rises-44-7-year-over-year-on-ai-chip-deman
 title: TSMC July revenue rises 44.7% year over year on AI chip demand
 date: '2026-08-10'
-source: '[Quartz via Yahoo Finance]'
+source: Quartz via Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/tsmc-july-2026-revenue-jumps-110802277.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/tsmc-july-2026-revenue-jumps-110802277.html
 url_status: ok

@@ -3,8 +3,8 @@ article_id: 2026-12-07-courtroom-pressure-builds-tumbler-ridge-filings-detail-ch
 title: 'Courtroom pressure builds: Tumbler Ridge filings detail ChatGPT exchanges
   and the NYT sues SpaceXSI over Grok'
 date: '2026-12-07'
-source: '[The Wall Street Journal]; [December 8, 2026] · [NPR]; [December 8, 2026]
-  · [CNBC]; [December 8, 2026] · [The Verge]'
+source: The Wall Street Journal]; [December 8, 2026] · [NPR]; [December 8, 2026] ·
+  [CNBC]; [December 8, 2026] · [The Verge
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-08-december-8-2026-cnbc-2
 - 2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s
 - 2026-09-02-openai-faces-30-additional-lawsuits-over-the-tumbler-ridge-s
 - 2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch
 - 2026-09-21-british-columbia-sues-openai-and-sam-altman-over-the-tumbler
+- 2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai
 embedding_id: 2026-12-07-courtroom-pressure-builds-tumbler-ridge-filings-detail-chatg
 event_name: ''
 ---
@@ -42,5 +42,5 @@ A Wall Street Journal analysis found the Tumbler Ridge school shooter planned vi
 
 **Entities:** [[OpenAI]] · [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-december-8-2026-cnbc-2]] · [[2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s]] · [[2026-09-02-openai-faces-30-additional-lawsuits-over-the-tumbler-ridge-s]] · [[2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch]] · [[2026-09-21-british-columbia-sues-openai-and-sam-altman-over-the-tumbler]]
+**Related:** [[2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s]] · [[2026-09-02-openai-faces-30-additional-lawsuits-over-the-tumbler-ridge-s]] · [[2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch]] · [[2026-09-21-british-columbia-sues-openai-and-sam-altman-over-the-tumbler]] · [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai]]
 <!-- graph:end -->

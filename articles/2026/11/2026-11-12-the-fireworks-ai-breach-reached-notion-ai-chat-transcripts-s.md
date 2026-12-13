@@ -3,7 +3,7 @@ article_id: 2026-11-12-the-fireworks-ai-breach-reached-notion-ai-chat-transcript
 title: The Fireworks AI breach reached Notion AI chat transcripts, showing how inference-vendor
   incidents spread
 date: '2026-11-12'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/
 url_canonical: https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/
 url_status: ok
@@ -30,10 +30,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-10-november-10-2026-techcrunch-2
-- 2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf
-- 2026-11-12-ai-raises-the-stakes-on-both-sides-of-security-as-free-chine
 - 2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes
+- 2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf
+- 2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak
+- 2026-11-12-ai-raises-the-stakes-on-both-sides-of-security-as-free-chine
 embedding_id: 2026-11-12-the-fireworks-ai-breach-reached-notion-ai-chat-transcripts-s
 event_name: ''
 ---
@@ -47,5 +47,5 @@ Notion confirmed that attackers who breached Fireworks, after getting in through
 
 **Entities:** [[Amazon]] · [[Apple]] · [[Databricks]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Palantir]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-10-november-10-2026-techcrunch-2]] · [[2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf]] · [[2026-11-12-ai-raises-the-stakes-on-both-sides-of-security-as-free-chine]] · [[2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes]]
+**Related:** [[2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes]] · [[2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf]] · [[2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak]] · [[2026-11-12-ai-raises-the-stakes-on-both-sides-of-security-as-free-chine]]
 <!-- graph:end -->

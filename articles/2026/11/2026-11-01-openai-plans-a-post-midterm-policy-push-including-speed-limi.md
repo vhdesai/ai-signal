@@ -3,7 +3,7 @@ article_id: 2026-11-01-openai-plans-a-post-midterm-policy-push-including-speed-l
 title: OpenAI plans a post-midterm policy push, including speed limits for frontier
   systems
 date: '2026-11-01'
-source: '[Axios]'
+source: Axios
 url_original: null
 url_canonical: null
 url_status: missing

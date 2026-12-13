@@ -2,7 +2,7 @@
 article_id: 2026-10-23-aws-commitments-extend-through-2027
 title: AWS commitments extend through 2027
 date: '2026-10-23'
-source: '[Reuters]'
+source: Reuters
 url_original: https://www.reuters.com/business/retail-consumer/amazon-cloud-capacity-sold-out-through-2027-ceo-jassy-says-2026-10-23/
 url_canonical: https://www.reuters.com/business/retail-consumer/amazon-cloud-capacity-sold-out-through-2027-ceo-jassy-says-2026-10-23/
 url_status: broken

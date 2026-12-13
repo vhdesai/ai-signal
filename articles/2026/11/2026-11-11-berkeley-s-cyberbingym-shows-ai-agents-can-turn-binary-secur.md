@@ -3,7 +3,7 @@ article_id: 2026-11-11-berkeley-s-cyberbingym-shows-ai-agents-can-turn-binary-se
 title: Berkeley's CyberBinGym shows AI agents can turn binary security patches into
   working exploits
 date: '2026-11-11'
-source: '[Berkeley RDI]'
+source: Berkeley RDI
 url_original: null
 url_canonical: null
 url_status: missing

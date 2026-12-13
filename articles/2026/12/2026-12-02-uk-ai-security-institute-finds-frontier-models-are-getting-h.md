@@ -3,8 +3,8 @@ article_id: 2026-12-02-uk-ai-security-institute-finds-frontier-models-are-gettin
 title: UK AI Security Institute finds frontier models are getting harder to monitor,
   as Perplexity details fending off an autonomous AI attacker
 date: '2026-12-02'
-source: '[UK AI Security Institute]; [December 2, 2026] · [TechCrunch]; [December
-  3, 2026] · [The Decoder]'
+source: UK AI Security Institute]; [December 2, 2026] · [TechCrunch]; [December 3,
+  2026] · [The Decoder
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-03-december-2-2026-techcrunch
 - 2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder
 - 2026-11-02-uk-ai-security-institute-researcher-says-ai-models-are-getti
 - 2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker
 - 2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h
+- 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t
 embedding_id: 2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h
 event_name: ''
 ---
@@ -41,5 +41,5 @@ AISI's pre-deployment testing shows agents increasingly solve hard problems with
 
 **Entities:** [[Amazon]] · [[Perplexity]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-03-december-2-2026-techcrunch]] · [[2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder]] · [[2026-11-02-uk-ai-security-institute-researcher-says-ai-models-are-getti]] · [[2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker]] · [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]]
+**Related:** [[2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder]] · [[2026-11-02-uk-ai-security-institute-researcher-says-ai-models-are-getti]] · [[2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker]] · [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]]
 <!-- graph:end -->

@@ -3,7 +3,7 @@ article_id: 2026-11-08-co-design-bench-the-best-coding-agent-fully-completes-onl
 title: 'Co-Design Bench: the best coding agent fully completes only 26% of real-world
   change requests'
 date: '2026-11-08'
-source: '[The Decoder]'
+source: The Decoder
 url_original: null
 url_canonical: null
 url_status: missing

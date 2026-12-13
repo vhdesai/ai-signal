@@ -2,7 +2,7 @@
 article_id: 2026-09-30-deepseek-huawei-open-source-ai-chip-software-to-attack-nvidi
 title: DeepSeek + Huawei Open-Source AI Chip Software to Attack Nvidia’s CUDA Moat
 date: '2026-09-30'
-source: The New York Times / SCMP / Yahoo Finance]
+source: The New York Times / SCMP / Yahoo Finance
 url_original: https://www.scmp.com/tech/big-tech/article/3368812/deepseek-huawei-open-source-ai-chip-software-target-nvidia-cuda
 url_canonical: https://www.scmp.com/tech/big-tech/article/3368812/deepseek-huawei-open-source-ai-chip-software-target-nvidia-cuda
 url_status: broken

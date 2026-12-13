@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-24-nvidia-google-deepmind-and-embl-ebi-release-viral-protein-co
+- 2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi
 - 2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe
 - 2026-06-30-virginia-tech-s-rnabpflow-matches-alphafold-3-on-rna-structu
-- 2026-06-30-nvidia-open-sourced-a-bionemo-agent-toolkit-that-wraps-drug
 embedding_id: 2026-09-24-alphafold-database-adds-predicted-protein-complexes-for-more
 event_name: ''
 ---
@@ -38,5 +38,5 @@ AI-predicted protein complex structures for over 2,800 viruses are now openly av
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-24-nvidia-google-deepmind-and-embl-ebi-release-viral-protein-co]] · [[2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe]] · [[2026-06-30-virginia-tech-s-rnabpflow-matches-alphafold-3-on-rna-structu]] · [[2026-06-30-nvidia-open-sourced-a-bionemo-agent-toolkit-that-wraps-drug]]
+**Related:** [[2026-09-24-nvidia-google-deepmind-and-embl-ebi-release-viral-protein-co]] · [[2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi]] · [[2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe]] · [[2026-06-30-virginia-tech-s-rnabpflow-matches-alphafold-3-on-rna-structu]]
 <!-- graph:end -->

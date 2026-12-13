@@ -3,7 +3,7 @@ article_id: 2026-11-09-automattic-launches-spacefast-to-host-and-deploy-apps-bui
 title: Automattic launches Spacefast to host and deploy apps built with any coding
   agent
 date: '2026-11-09'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/09/automattic-debuts-a-platform-to-deploy-vibe-coding-apps-amid-a-changing-internet/
 url_canonical: https://techcrunch.com/2026/11/09/automattic-debuts-a-platform-to-deploy-vibe-coding-apps-amid-a-changing-internet/
 url_status: ok

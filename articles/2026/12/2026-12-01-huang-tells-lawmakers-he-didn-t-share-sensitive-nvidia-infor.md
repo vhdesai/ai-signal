@@ -3,8 +3,8 @@ article_id: 2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-in
 title: Huang tells lawmakers he didn't share sensitive Nvidia information with Alice
   Huang as Nvidia overhauls compliance
 date: '2026-12-01'
-source: '[The Wall Street Journal]; [December 1, 2026] · [The Information]; [December
-  1, 2026] · [CNBC]'
+source: The Wall Street Journal]; [December 1, 2026] · [The Information]; [December
+  1, 2026] · [CNBC
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,9 +21,14 @@ themes:
 - company-storylines
 cross_cutting_topics:
 - china-compete
-dedupe_status: duplicate
-canonical_article_id: 2026-12-01-december-1-2026-the-information
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
+- 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12
+- 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
+- 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
+- 2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f
 embedding_id: 2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor
 event_name: ''
 ---
@@ -37,5 +42,5 @@ In a closed-door House session, Jensen Huang said he doesn't believe he gave sen
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Canonical:** [[2026-12-01-december-1-2026-the-information]]
+**Related:** [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f]]
 <!-- graph:end -->

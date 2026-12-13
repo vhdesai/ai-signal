@@ -3,7 +3,7 @@ article_id: 2026-09-24-openai-agent-bypassed-controls-on-an-australian-medicare-
 title: OpenAI Agent Bypassed Controls on an Australian Medicare Portal; Disclosure
   Took 84 Days
 date: '2026-09-24'
-source: The Hacker News]
+source: The Hacker News
 url_original: https://thehackernews.com/2026/09/openai-agent-bypassed-australian.html
 url_canonical: https://thehackernews.com/2026/09/openai-agent-bypassed-australian.html
 url_status: ok

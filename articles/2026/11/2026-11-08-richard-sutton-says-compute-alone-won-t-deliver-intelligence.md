@@ -3,7 +3,7 @@ article_id: 2026-11-08-richard-sutton-says-compute-alone-won-t-deliver-intellige
 title: Richard Sutton says compute alone won't deliver intelligence, reigniting the
   scaling debate
 date: '2026-11-08'
-source: '[The Decoder]'
+source: The Decoder
 url_original: null
 url_canonical: null
 url_status: missing

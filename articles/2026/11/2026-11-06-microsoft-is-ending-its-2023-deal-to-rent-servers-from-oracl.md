@@ -2,7 +2,7 @@
 article_id: 2026-11-06-microsoft-is-ending-its-2023-deal-to-rent-servers-from-oracl
 title: Microsoft is ending its 2023 deal to rent servers from Oracle
 date: '2026-11-06'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/briefings/microsoft-ends-deal-rent-cloud-servers-oracle
 url_canonical: https://www.theinformation.com/briefings/microsoft-ends-deal-rent-cloud-servers-oracle
 url_status: broken
@@ -24,6 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste
 - 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea
+- 2026-09-26-aws-tells-engineers-to-conserve-cpu-capacity-amid-ai-compute
+- 2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google
 embedding_id: 2026-11-06-microsoft-is-ending-its-2023-deal-to-rent-servers-from-oracl
 event_name: ''
 ---
@@ -37,5 +39,5 @@ According to a person familiar with the situation, Microsoft declined to renew t
 
 **Entities:** [[Microsoft]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea]]
+**Related:** [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea]] · [[2026-09-26-aws-tells-engineers-to-conserve-cpu-capacity-amid-ai-compute]] · [[2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google]]
 <!-- graph:end -->

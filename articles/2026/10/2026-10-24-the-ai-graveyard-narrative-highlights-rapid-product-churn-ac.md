@@ -3,7 +3,7 @@ article_id: 2026-10-24-the-ai-graveyard-narrative-highlights-rapid-product-churn
 title: The AI graveyard narrative highlights rapid product churn across AI startups
   and incumbents
 date: '2026-10-24'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

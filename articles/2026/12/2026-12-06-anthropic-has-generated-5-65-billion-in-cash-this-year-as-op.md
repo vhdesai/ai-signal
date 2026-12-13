@@ -3,7 +3,7 @@ article_id: 2026-12-06-anthropic-has-generated-5-65-billion-in-cash-this-year-as
 title: Anthropic has generated $5.65 billion in cash this year as OpenAI braces for
   a $45 billion burn
 date: '2026-12-06'
-source: '[The Information]; [December 6, 2026] · [Fortune]'
+source: The Information]; [December 6, 2026] · [Fortune
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-06-december-6-2026-the-information
 - 2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen
 - 2026-06-21-both-openai-and-anthropic-are-approaching-public-markets-at
 - 2026-09-18-ft-openai-forecasts-280b-in-cumulative-cash-burn-through-203
+- 2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract
 embedding_id: 2026-12-06-anthropic-has-generated-5-65-billion-in-cash-this-year-as-op
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A review of analyst models for the newly public Anthropic finds it has already g
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-06-december-6-2026-the-information]] · [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen]] · [[2026-06-21-both-openai-and-anthropic-are-approaching-public-markets-at]] · [[2026-09-18-ft-openai-forecasts-280b-in-cumulative-cash-burn-through-203]]
+**Related:** [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen]] · [[2026-06-21-both-openai-and-anthropic-are-approaching-public-markets-at]] · [[2026-09-18-ft-openai-forecasts-280b-in-cumulative-cash-burn-through-203]] · [[2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract]]
 <!-- graph:end -->

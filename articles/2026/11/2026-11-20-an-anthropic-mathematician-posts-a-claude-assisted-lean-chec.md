@@ -3,8 +3,8 @@ article_id: 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-c
 title: An Anthropic mathematician posts a Claude-assisted, Lean-checked proof of the
   Riemann hypothesis
 date: '2026-11-20'
-source: '[The Wall Street Journal]; [November 20, 2026] · [TechCrunch]; [November
-  20, 2026] · [Scientific American]; [November 20, 2026] · [The Verge]'
+source: The Wall Street Journal]; [November 20, 2026] · [TechCrunch]; [November 20,
+  2026] · [Scientific American]; [November 20, 2026] · [The Verge
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,7 +24,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri
-- 2026-11-20-november-20-2026-scientific-american
 - 2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp
 - 2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th
 - 2026-12-05-clay-institute-holds-off-on-millennium-prize-money-for-the-c
@@ -41,5 +40,5 @@ Anthropic mathematician Levent Alpöge released a proof of the 167-year-old Riem
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-20-november-20-2026-scientific-american]] · [[2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp]] · [[2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th]] · [[2026-12-05-clay-institute-holds-off-on-millennium-prize-money-for-the-c]]
+**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp]] · [[2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th]] · [[2026-12-05-clay-institute-holds-off-on-millennium-prize-money-for-the-c]]
 <!-- graph:end -->

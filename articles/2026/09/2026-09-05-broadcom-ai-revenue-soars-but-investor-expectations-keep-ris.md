@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-09-02-broadcom-s-ai-revenue-surge-reinforces-the-non-gpu-infrastru
 - 2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui
 - 2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai
-- 2026-06-15-inside-broadcom-s-bold-move-to-boost-demand-for-its-ai-chips
-- 2026-10-12-intel-and-broadcom-warn-capital-costs-could-become-an-ai-bot
+- 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs
+- 2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo
 embedding_id: 2026-09-05-broadcom-ai-revenue-soars-but-investor-expectations-keep-ris
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Yahoo Finance highlighted Broadcom's AI revenue momentum while noting that Wall 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-02-broadcom-s-ai-revenue-surge-reinforces-the-non-gpu-infrastru]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]] · [[2026-06-15-inside-broadcom-s-bold-move-to-boost-demand-for-its-ai-chips]] · [[2026-10-12-intel-and-broadcom-warn-capital-costs-could-become-an-ai-bot]]
+**Related:** [[2026-09-02-broadcom-s-ai-revenue-surge-reinforces-the-non-gpu-infrastru]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]] · [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs]] · [[2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo]]
 <!-- graph:end -->

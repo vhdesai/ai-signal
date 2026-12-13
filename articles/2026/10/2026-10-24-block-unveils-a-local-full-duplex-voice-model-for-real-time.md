@@ -2,7 +2,7 @@
 article_id: 2026-10-24-block-unveils-a-local-full-duplex-voice-model-for-real-time
 title: Block unveils a local full-duplex voice model for real-time interaction
 date: '2026-10-24'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

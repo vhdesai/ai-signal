@@ -2,7 +2,7 @@
 article_id: 2026-08-04-anthropic-signs-six-year-10b-compute-deal-with-nvidia-backed
 title: Anthropic signs six-year, $10B compute deal with Nvidia-backed Volta Infra
 date: '2026-08-04'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/04/anthropic-signs-10-billion-deal-with-ai-cloud-startup-volta/
 url_canonical: https://techcrunch.com/2026/08/04/anthropic-signs-10-billion-deal-with-ai-cloud-startup-volta/
 url_status: ok

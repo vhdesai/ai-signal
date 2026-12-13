@@ -3,7 +3,7 @@ article_id: 2026-11-30-anthropic-delays-pretraining-its-next-frontier-model-by-a
 title: Anthropic delays pretraining its next frontier model by at least six weeks
   and proposes rules for frontier-AI laws
 date: '2026-11-30'
-source: '[Anadolu Agency]; [November 30, 2026] · [Axios]'
+source: Anadolu Agency]; [November 30, 2026] · [Axios
 url_original: null
 url_canonical: null
 url_status: missing

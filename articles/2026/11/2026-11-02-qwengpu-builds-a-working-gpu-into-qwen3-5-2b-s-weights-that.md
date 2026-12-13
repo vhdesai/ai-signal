@@ -3,7 +3,7 @@ article_id: 2026-11-02-qwengpu-builds-a-working-gpu-into-qwen3-5-2b-s-weights-th
 title: qwenGPU builds a working GPU into Qwen3.5-2B's weights that runs real CUDA
   code
 date: '2026-11-02'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/01/qwengpu-simt-gpu-compiled-into-qwen3-5-2b-weights-runs-cuda/
 url_canonical: https://www.marktechpost.com/2026/11/01/qwengpu-simt-gpu-compiled-into-qwen3-5-2b-weights-runs-cuda/
 url_status: broken

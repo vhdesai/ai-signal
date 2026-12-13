@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-18-rokid-opens-fully-self-service-ai-glasses-flagship-store-in
+- 2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa
 - 2026-10-18-product-rokid-opens-fully-self-service-ai-glasses-retail-sto
 - 2026-05-19-google-i-o-2026-gemini-3-5-flash-and-the-agentic-layer
 - 2026-05-18-google-i-o-eve-gemini-intelligence-android-xr-smart-glasses
@@ -37,5 +38,5 @@ Rokid, a global smart eyewear manufacturer, announced it will integrate Google's
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-18-rokid-opens-fully-self-service-ai-glasses-flagship-store-in]] · [[2026-10-18-product-rokid-opens-fully-self-service-ai-glasses-retail-sto]] · [[2026-05-19-google-i-o-2026-gemini-3-5-flash-and-the-agentic-layer]] · [[2026-05-18-google-i-o-eve-gemini-intelligence-android-xr-smart-glasses]]
+**Related:** [[2026-10-18-rokid-opens-fully-self-service-ai-glasses-flagship-store-in]] · [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa]] · [[2026-10-18-product-rokid-opens-fully-self-service-ai-glasses-retail-sto]] · [[2026-05-19-google-i-o-2026-gemini-3-5-flash-and-the-agentic-layer]] · [[2026-05-18-google-i-o-eve-gemini-intelligence-android-xr-smart-glasses]]
 <!-- graph:end -->

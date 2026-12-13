@@ -3,7 +3,7 @@ article_id: 2026-12-01-enterprises-turn-down-anthropic-and-openai-requests-to-sh
 title: Enterprises turn down Anthropic and OpenAI requests to share their internal
   data
 date: '2026-12-01'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

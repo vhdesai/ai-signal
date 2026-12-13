@@ -26,8 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-13-eu-forces-meta-to-readmit-chatgpt-to-whatsapp-as-ai-distribu
 - 2026-06-26-chatgpt-expands-personal-finance-and-dictation-and-retires-g
+- 2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai
 - 2026-11-23-gpt-6-2-sol-expands-into-chatgpt-as-model-migration-approach
-- 2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc
 embedding_id: 2026-07-14-chatgpt-returns-to-whatsapp-in-the-eu-after-brussels-forces
 event_name: ''
 ---
@@ -41,5 +41,5 @@ OpenAI re-enabled ChatGPT inside WhatsApp across the European Economic Area — 
 
 **Entities:** [[Meta]] · [[Microsoft]] · [[OpenAI]] · [[Perplexity]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-07-13-eu-forces-meta-to-readmit-chatgpt-to-whatsapp-as-ai-distribu]] · [[2026-06-26-chatgpt-expands-personal-finance-and-dictation-and-retires-g]] · [[2026-11-23-gpt-6-2-sol-expands-into-chatgpt-as-model-migration-approach]] · [[2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc]]
+**Related:** [[2026-07-13-eu-forces-meta-to-readmit-chatgpt-to-whatsapp-as-ai-distribu]] · [[2026-06-26-chatgpt-expands-personal-finance-and-dictation-and-retires-g]] · [[2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai]] · [[2026-11-23-gpt-6-2-sol-expands-into-chatgpt-as-model-migration-approach]]
 <!-- graph:end -->

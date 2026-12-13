@@ -3,7 +3,7 @@ article_id: 2026-11-10-google-deepmind-s-alphaproof-code-mathematically-proves-t
 title: Google DeepMind's AlphaProof Code mathematically proves the security of Signal's
   encryption code
 date: '2026-11-10'
-source: '[Google DeepMind Blog]'
+source: Google DeepMind Blog
 url_original: https://deepmind.google/blog/introducing-alphaproof-code/
 url_canonical: https://deepmind.google/blog/introducing-alphaproof-code/
 url_status: ok

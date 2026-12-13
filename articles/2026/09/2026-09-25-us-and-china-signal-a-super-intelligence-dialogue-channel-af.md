@@ -3,7 +3,7 @@ article_id: 2026-09-25-us-and-china-signal-a-super-intelligence-dialogue-channel
 title: US and China Signal a "Super-Intelligence" Dialogue Channel After the Trump–Xi
   Summit
 date: '2026-09-25'
-source: Axios]
+source: Axios
 url_original: null
 url_canonical: null
 url_status: missing

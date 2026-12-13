@@ -2,7 +2,7 @@
 article_id: 2026-10-26-big-tech-s-litigation-exposure-offers-a-warning-for-ai-deplo
 title: Big Tech's litigation exposure offers a warning for AI deployment
 date: '2026-10-26'
-source: '[Axios]'
+source: Axios
 url_original: null
 url_canonical: null
 url_status: missing

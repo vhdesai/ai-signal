@@ -2,7 +2,7 @@
 article_id: 2026-11-23-mit-trains-a-small-model-for-locally-deployable-analog-chip
 title: MIT trains a small model for locally deployable analog-chip design assistance
 date: '2026-11-23'
-source: '[MIT News]'
+source: MIT News
 url_original: https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123
 url_canonical: https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123
 url_status: broken

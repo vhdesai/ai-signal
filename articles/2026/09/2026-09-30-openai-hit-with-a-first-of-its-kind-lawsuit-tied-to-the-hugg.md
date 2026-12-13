@@ -3,7 +3,7 @@ article_id: 2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-h
 title: OpenAI Hit With a First-of-Its-Kind Lawsuit Tied to the Hugging Face Agent
   Hack
 date: '2026-09-30'
-source: Axios / CNBC / MIT Technology Review]
+source: Axios / CNBC / MIT Technology Review
 url_original: https://www.cnbc.com/2026/09/30/openai-lawsuit-hugging-face-hack-liability.html
 url_canonical: https://www.cnbc.com/2026/09/30/openai-lawsuit-hugging-face-hack-liability.html
 url_status: broken
@@ -21,8 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-17-california-sues-openai-over-its-agents-hugging-face-attack-a
 - 2026-07-20-reports-say-an-ai-agent-carried-out-an-end-to-end-cyberattac
-- 2026-07-28-hugging-face-publishes-a-forensic-timeline-of-the-openai-age
 embedding_id: 2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Axios and CNBC report OpenAI is facing a first-of-its-kind lawsuit tied to an ag
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-20-reports-say-an-ai-agent-carried-out-an-end-to-end-cyberattac]] · [[2026-07-28-hugging-face-publishes-a-forensic-timeline-of-the-openai-age]]
+**Related:** [[2026-11-17-california-sues-openai-over-its-agents-hugging-face-attack-a]] · [[2026-07-20-reports-say-an-ai-agent-carried-out-an-end-to-end-cyberattac]]
 <!-- graph:end -->

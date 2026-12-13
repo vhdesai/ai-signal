@@ -3,8 +3,8 @@ article_id: 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-en
 title: OpenAI joins Anthropic's call to pace AI but offers no enforcement, as critics
   cry "regulatory capture"
 date: '2026-11-30'
-source: '[TechCrunch]; [December 1, 2026] · [DealBook]; [December 1, 2026] · [Business
-  Insider]; [December 1, 2026] · [POLITICO Europe]'
+source: TechCrunch]; [December 1, 2026] · [DealBook]; [December 1, 2026] · [Business
+  Insider]; [December 1, 2026] · [POLITICO Europe
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,11 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-01-december-1-2026-business-insider
 - 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
 - 2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing
 - 2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an
 - 2026-09-12-amodei-publishes-pace-the-frontier-plan-altman-musk-and-hass
+- 2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6
 embedding_id: 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Hours after Dario Amodei's essay calling for legislated "speed limits" on self-i
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-01-december-1-2026-business-insider]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]] · [[2026-09-12-amodei-publishes-pace-the-frontier-plan-altman-musk-and-hass]]
+**Related:** [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]] · [[2026-09-12-amodei-publishes-pace-the-frontier-plan-altman-musk-and-hass]] · [[2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6]]
 <!-- graph:end -->

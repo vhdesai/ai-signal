@@ -3,7 +3,7 @@ article_id: 2026-09-22-trump-announces-an-ai-force-signals-new-ai-czar-to-coordi
 title: Trump Announces an "AI Force," Signals New AI Czar to Coordinate Federal AI
   Policy
 date: '2026-09-22'
-source: The Wall Street Journal]
+source: The Wall Street Journal
 url_original: https://www.wsj.com/tech/ai/trump-announces-an-ai-force-after-industry-sounded-alarm-7c189b8f
 url_canonical: https://www.wsj.com/tech/ai/trump-announces-an-ai-force-after-industry-sounded-alarm-7c189b8f
 url_status: broken

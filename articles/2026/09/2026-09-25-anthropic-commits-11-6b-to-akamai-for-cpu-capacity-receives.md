@@ -3,7 +3,7 @@ article_id: 2026-09-25-anthropic-commits-11-6b-to-akamai-for-cpu-capacity-receiv
 title: Anthropic Commits $11.6B to Akamai for CPU Capacity, Receives a Warrant for
   Up to 5% of the Supplier
 date: '2026-09-25'
-source: Forbes]
+source: Forbes
 url_original: https://www.forbes.com/sites/jonmarkman/2026/09/25/anthropic-signs-116-billion-seven-year-cpu-deal-with-akamai/
 url_canonical: https://www.forbes.com/sites/jonmarkman/2026/09/25/anthropic-signs-116-billion-seven-year-cpu-deal-with-akamai/
 url_status: broken

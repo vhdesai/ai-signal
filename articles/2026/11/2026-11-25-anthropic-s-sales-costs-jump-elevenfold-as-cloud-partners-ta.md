@@ -3,7 +3,7 @@ article_id: 2026-11-25-anthropic-s-sales-costs-jump-elevenfold-as-cloud-partners
 title: Anthropic's sales costs jump elevenfold as cloud partners take a big cut of
   its revenue
 date: '2026-11-25'
-source: '[DealBook]; [November 25, 2026] · [The Information]'
+source: DealBook]; [November 25, 2026] · [The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,8 +25,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-25-november-25-2026-dealbook
 - 2026-11-11-anthropic-s-roadshow-filing-adds-10-billion-of-microsoft-and
+- 2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract
 - 2026-08-15-anthropic-posts-11-5b-q2-revenue-and-its-first-profitable-qu
 embedding_id: 2026-11-25-anthropic-s-sales-costs-jump-elevenfold-as-cloud-partners-ta
 event_name: ''
@@ -41,5 +41,5 @@ Anthropic's sales and marketing expenses jumped more than elevenfold to $6.6 bil
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-25-november-25-2026-dealbook]] · [[2026-11-11-anthropic-s-roadshow-filing-adds-10-billion-of-microsoft-and]] · [[2026-08-15-anthropic-posts-11-5b-q2-revenue-and-its-first-profitable-qu]]
+**Related:** [[2026-11-11-anthropic-s-roadshow-filing-adds-10-billion-of-microsoft-and]] · [[2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract]] · [[2026-08-15-anthropic-posts-11-5b-q2-revenue-and-its-first-profitable-qu]]
 <!-- graph:end -->

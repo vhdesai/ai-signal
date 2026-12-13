@@ -3,7 +3,7 @@ article_id: 2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-s
 title: Google's new rules for AI agents in Gmail and Workspace spark a backlash from
   customers and developers
 date: '2026-11-28'
-source: '[The Information]; [November 29, 2026] · [The Information]'
+source: The Information]; [November 29, 2026] · [The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-29-november-28-2026-the-information
+- 2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it
 - 2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch
 - 2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa
-- 2026-12-09-december-9-2026-cnbc
+- 2026-12-03-gemini-api-lets-developers-change-an-agent-s-rules-and-tools
 embedding_id: 2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Two days before Thanksgiving, Google unveiled controls that will require AI agen
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-29-november-28-2026-the-information]] · [[2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch]] · [[2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa]] · [[2026-12-09-december-9-2026-cnbc]]
+**Related:** [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it]] · [[2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch]] · [[2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa]] · [[2026-12-03-gemini-api-lets-developers-change-an-agent-s-rules-and-tools]]
 <!-- graph:end -->

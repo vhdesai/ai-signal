@@ -3,7 +3,7 @@ article_id: 2026-11-08-nvidia-s-board-opens-an-independent-investigation-after-r
 title: Nvidia's board opens an independent investigation after reports that Jensen
   Huang was targeted by Chinese intelligence
 date: '2026-11-08'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/
 url_canonical: https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/
 url_status: ok
@@ -21,7 +21,7 @@ themes:
 cross_cutting_topics:
 - china-compete
 dedupe_status: duplicate
-canonical_article_id: 2026-11-08-november-9-2026-wall-street-journal-wsj-politics
+canonical_article_id: 2026-11-08-nvidia-opens-an-independent-board-review-into-reported-forei
 related_article_ids: []
 embedding_id: 2026-11-08-nvidia-s-board-opens-an-independent-investigation-after-repo
 event_name: ''
@@ -36,5 +36,5 @@ On Sunday, Nvidia's board said independent directors and outside counsel will re
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Canonical:** [[2026-11-08-november-9-2026-wall-street-journal-wsj-politics]]
+**Canonical:** [[2026-11-08-nvidia-opens-an-independent-board-review-into-reported-forei]]
 <!-- graph:end -->

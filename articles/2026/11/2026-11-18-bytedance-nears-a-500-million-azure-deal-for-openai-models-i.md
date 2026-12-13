@@ -2,7 +2,7 @@
 article_id: 2026-11-18-bytedance-nears-a-500-million-azure-deal-for-openai-models-i
 title: ByteDance nears a $500 million Azure deal for OpenAI models, irking OpenAI
 date: '2026-11-18'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=ByteDance+Microsoft+OpenAI
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=ByteDance+Microsoft+OpenAI
 url_status: broken

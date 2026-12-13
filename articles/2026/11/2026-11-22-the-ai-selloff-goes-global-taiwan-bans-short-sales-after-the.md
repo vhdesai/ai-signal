@@ -3,8 +3,8 @@ article_id: 2026-11-22-the-ai-selloff-goes-global-taiwan-bans-short-sales-after-
 title: 'The AI selloff goes global: Taiwan bans short sales after the Taiex''s worst
   week since 1991 as Chinese AI stocks shed $1.7 trillion'
 date: '2026-11-22'
-source: '[The Next Web]; [November 21, 2026] · [Investing.com]; [November 22, 2026]
-  · [The Tactical Allocation Letter]'
+source: The Next Web]; [November 21, 2026] · [Investing.com]; [November 22, 2026]
+  · [The Tactical Allocation Letter
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,9 +21,13 @@ themes:
 - company-storylines
 cross_cutting_topics:
 - china-compete
-dedupe_status: duplicate
-canonical_article_id: 2026-11-22-november-21-2026-investing-com
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-09-14-global-ai-stocks-sell-off-after-lab-ceos-jointly-urge-a-slow
+- 2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a
+- 2026-11-16-nvidia-s-open-checkbook-era-is-ending-as-its-slump-rattles-a
+- 2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s
 embedding_id: 2026-11-22-the-ai-selloff-goes-global-taiwan-bans-short-sales-after-the
 event_name: ''
 ---
@@ -37,5 +41,5 @@ Taiwan's Financial Supervisory Commission banned short selling of local stocks b
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Canonical:** [[2026-11-22-november-21-2026-investing-com]]
+**Related:** [[2026-09-14-global-ai-stocks-sell-off-after-lab-ceos-jointly-urge-a-slow]] · [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a]] · [[2026-11-16-nvidia-s-open-checkbook-era-is-ending-as-its-slump-rattles-a]] · [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s]]
 <!-- graph:end -->

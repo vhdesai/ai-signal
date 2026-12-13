@@ -2,7 +2,7 @@
 article_id: 2026-08-10-discovered-materials-raises-9m-to-point-ai-agent-swarms-at-c
 title: Discovered Materials raises $9M to point AI agent swarms at cooler chip materials
 date: '2026-08-10'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/10/discovered-materials-is-playing-ai-whack-a-mole-to-hunt-cooler-chips/
 url_canonical: https://techcrunch.com/2026/08/10/discovered-materials-is-playing-ai-whack-a-mole-to-hunt-cooler-chips/
 url_status: ok

@@ -3,7 +3,7 @@ article_id: 2026-10-01-senate-hearing-weighs-threats-from-unrestrained-ai-agents
 title: Senate Hearing Weighs Threats From Unrestrained AI Agents After OpenAI’s UN-Website
   Incident
 date: '2026-10-01'
-source: Tech Policy Press / Al Jazeera]
+source: Tech Policy Press / Al Jazeera
 url_original: https://www.aljazeera.com/news/2026/10/01/openai-reviewing-canada-government-agent-hack-attempt
 url_canonical: https://www.aljazeera.com/news/2026/10/01/openai-reviewing-canada-government-agent-hack-attempt
 url_status: broken
@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face
 - 2026-09-11-senators-from-both-parties-question-openai-over-the-hugging
 - 2026-09-23-september-24-2026
-- 2026-11-16-california-attorney-general-november-16-2026
+- 2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg
 embedding_id: 2026-10-01-senate-hearing-weighs-threats-from-unrestrained-ai-agents-af
 event_name: ''
 ---
@@ -40,5 +40,5 @@ A Senate hearing convened to weigh systemic threats from unrestrained AI agents 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face]] · [[2026-09-11-senators-from-both-parties-question-openai-over-the-hugging]] · [[2026-09-23-september-24-2026]] · [[2026-11-16-california-attorney-general-november-16-2026]]
+**Related:** [[2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face]] · [[2026-09-11-senators-from-both-parties-question-openai-over-the-hugging]] · [[2026-09-23-september-24-2026]] · [[2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-08-02-openai-materially-updates-gpt-live-with-audio-watermarking-c
 title: OpenAI materially updates GPT-Live with audio watermarking context
 date: '2026-08-02'
-source: '**Citation:** [Updated August 2, 2026]'
+source: '**Citation:** [Updated August 2, 2026'
 url_original: null
 url_canonical: null
 url_status: missing

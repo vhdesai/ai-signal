@@ -2,7 +2,7 @@
 article_id: 2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows
 title: Five MIT faculty named 2026 Schmidt Sciences AI2050 Fellows
 date: '2026-10-30'
-source: '[MIT News]'
+source: MIT News
 url_original: https://news.mit.edu/2026/mit-affiliates-named-schmidt-sciences-ai2050-fellows-1030
 url_canonical: https://news.mit.edu/2026/mit-affiliates-named-schmidt-sciences-ai2050-fellows-1030
 url_status: broken

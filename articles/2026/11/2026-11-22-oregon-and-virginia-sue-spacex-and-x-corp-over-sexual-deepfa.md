@@ -2,7 +2,7 @@
 article_id: 2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa
 title: Oregon and Virginia sue SpaceX and X Corp over sexual deepfakes made with Grok
 date: '2026-11-22'
-source: '[WIRED]; [November 23, 2026] · [Office of the Attorney General of Virginia]'
+source: WIRED]; [November 23, 2026] · [Office of the Attorney General of Virginia
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-22-oregon-and-virginia-sue-spacex-and-x-over-sexual-deepfakes-m
-- 2026-11-23-november-22-2026-wired
 - 2026-11-23-virginia-and-oregon-announce-lawsuits-over-grok-image-genera
 - 2026-11-23-oregon-and-virginia-sue-spacex-and-x-over-grok-sexual-deepfa
+- 2026-08-15-fourth-plaintiff-joins-federal-class-action-over-grok-genera
 embedding_id: 2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The attorneys general of Oregon and Virginia sued SpaceX, which acquired xAI in 
 
 **Entities:** [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]]
-**Related:** [[2026-11-22-oregon-and-virginia-sue-spacex-and-x-over-sexual-deepfakes-m]] · [[2026-11-23-november-22-2026-wired]] · [[2026-11-23-virginia-and-oregon-announce-lawsuits-over-grok-image-genera]] · [[2026-11-23-oregon-and-virginia-sue-spacex-and-x-over-grok-sexual-deepfa]]
+**Related:** [[2026-11-22-oregon-and-virginia-sue-spacex-and-x-over-sexual-deepfakes-m]] · [[2026-11-23-virginia-and-oregon-announce-lawsuits-over-grok-image-genera]] · [[2026-11-23-oregon-and-virginia-sue-spacex-and-x-over-grok-sexual-deepfa]] · [[2026-08-15-fourth-plaintiff-joins-federal-class-action-over-grok-genera]]
 <!-- graph:end -->

@@ -3,7 +3,7 @@ article_id: 2026-11-22-google-s-ai-search-features-slow-its-ad-growth-and-the-pa
 title: Google's AI search features slow its ad growth, and the pain spreads to Apple
   and Reddit
 date: '2026-11-22'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

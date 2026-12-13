@@ -3,7 +3,7 @@ article_id: 2026-11-30-ex-apple-chip-architects-nuvacore-hits-a-2-2-billion-valu
 title: Ex-Apple chip architects' Nuvacore hits a $2.2 billion valuation to build CPUs
   for the agent era
 date: '2026-11-30'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

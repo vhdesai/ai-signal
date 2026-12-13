@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk
-- 2026-12-08-december-8-2026-gov-uk
+- 2026-12-09-uk-competition-regulator-investigates-meta-for-blocking-riva
 - 2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr
 - 2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors
 - 2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate
@@ -38,5 +38,5 @@ The UK government opened a seven-week consultation on covering chatbots that do 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk]] · [[2026-12-08-december-8-2026-gov-uk]] · [[2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]] · [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate]]
+**Related:** [[2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk]] · [[2026-12-09-uk-competition-regulator-investigates-meta-for-blocking-riva]] · [[2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]] · [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate]]
 <!-- graph:end -->

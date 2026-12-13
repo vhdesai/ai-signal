@@ -2,7 +2,7 @@
 article_id: 2026-11-20-databricks-seeks-a-225-billion-valuation-as-private-ai-money
 title: Databricks seeks a $225 billion valuation as private AI money keeps flowing
 date: '2026-11-20'
-source: '[The Wall Street Journal]; [November 21, 2026] · [PitchBook]'
+source: The Wall Street Journal]; [November 21, 2026] · [PitchBook
 url_original: null
 url_canonical: null
 url_status: missing

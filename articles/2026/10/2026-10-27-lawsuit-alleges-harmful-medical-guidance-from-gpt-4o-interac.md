@@ -2,7 +2,7 @@
 article_id: 2026-10-27-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-interac
 title: Lawsuit alleges harmful medical guidance from GPT-4o interactions
 date: '2026-10-27'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/
 url_canonical: https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/
 url_status: ok

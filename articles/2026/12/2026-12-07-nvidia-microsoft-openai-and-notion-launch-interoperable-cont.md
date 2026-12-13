@@ -3,8 +3,8 @@ article_id: 2026-12-07-nvidia-microsoft-openai-and-notion-launch-interoperable-c
 title: Nvidia, Microsoft, OpenAI and Notion launch "Interoperable Context" as AWS
   bets on guardrails for rogue agents
 date: '2026-12-07'
-source: '[The Verge]; [December 7, 2026] · [SiliconANGLE]; [December 9, 2026] · [The
-  Information]'
+source: The Verge]; [December 7, 2026] · [SiliconANGLE]; [December 9, 2026] · [The
+  Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -27,7 +27,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-09-december-7-2026-siliconangle
 - 2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age
 - 2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co
 - 2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl
@@ -44,5 +43,5 @@ Nvidia, Microsoft, OpenAI and Notion formed an initiative to let files, instruct
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-december-7-2026-siliconangle]] · [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age]] · [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co]] · [[2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl]]
+**Related:** [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age]] · [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co]] · [[2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl]]
 <!-- graph:end -->

@@ -3,8 +3,8 @@ article_id: 2026-12-02-sanders-declares-ai-a-national-emergency-as-schiff-unveil
 title: Sanders declares AI a "national emergency" as Schiff unveils a bill to put
   safety monitors inside AI labs
 date: '2026-12-02'
-source: '[TechCrunch]; [December 2, 2026] · [The Guardian]; [December 3, 2026] · [Bloomberg
-  Government]'
+source: TechCrunch]; [December 2, 2026] · [The Guardian]; [December 3, 2026] · [Bloomberg
+  Government
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,9 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-03-december-2-2026-the-guardian
-- 2026-12-02-december-1-2026-dealbook
+- 2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate
 - 2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig
+- 2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the
+- 2026-09-04-u-s-lawmakers-propose-a-permanent-ban-on-artificial-superint
+- 2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections
 embedding_id: 2026-12-02-sanders-declares-ai-a-national-emergency-as-schiff-unveils-a
 event_name: ''
 ---
@@ -40,5 +42,5 @@ In a Senate floor speech, Bernie Sanders called for legislation that pauses adva
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-03-december-2-2026-the-guardian]] · [[2026-12-02-december-1-2026-dealbook]] · [[2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig]]
+**Related:** [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]] · [[2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-09-04-u-s-lawmakers-propose-a-permanent-ban-on-artificial-superint]] · [[2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-11-01-aramco-takes-49-of-humain-to-fund-saudi-arabia-s-3-gigawatt
 title: Aramco takes 49% of HUMAIN to fund Saudi Arabia's 3-gigawatt AI compute plan
 date: '2026-11-01'
-source: '[Aramco]'
+source: Aramco
 url_original: null
 url_canonical: null
 url_status: missing

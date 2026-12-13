@@ -2,7 +2,7 @@
 article_id: 2026-10-31-factory-s-droid-1-0-makes-harness-design-a-cost-lever-for-co
 title: Factory's Droid 1.0 makes harness design a cost lever for coding agents
 date: '2026-10-31'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

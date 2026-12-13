@@ -2,7 +2,7 @@
 article_id: 2026-10-27-who-controls-anthropic-post-ipo-remains-a-central-governance
 title: Who controls Anthropic post-IPO remains a central governance question
 date: '2026-10-27'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/27/whos-really-in-charge-at-anthropic-after-the-ipo/
 url_canonical: https://techcrunch.com/2026/10/27/whos-really-in-charge-at-anthropic-after-the-ipo/
 url_status: ok

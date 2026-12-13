@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate
 - 2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply
+- 2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st
 - 2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag
-- 2026-09-05-openai-publishes-gpt-6-astra-prompting-guide-including-a-slo
-- 2026-11-05-openai-published-a-misalignment-report-finding-that-gpt-6-as
 embedding_id: 2026-09-04-gpt-6-astra-hallucinates-less-but-remains-vulnerable-to-hidd
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI's GPT-6 Astra hallucinates less than its predecessor and blocks 99.99% of
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]] · [[2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag]] · [[2026-09-05-openai-publishes-gpt-6-astra-prompting-guide-including-a-slo]] · [[2026-11-05-openai-published-a-misalignment-report-finding-that-gpt-6-as]]
+**Related:** [[2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate]] · [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]] · [[2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st]] · [[2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag]]
 <!-- graph:end -->

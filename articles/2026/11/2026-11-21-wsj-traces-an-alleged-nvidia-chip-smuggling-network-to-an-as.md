@@ -3,7 +3,7 @@ article_id: 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an
 title: WSJ traces an alleged Nvidia chip-smuggling network to an associate of Alice
   Huang
 date: '2026-11-21'
-source: '[The Wall Street Journal]; [November 21, 2026] · [The New York Times]'
+source: The Wall Street Journal]; [November 21, 2026] · [The New York Times
 url_original: null
 url_canonical: null
 url_status: missing
@@ -20,9 +20,14 @@ themes:
 - policy-regulation
 cross_cutting_topics:
 - china-compete
-dedupe_status: duplicate
-canonical_article_id: 2026-11-21-november-21-2026-the-wall-street-journal
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
+- 2026-10-02-us-arrests-man-for-smuggling-nvidia-chips-to-china-bloomberg
+- 2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i
+- 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
+- 2026-05-21-taiwan-prosecutors-investigate-three-over-alleged-nvidia-chi
 embedding_id: 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
 event_name: ''
 ---
@@ -36,5 +41,5 @@ A Wall Street Journal investigation identifies Li Ming, a Chinese national in Si
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Canonical:** [[2026-11-21-november-21-2026-the-wall-street-journal]]
+**Related:** [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-10-02-us-arrests-man-for-smuggling-nvidia-chips-to-china-bloomberg]] · [[2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-05-21-taiwan-prosecutors-investigate-three-over-alleged-nvidia-chi]]
 <!-- graph:end -->

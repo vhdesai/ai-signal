@@ -3,7 +3,7 @@ article_id: 2026-10-29-carnegie-mellon-to-host-hugging-face-protostar-challenge-
 title: Carnegie Mellon to host Hugging Face ProtoStar Challenge on AI-ready scientific
   data
 date: '2026-10-29'
-source: '[Carnegie Mellon University News]'
+source: Carnegie Mellon University News
 url_original: https://www.cmu.edu/news/stories/archives/2026/october/cmu-to-host-challenge-to-put-scientific-data-to-work-with-ai
 url_canonical: https://www.cmu.edu/news/stories/archives/2026/october/cmu-to-host-challenge-to-put-scientific-data-to-work-with-ai
 url_status: ok

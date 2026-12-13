@@ -3,7 +3,7 @@ article_id: 2026-10-22-mit-introduces-design-software-for-embedding-sensing-into
 title: MIT introduces design software for embedding sensing into everyday fabricated
   objects
 date: '2026-10-22'
-source: '[MIT News]'
+source: MIT News
 url_original: https://news.mit.edu/2026/design-software-reimagines-everyday-objects-as-self-aware-devices-1022
 url_canonical: https://news.mit.edu/2026/design-software-reimagines-everyday-objects-as-self-aware-devices-1022
 url_status: broken

@@ -3,7 +3,7 @@ article_id: 2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldw
 title: Google rolls out Gemini agent and "minis" co-workers worldwide, with Claude
   inside, to challenge Copilot Cowork
 date: '2026-12-09'
-source: '[CNBC]; [December 9, 2026] · [The Verge]'
+source: CNBC]; [December 9, 2026] · [The Verge
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,7 +24,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-09-december-9-2026-cnbc
+canonical_article_id: 2026-12-09-google-opens-its-gemini-work-agent-to-businesses-worldwide-a
 related_article_ids: []
 embedding_id: 2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide
 event_name: ''
@@ -39,5 +39,5 @@ Google began a global rollout of its Gemini agent for work and introduced "minis
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Microsoft]] · [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-12-09-december-9-2026-cnbc]]
+**Canonical:** [[2026-12-09-google-opens-its-gemini-work-agent-to-businesses-worldwide-a]]
 <!-- graph:end -->

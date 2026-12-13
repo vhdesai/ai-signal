@@ -3,7 +3,7 @@ article_id: 2026-11-13-mit-s-ai-copilot-for-structural-design-asks-engineers-for
 title: MIT's AI "copilot" for structural design asks engineers for feedback while
   it optimizes
 date: '2026-11-13'
-source: '[MIT News]'
+source: MIT News
 url_original: https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113
 url_canonical: https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113
 url_status: broken

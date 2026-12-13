@@ -2,7 +2,7 @@
 article_id: 2026-10-22-anthropic-introduces-claude-duet-for-professional-agent-work
 title: Anthropic introduces Claude Duet for professional agent workflows
 date: '2026-10-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/22/claude-duet-app-is-anthropics-bet-on-agents/
 url_canonical: https://techcrunch.com/2026/10/22/claude-duet-app-is-anthropics-bet-on-agents/
 url_status: ok
@@ -21,9 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-anthropic-s-claude-duet-work-agent-leaves-research-preview-a
 - 2026-10-21-anthropic-opens-claude-duet-waitlist-preview-for-proactive-t
+- 2026-12-10-claude-duet-exits-research-preview-with-no-waitlist
 - 2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag
-- 2026-07-07-anthropic-brings-claude-cowork-to-mobile-and-web
 embedding_id: 2026-10-22-anthropic-introduces-claude-duet-for-professional-agent-work
 event_name: ''
 ---
@@ -37,5 +38,5 @@ TechCrunch reports Anthropic launched Claude Duet in research preview for Pro an
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-21-anthropic-opens-claude-duet-waitlist-preview-for-proactive-t]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]] · [[2026-07-07-anthropic-brings-claude-cowork-to-mobile-and-web]]
+**Related:** [[2026-12-10-anthropic-s-claude-duet-work-agent-leaves-research-preview-a]] · [[2026-10-21-anthropic-opens-claude-duet-waitlist-preview-for-proactive-t]] · [[2026-12-10-claude-duet-exits-research-preview-with-no-waitlist]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-11-01-anthropic-s-s-1-locks-in-founder-control-and-unusual-equity
 title: Anthropic's S-1 locks in founder control and unusual equity-based giving
 date: '2026-11-01'
-source: '[PitchBook] [November 1, 2026] · [Business Insider]'
+source: PitchBook] [November 1, 2026] · [Business Insider
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,8 +22,7 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-11-01-anthropic-s-ipo-filing-commits-founder-stock-and-company-equ
-related_article_ids:
-- 2026-11-01-november-1-2026-pitchbook
+related_article_ids: []
 embedding_id: 2026-11-01-anthropic-s-s-1-locks-in-founder-control-and-unusual-equity
 event_name: ''
 ---
@@ -38,5 +37,4 @@ PitchBook notes that Anthropic's seven cofounders will hold 50.1% of voting powe
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Company Investments]]
 **Canonical:** [[2026-11-01-anthropic-s-ipo-filing-commits-founder-stock-and-company-equ]]
-**Related:** [[2026-11-01-november-1-2026-pitchbook]]
 <!-- graph:end -->

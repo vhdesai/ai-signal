@@ -2,7 +2,7 @@
 article_id: 2026-10-27-florida-advances-a-broader-state-level-ai-privacy-and-safety
 title: Florida advances a broader state-level AI privacy and safety agenda
 date: '2026-10-27'
-source: '[Wall Street Journal]'
+source: Wall Street Journal
 url_original: https://www.wsj.com/pro/cybersecurity/florida-leads-states-on-ai-privacy-and-safety-15db2c85
 url_canonical: https://www.wsj.com/pro/cybersecurity/florida-leads-states-on-ai-privacy-and-safety-15db2c85
 url_status: broken

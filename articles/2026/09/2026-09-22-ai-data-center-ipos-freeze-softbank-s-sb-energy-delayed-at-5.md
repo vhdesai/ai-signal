@@ -3,7 +3,7 @@ article_id: 2026-09-22-ai-data-center-ipos-freeze-softbank-s-sb-energy-delayed-a
 title: 'AI Data-Center IPOs Freeze: SoftBank''s SB Energy Delayed at $50B Target,
   Holtec Pauses Indefinitely'
 date: '2026-09-22'
-source: The New York Times / DealBook]
+source: The New York Times / DealBook
 url_original: https://www.nytimes.com/2026/09/21/business/ai-data-center-ipos.html
 url_canonical: https://www.nytimes.com/2026/09/21/business/ai-data-center-ipos.html
 url_status: broken

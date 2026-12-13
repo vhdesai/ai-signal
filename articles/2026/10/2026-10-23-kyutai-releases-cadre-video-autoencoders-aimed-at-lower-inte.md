@@ -3,7 +3,7 @@ article_id: 2026-10-23-kyutai-releases-cadre-video-autoencoders-aimed-at-lower-i
 title: Kyutai releases CADRE video autoencoders aimed at lower interactive world-model
   lag
 date: '2026-10-23'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/23/kyutai-cadre-video-autoencoders-interactive-world-models/
 url_canonical: https://www.marktechpost.com/2026/10/23/kyutai-cadre-video-autoencoders-interactive-world-models/
 url_status: broken

@@ -3,8 +3,8 @@ article_id: 2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-q
 title: Anthropic publishes its AI-found quantum attack on post-quantum encryption,
   and cryptographers call it "galactic," not practical
 date: '2026-12-01'
-source: '[WSJ Pro Cybersecurity]; [December 1, 2026] · [The Record]; [December 1,
-  2026] · [Cloudflare]; [November 30, 2026] · [The Information]'
+source: WSJ Pro Cybersecurity]; [December 1, 2026] · [The Record]; [December 1, 2026]
+  · [Cloudflare]; [November 30, 2026] · [The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-30-december-1-2026-cloudflare
 - 2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses
 - 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
 - 2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov
 - 2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr
+- 2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored
 embedding_id: 2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Anthropic released four papers, with proofs checked in the Lean proof assistant,
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-30-december-1-2026-cloudflare]] · [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]]
+**Related:** [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]] · [[2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored]]
 <!-- graph:end -->

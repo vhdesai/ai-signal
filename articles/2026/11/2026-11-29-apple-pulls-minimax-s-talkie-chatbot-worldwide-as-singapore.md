@@ -3,7 +3,7 @@ article_id: 2026-11-29-apple-pulls-minimax-s-talkie-chatbot-worldwide-as-singapo
 title: Apple pulls MiniMax's Talkie chatbot worldwide as Singapore seeks to keep access
   to US chips
 date: '2026-11-29'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

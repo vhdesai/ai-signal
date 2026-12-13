@@ -3,7 +3,7 @@ article_id: 2026-09-27-goldman-sachs-lifts-2027-hyperscaler-ai-capex-forecast-to
 title: Goldman Sachs Lifts 2027 Hyperscaler AI Capex Forecast to $1.2 Trillion — "Largest
   Since the Railroads"
 date: '2026-09-27'
-source: THE DECODER (via Bloomberg)]
+source: THE DECODER (via Bloomberg)
 url_original: https://the-decoder.com/goldman-sachs-expects-big-tech-to-spend-1-2-trillion-on-ai-infrastructure-by-2027-dwarfing-wall-street-estimates/
 url_canonical: https://the-decoder.com/goldman-sachs-expects-big-tech-to-spend-1-2-trillion-on-ai-infrastructure-by-2027-dwarfing-wall-street-estimates/
 url_status: ok

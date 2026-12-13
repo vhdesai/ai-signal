@@ -3,7 +3,7 @@ article_id: 2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-t
 title: 'The Information: SpaceX’s AI Unit Is Now Selling Compute to Microsoft — Billions
   a Month, 420,000 GPUs Coming Online in November'
 date: '2026-10-01'
-source: The Information (Exclusive)]
+source: The Information (Exclusive)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=SpaceX+AI+unit+cloud+Microsoft+Anthropic
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=SpaceX+AI+unit+cloud+Microsoft+Anthropic
 url_status: broken

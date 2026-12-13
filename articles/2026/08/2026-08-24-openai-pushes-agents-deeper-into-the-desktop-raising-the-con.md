@@ -2,7 +2,7 @@
 article_id: 2026-08-24-openai-pushes-agents-deeper-into-the-desktop-raising-the-con
 title: OpenAI pushes agents deeper into the desktop, raising the control question
 date: '2026-08-24'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/24/openai-is-building-an-ai-agent-for-everything-will-everyone-use-them/
 url_canonical: https://techcrunch.com/2026/08/24/openai-is-building-an-ai-agent-for-everything-will-everyone-use-them/
 url_status: ok

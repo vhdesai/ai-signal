@@ -2,7 +2,7 @@
 article_id: 2026-08-10-openai-ships-a-less-restricted-cyber-model-for-defenders-und
 title: OpenAI ships a less-restricted cyber model for defenders under Trusted Access
 date: '2026-08-10'
-source: '[TechCrunch / OpenAI]'
+source: TechCrunch / OpenAI
 url_original: https://techcrunch.com/2026/08/10/as-ai-led-attacks-multiply-openai-launches-a-new-cyber-model/
 url_canonical: https://techcrunch.com/2026/08/10/as-ai-led-attacks-multiply-openai-launches-a-new-cyber-model/
 url_status: ok

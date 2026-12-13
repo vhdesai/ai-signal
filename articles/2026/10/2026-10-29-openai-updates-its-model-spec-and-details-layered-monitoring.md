@@ -2,7 +2,7 @@
 article_id: 2026-10-29-openai-updates-its-model-spec-and-details-layered-monitoring
 title: OpenAI updates its Model Spec and details layered monitoring for frontier agents
 date: '2026-10-29'
-source: '[OpenAI]'
+source: OpenAI
 url_original: https://openai.com/index/updated-model-spec/
 url_canonical: https://openai.com/index/updated-model-spec/
 url_status: ok

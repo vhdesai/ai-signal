@@ -2,7 +2,7 @@
 article_id: 2026-08-10-sanders-urges-ai-ceos-to-pause-development-warning-congress
 title: Sanders urges AI CEOs to pause development, warning Congress will act otherwise
 date: '2026-08-10'
-source: '[Axios]'
+source: Axios
 url_original: https://www.axios.com/2026/08/10/sanders-ai-development-pause
 url_canonical: https://www.axios.com/2026/08/10/sanders-ai-development-pause
 url_status: broken

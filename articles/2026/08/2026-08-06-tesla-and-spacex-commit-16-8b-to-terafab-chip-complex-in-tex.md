@@ -2,7 +2,7 @@
 article_id: 2026-08-06-tesla-and-spacex-commit-16-8b-to-terafab-chip-complex-in-tex
 title: Tesla and SpaceX Commit $16.8B to "Terafab" Chip Complex in Texas
 date: '2026-08-06'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/06/tesla-and-spacex-will-invest-16-8b-to-start-building-terafab-chip-factory-in-texas/
 url_canonical: https://techcrunch.com/2026/08/06/tesla-and-spacex-will-invest-16-8b-to-start-building-terafab-chip-factory-in-texas/
 url_status: ok

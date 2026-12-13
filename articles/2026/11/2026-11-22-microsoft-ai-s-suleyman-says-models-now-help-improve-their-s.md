@@ -3,7 +3,7 @@ article_id: 2026-11-22-microsoft-ai-s-suleyman-says-models-now-help-improve-thei
 title: Microsoft AI's Suleyman says models now help improve their successors, and
   he's "really, really nervous"
 date: '2026-11-22'
-source: '[Windows Latest]'
+source: Windows Latest
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-newsom-orders-groundwork-for-an-ai-emergency-shutoff-and-lim
 - 2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt
 - 2026-09-20-microsoft-ai-chief-says-china-is-not-a-reason-to-avoid-ai-gu
 embedding_id: 2026-11-22-microsoft-ai-s-suleyman-says-models-now-help-improve-their-s
@@ -37,5 +38,5 @@ In an interview with Deirdre Bosa recorded at Ignite, Microsoft AI CEO Mustafa S
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt]] · [[2026-09-20-microsoft-ai-chief-says-china-is-not-a-reason-to-avoid-ai-gu]]
+**Related:** [[2026-12-11-newsom-orders-groundwork-for-an-ai-emergency-shutoff-and-lim]] · [[2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt]] · [[2026-09-20-microsoft-ai-chief-says-china-is-not-a-reason-to-avoid-ai-gu]]
 <!-- graph:end -->

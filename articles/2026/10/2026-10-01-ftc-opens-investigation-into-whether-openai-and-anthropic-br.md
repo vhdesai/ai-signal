@@ -3,7 +3,7 @@ article_id: 2026-10-01-ftc-opens-investigation-into-whether-openai-and-anthropic
 title: FTC Opens Investigation Into Whether OpenAI and Anthropic Broke Federal Consumer-Protection
   Laws
 date: '2026-10-01'
-source: The New York Times / The Information]
+source: The New York Times / The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=FTC+investigation+OpenAI+Anthropic+consumer+protection
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=FTC+investigation+OpenAI+Anthropic+consumer+protection
 url_status: broken

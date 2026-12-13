@@ -3,7 +3,7 @@ article_id: 2026-11-14-tesla-opens-cybercab-pre-orders-for-personal-use-limited-
 title: Tesla opens Cybercab pre-orders for personal use, limited to robotaxi geofences
   with a $299 monthly fee
 date: '2026-11-14'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

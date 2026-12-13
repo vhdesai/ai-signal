@@ -2,7 +2,7 @@
 article_id: 2026-08-26-amazon-triples-its-nvidia-chip-order-over-surging-demand
 title: Amazon triples its Nvidia chip order over "surging demand"
 date: '2026-08-26'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/26/amazon-just-tripled-its-order-of-nvidia-chips-over-surging-demand/
 url_canonical: https://techcrunch.com/2026/08/26/amazon-just-tripled-its-order-of-nvidia-chips-over-surging-demand/
 url_status: ok

@@ -3,7 +3,7 @@ article_id: 2026-10-29-servicenow-sinks-19-as-investors-price-ai-risk-to-saas-ev
 title: ServiceNow sinks 19% as investors price AI risk to SaaS, even as it deepens
   OpenAI ties
 date: '2026-10-29'
-source: '[The Information]; [October 28, 2026] · [OpenAI]'
+source: The Information]; [October 28, 2026] · [OpenAI
 url_original: null
 url_canonical: null
 url_status: missing

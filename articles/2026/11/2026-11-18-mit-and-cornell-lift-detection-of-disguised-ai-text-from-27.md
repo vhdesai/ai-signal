@@ -3,7 +3,7 @@ article_id: 2026-11-18-mit-and-cornell-lift-detection-of-disguised-ai-text-from-
 title: MIT and Cornell lift detection of disguised AI text from 27% to 93% with test-time
   adaptation
 date: '2026-11-18'
-source: '[MIT News]'
+source: MIT News
 url_original: https://news.mit.edu/2026/helping-ai-text-detectors-keep-up-with-changing-conditions-1118
 url_canonical: https://news.mit.edu/2026/helping-ai-text-detectors-keep-up-with-changing-conditions-1118
 url_status: broken

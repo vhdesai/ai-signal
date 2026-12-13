@@ -2,7 +2,7 @@
 article_id: 2026-10-01-micron-reports-a-380-revenue-jump-as-ai-memory-demand-lifts
 title: Micron Reports a 380% Revenue Jump as AI-Memory Demand Lifts Chip Peers
 date: '2026-10-01'
-source: The New York Times DealBook / The Information]
+source: The New York Times DealBook / The Information
 url_original: https://www.nytimes.com/2026/10/01/business/dealbook/micron-earnings-ai-memory.html
 url_canonical: https://www.nytimes.com/2026/10/01/business/dealbook/micron-earnings-ai-memory.html
 url_status: broken

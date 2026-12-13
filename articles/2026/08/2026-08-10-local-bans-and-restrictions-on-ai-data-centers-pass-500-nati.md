@@ -2,7 +2,7 @@
 article_id: 2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati
 title: Local bans and restrictions on AI data centers pass 500 nationwide
 date: '2026-08-10'
-source: '[Tom''s Hardware]'
+source: Tom's Hardware
 url_original: null
 url_canonical: null
 url_status: missing

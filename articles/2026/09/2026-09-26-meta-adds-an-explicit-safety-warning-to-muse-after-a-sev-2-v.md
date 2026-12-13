@@ -3,7 +3,7 @@ article_id: 2026-09-26-meta-adds-an-explicit-safety-warning-to-muse-after-a-sev-
 title: Meta Adds an Explicit Safety Warning to Muse After a SEV-2 VM Vulnerability
   Is Disclosed Through Bug Bounty
 date: '2026-09-26'
-source: The Straits Times (via The Information)]
+source: The Straits Times (via The Information)
 url_original: https://www.straitstimes.com/world/united-states/meta-bolsters-muse-safety-warning-after-security-vulnerability-found-the-information-reports
 url_canonical: https://www.straitstimes.com/world/united-states/meta-bolsters-muse-safety-warning-after-security-vulnerability-found-the-information-reports
 url_status: ok

@@ -3,7 +3,7 @@ article_id: 2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-f
 title: Ai2 releases Olmicro, a fully open suite of small models for studying how language
   models learn
 date: '2026-11-30'
-source: '[Hugging Face Blog (Ai2)]'
+source: Hugging Face Blog (Ai2)
 url_original: https://huggingface.co/blog/allenai/olmicro
 url_canonical: https://huggingface.co/blog/allenai/olmicro
 url_status: ok

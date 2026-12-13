@@ -3,7 +3,7 @@ article_id: 2026-09-22-xiaomi-s-mimo-v2-6-pro-tops-open-model-leaderboards-on-a-
 title: Xiaomi's MiMo-V2.6-Pro Tops Open-Model Leaderboards on a $2.62M RL Run — Anthropic
   Alleges Claude Distillation
 date: '2026-09-22'
-source: The Decoder]
+source: The Decoder
 url_original: https://the-decoder.com/xiaomis-affordable-flagship-ai-leads-the-open-models-and-anthropic-says-claude-helped-get-it-there/
 url_canonical: https://the-decoder.com/xiaomis-affordable-flagship-ai-leads-the-open-models-and-anthropic-says-claude-helped-get-it-there/
 url_status: ok

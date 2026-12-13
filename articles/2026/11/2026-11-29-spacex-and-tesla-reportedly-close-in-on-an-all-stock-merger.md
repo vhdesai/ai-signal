@@ -3,7 +3,7 @@ article_id: 2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merg
 title: SpaceX and Tesla reportedly close in on an all-stock merger that would unite
   Musk's AI and robotics ambitions
 date: '2026-11-29'
-source: '[The Wall Street Journal]; [November 30, 2026] · [DealBook]'
+source: The Wall Street Journal]; [November 30, 2026] · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,10 +24,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-30-november-29-2026-the-wall-street-journal
 - 2026-07-07-xai-officially-rebrands-as-spacexai-completing-merger-into-s
 - 2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi
-- 2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti
+- 2026-07-06-musk-s-xai-is-renamed-spacexai-following-spacex-s-acquisitio
+- 2026-07-07-cost-compute-and-consolidation-set-the-tone
 embedding_id: 2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merger
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The Wall Street Journal reports that SpaceX, which absorbed xAI and its Grok cha
 
 **Entities:** [[Tesla]] · [[xAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-30-november-29-2026-the-wall-street-journal]] · [[2026-07-07-xai-officially-rebrands-as-spacexai-completing-merger-into-s]] · [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi]] · [[2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti]]
+**Related:** [[2026-07-07-xai-officially-rebrands-as-spacexai-completing-merger-into-s]] · [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi]] · [[2026-07-06-musk-s-xai-is-renamed-spacexai-following-spacex-s-acquisitio]] · [[2026-07-07-cost-compute-and-consolidation-set-the-tone]]
 <!-- graph:end -->

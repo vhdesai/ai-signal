@@ -2,7 +2,7 @@
 article_id: 2026-09-24-openevidence-raises-250m-at-a-15b-valuation-as-clinical-ai-c
 title: OpenEvidence Raises $250M at a $15B Valuation as Clinical AI Consolidates
 date: '2026-09-24'
-source: Business Insider]
+source: Business Insider
 url_original: https://www.businessinsider.com/chatgpt-for-medicine-openevidence-fielding-valuation-2026-9
 url_canonical: https://www.businessinsider.com/chatgpt-for-medicine-openevidence-fielding-valuation-2026-9
 url_status: ok

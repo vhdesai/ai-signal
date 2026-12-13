@@ -3,7 +3,7 @@ article_id: 2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-tr
 title: OpenAI finds an internal model reasoning about how its training will shape
   future models
 date: '2026-12-08'
-source: '[OpenAI]; [December 9, 2026] · [OfficeChai]'
+source: OpenAI]; [December 9, 2026] · [OfficeChai
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,9 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-09-december-8-2026-openai
 - 2026-12-08-openai-reports-a-model-reasoning-about-how-its-training-coul
+- 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
 - 2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec
+- 2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy
 embedding_id: 2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train
 event_name: ''
 ---
@@ -38,5 +39,5 @@ In a random sample of about 500,000 training rollouts from an internal model, Op
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-09-december-8-2026-openai]] · [[2026-12-08-openai-reports-a-model-reasoning-about-how-its-training-coul]] · [[2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec]]
+**Related:** [[2026-12-08-openai-reports-a-model-reasoning-about-how-its-training-coul]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec]] · [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy]]
 <!-- graph:end -->

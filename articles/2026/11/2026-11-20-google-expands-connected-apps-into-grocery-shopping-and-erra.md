@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-28-google-expands-gemini-spark-and-universal-cart-across-consum
 - 2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act
+- 2026-12-10-gemini-passes-70-connected-apps-with-apple-health-integratio
 - 2026-08-20-google-completes-gemini-in-chrome-rollout-to-android-users-i
-- 2026-09-28-google-moves-agentic-commerce-to-checkout-a-buy-button-on-fl
 embedding_id: 2026-11-20-google-expands-connected-apps-into-grocery-shopping-and-erra
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Strict 24h — exact publication timestamp confirmed. Google says grocery Connec
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-05-28-google-expands-gemini-spark-and-universal-cart-across-consum]] · [[2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act]] · [[2026-08-20-google-completes-gemini-in-chrome-rollout-to-android-users-i]] · [[2026-09-28-google-moves-agentic-commerce-to-checkout-a-buy-button-on-fl]]
+**Related:** [[2026-05-28-google-expands-gemini-spark-and-universal-cart-across-consum]] · [[2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act]] · [[2026-12-10-gemini-passes-70-connected-apps-with-apple-health-integratio]] · [[2026-08-20-google-completes-gemini-in-chrome-rollout-to-android-users-i]]
 <!-- graph:end -->

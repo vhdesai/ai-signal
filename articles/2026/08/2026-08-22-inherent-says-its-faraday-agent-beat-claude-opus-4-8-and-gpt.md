@@ -3,7 +3,7 @@ article_id: 2026-08-22-inherent-says-its-faraday-agent-beat-claude-opus-4-8-and-
 title: Inherent Says Its "Faraday" Agent Beat Claude Opus 4.8 and GPT-5.5 at Replicating
   Published Research
 date: '2026-08-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/22/inherent-founded-by-deepmind-alumni-says-its-ai-teammate-just-outperformed-anthropic-and-openai-at-replicating-research/
 url_canonical: https://techcrunch.com/2026/08/22/inherent-founded-by-deepmind-alumni-says-its-ai-teammate-just-outperformed-anthropic-and-openai-at-replicating-research/
 url_status: ok

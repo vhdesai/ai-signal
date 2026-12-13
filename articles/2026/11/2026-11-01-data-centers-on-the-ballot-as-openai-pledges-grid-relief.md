@@ -2,7 +2,7 @@
 article_id: 2026-11-01-data-centers-on-the-ballot-as-openai-pledges-grid-relief
 title: Data centers on the ballot as OpenAI pledges grid relief
 date: '2026-11-01'
-source: '[The Information] [November 2, 2026] · [OpenAI]'
+source: The Information] [November 2, 2026] · [OpenAI
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-02-november-1-2026-the-information
 - 2026-11-01-data-centers-on-the-ballot-pause-backing-candidates-contest
 - 2026-11-02-openai-proposes-emergency-power-curtailment-in-georgia
 - 2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t
 - 2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam
+- 2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat
 embedding_id: 2026-11-01-data-centers-on-the-ballot-as-openai-pledges-grid-relief
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Information finds at least one major-party nominee backs a data-center morat
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-02-november-1-2026-the-information]] · [[2026-11-01-data-centers-on-the-ballot-pause-backing-candidates-contest]] · [[2026-11-02-openai-proposes-emergency-power-curtailment-in-georgia]] · [[2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t]] · [[2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam]]
+**Related:** [[2026-11-01-data-centers-on-the-ballot-pause-backing-candidates-contest]] · [[2026-11-02-openai-proposes-emergency-power-curtailment-in-georgia]] · [[2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t]] · [[2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam]] · [[2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat]]
 <!-- graph:end -->

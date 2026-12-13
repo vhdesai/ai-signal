@@ -3,7 +3,7 @@ article_id: 2026-11-19-openai-says-its-models-improved-amd-s-flagship-gpu-design
 title: OpenAI says its models improved AMD's flagship GPU design by up to 14% and
   shrank its own Jalapeno chip
 date: '2026-11-19'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=OpenAI+chip+design+AMD
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=OpenAI+chip+design+AMD
 url_status: broken

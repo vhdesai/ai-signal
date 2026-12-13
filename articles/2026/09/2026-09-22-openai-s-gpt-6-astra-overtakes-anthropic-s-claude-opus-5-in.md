@@ -3,7 +3,7 @@ article_id: 2026-09-22-openai-s-gpt-6-astra-overtakes-anthropic-s-claude-opus-5-
 title: OpenAI's GPT-6 Astra Overtakes Anthropic's Claude Opus 5 in Weekly Business
   AI Spend (Ramp)
 date: '2026-09-22'
-source: The New York Times DealBook]
+source: The New York Times DealBook
 url_original: https://www.nytimes.com/2026/09/22/business/dealbook/openai-gpt6-astra-business-users.html
 url_canonical: https://www.nytimes.com/2026/09/22/business/dealbook/openai-gpt6-astra-business-users.html
 url_status: broken

@@ -2,7 +2,7 @@
 article_id: 2026-08-22-nvidia-denies-it-will-ship-a-china-specific-ai-chip-by-year
 title: Nvidia Denies It Will Ship a China-Specific AI Chip by Year-End
 date: '2026-08-22'
-source: '[The Manila Times]'
+source: The Manila Times
 url_original: https://www.manilatimes.net/2026/08/22/business/foreign-business/nvidia-denies-report-it-is-rolling-out-china-ai-chip-by-year-end/2409917
 url_canonical: https://www.manilatimes.net/2026/08/22/business/foreign-business/nvidia-denies-report-it-is-rolling-out-china-ai-chip-by-year-end/2409917
 url_status: ok

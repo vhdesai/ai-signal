@@ -3,7 +3,7 @@ article_id: 2026-09-30-anthropic-warns-china-s-glm-5-3-has-elite-hacking-ability
 title: Anthropic Warns China’s GLM-5.3 Has "Elite Hacking Ability" — FBI and CISA
   Reportedly Review
 date: '2026-09-30'
-source: South China Morning Post]
+source: South China Morning Post
 url_original: https://www.scmp.com/tech/tech-trends/article/3368788/anthropic-warns-china-glm-5-3-elite-hacking-ability
 url_canonical: https://www.scmp.com/tech/tech-trends/article/3368788/anthropic-warns-china-glm-5-3-elite-hacking-ability
 url_status: broken

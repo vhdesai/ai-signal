@@ -3,7 +3,7 @@ article_id: 2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-g
 title: YouTube stops paying subscription royalties on fully AI-generated songs and
   adds AI voice-clone detection
 date: '2026-12-05'
-source: '[The Decoder]; [December 4, 2026] · [Engadget]'
+source: The Decoder]; [December 4, 2026] · [Engadget
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,7 +21,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-04-december-5-2026-the-decoder
 - 2026-12-05-youtube-cuts-fully-ai-generated-music-out-of-subscription-ro
 - 2026-09-13-elevenlabs-releases-music-v2-5-via-app-and-api-licensed-trai
 - 2026-07-15-hack-suggests-suno-scraped-youtube-and-other-sources-for-ai
@@ -38,5 +37,5 @@ Songs made entirely by AI will no longer share in YouTube's music subscription p
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-04-december-5-2026-the-decoder]] · [[2026-12-05-youtube-cuts-fully-ai-generated-music-out-of-subscription-ro]] · [[2026-09-13-elevenlabs-releases-music-v2-5-via-app-and-api-licensed-trai]] · [[2026-07-15-hack-suggests-suno-scraped-youtube-and-other-sources-for-ai]] · [[2026-08-08-shuts-down-creator-revenue-sharing-to-curb-ai-generated-spam]]
+**Related:** [[2026-12-05-youtube-cuts-fully-ai-generated-music-out-of-subscription-ro]] · [[2026-09-13-elevenlabs-releases-music-v2-5-via-app-and-api-licensed-trai]] · [[2026-07-15-hack-suggests-suno-scraped-youtube-and-other-sources-for-ai]] · [[2026-08-08-shuts-down-creator-revenue-sharing-to-curb-ai-generated-spam]]
 <!-- graph:end -->

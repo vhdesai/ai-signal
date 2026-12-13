@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-08-23-anthropic-s-flagship-model-reportedly-struggles-to-attract-u
 - 2026-07-21-anthropic-models-lag-rivals-in-customer-service-ai-benchmark
 - 2026-05-15-why-anthropic-is-withholding-its-mythos-model-capability-con
+- 2026-12-10-anthropic-economists-model-ai-accelerating-its-own-capabilit
 - 2026-08-03-alibaba-says-its-new-ai-model-can-compete-with-anthropic
-- 2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data
 embedding_id: 2026-08-23-anthropic-s-flagship-model-struggles-for-adoption-as-cheaper
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The FT reports Anthropic’s most capable model is failing to convert capability
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-23-anthropic-s-flagship-model-reportedly-struggles-to-attract-u]] · [[2026-07-21-anthropic-models-lag-rivals-in-customer-service-ai-benchmark]] · [[2026-05-15-why-anthropic-is-withholding-its-mythos-model-capability-con]] · [[2026-08-03-alibaba-says-its-new-ai-model-can-compete-with-anthropic]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]]
+**Related:** [[2026-08-23-anthropic-s-flagship-model-reportedly-struggles-to-attract-u]] · [[2026-07-21-anthropic-models-lag-rivals-in-customer-service-ai-benchmark]] · [[2026-05-15-why-anthropic-is-withholding-its-mythos-model-capability-con]] · [[2026-12-10-anthropic-economists-model-ai-accelerating-its-own-capabilit]] · [[2026-08-03-alibaba-says-its-new-ai-model-can-compete-with-anthropic]]
 <!-- graph:end -->

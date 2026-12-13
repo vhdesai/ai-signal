@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-10-nvidia-s-selloff-highlights-governance-and-concentration-ris
+- 2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do
+- 2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins
 - 2026-11-09-nvidia-shares-fall-about-5-before-monday-s-open-as-investors
-- 2026-11-23-november-23-2026-cnbc
 - 2026-11-20-nvidia-drops-14-on-reported-sec-accounting-probe-extending-i
-- 2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade
 embedding_id: 2026-11-09-nvidia-s-share-decline-puts-governance-and-litigation-risk-i
 event_name: ''
 ---
@@ -36,5 +36,5 @@ CNN reports that Nvidia shares closed about 4.3% lower after falling as much as 
 ## Connections
 
 **Entities:** [[NVIDIA]]
-**Related:** [[2026-11-10-nvidia-s-selloff-highlights-governance-and-concentration-ris]] · [[2026-11-09-nvidia-shares-fall-about-5-before-monday-s-open-as-investors]] · [[2026-11-23-november-23-2026-cnbc]] · [[2026-11-20-nvidia-drops-14-on-reported-sec-accounting-probe-extending-i]] · [[2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade]]
+**Related:** [[2026-11-10-nvidia-s-selloff-highlights-governance-and-concentration-ris]] · [[2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do]] · [[2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins]] · [[2026-11-09-nvidia-shares-fall-about-5-before-monday-s-open-as-investors]] · [[2026-11-20-nvidia-drops-14-on-reported-sec-accounting-probe-extending-i]]
 <!-- graph:end -->

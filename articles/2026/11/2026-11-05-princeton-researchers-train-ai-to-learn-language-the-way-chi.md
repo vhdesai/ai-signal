@@ -2,7 +2,7 @@
 article_id: 2026-11-05-princeton-researchers-train-ai-to-learn-language-the-way-chi
 title: Princeton researchers train AI to learn language the way children do
 date: '2026-11-05'
-source: '[Princeton Neuroscience Institute]'
+source: Princeton Neuroscience Institute
 url_original: https://pni.princeton.edu/news/2026/princeton-researchers-train-ai-model-learn-language-way-children-do
 url_canonical: https://pni.princeton.edu/news/2026/princeton-researchers-train-ai-model-learn-language-way-children-do
 url_status: broken

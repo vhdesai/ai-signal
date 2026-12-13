@@ -2,7 +2,7 @@
 article_id: 2026-10-29-mistral-releases-trillion-parameter-large-4-weights-for-self
 title: Mistral releases trillion-parameter Large 4 weights for self-hosted cyber defense
 date: '2026-10-29'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/
 url_canonical: https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/
 url_status: ok

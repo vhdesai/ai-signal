@@ -3,7 +3,7 @@ article_id: 2026-11-28-openai-countersues-apple-accusing-it-of-pressuring-suppli
 title: OpenAI countersues Apple, accusing it of pressuring suppliers and stealing
   trade secrets
 date: '2026-11-28'
-source: '[TechCrunch]; [November 29, 2026] · [The Information]'
+source: TechCrunch]; [November 29, 2026] · [The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-29-november-28-2026-techcrunch
 - 2026-11-28-openai-countersuit-puts-apple-supplier-relationships-under-s
 - 2026-07-12-apple-sues-openai-over-alleged-trade-secret-theft-tied-to-it
 - 2026-07-10-apple-sues-openai-over-alleged-trade-secret-theft
 - 2026-07-13-apple-sues-openai-alleging-theft-of-trade-secrets-on-unrelea
+- 2026-09-01-apple-s-trade-secrets-suit-against-openai-escalates-openai-d
 embedding_id: 2026-11-28-openai-countersues-apple-accusing-it-of-pressuring-suppliers
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Four months after Apple sued OpenAI over alleged trade-secret theft, OpenAI has 
 
 **Entities:** [[Apple]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-29-november-28-2026-techcrunch]] · [[2026-11-28-openai-countersuit-puts-apple-supplier-relationships-under-s]] · [[2026-07-12-apple-sues-openai-over-alleged-trade-secret-theft-tied-to-it]] · [[2026-07-10-apple-sues-openai-over-alleged-trade-secret-theft]] · [[2026-07-13-apple-sues-openai-alleging-theft-of-trade-secrets-on-unrelea]]
+**Related:** [[2026-11-28-openai-countersuit-puts-apple-supplier-relationships-under-s]] · [[2026-07-12-apple-sues-openai-over-alleged-trade-secret-theft-tied-to-it]] · [[2026-07-10-apple-sues-openai-over-alleged-trade-secret-theft]] · [[2026-07-13-apple-sues-openai-alleging-theft-of-trade-secrets-on-unrelea]] · [[2026-09-01-apple-s-trade-secrets-suit-against-openai-escalates-openai-d]]
 <!-- graph:end -->

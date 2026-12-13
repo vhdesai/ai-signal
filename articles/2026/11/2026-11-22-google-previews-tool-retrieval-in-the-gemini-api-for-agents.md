@@ -3,7 +3,7 @@ article_id: 2026-11-22-google-previews-tool-retrieval-in-the-gemini-api-for-agen
 title: Google previews Tool Retrieval in the Gemini API for agents with large tool
   libraries
 date: '2026-11-22'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

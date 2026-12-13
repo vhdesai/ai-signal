@@ -3,7 +3,7 @@ article_id: 2026-11-02-anthropic-s-q3-revenue-reaches-nearly-17-billion-as-growt
 title: Anthropic's Q3 revenue reaches nearly $17 billion as growth slows and losses
   widen
 date: '2026-11-02'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/briefings/anthropics-revenue-surged-17-billion-q3-swung-back-operating-loss
 url_canonical: https://www.theinformation.com/briefings/anthropics-revenue-surged-17-billion-q3-swung-back-operating-loss
 url_status: broken

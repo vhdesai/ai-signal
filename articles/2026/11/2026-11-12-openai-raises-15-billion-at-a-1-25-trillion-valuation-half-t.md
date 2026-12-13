@@ -3,7 +3,7 @@ article_id: 2026-11-12-openai-raises-15-billion-at-a-1-25-trillion-valuation-hal
 title: OpenAI raises $15 billion at a $1.25 trillion valuation, half the amount it
   sought
 date: '2026-11-12'
-source: '[Yahoo Finance]'
+source: Yahoo Finance
 url_original: https://finance.yahoo.com/markets/stocks/articles/openai-reportedly-raises-15b-1-192622324.html
 url_canonical: https://finance.yahoo.com/markets/stocks/articles/openai-reportedly-raises-15b-1-192622324.html
 url_status: ok

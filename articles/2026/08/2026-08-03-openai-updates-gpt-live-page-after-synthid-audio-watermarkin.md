@@ -2,7 +2,7 @@
 article_id: 2026-08-03-openai-updates-gpt-live-page-after-synthid-audio-watermarkin
 title: OpenAI updates GPT-Live page after SynthID audio-watermarking rollout
 date: '2026-08-03'
-source: '**Citation:** [Updated August 3, 2026]'
+source: '**Citation:** [Updated August 3, 2026'
 url_original: null
 url_canonical: null
 url_status: missing

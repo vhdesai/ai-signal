@@ -6,7 +6,7 @@ date: '2026-12-03'
 source: Microsoft AI
 url_original: https://microsoft.ai/news/mai-transcribe-2-5/
 url_canonical: https://microsoft.ai/news/mai-transcribe-2-5/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-04_061644_Inbox_Daily AI News Digest - December
   4, 2026.md
 content_hash: 0053793d06be99826f4cc1820f67108d879248b6387a2ec3b051daec607aef12
@@ -21,8 +21,10 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-03-december-3-2026-microsoft-ai
-related_article_ids: []
+canonical_article_id: 2026-12-03-microsoft-releases-mai-transcribe-2-5
+related_article_ids:
+- 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech
+- 2026-09-03-microsoft-ai-s-mai-transcribe-2-undercuts-rivals-at-0-10-per
 embedding_id: 2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te
 event_name: ''
 ---
@@ -36,5 +38,6 @@ Microsoft AI's new speech-to-text model cuts word error rate by 23% versus MAI T
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-12-03-december-3-2026-microsoft-ai]]
+**Canonical:** [[2026-12-03-microsoft-releases-mai-transcribe-2-5]]
+**Related:** [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]] · [[2026-09-03-microsoft-ai-s-mai-transcribe-2-undercuts-rivals-at-0-10-per]]
 <!-- graph:end -->

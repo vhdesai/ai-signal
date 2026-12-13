@@ -2,7 +2,7 @@
 article_id: 2026-11-16-zoox-robotaxis-go-live-on-the-uber-app-in-las-vegas
 title: Zoox robotaxis go live on the Uber app in Las Vegas
 date: '2026-11-16'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

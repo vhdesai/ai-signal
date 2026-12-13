@@ -3,7 +3,7 @@ article_id: 2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-p
 title: 'Frontier labs face oversight pressure: EU readies AI Act probes, Apollo says
   OpenAI limits its evaluators and Anthropic withholds a METR report'
 date: '2026-12-04'
-source: '[Bloomberg]; [December 4, 2026] · [TechCrunch]; [December 5, 2026] · [Unite.AI]'
+source: Bloomberg]; [December 4, 2026] · [TechCrunch]; [December 5, 2026] · [Unite.AI
 url_original: null
 url_canonical: null
 url_status: missing
@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen
 - 2026-10-11-policy-openai-anthropic-ai-s-quiet-safety-gatekeepers-are-st
 - 2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe
+- 2026-09-12-two-more-frontier-lab-safety-researchers-resign-and-both-mov
 embedding_id: 2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob
 event_name: ''
 ---
@@ -39,5 +40,5 @@ The European Commission plans to open formal AI Act proceedings against OpenAI a
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-eu-readies-formal-ai-act-probes-of-openai-and-anthropic-over]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-10-11-policy-openai-anthropic-ai-s-quiet-safety-gatekeepers-are-st]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]]
+**Related:** [[2026-12-04-eu-readies-formal-ai-act-probes-of-openai-and-anthropic-over]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-10-11-policy-openai-anthropic-ai-s-quiet-safety-gatekeepers-are-st]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-09-12-two-more-frontier-lab-safety-researchers-resign-and-both-mov]]
 <!-- graph:end -->

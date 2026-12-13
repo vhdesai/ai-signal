@@ -3,8 +3,8 @@ article_id: 2026-11-30-data-center-pushback-spreads-as-queensland-pauses-anthrop
 title: Data-center pushback spreads as Queensland pauses Anthropic's Australian campus
   and Google is halted in Belgium
 date: '2026-11-30'
-source: '[Reuters]; [November 29, 2026] · [Fortune]; [November 28, 2026] · [Business
-  Insider]'
+source: Reuters]; [November 29, 2026] · [Fortune]; [November 28, 2026] · [Business
+  Insider
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,10 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-28-november-29-2026-fortune
-- 2026-11-07-november-7-2026-techradar-via-yahoo-finance
+- 2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45
+- 2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop
 - 2026-11-11-anthropic-s-roadshow-filing-adds-10-billion-of-microsoft-and
-- 2026-11-06-november-6-2026-wall-street-journal
+- 2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl
+- 2026-07-06-terawulf-announces-anthropic-lease-at-justified-data-campus
 embedding_id: 2026-11-30-data-center-pushback-spreads-as-queensland-pauses-anthropic
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Queensland ordered a 60-business-day pause on the planned 1.44-gigawatt Western 
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-28-november-29-2026-fortune]] · [[2026-11-07-november-7-2026-techradar-via-yahoo-finance]] · [[2026-11-11-anthropic-s-roadshow-filing-adds-10-billion-of-microsoft-and]] · [[2026-11-06-november-6-2026-wall-street-journal]]
+**Related:** [[2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45]] · [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop]] · [[2026-11-11-anthropic-s-roadshow-filing-adds-10-billion-of-microsoft-and]] · [[2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl]] · [[2026-07-06-terawulf-announces-anthropic-lease-at-justified-data-campus]]
 <!-- graph:end -->

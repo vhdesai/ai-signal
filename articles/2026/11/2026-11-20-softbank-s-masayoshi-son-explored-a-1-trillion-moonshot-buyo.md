@@ -2,7 +2,7 @@
 article_id: 2026-11-20-softbank-s-masayoshi-son-explored-a-1-trillion-moonshot-buyo
 title: SoftBank's Masayoshi Son explored a $1 trillion moonshot buyout of SK Hynix
 date: '2026-11-20'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

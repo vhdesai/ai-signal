@@ -2,7 +2,7 @@
 article_id: 2026-09-30-ibm-adds-self-hosted-deployment-to-its-agentic-platform-bob
 title: IBM Adds Self-Hosted Deployment to Its Agentic Platform Bob
 date: '2026-09-30'
-source: CIO Dive]
+source: CIO Dive
 url_original: https://www.ciodive.com/news/ibm-bob-agentic-ai-self-hosted-deployment-2026-09/
 url_canonical: https://www.ciodive.com/news/ibm-bob-agentic-ai-self-hosted-deployment-2026-09/
 url_status: broken

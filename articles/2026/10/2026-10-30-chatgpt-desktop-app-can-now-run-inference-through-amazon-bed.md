@@ -2,7 +2,7 @@
 article_id: 2026-10-30-chatgpt-desktop-app-can-now-run-inference-through-amazon-bed
 title: ChatGPT desktop app can now run inference through Amazon Bedrock in AWS GovCloud
 date: '2026-10-30'
-source: '[AWS Machine Learning Blog]'
+source: AWS Machine Learning Blog
 url_original: null
 url_canonical: null
 url_status: missing

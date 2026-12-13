@@ -2,7 +2,7 @@
 article_id: 2026-08-25-emerald-ai-raises-150m-at-a-1-05b-valuation-to-make-data-cen
 title: Emerald AI raises $150M at a $1.05B valuation to make data center load flexible
 date: '2026-08-25'
-source: '[The New York Times]'
+source: The New York Times
 url_original: null
 url_canonical: null
 url_status: missing

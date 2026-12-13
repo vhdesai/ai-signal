@@ -3,7 +3,7 @@ article_id: 2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatg
 title: OpenAI merges ChatGPT's Chat and Work tabs and puts ChatGPT and Codex on one
   usage pool
 date: '2026-11-02'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/
 url_canonical: https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/
 url_status: ok

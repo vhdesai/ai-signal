@@ -3,7 +3,7 @@ article_id: 2026-11-28-experts-warn-ai-labs-may-be-sitting-on-cryptography-break
 title: Experts warn AI labs may be sitting on cryptography breakthroughs that could
   upend encryption
 date: '2026-11-28'
-source: '[The Guardian]'
+source: The Guardian
 url_original: null
 url_canonical: null
 url_status: missing
@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-07-november-9-2026-wsj-pro-cybersecurity
 - 2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored
 - 2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus
 - 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
+- 2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses
 embedding_id: 2026-11-28-experts-warn-ai-labs-may-be-sitting-on-cryptography-breakthr
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Theoretical computer scientist Scott Aaronson told the Guardian there are "well-
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-07-november-9-2026-wsj-pro-cybersecurity]] · [[2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored]] · [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]]
+**Related:** [[2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored]] · [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses]]
 <!-- graph:end -->

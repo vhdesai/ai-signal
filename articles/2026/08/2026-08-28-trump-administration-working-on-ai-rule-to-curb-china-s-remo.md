@@ -22,8 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-28-trump-administration-working-on-rule-to-curb-china-s-remote
-- 2026-11-11-commerce-moves-to-close-china-s-remote-chip-access-loophole
+- 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
 - 2026-08-27-trump-admin-s-ai-self-regulatory-eo-stalls-new-china-chip-ac
+- 2026-11-11-commerce-moves-to-close-china-s-remote-chip-access-loophole
 - 2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device
 embedding_id: 2026-08-28-trump-administration-working-on-ai-rule-to-curb-china-s-remo
 event_name: ''
@@ -37,5 +38,5 @@ AI rule targets China’s remote access to compute capacity through cloud provid
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-08-28-trump-administration-working-on-rule-to-curb-china-s-remote]] · [[2026-11-11-commerce-moves-to-close-china-s-remote-chip-access-loophole]] · [[2026-08-27-trump-admin-s-ai-self-regulatory-eo-stalls-new-china-chip-ac]] · [[2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device]]
+**Related:** [[2026-08-28-trump-administration-working-on-rule-to-curb-china-s-remote]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-08-27-trump-admin-s-ai-self-regulatory-eo-stalls-new-china-chip-ac]] · [[2026-11-11-commerce-moves-to-close-china-s-remote-chip-access-loophole]] · [[2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device]]
 <!-- graph:end -->

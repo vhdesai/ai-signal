@@ -3,7 +3,7 @@ article_id: 2026-10-24-microsoft-open-sources-agensh-a-decentralized-harness-tes
 title: Microsoft open-sources Agensh, a decentralized harness tested up to 1,024 coding
   agents
 date: '2026-10-24'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

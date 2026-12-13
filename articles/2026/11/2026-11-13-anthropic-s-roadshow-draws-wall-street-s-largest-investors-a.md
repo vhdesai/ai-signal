@@ -3,7 +3,7 @@ article_id: 2026-11-13-anthropic-s-roadshow-draws-wall-street-s-largest-investor
 title: Anthropic's roadshow draws Wall Street's largest investors as orders from China
   are reportedly rebuffed
 date: '2026-11-13'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/briefings/inside-anthropics-lavish-roadshow-event-j-p-morgans-headquarters
 url_canonical: https://www.theinformation.com/briefings/inside-anthropics-lavish-roadshow-event-j-p-morgans-headquarters
 url_status: broken

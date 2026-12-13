@@ -2,7 +2,7 @@
 article_id: 2026-08-27-nvidia-agrees-to-buy-hugging-face-for-a-reported-12-9-billio
 title: Nvidia agrees to buy Hugging Face for a reported $12.9 billion
 date: '2026-08-27'
-source: '[CNBC]'
+source: CNBC
 url_original: https://www.cnbc.com/2026/08/27/nvidia-hugging-face-acquisition.html
 url_canonical: https://www.cnbc.com/2026/08/27/nvidia-hugging-face-acquisition.html
 url_status: ok

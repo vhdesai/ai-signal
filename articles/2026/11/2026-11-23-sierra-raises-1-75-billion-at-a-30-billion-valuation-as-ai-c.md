@@ -3,7 +3,7 @@ article_id: 2026-11-23-sierra-raises-1-75-billion-at-a-30-billion-valuation-as-a
 title: Sierra raises $1.75 billion at a $30 billion valuation as AI customer-service
   demand takes off
 date: '2026-11-23'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

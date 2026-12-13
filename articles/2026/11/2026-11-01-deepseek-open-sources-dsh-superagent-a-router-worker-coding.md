@@ -3,7 +3,7 @@ article_id: 2026-11-01-deepseek-open-sources-dsh-superagent-a-router-worker-codi
 title: DeepSeek open-sources dsh-superagent, a router-worker coding agent that runs
   tasks in parallel
 date: '2026-11-01'
-source: '[MarkTechPost] [October 31, 2026] · [DeepSeek Harness Team]'
+source: MarkTechPost] [October 31, 2026] · [DeepSeek Harness Team
 url_original: null
 url_canonical: null
 url_status: missing

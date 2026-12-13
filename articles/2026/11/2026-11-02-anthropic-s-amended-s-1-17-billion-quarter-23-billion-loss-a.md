@@ -3,8 +3,8 @@ article_id: 2026-11-02-anthropic-s-amended-s-1-17-billion-quarter-23-billion-los
 title: 'Anthropic''s amended S-1: $17 billion quarter, $23 billion loss and an $895
   billion compute bill'
 date: '2026-11-02'
-source: '[The Information] [November 3, 2026] · [DealBook] [November 2, 2026] · [Wall
-  Street Journal]'
+source: The Information] [November 3, 2026] · [DealBook] [November 2, 2026] · [Wall
+  Street Journal
 url_original: null
 url_canonical: null
 url_status: missing
@@ -26,10 +26,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-02-november-3-2026-dealbook
 - 2026-11-02-anthropic-s-q3-revenue-reaches-nearly-17-billion-as-growth-s
 - 2026-11-02-anthropic-discloses-rapid-growth-and-substantial-compute-com
-- 2026-11-10-november-10-2026-dealbook
+- 2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract
 embedding_id: 2026-11-02-anthropic-s-amended-s-1-17-billion-quarter-23-billion-loss-a
 event_name: ''
 ---
@@ -43,5 +42,5 @@ Anthropic's updated prospectus shows nearly $17 billion in third-quarter revenue
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-02-november-3-2026-dealbook]] · [[2026-11-02-anthropic-s-q3-revenue-reaches-nearly-17-billion-as-growth-s]] · [[2026-11-02-anthropic-discloses-rapid-growth-and-substantial-compute-com]] · [[2026-11-10-november-10-2026-dealbook]]
+**Related:** [[2026-11-02-anthropic-s-q3-revenue-reaches-nearly-17-billion-as-growth-s]] · [[2026-11-02-anthropic-discloses-rapid-growth-and-substantial-compute-com]] · [[2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract]]
 <!-- graph:end -->

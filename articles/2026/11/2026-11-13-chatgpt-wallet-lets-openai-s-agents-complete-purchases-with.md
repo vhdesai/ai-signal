@@ -3,7 +3,7 @@ article_id: 2026-11-13-chatgpt-wallet-lets-openai-s-agents-complete-purchases-wi
 title: ChatGPT Wallet lets OpenAI's agents complete purchases with tokenized cards
   as Gemini connects to Google Wallet
 date: '2026-11-13'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/
 url_canonical: https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/
 url_status: ok
@@ -23,7 +23,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads
+canonical_article_id: 2026-11-13-agents-get-wallets-and-phones-chatgpt-can-buy-for-you-gemini
 related_article_ids: []
 embedding_id: 2026-11-13-chatgpt-wallet-lets-openai-s-agents-complete-purchases-with
 event_name: ''
@@ -38,5 +38,5 @@ OpenAI's wallet lets its "dot" agents buy items using payment tokens from Visa, 
 
 **Entities:** [[Amazon]] · [[Databricks]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-11-13-agents-get-wallets-chatgpt-can-now-buy-for-you-gemini-reads]]
+**Canonical:** [[2026-11-13-agents-get-wallets-and-phones-chatgpt-can-buy-for-you-gemini]]
 <!-- graph:end -->

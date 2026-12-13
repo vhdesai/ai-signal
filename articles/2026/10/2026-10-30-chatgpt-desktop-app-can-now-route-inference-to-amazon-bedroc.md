@@ -2,7 +2,7 @@
 article_id: 2026-10-30-chatgpt-desktop-app-can-now-route-inference-to-amazon-bedroc
 title: ChatGPT desktop app can now route inference to Amazon Bedrock in AWS GovCloud
 date: '2026-10-30'
-source: '[AWS Machine Learning Blog]'
+source: AWS Machine Learning Blog
 url_original: https://aws.amazon.com/blogs/machine-learning/configure-the-chatgpt-desktop-app-with-amazon-bedrock-in-aws-govcloud-us/
 url_canonical: https://aws.amazon.com/blogs/machine-learning/configure-the-chatgpt-desktop-app-with-amazon-bedrock-in-aws-govcloud-us/
 url_status: ok

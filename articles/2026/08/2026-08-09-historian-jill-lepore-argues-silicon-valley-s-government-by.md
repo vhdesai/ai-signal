@@ -3,7 +3,7 @@ article_id: 2026-08-09-historian-jill-lepore-argues-silicon-valley-s-government-
 title: Historian Jill Lepore argues Silicon Valley's "government by machines" misreads
   its own source material
 date: '2026-08-09'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/09/historian-jill-lepore-says-the-tech-industry-is-led-by-bad-readers-who-are-undermining-democracy/
 url_canonical: https://techcrunch.com/2026/08/09/historian-jill-lepore-says-the-tech-industry-is-led-by-bad-readers-who-are-undermining-democracy/
 url_status: ok

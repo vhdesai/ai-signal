@@ -2,7 +2,7 @@
 article_id: 2026-10-22-1password-launches-delegated-agent-login-without-exposing-us
 title: 1Password launches delegated agent login without exposing user passwords
 date: '2026-10-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/22/1password-launches-a-way-for-ai-agents-to-log-in-on-your-behalf-without-seeing-your-password/
 url_canonical: https://techcrunch.com/2026/10/22/1password-launches-a-way-for-ai-agents-to-log-in-on-your-behalf-without-seeing-your-password/
 url_status: ok

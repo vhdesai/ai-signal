@@ -2,7 +2,7 @@
 article_id: 2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo
 title: Mercor plans an Asia office next year to court Chinese AI model developers
 date: '2026-11-29'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Mercor+Asia+expansion
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Mercor+Asia+expansion
 url_status: broken

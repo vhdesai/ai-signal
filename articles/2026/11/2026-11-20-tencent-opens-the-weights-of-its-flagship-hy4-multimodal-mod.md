@@ -2,7 +2,7 @@
 article_id: 2026-11-20-tencent-opens-the-weights-of-its-flagship-hy4-multimodal-mod
 title: Tencent opens the weights of its flagship Hy4 multimodal model
 date: '2026-11-20'
-source: '[TechNode]'
+source: TechNode
 url_original: https://technode.com/2026/11/20/tencent-releases-hy4-model-weights-with-million-token-context/
 url_canonical: https://technode.com/2026/11/20/tencent-releases-hy4-model-weights-with-million-token-context/
 url_status: ok

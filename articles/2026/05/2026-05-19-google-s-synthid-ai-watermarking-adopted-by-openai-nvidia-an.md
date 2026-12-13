@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki
+- 2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify
 - 2026-08-14-google-makes-visible-ai-watermarks-optional-keeps-invisible
 - 2026-07-08-google-s-synthid-helps-debunk-viral-ai-generated-mcconnell-h
 - 2026-08-03-openai-s-gpt-live-update-combines-full-duplex-voice-interact
-- 2026-08-14-google-will-allow-users-to-remove-visible-watermarks-from-ai
 embedding_id: 2026-05-19-google-s-synthid-ai-watermarking-adopted-by-openai-nvidia-an
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Google announced that its SynthID AI content watermarking technology — used to
 
 **Entities:** [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki]] · [[2026-08-14-google-makes-visible-ai-watermarks-optional-keeps-invisible]] · [[2026-07-08-google-s-synthid-helps-debunk-viral-ai-generated-mcconnell-h]] · [[2026-08-03-openai-s-gpt-live-update-combines-full-duplex-voice-interact]] · [[2026-08-14-google-will-allow-users-to-remove-visible-watermarks-from-ai]]
+**Related:** [[2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki]] · [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify]] · [[2026-08-14-google-makes-visible-ai-watermarks-optional-keeps-invisible]] · [[2026-07-08-google-s-synthid-helps-debunk-viral-ai-generated-mcconnell-h]] · [[2026-08-03-openai-s-gpt-live-update-combines-full-duplex-voice-interact]]
 <!-- graph:end -->

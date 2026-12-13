@@ -3,7 +3,7 @@ article_id: 2026-10-30-microsoft-research-and-uc-berkeley-s-tokeneconomizer-cuts
 title: Microsoft Research and UC Berkeley's TokenEconomizer cuts coding-agent costs
   by up to 31%
 date: '2026-10-30'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

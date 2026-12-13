@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-19-trending-uc-san-diego-admits-first-cohort-for-new-undergradu
+- 2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council
 - 2026-05-20-uc-san-diego-brain-corp-partner-on-physical-ai-semantic-mapp
 - 2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care
 - 2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking
-- 2026-05-20-acm-cais-2026-premier-agentic-ai-systems-conference-opens-ma
 embedding_id: 2026-12-08-uc-san-diego-launches-an-introduction-to-ai-course-open-to-e
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The Halıcıoğlu School of Data Science and Computing course starts in winter q
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-19-trending-uc-san-diego-admits-first-cohort-for-new-undergradu]] · [[2026-05-20-uc-san-diego-brain-corp-partner-on-physical-ai-semantic-mapp]] · [[2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care]] · [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]] · [[2026-05-20-acm-cais-2026-premier-agentic-ai-systems-conference-opens-ma]]
+**Related:** [[2026-05-19-trending-uc-san-diego-admits-first-cohort-for-new-undergradu]] · [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council]] · [[2026-05-20-uc-san-diego-brain-corp-partner-on-physical-ai-semantic-mapp]] · [[2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care]] · [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]]
 <!-- graph:end -->

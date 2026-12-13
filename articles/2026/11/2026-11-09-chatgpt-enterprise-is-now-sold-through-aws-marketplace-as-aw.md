@@ -3,7 +3,7 @@ article_id: 2026-11-09-chatgpt-enterprise-is-now-sold-through-aws-marketplace-as
 title: ChatGPT Enterprise is now sold through AWS Marketplace, as AWS markets its
   own Quick agent workspace
 date: '2026-11-09'
-source: '[OpenAI Blog]'
+source: OpenAI Blog
 url_original: https://openai.com/index/chatgpt-enterprise-aws-marketplace
 url_canonical: https://openai.com/index/chatgpt-enterprise-aws-marketplace
 url_status: ok

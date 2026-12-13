@@ -2,7 +2,7 @@
 article_id: 2026-11-06-autonomous-attack-tooling-spreads-as-openai-widens-frontier
 title: Autonomous attack tooling spreads as OpenAI widens frontier access for defenders
 date: '2026-11-06'
-source: '[TechCrunch] [November 6, 2026] · [OpenAI]'
+source: TechCrunch] [November 6, 2026] · [OpenAI
 url_original: null
 url_canonical: null
 url_status: missing
@@ -29,8 +29,7 @@ cross_cutting_topics:
 - china-compete
 dedupe_status: duplicate
 canonical_article_id: 2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d
-related_article_ids:
-- 2026-11-06-november-6-2026-techcrunch-2
+related_article_ids: []
 embedding_id: 2026-11-06-autonomous-attack-tooling-spreads-as-openai-widens-frontier
 event_name: ''
 ---
@@ -45,5 +44,4 @@ Censys found more than 800 internet-exposed, password-free deployments of Artex,
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
 **Canonical:** [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]]
-**Related:** [[2026-11-06-november-6-2026-techcrunch-2]]
 <!-- graph:end -->

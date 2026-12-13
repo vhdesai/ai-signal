@@ -3,7 +3,7 @@ article_id: 2026-08-11-nvidia-releases-nemotron-3-5-lightning-its-first-open-sou
 title: Nvidia Releases Nemotron 3.5 Lightning, Its First Open-Source Model Since Huang's
   Open-Weight Push
 date: '2026-08-11'
-source: '[CNBC]'
+source: CNBC
 url_original: null
 url_canonical: null
 url_status: missing

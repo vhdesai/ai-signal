@@ -2,7 +2,7 @@
 article_id: 2026-11-09-meta-is-building-an-enterprise-ai-sales-team-and-recruiting
 title: Meta is building an enterprise AI sales team and recruiting consulting partners
 date: '2026-11-09'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/articles/meta-plans-sales-team-consulting-partnerships-win-big-companies
 url_canonical: https://www.theinformation.com/articles/meta-plans-sales-team-consulting-partnerships-win-big-companies
 url_status: broken

@@ -2,7 +2,7 @@
 article_id: 2026-08-27-waymo-and-zoox-test-drivers-report-injuries-as-robotaxi-flee
 title: Waymo and Zoox test drivers report injuries as robotaxi fleets scale
 date: '2026-08-27'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/27/sprains-pain-and-whiplash-waymo-and-zoox-test-drivers-are-getting-hurt-as-robotaxis-scale/
 url_canonical: https://techcrunch.com/2026/08/27/sprains-pain-and-whiplash-waymo-and-zoox-test-drivers-are-getting-hurt-as-robotaxis-scale/
 url_status: ok

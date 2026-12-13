@@ -3,7 +3,7 @@ article_id: 2026-08-10-nvidia-and-six-wall-street-firms-launch-platforms-to-mobi
 title: Nvidia and six Wall Street firms launch platforms to mobilize $500B for AI
   compute
 date: '2026-08-10'
-source: '[NVIDIA / CNBC]'
+source: NVIDIA / CNBC
 url_original: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Partners-With-Apollo-BlackRock-Blackstone-Brookfield-Goldman-Sachs-and-KKR-to-Establish-AI-Compute-Infrastructure-Financing-Platforms-to-Mobilize-Over-500-Billion-of-Third-Party-Capital/default.aspx
 url_canonical: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Partners-With-Apollo-BlackRock-Blackstone-Brookfield-Goldman-Sachs-and-KKR-to-Establish-AI-Compute-Infrastructure-Financing-Platforms-to-Mobilize-Over-500-Billion-of-Third-Party-Capital/default.aspx
 url_status: broken

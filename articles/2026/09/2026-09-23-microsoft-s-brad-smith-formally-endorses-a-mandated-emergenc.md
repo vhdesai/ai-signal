@@ -3,7 +3,7 @@ article_id: 2026-09-23-microsoft-s-brad-smith-formally-endorses-a-mandated-emerg
 title: Microsoft’s Brad Smith Formally Endorses a Mandated "Emergency Brake" for Advanced
   AI Systems
 date: '2026-09-23'
-source: The Wall Street Journal]
+source: The Wall Street Journal
 url_original: https://www.wsj.com/business/a-kill-switch-for-ai-microsofts-brad-smith-says-yes-8be7866e
 url_canonical: https://www.wsj.com/business/a-kill-switch-for-ai-microsofts-brad-smith-says-yes-8be7866e
 url_status: broken

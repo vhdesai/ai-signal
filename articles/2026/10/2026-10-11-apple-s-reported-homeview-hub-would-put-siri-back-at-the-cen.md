@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-13-apple-brings-siri-ai-to-the-shared-household-screen
 - 2026-08-03-apple-s-rebuilt-siri-is-now-useful-but-techcrunch-argues-the
+- 2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl
 - 2026-09-20-apple-s-new-ceo-builds-up-to-unveiling-the-ideal-ai-device-t
 - 2026-09-14-apple-s-rebuilt-siri-ships-in-ios-27
-- 2026-10-14-apple-bets-on-ai-to-strengthen-its-smart-home-offering
 embedding_id: 2026-10-11-apple-s-reported-homeview-hub-would-put-siri-back-at-the-cen
 event_name: ''
 ---
@@ -40,5 +40,5 @@ TechCrunch, citing Bloomberg reporting, says Apple plans a Siri-powered smart-ho
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-13-apple-brings-siri-ai-to-the-shared-household-screen]] · [[2026-08-03-apple-s-rebuilt-siri-is-now-useful-but-techcrunch-argues-the]] · [[2026-09-20-apple-s-new-ceo-builds-up-to-unveiling-the-ideal-ai-device-t]] · [[2026-09-14-apple-s-rebuilt-siri-ships-in-ios-27]] · [[2026-10-14-apple-bets-on-ai-to-strengthen-its-smart-home-offering]]
+**Related:** [[2026-10-13-apple-brings-siri-ai-to-the-shared-household-screen]] · [[2026-08-03-apple-s-rebuilt-siri-is-now-useful-but-techcrunch-argues-the]] · [[2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl]] · [[2026-09-20-apple-s-new-ceo-builds-up-to-unveiling-the-ideal-ai-device-t]] · [[2026-09-14-apple-s-rebuilt-siri-ships-in-ios-27]]
 <!-- graph:end -->

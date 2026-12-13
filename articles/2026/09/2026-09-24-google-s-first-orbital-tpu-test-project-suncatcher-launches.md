@@ -3,7 +3,7 @@ article_id: 2026-09-24-google-s-first-orbital-tpu-test-project-suncatcher-launch
 title: Google’s First Orbital TPU Test (Project Suncatcher) Launches October 1 With
   Four Chips and 1 kW of Solar
 date: '2026-09-24'
-source: Ars Technica]
+source: Ars Technica
 url_original: https://arstechnica.com/google/2026/09/googles-first-suncatcher-orbital-data-center-test-launches-october-1/
 url_canonical: https://arstechnica.com/google/2026/09/googles-first-suncatcher-orbital-data-center-test-launches-october-1/
 url_status: ok

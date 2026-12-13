@@ -3,7 +3,7 @@ article_id: 2026-12-08-google-ships-nano-banana-3-for-layer-level-image-editing-
 title: Google ships Nano Banana 3 for layer-level image editing and Meta halves agent
   costs with Muse Ember 1.1
 date: '2026-12-08'
-source: '[Google]; [December 8, 2026] · [Meta]; [December 9, 2026] · [MarkTechPost]'
+source: Google]; [December 8, 2026] · [Meta]; [December 9, 2026] · [MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

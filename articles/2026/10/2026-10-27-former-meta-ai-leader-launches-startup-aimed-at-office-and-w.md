@@ -2,7 +2,7 @@
 article_id: 2026-10-27-former-meta-ai-leader-launches-startup-aimed-at-office-and-w
 title: Former Meta AI leader launches startup aimed at Office and Workspace workflows
 date: '2026-10-27'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/27/meta-ai-director-rohit-patel-leaves-to-take-on-microsoft-office-and-google-workspace/
 url_canonical: https://techcrunch.com/2026/10/27/meta-ai-director-rohit-patel-leaves-to-take-on-microsoft-office-and-google-workspace/
 url_status: ok

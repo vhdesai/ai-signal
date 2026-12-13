@@ -2,7 +2,7 @@
 article_id: 2026-10-31-judge-lets-naacp-clean-air-act-lawsuit-over-xai-s-colossus-d
 title: Judge lets NAACP Clean Air Act lawsuit over xAI's Colossus data center proceed
 date: '2026-10-31'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/
 url_canonical: https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/
 url_status: ok

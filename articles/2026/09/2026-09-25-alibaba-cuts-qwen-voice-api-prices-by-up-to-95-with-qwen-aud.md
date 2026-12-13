@@ -2,7 +2,7 @@
 article_id: 2026-09-25-alibaba-cuts-qwen-voice-api-prices-by-up-to-95-with-qwen-aud
 title: Alibaba Cuts Qwen Voice API Prices by Up to 95% With Qwen-Audio 3.1
 date: '2026-09-25'
-source: AIToolsRecap]
+source: AIToolsRecap
 url_original: https://aitoolsrecap.com/Blog/ai-news-september-26-2026
 url_canonical: https://aitoolsrecap.com/Blog/ai-news-september-26-2026
 url_status: ok

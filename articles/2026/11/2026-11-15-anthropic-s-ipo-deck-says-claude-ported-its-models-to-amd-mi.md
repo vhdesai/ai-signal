@@ -3,7 +3,7 @@ article_id: 2026-11-15-anthropic-s-ipo-deck-says-claude-ported-its-models-to-amd
 title: Anthropic's IPO deck says Claude ported its models to AMD MI355 in three days,
   chipping at CUDA lock-in
 date: '2026-11-15'
-source: '[The Motley Fool]'
+source: The Motley Fool
 url_original: null
 url_canonical: null
 url_status: missing

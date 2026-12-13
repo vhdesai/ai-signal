@@ -2,7 +2,7 @@
 article_id: 2026-09-25-cognition-crosses-a-1b-annualized-revenue-run-rate-for-devin
 title: Cognition Crosses a $1B Annualized Revenue Run Rate for Devin
 date: '2026-09-25'
-source: Cognition / Bloomberg]
+source: Cognition / Bloomberg
 url_original: https://cognition.com/blog/1b-run-rate
 url_canonical: https://cognition.com/blog/1b-run-rate
 url_status: ok

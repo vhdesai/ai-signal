@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-15-anthropic-s-august-2026-risk-report-rates-full-automation-ri
+- 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in
 - 2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek
-- 2026-11-02-anthropic-s-filing-warns-it-may-imminently-meet-its-threshol
-- 2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe
-- 2026-09-17-anthropic-publishes-three-internal-safety-metrics-including
+- 2026-12-10-anthropic-raises-its-own-catastrophic-risk-ratings-and-delay
+- 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it
 embedding_id: 2026-08-15-anthropic-s-august-2026-risk-report-warns-automated-ai-r-d-c
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic published its August 2026 Risk Report, arguing that AI research itself
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-08-15-anthropic-s-august-2026-risk-report-rates-full-automation-ri]] · [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]] · [[2026-11-02-anthropic-s-filing-warns-it-may-imminently-meet-its-threshol]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]] · [[2026-09-17-anthropic-publishes-three-internal-safety-metrics-including]]
+**Related:** [[2026-08-15-anthropic-s-august-2026-risk-report-rates-full-automation-ri]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]] · [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]] · [[2026-12-10-anthropic-raises-its-own-catastrophic-risk-ratings-and-delay]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it]]
 <!-- graph:end -->

@@ -3,8 +3,8 @@ article_id: 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-fra
 title: FBI and CISA warn that attackers are using agentic AI frameworks to automate
   intrusions
 date: '2026-12-05'
-source: '[FBI Internet Crime Complaint Center]; [December 6, 2026] · [NBC News]; [December
-  7, 2026] · [CIO Dive]'
+source: FBI Internet Crime Complaint Center]; [December 6, 2026] · [NBC News]; [December
+  7, 2026] · [CIO Dive
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-07-december-6-2026-nbc-news
 - 2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks
 - 2026-12-01-cisa-warns-ai-agent-attack-frameworks-are-hitting-u-s-agenci
 - 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 - 2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in
+- 2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a
 embedding_id: 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 event_name: ''
 ---
@@ -39,5 +39,5 @@ An FBI public service announcement says threat actors are using ARTEX and simila
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-07-december-6-2026-nbc-news]] · [[2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks]] · [[2026-12-01-cisa-warns-ai-agent-attack-frameworks-are-hitting-u-s-agenci]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in]]
+**Related:** [[2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks]] · [[2026-12-01-cisa-warns-ai-agent-attack-frameworks-are-hitting-u-s-agenci]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in]] · [[2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a]]
 <!-- graph:end -->

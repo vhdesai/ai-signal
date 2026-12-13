@@ -3,8 +3,8 @@ article_id: 2026-11-20-the-ai-trade-cracks-nasdaq-sheds-4-trillion-in-a-week-as-
 title: 'The AI trade cracks: Nasdaq sheds $4 trillion in a week as Anthropic gives
   back its debut pop'
 date: '2026-11-20'
-source: '[The Wall Street Journal]; [November 20, 2026] · [CNBC]; [November 21, 2026]
-  · [CNBC]'
+source: The Wall Street Journal]; [November 20, 2026] · [CNBC]; [November 21, 2026]
+  · [CNBC
 url_original: null
 url_canonical: null
 url_status: missing

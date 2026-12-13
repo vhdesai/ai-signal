@@ -3,7 +3,7 @@ article_id: 2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-the-cour
 title: Google's /teamwork multi-agent system helps prove the Courtade-Kumar conjecture,
   with proofs checked in Lean 4
 date: '2026-11-13'
-source: '[Google Research]'
+source: Google Research
 url_original: null
 url_canonical: null
 url_status: missing

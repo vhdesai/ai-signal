@@ -2,7 +2,7 @@
 article_id: 2026-08-12-unitree-s-shanghai-robotics-ipo-draws-8-000x-retail-oversubs
 title: Unitree's Shanghai Robotics IPO Draws 8,000x Retail Oversubscription
 date: '2026-08-12'
-source: '[Moneycontrol]'
+source: Moneycontrol
 url_original: null
 url_canonical: null
 url_status: missing

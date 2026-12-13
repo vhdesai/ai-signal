@@ -2,7 +2,7 @@
 article_id: 2026-11-22-practitioner-analysis-makes-the-case-for-enforceable-model-r
 title: Practitioner analysis makes the case for enforceable model-release gates
 date: '2026-11-22'
-source: '[VentureBeat]'
+source: VentureBeat
 url_original: https://venturebeat.com/orchestration/your-ml-model-passed-every-test-heres-what-those-tests-might-have-missed
 url_canonical: https://venturebeat.com/orchestration/your-ml-model-passed-every-test-heres-what-those-tests-might-have-missed
 url_status: broken

@@ -2,7 +2,7 @@
 article_id: 2026-10-27-amazon-s-economics-in-anthropic-s-ipo-appear-larger-than-mos
 title: Amazon’s economics in Anthropic’s IPO appear larger than most VC outcomes
 date: '2026-10-27'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/27/vcs-will-make-billions-on-anthropics-ipo-but-amazon-is-set-to-make-much-much-more/
 url_canonical: https://techcrunch.com/2026/10/27/vcs-will-make-billions-on-anthropics-ipo-but-amazon-is-set-to-make-much-much-more/
 url_status: ok

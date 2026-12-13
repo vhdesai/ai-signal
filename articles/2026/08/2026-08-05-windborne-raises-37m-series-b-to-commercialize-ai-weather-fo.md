@@ -2,7 +2,7 @@
 article_id: 2026-08-05-windborne-raises-37m-series-b-to-commercialize-ai-weather-fo
 title: WindBorne raises $37M Series B to commercialize AI weather forecasting
 date: '2026-08-05'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/05/ai-makes-weather-prediction-better-can-windborne-make-it-lucrative/
 url_canonical: https://techcrunch.com/2026/08/05/ai-makes-weather-prediction-better-can-windborne-make-it-lucrative/
 url_status: ok

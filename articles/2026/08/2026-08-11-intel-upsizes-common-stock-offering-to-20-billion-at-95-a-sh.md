@@ -2,7 +2,7 @@
 article_id: 2026-08-11-intel-upsizes-common-stock-offering-to-20-billion-at-95-a-sh
 title: Intel Upsizes Common-Stock Offering to $20 Billion at $95 a Share
 date: '2026-08-11'
-source: '[International Business Times Singapore]'
+source: International Business Times Singapore
 url_original: null
 url_canonical: null
 url_status: missing

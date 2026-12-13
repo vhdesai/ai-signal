@@ -3,7 +3,7 @@ article_id: 2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-c
 title: MiniMax Ships M3.1-Flash-Preview Inside MiniMax Code — No Card, No Pricing,
   No API
 date: '2026-09-27'
-source: AlphaSignal]
+source: AlphaSignal
 url_original: https://alphasignal.ai/news/minimax-quietly-slips-m3-1-flash-preview-into-its-coding-tool
 url_canonical: https://alphasignal.ai/news/minimax-quietly-slips-m3-1-flash-preview-into-its-coding-tool
 url_status: ok

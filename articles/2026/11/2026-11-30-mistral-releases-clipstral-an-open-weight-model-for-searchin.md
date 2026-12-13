@@ -3,7 +3,7 @@ article_id: 2026-11-30-mistral-releases-clipstral-an-open-weight-model-for-searc
 title: Mistral releases "Clipstral," an open-weight model for searching images, video
   and multilingual text
 date: '2026-11-30'
-source: '[Mistral AI]'
+source: Mistral AI
 url_original: https://mistral.ai/news/mistral-multimodal-embed/
 url_canonical: https://mistral.ai/news/mistral-multimodal-embed/
 url_status: ok

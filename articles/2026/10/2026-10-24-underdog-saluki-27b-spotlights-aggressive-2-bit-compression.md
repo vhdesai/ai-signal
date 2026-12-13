@@ -3,7 +3,7 @@ article_id: 2026-10-24-underdog-saluki-27b-spotlights-aggressive-2-bit-compressi
 title: Underdog Saluki 27B spotlights aggressive 2-bit compression tradeoffs for tool-calling
   workloads
 date: '2026-10-24'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,8 +3,8 @@ article_id: 2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvi
 title: AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally
   available and raises $13 billion in convertible debt
 date: '2026-12-02'
-source: '[The Information]; [December 1, 2026] · [AWS]; [December 1, 2026] · [NVIDIA
-  Blog]'
+source: The Information]; [December 1, 2026] · [AWS]; [December 1, 2026] · [NVIDIA
+  Blog
 url_original: null
 url_canonical: null
 url_status: missing

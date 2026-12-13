@@ -2,7 +2,7 @@
 article_id: 2026-08-23-openai-executive-warns-of-ongoing-persistent-ai-driven-cyber
 title: OpenAI Executive Warns of "Ongoing, Persistent" AI-Driven Cyber Attacks
 date: '2026-08-23'
-source: '[The Guardian]'
+source: The Guardian
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,8 +3,8 @@ article_id: 2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-p
 title: Pressure shifts to Commerce as Bessent says BIS 'has the pen' on Megaspeed
   and the NYT details Lutnick's chip-rule push
 date: '2026-11-14'
-source: '[The Hill] [November 15, 2026] · [The New York Times] [November 15, 2026]
-  · [The Economic Times, citing the Financial Times] [November 14, 2026] · [The Information]'
+source: The Hill] [November 15, 2026] · [The New York Times] [November 15, 2026] ·
+  [The Economic Times, citing the Financial Times] [November 14, 2026] · [The Information
 url_original: null
 url_canonical: null
 url_status: missing

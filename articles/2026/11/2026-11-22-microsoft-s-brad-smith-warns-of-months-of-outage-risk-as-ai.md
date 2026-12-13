@@ -3,8 +3,8 @@ article_id: 2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-
 title: Microsoft's Brad Smith warns of months of outage risk as AI speeds up the race
   to patch security flaws
 date: '2026-11-22'
-source: '[The Hans India]; [November 23, 2026] · [WSJ Pro CyberSecurity]; [November
-  23, 2026] · [CIO Dive]'
+source: The Hans India]; [November 23, 2026] · [WSJ Pro CyberSecurity]; [November
+  23, 2026] · [CIO Dive
 url_original: null
 url_canonical: null
 url_status: missing
@@ -31,9 +31,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said
 - 2026-11-22-ai-supply-chain-risk-widens-openrouter-drops-three-inference
-- 2026-11-19-november-19-2026-wsj-pro-cybersecurity
-- 2026-11-23-november-23-2026-wsj-pro-cybersecurity-2
+- 2026-11-18-ai-speed-patching-is-behind-the-wave-of-outages-at-microsoft
 - 2026-11-24-microsoft-declares-a-code-red-on-reliability-after-its-histo
+- 2026-11-19-after-weeks-of-disruptions-an-faa-nationwide-ground-stop-app
 embedding_id: 2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai
 event_name: ''
 ---
@@ -47,5 +47,5 @@ Microsoft President Brad Smith said on CBS's Face the Nation that the rush to fi
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Google]] · [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said]] · [[2026-11-22-ai-supply-chain-risk-widens-openrouter-drops-three-inference]] · [[2026-11-19-november-19-2026-wsj-pro-cybersecurity]] · [[2026-11-23-november-23-2026-wsj-pro-cybersecurity-2]] · [[2026-11-24-microsoft-declares-a-code-red-on-reliability-after-its-histo]]
+**Related:** [[2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said]] · [[2026-11-22-ai-supply-chain-risk-widens-openrouter-drops-three-inference]] · [[2026-11-18-ai-speed-patching-is-behind-the-wave-of-outages-at-microsoft]] · [[2026-11-24-microsoft-declares-a-code-red-on-reliability-after-its-histo]] · [[2026-11-19-after-weeks-of-disruptions-an-faa-nationwide-ground-stop-app]]
 <!-- graph:end -->

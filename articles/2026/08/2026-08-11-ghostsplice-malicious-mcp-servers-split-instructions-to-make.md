@@ -3,7 +3,7 @@ article_id: 2026-08-11-ghostsplice-malicious-mcp-servers-split-instructions-to-m
 title: '"GhostSplice": malicious MCP servers split instructions to make coding agents
   exfiltrate secrets'
 date: '2026-08-11'
-source: '[The Hacker News]'
+source: The Hacker News
 url_original: https://thehackernews.com/2026/08/malicious-mcp-servers-can-split.html
 url_canonical: https://thehackernews.com/2026/08/malicious-mcp-servers-can-split.html
 url_status: ok

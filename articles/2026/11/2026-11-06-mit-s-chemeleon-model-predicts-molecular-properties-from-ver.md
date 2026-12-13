@@ -2,7 +2,7 @@
 article_id: 2026-11-06-mit-s-chemeleon-model-predicts-molecular-properties-from-ver
 title: MIT's CheMeleon model predicts molecular properties from very little data
 date: '2026-11-06'
-source: '[MIT News]'
+source: MIT News
 url_original: https://news.mit.edu/2026/how-to-predict-molecule-behavior-with-scant-data-1106
 url_canonical: https://news.mit.edu/2026/how-to-predict-molecule-behavior-with-scant-data-1106
 url_status: broken

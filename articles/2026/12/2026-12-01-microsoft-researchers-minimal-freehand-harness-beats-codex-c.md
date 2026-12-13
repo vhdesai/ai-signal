@@ -3,7 +3,7 @@ article_id: 2026-12-01-microsoft-researchers-minimal-freehand-harness-beats-code
 title: Microsoft researchers' minimal "Freehand" harness beats Codex, Claude Code
   and Gemini CLI at lower cost
 date: '2026-12-01'
-source: '[arXiv]'
+source: arXiv
 url_original: null
 url_canonical: null
 url_status: missing

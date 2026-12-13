@@ -2,7 +2,7 @@
 article_id: 2026-10-26-meta-launches-approximately-35-billion-in-equity-offerings-f
 title: Meta launches approximately $35 billion in equity offerings for its AI expansion
 date: '2026-10-26'
-source: '[Meta Investor Relations]'
+source: Meta Investor Relations
 url_original: null
 url_canonical: null
 url_status: missing

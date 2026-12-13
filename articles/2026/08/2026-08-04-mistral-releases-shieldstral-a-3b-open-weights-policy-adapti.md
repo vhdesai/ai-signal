@@ -2,7 +2,7 @@
 article_id: 2026-08-04-mistral-releases-shieldstral-a-3b-open-weights-policy-adapti
 title: Mistral releases Shieldstral, a 3B open-weights policy-adaptive safety classifier
 date: '2026-08-04'
-source: '[Unite.AI]'
+source: Unite.AI
 url_original: https://www.unite.ai/mistrals-shieldstral-packs-policy-adaptive-safety-screening-into-3b-parameters/
 url_canonical: https://www.unite.ai/mistrals-shieldstral-packs-policy-adaptive-safety-screening-into-3b-parameters/
 url_status: ok

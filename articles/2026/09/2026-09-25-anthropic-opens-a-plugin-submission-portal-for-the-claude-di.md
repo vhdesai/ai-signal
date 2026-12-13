@@ -3,7 +3,7 @@ article_id: 2026-09-25-anthropic-opens-a-plugin-submission-portal-for-the-claude
 title: Anthropic Opens a Plugin Submission Portal for the Claude Directory; Ships
   MCP 2.0 and Enterprise Managed Auth
 date: '2026-09-25'
-source: Anthropic]
+source: Anthropic
 url_original: null
 url_canonical: null
 url_status: missing

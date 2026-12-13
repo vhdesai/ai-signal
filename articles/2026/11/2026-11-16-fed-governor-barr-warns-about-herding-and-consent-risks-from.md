@@ -2,7 +2,7 @@
 article_id: 2026-11-16-fed-governor-barr-warns-about-herding-and-consent-risks-from
 title: Fed Governor Barr warns about herding and consent risks from financial AI agents
 date: '2026-11-16'
-source: '[Federal Reserve]'
+source: Federal Reserve
 url_original: null
 url_canonical: null
 url_status: missing

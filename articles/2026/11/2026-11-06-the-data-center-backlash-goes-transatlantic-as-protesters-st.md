@@ -3,7 +3,7 @@ article_id: 2026-11-06-the-data-center-backlash-goes-transatlantic-as-protesters
 title: The data-center backlash goes transatlantic as protesters storm a Microsoft
   site in Amsterdam
 date: '2026-11-06'
-source: '[Wall Street Journal] [November 6, 2026] · [Reuters]'
+source: Wall Street Journal] [November 6, 2026] · [Reuters
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,7 +21,7 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-06-november-6-2026-wall-street-journal
+canonical_article_id: 2026-11-06-the-data-center-backlash-goes-transatlantic-as-ai-companies
 related_article_ids: []
 embedding_id: 2026-11-06-the-data-center-backlash-goes-transatlantic-as-protesters-st
 event_name: ''
@@ -36,5 +36,5 @@ The Wall Street Journal reports AI companies are scrambling to navigate a world 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-11-06-november-6-2026-wall-street-journal]]
+**Canonical:** [[2026-11-06-the-data-center-backlash-goes-transatlantic-as-ai-companies]]
 <!-- graph:end -->

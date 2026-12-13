@@ -2,7 +2,7 @@
 article_id: 2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth
 title: ChatGPT holds more than 81% of chatbot traffic as its growth picks up again
 date: '2026-11-09'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/chatgpt-growth-rebounds-openai-rivals-ai-market-share-2026-11
 url_canonical: https://www.businessinsider.com/chatgpt-growth-rebounds-openai-rivals-ai-market-share-2026-11
 url_status: ok

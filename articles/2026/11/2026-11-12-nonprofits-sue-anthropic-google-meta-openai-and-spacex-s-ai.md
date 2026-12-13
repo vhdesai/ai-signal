@@ -3,7 +3,7 @@ article_id: 2026-11-12-nonprofits-sue-anthropic-google-meta-openai-and-spacex-s-
 title: Nonprofits sue Anthropic, Google, Meta, OpenAI, and SpaceX's AI unit to halt
   new frontier models
 date: '2026-11-12'
-source: '[Associated Press]'
+source: Associated Press
 url_original: https://www.usnews.com/news/best-states/new-york/articles/2026-11-12/advocacy-groups-sue-ai-giants-to-freeze-new-models-warning-of-catastrophic-risks
 url_canonical: https://www.usnews.com/news/best-states/new-york/articles/2026-11-12/advocacy-groups-sue-ai-giants-to-freeze-new-models-warning-of-catastrophic-risks
 url_status: broken
@@ -27,8 +27,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-12-pressure-on-frontier-ai-broadens-nonprofits-sue-to-halt-new
+- 2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp
 - 2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a
-- 2026-04-03-more-than-30-openai-and-google-deepmind-employees-including
 embedding_id: 2026-11-12-nonprofits-sue-anthropic-google-meta-openai-and-spacex-s-ai
 event_name: ''
 ---
@@ -42,5 +42,5 @@ The Irreplaceable Education Fund, Public Citizen, Heat Initiative, and the Allia
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]]
-**Related:** [[2026-11-12-pressure-on-frontier-ai-broadens-nonprofits-sue-to-halt-new]] · [[2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a]] · [[2026-04-03-more-than-30-openai-and-google-deepmind-employees-including]]
+**Related:** [[2026-11-12-pressure-on-frontier-ai-broadens-nonprofits-sue-to-halt-new]] · [[2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp]] · [[2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a]]
 <!-- graph:end -->

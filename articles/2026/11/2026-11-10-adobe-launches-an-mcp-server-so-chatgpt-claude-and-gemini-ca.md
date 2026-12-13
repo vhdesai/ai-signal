@@ -3,7 +3,7 @@ article_id: 2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini
 title: Adobe launches an MCP server so ChatGPT, Claude, and Gemini can use Creative
   Cloud features
 date: '2026-11-10'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/
 url_canonical: https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/
 url_status: ok

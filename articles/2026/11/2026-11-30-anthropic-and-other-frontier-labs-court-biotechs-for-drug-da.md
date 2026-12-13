@@ -3,7 +3,7 @@ article_id: 2026-11-30-anthropic-and-other-frontier-labs-court-biotechs-for-drug
 title: Anthropic and other frontier labs court biotechs for drug data, but the biotechs
   are reluctant to share
 date: '2026-11-30'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

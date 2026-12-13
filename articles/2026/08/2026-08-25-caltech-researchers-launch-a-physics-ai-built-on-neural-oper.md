@@ -3,7 +3,7 @@ article_id: 2026-08-25-caltech-researchers-launch-a-physics-ai-built-on-neural-o
 title: Caltech researchers launch a physics AI built on neural operators rather than
   Transformers
 date: '2026-08-25'
-source: '[Reuters]'
+source: Reuters
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan
-- 2026-11-09-november-9-2026-mit-news
 - 2026-04-15-research-breakthroughs
+- 2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins
 - 2026-09-27-stanford-and-caltech-wire-a-frontier-model-directly-to-a-hum
 - 2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a
 embedding_id: 2026-08-25-caltech-researchers-launch-a-physics-ai-built-on-neural-oper
@@ -37,5 +37,5 @@ Caltech's Anima Anandkumar and Benedikt Jenik unveiled Accelerated Understanding
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]] · [[2026-11-09-november-9-2026-mit-news]] · [[2026-04-15-research-breakthroughs]] · [[2026-09-27-stanford-and-caltech-wire-a-frontier-model-directly-to-a-hum]] · [[2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a]]
+**Related:** [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]] · [[2026-04-15-research-breakthroughs]] · [[2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins]] · [[2026-09-27-stanford-and-caltech-wire-a-frontier-model-directly-to-a-hum]] · [[2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a]]
 <!-- graph:end -->

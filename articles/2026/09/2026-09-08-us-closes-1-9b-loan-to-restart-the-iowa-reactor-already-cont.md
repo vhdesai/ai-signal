@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-30-banks-discuss-15-billion-loan-for-anthropic-data-center-back
 - 2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba
-- 2026-12-04-december-3-2026-dcd
+- 2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl
 - 2026-05-18-bloomberg-reports-anthropic-s-latest-funding-round-at-least
 - 2026-09-09-google-commits-15-1b-to-ai-infrastructure-in-finland-its-lar
 embedding_id: 2026-09-08-us-closes-1-9b-loan-to-restart-the-iowa-reactor-already-cont
@@ -39,5 +39,5 @@ The Department of Energy's Office of Energy Dominance Financing closed a loan of
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-30-banks-discuss-15-billion-loan-for-anthropic-data-center-back]] · [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-12-04-december-3-2026-dcd]] · [[2026-05-18-bloomberg-reports-anthropic-s-latest-funding-round-at-least]] · [[2026-09-09-google-commits-15-1b-to-ai-infrastructure-in-finland-its-lar]]
+**Related:** [[2026-07-30-banks-discuss-15-billion-loan-for-anthropic-data-center-back]] · [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl]] · [[2026-05-18-bloomberg-reports-anthropic-s-latest-funding-round-at-least]] · [[2026-09-09-google-commits-15-1b-to-ai-infrastructure-in-finland-its-lar]]
 <!-- graph:end -->

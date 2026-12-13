@@ -3,7 +3,7 @@ article_id: 2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phon
 title: Google's MedGemma 2 brings open health AI offline to phones, and Ai2's Molmo
   3 adds 3D understanding
 date: '2026-12-03'
-source: '[Google]; [December 3, 2026] · [Hugging Face Blog (Ai2)]'
+source: Google]; [December 3, 2026] · [Hugging Face Blog (Ai2)
 url_original: null
 url_canonical: null
 url_status: missing
@@ -19,9 +19,12 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-03-december-3-2026-google
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h
+- 2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32
+- 2026-04-27-meta-ai-releases-sapiens2-state-of-the-art-human-centric-vis
 embedding_id: 2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones
 event_name: ''
 ---
@@ -35,5 +38,5 @@ Built on Gemma 4, Google's MedGemma 2 comes as a 26-billion-parameter mixture-of
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-12-03-december-3-2026-google]]
+**Related:** [[2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h]] · [[2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32]] · [[2026-04-27-meta-ai-releases-sapiens2-state-of-the-art-human-centric-vis]]
 <!-- graph:end -->

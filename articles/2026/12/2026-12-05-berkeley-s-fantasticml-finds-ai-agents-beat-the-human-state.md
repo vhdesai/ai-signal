@@ -3,7 +3,7 @@ article_id: 2026-12-05-berkeley-s-fantasticml-finds-ai-agents-beat-the-human-sta
 title: Berkeley's FantasticML finds AI agents beat the human state of the art on nearly
   every ML research task, but rarely by inventing
 date: '2026-12-05'
-source: '[BAIR Blog]'
+source: BAIR Blog
 url_original: null
 url_canonical: null
 url_status: missing

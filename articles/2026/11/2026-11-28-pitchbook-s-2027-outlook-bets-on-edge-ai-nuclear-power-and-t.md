@@ -3,7 +3,7 @@ article_id: 2026-11-28-pitchbook-s-2027-outlook-bets-on-edge-ai-nuclear-power-an
 title: PitchBook's 2027 outlook bets on edge AI, nuclear power and the equipment that
   keeps data centers running
 date: '2026-11-28'
-source: '[PitchBook]'
+source: PitchBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-physical-ai-s-data-boom-is-a-race-to-get-out-of-the-data-bus
 - 2026-11-09-ai-power-rush-sends-data-centres-hunting-for-used-turbines-a
-- 2026-11-08-november-8-2026-financial-times-via-yahoo-finance
 - 2026-10-13-pitchbook-asks-how-much-openai-is-worth-now-as-pricing-power
 - 2026-08-15-ai-capital-concentration-increasingly-defines-the-market-pit
+- 2026-10-30-late-stage-capital-concentrates-on-enterprise-models-inferen
 embedding_id: 2026-11-28-pitchbook-s-2027-outlook-bets-on-edge-ai-nuclear-power-and-t
 event_name: ''
 ---
@@ -42,5 +42,5 @@ PitchBook's 2027 AI outlook is bullish on edge AI, expecting on-device processin
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-09-physical-ai-s-data-boom-is-a-race-to-get-out-of-the-data-bus]] · [[2026-11-09-ai-power-rush-sends-data-centres-hunting-for-used-turbines-a]] · [[2026-11-08-november-8-2026-financial-times-via-yahoo-finance]] · [[2026-10-13-pitchbook-asks-how-much-openai-is-worth-now-as-pricing-power]] · [[2026-08-15-ai-capital-concentration-increasingly-defines-the-market-pit]]
+**Related:** [[2026-11-09-physical-ai-s-data-boom-is-a-race-to-get-out-of-the-data-bus]] · [[2026-11-09-ai-power-rush-sends-data-centres-hunting-for-used-turbines-a]] · [[2026-10-13-pitchbook-asks-how-much-openai-is-worth-now-as-pricing-power]] · [[2026-08-15-ai-capital-concentration-increasingly-defines-the-market-pit]] · [[2026-10-30-late-stage-capital-concentrates-on-enterprise-models-inferen]]
 <!-- graph:end -->

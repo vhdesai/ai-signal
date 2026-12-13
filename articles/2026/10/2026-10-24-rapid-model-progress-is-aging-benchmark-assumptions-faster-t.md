@@ -2,7 +2,7 @@
 article_id: 2026-10-24-rapid-model-progress-is-aging-benchmark-assumptions-faster-t
 title: Rapid model progress is aging benchmark assumptions faster than expected
 date: '2026-10-24'
-source: '[Wall Street Journal]'
+source: Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing

@@ -2,7 +2,7 @@
 article_id: 2026-09-30-openai-halts-a-new-astra-model-over-safety-its-second-pause
 title: OpenAI Halts a New Astra Model Over Safety — Its Second Pause in Four Days
 date: '2026-09-30'
-source: The Wall Street Journal]
+source: The Wall Street Journal
 url_original: https://www.wsj.com/tech/ai/openai-pauses-new-astra-model-safety-8e6a2f21
 url_canonical: https://www.wsj.com/tech/ai/openai-pauses-new-astra-model-safety-8e6a2f21
 url_status: broken

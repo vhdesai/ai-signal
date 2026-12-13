@@ -2,7 +2,7 @@
 article_id: 2026-08-24-ls-electric-more-than-doubles-a-us-ai-data-center-power-cont
 title: LS Electric more than doubles a US AI data center power contract to $166M
 date: '2026-08-24'
-source: '[UPI]'
+source: UPI
 url_original: https://www.upi.com/Top_News/World-News/2026/08/24/ls-electric-ai-data-center-deal/4801787611247/
 url_canonical: https://www.upi.com/Top_News/World-News/2026/08/24/ls-electric-ai-data-center-deal/4801787611247/
 url_status: broken

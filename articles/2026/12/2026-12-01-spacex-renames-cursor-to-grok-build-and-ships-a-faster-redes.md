@@ -2,8 +2,8 @@
 article_id: 2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes
 title: SpaceX renames Cursor to Grok Build and ships a faster, redesigned agents workspace
 date: '2026-12-01'
-source: '[The Information]; [November 30, 2026] · [Business Insider]; [November 30,
-  2026] · [Cursor Community Forum]'
+source: The Information]; [November 30, 2026] · [Business Insider]; [November 30,
+  2026] · [Cursor Community Forum
 url_original: null
 url_canonical: null
 url_status: missing

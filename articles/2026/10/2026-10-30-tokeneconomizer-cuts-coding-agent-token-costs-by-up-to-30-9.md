@@ -2,7 +2,7 @@
 article_id: 2026-10-30-tokeneconomizer-cuts-coding-agent-token-costs-by-up-to-30-9
 title: TokenEconomizer cuts coding-agent token costs by up to 30.9%
 date: '2026-10-30'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/30/microsoft-tokeneconomizer-coding-agent-cost-control/
 url_canonical: https://www.marktechpost.com/2026/10/30/microsoft-tokeneconomizer-coding-agent-cost-control/
 url_status: broken

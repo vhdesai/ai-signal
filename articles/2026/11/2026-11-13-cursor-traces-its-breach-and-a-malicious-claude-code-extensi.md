@@ -3,7 +3,7 @@ article_id: 2026-11-13-cursor-traces-its-breach-and-a-malicious-claude-code-exte
 title: Cursor traces its breach and a malicious Claude Code extension build to an
   access key leaked by Fireworks
 date: '2026-11-13'
-source: '[Cursor Blog]'
+source: Cursor Blog
 url_original: https://cursor.com/blog/security-incident-update
 url_canonical: https://cursor.com/blog/security-incident-update
 url_status: ok

@@ -2,7 +2,7 @@
 article_id: 2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead
 title: OpenAI is reportedly preparing a new $30B private raise ahead of IPO
 date: '2026-10-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/22/openai-working-on-new-30b-raise-at-1-25t-valuation-ahead-of-ipo/
 url_canonical: https://techcrunch.com/2026/10/22/openai-working-on-new-30b-raise-at-1-25t-valuation-ahead-of-ipo/
 url_status: ok

@@ -2,7 +2,7 @@
 article_id: 2026-11-10-google-faces-ai-s-impact-on-its-search-advertising-business
 title: Google faces AI's impact on its search advertising business
 date: '2026-11-10'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/articles/google-grapples-ais-hit-ads-juggernaut
 url_canonical: https://www.theinformation.com/articles/google-grapples-ais-hit-ads-juggernaut
 url_status: broken

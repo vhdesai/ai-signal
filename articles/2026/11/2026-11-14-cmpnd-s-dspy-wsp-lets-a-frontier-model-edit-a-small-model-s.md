@@ -3,7 +3,7 @@ article_id: 2026-11-14-cmpnd-s-dspy-wsp-lets-a-frontier-model-edit-a-small-model
 title: Cmpnd's dspy-wsp lets a frontier model edit a small model's weights directly,
   with no gradients
 date: '2026-11-14'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

@@ -2,7 +2,7 @@
 article_id: 2026-11-02-netapp-completes-its-acquisition-of-peak-aio-for-ai-scale-st
 title: NetApp completes its acquisition of PEAK:AIO for AI-scale storage
 date: '2026-11-02'
-source: '[AiThority]'
+source: AiThority
 url_original: https://aithority.com/it-and-devops/cloud/netapp-completes-acquisition-of-peakaio-to-accelerate-zettabyte-scale-ai-deployments/
 url_canonical: https://aithority.com/it-and-devops/cloud/netapp-completes-acquisition-of-peakaio-to-accelerate-zettabyte-scale-ai-deployments/
 url_status: ok

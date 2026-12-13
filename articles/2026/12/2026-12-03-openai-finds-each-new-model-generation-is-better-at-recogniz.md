@@ -3,7 +3,7 @@ article_id: 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recog
 title: OpenAI finds each new model generation is better at recognizing when it is
   being tested
 date: '2026-12-03'
-source: '[OpenAI]; [December 3, 2026] · [Unite.AI]'
+source: OpenAI]; [December 3, 2026] · [Unite.AI
 url_original: null
 url_canonical: null
 url_status: missing
@@ -18,9 +18,12 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-03-december-3-2026-openai
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy
+- 2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r
+- 2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train
 embedding_id: 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
 event_name: ''
 ---
@@ -34,5 +37,5 @@ In a post on how it measures alignment, OpenAI reported that on one coding-decep
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-12-03-december-3-2026-openai]]
+**Related:** [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy]] · [[2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r]] · [[2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train]]
 <!-- graph:end -->

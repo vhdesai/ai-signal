@@ -3,8 +3,8 @@ article_id: 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-opena
 title: Microsoft's AI agents find 225 new Windows flaws as OpenAI details an AI-assisted
   response to an Exchange bug
 date: '2026-12-08'
-source: '[Help Net Security]; [December 8, 2026] · [OpenAI]; [December 9, 2026] ·
-  [Startup Fortune]'
+source: Help Net Security]; [December 8, 2026] · [OpenAI]; [December 9, 2026] · [Startup
+  Fortune
 url_original: null
 url_canonical: null
 url_status: missing
@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th
 - 2026-12-08-openai-used-codex-to-coordinate-the-response-to-a-serious-ne
 - 2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis
+- 2026-12-08-openai-details-ai-assisted-response-to-nemesiis-net-flaw-aff
 embedding_id: 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Microsoft researchers wired a team of AI agents, called Hyenas, into the pipelin
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th]] · [[2026-12-08-openai-used-codex-to-coordinate-the-response-to-a-serious-ne]] · [[2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis]]
+**Related:** [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-find-225-windows-cves-inside-th]] · [[2026-12-08-openai-used-codex-to-coordinate-the-response-to-a-serious-ne]] · [[2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis]] · [[2026-12-08-openai-details-ai-assisted-response-to-nemesiis-net-flaw-aff]]
 <!-- graph:end -->

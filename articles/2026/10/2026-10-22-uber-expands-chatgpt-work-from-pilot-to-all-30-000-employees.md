@@ -2,7 +2,7 @@
 article_id: 2026-10-22-uber-expands-chatgpt-work-from-pilot-to-all-30-000-employees
 title: Uber expands ChatGPT Work from pilot to all 30,000 employees
 date: '2026-10-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/22/uber-puts-all-30000-employees-on-chatgpt-work/
 url_canonical: https://techcrunch.com/2026/10/22/uber-puts-all-30000-employees-on-chatgpt-work/
 url_status: ok

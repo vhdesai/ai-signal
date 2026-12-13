@@ -2,7 +2,7 @@
 article_id: 2026-11-23-stanford-policy-report-emphasizes-planning-for-multiple-ai-e
 title: Stanford policy report emphasizes planning for multiple AI economic outcomes
 date: '2026-11-23'
-source: '[Stanford Institute for Economic Policy Research]'
+source: Stanford Institute for Economic Policy Research
 url_original: https://siepr.stanford.edu/news/preparing-us-economy-policy-age-ai
 url_canonical: https://siepr.stanford.edu/news/preparing-us-economy-policy-age-ai
 url_status: ok

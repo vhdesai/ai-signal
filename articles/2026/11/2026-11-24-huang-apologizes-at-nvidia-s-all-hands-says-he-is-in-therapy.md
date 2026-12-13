@@ -3,8 +3,8 @@ article_id: 2026-11-24-huang-apologizes-at-nvidia-s-all-hands-says-he-is-in-ther
 title: Huang apologizes at Nvidia's all-hands, says he is in therapy and still rejects
   succession planning
 date: '2026-11-24'
-source: '[The Wall Street Journal]; [November 25, 2026] · [The Information]; [November
-  25, 2026] · [DealBook]; [November 24, 2026] · [TechCrunch]'
+source: The Wall Street Journal]; [November 25, 2026] · [The Information]; [November
+  25, 2026] · [DealBook]; [November 24, 2026] · [TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,11 +23,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-24-november-25-2026-dealbook
-- 2026-11-18-november-17-2026-business-insider
-- 2026-11-17-november-16-2026-the-information
-- 2026-11-09-november-9-2026-dealbook
 - 2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as
+- 2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a
+- 2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn
+- 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f
+- 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 embedding_id: 2026-11-24-huang-apologizes-at-nvidia-s-all-hands-says-he-is-in-therapy
 event_name: ''
 ---
@@ -41,5 +41,5 @@ At his first all-hands since being reinstated, Jensen Huang apologized to employ
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-24-november-25-2026-dealbook]] · [[2026-11-18-november-17-2026-business-insider]] · [[2026-11-17-november-16-2026-the-information]] · [[2026-11-09-november-9-2026-dealbook]] · [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]]
+**Related:** [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]] · [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a]] · [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]]
 <!-- graph:end -->

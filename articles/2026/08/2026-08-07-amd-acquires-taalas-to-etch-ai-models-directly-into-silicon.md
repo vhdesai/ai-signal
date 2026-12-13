@@ -2,7 +2,7 @@
 article_id: 2026-08-07-amd-acquires-taalas-to-etch-ai-models-directly-into-silicon
 title: AMD Acquires Taalas to Etch AI Models Directly Into Silicon
 date: '2026-08-07'
-source: '[AMD]'
+source: AMD
 url_original: https://ir.amd.com/news-events/press-releases/detail/1296/amd-acquires-taalas-to-advance-compute-solutions-for-rapidly-growing-ai-inference-market
 url_canonical: https://ir.amd.com/news-events/press-releases/detail/1296/amd-acquires-taalas-to-advance-compute-solutions-for-rapidly-growing-ai-inference-market
 url_status: ok

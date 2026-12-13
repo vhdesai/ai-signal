@@ -3,7 +3,7 @@ article_id: 2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-
 title: 'METR: frontier models now match or beat skilled humans on its coding tasks,
   and rapid AI R&D acceleration can''t be ruled out'
 date: '2026-11-20'
-source: '[METR]; [November 20, 2026] · [Unite.AI]'
+source: METR]; [November 20, 2026] · [Unite.AI
 url_original: null
 url_canonical: null
 url_status: missing
@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-20-november-20-2026-metr
 - 2026-11-20-metr-says-frontier-models-now-match-or-beat-skilled-humans-o
 - 2026-11-20-metr-reports-longer-task-horizons-with-important-measurement
 - 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
 - 2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun
+- 2026-12-04-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo
 embedding_id: 2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its
 event_name: ''
 ---
@@ -37,5 +37,5 @@ METR's Q4 capability update, covering public models up to Claude Opus 5.5 and GP
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-november-20-2026-metr]] · [[2026-11-20-metr-says-frontier-models-now-match-or-beat-skilled-humans-o]] · [[2026-11-20-metr-reports-longer-task-horizons-with-important-measurement]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun]]
+**Related:** [[2026-11-20-metr-says-frontier-models-now-match-or-beat-skilled-humans-o]] · [[2026-11-20-metr-reports-longer-task-horizons-with-important-measurement]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun]] · [[2026-12-04-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo]]
 <!-- graph:end -->

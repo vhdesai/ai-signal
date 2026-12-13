@@ -2,7 +2,7 @@
 article_id: 2026-10-29-crowdstrike-details-ai-driven-espionage-scaled-across-200-pl
 title: CrowdStrike details AI-driven espionage scaled across 200-plus organizations
 date: '2026-10-29'
-source: '[CrowdStrike]'
+source: CrowdStrike
 url_original: https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/
 url_canonical: https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/
 url_status: ok

@@ -3,7 +3,7 @@ article_id: 2026-08-25-taiwan-indicts-nine-including-nvidia-and-super-micro-staf
 title: Taiwan indicts nine, including Nvidia and Super Micro staff, over B300 server
   smuggling
 date: '2026-08-25'
-source: '[The Next Web]'
+source: The Next Web
 url_original: https://thenextweb.com/news/taiwan-indicts-nine-ai-server-smuggling
 url_canonical: https://thenextweb.com/news/taiwan-indicts-nine-ai-server-smuggling
 url_status: ok

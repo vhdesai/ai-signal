@@ -3,7 +3,7 @@ article_id: 2026-10-25-anthropic-s-expected-ipo-filing-could-reset-transparency-
 title: Anthropic's expected IPO filing could reset transparency expectations for frontier
   AI economics
 date: '2026-10-25'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

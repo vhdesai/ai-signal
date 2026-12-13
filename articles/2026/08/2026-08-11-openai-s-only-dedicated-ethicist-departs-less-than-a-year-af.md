@@ -2,7 +2,7 @@
 article_id: 2026-08-11-openai-s-only-dedicated-ethicist-departs-less-than-a-year-af
 title: OpenAI's Only Dedicated Ethicist Departs Less Than a Year After Joining
 date: '2026-08-11'
-source: '[The American Bazaar]'
+source: The American Bazaar
 url_original: null
 url_canonical: null
 url_status: missing

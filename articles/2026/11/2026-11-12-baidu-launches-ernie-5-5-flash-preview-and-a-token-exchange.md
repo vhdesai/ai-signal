@@ -3,7 +3,7 @@ article_id: 2026-11-12-baidu-launches-ernie-5-5-flash-preview-and-a-token-exchan
 title: Baidu launches ERNIE 5.5 Flash Preview and a Token Exchange marketplace for
   model services
 date: '2026-11-12'
-source: '[Baidu via PR Newswire]'
+source: Baidu via PR Newswire
 url_original: null
 url_canonical: null
 url_status: missing

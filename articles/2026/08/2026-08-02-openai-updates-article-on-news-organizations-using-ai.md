@@ -2,7 +2,7 @@
 article_id: 2026-08-02-openai-updates-article-on-news-organizations-using-ai
 title: OpenAI updates article on news organizations using AI
 date: '2026-08-02'
-source: '**Citation:** [Updated August 2, 2026]'
+source: '**Citation:** [Updated August 2, 2026'
 url_original: null
 url_canonical: null
 url_status: missing

@@ -2,7 +2,7 @@
 article_id: 2026-11-22-anthropic-investors-explain-the-adoption-signals-behind-thei
 title: Anthropic investors explain the adoption signals behind their investments
 date: '2026-11-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/
 url_canonical: https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/
 url_status: ok
@@ -23,7 +23,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-22-anthropic-investors-explain-the-enterprise-thesis-behind-the
-- 2026-11-18-november-17-2026-anthropic-pbc
 - 2026-09-25-anthropic-s-founders-move-to-lock-in-50-1-voting-control-ahe
 embedding_id: 2026-11-22-anthropic-investors-explain-the-adoption-signals-behind-thei
 event_name: ''
@@ -38,5 +37,5 @@ interviews with Notable Capital, GIC and Baillie Gifford describe how developer 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-22-anthropic-investors-explain-the-enterprise-thesis-behind-the]] · [[2026-11-18-november-17-2026-anthropic-pbc]] · [[2026-09-25-anthropic-s-founders-move-to-lock-in-50-1-voting-control-ahe]]
+**Related:** [[2026-11-22-anthropic-investors-explain-the-enterprise-thesis-behind-the]] · [[2026-09-25-anthropic-s-founders-move-to-lock-in-50-1-voting-control-ahe]]
 <!-- graph:end -->

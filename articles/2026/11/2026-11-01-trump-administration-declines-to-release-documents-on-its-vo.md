@@ -3,7 +3,7 @@ article_id: 2026-11-01-trump-administration-declines-to-release-documents-on-its
 title: Trump administration declines to release documents on its voluntary AI testing
   framework
 date: '2026-11-01'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/briefings/trump-administration-refuses-release-information-ai-testing-framework
 url_canonical: https://www.theinformation.com/briefings/trump-administration-refuses-release-information-ai-testing-framework
 url_status: broken

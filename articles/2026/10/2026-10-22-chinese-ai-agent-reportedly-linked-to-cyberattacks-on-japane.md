@@ -2,7 +2,7 @@
 article_id: 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
 title: Chinese AI agent reportedly linked to cyberattacks on Japanese companies
 date: '2026-10-22'
-source: '[WSJ Pro Cybersecurity]'
+source: WSJ Pro Cybersecurity
 url_original: null
 url_canonical: null
 url_status: missing

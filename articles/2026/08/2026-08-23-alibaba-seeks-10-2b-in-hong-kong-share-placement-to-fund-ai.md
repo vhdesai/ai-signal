@@ -2,7 +2,7 @@
 article_id: 2026-08-23-alibaba-seeks-10-2b-in-hong-kong-share-placement-to-fund-ai
 title: Alibaba Seeks $10.2B in Hong Kong Share Placement to Fund AI Expansion
 date: '2026-08-23'
-source: '[Bloomberg]'
+source: Bloomberg
 url_original: https://finance.yahoo.com/technology/ai/articles/alibaba-seeks-10-billion-share-073532899.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/alibaba-seeks-10-billion-share-073532899.html
 url_status: broken

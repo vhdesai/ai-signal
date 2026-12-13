@@ -2,7 +2,7 @@
 article_id: 2026-11-01-deepseek-open-sources-dsh-superagent-a-coding-agent-that-run
 title: DeepSeek open-sources dsh-superagent, a coding agent that runs work in parallel
 date: '2026-11-01'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/01/deepseek-dsh-superagent-router-worker-coding-agent/
 url_canonical: https://www.marktechpost.com/2026/11/01/deepseek-dsh-superagent-router-worker-coding-agent/
 url_status: broken
@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-01-deepseek-open-sources-dsh-superagent-a-router-worker-coding
-- 2026-10-31-november-1-2026-marktechpost
 - 2026-11-01-deepseek-s-mit-licensed-prototype-listens-to-github-and-feis
 - 2026-06-29-deepseek-open-sources-dspark-claiming-up-to-85-faster-llm-in
+- 2026-07-31-deepseek-launches-upgraded-v4-flash-api-with-big-agent-gains
 embedding_id: 2026-11-01-deepseek-open-sources-dsh-superagent-a-coding-agent-that-run
 event_name: ''
 ---
@@ -38,5 +38,5 @@ DeepSeek's Harness team released dsh-superagent v0.1.0, an MIT-licensed prototyp
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-01-deepseek-open-sources-dsh-superagent-a-router-worker-coding]] · [[2026-10-31-november-1-2026-marktechpost]] · [[2026-11-01-deepseek-s-mit-licensed-prototype-listens-to-github-and-feis]] · [[2026-06-29-deepseek-open-sources-dspark-claiming-up-to-85-faster-llm-in]]
+**Related:** [[2026-11-01-deepseek-open-sources-dsh-superagent-a-router-worker-coding]] · [[2026-11-01-deepseek-s-mit-licensed-prototype-listens-to-github-and-feis]] · [[2026-06-29-deepseek-open-sources-dspark-claiming-up-to-85-faster-llm-in]] · [[2026-07-31-deepseek-launches-upgraded-v4-flash-api-with-big-agent-gains]]
 <!-- graph:end -->

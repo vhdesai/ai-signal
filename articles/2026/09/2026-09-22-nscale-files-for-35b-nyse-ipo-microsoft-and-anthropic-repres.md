@@ -3,7 +3,7 @@ article_id: 2026-09-22-nscale-files-for-35b-nyse-ipo-microsoft-and-anthropic-rep
 title: Nscale Files for ~$35B NYSE IPO; Microsoft and Anthropic Represent 85% of the
   $103B Contract Book
 date: '2026-09-22'
-source: TechCrunch / Bloomberg / Yahoo Finance]
+source: TechCrunch / Bloomberg / Yahoo Finance
 url_original: https://techcrunch.com/2026/09/22/nscales-ipo-will-test-wall-streets-appetite-for-concentrated-ai-bets-once-again/
 url_canonical: https://techcrunch.com/2026/09/22/nscales-ipo-will-test-wall-streets-appetite-for-concentrated-ai-bets-once-again/
 url_status: ok

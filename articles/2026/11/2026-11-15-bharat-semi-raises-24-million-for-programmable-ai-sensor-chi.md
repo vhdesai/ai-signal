@@ -2,7 +2,7 @@
 article_id: 2026-11-15-bharat-semi-raises-24-million-for-programmable-ai-sensor-chi
 title: Bharat Semi raises $24 million for programmable AI sensor chips
 date: '2026-11-15'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,7 +3,7 @@ article_id: 2026-08-04-nvidia-opens-alpamayo-2-super-a-34b-autonomous-driving-re
 title: Nvidia opens Alpamayo 2 Super, a 34B autonomous-driving reasoning model, to
   commercial use
 date: '2026-08-04'
-source: '[Unite.AI]'
+source: Unite.AI
 url_original: https://www.unite.ai/nvidias-alpamayo-2-super-opens-robotaxi-development-to-commercial-use/
 url_canonical: https://www.unite.ai/nvidias-alpamayo-2-super-opens-robotaxi-development-to-commercial-use/
 url_status: ok

@@ -2,7 +2,7 @@
 article_id: 2026-10-26-companies-workplace-data-becomes-a-contested-ai-training-ass
 title: Companies' workplace data becomes a contested AI training asset
 date: '2026-10-26'
-source: '[Business Insider]'
+source: Business Insider
 url_original: null
 url_canonical: null
 url_status: missing

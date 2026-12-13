@@ -3,7 +3,7 @@ article_id: 2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex
 title: Musk's Terafab chip venture blurs the line between SpaceX and Tesla as delays
   threaten its timeline
 date: '2026-12-02'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Terafab+SpaceX+Tesla
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Terafab+SpaceX+Tesla
 url_status: broken

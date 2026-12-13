@@ -6,7 +6,7 @@ title: coalition representing music labels and artists is pushing streaming plat
   UX, and could establish expectations for AI-content disclosure beyond music.
 date: '2026-07-13'
 source: AI Safety & Policy HOT WORKFORCE 200+ researchers and 15 Nobel laureates warn
-  on AI labor disruption [July 13, 2026]
+  on AI labor disruption [July 13, 2026
 url_original: null
 url_canonical: null
 url_status: missing

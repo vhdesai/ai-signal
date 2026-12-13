@@ -25,7 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-03-deepseek-sets-red-line-conditions-for-withholding-open-weigh
 - 2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h
-- 2026-08-04-open-weight-ai-models-narrow-the-capability-gap-while-safety
+- 2026-11-07-dangerous-capabilities-are-diffusing-open-weights-near-a-res
 embedding_id: 2026-12-03-deepseek-publishes-a-risk-policy-that-can-keep-its-most-capa
 event_name: ''
 ---
@@ -39,5 +39,5 @@ DeepSeek's new systemic-risk policy bars open-weight release of any model at or 
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-03-deepseek-sets-red-line-conditions-for-withholding-open-weigh]] · [[2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h]] · [[2026-08-04-open-weight-ai-models-narrow-the-capability-gap-while-safety]]
+**Related:** [[2026-12-03-deepseek-sets-red-line-conditions-for-withholding-open-weigh]] · [[2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h]] · [[2026-11-07-dangerous-capabilities-are-diffusing-open-weights-near-a-res]]
 <!-- graph:end -->

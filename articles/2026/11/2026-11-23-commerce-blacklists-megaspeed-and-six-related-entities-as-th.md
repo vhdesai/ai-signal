@@ -3,7 +3,7 @@ article_id: 2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as
 title: Commerce blacklists Megaspeed and six related entities as The Information ties
   Nvidia to an Alibaba introduction
 date: '2026-11-23'
-source: '[Semafor]; [November 23, 2026] · [Reuters]; [November 24, 2026] · [The Information]'
+source: Semafor]; [November 23, 2026] · [Reuters]; [November 24, 2026] · [The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,10 +23,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-24-november-23-2026-reuters
 - 2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web
 - 2026-11-23-u-s-export-controls-tighten-around-megaspeed-and-regional-co
 - 2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia
+- 2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs
 embedding_id: 2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Commerce Department added Singapore-based Megaspeed and six other entities i
 
 **Entities:** [[Alibaba]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-24-november-23-2026-reuters]] · [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]] · [[2026-11-23-u-s-export-controls-tighten-around-megaspeed-and-regional-co]] · [[2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia]]
+**Related:** [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]] · [[2026-11-23-u-s-export-controls-tighten-around-megaspeed-and-regional-co]] · [[2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia]] · [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs]]
 <!-- graph:end -->

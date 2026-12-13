@@ -2,7 +2,7 @@
 article_id: 2026-08-11-anthropic-signs-a-9-1b-20-year-191-mw-compute-lease-with-rio
 title: Anthropic Signs a $9.1B, 20-Year, 191 MW Compute Lease With Riot Platforms
 date: '2026-08-11'
-source: '[The Next Web]'
+source: The Next Web
 url_original: null
 url_canonical: null
 url_status: missing

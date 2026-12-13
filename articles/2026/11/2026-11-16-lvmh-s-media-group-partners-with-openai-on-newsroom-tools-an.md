@@ -2,7 +2,7 @@
 article_id: 2026-11-16-lvmh-s-media-group-partners-with-openai-on-newsroom-tools-an
 title: LVMH’s media group partners with OpenAI on newsroom tools and linked journalism
 date: '2026-11-16'
-source: '[Groupe Les Echos–Le Parisien]'
+source: Groupe Les Echos–Le Parisien
 url_original: null
 url_canonical: null
 url_status: missing

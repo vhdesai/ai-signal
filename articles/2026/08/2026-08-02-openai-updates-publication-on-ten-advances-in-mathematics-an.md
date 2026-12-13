@@ -3,7 +3,7 @@ article_id: 2026-08-02-openai-updates-publication-on-ten-advances-in-mathematics
 title: OpenAI updates publication on ten advances in mathematics and theoretical computer
   science
 date: '2026-08-02'
-source: '**Citation:** [Updated August 2, 2026]'
+source: '**Citation:** [Updated August 2, 2026'
 url_original: null
 url_canonical: null
 url_status: missing

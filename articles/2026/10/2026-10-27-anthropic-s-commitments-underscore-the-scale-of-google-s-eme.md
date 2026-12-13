@@ -2,7 +2,7 @@
 article_id: 2026-10-27-anthropic-s-commitments-underscore-the-scale-of-google-s-eme
 title: Anthropic’s commitments underscore the scale of Google’s emerging TPU business
 date: '2026-10-27'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Anthropic+Google+TPU+spending
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Anthropic+Google+TPU+spending
 url_status: broken

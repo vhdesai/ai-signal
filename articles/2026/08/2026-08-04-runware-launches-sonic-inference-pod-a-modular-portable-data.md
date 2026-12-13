@@ -2,7 +2,7 @@
 article_id: 2026-08-04-runware-launches-sonic-inference-pod-a-modular-portable-data
 title: Runware launches Sonic Inference Pod, a modular portable data center
 date: '2026-08-04'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/04/is-the-future-of-data-centers-portable-runware-builds-a-pod-to-find-out/
 url_canonical: https://techcrunch.com/2026/08/04/is-the-future-of-data-centers-portable-runware-builds-a-pod-to-find-out/
 url_status: ok

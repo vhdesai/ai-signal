@@ -2,7 +2,7 @@
 article_id: 2026-11-02-oracle-files-to-raise-20-billion-in-stock-and-bonds-to-fund
 title: Oracle files to raise $20 billion in stock and bonds to fund AI infrastructure
 date: '2026-11-02'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/briefings/oracle-launches-20-billion-stock-bond-sales
 url_canonical: https://www.theinformation.com/briefings/oracle-launches-20-billion-stock-bond-sales
 url_status: broken
@@ -25,8 +25,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-02-oracle-prices-a-20-billion-stock-and-notes-offering
-- 2026-11-03-november-3-2026-dealbook
 - 2026-09-11-oracle-books-664b-ai-cloud-backlog-then-gives-back-most-of-a
+- 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea
 - 2026-10-08-oracle-stock-falls-on-more-debt-to-fund-ai-chip-buying-opena
 embedding_id: 2026-11-02-oracle-files-to-raise-20-billion-in-stock-and-bonds-to-fund
 event_name: ''
@@ -41,5 +41,5 @@ Oracle is selling $10 billion in investment-grade bonds and $10 billion in commo
 
 **Entities:** [[NVIDIA]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-02-oracle-prices-a-20-billion-stock-and-notes-offering]] · [[2026-11-03-november-3-2026-dealbook]] · [[2026-09-11-oracle-books-664b-ai-cloud-backlog-then-gives-back-most-of-a]] · [[2026-10-08-oracle-stock-falls-on-more-debt-to-fund-ai-chip-buying-opena]]
+**Related:** [[2026-11-02-oracle-prices-a-20-billion-stock-and-notes-offering]] · [[2026-09-11-oracle-books-664b-ai-cloud-backlog-then-gives-back-most-of-a]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea]] · [[2026-10-08-oracle-stock-falls-on-more-debt-to-fund-ai-chip-buying-opena]]
 <!-- graph:end -->

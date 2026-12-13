@@ -3,7 +3,7 @@ article_id: 2026-10-01-deepseek-huawei-open-source-six-ascend-dev-tools-headline
 title: DeepSeek + Huawei Open-Source Six Ascend Dev Tools Headlined by TileLang —
   A Simpler CUDA Alternative
 date: '2026-10-01'
-source: The Next Web / Semafor / TechNode Global]
+source: The Next Web / Semafor / TechNode Global
 url_original: https://thenextweb.com/news/deepseek-huawei-open-source-ascend-tilelang-cuda-alternative
 url_canonical: https://thenextweb.com/news/deepseek-huawei-open-source-ascend-tilelang-cuda-alternative
 url_status: broken

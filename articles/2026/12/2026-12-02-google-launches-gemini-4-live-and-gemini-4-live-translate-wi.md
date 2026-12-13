@@ -3,7 +3,7 @@ article_id: 2026-12-02-google-launches-gemini-4-live-and-gemini-4-live-translate
 title: Google launches Gemini 4 Live and Gemini 4 Live Translate with more than 3x
   faster voice responses
 date: '2026-12-02'
-source: '[Google]'
+source: Google
 url_original: null
 url_canonical: null
 url_status: missing

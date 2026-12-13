@@ -2,7 +2,7 @@
 article_id: 2026-10-26-honeywell-introduces-forge-plant-cognition-for-refinery-oper
 title: Honeywell introduces Forge Plant Cognition for refinery operations
 date: '2026-10-26'
-source: '[Business Wire]'
+source: Business Wire
 url_original: null
 url_canonical: null
 url_status: missing

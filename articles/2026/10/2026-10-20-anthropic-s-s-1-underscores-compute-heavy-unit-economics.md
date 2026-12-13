@@ -2,7 +2,7 @@
 article_id: 2026-10-20-anthropic-s-s-1-underscores-compute-heavy-unit-economics
 title: Anthropic's S-1 underscores compute-heavy unit economics
 date: '2026-10-20'
-source: '[The Wall Street Journal]'
+source: The Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,7 +3,7 @@ article_id: 2026-10-01-openai-disrupts-a-reasoning-extraction-campaign-and-attri
 title: OpenAI Disrupts a Reasoning-Extraction Campaign and Attributes It to Moonshot
   AI Associates
 date: '2026-10-01'
-source: The Hacker News / DealBook]
+source: The Hacker News / DealBook
 url_original: https://thehackernews.com/2026/10/openai-disrupts-reasoning-extraction-campaign-moonshot.html
 url_canonical: https://thehackernews.com/2026/10/openai-disrupts-reasoning-extraction-campaign-moonshot.html
 url_status: ok

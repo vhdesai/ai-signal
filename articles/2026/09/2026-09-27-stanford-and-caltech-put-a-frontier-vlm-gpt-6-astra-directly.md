@@ -3,7 +3,7 @@ article_id: 2026-09-27-stanford-and-caltech-put-a-frontier-vlm-gpt-6-astra-direc
 title: Stanford and Caltech Put a Frontier VLM (GPT-6 Astra) Directly in Control of
   a Humanoid Robot
 date: '2026-09-27'
-source: THE DECODER]
+source: THE DECODER
 url_original: https://the-decoder.com/researchers-plug-gpt-6-astra-directly-into-a-robot-and-let-it-clean-up-an-unfamiliar-kitchen/
 url_canonical: https://the-decoder.com/researchers-plug-gpt-6-astra-directly-into-a-robot-and-let-it-clean-up-an-unfamiliar-kitchen/
 url_status: ok

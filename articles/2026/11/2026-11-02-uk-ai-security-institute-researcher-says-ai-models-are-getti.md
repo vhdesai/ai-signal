@@ -2,7 +2,7 @@
 article_id: 2026-11-02-uk-ai-security-institute-researcher-says-ai-models-are-getti
 title: UK AI Security Institute researcher says AI models are getting harder to monitor
 date: '2026-11-02'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/articles/ai-models-getting-harder-monitor-says-u-k-governments-joseph-bloom
 url_canonical: https://www.theinformation.com/articles/ai-models-getting-harder-monitor-says-u-k-governments-joseph-bloom
 url_status: broken

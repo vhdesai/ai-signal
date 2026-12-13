@@ -2,7 +2,7 @@
 article_id: 2026-09-23-anthropic-s-claude-autonomously-identifies-a-novel-crispr-li
 title: Anthropic’s Claude Autonomously Identifies a Novel CRISPR-Like Enzyme System
 date: '2026-09-23'
-source: Anthropic / The Information]
+source: Anthropic / The Information
 url_original: https://www.anthropic.com/news/claude-discovers-novel-enzyme-system
 url_canonical: https://www.anthropic.com/news/claude-discovers-novel-enzyme-system
 url_status: ok

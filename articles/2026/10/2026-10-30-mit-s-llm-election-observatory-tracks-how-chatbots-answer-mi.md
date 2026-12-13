@@ -2,7 +2,7 @@
 article_id: 2026-10-30-mit-s-llm-election-observatory-tracks-how-chatbots-answer-mi
 title: MIT's LLM Election Observatory tracks how chatbots answer midterm questions
 date: '2026-10-30'
-source: '[MIT News]'
+source: MIT News
 url_original: null
 url_canonical: null
 url_status: missing

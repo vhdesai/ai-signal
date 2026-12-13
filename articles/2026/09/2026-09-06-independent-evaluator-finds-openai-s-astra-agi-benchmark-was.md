@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-09-06-openai-s-agi-number-came-from-a-harness-not-the-model
 - 2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul
 - 2026-09-11-harnessdev-models-are-poor-engineers-of-their-own-agent-scaf
+- 2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate
 - 2026-09-06-openai-engineer-says-internal-astra-use-pulled-roadmap-plans
 embedding_id: 2026-09-06-independent-evaluator-finds-openai-s-astra-agi-benchmark-was
 event_name: ''
@@ -38,5 +39,5 @@ ARC Prize scored GPT-6 Astra at 62.7% on ARC-AGI-3 using its own independent eva
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-06-openai-s-agi-number-came-from-a-harness-not-the-model]] · [[2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul]] · [[2026-09-11-harnessdev-models-are-poor-engineers-of-their-own-agent-scaf]] · [[2026-09-06-openai-engineer-says-internal-astra-use-pulled-roadmap-plans]]
+**Related:** [[2026-09-06-openai-s-agi-number-came-from-a-harness-not-the-model]] · [[2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul]] · [[2026-09-11-harnessdev-models-are-poor-engineers-of-their-own-agent-scaf]] · [[2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate]] · [[2026-09-06-openai-engineer-says-internal-astra-use-pulled-roadmap-plans]]
 <!-- graph:end -->

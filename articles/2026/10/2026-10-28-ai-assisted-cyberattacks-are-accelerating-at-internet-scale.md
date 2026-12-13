@@ -2,7 +2,7 @@
 article_id: 2026-10-28-ai-assisted-cyberattacks-are-accelerating-at-internet-scale
 title: AI-assisted cyberattacks are accelerating at internet scale
 date: '2026-10-28'
-source: '[WSJ Pro Cybersecurity]'
+source: WSJ Pro Cybersecurity
 url_original: https://www.wsj.com/pro/cybersecurity/ai-hackers-are-attacking-the-entire-internet-one-ceo-warns-1aeeec33
 url_canonical: https://www.wsj.com/pro/cybersecurity/ai-hackers-are-attacking-the-entire-internet-one-ceo-warns-1aeeec33
 url_status: broken

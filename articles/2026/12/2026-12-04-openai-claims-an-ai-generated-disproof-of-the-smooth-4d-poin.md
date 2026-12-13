@@ -3,8 +3,8 @@ article_id: 2026-12-04-openai-claims-an-ai-generated-disproof-of-the-smooth-4d-p
 title: OpenAI claims an AI-generated disproof of the smooth 4D Poincaré conjecture,
   pending expert review
 date: '2026-12-04'
-source: '[OpenAI]; [December 5, 2026] · [Nature]; [December 5, 2026] · [OfficeChai];
-  [December 5, 2026] · [Business Insider]'
+source: OpenAI]; [December 5, 2026] · [Nature]; [December 5, 2026] · [OfficeChai];
+  [December 5, 2026] · [Business Insider
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,10 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-05-december-5-2026-officechai
 - 2026-12-04-openai-posts-a-preprint-claiming-to-disprove-the-smooth-4d-p
 - 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
-- 2026-12-02-december-3-2026-crypto-briefing
+- 2026-09-08-openai-publishes-agent-generated-proof-of-finite-time-singul
 embedding_id: 2026-12-04-openai-claims-an-ai-generated-disproof-of-the-smooth-4d-poin
 event_name: ''
 ---
@@ -40,5 +39,5 @@ A 177-page preprint credited only to "OpenAI," "Exotic four-spheres detected by 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-05-december-5-2026-officechai]] · [[2026-12-04-openai-posts-a-preprint-claiming-to-disprove-the-smooth-4d-p]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-12-02-december-3-2026-crypto-briefing]]
+**Related:** [[2026-12-04-openai-posts-a-preprint-claiming-to-disprove-the-smooth-4d-p]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-09-08-openai-publishes-agent-generated-proof-of-finite-time-singul]]
 <!-- graph:end -->

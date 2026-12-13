@@ -3,7 +3,7 @@ article_id: 2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to
 title: AWS launches agent-native Quick Docs, Sheets and Slides to challenge Microsoft
   365 and Google Workspace
 date: '2026-11-30'
-source: '[TechCrunch]; [November 30, 2026] · [CNBC]; [November 30, 2026] · [Amazon]'
+source: TechCrunch]; [November 30, 2026] · [CNBC]; [November 30, 2026] · [Amazon
 url_original: null
 url_canonical: null
 url_status: missing

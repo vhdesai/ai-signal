@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-12-openai-publishes-perplexity-case-study-astra-now-trusted-wit
 - 2026-09-11-openai-publishes-cognition-case-study-devin-uses-gpt-6-astra
 - 2026-09-04-openai-releases-gpt-6-astra-and-hints-the-agi-line-may-be-ne
-- 2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag
+- 2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate
 embedding_id: 2026-09-14-openai-publishes-perplexity-case-study-astra-now-trusted-wit
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI published its Perplexity customer story: Perplexity uses GPT-6 Astra to w
 
 **Entities:** [[OpenAI]] · [[Perplexity]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-12-openai-publishes-perplexity-case-study-astra-now-trusted-wit]] · [[2026-09-11-openai-publishes-cognition-case-study-devin-uses-gpt-6-astra]] · [[2026-09-04-openai-releases-gpt-6-astra-and-hints-the-agi-line-may-be-ne]] · [[2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag]]
+**Related:** [[2026-09-12-openai-publishes-perplexity-case-study-astra-now-trusted-wit]] · [[2026-09-11-openai-publishes-cognition-case-study-devin-uses-gpt-6-astra]] · [[2026-09-04-openai-releases-gpt-6-astra-and-hints-the-agi-line-may-be-ne]] · [[2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate]]
 <!-- graph:end -->

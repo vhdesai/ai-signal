@@ -3,7 +3,7 @@ article_id: 2026-11-02-anthropic-s-filing-warns-it-may-imminently-meet-its-thres
 title: Anthropic's filing warns it may imminently meet its threshold for AI-accelerated
   progress
 date: '2026-11-02'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

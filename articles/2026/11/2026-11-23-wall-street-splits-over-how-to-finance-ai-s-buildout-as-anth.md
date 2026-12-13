@@ -3,8 +3,8 @@ article_id: 2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-a
 title: Wall Street splits over how to finance AI's buildout as Anthropic's debt is
   expected to be rated junk
 date: '2026-11-23'
-source: '[DealBook]; [November 23, 2026] · [The Wall Street Journal]; [November 22,
-  2026] · [The Information]'
+source: DealBook]; [November 23, 2026] · [The Wall Street Journal]; [November 22,
+  2026] · [The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,11 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-22-november-23-2026-the-wall-street-journal
 - 2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop
 - 2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk
 - 2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i
-- 2026-11-18-november-19-2026-pitchbook
+- 2026-11-22-anthropic-ipo-post-mortems-an-unusual-bank-process-a-blame-g
 embedding_id: 2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth
 event_name: ''
 ---
@@ -41,5 +40,5 @@ DealBook reports a split among private-credit giants: Ares calls AI chips "one o
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-22-november-23-2026-the-wall-street-journal]] · [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop]] · [[2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk]] · [[2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i]] · [[2026-11-18-november-19-2026-pitchbook]]
+**Related:** [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop]] · [[2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk]] · [[2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i]] · [[2026-11-22-anthropic-ipo-post-mortems-an-unusual-bank-process-a-blame-g]]
 <!-- graph:end -->

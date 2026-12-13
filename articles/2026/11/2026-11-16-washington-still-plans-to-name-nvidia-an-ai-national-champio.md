@@ -3,8 +3,8 @@ article_id: 2026-11-16-washington-still-plans-to-name-nvidia-an-ai-national-cham
 title: Washington still plans to name Nvidia an AI 'national champion' as the US and
   nine allies sign a supply-chain accord
 date: '2026-11-16'
-source: '[Wall Street Journal] [November 15, 2026] · [U.S. Department of State] [November
-  15, 2026] · [The Information]'
+source: Wall Street Journal] [November 15, 2026] · [U.S. Department of State] [November
+  15, 2026] · [The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,7 +22,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-15-november-15-2026-u-s-department-of-state
 - 2026-11-16-reported-u-s-ai-export-initiative-would-back-selected-nation
 - 2026-08-05-nvidia-joins-nsf-regional-ai-infrastructure-hubs-program
 - 2026-09-25-us-china-ai-rivalry-moves-to-standards-setting-with-nvidia-i
@@ -39,5 +38,5 @@ The Trump administration will designate Nvidia among more than two dozen AI nati
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-15-november-15-2026-u-s-department-of-state]] · [[2026-11-16-reported-u-s-ai-export-initiative-would-back-selected-nation]] · [[2026-08-05-nvidia-joins-nsf-regional-ai-infrastructure-hubs-program]] · [[2026-09-25-us-china-ai-rivalry-moves-to-standards-setting-with-nvidia-i]]
+**Related:** [[2026-11-16-reported-u-s-ai-export-initiative-would-back-selected-nation]] · [[2026-08-05-nvidia-joins-nsf-regional-ai-infrastructure-hubs-program]] · [[2026-09-25-us-china-ai-rivalry-moves-to-standards-setting-with-nvidia-i]]
 <!-- graph:end -->

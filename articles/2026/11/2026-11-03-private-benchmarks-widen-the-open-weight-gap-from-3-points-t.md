@@ -2,7 +2,7 @@
 article_id: 2026-11-03-private-benchmarks-widen-the-open-weight-gap-from-3-points-t
 title: Private benchmarks widen the open-weight gap from 3 points to 12
 date: '2026-11-03'
-source: '[Business Insider]'
+source: Business Insider
 url_original: null
 url_canonical: null
 url_status: missing

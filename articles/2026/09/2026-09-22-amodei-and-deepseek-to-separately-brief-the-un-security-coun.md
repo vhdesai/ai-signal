@@ -3,7 +3,7 @@ article_id: 2026-09-22-amodei-and-deepseek-to-separately-brief-the-un-security-c
 title: Amodei and DeepSeek to Separately Brief the UN Security Council on AI Risks
   This Week
 date: '2026-09-22'
-source: Bloomberg / Reuters]
+source: Bloomberg / Reuters
 url_original: https://www.bloomberg.com/news/articles/2026-09-22/anthropic-ceo-dario-amodei-to-brief-un-security-council-on-ai-risks
 url_canonical: https://www.bloomberg.com/news/articles/2026-09-22/anthropic-ceo-dario-amodei-to-brief-un-security-council-on-ai-risks
 url_status: broken

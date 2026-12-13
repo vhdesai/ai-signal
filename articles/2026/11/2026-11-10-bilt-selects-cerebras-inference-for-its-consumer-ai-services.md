@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a
 - 2026-09-28-cerebras-and-gimlet-labs-plan-100-mw-of-inference-capacity-t
 - 2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i
+- 2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe
 - 2026-08-20-cerebras-partners-with-callosum-to-expand-agentic-inference
-- 2026-10-28-cerebras-and-oracle-plan-oci-availability-for-cerebras-infer
 embedding_id: 2026-11-10-bilt-selects-cerebras-inference-for-its-consumer-ai-services
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Cerebras says Bilt selected its inference infrastructure for NeighborhoodOS and 
 
 **Entities:** [[Cerebras]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a]] · [[2026-09-28-cerebras-and-gimlet-labs-plan-100-mw-of-inference-capacity-t]] · [[2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i]] · [[2026-08-20-cerebras-partners-with-callosum-to-expand-agentic-inference]] · [[2026-10-28-cerebras-and-oracle-plan-oci-availability-for-cerebras-infer]]
+**Related:** [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a]] · [[2026-09-28-cerebras-and-gimlet-labs-plan-100-mw-of-inference-capacity-t]] · [[2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i]] · [[2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe]] · [[2026-08-20-cerebras-partners-with-callosum-to-expand-agentic-inference]]
 <!-- graph:end -->

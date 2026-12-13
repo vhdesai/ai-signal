@@ -3,7 +3,7 @@ article_id: 2026-09-21-aws-debuts-strands-harness-an-open-source-agent-runtime-t
 title: AWS Debuts Strands Harness — an Open-Source Agent Runtime That Runs on Any
   Cloud
 date: '2026-09-21'
-source: SiliconANGLE / The Register]
+source: SiliconANGLE / The Register
 url_original: https://siliconangle.com/2026/09/21/aws-strands-harness-open-source-agent-runtime-any-cloud/
 url_canonical: https://siliconangle.com/2026/09/21/aws-strands-harness-open-source-agent-runtime-any-cloud/
 url_status: broken

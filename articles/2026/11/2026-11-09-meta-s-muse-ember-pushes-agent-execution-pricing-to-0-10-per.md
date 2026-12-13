@@ -3,7 +3,7 @@ article_id: 2026-11-09-meta-s-muse-ember-pushes-agent-execution-pricing-to-0-10-
 title: Meta's Muse Ember pushes agent-execution pricing to $0.10 per million input
   tokens
 date: '2026-11-09'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

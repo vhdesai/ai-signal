@@ -21,8 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-mit-s-network-of-theseus-converts-models-into-cheaper-to-dep
 - 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
-- 2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des
 embedding_id: 2026-12-09-mit-csail-s-network-of-theseus-moves-a-trained-model-into-a
 event_name: ''
 ---
@@ -35,5 +35,5 @@ The training method transfers a model from one architecture to another that need
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des]]
+**Related:** [[2026-12-09-mit-s-network-of-theseus-converts-models-into-cheaper-to-dep]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]]
 <!-- graph:end -->

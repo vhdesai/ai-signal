@@ -2,7 +2,7 @@
 article_id: 2026-09-22-us-and-china-open-a-formal-hotline-for-national-security-lev
 title: US and China Open a Formal Hotline for National-Security-Level AI Incidents
 date: '2026-09-22'
-source: Asia Times / Bloomberg]
+source: Asia Times / Bloomberg
 url_original: https://asiatimes.com/2026/09/us-china-open-formal-ai-incident-hotline
 url_canonical: https://asiatimes.com/2026/09/us-china-open-formal-ai-incident-hotline
 url_status: broken

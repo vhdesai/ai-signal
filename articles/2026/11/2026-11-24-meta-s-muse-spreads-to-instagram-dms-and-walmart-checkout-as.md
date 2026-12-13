@@ -3,7 +3,7 @@ article_id: 2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout
 title: Meta's Muse spreads to Instagram DMs and Walmart checkout as Amazon reportedly
   talks about ending its blockade
 date: '2026-11-24'
-source: '[TechCrunch]; [November 24, 2026] · [Walmart]; [November 25, 2026] · [TechCrunch]'
+source: TechCrunch]; [November 24, 2026] · [Walmart]; [November 25, 2026] · [TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-25-november-24-2026-walmart
 - 2026-09-23-meta-adds-walmart-best-buy-and-sephora-to-muse-days-after-am
 - 2026-11-25-source-walmart-announcement-via-public-technologies-publishe
 - 2026-11-25-instagram-users-can-chat-with-meta-s-muse-assistant-in-direc
 - 2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
+- 2026-12-09-meta-brings-its-muse-agent-to-messenger-and-facebook-chats
 embedding_id: 2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Instagram users in the US, Canada, Mexico, Japan and Singapore can now chat with
 
 **Entities:** [[Amazon]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-25-november-24-2026-walmart]] · [[2026-09-23-meta-adds-walmart-best-buy-and-sephora-to-muse-days-after-am]] · [[2026-11-25-source-walmart-announcement-via-public-technologies-publishe]] · [[2026-11-25-instagram-users-can-chat-with-meta-s-muse-assistant-in-direc]] · [[2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]]
+**Related:** [[2026-09-23-meta-adds-walmart-best-buy-and-sephora-to-muse-days-after-am]] · [[2026-11-25-source-walmart-announcement-via-public-technologies-publishe]] · [[2026-11-25-instagram-users-can-chat-with-meta-s-muse-assistant-in-direc]] · [[2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]] · [[2026-12-09-meta-brings-its-muse-agent-to-messenger-and-facebook-chats]]
 <!-- graph:end -->

@@ -3,7 +3,7 @@ article_id: 2026-09-25-microsoft-rebuilds-copilot-around-home-code-and-autopilot
 title: Microsoft Rebuilds Copilot Around Home, Code, and Autopilot — Nadella Calls
   It "a New OS for Work"
 date: '2026-09-25'
-source: LatestLY / CNBC]
+source: LatestLY / CNBC
 url_original: https://www.latestly.com/technology/microsoft-unveils-biggest-copilot-overhaul-with-home-code-and-autopilot-features-7620519.html
 url_canonical: https://www.latestly.com/technology/microsoft-unveils-biggest-copilot-overhaul-with-home-code-and-autopilot-features-7620519.html
 url_status: broken

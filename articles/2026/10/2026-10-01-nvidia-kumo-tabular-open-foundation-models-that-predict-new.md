@@ -3,7 +3,7 @@ article_id: 2026-10-01-nvidia-kumo-tabular-open-foundation-models-that-predict-n
 title: 'NVIDIA Kumo Tabular: Open Foundation Models That Predict New Rows in One Forward
   Pass'
 date: '2026-10-01'
-source: MarkTechPost]
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/01/nvidia-kumo-tabular-foundation-models-rows/
 url_canonical: https://www.marktechpost.com/2026/10/01/nvidia-kumo-tabular-foundation-models-rows/
 url_status: broken

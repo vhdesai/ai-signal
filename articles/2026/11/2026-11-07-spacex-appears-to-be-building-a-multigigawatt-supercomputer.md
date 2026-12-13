@@ -3,7 +3,7 @@ article_id: 2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomput
 title: SpaceX appears to be building a multigigawatt supercomputer in Texas as a new
   governor promises data center restrictions
 date: '2026-11-07'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/articles/blue-wave-may-stop-musks-texas-data-center-ambitions
 url_canonical: https://www.theinformation.com/articles/blue-wave-may-stop-musks-texas-data-center-ambitions
 url_status: broken
@@ -20,9 +20,14 @@ themes:
 - datacenter-infrastructure
 - infrastructure-investments
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-11-07-november-7-2026-the-information
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-07-texas-becomes-the-proving-ground-for-post-midterm-data-cente
+- 2026-11-18-texas-clears-spacex-s-1-456gw-supercomputer-power-plant-as-a
+- 2026-11-12-spacex-plans-more-than-74-billion-in-texas-arizona-data-cent
+- 2026-11-17-texas-clears-spacex-s-1-456-gigawatt-supercomputer-power-pla
+- 2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli
 embedding_id: 2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomputer
 event_name: ''
 ---
@@ -36,5 +41,5 @@ Public records, job listings, and steel structures with gas turbines next to the
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-11-07-november-7-2026-the-information]]
+**Related:** [[2026-11-07-texas-becomes-the-proving-ground-for-post-midterm-data-cente]] · [[2026-11-18-texas-clears-spacex-s-1-456gw-supercomputer-power-plant-as-a]] · [[2026-11-12-spacex-plans-more-than-74-billion-in-texas-arizona-data-cent]] · [[2026-11-17-texas-clears-spacex-s-1-456-gigawatt-supercomputer-power-pla]] · [[2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli]]
 <!-- graph:end -->

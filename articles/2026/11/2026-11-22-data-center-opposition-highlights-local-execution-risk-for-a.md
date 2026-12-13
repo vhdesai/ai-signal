@@ -2,7 +2,7 @@
 article_id: 2026-11-22-data-center-opposition-highlights-local-execution-risk-for-a
 title: Data-center opposition highlights local execution risk for AI infrastructure
 date: '2026-11-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/
 url_canonical: https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/
 url_status: ok

@@ -3,8 +3,8 @@ article_id: 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chi
 title: Chinese AI labs face a "dire future" as the US closes a chip loophole and a
   jury convicts Huawei
 date: '2026-11-25'
-source: '[The Information]; [November 24, 2026] · [Fox Business]; [November 25, 2026]
-  · [DealBook]'
+source: The Information]; [November 24, 2026] · [Fox Business]; [November 25, 2026]
+  · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,8 +24,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-25-november-24-2026-fox-business
+- 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
+- 2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud
+- 2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am
+- 2026-06-30-tuesday-june-30-2026
 embedding_id: 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
 event_name: ''
 ---
@@ -39,5 +42,5 @@ The Information reports that Chinese AI model developers are scrambling after a 
 
 **Entities:** [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-25-november-24-2026-fox-business]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]]
+**Related:** [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud]] · [[2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am]] · [[2026-06-30-tuesday-june-30-2026]]
 <!-- graph:end -->

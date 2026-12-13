@@ -3,7 +3,7 @@ article_id: 2026-11-06-black-october-shows-ai-s-edge-going-to-cybercriminals-as-
 title: '''Black October'' shows AI''s edge going to cybercriminals as DOJ forms a
   superintelligence task force'
 date: '2026-11-06'
-source: '[WSJ Pro CyberSecurity]'
+source: WSJ Pro CyberSecurity
 url_original: https://www.wsj.com/pro/cybersecurity/black-october-shows-ai-advantage-goes-to-cybercriminals-68002bfb
 url_canonical: https://www.wsj.com/pro/cybersecurity/black-october-shows-ai-advantage-goes-to-cybercriminals-68002bfb
 url_status: broken

@@ -45,7 +45,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-30-nvidia-tightens-gpu-compliance-and-monitoring-requirements
 - 2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo
-- 2026-11-17-november-17-2026-nvidia-newsroom
+- 2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl
 - 2026-06-29-sources-scanned-companies-nvidia-google-deepmind-openai-anth
 - 2026-07-02-sources-scanned-companies-nvidia-google-deepmind-openai-anth
 embedding_id: 2026-11-30-nvidia-strengthens-compliance-roles-and-gpu-location-monitor
@@ -61,5 +61,5 @@ Nvidia is adding senior compliance and security roles and requiring non-US neocl
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-30-nvidia-tightens-gpu-compliance-and-monitoring-requirements]] · [[2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo]] · [[2026-11-17-november-17-2026-nvidia-newsroom]] · [[2026-06-29-sources-scanned-companies-nvidia-google-deepmind-openai-anth]] · [[2026-07-02-sources-scanned-companies-nvidia-google-deepmind-openai-anth]]
+**Related:** [[2026-11-30-nvidia-tightens-gpu-compliance-and-monitoring-requirements]] · [[2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo]] · [[2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl]] · [[2026-06-29-sources-scanned-companies-nvidia-google-deepmind-openai-anth]] · [[2026-07-02-sources-scanned-companies-nvidia-google-deepmind-openai-anth]]
 <!-- graph:end -->

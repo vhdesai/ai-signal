@@ -2,7 +2,7 @@
 article_id: 2026-08-10-intel-raises-15-billion-in-a-common-stock-offering-to-fund-a
 title: Intel raises $15 billion in a common stock offering to fund AI chip growth
 date: '2026-08-10'
-source: '[Yahoo Finance]'
+source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/intel-raises-15-billion-stock-124534191.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/intel-raises-15-billion-stock-124534191.html
 url_status: ok

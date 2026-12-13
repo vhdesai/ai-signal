@@ -3,7 +3,7 @@ article_id: 2026-08-24-nvidia-puts-the-groq-3-lpx-inference-rack-into-full-produ
 title: Nvidia puts the Groq 3 LPX inference rack into full production, Nebius first
   to deploy
 date: '2026-08-24'
-source: '[Firstpost]'
+source: Firstpost
 url_original: https://www.firstpost.com/tech/nvidia-puts-groq-3-lpx-into-full-production-racks-set-to-go-online-this-year-14040482.html
 url_canonical: https://www.firstpost.com/tech/nvidia-puts-groq-3-lpx-into-full-production-racks-set-to-go-online-this-year-14040482.html
 url_status: broken

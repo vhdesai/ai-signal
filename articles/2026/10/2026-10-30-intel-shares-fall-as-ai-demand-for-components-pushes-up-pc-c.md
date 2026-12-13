@@ -2,7 +2,7 @@
 article_id: 2026-10-30-intel-shares-fall-as-ai-demand-for-components-pushes-up-pc-c
 title: Intel shares fall as AI demand for components pushes up PC costs
 date: '2026-10-30'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/30/intels-stock-crashes-knocking-12b-from-governments-stake/
 url_canonical: https://techcrunch.com/2026/10/30/intels-stock-crashes-knocking-12b-from-governments-stake/
 url_status: ok

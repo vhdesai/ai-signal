@@ -3,7 +3,7 @@ article_id: 2026-11-08-agility-robotics-is-the-first-us-humanoid-robot-company-t
 title: Agility Robotics is the first US humanoid robot company to go public, and it
   is still far from profitable
 date: '2026-11-08'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/peggy-johnson-took-robots-to-wall-street-they-turn-profit-2026-11
 url_canonical: https://www.businessinsider.com/peggy-johnson-took-robots-to-wall-street-they-turn-profit-2026-11
 url_status: ok
@@ -25,11 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-08-november-8-2026-business-insider
+- 2026-11-08-humanoid-robots-face-their-first-public-market-test-as-amazo
+- 2026-11-08-humanoid-robots-get-their-first-public-market-test-as-amazon
 - 2026-07-05-agility-robotics-is-going-public-via-spac
 - 2026-08-27-softbank-explores-buying-majority-stake-in-1x-humanoid-maker
 - 2026-07-17-agility-robotics-opens-new-training-center-near-tesla-s-fact
-- 2026-11-11-november-11-2026-the-information
 embedding_id: 2026-11-08-agility-robotics-is-the-first-us-humanoid-robot-company-to-g
 event_name: ''
 ---
@@ -43,5 +43,5 @@ On Thursday, CEO Peggy Johnson took Agility public through a merger with a speci
 
 **Entities:** [[Amazon]] · [[Tesla]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-11-08-november-8-2026-business-insider]] · [[2026-07-05-agility-robotics-is-going-public-via-spac]] · [[2026-08-27-softbank-explores-buying-majority-stake-in-1x-humanoid-maker]] · [[2026-07-17-agility-robotics-opens-new-training-center-near-tesla-s-fact]] · [[2026-11-11-november-11-2026-the-information]]
+**Related:** [[2026-11-08-humanoid-robots-face-their-first-public-market-test-as-amazo]] · [[2026-11-08-humanoid-robots-get-their-first-public-market-test-as-amazon]] · [[2026-07-05-agility-robotics-is-going-public-via-spac]] · [[2026-08-27-softbank-explores-buying-majority-stake-in-1x-humanoid-maker]] · [[2026-07-17-agility-robotics-opens-new-training-center-near-tesla-s-fact]]
 <!-- graph:end -->

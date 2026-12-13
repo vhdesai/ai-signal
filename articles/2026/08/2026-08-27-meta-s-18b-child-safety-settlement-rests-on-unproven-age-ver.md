@@ -2,7 +2,7 @@
 article_id: 2026-08-27-meta-s-18b-child-safety-settlement-rests-on-unproven-age-ver
 title: Meta's $18B child-safety settlement rests on unproven age-verification technology
 date: '2026-08-27'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/26/metas-18b-child-safety-deal-hinges-on-age-verification-tech-that-doesnt-work-well/
 url_canonical: https://techcrunch.com/2026/08/26/metas-18b-child-safety-deal-hinges-on-age-verification-tech-that-doesnt-work-well/
 url_status: ok

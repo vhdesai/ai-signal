@@ -2,7 +2,7 @@
 article_id: 2026-10-22-microsoft-reports-ai-diagnostic-gains-on-complex-cases-in-sc
 title: Microsoft reports AI diagnostic gains on complex cases in Science-backed evaluation
 date: '2026-10-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/
 url_canonical: https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/
 url_status: ok

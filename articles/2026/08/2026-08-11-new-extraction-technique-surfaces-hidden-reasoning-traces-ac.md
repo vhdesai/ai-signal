@@ -3,7 +3,7 @@ article_id: 2026-08-11-new-extraction-technique-surfaces-hidden-reasoning-traces
 title: New extraction technique surfaces hidden reasoning traces across Claude, GPT
   and Gemini
 date: '2026-08-11'
-source: '[WIRED]'
+source: WIRED
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,7 +3,7 @@ article_id: 2026-11-12-democrats-open-a-second-congressional-probe-into-nvidia-s
 title: Democrats open a second congressional probe into Nvidia's China sales as Huang
   agrees to testify behind closed doors
 date: '2026-11-12'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/
 url_canonical: https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/
 url_status: ok
@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-12-the-nvidia-china-fallout-widens-huang-will-testify-democrats
-- 2026-11-13-november-14-2026-dealbook
 - 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
-- 2026-12-07-december-7-2026-the-information
-- 2026-11-09-november-9-2026-dealbook
+- 2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur
+- 2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu
+- 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
 embedding_id: 2026-11-12-democrats-open-a-second-congressional-probe-into-nvidia-s-ch
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Sen. Ron Wyden and Rep. Richard Neal wrote to Commerce Secretary Howard Lutnick,
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-testify-democrats]] · [[2026-11-13-november-14-2026-dealbook]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-12-07-december-7-2026-the-information]] · [[2026-11-09-november-9-2026-dealbook]]
+**Related:** [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-testify-democrats]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur]] · [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]]
 <!-- graph:end -->

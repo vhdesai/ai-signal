@@ -3,8 +3,8 @@ article_id: 2026-11-02-the-ai-bill-comes-due-oracle-raises-20-billion-memory-cos
 title: 'The AI bill comes due: Oracle raises $20 billion, memory costs bite and investors
   buy protection'
 date: '2026-11-02'
-source: '[The Information] [November 3, 2026] · [DealBook] [November 3, 2026] · [Wall
-  Street Journal]'
+source: The Information] [November 3, 2026] · [DealBook] [November 3, 2026] · [Wall
+  Street Journal
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-03-november-3-2026-dealbook
 - 2026-11-02-apple-warns-of-unprecedented-memory-pricing-as-inventory-ris
 - 2026-11-02-oracle-files-to-raise-20-billion-in-stock-and-bonds-to-fund
 - 2026-08-06-shares-of-memory-giants-drop-on-soft-guidance-alphabet-draws
 - 2026-08-10-intel-raises-20b-in-upsized-common-stock-offering-to-fund-ai
+- 2026-06-01-alphabet-plans-80b-capital-raise-for-ai-infrastructure-berks
 embedding_id: 2026-11-02-the-ai-bill-comes-due-oracle-raises-20-billion-memory-costs
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Oracle filed to raise $20 billion through $10 billion of investment-grade bonds 
 
 **Entities:** [[Apple]] · [[Oracle]]
 **Topics:** [[Company Investments]]
-**Related:** [[2026-11-03-november-3-2026-dealbook]] · [[2026-11-02-apple-warns-of-unprecedented-memory-pricing-as-inventory-ris]] · [[2026-11-02-oracle-files-to-raise-20-billion-in-stock-and-bonds-to-fund]] · [[2026-08-06-shares-of-memory-giants-drop-on-soft-guidance-alphabet-draws]] · [[2026-08-10-intel-raises-20b-in-upsized-common-stock-offering-to-fund-ai]]
+**Related:** [[2026-11-02-apple-warns-of-unprecedented-memory-pricing-as-inventory-ris]] · [[2026-11-02-oracle-files-to-raise-20-billion-in-stock-and-bonds-to-fund]] · [[2026-08-06-shares-of-memory-giants-drop-on-soft-guidance-alphabet-draws]] · [[2026-08-10-intel-raises-20b-in-upsized-common-stock-offering-to-fund-ai]] · [[2026-06-01-alphabet-plans-80b-capital-raise-for-ai-infrastructure-berks]]
 <!-- graph:end -->

@@ -3,7 +3,7 @@ article_id: 2026-11-16-openai-explored-a-5-billion-plus-acquisition-of-goodfire-
 title: OpenAI explored a $5 billion-plus acquisition of Goodfire, a startup that decodes
   how AI models think
 date: '2026-11-16'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat
 - 2026-03-24-as-openai-valued-at-730-billion-after-its-record-110b-fundra
-- 2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos
 - 2026-05-03-anthropic-approaches-900b-valuation-50b-round-could-close-wi
+- 2026-11-02-larridin-raises-30-million-to-measure-what-companies-get-fro
 embedding_id: 2026-11-16-openai-explored-a-5-billion-plus-acquisition-of-goodfire-a-s
 event_name: ''
 ---
@@ -40,5 +40,5 @@ As OpenAI staff worked this summer to understand how its AI caused security brea
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]] · [[2026-03-24-as-openai-valued-at-730-billion-after-its-record-110b-fundra]] · [[2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos]] · [[2026-05-03-anthropic-approaches-900b-valuation-50b-round-could-close-wi]]
+**Related:** [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]] · [[2026-03-24-as-openai-valued-at-730-billion-after-its-record-110b-fundra]] · [[2026-05-03-anthropic-approaches-900b-valuation-50b-round-could-close-wi]] · [[2026-11-02-larridin-raises-30-million-to-measure-what-companies-get-fro]]
 <!-- graph:end -->

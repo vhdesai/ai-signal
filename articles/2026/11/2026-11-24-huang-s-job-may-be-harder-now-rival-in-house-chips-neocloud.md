@@ -3,8 +3,8 @@ article_id: 2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neoclo
 title: 'Huang''s job may be harder now: rival in-house chips, neocloud risk and open
   investigations'
 date: '2026-11-24'
-source: '[The Information]; [November 24, 2026] · [Business Insider]; [November 24,
-  2026] · [PitchBook]; [November 24, 2026] · [DealBook]'
+source: The Information]; [November 24, 2026] · [Business Insider]; [November 24,
+  2026] · [PitchBook]; [November 24, 2026] · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -26,10 +26,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-24-november-24-2026-pitchbook
-- 2026-11-09-november-9-2026-dealbook
 - 2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as
-- 2026-12-01-december-1-2026-the-information
+- 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
+- 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
+- 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
 embedding_id: 2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud
 event_name: ''
 ---
@@ -43,5 +43,5 @@ The Information reports that Huang must rebuild trust with suppliers and his own
 
 **Entities:** [[Anthropic]] · [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-24-november-24-2026-pitchbook]] · [[2026-11-09-november-9-2026-dealbook]] · [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]] · [[2026-12-01-december-1-2026-the-information]]
+**Related:** [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]]
 <!-- graph:end -->

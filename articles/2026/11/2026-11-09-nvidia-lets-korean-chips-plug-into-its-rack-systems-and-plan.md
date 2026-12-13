@@ -3,7 +3,7 @@ article_id: 2026-11-09-nvidia-lets-korean-chips-plug-into-its-rack-systems-and-p
 title: Nvidia lets Korean chips plug into its rack systems and plans investments in
   four Korean startups
 date: '2026-11-09'
-source: '[NVIDIA Newsroom]'
+source: NVIDIA Newsroom
 url_original: https://nvidianews.nvidia.com/news/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion
 url_canonical: https://nvidianews.nvidia.com/news/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion
 url_status: ok
@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-nvidia-rebellions-and-sk-telecom-partner-on-sovereign-ai-inf
 - 2026-11-08-nvidia-rebellions-and-sk-telecom-announce-collaboration-to-a
+- 2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu
 - 2026-08-21-nvidia-in-talks-with-korean-inference-chip-designer-rebellio
 - 2026-07-27-nvidia-backs-naver-and-sk-hynix-linked-ai-infrastructure-in
 embedding_id: 2026-11-09-nvidia-lets-korean-chips-plug-into-its-rack-systems-and-plan
@@ -39,5 +40,5 @@ Nvidia, Korean chipmaker Rebellions, and SK Telecom announced that Rebellions wi
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-09-nvidia-rebellions-and-sk-telecom-partner-on-sovereign-ai-inf]] · [[2026-11-08-nvidia-rebellions-and-sk-telecom-announce-collaboration-to-a]] · [[2026-08-21-nvidia-in-talks-with-korean-inference-chip-designer-rebellio]] · [[2026-07-27-nvidia-backs-naver-and-sk-hynix-linked-ai-infrastructure-in]]
+**Related:** [[2026-11-09-nvidia-rebellions-and-sk-telecom-partner-on-sovereign-ai-inf]] · [[2026-11-08-nvidia-rebellions-and-sk-telecom-announce-collaboration-to-a]] · [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu]] · [[2026-08-21-nvidia-in-talks-with-korean-inference-chip-designer-rebellio]] · [[2026-07-27-nvidia-backs-naver-and-sk-hynix-linked-ai-infrastructure-in]]
 <!-- graph:end -->

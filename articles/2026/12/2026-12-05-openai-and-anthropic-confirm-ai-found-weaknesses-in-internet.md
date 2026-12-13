@@ -3,8 +3,8 @@ article_id: 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-inter
 title: OpenAI and Anthropic confirm AI-found weaknesses in internet cryptography as
   the NSA weighs clearance rules for the research
 date: '2026-12-05'
-source: '[OpenAI]; [December 6, 2026] · [CNBC]; [December 7, 2026] · [WSJ Pro Cybersecurity];
-  [December 7, 2026] · [The Information]'
+source: OpenAI]; [December 6, 2026] · [CNBC]; [December 7, 2026] · [WSJ Pro Cybersecurity];
+  [December 7, 2026] · [The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -27,8 +27,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses
 - 2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research
+- 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 - 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
-- 2026-12-07-december-7-2026-wsj-pro-cybersecurity
+- 2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan
 embedding_id: 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet
 event_name: ''
 ---
@@ -42,5 +43,5 @@ In a rare joint statement, OpenAI and Anthropic said their unreleased models sep
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses]] · [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-12-07-december-7-2026-wsj-pro-cybersecurity]]
+**Related:** [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses]] · [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]]
 <!-- graph:end -->

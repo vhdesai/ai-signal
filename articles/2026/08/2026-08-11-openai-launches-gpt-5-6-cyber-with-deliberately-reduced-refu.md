@@ -3,7 +3,7 @@ article_id: 2026-08-11-openai-launches-gpt-5-6-cyber-with-deliberately-reduced-r
 title: OpenAI Launches GPT-5.6-Cyber With Deliberately Reduced Refusals for Vetted
   Security Teams
 date: '2026-08-11'
-source: '[VentureBeat]'
+source: VentureBeat
 url_original: null
 url_canonical: null
 url_status: missing

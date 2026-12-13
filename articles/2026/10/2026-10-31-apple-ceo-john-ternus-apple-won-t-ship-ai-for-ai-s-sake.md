@@ -2,7 +2,7 @@
 article_id: 2026-10-31-apple-ceo-john-ternus-apple-won-t-ship-ai-for-ai-s-sake
 title: 'Apple CEO John Ternus: Apple won''t "ship AI for AI''s sake"'
 date: '2026-10-31'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

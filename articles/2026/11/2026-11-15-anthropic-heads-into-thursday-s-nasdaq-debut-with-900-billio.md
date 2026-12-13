@@ -3,7 +3,7 @@ article_id: 2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900-bil
 title: Anthropic heads into Thursday's Nasdaq debut with $900 billion in commitments
   and a $104 billion nine-month loss
 date: '2026-11-15'
-source: '[CNBC]'
+source: CNBC
 url_original: null
 url_canonical: null
 url_status: missing

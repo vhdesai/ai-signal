@@ -3,7 +3,7 @@ article_id: 2026-10-28-openai-highlights-legora-s-legal-work-operating-layer-bui
 title: OpenAI highlights Legora’s legal-work operating layer built on ChatGPT and
   Codex
 date: '2026-10-28'
-source: '[OpenAI Blog]'
+source: OpenAI Blog
 url_original: https://openai.com/index/legora-agentic-operating-system-for-legal-work
 url_canonical: https://openai.com/index/legora-agentic-operating-system-for-legal-work
 url_status: ok

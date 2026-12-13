@@ -3,8 +3,8 @@ article_id: 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-bea
 title: 'AI-powered hacking accelerates: OpenAI''s newest models beat the UK''s toughest
   cyber range as attackers use AI frameworks in the wild'
 date: '2026-12-02'
-source: '[Al Jazeera]; [December 1, 2026] · [Microsoft Security Blog]; [December 2,
-  2026] · [CIO Dive]; [December 1, 2026] · [CyberScoop]'
+source: Al Jazeera]; [December 1, 2026] · [Microsoft Security Blog]; [December 2,
+  2026] · [CIO Dive]; [December 1, 2026] · [CyberScoop
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,10 +24,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-01-december-2-2026-cio-dive
 - 2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h
 - 2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply
 - 2026-09-03-openai-launches-gpt-6-astra-its-most-capable-and-most-contes
+- 2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate
 embedding_id: 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The UK AI Security Institute said GPT-6.2 Astra and GPT-6 Astra, tested with pub
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-01-december-2-2026-cio-dive]] · [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]] · [[2026-09-03-openai-launches-gpt-6-astra-its-most-capable-and-most-contes]]
+**Related:** [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]] · [[2026-09-03-openai-launches-gpt-6-astra-its-most-capable-and-most-contes]] · [[2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate]]
 <!-- graph:end -->

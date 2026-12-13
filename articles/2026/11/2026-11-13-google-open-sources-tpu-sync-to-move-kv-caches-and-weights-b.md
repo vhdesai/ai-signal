@@ -3,7 +3,7 @@ article_id: 2026-11-13-google-open-sources-tpu-sync-to-move-kv-caches-and-weight
 title: Google open-sources TPU Sync to move KV caches and weights between memory,
   storage, and network
 date: '2026-11-13'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/13/google-tpu-sync-kv-cache-transfer-library/
 url_canonical: https://www.marktechpost.com/2026/11/13/google-tpu-sync-kv-cache-transfer-library/
 url_status: broken
@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-13-open-inference-plumbing-matures-google-open-sources-tpu-sync
 - 2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as
-- 2026-10-27-openai-plans-to-buy-google-tpus-as-google-expands-ai-chips-b
+- 2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu
 embedding_id: 2026-11-13-google-open-sources-tpu-sync-to-move-kv-caches-and-weights-b
 event_name: ''
 ---
@@ -37,5 +37,5 @@ TPU Sync is an open-source C++ library that moves KV caches and model weights be
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-13-open-inference-plumbing-matures-google-open-sources-tpu-sync]] · [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as]] · [[2026-10-27-openai-plans-to-buy-google-tpus-as-google-expands-ai-chips-b]]
+**Related:** [[2026-11-13-open-inference-plumbing-matures-google-open-sources-tpu-sync]] · [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as]] · [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu]]
 <!-- graph:end -->

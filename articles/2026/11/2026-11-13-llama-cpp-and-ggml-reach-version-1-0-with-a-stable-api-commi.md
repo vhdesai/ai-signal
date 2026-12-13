@@ -3,7 +3,7 @@ article_id: 2026-11-13-llama-cpp-and-ggml-reach-version-1-0-with-a-stable-api-co
 title: llama.cpp and ggml reach version 1.0 with a stable-API commitment for local
   inference
 date: '2026-11-13'
-source: '[Hugging Face Blog]'
+source: Hugging Face Blog
 url_original: https://huggingface.co/blog/ggml-org/llama-cpp-v1
 url_canonical: https://huggingface.co/blog/ggml-org/llama-cpp-v1
 url_status: ok

@@ -3,7 +3,7 @@ article_id: 2026-10-31-data-center-permitting-becomes-a-binding-constraint-as-xa
 title: Data-center permitting becomes a binding constraint as xAI's Colossus suit
   proceeds
 date: '2026-10-31'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

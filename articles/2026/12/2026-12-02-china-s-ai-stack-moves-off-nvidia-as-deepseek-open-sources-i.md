@@ -3,7 +3,7 @@ article_id: 2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-source
 title: China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend
   inference engine
 date: '2026-12-02'
-source: '[TechNode]; [December 2, 2026] · [The Register]; [December 2, 2026] · [Reuters]'
+source: TechNode]; [December 2, 2026] · [The Register]; [December 2, 2026] · [Reuters
 url_original: null
 url_canonical: null
 url_status: missing
@@ -27,7 +27,6 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-02-december-2-2026-the-register
 - 2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua
 - 2026-05-05-deepseek-s-upcoming-v4-model-widely-anticipated-as-a-follow
 embedding_id: 2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i
@@ -43,5 +42,5 @@ DeepSeek released DeepInfer under Apache 2.0, the production code it uses to ser
 
 **Entities:** [[Alibaba]] · [[ByteDance]] · [[DeepSeek]] · [[Huawei]] · [[NVIDIA]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-02-december-2-2026-the-register]] · [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua]] · [[2026-05-05-deepseek-s-upcoming-v4-model-widely-anticipated-as-a-follow]]
+**Related:** [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua]] · [[2026-05-05-deepseek-s-upcoming-v4-model-widely-anticipated-as-a-follow]]
 <!-- graph:end -->

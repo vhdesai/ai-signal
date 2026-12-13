@@ -2,7 +2,7 @@
 article_id: 2026-08-23-local-backlash-against-ai-data-centers-escalates-to-threats
 title: Local Backlash Against AI Data Centers Escalates to Threats and Building Restrictions
 date: '2026-08-23'
-source: '[Tom''s Hardware]'
+source: Tom's Hardware
 url_original: null
 url_canonical: null
 url_status: missing

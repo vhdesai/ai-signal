@@ -2,7 +2,7 @@
 article_id: 2026-10-31-meta-built-a-humanoid-prototype-with-china-s-fourier-as-its
 title: Meta built a humanoid prototype with China's Fourier as its robotics push accelerates
 date: '2026-10-31'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

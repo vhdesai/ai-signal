@@ -2,7 +2,7 @@
 article_id: 2026-11-06-mit-s-chemeleon-predicts-molecular-properties-when-lab-data
 title: MIT's CheMeleon predicts molecular properties when lab data is scarce
 date: '2026-11-06'
-source: '[MIT News]'
+source: MIT News
 url_original: null
 url_canonical: null
 url_status: missing

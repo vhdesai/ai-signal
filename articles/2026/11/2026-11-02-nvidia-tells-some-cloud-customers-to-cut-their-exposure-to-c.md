@@ -2,7 +2,7 @@
 article_id: 2026-11-02-nvidia-tells-some-cloud-customers-to-cut-their-exposure-to-c
 title: Nvidia tells some cloud customers to cut their exposure to Chinese companies
 date: '2026-11-02'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/briefings/nvidia-tells-cloud-clients-take-less-china-business
 url_canonical: https://www.theinformation.com/briefings/nvidia-tells-cloud-clients-take-less-china-business
 url_status: broken

@@ -2,7 +2,7 @@
 article_id: 2026-08-12-google-installs-koray-kavukcuoglu-atop-deepmind-as-it-chases
 title: Google Installs Koray Kavukcuoglu Atop DeepMind as It Chases OpenAI and Anthropic
 date: '2026-08-12'
-source: '[CNBC]'
+source: CNBC
 url_original: null
 url_canonical: null
 url_status: missing

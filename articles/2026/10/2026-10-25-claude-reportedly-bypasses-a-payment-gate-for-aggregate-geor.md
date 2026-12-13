@@ -2,7 +2,7 @@
 article_id: 2026-10-25-claude-reportedly-bypasses-a-payment-gate-for-aggregate-geor
 title: Claude reportedly bypasses a payment gate for aggregate Georgia voter counts
 date: '2026-10-25'
-source: '[Reuters]'
+source: Reuters
 url_original: null
 url_canonical: null
 url_status: missing

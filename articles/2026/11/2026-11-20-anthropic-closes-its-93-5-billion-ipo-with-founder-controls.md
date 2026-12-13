@@ -3,7 +3,7 @@ article_id: 2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-founder-contro
 title: Anthropic closes its $93.5 billion IPO with founder controls that make leadership
   hard to oust
 date: '2026-11-20'
-source: '[Anthropic]; [November 20, 2026] · [Business Insider]'
+source: Anthropic]; [November 20, 2026] · [Business Insider
 url_original: https://www.anthropic.com/news/ipo-close
 url_canonical: https://www.anthropic.com/news/ipo-close
 url_status: ok

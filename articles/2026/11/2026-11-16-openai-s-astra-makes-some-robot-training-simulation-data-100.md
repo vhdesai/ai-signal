@@ -3,7 +3,7 @@ article_id: 2026-11-16-openai-s-astra-makes-some-robot-training-simulation-data-
 title: OpenAI's Astra makes some robot-training simulation data 100 times faster,
   says Nvidia's robotics chief
 date: '2026-11-16'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Astra+robotics+Talla
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Astra+robotics+Talla
 url_status: broken
@@ -22,9 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up
 - 2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling
 - 2026-04-04-for-national-robotics-week-nvidia-is-highlighting-physical-a
-- 2026-11-09-november-9-2026-nvidia-blog
+- 2026-09-04-openai-releases-gpt-6-astra-and-suggests-it-could-be-agi
 embedding_id: 2026-11-16-openai-s-astra-makes-some-robot-training-simulation-data-100
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Nvidia robotics chief Deepu Talla told The Information's AI Deep Dive that OpenA
 
 **Entities:** [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]] · [[2026-04-04-for-national-robotics-week-nvidia-is-highlighting-physical-a]] · [[2026-11-09-november-9-2026-nvidia-blog]]
+**Related:** [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up]] · [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]] · [[2026-04-04-for-national-robotics-week-nvidia-is-highlighting-physical-a]] · [[2026-09-04-openai-releases-gpt-6-astra-and-suggests-it-could-be-agi]]
 <!-- graph:end -->

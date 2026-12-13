@@ -2,7 +2,7 @@
 article_id: 2026-10-22-canva-releases-its-first-in-house-image-generation-model
 title: Canva releases its first in-house image generation model
 date: '2026-10-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/22/canva-releases-its-first-image-generation-model/
 url_canonical: https://techcrunch.com/2026/10/22/canva-releases-its-first-image-generation-model/
 url_status: ok

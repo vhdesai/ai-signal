@@ -3,7 +3,7 @@ article_id: 2026-11-02-deep-principle-releases-hydrogen-1-0-a-753b-open-weight-m
 title: Deep Principle releases Hydrogen-1.0, a 753B open-weight model for scientific
   research
 date: '2026-11-02'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/02/deep-principle-hydrogen-1-0-open-weight-scientific-model/
 url_canonical: https://www.marktechpost.com/2026/11/02/deep-principle-hydrogen-1-0-open-weight-scientific-model/
 url_status: broken
@@ -21,8 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-03-november-3-2026-reuters
 - 2026-11-02-china-ships-hydrogen-1-0-for-science-baidu-s-apollo-world-an
+- 2026-05-04-chinese-labs-release-four-frontier-open-weights-coding-model
 embedding_id: 2026-11-02-deep-principle-releases-hydrogen-1-0-a-753b-open-weight-mode
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Hangzhou-based Deep Principle built Hydrogen-1.0 by further training Z.ai's GLM-
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-03-november-3-2026-reuters]] · [[2026-11-02-china-ships-hydrogen-1-0-for-science-baidu-s-apollo-world-an]]
+**Related:** [[2026-11-02-china-ships-hydrogen-1-0-for-science-baidu-s-apollo-world-an]] · [[2026-05-04-chinese-labs-release-four-frontier-open-weights-coding-model]]
 <!-- graph:end -->

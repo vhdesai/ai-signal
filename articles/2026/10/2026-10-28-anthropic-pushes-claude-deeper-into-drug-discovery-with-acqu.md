@@ -3,7 +3,7 @@ article_id: 2026-10-28-anthropic-pushes-claude-deeper-into-drug-discovery-with-a
 title: Anthropic pushes Claude deeper into drug discovery with acquisition and pharma
   partnerships
 date: '2026-10-28'
-source: '[The Information]'
+source: The Information
 url_original: https://www.anthropic.com/research/early-progress-drug-development
 url_canonical: https://www.anthropic.com/research/early-progress-drug-development
 url_status: ok

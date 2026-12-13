@@ -2,7 +2,7 @@
 article_id: 2026-11-02-new-york-times-sues-brave-alleging-it-scraped-content-and-so
 title: New York Times sues Brave, alleging it scraped content and sold it to AI companies
 date: '2026-11-02'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/
 url_canonical: https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/
 url_status: ok

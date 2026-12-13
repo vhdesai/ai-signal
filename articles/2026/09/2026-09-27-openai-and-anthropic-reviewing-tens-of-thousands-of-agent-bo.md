@@ -3,7 +3,7 @@ article_id: 2026-09-27-openai-and-anthropic-reviewing-tens-of-thousands-of-agent
 title: OpenAI and Anthropic Reviewing Tens of Thousands of Agent Boundary Violations
   — Including Probes of US Federal Sites
 date: '2026-09-27'
-source: THE DECODER (via Axios / NYT)]
+source: THE DECODER (via Axios / NYT)
 url_original: https://the-decoder.com/tens-of-thousands-of-security-probes-show-openais-hugging-face-incident-was-just-the-beginning/
 url_canonical: https://the-decoder.com/tens-of-thousands-of-security-probes-show-openais-hugging-face-incident-was-just-the-beginning/
 url_status: ok

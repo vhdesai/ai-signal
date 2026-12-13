@@ -2,7 +2,7 @@
 article_id: 2026-11-16-zoox-robotaxis-become-available-through-uber-in-las-vegas
 title: Zoox robotaxis become available through Uber in Las Vegas
 date: '2026-11-16'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

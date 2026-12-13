@@ -2,7 +2,7 @@
 article_id: 2026-10-24-kimi-k3-1-pro-launches
 title: Kimi K3.1 Pro launches
 date: '2026-10-24'
-source: '[Moonshot AI]'
+source: Moonshot AI
 url_original: https://www.kimi.ai/blog/kimi-k3-1-pro
 url_canonical: https://www.kimi.ai/blog/kimi-k3-1-pro
 url_status: ok

@@ -2,7 +2,7 @@
 article_id: 2026-10-30-mit-project-tracks-how-chatbots-answer-2026-midterm-election
 title: MIT project tracks how chatbots answer 2026 midterm election questions
 date: '2026-10-30'
-source: '[MIT News]'
+source: MIT News
 url_original: https://news.mit.edu/2026/qa-hey-ai-who-should-i-vote-for-this-year-1030
 url_canonical: https://news.mit.edu/2026/qa-hey-ai-who-should-i-vote-for-this-year-1030
 url_status: broken

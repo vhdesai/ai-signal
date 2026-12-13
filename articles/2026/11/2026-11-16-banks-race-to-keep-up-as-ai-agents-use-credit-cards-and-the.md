@@ -3,8 +3,8 @@ article_id: 2026-11-16-banks-race-to-keep-up-as-ai-agents-use-credit-cards-and-t
 title: Banks race to keep up as AI agents use credit cards, and the Fed's Barr warns
   of herding and consent risks
 date: '2026-11-16'
-source: '[WSJ Wealth Adviser] [November 16, 2026] · [Federal Reserve] [November 16,
-  2026] · [CIO Dive]'
+source: WSJ Wealth Adviser] [November 16, 2026] · [Federal Reserve] [November 16,
+  2026] · [CIO Dive
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-16-november-16-2026-federal-reserve
 - 2026-11-16-fed-governor-barr-warns-about-herding-and-consent-risks-from
 - 2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris
 - 2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial
-- 2026-11-19-november-18-2026-cnbc
+- 2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp
+- 2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as
 embedding_id: 2026-11-16-banks-race-to-keep-up-as-ai-agents-use-credit-cards-and-the
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Meta's Muse and other assistants can now buy on cardholders' behalf, and the Jou
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-16-november-16-2026-federal-reserve]] · [[2026-11-16-fed-governor-barr-warns-about-herding-and-consent-risks-from]] · [[2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-11-19-november-18-2026-cnbc]]
+**Related:** [[2026-11-16-fed-governor-barr-warns-about-herding-and-consent-risks-from]] · [[2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp]] · [[2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as]]
 <!-- graph:end -->

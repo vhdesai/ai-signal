@@ -3,7 +3,7 @@ article_id: 2026-09-25-the-information-ginkgo-s-mike-vs-the-machines-puts-openai
 title: 'The Information: Ginkgo’s "Mike vs. the Machines" Puts OpenAI Agents Against
   a Stanford Protein-Engineering Expert'
 date: '2026-09-25'
-source: The Information (The Big Read)]
+source: The Information (The Big Read)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Ginkgo+OpenAI+Jewett+biology+contest
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Ginkgo+OpenAI+Jewett+biology+contest
 url_status: broken
@@ -34,7 +34,7 @@ related_article_ids:
 - 2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n
 - 2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate
 - 2026-10-06-subject-daily-ai-news-digest-october-6-2026
-- 2026-11-25-november-25-2026-the-decoder
+- 2026-08-08-daily-ai-news-digest-august-8-2026
 embedding_id: 2026-09-25-the-information-ginkgo-s-mike-vs-the-machines-puts-openai-ag
 event_name: ''
 ---
@@ -48,5 +48,5 @@ Ginkgo Bioworks CEO Jason Kelly is producing a three-round contest at Ginkgo’s
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Microsoft]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-25-the-information-mike-vs-the-machines-ginkgo-openai-biology-s]] · [[2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n]] · [[2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-11-25-november-25-2026-the-decoder]]
+**Related:** [[2026-09-25-the-information-mike-vs-the-machines-ginkgo-openai-biology-s]] · [[2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n]] · [[2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-08-08-daily-ai-news-digest-august-8-2026]]
 <!-- graph:end -->

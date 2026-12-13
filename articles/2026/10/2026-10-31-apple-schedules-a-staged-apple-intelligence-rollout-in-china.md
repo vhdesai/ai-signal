@@ -3,7 +3,7 @@ article_id: 2026-10-31-apple-schedules-a-staged-apple-intelligence-rollout-in-ch
 title: Apple schedules a staged Apple Intelligence rollout in China with Alibaba Qwen
   support
 date: '2026-10-31'
-source: '[Apple Newsroom China]'
+source: Apple Newsroom China
 url_original: null
 url_canonical: null
 url_status: missing

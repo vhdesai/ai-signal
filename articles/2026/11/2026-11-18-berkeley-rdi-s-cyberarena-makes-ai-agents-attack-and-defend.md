@@ -3,7 +3,7 @@ article_id: 2026-11-18-berkeley-rdi-s-cyberarena-makes-ai-agents-attack-and-defe
 title: Berkeley RDI's CyberArena makes AI agents attack and defend live services,
   and solved challenges turn hard again
 date: '2026-11-18'
-source: '[Berkeley RDI]'
+source: Berkeley RDI
 url_original: https://rdi.berkeley.edu/blog/cyberarena/
 url_canonical: https://rdi.berkeley.edu/blog/cyberarena/
 url_status: ok

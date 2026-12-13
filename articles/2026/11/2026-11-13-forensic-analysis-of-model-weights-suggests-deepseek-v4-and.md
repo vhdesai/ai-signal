@@ -3,7 +3,7 @@ article_id: 2026-11-13-forensic-analysis-of-model-weights-suggests-deepseek-v4-a
 title: Forensic analysis of model weights suggests DeepSeek V4 and Kimi K3 were trained
   on export-banned Blackwell chips
 date: '2026-11-13'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/
 url_canonical: https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/
 url_status: ok
@@ -29,6 +29,7 @@ related_article_ids:
 - 2026-11-13-weight-forensics-tie-china-s-top-open-models-to-export-banne
 - 2026-11-13-model-weight-analysis-raises-questions-about-nvidia-export-c
 - 2026-11-13-model-weight-analysis-raises-questions-about-restricted-nvid
+- 2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu
 embedding_id: 2026-11-13-forensic-analysis-of-model-weights-suggests-deepseek-v4-and
 event_name: ''
 ---
@@ -42,5 +43,5 @@ Former OpenAI researcher Will DePue, who leads the nonprofit Unemployment Labs, 
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-14-former-openai-researcher-will-depue-analyzed-open-weights-fr]] · [[2026-11-13-weight-forensics-tie-china-s-top-open-models-to-export-banne]] · [[2026-11-13-model-weight-analysis-raises-questions-about-nvidia-export-c]] · [[2026-11-13-model-weight-analysis-raises-questions-about-restricted-nvid]]
+**Related:** [[2026-11-14-former-openai-researcher-will-depue-analyzed-open-weights-fr]] · [[2026-11-13-weight-forensics-tie-china-s-top-open-models-to-export-banne]] · [[2026-11-13-model-weight-analysis-raises-questions-about-nvidia-export-c]] · [[2026-11-13-model-weight-analysis-raises-questions-about-restricted-nvid]] · [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu]]
 <!-- graph:end -->

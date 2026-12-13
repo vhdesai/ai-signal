@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-06-04-deepseek-lines-up-7-4b-first-external-round-at-up-to-59b-val
 - 2026-08-06-deepseek-restarts-8b-raise-at-a-74b-valuation-and-plans-pric
 - 2026-06-03-deepseek-prepares-7-billion-maiden-fundraise
+- 2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili
 - 2026-06-03-deepseek-nears-7-4b-maiden-fundraise-led-by-tencent-and-catl
-- 2026-05-06-new-deepseek-targeting-45-billion-valuation-in-first-ever-in
 embedding_id: 2026-07-13-deepseek-in-talks-to-raise-fresh-funds-at-a-71b-valuation
 event_name: ''
 ---
@@ -41,5 +41,5 @@ DeepSeek is reportedly in preliminary talks to raise at roughly a $71 billion va
 
 **Entities:** [[DeepSeek]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-06-04-deepseek-lines-up-7-4b-first-external-round-at-up-to-59b-val]] · [[2026-08-06-deepseek-restarts-8b-raise-at-a-74b-valuation-and-plans-pric]] · [[2026-06-03-deepseek-prepares-7-billion-maiden-fundraise]] · [[2026-06-03-deepseek-nears-7-4b-maiden-fundraise-led-by-tencent-and-catl]] · [[2026-05-06-new-deepseek-targeting-45-billion-valuation-in-first-ever-in]]
+**Related:** [[2026-06-04-deepseek-lines-up-7-4b-first-external-round-at-up-to-59b-val]] · [[2026-08-06-deepseek-restarts-8b-raise-at-a-74b-valuation-and-plans-pric]] · [[2026-06-03-deepseek-prepares-7-billion-maiden-fundraise]] · [[2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili]] · [[2026-06-03-deepseek-nears-7-4b-maiden-fundraise-led-by-tencent-and-catl]]
 <!-- graph:end -->

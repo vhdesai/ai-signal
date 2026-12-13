@@ -2,7 +2,7 @@
 article_id: 2026-10-30-doordash-s-agent-orders-are-a-reality-check-on-agentic-comme
 title: DoorDash's agent orders are a reality check on agentic commerce
 date: '2026-10-30'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

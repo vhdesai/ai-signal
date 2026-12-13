@@ -2,7 +2,7 @@
 article_id: 2026-09-24-google-s-first-orbital-tpu-test-flies-october-1-on-spacex-tr
 title: Google’s First Orbital TPU Test Flies October 1 on SpaceX Transporter-18
 date: '2026-09-24'
-source: Ars Technica]
+source: Ars Technica
 url_original: https://arstechnica.com/google/2026/09/googles-first-suncatcher-orbital-data-center-test-launches-october-1/
 url_canonical: https://arstechnica.com/google/2026/09/googles-first-suncatcher-orbital-data-center-test-launches-october-1/
 url_status: ok

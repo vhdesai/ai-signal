@@ -3,7 +3,7 @@ article_id: 2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on
 title: The White House AI task force's second meeting focuses on cyber threats, critical
   infrastructure and the labs' safety accord
 date: '2026-11-13'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/briefings/white-house-ai-task-force-discussed-cyber-threats-critical-infrastructure-second-meeting
 url_canonical: https://www.theinformation.com/briefings/white-house-ai-task-force-discussed-cyber-threats-critical-infrastructure-second-meeting
 url_status: broken
@@ -33,11 +33,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-03-december-3-2026-bloomberg
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
 - 2026-11-13-the-fed-ranks-ai-as-the-top-threat-to-financial-stability-as
 - 2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a
 - 2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg
+- 2026-12-07-subject-daily-ai-news-digest-december-7-2026
 embedding_id: 2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy
 event_name: ''
 ---
@@ -51,5 +51,5 @@ According to an administration official, the task force met Thursday to work on 
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Databricks]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Palantir]] · [[Perplexity]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]]
-**Related:** [[2026-12-03-december-3-2026-bloomberg]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-11-13-the-fed-ranks-ai-as-the-top-threat-to-financial-stability-as]] · [[2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a]] · [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg]]
+**Related:** [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-11-13-the-fed-ranks-ai-as-the-top-threat-to-financial-stability-as]] · [[2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a]] · [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg]] · [[2026-12-07-subject-daily-ai-news-digest-december-7-2026]]
 <!-- graph:end -->

@@ -3,7 +3,7 @@ article_id: 2026-09-24-deepseek-s-annualized-revenue-crosses-1b-after-price-hike
 title: DeepSeek’s Annualized Revenue Crosses $1B After Price Hikes; Targets ~$7.5B
   Shanghai Round at $74B Valuation
 date: '2026-09-24'
-source: The Information (Exclusive)]
+source: The Information (Exclusive)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=DeepSeek+revenue+1+billion+funding
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=DeepSeek+revenue+1+billion+funding
 url_status: broken

@@ -3,7 +3,7 @@ article_id: 2026-09-21-nvidia-s-sol-pi-ai-discovered-harness-optimizations-cut-c
 title: 'NVIDIA''s SoL-Pi: AI-Discovered Harness Optimizations Cut Coding-Agent Token
   Traffic Up to 49%'
 date: '2026-09-21'
-source: MarkTechPost]
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/09/21/nvidia-sol-pi-ai-discovered-harness-optimizations-coding-agents/
 url_canonical: https://www.marktechpost.com/2026/09/21/nvidia-sol-pi-ai-discovered-harness-optimizations-coding-agents/
 url_status: broken

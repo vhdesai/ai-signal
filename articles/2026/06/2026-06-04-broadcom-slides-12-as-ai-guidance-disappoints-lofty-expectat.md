@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-broadcom-raises-its-fy2027-ai-revenue-outlook-to-125b-its-gu
 - 2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui
+- 2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo
+- 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs
 - 2026-09-02-broadcom-posts-record-quarter-on-custom-ai-accelerators-guid
-- 2026-06-15-inside-broadcom-s-bold-move-to-boost-demand-for-its-ai-chips
-- 2026-06-25-microsoft-slides-as-stifel-cuts-target-on-ai-spend-margin-co
-- 2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai
 embedding_id: 2026-06-04-broadcom-slides-12-as-ai-guidance-disappoints-lofty-expectat
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Broadcom fell ~12–13% after fiscal Q2 results paired strong AI revenue growth 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-09-02-broadcom-posts-record-quarter-on-custom-ai-accelerators-guid]] · [[2026-06-15-inside-broadcom-s-bold-move-to-boost-demand-for-its-ai-chips]] · [[2026-06-25-microsoft-slides-as-stifel-cuts-target-on-ai-spend-margin-co]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]]
+**Related:** [[2026-12-10-broadcom-raises-its-fy2027-ai-revenue-outlook-to-125b-its-gu]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo]] · [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs]] · [[2026-09-02-broadcom-posts-record-quarter-on-custom-ai-accelerators-guid]]
 <!-- graph:end -->

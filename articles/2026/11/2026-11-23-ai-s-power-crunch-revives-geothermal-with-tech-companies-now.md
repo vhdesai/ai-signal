@@ -2,7 +2,7 @@
 article_id: 2026-11-23-ai-s-power-crunch-revives-geothermal-with-tech-companies-now
 title: AI's power crunch revives geothermal, with tech companies now its biggest buyers
 date: '2026-11-23'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca
 - 2026-05-14-fervo-energy-pops-33-in-ipo-fueled-by-ai-data-center-demand
 - 2026-11-09-data-center-supply-chains-reshape-fervo-s-geothermal-backlog
-- 2026-11-10-november-9-2026-techcrunch-2
 - 2026-11-13-drogue-raises-20-million-to-put-data-centers-on-ships-powere
 embedding_id: 2026-11-23-ai-s-power-crunch-revives-geothermal-with-tech-companies-now
 event_name: ''
@@ -40,5 +39,5 @@ A Pro Report from The Information finds that tech companies hold contracts for 8
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca]] · [[2026-05-14-fervo-energy-pops-33-in-ipo-fueled-by-ai-data-center-demand]] · [[2026-11-09-data-center-supply-chains-reshape-fervo-s-geothermal-backlog]] · [[2026-11-10-november-9-2026-techcrunch-2]] · [[2026-11-13-drogue-raises-20-million-to-put-data-centers-on-ships-powere]]
+**Related:** [[2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca]] · [[2026-05-14-fervo-energy-pops-33-in-ipo-fueled-by-ai-data-center-demand]] · [[2026-11-09-data-center-supply-chains-reshape-fervo-s-geothermal-backlog]] · [[2026-11-13-drogue-raises-20-million-to-put-data-centers-on-ships-powere]]
 <!-- graph:end -->

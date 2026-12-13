@@ -3,7 +3,7 @@ article_id: 2026-11-02-nvidia-open-sources-auto-ontology-to-ground-ai-agents-sql
 title: NVIDIA open-sources Auto Ontology to ground AI agents' SQL in approved business
   definitions
 date: '2026-11-02'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/01/nvidia-auto-ontology-open-source-semantic-layer-ai-agents/
 url_canonical: https://www.marktechpost.com/2026/11/01/nvidia-auto-ontology-open-source-semantic-layer-ai-agents/
 url_status: broken

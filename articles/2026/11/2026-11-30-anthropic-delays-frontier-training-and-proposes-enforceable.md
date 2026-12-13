@@ -22,8 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-30-anthropic-postpones-next-model-pretraining-and-proposes-ai-p
 - 2026-11-30-anthropic-delays-pretraining-its-next-frontier-model-by-at-l
-- 2026-11-30-november-30-2026-anadolu-agency
+- 2026-12-11-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it
 - 2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an
+- 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it
 embedding_id: 2026-11-30-anthropic-delays-frontier-training-and-proposes-enforceable
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Dario Amodei says Anthropic moved pretraining of its next frontier model from No
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-30-anthropic-postpones-next-model-pretraining-and-proposes-ai-p]] · [[2026-11-30-anthropic-delays-pretraining-its-next-frontier-model-by-at-l]] · [[2026-11-30-november-30-2026-anadolu-agency]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]]
+**Related:** [[2026-11-30-anthropic-postpones-next-model-pretraining-and-proposes-ai-p]] · [[2026-11-30-anthropic-delays-pretraining-its-next-frontier-model-by-at-l]] · [[2026-12-11-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-and-delays-it]]
 <!-- graph:end -->

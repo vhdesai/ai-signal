@@ -3,7 +3,7 @@ article_id: 2026-11-15-wall-street-wants-to-trade-ai-compute-like-oil-as-private
 title: Wall Street wants to trade AI compute like oil as private credit funds the
   buildout
 date: '2026-11-15'
-source: '[PitchBook]'
+source: PitchBook
 url_original: null
 url_canonical: null
 url_status: missing

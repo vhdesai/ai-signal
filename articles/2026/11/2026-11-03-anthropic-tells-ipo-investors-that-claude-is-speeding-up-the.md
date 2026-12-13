@@ -3,7 +3,7 @@ article_id: 2026-11-03-anthropic-tells-ipo-investors-that-claude-is-speeding-up-
 title: Anthropic tells IPO investors that Claude is speeding up the design of its
   own AI chips
 date: '2026-11-03'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/articles/anthropic-touts-claudes-chip-design-skills-ipo-investors
 url_canonical: https://www.theinformation.com/articles/anthropic-touts-claudes-chip-design-skills-ipo-investors
 url_status: broken

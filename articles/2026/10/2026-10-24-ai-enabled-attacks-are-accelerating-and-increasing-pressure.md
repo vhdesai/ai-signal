@@ -2,7 +2,7 @@
 article_id: 2026-10-24-ai-enabled-attacks-are-accelerating-and-increasing-pressure
 title: AI-enabled attacks are accelerating and increasing pressure on internet defenses
 date: '2026-10-24'
-source: '[Wall Street Journal]'
+source: Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing

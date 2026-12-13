@@ -2,7 +2,7 @@
 article_id: 2026-11-01-money-leaves-the-ai-trade-as-financing-becomes-the-build-out
 title: Money leaves the AI trade as financing becomes the build-out's binding constraint
 date: '2026-11-01'
-source: '[The Tactical Allocation Letter] [November 1, 2026] · [Wall Street Journal]'
+source: The Tactical Allocation Letter] [November 1, 2026] · [Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,10 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-01-november-1-2026-the-tactical-allocation-letter
-- 2026-11-22-november-21-2026-investing-com
+- 2026-11-05-ai-trade-cracks-a-record-2-5-trillion-nasdaq-rout-follows-th
+- 2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip
 - 2026-09-14-ai-warnings-knock-nasdaq-futures-and-pressure-chip-stocks
 - 2026-11-20-the-ai-trade-cracks-nasdaq-loses-more-than-4-trillion-in-a-w
+- 2026-07-28-chip-sell-off-continues-as-ai-spending-doubts-hit-public-and
 embedding_id: 2026-11-01-money-leaves-the-ai-trade-as-financing-becomes-the-build-out
 event_name: ''
 ---
@@ -37,5 +38,5 @@ The Tactical Allocation Letter notes the Nasdaq fell 5.3% in October, its worst 
 ## Connections
 
 **Entities:** [[Amazon]] · [[Intel]]
-**Related:** [[2026-11-01-november-1-2026-the-tactical-allocation-letter]] · [[2026-11-22-november-21-2026-investing-com]] · [[2026-09-14-ai-warnings-knock-nasdaq-futures-and-pressure-chip-stocks]] · [[2026-11-20-the-ai-trade-cracks-nasdaq-loses-more-than-4-trillion-in-a-w]]
+**Related:** [[2026-11-05-ai-trade-cracks-a-record-2-5-trillion-nasdaq-rout-follows-th]] · [[2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip]] · [[2026-09-14-ai-warnings-knock-nasdaq-futures-and-pressure-chip-stocks]] · [[2026-11-20-the-ai-trade-cracks-nasdaq-loses-more-than-4-trillion-in-a-w]] · [[2026-07-28-chip-sell-off-continues-as-ai-spending-doubts-hit-public-and]]
 <!-- graph:end -->

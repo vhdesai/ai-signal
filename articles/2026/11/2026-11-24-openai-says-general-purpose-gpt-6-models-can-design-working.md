@@ -3,7 +3,7 @@ article_id: 2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-worki
 title: OpenAI says general-purpose GPT-6 models can design working proteins and help
   amateurs hunt for exoplanets
 date: '2026-11-24'
-source: '[OpenAI]'
+source: OpenAI
 url_original: null
 url_canonical: null
 url_status: missing

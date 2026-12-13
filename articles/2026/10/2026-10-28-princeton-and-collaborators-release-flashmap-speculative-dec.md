@@ -2,7 +2,7 @@
 article_id: 2026-10-28-princeton-and-collaborators-release-flashmap-speculative-dec
 title: Princeton and collaborators release FlashMap speculative decoding approach
 date: '2026-10-28'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/28/flashmap-flow-map-speculative-decoding/
 url_canonical: https://www.marktechpost.com/2026/10/28/flashmap-flow-map-speculative-decoding/
 url_status: broken

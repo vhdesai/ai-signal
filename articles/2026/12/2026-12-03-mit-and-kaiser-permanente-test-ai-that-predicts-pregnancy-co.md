@@ -3,7 +3,7 @@ article_id: 2026-12-03-mit-and-kaiser-permanente-test-ai-that-predicts-pregnancy
 title: MIT and Kaiser Permanente test AI that predicts pregnancy complications from
   routine prenatal data
 date: '2026-12-03'
-source: '[MIT News]'
+source: MIT News
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,8 +3,8 @@ article_id: 2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight
 title: Amazon releases Ergo, a 1.1-trillion-parameter open-weight model built for
   coding agents
 date: '2026-12-01'
-source: '[The Wall Street Journal]; [December 2, 2026] · [The Information]; [December
-  1, 2026] · [TechCrunch]; [December 1, 2026] · [About Amazon]'
+source: The Wall Street Journal]; [December 2, 2026] · [The Information]; [December
+  1, 2026] · [TechCrunch]; [December 1, 2026] · [About Amazon
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-01-december-1-2026-techcrunch
 - 2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for
 - 2026-12-01-amazon-releases-ergo-its-first-open-weight-model-and-artific
 - 2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-at
 - 2026-12-02-daily-ai-news-digest-december-2-2026
+- 2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill
 embedding_id: 2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Unveiled at re:Invent, Ergo is a mixture-of-experts model with about 55 billion 
 
 **Entities:** [[Amazon]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-01-december-1-2026-techcrunch]] · [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for]] · [[2026-12-01-amazon-releases-ergo-its-first-open-weight-model-and-artific]] · [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-at]] · [[2026-12-02-daily-ai-news-digest-december-2-2026]]
+**Related:** [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for]] · [[2026-12-01-amazon-releases-ergo-its-first-open-weight-model-and-artific]] · [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-at]] · [[2026-12-02-daily-ai-news-digest-december-2-2026]] · [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-10-28-cerebras-and-oracle-plan-oci-availability-for-cerebras-infer
 title: Cerebras and Oracle plan OCI availability for Cerebras inference
 date: '2026-10-28'
-source: '[AiThority]'
+source: AiThority
 url_original: https://aithority.com/machine-learning/cerebras-and-oracle-team-up-to-bring-cerebras-ai-inference-to-oracle-cloud-infrastructure/
 url_canonical: https://aithority.com/machine-learning/cerebras-and-oracle-team-up-to-bring-cerebras-ai-inference-to-oracle-cloud-infrastructure/
 url_status: ok

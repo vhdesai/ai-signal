@@ -2,7 +2,7 @@
 article_id: 2026-10-23-openai-and-poland-s-nask-announce-partnership-on-ai-safety-a
 title: OpenAI and Poland's NASK announce partnership on AI safety and security research
 date: '2026-10-23'
-source: '[OpenAI Blog]'
+source: OpenAI Blog
 url_original: https://openai.com/index/openai-nask-ai-safety-security-partnership
 url_canonical: https://openai.com/index/openai-nask-ai-safety-security-partnership
 url_status: ok

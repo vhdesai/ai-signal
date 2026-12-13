@@ -3,7 +3,7 @@ article_id: 2026-08-12-nvidia-s-500b-ai-financing-alliance-could-reshape-enterpr
 title: Nvidia's $500B AI Financing Alliance Could Reshape Enterprise Chip Pricing
   and Availability
 date: '2026-08-12'
-source: '[Network World]'
+source: Network World
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,8 +3,8 @@ article_id: 2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-ma
 title: OpenAI's revenue miss sparks an AI selloff as Brockman makes "time-discounted
   revenue" the company's north star
 date: '2026-12-04'
-source: '[The Wall Street Journal]; [December 4, 2026] · [CNBC]; [December 4, 2026]
-  · [TechCrunch]; [December 5, 2026] · [DealBook]'
+source: The Wall Street Journal]; [December 4, 2026] · [CNBC]; [December 4, 2026]
+  · [TechCrunch]; [December 5, 2026] · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -26,11 +26,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-05-december-4-2026-techcrunch
 - 2026-12-04-openai-s-revenue-shortfall-hits-neocloud-stocks-as-brockman
 - 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt
-- 2026-12-03-december-4-2026-the-decoder
 - 2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r
+- 2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets
+- 2026-11-10-openai-s-revenue-rebounds-50-to-about-10-billion-as-losses-d
 embedding_id: 2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes
 event_name: ''
 ---
@@ -44,5 +44,5 @@ After the Wall Street Journal reported OpenAI's annualized revenue was stuck nea
 
 **Entities:** [[Anthropic]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-05-december-4-2026-techcrunch]] · [[2026-12-04-openai-s-revenue-shortfall-hits-neocloud-stocks-as-brockman]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-12-03-december-4-2026-the-decoder]] · [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]]
+**Related:** [[2026-12-04-openai-s-revenue-shortfall-hits-neocloud-stocks-as-brockman]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]] · [[2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets]] · [[2026-11-10-openai-s-revenue-rebounds-50-to-about-10-billion-as-losses-d]]
 <!-- graph:end -->

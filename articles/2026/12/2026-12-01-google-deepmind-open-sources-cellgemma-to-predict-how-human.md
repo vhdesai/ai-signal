@@ -3,7 +3,7 @@ article_id: 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-hum
 title: Google DeepMind open-sources CellGemma to predict how human cells respond to
   drugs
 date: '2026-12-01'
-source: '[Google]; [December 1, 2026] · [Google DeepMind]'
+source: Google]; [December 1, 2026] · [Google DeepMind
 url_original: null
 url_canonical: null
 url_status: missing
@@ -19,8 +19,9 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-01-december-1-2026-google
-related_article_ids: []
+canonical_article_id: 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells
+related_article_ids:
+- 2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic
 embedding_id: 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human
 event_name: ''
 ---
@@ -34,5 +35,6 @@ Built on the Gemma 4 E4B architecture and trained on more than 564 million cell 
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-12-01-december-1-2026-google]]
+**Canonical:** [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells]]
+**Related:** [[2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic]]
 <!-- graph:end -->

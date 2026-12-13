@@ -3,7 +3,7 @@ article_id: 2026-08-10-zuckerberg-s-6-500-word-manifesto-argues-concentration-no
 title: Zuckerberg's 6,500-word manifesto argues concentration — not capability — is
   AI's biggest risk
 date: '2026-08-10'
-source: '[CBS News]'
+source: CBS News
 url_original: https://www.cbsnews.com/news/mark-zuckerberg-ai-essay-takeaways/
 url_canonical: https://www.cbsnews.com/news/mark-zuckerberg-ai-essay-takeaways/
 url_status: ok

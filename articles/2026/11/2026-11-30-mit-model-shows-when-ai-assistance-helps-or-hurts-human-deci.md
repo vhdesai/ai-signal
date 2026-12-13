@@ -3,7 +3,7 @@ article_id: 2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-d
 title: MIT model shows when AI assistance helps or hurts human decisions, and how
   calibrating trust can fix it
 date: '2026-11-30'
-source: '[MIT News]'
+source: MIT News
 url_original: null
 url_canonical: null
 url_status: missing

@@ -2,7 +2,7 @@
 article_id: 2026-11-01-nace-ai-open-sources-drex-max-v1-a-27b-decision-model-that-r
 title: Nace AI open-sources Drex Max v1, a 27B decision model that runs locally
 date: '2026-11-01'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

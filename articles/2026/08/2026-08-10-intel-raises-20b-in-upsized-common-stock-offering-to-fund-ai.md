@@ -2,7 +2,7 @@
 article_id: 2026-08-10-intel-raises-20b-in-upsized-common-stock-offering-to-fund-ai
 title: Intel raises $20B in upsized common stock offering to fund AI plans
 date: '2026-08-10'
-source: '[Intel / CNBC]'
+source: Intel / CNBC
 url_original: https://www.cnbc.com/2026/08/10/intel-intc-stock-offering-ai.html
 url_canonical: https://www.cnbc.com/2026/08/10/intel-intc-stock-offering-ai.html
 url_status: ok

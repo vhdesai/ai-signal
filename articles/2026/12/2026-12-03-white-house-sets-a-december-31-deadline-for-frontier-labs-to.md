@@ -3,7 +3,7 @@ article_id: 2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs
 title: White House sets a December 31 deadline for frontier labs to hire outside safety
   auditors, as DeepSeek limits its open releases
 date: '2026-12-03'
-source: '[Semafor]; [December 3, 2026] · [Bloomberg]; [December 3, 2026] · [Unite.AI]'
+source: Semafor]; [December 3, 2026] · [Bloomberg]; [December 3, 2026] · [Unite.AI
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,7 +25,7 @@ themes:
 cross_cutting_topics:
 - china-compete
 dedupe_status: duplicate
-canonical_article_id: 2026-12-03-december-3-2026-bloomberg
+canonical_article_id: 2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron
 related_article_ids: []
 embedding_id: 2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to
 event_name: ''
@@ -40,5 +40,5 @@ Meeting with the White House AI task force chaired by Director of National Intel
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Canonical:** [[2026-12-03-december-3-2026-bloomberg]]
+**Canonical:** [[2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron]]
 <!-- graph:end -->

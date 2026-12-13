@@ -2,7 +2,7 @@
 article_id: 2026-10-22-deepseek-reportedly-raises-15b-days-after-new-u-s-federal-re
 title: DeepSeek reportedly raises $15B days after new U.S. federal restrictions
 date: '2026-10-22'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/
 url_canonical: https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/
 url_status: ok

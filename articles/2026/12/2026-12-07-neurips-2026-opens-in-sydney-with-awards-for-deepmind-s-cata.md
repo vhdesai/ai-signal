@@ -3,7 +3,7 @@ article_id: 2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-c
 title: NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting
   paper and NVIDIA's Nemotron-Cascade
 date: '2026-12-07'
-source: '[NeurIPS Blog]; [December 7, 2026] · [Emergent]'
+source: NeurIPS Blog]; [December 7, 2026] · [Emergent
 url_original: null
 url_canonical: null
 url_status: missing
@@ -29,9 +29,13 @@ themes:
 - ma-activity
 cross_cutting_topics:
 - china-compete
-dedupe_status: duplicate
-canonical_article_id: 2026-12-07-december-7-2026-neurips-blog
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo
+- 2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper
+- 2026-12-07-neurips-awards-sejnowski-hinton-prize-to-deepmind-s-2017-cat
+- 2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins
 embedding_id: 2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata
 event_name: ''
 ---
@@ -45,5 +49,5 @@ NeurIPS gave its 2026 Sejnowski-Hinton Prize to the 2017 DeepMind paper "Overcom
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Cohere]] · [[DeepSeek]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]] · [[Samsung]] · [[Tesla]]
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]] · [[Global AI Race]]
-**Canonical:** [[2026-12-07-december-7-2026-neurips-blog]]
+**Related:** [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]] · [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper]] · [[2026-12-07-neurips-awards-sejnowski-hinton-prize-to-deepmind-s-2017-cat]] · [[2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins]]
 <!-- graph:end -->

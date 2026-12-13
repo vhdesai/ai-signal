@@ -2,7 +2,7 @@
 article_id: 2026-09-26-chinese-model-providers-take-majority-token-share-on-major-d
 title: Chinese Model Providers Take Majority Token Share on Major Developer Routers
 date: '2026-09-26'
-source: CNBC]
+source: CNBC
 url_original: null
 url_canonical: null
 url_status: missing

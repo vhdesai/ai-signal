@@ -3,7 +3,7 @@ article_id: 2026-11-06-research-lab-says-an-unreleased-anthropic-model-helped-pr
 title: Research lab says an unreleased Anthropic model helped prove a quantum computing
   conjecture that had been open since 2008
 date: '2026-11-06'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/anthropic-quantum-computing-breakthrough-aaronson-ambainis-math-physics-psi-2026-11
 url_canonical: https://www.businessinsider.com/anthropic-quantum-computing-breakthrough-aaronson-ambainis-math-physics-psi-2026-11
 url_status: ok

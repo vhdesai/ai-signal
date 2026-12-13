@@ -3,7 +3,7 @@ article_id: 2026-08-25-india-s-am-intelligence-places-a-binding-order-for-9-000-
 title: India's AM Intelligence places a binding order for 9,000 Nvidia Vera Rubin
   systems
 date: '2026-08-25'
-source: '[Business Standard]'
+source: Business Standard
 url_original: https://www.business-standard.com/technology/artificial-intelligence/data-centre-firm-am-intelligence-orders-9-000-nvidia-vera-rubin-systems-126082500791_1.html
 url_canonical: https://www.business-standard.com/technology/artificial-intelligence/data-centre-firm-am-intelligence-orders-9-000-nvidia-vera-rubin-systems-126082500791_1.html
 url_status: broken

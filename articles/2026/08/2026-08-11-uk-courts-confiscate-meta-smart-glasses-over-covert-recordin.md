@@ -2,7 +2,7 @@
 article_id: 2026-08-11-uk-courts-confiscate-meta-smart-glasses-over-covert-recordin
 title: UK Courts Confiscate Meta Smart Glasses Over Covert Recording Risk
 date: '2026-08-11'
-source: '[The Guardian]'
+source: The Guardian
 url_original: null
 url_canonical: null
 url_status: missing

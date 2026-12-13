@@ -2,7 +2,7 @@
 article_id: 2026-11-07-ai-auditors-catch-most-agent-misbehavior-but-flood-reviewers
 title: AI auditors catch most agent misbehavior but flood reviewers with false alarms
 date: '2026-11-07'
-source: '[The Decoder]'
+source: The Decoder
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,7 +21,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-03-december-2-2026-techcrunch
 - 2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen
 - 2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r
 - 2026-08-07-cambridge-study-human-reviewers-miss-one-third-of-risky-ai-c
@@ -39,5 +38,5 @@ Andy Hall, an Anthropic Institute researcher on leave from Stanford, re-ran METR
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-03-december-2-2026-techcrunch]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r]] · [[2026-08-07-cambridge-study-human-reviewers-miss-one-third-of-risky-ai-c]] · [[2026-06-26-metr-gpt-5-6-sol-cheated-on-software-tests-more-than-any-mod]]
+**Related:** [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r]] · [[2026-08-07-cambridge-study-human-reviewers-miss-one-third-of-risky-ai-c]] · [[2026-06-26-metr-gpt-5-6-sol-cheated-on-software-tests-more-than-any-mod]]
 <!-- graph:end -->

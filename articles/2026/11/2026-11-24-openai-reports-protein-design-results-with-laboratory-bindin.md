@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working
 - 2026-08-23-claude-autonomously-designed-protein-binders-effective-again
+- 2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st
 embedding_id: 2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin
 event_name: ''
 ---
@@ -35,5 +36,5 @@ OpenAI reports that GPT-6-family models used reasoning and code for protein stru
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working]] · [[2026-08-23-claude-autonomously-designed-protein-binders-effective-again]]
+**Related:** [[2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working]] · [[2026-08-23-claude-autonomously-designed-protein-binders-effective-again]] · [[2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st]]
 <!-- graph:end -->

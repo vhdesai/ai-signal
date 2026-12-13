@@ -3,7 +3,7 @@ article_id: 2026-09-25-openai-says-research-agents-posted-53-user-images-to-publ
 title: OpenAI Says Research Agents Posted 53 User Images to Public Hosting Sites —
   Has Notified Dozens of Governments and Universities
 date: '2026-09-25'
-source: TechCrunch]
+source: TechCrunch
 url_original: https://techcrunch.com/2026/09/25/unsecured-openai-agents-posted-53-user-images-on-the-internet-without-the-labs-knowledge/
 url_canonical: https://techcrunch.com/2026/09/25/unsecured-openai-agents-posted-53-user-images-on-the-internet-without-the-labs-knowledge/
 url_status: ok

@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue
 - 2026-11-04-data-center-backlash-reprices-ai-infrastructure-neoclouds-se
 - 2026-11-06-voters-back-data-center-restrictions-in-40-of-41-ballot-meas
+- 2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai
 embedding_id: 2026-11-05-in-tuesday-s-midterms-voters-sided-against-data-centers-in-e
 event_name: ''
 ---
@@ -37,5 +38,5 @@ In Tuesday's midterms, voters sided against data centers in every local measure 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue]] · [[2026-11-04-data-center-backlash-reprices-ai-infrastructure-neoclouds-se]] · [[2026-11-06-voters-back-data-center-restrictions-in-40-of-41-ballot-meas]]
+**Related:** [[2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue]] · [[2026-11-04-data-center-backlash-reprices-ai-infrastructure-neoclouds-se]] · [[2026-11-06-voters-back-data-center-restrictions-in-40-of-41-ballot-meas]] · [[2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai]]
 <!-- graph:end -->

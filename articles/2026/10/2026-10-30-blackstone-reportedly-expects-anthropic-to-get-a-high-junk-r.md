@@ -3,7 +3,7 @@ article_id: 2026-10-30-blackstone-reportedly-expects-anthropic-to-get-a-high-jun
 title: Blackstone reportedly expects Anthropic to get a high junk rating after its
   IPO
 date: '2026-10-30'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/
 url_canonical: https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/
 url_status: ok

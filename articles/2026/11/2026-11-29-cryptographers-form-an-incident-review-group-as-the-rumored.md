@@ -3,8 +3,8 @@ article_id: 2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumor
 title: Cryptographers form an incident review group as the rumored AI result looks
   like a post-quantum lattice finding, not an RSA break
 date: '2026-11-29'
-source: '[CyberScoop]; [November 29, 2026] · [The Decoder]; [November 30, 2026] ·
-  [New Scientist]'
+source: CyberScoop]; [November 29, 2026] · [The Decoder]; [November 30, 2026] · [New
+  Scientist
 url_original: null
 url_canonical: null
 url_status: missing
@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 - 2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan
 - 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
+- 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet
 embedding_id: 2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Twenty-one cryptographers, including Stanford's Dan Boneh and Johns Hopkins' Mat
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-29-cryptographers-form-an-independent-incident-review-group-no]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]]
+**Related:** [[2026-11-29-cryptographers-form-an-independent-incident-review-group-no]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]]
 <!-- graph:end -->

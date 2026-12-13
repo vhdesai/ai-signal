@@ -3,7 +3,7 @@ article_id: 2026-11-01-openai-plans-post-midterm-policy-push-including-rebrandin
 title: OpenAI plans post-midterm policy push, including rebranding data centers as
   "AI compute campuses"
 date: '2026-11-01'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/
 url_canonical: https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/
 url_status: ok

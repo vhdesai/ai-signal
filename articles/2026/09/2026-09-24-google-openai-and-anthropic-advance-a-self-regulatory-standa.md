@@ -3,7 +3,7 @@ article_id: 2026-09-24-google-openai-and-anthropic-advance-a-self-regulatory-sta
 title: Google, OpenAI, and Anthropic Advance a Self-Regulatory "Standards Authority
   for Frontier AI" Without Government Oversight
 date: '2026-09-24'
-source: The Information (Exclusive)]
+source: The Information (Exclusive)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=SAFA+Google+OpenAI+Anthropic+safety+standards+body
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=SAFA+Google+OpenAI+Anthropic+safety+standards+body
 url_status: broken

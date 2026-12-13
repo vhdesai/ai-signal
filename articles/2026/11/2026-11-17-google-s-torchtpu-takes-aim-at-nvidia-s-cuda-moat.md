@@ -2,7 +2,7 @@
 article_id: 2026-11-17-google-s-torchtpu-takes-aim-at-nvidia-s-cuda-moat
 title: Google's TorchTPU takes aim at Nvidia's CUDA moat
 date: '2026-11-17'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=TorchTPU
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=TorchTPU
 url_status: broken

@@ -3,7 +3,7 @@ article_id: 2026-10-28-nvidia-releases-open-nemotron-transcription-weights-with-
 title: NVIDIA releases open Nemotron transcription weights with speaker labels and
   translation
 date: '2026-10-28'
-source: '[NVIDIA Research]'
+source: NVIDIA Research
 url_original: https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Transcribe/
 url_canonical: https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Transcribe/
 url_status: ok

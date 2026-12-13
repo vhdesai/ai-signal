@@ -3,7 +3,7 @@ article_id: 2026-10-01-google-deepmind-releases-gemini-4-argon-only-vetted-cyber
 title: Google DeepMind Releases Gemini 4 Argon — Only Vetted Cybersecurity Defenders
   Can Use It
 date: '2026-10-01'
-source: Axios / Gulf Business / The Information (DealBook)]
+source: Axios / Gulf Business / The Information (DealBook)
 url_original: https://gulfbusiness.com/google-deepmind-gemini-4-argon-cybersecurity-defenders-only/
 url_canonical: https://gulfbusiness.com/google-deepmind-gemini-4-argon-cybersecurity-defenders-only/
 url_status: broken

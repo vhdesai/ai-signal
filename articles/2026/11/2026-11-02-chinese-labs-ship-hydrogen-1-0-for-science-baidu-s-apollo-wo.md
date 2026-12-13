@@ -3,7 +3,7 @@ article_id: 2026-11-02-chinese-labs-ship-hydrogen-1-0-for-science-baidu-s-apollo
 title: Chinese labs ship Hydrogen-1.0 for science, Baidu's Apollo World and SenseNova
   6.8 Flash
 date: '2026-11-02'
-source: '[MarkTechPost] [November 3, 2026] · [Reuters] [November 3, 2026] · [TechNode]'
+source: MarkTechPost] [November 3, 2026] · [Reuters] [November 3, 2026] · [TechNode
 url_original: null
 url_canonical: null
 url_status: missing

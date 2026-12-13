@@ -3,7 +3,7 @@ article_id: 2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-a-na
 title: Anthropic Seeks 50.1% Founder Voting Control Ahead of a Nasdaq Listing Reportedly
   Targeting a ~$2T Valuation
 date: '2026-09-25'
-source: The Next Web]
+source: The Next Web
 url_original: https://thenextweb.com/news/anthropic-founders-voting-control-ipo
 url_canonical: https://thenextweb.com/news/anthropic-founders-voting-control-ipo
 url_status: ok
@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-nasdaq
 - 2026-09-24-anthropic-seeks-palantir-style-voting-control-for-its-seven
 - 2026-11-01-anthropic-s-s-1-locks-in-founder-control-and-unusual-equity
-- 2026-11-01-november-1-2026-pitchbook
 - 2026-08-18-anthropic-prepares-supervoting-power-for-dario-amodei-as-it
+- 2026-09-28-anthropic-founders-to-retain-control-via-new-founder-llc
 embedding_id: 2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-a-nasda
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Anthropic is asking shareholders to approve a special share class giving CEO Dar
 
 **Entities:** [[Anthropic]] · [[Palantir]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-nasdaq]] · [[2026-09-24-anthropic-seeks-palantir-style-voting-control-for-its-seven]] · [[2026-11-01-anthropic-s-s-1-locks-in-founder-control-and-unusual-equity]] · [[2026-11-01-november-1-2026-pitchbook]] · [[2026-08-18-anthropic-prepares-supervoting-power-for-dario-amodei-as-it]]
+**Related:** [[2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-nasdaq]] · [[2026-09-24-anthropic-seeks-palantir-style-voting-control-for-its-seven]] · [[2026-11-01-anthropic-s-s-1-locks-in-founder-control-and-unusual-equity]] · [[2026-08-18-anthropic-prepares-supervoting-power-for-dario-amodei-as-it]] · [[2026-09-28-anthropic-founders-to-retain-control-via-new-founder-llc]]
 <!-- graph:end -->

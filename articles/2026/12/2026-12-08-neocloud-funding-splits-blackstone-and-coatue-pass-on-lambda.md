@@ -3,7 +3,7 @@ article_id: 2026-12-08-neocloud-funding-splits-blackstone-and-coatue-pass-on-lam
 title: 'Neocloud funding splits: Blackstone and Coatue pass on Lambda as CoreWeave
   locks in 2027 capital'
 date: '2026-12-08'
-source: '[The Information]; [December 9, 2026] · [Barron''s]'
+source: The Information]; [December 9, 2026] · [Barron's
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,7 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
 - 2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste
+- 2026-10-06-lambda-seeks-a-4b-round-before-a-planned-ipo-keeping-neoclou
 embedding_id: 2026-12-08-neocloud-funding-splits-blackstone-and-coatue-pass-on-lambda
 event_name: ''
 ---
@@ -36,5 +38,5 @@ Blackstone and Coatue both recently passed on investing in Nvidia-backed Lambda,
 
 **Entities:** [[NVIDIA]] · [[Samsung]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]]
+**Related:** [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]] · [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]] · [[2026-10-06-lambda-seeks-a-4b-round-before-a-planned-ipo-keeping-neoclou]]
 <!-- graph:end -->

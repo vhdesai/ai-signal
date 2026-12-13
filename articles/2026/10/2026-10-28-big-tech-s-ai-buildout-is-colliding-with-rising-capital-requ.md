@@ -3,7 +3,7 @@ article_id: 2026-10-28-big-tech-s-ai-buildout-is-colliding-with-rising-capital-r
 title: Big Tech’s AI buildout is colliding with rising capital requirements and memory
   constraints
 date: '2026-10-28'
-source: '[DealBook]'
+source: DealBook
 url_original: https://www.nytimes.com/section/dealbook
 url_canonical: https://www.nytimes.com/section/dealbook
 url_status: broken

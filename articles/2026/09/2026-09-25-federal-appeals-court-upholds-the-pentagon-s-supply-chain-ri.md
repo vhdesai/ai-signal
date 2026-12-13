@@ -3,7 +3,7 @@ article_id: 2026-09-25-federal-appeals-court-upholds-the-pentagon-s-supply-chain
 title: Federal Appeals Court Upholds the Pentagon’s Supply-Chain-Risk Designation
   of Anthropic
 date: '2026-09-25'
-source: CNBC]
+source: CNBC
 url_original: https://www.cnbc.com/2026/09/25/pentagon-anthropic-ai-risk-appeals-court.html
 url_canonical: https://www.cnbc.com/2026/09/25/pentagon-anthropic-ai-risk-appeals-court.html
 url_status: ok

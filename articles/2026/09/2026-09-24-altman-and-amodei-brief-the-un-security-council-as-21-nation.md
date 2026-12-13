@@ -3,7 +3,7 @@ article_id: 2026-09-24-altman-and-amodei-brief-the-un-security-council-as-21-nat
 title: Altman and Amodei Brief the UN Security Council as 21 Nations Sign a Frontier-Model
   Control Appeal
 date: '2026-09-24'
-source: The Information / DealBook / Al Jazeera]
+source: The Information / DealBook / Al Jazeera
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Altman+Amodei+brief+UN+Security+Council
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Altman+Amodei+brief+UN+Security+Council
 url_status: broken

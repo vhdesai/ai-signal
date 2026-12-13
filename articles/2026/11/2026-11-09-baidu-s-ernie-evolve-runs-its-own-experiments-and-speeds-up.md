@@ -2,7 +2,7 @@
 article_id: 2026-11-09-baidu-s-ernie-evolve-runs-its-own-experiments-and-speeds-up
 title: Baidu's ERNIE Evolve runs its own experiments and speeds up production inference
 date: '2026-11-09'
-source: '[The Next Web]'
+source: The Next Web
 url_original: null
 url_canonical: null
 url_status: missing

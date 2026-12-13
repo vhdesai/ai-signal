@@ -3,7 +3,7 @@ article_id: 2026-11-03-hiding-benchmark-tests-widens-the-gap-between-open-weight
 title: Hiding benchmark tests widens the gap between open-weight and frontier models
   from 3 points to 12
 date: '2026-11-03'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/chinese-ai-models-rankings-artificial-analysis-private-tests-anthropic-openai-2026-11
 url_canonical: https://www.businessinsider.com/chinese-ai-models-rankings-artificial-analysis-private-tests-anthropic-openai-2026-11
 url_status: ok

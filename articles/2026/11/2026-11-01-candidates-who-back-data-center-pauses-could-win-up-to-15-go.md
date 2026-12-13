@@ -2,7 +2,7 @@
 article_id: 2026-11-01-candidates-who-back-data-center-pauses-could-win-up-to-15-go
 title: Candidates who back data center pauses could win up to 15 governor's races
 date: '2026-11-01'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/articles/candidates-backing-data-center-pauses-win-15-governors-races
 url_canonical: https://www.theinformation.com/articles/candidates-backing-data-center-pauses-win-15-governors-races
 url_status: broken

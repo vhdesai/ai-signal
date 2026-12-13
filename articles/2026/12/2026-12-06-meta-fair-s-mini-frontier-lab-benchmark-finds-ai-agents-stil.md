@@ -3,7 +3,7 @@ article_id: 2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-s
 title: Meta FAIR's Mini-Frontier-Lab benchmark finds AI agents still can't run frontier-grade
   LLM training
 date: '2026-12-06'
-source: '[Meta FAIR]'
+source: Meta FAIR
 url_original: https://github.com/facebookresearch/Mini-Frontier-Lab
 url_canonical: https://github.com/facebookresearch/Mini-Frontier-Lab
 url_status: ok

@@ -3,7 +3,7 @@ article_id: 2026-11-02-musk-says-grok-bot-costs-are-unsustainably-high-relative-
 title: Musk says Grok Bot costs are "unsustainably high relative to revenue" as usage
   limits tighten
 date: '2026-11-02'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/grok-bot-usage-limits-costs-unsustainably-high-elon-musk-agents-2026-11
 url_canonical: https://www.businessinsider.com/grok-bot-usage-limits-costs-unsustainably-high-elon-musk-agents-2026-11
 url_status: ok

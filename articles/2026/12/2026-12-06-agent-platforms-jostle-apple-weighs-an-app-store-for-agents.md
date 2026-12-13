@@ -3,8 +3,8 @@ article_id: 2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agen
 title: 'Agent platforms jostle: Apple weighs an App Store for agents, Meta brings
   Muse to the EU and Cursor goes multiplayer'
 date: '2026-12-06'
-source: '[The Verge]; [December 7, 2026] · [9to5Mac]; [December 7, 2026] · [Meta];
-  [December 7, 2026] · [Cursor]'
+source: The Verge]; [December 7, 2026] · [9to5Mac]; [December 7, 2026] · [Meta]; [December
+  7, 2026] · [Cursor
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,10 +25,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-07-december-7-2026-meta
 - 2026-09-12-meta-s-muse-agent-climbs-to-no-2-on-the-us-app-store
 - 2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si
 - 2026-12-06-apple-has-discussed-an-app-store-for-ai-agents
+- 2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions
 embedding_id: 2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Bloomberg's Mark Gurman reports Apple has discussed an App Store for AI agents i
 
 **Entities:** [[Apple]] · [[Meta]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-07-december-7-2026-meta]] · [[2026-09-12-meta-s-muse-agent-climbs-to-no-2-on-the-us-app-store]] · [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents]]
+**Related:** [[2026-09-12-meta-s-muse-agent-climbs-to-no-2-on-the-us-app-store]] · [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents]] · [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]]
 <!-- graph:end -->

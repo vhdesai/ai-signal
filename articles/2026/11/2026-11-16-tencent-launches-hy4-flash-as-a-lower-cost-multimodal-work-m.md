@@ -2,7 +2,7 @@
 article_id: 2026-11-16-tencent-launches-hy4-flash-as-a-lower-cost-multimodal-work-m
 title: Tencent launches Hy4 flash as a lower-cost multimodal work model
 date: '2026-11-16'
-source: '[Tencent Hy]'
+source: Tencent Hy
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,7 +3,7 @@ article_id: 2026-11-17-gates-ventures-and-west-health-offer-15-million-to-resear
 title: Gates Ventures and West Health offer $15 million to researchers building AI
   tools for Alzheimer's
 date: '2026-11-17'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Gates+Alzheimer%27s+AI
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Gates+Alzheimer%27s+AI
 url_status: broken

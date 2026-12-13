@@ -3,7 +3,7 @@ article_id: 2026-10-22-google-cloud-introduces-agent-compute-engine-with-microvm
 title: Google Cloud introduces Agent Compute Engine with microVM isolation per agent
   session
 date: '2026-10-22'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/22/google-cloud-agent-compute-engine-microvm-ai-agents/
 url_canonical: https://www.marktechpost.com/2026/10/22/google-cloud-agent-compute-engine-microvm-ai-agents/
 url_status: broken

@@ -3,7 +3,7 @@ article_id: 2026-09-24-software-discounts-and-free-tier-offers-bloom-as-ai-prici
 title: Software Discounts and Free-Tier Offers Bloom as AI Pricing Cycles Back to
   2024
 date: '2026-09-24'
-source: The Information (The Briefing)]
+source: The Information (The Briefing)
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Amazon+Quick+Plus+free+Microsoft+Copilot+discount+AI+pricing
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Amazon+Quick+Plus+free+Microsoft+Copilot+discount+AI+pricing
 url_status: broken

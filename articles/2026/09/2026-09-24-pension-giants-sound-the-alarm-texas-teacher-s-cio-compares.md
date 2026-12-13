@@ -3,7 +3,7 @@ article_id: 2026-09-24-pension-giants-sound-the-alarm-texas-teacher-s-cio-compar
 title: 'Pension Giants Sound the Alarm: Texas Teacher’s CIO Compares the AI Buildout
   to Five Prior Infrastructure Booms'
 date: '2026-09-24'
-source: PitchBook]
+source: PitchBook
 url_original: https://pitchbook.com/news/articles/pension-giants-ai-warning-shots-2026-09
 url_canonical: https://pitchbook.com/news/articles/pension-giants-ai-warning-shots-2026-09
 url_status: broken
@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-09-24-texas-teachers-cio-and-nyc-pension-chief-warn-on-3t-ai-capex
 - 2026-09-27-ai-infrastructure-boom-faces-financing-pressure-as-yields-ri
 - 2026-04-06-oracle-is-reportedly-planning-layoffs-of-between-20-000-and
-- 2026-11-24-november-23-2026-the-wall-street-journal-2
 - 2026-11-23-the-ai-build-out-is-driving-us-growth-while-crowding-out-the
+- 2026-07-13-meta-signals-ai-compute-may-be-overbuilt-even-as-it-commits
 embedding_id: 2026-09-24-pension-giants-sound-the-alarm-texas-teacher-s-cio-compares
 event_name: ''
 ---
@@ -40,5 +40,5 @@ At the $225.3B Teacher Retirement System of Texas investment-committee meeting, 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-24-texas-teachers-cio-and-nyc-pension-chief-warn-on-3t-ai-capex]] · [[2026-09-27-ai-infrastructure-boom-faces-financing-pressure-as-yields-ri]] · [[2026-04-06-oracle-is-reportedly-planning-layoffs-of-between-20-000-and]] · [[2026-11-24-november-23-2026-the-wall-street-journal-2]] · [[2026-11-23-the-ai-build-out-is-driving-us-growth-while-crowding-out-the]]
+**Related:** [[2026-09-24-texas-teachers-cio-and-nyc-pension-chief-warn-on-3t-ai-capex]] · [[2026-09-27-ai-infrastructure-boom-faces-financing-pressure-as-yields-ri]] · [[2026-04-06-oracle-is-reportedly-planning-layoffs-of-between-20-000-and]] · [[2026-11-23-the-ai-build-out-is-driving-us-growth-while-crowding-out-the]] · [[2026-07-13-meta-signals-ai-compute-may-be-overbuilt-even-as-it-commits]]
 <!-- graph:end -->

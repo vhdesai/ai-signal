@@ -25,10 +25,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh
 - 2026-05-04-chinese-labs-release-four-frontier-open-weights-coding-model
 - 2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr
 - 2026-05-06-western-chinese-ai-pricing-gap-reaches-5-25-alibaba-closes-m
-- 2026-05-22-alibaba-and-tencent-in-advanced-talks-to-invest-in-deepseek
 embedding_id: 2026-09-18-chinese-stealth-ai-lab-naive-ai-hits-1-4b-valuation-on-tence
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Beijing-based Naive AI, founded in February by Tsinghua computer-vision professo
 
 **Entities:** [[Alibaba]] · [[DeepSeek]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-04-chinese-labs-release-four-frontier-open-weights-coding-model]] · [[2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr]] · [[2026-05-06-western-chinese-ai-pricing-gap-reaches-5-25-alibaba-closes-m]] · [[2026-05-22-alibaba-and-tencent-in-advanced-talks-to-invest-in-deepseek]]
+**Related:** [[2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh]] · [[2026-05-04-chinese-labs-release-four-frontier-open-weights-coding-model]] · [[2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr]] · [[2026-05-06-western-chinese-ai-pricing-gap-reaches-5-25-alibaba-closes-m]]
 <!-- graph:end -->

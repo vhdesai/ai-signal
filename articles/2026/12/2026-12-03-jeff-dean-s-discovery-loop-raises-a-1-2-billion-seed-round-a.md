@@ -3,7 +3,7 @@ article_id: 2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-roun
 title: Jeff Dean's Discovery Loop raises a $1.2 billion seed round as Goldman closes
   a $6.2 billion AI growth fund
 date: '2026-12-03'
-source: '[PitchBook]; [December 2, 2026] · [SiliconANGLE]'
+source: PitchBook]; [December 2, 2026] · [SiliconANGLE
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-02-december-3-2026-pitchbook
 - 2026-08-13-jeff-dean-s-discovery-loop-startup-raising-at-11-figure-valu
 - 2026-09-19-jeff-dean-s-discovery-loop-targets-a-50b-valuation-in-a-new
+- 2026-08-06-jeff-dean-s-new-ai-for-science-startup-discovery-loop-surfac
 embedding_id: 2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Discovery Loop, the startup former Google chief scientist Jeff Dean launched in 
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-02-december-3-2026-pitchbook]] · [[2026-08-13-jeff-dean-s-discovery-loop-startup-raising-at-11-figure-valu]] · [[2026-09-19-jeff-dean-s-discovery-loop-targets-a-50b-valuation-in-a-new]]
+**Related:** [[2026-08-13-jeff-dean-s-discovery-loop-startup-raising-at-11-figure-valu]] · [[2026-09-19-jeff-dean-s-discovery-loop-targets-a-50b-valuation-in-a-new]] · [[2026-08-06-jeff-dean-s-new-ai-for-science-startup-discovery-loop-surfac]]
 <!-- graph:end -->

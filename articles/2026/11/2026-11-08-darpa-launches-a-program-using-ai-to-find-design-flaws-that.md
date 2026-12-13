@@ -3,7 +3,7 @@ article_id: 2026-11-08-darpa-launches-a-program-using-ai-to-find-design-flaws-th
 title: DARPA launches a program using AI to find design flaws that adversaries could
   exploit in electronic markets
 date: '2026-11-08'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/darpa-wants-to-find-weak-points-digital-markets-2026-11
 url_canonical: https://www.businessinsider.com/darpa-wants-to-find-weak-points-digital-markets-2026-11
 url_status: ok
@@ -26,11 +26,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-08-november-7-2026-techcrunch
+- 2026-11-07-ai-as-national-security-terrain-a-reported-spy-plot-against
 - 2026-11-08-darpa-enlists-llms-to-find-exploitable-design-flaws-in-elect
-- 2026-11-23-november-24-2026-axios
 - 2026-10-06-subject-daily-ai-news-digest-october-6-2026
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
+- 2026-09-22-axios-published-a-striking-analytical-piece-arguing-that-wit
 embedding_id: 2026-11-08-darpa-launches-a-program-using-ai-to-find-design-flaws-that
 event_name: ''
 ---
@@ -44,5 +44,5 @@ DARPA's new Intrinsic Market Resilience (IMR) program wants teams to use large l
 
 **Entities:** [[Amazon]] · [[Apple]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-08-november-7-2026-techcrunch]] · [[2026-11-08-darpa-enlists-llms-to-find-exploitable-design-flaws-in-elect]] · [[2026-11-23-november-24-2026-axios]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]]
+**Related:** [[2026-11-07-ai-as-national-security-terrain-a-reported-spy-plot-against]] · [[2026-11-08-darpa-enlists-llms-to-find-exploitable-design-flaws-in-elect]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-09-22-axios-published-a-striking-analytical-piece-arguing-that-wit]]
 <!-- graph:end -->

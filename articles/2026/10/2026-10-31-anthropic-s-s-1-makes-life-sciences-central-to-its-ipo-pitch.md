@@ -2,7 +2,7 @@
 article_id: 2026-10-31-anthropic-s-s-1-makes-life-sciences-central-to-its-ipo-pitch
 title: Anthropic's S-1 makes life sciences central to its IPO pitch
 date: '2026-10-31'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/anthropic-ipo-filing-boosting-biotech-research-2026-10
 url_canonical: https://www.businessinsider.com/anthropic-ipo-filing-boosting-biotech-research-2026-10
 url_status: ok

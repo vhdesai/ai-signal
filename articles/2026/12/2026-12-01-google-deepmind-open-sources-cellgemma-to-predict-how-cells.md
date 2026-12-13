@@ -19,9 +19,13 @@ themes:
 - model-capabilities
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-01-december-1-2026-google
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human
+- 2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic
+- 2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi
+- 2026-11-11-alphagenome-2-adds-cell-specific-predictions-for-genetic-res
 embedding_id: 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells
 event_name: ''
 ---
@@ -35,5 +39,5 @@ CellGemma, built on the Gemma 4 E4B architecture and trained on more than 564 mi
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Canonical:** [[2026-12-01-december-1-2026-google]]
+**Related:** [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human]] · [[2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic]] · [[2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi]] · [[2026-11-11-alphagenome-2-adds-cell-specific-predictions-for-genetic-res]]
 <!-- graph:end -->

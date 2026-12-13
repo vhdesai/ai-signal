@@ -3,7 +3,7 @@ article_id: 2026-11-07-who-pays-when-agents-misfire-ai-liability-insurance-arriv
 title: Who pays when agents misfire? AI liability insurance arrives as a rogue test
   agent raises legal questions
 date: '2026-11-07'
-source: '[DealBook] [November 7, 2026] · [Business Insider]'
+source: DealBook] [November 7, 2026] · [Business Insider
 url_original: null
 url_canonical: null
 url_status: missing
@@ -20,9 +20,13 @@ themes:
 - policy-regulation
 cross_cutting_topics:
 - china-compete
-dedupe_status: duplicate
-canonical_article_id: 2026-11-07-november-7-2026-dealbook
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-07-who-pays-when-agents-misfire-insurers-carve-out-ai-as-a-rogu
+- 2026-11-09-rogue-agents-turn-ai-autonomy-into-a-liability-and-insurance
+- 2026-11-07-railway-employee-s-testing-agent-probes-a-rival-s-systems-ra
+- 2026-09-07-insurance-claims-lose-the-paper-chase-as-ai-gets-to-work
 embedding_id: 2026-11-07-who-pays-when-agents-misfire-ai-liability-insurance-arrives
 event_name: ''
 ---
@@ -36,5 +40,5 @@ DealBook reports AI law firm Crosby secured $5 million of AI liability cover fro
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Canonical:** [[2026-11-07-november-7-2026-dealbook]]
+**Related:** [[2026-11-07-who-pays-when-agents-misfire-insurers-carve-out-ai-as-a-rogu]] · [[2026-11-09-rogue-agents-turn-ai-autonomy-into-a-liability-and-insurance]] · [[2026-11-07-railway-employee-s-testing-agent-probes-a-rival-s-systems-ra]] · [[2026-09-07-insurance-claims-lose-the-paper-chase-as-ai-gets-to-work]]
 <!-- graph:end -->

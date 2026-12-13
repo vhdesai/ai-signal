@@ -2,7 +2,7 @@
 article_id: 2026-11-07-nous-research-releases-arete-27b-to-strip-chinese-state-fram
 title: Nous Research releases Arete-27B to strip Chinese state framing from Qwen
 date: '2026-11-07'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

@@ -3,7 +3,7 @@ article_id: 2026-09-24-blue-cross-blue-shield-attributes-942m-in-added-hospital-
 title: Blue Cross Blue Shield Attributes $942M in Added Hospital Costs to AI-Assisted
   Coding
 date: '2026-09-24'
-source: Fierce Healthcare]
+source: Fierce Healthcare
 url_original: https://www.fiercehealthcare.com/finance/hospitals-use-ai-coding-tools-cost-bcbsa-plans-942m-more-similar-care-analysis
 url_canonical: https://www.fiercehealthcare.com/finance/hospitals-use-ai-coding-tools-cost-bcbsa-plans-942m-more-similar-care-analysis
 url_status: broken

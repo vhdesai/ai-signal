@@ -1,14 +1,14 @@
 ---
 type: entity-hub
 hub: Snowflake
-member_count: 43
+member_count: 44
 ---
 
 # Snowflake
 
-> Auto-generated entity hub. 43 connected article(s).
+> Auto-generated entity hub. 44 connected article(s).
 
-- `2026-12-02` [[2026-12-02-december-3-2026-the-wall-street-journal-2|[December 3, 2026] · [The Wall Street Journal]]]
+- `2026-12-09` [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it|Google takes its Gemini agent global, adds "minis" and opens it to Claude and OpenAI models]]
 - `2026-12-02` [[2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but|Salesforce brings its CRM into ChatGPT with "ChatGPTforce," but its stock sinks as Snowflake rides AI demand]]
 - `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
 - `2026-11-29` [[2026-11-29-big-week-for-the-ai-trade-aws-re-invent-nvidia-s-gtc-in-wash|big week for the AI trade: AWS re:Invent, Nvidia's GTC in Washington and Salesforce earnings amid "SaaSpocalypse" fears]]
@@ -40,6 +40,7 @@ member_count: 43
 - `2026-07-27` [[2026-07-27-nvidia-and-partners-launch-open-secure-ai-alliance|NVIDIA and partners launch Open Secure AI Alliance]]
 - `2026-07-22` [[2026-07-22-glow-emerges-from-stealth-at-1-2-billion-valuation-to-secure|Glow emerges from stealth at $1.2 billion valuation to secure AI-era endpoints]]
 - `2026-06-15` [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and|Databricks Closes DAIS 2026 With Genie One, Agent Bricks, and Unity AI Gateway GA]]
+- `2026-06-04` [[2026-06-04-forbes|Forbes]]
 - `2026-06-04` [[2026-06-04-daily-ai-news-digest-23-items-coverage-window-june-3-06-00-p|Daily AI News Digest · 23 items · Coverage window: June 3 06:00 PDT – June 4 07:20 PDT]]
 - `2026-05-31` [[2026-05-31-what-every-ceo-needs-to-know-about-ai-in-may-2026|What every CEO needs to know about AI in May 2026]]
 - `2026-05-29` [[2026-05-29-snowflake-targets-ai-agent-adoption-with-aws-deal-and-natoma|Snowflake targets AI agent adoption with AWS deal and Natoma acquisition]]

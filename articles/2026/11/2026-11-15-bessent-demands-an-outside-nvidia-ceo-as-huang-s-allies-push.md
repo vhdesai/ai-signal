@@ -3,8 +3,8 @@ article_id: 2026-11-15-bessent-demands-an-outside-nvidia-ceo-as-huang-s-allies-p
 title: Bessent demands an outside Nvidia CEO as Huang's allies push a comeback before
   Tuesday's earnings
 date: '2026-11-15'
-source: '[Wall Street Journal] [November 15, 2026] · [CNBC] [November 16, 2026] ·
-  [DealBook] [November 16, 2026] · [Business Insider] [November 15, 2026] · [The Information]'
+source: Wall Street Journal] [November 15, 2026] · [CNBC] [November 16, 2026] · [DealBook]
+  [November 16, 2026] · [Business Insider] [November 15, 2026] · [The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,10 +24,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-15-november-16-2026-business-insider
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab
-- 2026-11-13-november-13-2026-crypto-briefing-citing-the-financial-times
-- 2026-11-09-november-9-2026-dealbook
+- 2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an
+- 2026-11-14-major-nvidia-shareholders-urge-the-board-not-to-rush-huang-s
+- 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs
 embedding_id: 2026-11-15-bessent-demands-an-outside-nvidia-ceo-as-huang-s-allies-push
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Treasury Secretary Scott Bessent called for a dramatic shake-up and an outside C
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-15-november-16-2026-business-insider]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-13-november-13-2026-crypto-briefing-citing-the-financial-times]] · [[2026-11-09-november-9-2026-dealbook]]
+**Related:** [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]] · [[2026-11-14-major-nvidia-shareholders-urge-the-board-not-to-rush-huang-s]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]]
 <!-- graph:end -->

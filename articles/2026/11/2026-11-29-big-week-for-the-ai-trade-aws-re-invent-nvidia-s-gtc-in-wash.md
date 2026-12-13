@@ -3,7 +3,7 @@ article_id: 2026-11-29-big-week-for-the-ai-trade-aws-re-invent-nvidia-s-gtc-in-w
 title: 'big week for the AI trade: AWS re:Invent, Nvidia''s GTC in Washington and
   Salesforce earnings amid "SaaSpocalypse" fears'
 date: '2026-11-29'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Salesforce+earnings+AI
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Salesforce+earnings+AI
 url_status: broken

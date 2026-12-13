@@ -3,7 +3,7 @@ article_id: 2026-11-15-apple-launches-an-openevidence-powered-app-to-study-how-2
 title: Apple launches an OpenEvidence-powered app to study how 200,000 people use
   AI for health
 date: '2026-11-15'
-source: '[Apple Newsroom] [November 15, 2026] · [TechCrunch]'
+source: Apple Newsroom] [November 15, 2026] · [TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

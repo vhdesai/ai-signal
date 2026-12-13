@@ -2,7 +2,7 @@
 article_id: 2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund
 title: Vibe-coding startup Rocket New will shut down after its funding round collapsed
 date: '2026-11-29'
-source: '[Moneycontrol]'
+source: Moneycontrol
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a
 - 2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline
 - 2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl
-- 2026-03-24-openai-shuts-down-sora-1m-day-burn-1b-disney-deal-collapses
+- 2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop
 embedding_id: 2026-11-29-vibe-coding-startup-rocket-new-will-shut-down-after-its-fund
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Rocket New, the Surat-based AI app-building startup formerly known as DhiWise, t
 
 **Entities:** [[Salesforce]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p]] · [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a]] · [[2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline]] · [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl]] · [[2026-03-24-openai-shuts-down-sora-1m-day-burn-1b-disney-deal-collapses]]
+**Related:** [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p]] · [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a]] · [[2026-11-29-rocket-s-shutdown-creates-a-december-31-migration-deadline]] · [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl]] · [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop]]
 <!-- graph:end -->

@@ -3,7 +3,7 @@ article_id: 2026-11-23-chinese-labs-ship-new-architectures-and-open-weights-with
 title: Chinese labs ship new architectures and open weights with Z.ai's GLM-5.4 and
   Baidu's ERNIE 5.5 Flash Preview
 date: '2026-11-23'
-source: '[MarkTechPost]; [November 24, 2026] · [The Defiant]'
+source: MarkTechPost]; [November 24, 2026] · [The Defiant
 url_original: https://www.marktechpost.com/2026/11/23/zai-glm-5-4-loop-transformer/
 url_canonical: https://www.marktechpost.com/2026/11/23/zai-glm-5-4-loop-transformer/
 url_status: broken
@@ -22,7 +22,6 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-24-november-23-2026-marktechpost
 - 2026-08-26-z-ai-ships-glm-5-3-flash-320b-moe-1m-context-claimed-chinese
 embedding_id: 2026-11-23-chinese-labs-ship-new-architectures-and-open-weights-with-z
 event_name: ''
@@ -37,5 +36,5 @@ Z.ai's GLM-5.4 is a 750-billion-parameter "loop transformer" that runs a block o
 
 **Entities:** [[Baidu]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-24-november-23-2026-marktechpost]] · [[2026-08-26-z-ai-ships-glm-5-3-flash-320b-moe-1m-context-claimed-chinese]]
+**Related:** [[2026-08-26-z-ai-ships-glm-5-3-flash-320b-moe-1m-context-claimed-chinese]]
 <!-- graph:end -->

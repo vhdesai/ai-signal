@@ -2,8 +2,8 @@
 article_id: 2026-11-02-marvell-agrees-to-buy-lumentum-in-an-all-stock-bet-on-optica
 title: Marvell agrees to buy Lumentum in an all-stock bet on optical AI networking
 date: '2026-11-02'
-source: '[Wall Street Journal] [November 3, 2026] · [The Information] [November 3,
-  2026] · [DealBook]'
+source: Wall Street Journal] [November 3, 2026] · [The Information] [November 3, 2026]
+  · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-10-29-marvell-explores-a-lumentum-deal-as-optical-interconnect-bec
 - 2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu
 - 2026-11-02-marvell-agrees-to-buy-lumentum-expanding-ai-connectivity
+- 2026-03-31-nvidia-invests-2b-in-marvell-launches-nvlink-fusion-for-ai-i
 embedding_id: 2026-11-02-marvell-agrees-to-buy-lumentum-in-an-all-stock-bet-on-optica
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Marvell will acquire laser and optics maker Lumentum in an all-stock deal valued
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]]
 **Canonical:** [[2026-11-02-marvell-agrees-to-buy-lumentum-in-a-115-billion-all-stock-de]]
-**Related:** [[2026-10-29-marvell-explores-a-lumentum-deal-as-optical-interconnect-bec]] · [[2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu]] · [[2026-11-02-marvell-agrees-to-buy-lumentum-expanding-ai-connectivity]]
+**Related:** [[2026-10-29-marvell-explores-a-lumentum-deal-as-optical-interconnect-bec]] · [[2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu]] · [[2026-11-02-marvell-agrees-to-buy-lumentum-expanding-ai-connectivity]] · [[2026-03-31-nvidia-invests-2b-in-marvell-launches-nvlink-fusion-for-ai-i]]
 <!-- graph:end -->

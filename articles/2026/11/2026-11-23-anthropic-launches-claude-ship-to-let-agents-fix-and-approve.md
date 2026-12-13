@@ -3,8 +3,8 @@ article_id: 2026-11-23-anthropic-launches-claude-ship-to-let-agents-fix-and-appr
 title: Anthropic launches Claude Ship to let agents fix and approve routine code changes,
   plus new enterprise safeguards
 date: '2026-11-23'
-source: '[TechCrunch]; [November 23, 2026] · [Anthropic]; [November 24, 2026] · [AWS
-  Machine Learning Blog]'
+source: TechCrunch]; [November 23, 2026] · [Anthropic]; [November 24, 2026] · [AWS
+  Machine Learning Blog
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-24-november-23-2026-anthropic
 - 2026-11-23-claude-ship-moves-coding-agents-into-policy-based-pull-reque
 - 2026-11-23-claude-ship-moves-code-agents-from-review-toward-policy-base
 - 2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw
 - 2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g
+- 2026-05-23-anthropic-launches-claude-security-public-beta-cyber-verific
 embedding_id: 2026-11-23-anthropic-launches-claude-ship-to-let-agents-fix-and-approve
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Claude Ship pairs Anthropic's generally available Code Review with two beta agen
 
 **Entities:** [[Amazon]] · [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-24-november-23-2026-anthropic]] · [[2026-11-23-claude-ship-moves-coding-agents-into-policy-based-pull-reque]] · [[2026-11-23-claude-ship-moves-code-agents-from-review-toward-policy-base]] · [[2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw]] · [[2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g]]
+**Related:** [[2026-11-23-claude-ship-moves-coding-agents-into-policy-based-pull-reque]] · [[2026-11-23-claude-ship-moves-code-agents-from-review-toward-policy-base]] · [[2026-05-13-anthropic-claude-platform-reaches-general-availability-on-aw]] · [[2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g]] · [[2026-05-23-anthropic-launches-claude-security-public-beta-cyber-verific]]
 <!-- graph:end -->

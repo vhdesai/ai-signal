@@ -2,7 +2,7 @@
 article_id: 2026-10-23-banks-plan-for-severe-ai-disruptions
 title: Banks plan for severe AI disruptions
 date: '2026-10-23'
-source: '[Axios]'
+source: Axios
 url_original: https://www.axios.com/2026/10/23/ai-catastrophe-wall-street
 url_canonical: https://www.axios.com/2026/10/23/ai-catastrophe-wall-street
 url_status: broken

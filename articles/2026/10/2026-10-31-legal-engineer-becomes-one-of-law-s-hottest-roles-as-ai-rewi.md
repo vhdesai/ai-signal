@@ -2,7 +2,7 @@
 article_id: 2026-10-31-legal-engineer-becomes-one-of-law-s-hottest-roles-as-ai-rewi
 title: Legal engineer becomes one of law's hottest roles as AI rewires the profession
 date: '2026-10-31'
-source: '[DealBook]'
+source: DealBook
 url_original: null
 url_canonical: null
 url_status: missing

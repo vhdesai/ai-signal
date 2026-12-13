@@ -3,7 +3,7 @@ article_id: 2026-09-24-google-s-first-project-suncatcher-satellite-launches-octo
 title: Google’s First Project Suncatcher Satellite Launches October 1 With Four TPUs
   Aboard
 date: '2026-09-24'
-source: Google (The Keyword)]
+source: Google (The Keyword)
 url_original: https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/
 url_canonical: https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/
 url_status: ok

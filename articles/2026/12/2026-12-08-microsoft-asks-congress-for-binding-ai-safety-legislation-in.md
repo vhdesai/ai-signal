@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: Official Microsoft Blog
 url_original: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
 url_canonical: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-09_065056_Inbox_Fw Daily AI News Digest - December
   9, 2026.md
 content_hash: ca5efb5c8c32f1e4dce3c316af7ff1ca2898ff0017e6987e6af4b8e27212450a
@@ -24,7 +24,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-08-microsoft-says-ai-is-slipping-beyond-our-control-and-asks-co
 - 2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la
-- 2026-12-09-december-8-2026-geekwire
 - 2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could
 - 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
 embedding_id: 2026-12-08-microsoft-asks-congress-for-binding-ai-safety-legislation-in
@@ -40,5 +39,5 @@ Brad Smith published a white paper and five-step plan: legal limits on the most 
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-microsoft-says-ai-is-slipping-beyond-our-control-and-asks-co]] · [[2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la]] · [[2026-12-09-december-8-2026-geekwire]] · [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]]
+**Related:** [[2026-12-08-microsoft-says-ai-is-slipping-beyond-our-control-and-asks-co]] · [[2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la]] · [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]]
 <!-- graph:end -->

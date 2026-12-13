@@ -3,7 +3,7 @@ article_id: 2026-11-09-mit-and-ubc-s-worldparticle-model-simulates-sand-fluids-a
 title: MIT and UBC's WorldParticle model simulates sand, fluids, and proteins with
   one network
 date: '2026-11-09'
-source: '[MIT News]'
+source: MIT News
 url_original: https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109
 url_canonical: https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109
 url_status: broken

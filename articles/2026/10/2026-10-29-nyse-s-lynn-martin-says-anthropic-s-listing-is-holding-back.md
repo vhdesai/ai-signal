@@ -2,7 +2,7 @@
 article_id: 2026-10-29-nyse-s-lynn-martin-says-anthropic-s-listing-is-holding-back
 title: NYSE's Lynn Martin says Anthropic's listing is holding back the IPO pipeline
 date: '2026-10-29'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Anthropic+IPO+pipeline
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Anthropic+IPO+pipeline
 url_status: broken

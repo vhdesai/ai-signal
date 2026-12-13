@@ -2,7 +2,7 @@
 article_id: 2026-11-02-larridin-raises-30-million-to-measure-what-companies-get-fro
 title: Larridin raises $30 million to measure what companies get from AI spending
 date: '2026-11-02'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/larridin-ai-spending-measurement-series-a-30-million-2026-11
 url_canonical: https://www.businessinsider.com/larridin-ai-spending-measurement-series-a-30-million-2026-11
 url_status: ok

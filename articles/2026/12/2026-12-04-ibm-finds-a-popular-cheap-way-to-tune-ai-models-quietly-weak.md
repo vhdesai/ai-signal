@@ -2,7 +2,7 @@
 article_id: 2026-12-04-ibm-finds-a-popular-cheap-way-to-tune-ai-models-quietly-weak
 title: IBM finds a popular, cheap way to tune AI models quietly weakens their safety
 date: '2026-12-04'
-source: '[IBM Research]; [December 4, 2026] · [The Next Web]'
+source: IBM Research]; [December 4, 2026] · [The Next Web
 url_original: null
 url_canonical: null
 url_status: missing
@@ -20,9 +20,13 @@ themes:
 - model-capabilities
 cross_cutting_topics:
 - china-compete
-dedupe_status: duplicate
-canonical_article_id: 2026-12-04-december-4-2026-ibm-research
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
+- 2026-05-26-financial-times-safety-guardrails-on-open-source-meta-and-go
+- 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
+- 2026-08-22-agent-loop-architecture-not-model-choice-drives-cost-and-rel
 embedding_id: 2026-12-04-ibm-finds-a-popular-cheap-way-to-tune-ai-models-quietly-weak
 event_name: ''
 ---
@@ -36,5 +40,5 @@ Activation steering adjusts a model's internal signals at inference time, withou
 
 **Entities:** [[Google]] · [[IBM]] · [[Meta]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Canonical:** [[2026-12-04-december-4-2026-ibm-research]]
+**Related:** [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-05-26-financial-times-safety-guardrails-on-open-source-meta-and-go]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-08-22-agent-loop-architecture-not-model-choice-drives-cost-and-rel]]
 <!-- graph:end -->

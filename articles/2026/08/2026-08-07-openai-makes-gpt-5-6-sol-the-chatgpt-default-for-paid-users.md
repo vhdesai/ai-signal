@@ -3,7 +3,7 @@ article_id: 2026-08-07-openai-makes-gpt-5-6-sol-the-chatgpt-default-for-paid-use
 title: OpenAI Makes GPT-5.6 Sol the ChatGPT Default for Paid Users, Extends Luna to
   Free Tier
 date: '2026-08-07'
-source: '[OpenAI]'
+source: OpenAI
 url_original: https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/
 url_canonical: https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/
 url_status: ok

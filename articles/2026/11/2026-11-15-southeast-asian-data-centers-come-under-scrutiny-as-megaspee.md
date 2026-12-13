@@ -3,8 +3,7 @@ article_id: 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megas
 title: Southeast Asian data centers come under scrutiny as Megaspeed opens a probe
   and Asian governments seek Nvidia reassurances
 date: '2026-11-15'
-source: '[Wall Street Journal] [November 15, 2026] · [CNBC] [November 14, 2026] ·
-  [TechCrunch]'
+source: Wall Street Journal] [November 15, 2026] · [CNBC] [November 14, 2026] · [TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing
@@ -26,10 +25,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-14-november-15-2026-cnbc
 - 2026-11-15-the-journal-reports-that-large-data-centers-in-southeast-asi
 - 2026-11-15-wsj-southeast-asian-data-centers-gave-chinese-ai-firms-a-bac
 - 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
+- 2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in
+- 2026-11-15-south-korea-s-science-ministry-said-nvidia-reaffirmed-its-pl
 embedding_id: 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
 event_name: ''
 ---
@@ -43,5 +43,5 @@ The Wall Street Journal reports that large Southeast Asian data centers gave Chi
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-14-november-15-2026-cnbc]] · [[2026-11-15-the-journal-reports-that-large-data-centers-in-southeast-asi]] · [[2026-11-15-wsj-southeast-asian-data-centers-gave-chinese-ai-firms-a-bac]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]]
+**Related:** [[2026-11-15-the-journal-reports-that-large-data-centers-in-southeast-asi]] · [[2026-11-15-wsj-southeast-asian-data-centers-gave-chinese-ai-firms-a-bac]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-15-south-korea-s-science-ministry-said-nvidia-reaffirmed-its-pl]]
 <!-- graph:end -->

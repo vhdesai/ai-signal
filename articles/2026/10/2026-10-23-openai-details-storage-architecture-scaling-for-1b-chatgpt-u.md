@@ -2,7 +2,7 @@
 article_id: 2026-10-23-openai-details-storage-architecture-scaling-for-1b-chatgpt-u
 title: OpenAI details storage architecture scaling for 1B+ ChatGPT users
 date: '2026-10-23'
-source: '[OpenAI Blog]'
+source: OpenAI Blog
 url_original: https://openai.com/index/scaling-storage-one-billion-users-part-two/
 url_canonical: https://openai.com/index/scaling-storage-one-billion-users-part-two/
 url_status: ok

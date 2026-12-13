@@ -3,7 +3,7 @@ article_id: 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breac
 title: China-linked hackers used an AI attack framework to breach CIA, FBI and USDA
   systems, the New York Times reports
 date: '2026-12-04'
-source: '[The New York Times]; [December 4, 2026] · [Interesting Engineering]'
+source: The New York Times]; [December 4, 2026] · [Interesting Engineering
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,11 +23,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-04-december-4-2026-the-new-york-times
 - 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 - 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
 - 2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h
-- 2026-12-07-december-6-2026-nbc-news
+- 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
+- 2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d
 embedding_id: 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Citing US officials, the New York Times reports that hackers tied to China are s
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-04-december-4-2026-the-new-york-times]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h]] · [[2026-12-07-december-6-2026-nbc-news]]
+**Related:** [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]]
 <!-- graph:end -->

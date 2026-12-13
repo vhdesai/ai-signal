@@ -3,7 +3,7 @@ article_id: 2026-11-08-google-s-elephant-goldfish-plugin-makes-coding-agents-wri
 title: Google's Elephant-Goldfish plugin makes coding agents write a spec and have
   it reviewed before writing code
 date: '2026-11-08'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents/
 url_canonical: https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents/
 url_status: broken
@@ -23,7 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-08-november-8-2026-marktechpost
+- 2026-11-08-coding-agent-governance-moves-upstream-google-s-spec-first-p
 - 2026-08-05-meta-debuts-muse-code-and-muse-spark-1-2-entering-the-coding
 - 2026-07-10-openai-launches-chatgpt-work-an-autonomous-cross-app-work-ag
 embedding_id: 2026-11-08-google-s-elephant-goldfish-plugin-makes-coding-agents-write
@@ -39,5 +39,5 @@ The Apache 2.0 plugin works in Antigravity, Claude Code, Codex, ChatGPT, and oth
 
 **Entities:** [[Amazon]] · [[Google]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-08-november-8-2026-marktechpost]] · [[2026-08-05-meta-debuts-muse-code-and-muse-spark-1-2-entering-the-coding]] · [[2026-07-10-openai-launches-chatgpt-work-an-autonomous-cross-app-work-ag]]
+**Related:** [[2026-11-08-coding-agent-governance-moves-upstream-google-s-spec-first-p]] · [[2026-08-05-meta-debuts-muse-code-and-muse-spark-1-2-entering-the-coding]] · [[2026-07-10-openai-launches-chatgpt-work-an-autonomous-cross-app-work-ag]]
 <!-- graph:end -->

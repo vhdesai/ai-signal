@@ -2,7 +2,7 @@
 article_id: 2026-11-06-ramp-data-shows-ai-token-use-rising-while-spending-stalls
 title: Ramp data shows AI token use rising while spending stalls
 date: '2026-11-06'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/
 url_canonical: https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/
 url_status: ok

@@ -3,7 +3,7 @@ article_id: 2026-11-19-meta-fair-s-self-improving-memory-lets-agents-write-then-
 title: Meta FAIR's Self-Improving Memory lets agents write, then learn, their own
   memory strategy
 date: '2026-11-19'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/19/meta-fair-self-improving-memory-harness-distillation/
 url_canonical: https://www.marktechpost.com/2026/11/19/meta-fair-self-improving-memory-harness-distillation/
 url_status: broken

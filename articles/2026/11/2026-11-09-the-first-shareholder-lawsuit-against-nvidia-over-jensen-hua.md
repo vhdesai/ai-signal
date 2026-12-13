@@ -3,7 +3,7 @@ article_id: 2026-11-09-the-first-shareholder-lawsuit-against-nvidia-over-jensen-
 title: The first shareholder lawsuit against Nvidia over Jensen Huang's ties to Megaspeed
   is filed as rivals' shares rise
 date: '2026-11-09'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/09/the-race-is-on-to-sue-nvidia/
 url_canonical: https://techcrunch.com/2026/11/09/the-race-is-on-to-sue-nvidia/
 url_status: ok
@@ -26,8 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f
 - 2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h
-- 2026-11-09-november-9-2026-dealbook
-- 2026-11-08-november-9-2026-wall-street-journal-wsj-politics
+- 2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in
+- 2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an
 embedding_id: 2026-11-09-the-first-shareholder-lawsuit-against-nvidia-over-jensen-hua
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Rosen Law Firm filed a proposed class action in the Northern District of Califor
 
 **Entities:** [[AMD]] · [[Google]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]] · [[2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h]] · [[2026-11-09-november-9-2026-dealbook]] · [[2026-11-08-november-9-2026-wall-street-journal-wsj-politics]]
+**Related:** [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]] · [[2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]]
 <!-- graph:end -->

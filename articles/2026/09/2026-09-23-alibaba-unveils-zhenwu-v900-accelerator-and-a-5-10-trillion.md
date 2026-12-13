@@ -3,7 +3,7 @@ article_id: 2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-and-a-5-10-trilli
 title: Alibaba Unveils Zhenwu V900 Accelerator and a 5–10-Trillion-Parameter Qwen
   Roadmap
 date: '2026-09-23'
-source: TechRepublic]
+source: TechRepublic
 url_original: https://www.techrepublic.com/article/news-alibaba-zhenwu-v900-qwen/
 url_canonical: https://www.techrepublic.com/article/news-alibaba-zhenwu-v900-qwen/
 url_status: broken

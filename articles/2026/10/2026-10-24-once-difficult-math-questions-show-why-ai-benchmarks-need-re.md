@@ -2,7 +2,7 @@
 article_id: 2026-10-24-once-difficult-math-questions-show-why-ai-benchmarks-need-re
 title: Once-difficult math questions show why AI benchmarks need regular renewal
 date: '2026-10-24'
-source: '[Wall Street Journal]'
+source: Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing

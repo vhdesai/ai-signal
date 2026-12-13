@@ -3,8 +3,8 @@ article_id: 2026-11-20-open-weight-wave-thinking-machines-inkling-2-mini-baseten
 title: 'Open-weight wave: Thinking Machines'' Inkling 2 Mini, Baseten''s decision
   models and RadixArk''s RL-only coder'
 date: '2026-11-20'
-source: '[Thinking Machines]; [November 21, 2026] · [MarkTechPost]; [November 20,
-  2026] · [MarkTechPost]'
+source: Thinking Machines]; [November 21, 2026] · [MarkTechPost]; [November 20, 2026]
+  · [MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing
@@ -19,9 +19,12 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-11-20-november-21-2026-marktechpost
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo
+- 2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m
+- 2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t
 embedding_id: 2026-11-20-open-weight-wave-thinking-machines-inkling-2-mini-baseten-s
 event_name: ''
 ---
@@ -35,5 +38,5 @@ Thinking Machines Lab released Inkling 2 Mini under Apache 2.0, a 26.4-billion-p
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-11-20-november-21-2026-marktechpost]]
+**Related:** [[2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo]] · [[2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m]] · [[2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t]]
 <!-- graph:end -->

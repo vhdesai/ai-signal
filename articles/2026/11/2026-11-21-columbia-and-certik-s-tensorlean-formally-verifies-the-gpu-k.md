@@ -3,7 +3,7 @@ article_id: 2026-11-21-columbia-and-certik-s-tensorlean-formally-verifies-the-gp
 title: Columbia and CertiK's TensorLean formally verifies the GPU kernels behind production
   AI
 date: '2026-11-21'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

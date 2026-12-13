@@ -3,7 +3,7 @@ article_id: 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-spee
 title: Microsoft's MAI-Transcribe 2.5 and Salesforce's open speech-to-action model
   target enterprise voice agents
 date: '2026-12-03'
-source: '[Microsoft AI]; [December 3, 2026] · [SiliconANGLE]'
+source: Microsoft AI]; [December 3, 2026] · [SiliconANGLE
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,9 +21,11 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-03-december-3-2026-microsoft-ai
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-09-03-microsoft-ai-s-mai-transcribe-2-undercuts-rivals-at-0-10-per
+- 2026-04-03-microsoft-s-mai-superintelligence-team-led-by-ceo-mustafa-su
 embedding_id: 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech
 event_name: ''
 ---
@@ -37,5 +39,5 @@ Microsoft AI's MAI-Transcribe 2.5 covers 65 languages, accepts up to 10,000 cust
 
 **Entities:** [[Microsoft]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-12-03-december-3-2026-microsoft-ai]]
+**Related:** [[2026-09-03-microsoft-ai-s-mai-transcribe-2-undercuts-rivals-at-0-10-per]] · [[2026-04-03-microsoft-s-mai-superintelligence-team-led-by-ceo-mustafa-su]]
 <!-- graph:end -->

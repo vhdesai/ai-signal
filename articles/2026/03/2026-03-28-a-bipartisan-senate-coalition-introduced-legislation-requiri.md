@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai
+- 2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the
+- 2026-12-09-sen-hawley-introduces-the-first-republican-ai-data-center-mo
 - 2026-07-10-senator-markey-unveils-an-ai-accountability-package-of-bills
-- 2026-12-03-december-2-2026-the-guardian
 - 2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig
-- 2026-07-10-senator-markey-unveils-an-ai-accountability-package-targetin
-- 2026-04-10-legislators-including-bernie-sanders-and-alexandria-ocasio-c
 embedding_id: 2026-03-28-a-bipartisan-senate-coalition-introduced-legislation-requiri
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A bipartisan Senate coalition introduced legislation requiring mandatory energy 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-10-senator-markey-unveils-an-ai-accountability-package-of-bills]] · [[2026-12-03-december-2-2026-the-guardian]] · [[2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig]] · [[2026-07-10-senator-markey-unveils-an-ai-accountability-package-targetin]] · [[2026-04-10-legislators-including-bernie-sanders-and-alexandria-ocasio-c]]
+**Related:** [[2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-12-09-sen-hawley-introduces-the-first-republican-ai-data-center-mo]] · [[2026-07-10-senator-markey-unveils-an-ai-accountability-package-of-bills]] · [[2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig]]
 <!-- graph:end -->

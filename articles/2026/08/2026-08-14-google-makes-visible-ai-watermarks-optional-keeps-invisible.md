@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-14-google-will-allow-users-to-remove-visible-watermarks-from-ai
 - 2026-05-19-google-s-synthid-ai-watermarking-adopted-by-openai-nvidia-an
+- 2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify
 - 2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki
 - 2026-08-11-anthropic-begins-watermarking-all-claude-generated-text-and
-- 2026-08-15-anthropic-publishes-technical-details-on-claude-s-text-water
 embedding_id: 2026-08-14-google-makes-visible-ai-watermarks-optional-keeps-invisible
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Google announced users can now remove visible watermarks from AI-generated image
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-14-google-will-allow-users-to-remove-visible-watermarks-from-ai]] · [[2026-05-19-google-s-synthid-ai-watermarking-adopted-by-openai-nvidia-an]] · [[2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki]] · [[2026-08-11-anthropic-begins-watermarking-all-claude-generated-text-and]] · [[2026-08-15-anthropic-publishes-technical-details-on-claude-s-text-water]]
+**Related:** [[2026-08-14-google-will-allow-users-to-remove-visible-watermarks-from-ai]] · [[2026-05-19-google-s-synthid-ai-watermarking-adopted-by-openai-nvidia-an]] · [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify]] · [[2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki]] · [[2026-08-11-anthropic-begins-watermarking-all-claude-generated-text-and]]
 <!-- graph:end -->

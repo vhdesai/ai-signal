@@ -3,8 +3,8 @@ article_id: 2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-
 title: Salesforce brings its CRM into ChatGPT with "ChatGPTforce," but its stock sinks
   as Snowflake rides AI demand
 date: '2026-12-02'
-source: '[OpenAI]; [December 2, 2026] · [Salesforce]; [December 3, 2026] · [The Wall
-  Street Journal]; [December 2, 2026] · [The Information]'
+source: OpenAI]; [December 2, 2026] · [Salesforce]; [December 3, 2026] · [The Wall
+  Street Journal]; [December 2, 2026] · [The Information
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,9 +22,13 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-02-december-3-2026-the-wall-street-journal-2
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce
+- 2026-05-27-snowflake-jumps-35-as-it-shows-immunity-to-the-saas-pocalyps
+- 2026-09-26-ppc-land-chatgpt-loses-20-points-of-us-ai-prompt-share-to-ge
+- 2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini
 embedding_id: 2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but
 event_name: ''
 ---
@@ -38,5 +42,5 @@ A beta Salesforce plugin brings sales, marketing and revenue workflows into Chat
 
 **Entities:** [[OpenAI]] · [[Salesforce]] · [[Snowflake]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-12-02-december-3-2026-the-wall-street-journal-2]]
+**Related:** [[2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce]] · [[2026-05-27-snowflake-jumps-35-as-it-shows-immunity-to-the-saas-pocalyps]] · [[2026-09-26-ppc-land-chatgpt-loses-20-points-of-us-ai-prompt-share-to-ge]] · [[2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini]]
 <!-- graph:end -->

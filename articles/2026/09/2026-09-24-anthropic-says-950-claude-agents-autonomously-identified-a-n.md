@@ -3,7 +3,7 @@ article_id: 2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-
 title: Anthropic Says ~950 Claude Agents Autonomously Identified a Novel CRISPR-Like
   Enzyme System
 date: '2026-09-24'
-source: Phys.org (AFP)]
+source: Phys.org (AFP)
 url_original: https://phys.org/news/2026-09-anthropic-touts-ai-biology-discovery.html
 url_canonical: https://phys.org/news/2026-09-anthropic-touts-ai-biology-discovery.html
 url_status: broken

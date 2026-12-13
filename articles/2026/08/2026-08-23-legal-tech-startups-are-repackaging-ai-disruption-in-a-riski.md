@@ -2,7 +2,7 @@
 article_id: 2026-08-23-legal-tech-startups-are-repackaging-ai-disruption-in-a-riski
 title: Legal Tech Startups Are Repackaging AI Disruption in a Riskier Wrapper
 date: '2026-08-23'
-source: '[Financial Times]'
+source: Financial Times
 url_original: null
 url_canonical: null
 url_status: missing

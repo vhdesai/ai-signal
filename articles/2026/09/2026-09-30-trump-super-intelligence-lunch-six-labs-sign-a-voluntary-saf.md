@@ -3,7 +3,7 @@ article_id: 2026-09-30-trump-super-intelligence-lunch-six-labs-sign-a-voluntary-
 title: 'Trump "Super Intelligence" Lunch: Six Labs Sign a Voluntary Safety Accord
   — Palantir’s Karp Refuses, Apple Is Absent'
 date: '2026-09-30'
-source: The New York Times DealBook / Business Insider]
+source: The New York Times DealBook / Business Insider
 url_original: https://www.nytimes.com/2026/09/30/business/dealbook/ai-safety-accord-trump.html
 url_canonical: https://www.nytimes.com/2026/09/30/business/dealbook/ai-safety-accord-trump.html
 url_status: broken

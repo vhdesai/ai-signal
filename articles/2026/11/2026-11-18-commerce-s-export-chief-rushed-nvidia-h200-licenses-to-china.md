@@ -3,7 +3,7 @@ article_id: 2026-11-18-commerce-s-export-chief-rushed-nvidia-h200-licenses-to-ch
 title: Commerce's export chief rushed Nvidia H200 licenses to China over other agencies'
   objections
 date: '2026-11-18'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Kessler+H200+China
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Kessler+H200+China
 url_status: broken

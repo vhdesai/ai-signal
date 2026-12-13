@@ -2,7 +2,7 @@
 article_id: 2026-11-13-xai-lays-off-most-of-the-grok-imagine-video-generation-team
 title: xAI lays off most of the Grok Imagine video-generation team
 date: '2026-11-13'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/articles/elon-musks-ai-group-guts-grok-video-generation-team
 url_canonical: https://www.theinformation.com/articles/elon-musks-ai-group-guts-grok-video-generation-team
 url_status: broken
@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-13-spacex-ai-reportedly-trims-grok-imagine-team-as-priorities-s
 - 2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti
-- 2026-11-13-november-12-2026-wall-street-journal
+- 2026-11-13-spacex-ai-reportedly-trims-grok-imagine-team-as-priorities-s
 - 2026-05-14-spacexai-hemorrhaging-research-staff-following-xai-spacex-in
+- 2026-08-20-grok-lite-sends-gibberish-responses-amid-xai-staff-turnover
 embedding_id: 2026-11-13-xai-lays-off-most-of-the-grok-imagine-video-generation-team
 event_name: ''
 ---
@@ -39,5 +39,5 @@ About 60 people who worked on Grok Imagine, xAI's image and video generation too
 
 **Entities:** [[Tesla]] · [[xAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-13-spacex-ai-reportedly-trims-grok-imagine-team-as-priorities-s]] · [[2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti]] · [[2026-11-13-november-12-2026-wall-street-journal]] · [[2026-05-14-spacexai-hemorrhaging-research-staff-following-xai-spacex-in]]
+**Related:** [[2026-11-12-spacex-s-ai-arm-plans-74-billion-of-data-centers-while-cutti]] · [[2026-11-13-spacex-ai-reportedly-trims-grok-imagine-team-as-priorities-s]] · [[2026-05-14-spacexai-hemorrhaging-research-staff-following-xai-spacex-in]] · [[2026-08-20-grok-lite-sends-gibberish-responses-amid-xai-staff-turnover]]
 <!-- graph:end -->

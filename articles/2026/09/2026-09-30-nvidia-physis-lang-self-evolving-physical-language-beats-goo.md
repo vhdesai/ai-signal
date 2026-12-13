@@ -3,7 +3,7 @@ article_id: 2026-09-30-nvidia-physis-lang-self-evolving-physical-language-beats-
 title: 'NVIDIA Physis-Lang: Self-Evolving Physical Language Beats Google Veo 3.1 on
   Physics Benchmarks'
 date: '2026-09-30'
-source: MarkTechPost]
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/09/30/nvidia-physis-lang-physics-reasoning-cosmos-3/
 url_canonical: https://www.marktechpost.com/2026/09/30/nvidia-physis-lang-physics-reasoning-cosmos-3/
 url_status: broken

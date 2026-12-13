@@ -2,7 +2,7 @@
 article_id: 2026-10-30-google-s-first-suncatcher-tpu-satellite-is-online-and-runnin
 title: Google's first Suncatcher TPU satellite is online and running Gemma 4
 date: '2026-10-30'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/30/googles-first-data-center-satellite-is-online-and-writing-poetry/
 url_canonical: https://techcrunch.com/2026/10/30/googles-first-data-center-satellite-is-online-and-writing-poetry/
 url_status: ok
@@ -21,7 +21,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-30-google-s-suncatcher-satellite-returns-the-first-ai-response
-- 2026-10-30-october-30-2026-google
 - 2026-10-31-google-s-prototype-space-data-center-carrying-four-tpus-and
 embedding_id: 2026-10-30-google-s-first-suncatcher-tpu-satellite-is-online-and-runnin
 event_name: ''
@@ -36,5 +35,5 @@ Google's Suncatcher prototype carries four TPUs on up to 1 kW of power and is no
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-10-30-google-s-suncatcher-satellite-returns-the-first-ai-response]] · [[2026-10-30-october-30-2026-google]] · [[2026-10-31-google-s-prototype-space-data-center-carrying-four-tpus-and]]
+**Related:** [[2026-10-30-google-s-suncatcher-satellite-returns-the-first-ai-response]] · [[2026-10-31-google-s-prototype-space-data-center-carrying-four-tpus-and]]
 <!-- graph:end -->

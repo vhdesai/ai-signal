@@ -3,8 +3,8 @@ article_id: 2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-bac
 title: Trump says he "convinced" Nvidia's board to bring Huang back, and Congress
   pushes back
 date: '2026-11-23'
-source: '[The Information]; [November 23, 2026] · [TechCrunch]; [November 24, 2026]
-  · [The Wall Street Journal]; [November 23, 2026] · [Business Insider]'
+source: The Information]; [November 23, 2026] · [TechCrunch]; [November 24, 2026]
+  · [The Wall Street Journal]; [November 23, 2026] · [Business Insider
 url_original: null
 url_canonical: null
 url_status: missing
@@ -20,9 +20,14 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-11-23-november-24-2026-the-wall-street-journal
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america
+- 2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f
+- 2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as
+- 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12
+- 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 embedding_id: 2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a
 event_name: ''
 ---
@@ -36,5 +41,5 @@ President Trump told CNBC he spoke to Nvidia's board and "convinced them" to rei
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-11-23-november-24-2026-the-wall-street-journal]]
+**Related:** [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f]] · [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]]
 <!-- graph:end -->

@@ -2,8 +2,8 @@
 article_id: 2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi
 title: Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses
 date: '2026-12-07'
-source: '[The Wall Street Journal]; [December 7, 2026] · [DealBook]; [December 7,
-  2026] · [TechCrunch]'
+source: The Wall Street Journal]; [December 7, 2026] · [DealBook]; [December 7, 2026]
+  · [TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,9 +21,14 @@ themes:
 - company-storylines
 - ma-activity
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-07-december-7-2026-dealbook-2
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merger
+- 2026-05-15-reporting-from-may-14-confirms-that-elon-musk-s-spacexai-the
+- 2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with
+- 2026-09-05-openai-will-reportedly-cut-off-models-for-spacex-owned-curso
+- 2026-08-29-openai-to-cut-off-model-access-for-spacex-owned-cursor
 embedding_id: 2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi
 event_name: ''
 ---
@@ -37,5 +42,5 @@ Tesla said in a securities filing on Monday that the two companies could not agr
 
 **Entities:** [[Tesla]] · [[xAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Canonical:** [[2026-12-07-december-7-2026-dealbook-2]]
+**Related:** [[2026-11-29-spacex-and-tesla-reportedly-close-in-on-an-all-stock-merger]] · [[2026-05-15-reporting-from-may-14-confirms-that-elon-musk-s-spacexai-the]] · [[2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with]] · [[2026-09-05-openai-will-reportedly-cut-off-models-for-spacex-owned-curso]] · [[2026-08-29-openai-to-cut-off-model-access-for-spacex-owned-cursor]]
 <!-- graph:end -->

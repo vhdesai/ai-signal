@@ -2,7 +2,7 @@
 article_id: 2026-08-23-micron-tells-hot-chips-2026-the-memory-wall-is-widening-not
 title: Micron tells Hot Chips 2026 the memory wall is widening, not closing
 date: '2026-08-23'
-source: '[Mango Developer]'
+source: Mango Developer
 url_original: https://mangodeveloper.com/articles/micron-at-hot-chips-2026-the-memory-wall-is-winning-and-hbm-cant-keep-up
 url_canonical: https://mangodeveloper.com/articles/micron-at-hot-chips-2026-the-memory-wall-is-winning-and-hbm-cant-keep-up
 url_status: broken

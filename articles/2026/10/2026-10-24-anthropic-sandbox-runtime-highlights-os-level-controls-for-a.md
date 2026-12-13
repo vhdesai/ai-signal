@@ -2,7 +2,7 @@
 article_id: 2026-10-24-anthropic-sandbox-runtime-highlights-os-level-controls-for-a
 title: Anthropic sandbox-runtime highlights OS-level controls for AI agents
 date: '2026-10-24'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/24/anthropic-sandbox-runtime-ai-agent-sandbox/
 url_canonical: https://www.marktechpost.com/2026/10/24/anthropic-sandbox-runtime-ai-agent-sandbox/
 url_status: broken

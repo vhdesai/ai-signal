@@ -2,7 +2,7 @@
 article_id: 2026-10-26-sk-hynix-pauses-solidigm-s-us-listing-as-ai-valuations-face
 title: SK Hynix pauses Solidigm's US listing as AI valuations face a market test
 date: '2026-10-26'
-source: '[Wall Street Journal]'
+source: Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing

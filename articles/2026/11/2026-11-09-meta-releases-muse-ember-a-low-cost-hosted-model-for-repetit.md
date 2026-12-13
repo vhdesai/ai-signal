@@ -2,7 +2,7 @@
 article_id: 2026-11-09-meta-releases-muse-ember-a-low-cost-hosted-model-for-repetit
 title: Meta releases Muse Ember, a low-cost hosted model for repetitive agent tasks
 date: '2026-11-09'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/09/meta-muse-ember-small-agent-model/
 url_canonical: https://www.marktechpost.com/2026/11/09/meta-muse-ember-small-agent-model/
 url_status: broken

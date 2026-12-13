@@ -3,7 +3,7 @@ article_id: 2026-10-01-china-linked-hackers-impersonated-a-specific-anthropic-em
 title: China-Linked Hackers Impersonated a Specific Anthropic Employee to Phish AI
   Researchers
 date: '2026-10-01'
-source: Nextgov/FCW]
+source: Nextgov/FCW
 url_original: https://www.nextgov.com/cybersecurity/2026/10/china-linked-hackers-impersonated-anthropic-employee-phish-ai-researchers
 url_canonical: https://www.nextgov.com/cybersecurity/2026/10/china-linked-hackers-impersonated-anthropic-employee-phish-ai-researchers
 url_status: broken

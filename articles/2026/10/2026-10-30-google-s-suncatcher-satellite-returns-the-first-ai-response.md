@@ -2,7 +2,7 @@
 article_id: 2026-10-30-google-s-suncatcher-satellite-returns-the-first-ai-response
 title: Google's Suncatcher satellite returns the first AI response from a TPU in orbit
 date: '2026-10-30'
-source: '[Google] [October 30, 2026] · [TechCrunch]'
+source: Google] [October 30, 2026] · [TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

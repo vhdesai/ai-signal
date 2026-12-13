@@ -3,8 +3,8 @@ article_id: 2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-we
 title: Nvidia delays its quarterly filing and admits material weaknesses as Huang's
   closed-door transcript is released
 date: '2026-12-04'
-source: '[The Wall Street Journal]; [December 4, 2026] · [TechCrunch]; [December 4,
-  2026] · [CNBC]; [December 5, 2026] · [Business Insider]'
+source: The Wall Street Journal]; [December 4, 2026] · [TechCrunch]; [December 4,
+  2026] · [CNBC]; [December 5, 2026] · [Business Insider
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,9 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-05-december-4-2026-cnbc
 - 2026-12-04-nvidia-delays-its-quarterly-filing-discloses-material-weakne
-- 2026-11-18-november-18-2026-the-information
+- 2026-12-09-nvidia-s-delayed-10-q-keeps-its-numbers-but-details-federal
+- 2026-12-09-nvidia-files-its-delayed-10-q-financials-unchanged-but-expan
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 embedding_id: 2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn
 event_name: ''
@@ -40,5 +40,5 @@ Nvidia missed its 10-Q deadline for the first time since 2006 and disclosed mate
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-05-december-4-2026-cnbc]] · [[2026-12-04-nvidia-delays-its-quarterly-filing-discloses-material-weakne]] · [[2026-11-18-november-18-2026-the-information]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]]
+**Related:** [[2026-12-04-nvidia-delays-its-quarterly-filing-discloses-material-weakne]] · [[2026-12-09-nvidia-s-delayed-10-q-keeps-its-numbers-but-details-federal]] · [[2026-12-09-nvidia-files-its-delayed-10-q-financials-unchanged-but-expan]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]]
 <!-- graph:end -->

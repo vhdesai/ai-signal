@@ -3,7 +3,7 @@ article_id: 2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-g
 title: Everyone wants Big Tech to pay its own electric bill, as Google commits $17
   billion to a Georgia data center
 date: '2026-12-03'
-source: '[The Wall Street Journal]; [December 2, 2026] · [Google]'
+source: The Wall Street Journal]; [December 2, 2026] · [Google
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,7 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up
-- 2026-12-04-december-3-2026-dcd
+- 2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam
+- 2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli
+- 2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba
+- 2026-07-13-white-house-reportedly-seeks-utility-and-data-center-pledge
 embedding_id: 2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog
 event_name: ''
 ---
@@ -37,5 +40,5 @@ A federal permitting bill headed to President Trump's desk would make data cente
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up]] · [[2026-12-04-december-3-2026-dcd]]
+**Related:** [[2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up]] · [[2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam]] · [[2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli]] · [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-07-13-white-house-reportedly-seeks-utility-and-data-center-pledge]]
 <!-- graph:end -->

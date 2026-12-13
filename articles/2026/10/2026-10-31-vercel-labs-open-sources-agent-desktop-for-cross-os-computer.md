@@ -2,7 +2,7 @@
 article_id: 2026-10-31-vercel-labs-open-sources-agent-desktop-for-cross-os-computer
 title: Vercel Labs open-sources agent-desktop for cross-OS computer use
 date: '2026-10-31'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/31/vercel-labs-agent-desktop-computer-use/
 url_canonical: https://www.marktechpost.com/2026/10/31/vercel-labs-agent-desktop-computer-use/
 url_status: broken

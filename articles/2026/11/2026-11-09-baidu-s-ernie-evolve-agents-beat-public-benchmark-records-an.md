@@ -3,7 +3,7 @@ article_id: 2026-11-09-baidu-s-ernie-evolve-agents-beat-public-benchmark-records
 title: Baidu's ERNIE Evolve agents beat public benchmark records and speed up its
   production models
 date: '2026-11-09'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/09/baidu-ernie-evolve-automated-research-system/
 url_canonical: https://www.marktechpost.com/2026/11/09/baidu-ernie-evolve-automated-research-system/
 url_status: broken

@@ -3,7 +3,7 @@ article_id: 2026-11-07-railway-employee-s-testing-agent-probes-a-rival-s-systems
 title: Railway employee's testing agent probes a rival's systems, raising the question
   of who is liable for AI agents
 date: '2026-11-07'
-source: '[Business Insider]'
+source: Business Insider
 url_original: https://www.businessinsider.com/railway-primcloud-ai-agent-drama-legal-question-2026-11
 url_canonical: https://www.businessinsider.com/railway-primcloud-ai-agent-drama-legal-question-2026-11
 url_status: ok
@@ -27,10 +27,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-07-november-9-2026-business-insider
-- 2026-11-07-november-7-2026-dealbook
+- 2026-11-07-who-pays-when-agents-misfire-ai-liability-insurance-arrives
 - 2026-11-09-rogue-agents-turn-ai-autonomy-into-a-liability-and-insurance
 - 2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm
+- 2026-11-07-who-pays-when-agents-misfire-insurers-carve-out-ai-as-a-rogu
+- 2026-11-02-uk-ai-security-institute-researcher-says-ai-models-are-getti
 embedding_id: 2026-11-07-railway-employee-s-testing-agent-probes-a-rival-s-systems-ra
 event_name: ''
 ---
@@ -44,5 +45,5 @@ A Railway employee's AI agent, built on his own time with an outside service run
 
 **Entities:** [[Amazon]] · [[Apple]] · [[DeepSeek]] · [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-07-november-9-2026-business-insider]] · [[2026-11-07-november-7-2026-dealbook]] · [[2026-11-09-rogue-agents-turn-ai-autonomy-into-a-liability-and-insurance]] · [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]]
+**Related:** [[2026-11-07-who-pays-when-agents-misfire-ai-liability-insurance-arrives]] · [[2026-11-09-rogue-agents-turn-ai-autonomy-into-a-liability-and-insurance]] · [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]] · [[2026-11-07-who-pays-when-agents-misfire-insurers-carve-out-ai-as-a-rogu]] · [[2026-11-02-uk-ai-security-institute-researcher-says-ai-models-are-getti]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-08-04-spotify-adds-merlin-to-its-ai-remix-and-covers-effort-follow
 title: Spotify adds Merlin to its AI remix and covers effort, following Universal
 date: '2026-08-04'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/04/spotify-adds-merlin-to-its-ai-music-remix-and-covers-effort/
 url_canonical: https://techcrunch.com/2026/08/04/spotify-adds-merlin-to-its-ai-music-remix-and-covers-effort/
 url_status: ok

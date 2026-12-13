@@ -21,8 +21,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up
 - 2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat
+- 2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai
 - 2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow
-- 2026-03-28-a-bipartisan-senate-coalition-introduced-legislation-requiri
 embedding_id: 2026-09-17-senate-blocks-data-center-ratepayer-bill-a-day-after-417-3-h
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Sen. Martin Heinrich (D-N.M.) blocked Sen. Jon Husted's (R-Ohio) attempt to pass
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up]] · [[2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat]] · [[2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow]] · [[2026-03-28-a-bipartisan-senate-coalition-introduced-legislation-requiri]]
+**Related:** [[2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up]] · [[2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat]] · [[2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai]] · [[2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow]]
 <!-- graph:end -->

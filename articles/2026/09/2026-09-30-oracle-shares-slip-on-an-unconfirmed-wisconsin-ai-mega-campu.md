@@ -3,7 +3,7 @@ article_id: 2026-09-30-oracle-shares-slip-on-an-unconfirmed-wisconsin-ai-mega-ca
 title: Oracle Shares Slip on an Unconfirmed Wisconsin AI Mega-Campus Delay — Stargate
   Story Widens
 date: '2026-09-30'
-source: Investing.com / Yahoo Finance]
+source: Investing.com / Yahoo Finance
 url_original: https://www.investing.com/news/stock-market-news/oracle-shares-slip-wisconsin-ai-campus-delay-3719520
 url_canonical: https://www.investing.com/news/stock-market-news/oracle-shares-slip-wisconsin-ai-campus-delay-3719520
 url_status: broken
@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip
 - 2026-10-08-oracle-stock-falls-on-more-debt-to-fund-ai-chip-buying-opena
 - 2026-09-24-wsj-bloomberg-cracks-in-oracle-s-stargate-new-mexico-buildou
 - 2026-10-19-credit-stress-threatens-to-unwind-ai-bull-case-oracle-remain
 - 2026-08-03-oracle-s-ai-infrastructure-bet-draws-renewed-scrutiny
-- 2026-09-24-michael-burry-warns-3t-of-off-balance-sheet-ai-commitments-c
 embedding_id: 2026-09-30-oracle-shares-slip-on-an-unconfirmed-wisconsin-ai-mega-campu
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Oracle stock slipped on an unconfirmed report of construction delays at the comp
 
 **Entities:** [[Oracle]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-08-oracle-stock-falls-on-more-debt-to-fund-ai-chip-buying-opena]] · [[2026-09-24-wsj-bloomberg-cracks-in-oracle-s-stargate-new-mexico-buildou]] · [[2026-10-19-credit-stress-threatens-to-unwind-ai-bull-case-oracle-remain]] · [[2026-08-03-oracle-s-ai-infrastructure-bet-draws-renewed-scrutiny]] · [[2026-09-24-michael-burry-warns-3t-of-off-balance-sheet-ai-commitments-c]]
+**Related:** [[2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip]] · [[2026-10-08-oracle-stock-falls-on-more-debt-to-fund-ai-chip-buying-opena]] · [[2026-09-24-wsj-bloomberg-cracks-in-oracle-s-stargate-new-mexico-buildou]] · [[2026-10-19-credit-stress-threatens-to-unwind-ai-bull-case-oracle-remain]] · [[2026-08-03-oracle-s-ai-infrastructure-bet-draws-renewed-scrutiny]]
 <!-- graph:end -->

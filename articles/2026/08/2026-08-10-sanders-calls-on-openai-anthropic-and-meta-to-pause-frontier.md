@@ -2,7 +2,7 @@
 article_id: 2026-08-10-sanders-calls-on-openai-anthropic-and-meta-to-pause-frontier
 title: Sanders calls on OpenAI, Anthropic and Meta to pause frontier AI development
 date: '2026-08-10'
-source: '[Axios]'
+source: Axios
 url_original: https://www.axios.com/2026/08/10/sanders-ai-development-pause
 url_canonical: https://www.axios.com/2026/08/10/sanders-ai-development-pause
 url_status: broken

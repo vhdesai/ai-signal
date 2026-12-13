@@ -3,7 +3,7 @@ article_id: 2026-09-24-blackstone-s-ai-investment-lead-we-have-not-mapped-out-wh
 title: 'Blackstone’s AI Investment Lead: "We Have Not Mapped Out Who’s Going to Buy
   All the Debt"'
 date: '2026-09-24'
-source: The Information]
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Blackstone+Khaira+AI+credit+demand+debt
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Blackstone+Khaira+AI+credit+demand+debt
 url_status: broken
@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing
 - 2026-05-24-ai-capex-is-showing-up-in-the-ig-bond-market-barclays-flags
 - 2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom
-- 2026-06-07-apollo-and-blackstone-finalize-35b-debt-deal-to-supercharge
+- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
 embedding_id: 2026-09-24-blackstone-s-ai-investment-lead-we-have-not-mapped-out-who-s
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Jas Khaira, head of Blackstone’s AI-focused investment team, said at The Infor
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-23-blackstone-we-have-not-mapped-out-who-s-going-to-buy-all-the]] · [[2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing]] · [[2026-05-24-ai-capex-is-showing-up-in-the-ig-bond-market-barclays-flags]] · [[2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom]] · [[2026-06-07-apollo-and-blackstone-finalize-35b-debt-deal-to-supercharge]]
+**Related:** [[2026-09-23-blackstone-we-have-not-mapped-out-who-s-going-to-buy-all-the]] · [[2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing]] · [[2026-05-24-ai-capex-is-showing-up-in-the-ig-bond-market-barclays-flags]] · [[2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom]] · [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]]
 <!-- graph:end -->

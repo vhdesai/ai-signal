@@ -2,7 +2,7 @@
 article_id: 2026-09-23-nscale-s-35b-nyse-listing-tests-appetite-for-customer-concen
 title: Nscale’s $35B NYSE Listing Tests Appetite for Customer-Concentrated AI Infrastructure
 date: '2026-09-23'
-source: The AI Insider / TechCrunch]
+source: The AI Insider / TechCrunch
 url_original: https://theaiinsider.tech/2026/09/23/nscale-ipo-to-test-investor-appetite-for-ai-cloud-provider-reliant-on-microsoft-and-anthropic/
 url_canonical: https://theaiinsider.tech/2026/09/23/nscale-ipo-to-test-investor-appetite-for-ai-cloud-provider-reliant-on-microsoft-and-anthropic/
 url_status: ok

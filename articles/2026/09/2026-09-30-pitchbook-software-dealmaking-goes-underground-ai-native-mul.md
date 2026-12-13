@@ -3,7 +3,7 @@ article_id: 2026-09-30-pitchbook-software-dealmaking-goes-underground-ai-native-
 title: 'PitchBook: Software Dealmaking Goes Underground — AI-Native Multiples 10–15×
   ARR vs 3–6× for Non-AI SaaS'
 date: '2026-09-30'
-source: PitchBook]
+source: PitchBook
 url_original: https://pitchbook.com/news/articles/software-dealmakers-underground-ai-multiples-2026-09
 url_canonical: https://pitchbook.com/news/articles/software-dealmakers-underground-ai-multiples-2026-09
 url_status: broken

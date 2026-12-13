@@ -2,7 +2,7 @@
 article_id: 2026-08-07-nvidia-backed-firmus-raises-2b-at-a-10-5b-valuation
 title: Nvidia-Backed Firmus Raises $2B at a $10.5B Valuation
 date: '2026-08-07'
-source: '[Yahoo Finance]'
+source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/firmus-nearly-doubles-valuation-over-022927084.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/firmus-nearly-doubles-valuation-over-022927084.html
 url_status: ok

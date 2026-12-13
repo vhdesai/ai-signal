@@ -3,7 +3,7 @@ article_id: 2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-millio
 title: Cohere releases open-weight Transcribe 2 and a 450-million-parameter Nano model
   for consumer devices
 date: '2026-12-07'
-source: '[TechCrunch]; [December 7, 2026] · [Unite.AI]'
+source: TechCrunch]; [December 7, 2026] · [Unite.AI
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,8 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-07-december-7-2026-techcrunch
 - 2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s
+- 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech
+- 2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model
 embedding_id: 2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Cohere launched Transcribe 2, an updated 2-billion-parameter open-source speech-
 
 **Entities:** [[Cohere]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-07-december-7-2026-techcrunch]] · [[2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s]]
+**Related:** [[2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]] · [[2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model]]
 <!-- graph:end -->

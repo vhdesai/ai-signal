@@ -3,7 +3,7 @@ article_id: 2026-10-01-pitchbook-anthropic-revenue-jumped-from-4-73b-q1-2026-to-
 title: 'PitchBook: Anthropic Revenue Jumped From $4.73B (Q1 2026) to $11.5B (Q2 2026)
   — Against $518B in Contracted Compute Costs'
 date: '2026-10-01'
-source: PitchBook]
+source: PitchBook
 url_original: https://pitchbook.com/news/articles/anthropic-s1-ipo-math-2026-10-01
 url_canonical: https://pitchbook.com/news/articles/anthropic-s1-ipo-math-2026-10-01
 url_status: broken

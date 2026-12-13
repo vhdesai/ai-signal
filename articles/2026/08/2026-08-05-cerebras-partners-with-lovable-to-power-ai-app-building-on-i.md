@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a
 - 2026-08-20-cerebras-partners-with-callosum-to-expand-agentic-inference
 - 2026-07-22-crowdstrike-and-cerebras-partner-on-high-speed-ai-threat-det
-- 2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast
+- 2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe
 embedding_id: 2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Cerebras announced a partnership bringing its wafer-scale inference performance 
 
 **Entities:** [[Cerebras]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-03-24-amazon-web-services-and-cerebras-systems-announced-a-collabo]] · [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a]] · [[2026-08-20-cerebras-partners-with-callosum-to-expand-agentic-inference]] · [[2026-07-22-crowdstrike-and-cerebras-partner-on-high-speed-ai-threat-det]] · [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast]]
+**Related:** [[2026-03-24-amazon-web-services-and-cerebras-systems-announced-a-collabo]] · [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a]] · [[2026-08-20-cerebras-partners-with-callosum-to-expand-agentic-inference]] · [[2026-07-22-crowdstrike-and-cerebras-partner-on-high-speed-ai-threat-det]] · [[2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe]]
 <!-- graph:end -->

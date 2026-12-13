@@ -3,7 +3,7 @@ article_id: 2026-11-02-anthropic-s-ipo-filing-warns-it-may-soon-meet-its-own-thr
 title: Anthropic's IPO filing warns it may soon meet its own threshold for AI-accelerated
   progress
 date: '2026-11-02'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/
 url_canonical: https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/
 url_status: ok

@@ -3,7 +3,7 @@ article_id: 2026-10-01-stat-news-claude-analyzed-a-complete-human-genome-in-30-m
 title: 'STAT News: Claude Analyzed a Complete Human Genome in 30 Minutes — "Now We
   Need Standards for the Results"'
 date: '2026-10-01'
-source: STAT News]
+source: STAT News
 url_original: https://www.statnews.com/2026/10/01/ai-genome-analysis-claude-standards/
 url_canonical: https://www.statnews.com/2026/10/01/ai-genome-analysis-claude-standards/
 url_status: broken

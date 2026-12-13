@@ -3,7 +3,7 @@ article_id: 2026-10-31-openai-cuts-its-round-to-20-billion-after-raising-less-th
 title: OpenAI cuts its round to $20 billion after raising less than half its original
   goal
 date: '2026-10-31'
-source: '[Wall Street Journal]; [October 31, 2026] · [TechCrunch]'
+source: Wall Street Journal]; [October 31, 2026] · [TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,9 +23,8 @@ themes:
 - company-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-31-october-31-2026-wall-street-journal
-related_article_ids:
-- 2026-10-31-openai-reportedly-lowers-its-funding-target-to-20-billion-af
+canonical_article_id: 2026-10-31-openai-cuts-its-round-target-to-20-billion-after-raising-abo
+related_article_ids: []
 embedding_id: 2026-10-31-openai-cuts-its-round-to-20-billion-after-raising-less-than
 event_name: ''
 ---
@@ -39,6 +38,5 @@ The Wall Street Journal reports OpenAI has raised less than half of the $30 bill
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Canonical:** [[2026-10-31-october-31-2026-wall-street-journal]]
-**Related:** [[2026-10-31-openai-reportedly-lowers-its-funding-target-to-20-billion-af]]
+**Canonical:** [[2026-10-31-openai-cuts-its-round-target-to-20-billion-after-raising-abo]]
 <!-- graph:end -->

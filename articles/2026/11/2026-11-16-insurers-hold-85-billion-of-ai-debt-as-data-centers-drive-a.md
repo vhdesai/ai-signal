@@ -3,7 +3,7 @@ article_id: 2026-11-16-insurers-hold-85-billion-of-ai-debt-as-data-centers-drive
 title: Insurers hold $85 billion of AI debt as data centers drive a record quarter
   for climate tech VC
 date: '2026-11-16'
-source: '[DealBook] [November 16, 2026] · [PitchBook]'
+source: DealBook] [November 16, 2026] · [PitchBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,9 +25,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-16-november-16-2026-dealbook-2
 - 2026-08-28-lambda-1b-debt-400b-global-ai-debt-continued
 - 2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took
+- 2026-06-07-apollo-and-blackstone-finalize-35b-debt-deal-to-supercharge
 embedding_id: 2026-11-16-insurers-hold-85-billion-of-ai-debt-as-data-centers-drive-a
 event_name: ''
 ---
@@ -41,5 +41,5 @@ US life insurers held $85.2 billion of AI debt as of June 30, up 24% in six mont
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-16-november-16-2026-dealbook-2]] · [[2026-08-28-lambda-1b-debt-400b-global-ai-debt-continued]] · [[2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took]]
+**Related:** [[2026-08-28-lambda-1b-debt-400b-global-ai-debt-continued]] · [[2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took]] · [[2026-06-07-apollo-and-blackstone-finalize-35b-debt-deal-to-supercharge]]
 <!-- graph:end -->

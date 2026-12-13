@@ -2,7 +2,7 @@
 article_id: 2026-10-30-runware-plans-an-assembly-line-for-prefabricated-ai-data-cen
 title: Runware plans an assembly line for prefabricated AI data center pods
 date: '2026-10-30'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/30/can-ai-data-centers-be-mass-produced-like-cars-and-online-in-48-hours-this-startup-aims-to-find-out/
 url_canonical: https://techcrunch.com/2026/10/30/can-ai-data-centers-be-mass-produced-like-cars-and-online-in-48-hours-this-startup-aims-to-find-out/
 url_status: ok

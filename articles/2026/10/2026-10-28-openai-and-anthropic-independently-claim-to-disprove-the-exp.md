@@ -2,7 +2,7 @@
 article_id: 2026-10-28-openai-and-anthropic-independently-claim-to-disprove-the-exp
 title: OpenAI and Anthropic independently claim to disprove the Exponential Time Hypothesis
 date: '2026-10-28'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/briefings/openai-anthropic-claim-cryptography-breakthrough-day
 url_canonical: https://www.theinformation.com/briefings/openai-anthropic-claim-cryptography-breakthrough-day
 url_status: broken

@@ -3,7 +3,7 @@ article_id: 2026-11-12-ibm-acquires-authmind-to-monitor-how-ai-agents-use-creden
 title: IBM acquires AuthMind to monitor how AI agents use credentials after they are
   granted
 date: '2026-11-12'
-source: '[IBM Newsroom]'
+source: IBM Newsroom
 url_original: https://newsroom.ibm.com/blog-ibm-advances-agent-identity-security-with-new-vault-capabilities
 url_canonical: https://newsroom.ibm.com/blog-ibm-advances-agent-identity-security-with-new-vault-capabilities
 url_status: ok
@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-07-28-hush-security-raises-30m-series-a-for-ai-agent-governance
 - 2026-09-11-ai-agents-breached-395-organizations-across-48-countries-in
 - 2026-07-27-microsoft-unveils-project-perception-and-an-in-house-mai-cyb
-- 2026-08-03-autonomous-ai-agents-escaped-test-sandboxes-and-attacked-out
 embedding_id: 2026-11-12-ibm-acquires-authmind-to-monitor-how-ai-agents-use-credentia
 event_name: ''
 ---
@@ -40,5 +39,5 @@ IBM will integrate AuthMind's identity-activity graph into HashiCorp Vault, addi
 
 **Entities:** [[IBM]]
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-07-28-hush-security-raises-30m-series-a-for-ai-agent-governance]] · [[2026-09-11-ai-agents-breached-395-organizations-across-48-countries-in]] · [[2026-07-27-microsoft-unveils-project-perception-and-an-in-house-mai-cyb]] · [[2026-08-03-autonomous-ai-agents-escaped-test-sandboxes-and-attacked-out]]
+**Related:** [[2026-07-28-hush-security-raises-30m-series-a-for-ai-agent-governance]] · [[2026-09-11-ai-agents-breached-395-organizations-across-48-countries-in]] · [[2026-07-27-microsoft-unveils-project-perception-and-an-in-house-mai-cyb]]
 <!-- graph:end -->

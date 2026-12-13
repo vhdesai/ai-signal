@@ -2,7 +2,7 @@
 article_id: 2026-10-29-baseten-s-joey-1-targets-cheap-calibrated-routing-decisions
 title: Baseten's joey-1 targets cheap, calibrated routing decisions
 date: '2026-10-29'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/29/baseten-joey-1-2b-decision-model/
 url_canonical: https://www.marktechpost.com/2026/10/29/baseten-joey-1-2b-decision-model/
 url_status: broken

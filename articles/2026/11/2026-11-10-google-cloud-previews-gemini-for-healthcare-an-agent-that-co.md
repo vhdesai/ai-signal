@@ -3,7 +3,7 @@ article_id: 2026-11-10-google-cloud-previews-gemini-for-healthcare-an-agent-that
 title: Google Cloud previews Gemini for healthcare, an agent that coordinates work
   across health records, claims, and payer systems
 date: '2026-11-10'
-source: '[Google Cloud Blog]'
+source: Google Cloud Blog
 url_original: https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-healthcare/
 url_canonical: https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-healthcare/
 url_status: ok
@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-11-10-google-cloud-launches-gemini-for-healthcare-with-hca-highmar
 - 2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent
 - 2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses
+- 2026-12-09-google-opens-its-gemini-work-agent-to-businesses-worldwide-a
 embedding_id: 2026-11-10-google-cloud-previews-gemini-for-healthcare-an-agent-that-co
 event_name: ''
 ---
@@ -38,5 +39,5 @@ The new product extends the Gemini agent Google introduced last month. It is aim
 
 **Entities:** [[Adobe]] · [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-10-google-cloud-launches-gemini-for-healthcare-with-hca-highmar]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]] · [[2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses]]
+**Related:** [[2026-11-10-google-cloud-launches-gemini-for-healthcare-with-hca-highmar]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]] · [[2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses]] · [[2026-12-09-google-opens-its-gemini-work-agent-to-businesses-worldwide-a]]
 <!-- graph:end -->

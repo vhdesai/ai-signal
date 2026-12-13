@@ -3,7 +3,7 @@ article_id: 2026-09-22-alibaba-unveils-zhenwu-v900-ai-chip-and-teases-a-10-trill
 title: Alibaba Unveils Zhenwu V900 AI Chip and Teases a 10-Trillion-Parameter Model
   at Apsara
 date: '2026-09-22'
-source: South China Morning Post]
+source: South China Morning Post
 url_original: https://www.scmp.com/tech/big-tech/article/3368338/alibaba-teases-10-trillion-parameter-model-debuts-chinas-most-powerful-ai-chip
 url_canonical: https://www.scmp.com/tech/big-tech/article/3368338/alibaba-teases-10-trillion-parameter-model-debuts-chinas-most-powerful-ai-chip
 url_status: broken

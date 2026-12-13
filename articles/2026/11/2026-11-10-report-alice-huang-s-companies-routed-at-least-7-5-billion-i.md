@@ -3,7 +3,7 @@ article_id: 2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billio
 title: 'Report: Alice Huang''s companies routed at least $7.5 billion in Nvidia chips
   to China as Congress revisits export controls'
 date: '2026-11-10'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/articles/jensen-huangs-yearslong-ties-alice-huang-enabled-nvidia-chip-sales-china
 url_canonical: https://www.theinformation.com/articles/jensen-huangs-yearslong-ties-alice-huang-enabled-nvidia-chip-sales-china
 url_status: broken
@@ -31,9 +31,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls
 - 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
-- 2026-11-14-november-15-2026-cnbc
 - 2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web
 - 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
+- 2026-06-24-nvidia-s-huang-calls-smuggled-chip-data-centers-a-dead-end-s
 embedding_id: 2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i
 event_name: ''
 ---
@@ -47,5 +47,5 @@ According to two people who know her, Alice Huang, her sister, and her husband b
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-14-november-15-2026-cnbc]] · [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]]
+**Related:** [[2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-06-24-nvidia-s-huang-calls-smuggled-chip-data-centers-a-dead-end-s]]
 <!-- graph:end -->

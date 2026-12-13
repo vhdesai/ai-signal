@@ -2,7 +2,7 @@
 article_id: 2026-11-02-marvell-agrees-to-buy-lumentum-in-a-115-billion-all-stock-de
 title: Marvell agrees to buy Lumentum in a $115 billion all-stock deal
 date: '2026-11-02'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/briefings/marvell-buy-lumentum-115-billion-all-stock-deal
 url_canonical: https://www.theinformation.com/briefings/marvell-buy-lumentum-115-billion-all-stock-deal
 url_status: broken

@@ -3,7 +3,7 @@ article_id: 2026-11-02-salesforce-agrees-to-buy-contact-center-ai-startup-cresta
 title: Salesforce agrees to buy contact-center AI startup Cresta, reportedly for $2.7
   billion
 date: '2026-11-02'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/briefings/exclusive-salesforce-acquires-startup-cresta-2-7-billion
 url_canonical: https://www.theinformation.com/briefings/exclusive-salesforce-acquires-startup-cresta-2-7-billion
 url_status: broken
@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-03-november-3-2026-the-information
 - 2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-as-crowds
 - 2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-crowdstri
 - 2026-06-15-trending-salesforce-to-acquire-ai-customer-service-firm-fin
 - 2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b
+- 2026-08-06-omilia-raises-67-million-to-scale-ai-customer-support-automa
 embedding_id: 2026-11-02-salesforce-agrees-to-buy-contact-center-ai-startup-cresta-re
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Salesforce announced Monday that it will acquire Cresta, a nine-year-old maker o
 
 **Entities:** [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-03-november-3-2026-the-information]] · [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-as-crowds]] · [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-crowdstri]] · [[2026-06-15-trending-salesforce-to-acquire-ai-customer-service-firm-fin]] · [[2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b]]
+**Related:** [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-as-crowds]] · [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-crowdstri]] · [[2026-06-15-trending-salesforce-to-acquire-ai-customer-service-firm-fin]] · [[2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b]] · [[2026-08-06-omilia-raises-67-million-to-scale-ai-customer-support-automa]]
 <!-- graph:end -->

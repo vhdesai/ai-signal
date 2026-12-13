@@ -3,7 +3,7 @@ article_id: 2026-11-13-perplexity-releases-open-weight-decider-v1-3-models-that-
 title: Perplexity releases open-weight Decider v1.3 models that return probabilities
   instead of text
 date: '2026-11-13'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/13/perplexity-decider-v1-3-open-weight-decision-models-locate/
 url_canonical: https://www.marktechpost.com/2026/11/13/perplexity-decider-v1-3-open-weight-decision-models-locate/
 url_status: broken

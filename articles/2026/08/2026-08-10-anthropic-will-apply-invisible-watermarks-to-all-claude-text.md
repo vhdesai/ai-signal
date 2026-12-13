@@ -2,7 +2,7 @@
 article_id: 2026-08-10-anthropic-will-apply-invisible-watermarks-to-all-claude-text
 title: Anthropic will apply invisible watermarks to all Claude text and image output
 date: '2026-08-10'
-source: '[Business Standard]'
+source: Business Standard
 url_original: https://www.business-standard.com/technology/tech-news/claude-invisible-watermark-ai-generated-text-how-it-works-126081100381_1.html
 url_canonical: https://www.business-standard.com/technology/tech-news/claude-invisible-watermark-ai-generated-text-how-it-works-126081100381_1.html
 url_status: broken

@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts
 - 2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows
 - 2026-10-31-schmidt-sciences-named-five-mit-faculty-members-and-two-alum
+- 2026-12-09-google-quantum-ai-will-install-its-first-on-premises-quantum
 - 2026-09-02-from-mit-to-ibm-expediting-ai-and-quantum-deployment
-- 2026-07-23-mit-projects-selected-for-doe-genesis-mission-ai-science-fun
 embedding_id: 2026-08-31-mit-quantum-initiative-launches-postdoctoral-fellowship-prog
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The MIT Quantum Initiative launched a postdoctoral fellowship program and will w
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts]] · [[2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows]] · [[2026-10-31-schmidt-sciences-named-five-mit-faculty-members-and-two-alum]] · [[2026-09-02-from-mit-to-ibm-expediting-ai-and-quantum-deployment]] · [[2026-07-23-mit-projects-selected-for-doe-genesis-mission-ai-science-fun]]
+**Related:** [[2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts]] · [[2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows]] · [[2026-10-31-schmidt-sciences-named-five-mit-faculty-members-and-two-alum]] · [[2026-12-09-google-quantum-ai-will-install-its-first-on-premises-quantum]] · [[2026-09-02-from-mit-to-ibm-expediting-ai-and-quantum-deployment]]
 <!-- graph:end -->

@@ -3,7 +3,7 @@ article_id: 2026-11-12-mit-trains-faster-more-trustworthy-ai-climate-emulators-w
 title: MIT trains faster, more trustworthy AI climate emulators with far less simulation
   data
 date: '2026-11-12'
-source: '[MIT News]'
+source: MIT News
 url_original: null
 url_canonical: null
 url_status: missing

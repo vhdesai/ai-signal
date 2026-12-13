@@ -3,7 +3,7 @@ article_id: 2026-11-14-anthropic-tells-claude-opus-5-5-users-to-drop-think-hard-
 title: Anthropic tells Claude Opus 5.5 users to drop 'think hard' and other outdated
   prompting habits
 date: '2026-11-14'
-source: '[The Decoder]'
+source: The Decoder
 url_original: null
 url_canonical: null
 url_status: missing

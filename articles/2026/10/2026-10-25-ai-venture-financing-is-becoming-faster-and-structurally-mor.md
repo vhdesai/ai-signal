@@ -2,7 +2,7 @@
 article_id: 2026-10-25-ai-venture-financing-is-becoming-faster-and-structurally-mor
 title: AI venture financing is becoming faster and structurally more complex
 date: '2026-10-25'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

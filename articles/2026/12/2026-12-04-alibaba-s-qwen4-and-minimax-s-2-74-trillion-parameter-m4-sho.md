@@ -3,8 +3,8 @@ article_id: 2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-
 title: Alibaba's Qwen4 and MiniMax's 2.74-trillion-parameter M4 show Chinese labs
   building open models around their constraints
 date: '2026-12-04'
-source: '[heise online]; [December 4, 2026] · [MarkTechPost]; [December 4, 2026] ·
-  [The Decoder]; [December 3, 2026] · [Quartz]'
+source: heise online]; [December 4, 2026] · [MarkTechPost]; [December 4, 2026] · [The
+  Decoder]; [December 3, 2026] · [Quartz
 url_original: null
 url_canonical: null
 url_status: missing

@@ -2,8 +2,8 @@
 article_id: 2026-10-30-investors-turn-on-ai-capex-as-big-tech-free-cash-flow-goes-n
 title: Investors turn on AI capex as Big Tech free cash flow goes negative
 date: '2026-10-30'
-source: '[TechCrunch] [October 30, 2026] · [Wall Street Journal] [October 31, 2026]
-  · [DealBook]'
+source: TechCrunch] [October 30, 2026] · [Wall Street Journal] [October 31, 2026]
+  · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -27,10 +27,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-31-october-30-2026-wall-street-journal
 - 2026-10-31-alphabet-amazon-meta-and-microsoft-have-outlined-more-than-7
 - 2026-07-29-meta-s-free-cash-flow-craters-as-it-doubles-down-on-ai-capex
 - 2026-07-29-meta-s-free-cash-flow-craters-91-as-zuckerberg-doubles-down
+- 2026-08-20-meta-s-ai-positioning-lags-alphabet-microsoft-and-amazon-as
+- 2026-07-30-meta-q4-profit-falls-14-free-cash-flow-plunges-91-as-capex-n
 embedding_id: 2026-10-30-investors-turn-on-ai-capex-as-big-tech-free-cash-flow-goes-n
 event_name: ''
 ---
@@ -44,5 +45,5 @@ Alphabet, Amazon, Meta and Microsoft have outlined more than $740 billion of cap
 
 **Entities:** [[Amazon]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-31-october-30-2026-wall-street-journal]] · [[2026-10-31-alphabet-amazon-meta-and-microsoft-have-outlined-more-than-7]] · [[2026-07-29-meta-s-free-cash-flow-craters-as-it-doubles-down-on-ai-capex]] · [[2026-07-29-meta-s-free-cash-flow-craters-91-as-zuckerberg-doubles-down]]
+**Related:** [[2026-10-31-alphabet-amazon-meta-and-microsoft-have-outlined-more-than-7]] · [[2026-07-29-meta-s-free-cash-flow-craters-as-it-doubles-down-on-ai-capex]] · [[2026-07-29-meta-s-free-cash-flow-craters-91-as-zuckerberg-doubles-down]] · [[2026-08-20-meta-s-ai-positioning-lags-alphabet-microsoft-and-amazon-as]] · [[2026-07-30-meta-q4-profit-falls-14-free-cash-flow-plunges-91-as-capex-n]]
 <!-- graph:end -->

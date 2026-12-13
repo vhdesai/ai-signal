@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch
 - 2026-05-17-trending-stanford-ai-index-2026-us-china-lead-evaporates-ai
 - 2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute
+- 2026-12-10-anthropic-economists-model-ai-accelerating-its-own-capabilit
 - 2026-05-18-stanford-s-annual-ai-index-the-field-s-most-cited-benchmark
-- 2026-11-06-november-5-2026-metr
-- 2026-08-01-the-anthropic-institute-published-an-analysis-arguing-that-a
 embedding_id: 2026-09-24-study-top-ai-experts-badly-underestimated-how-fast-the-field
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Forecasting Research Institute's new tracking study finds median expert fore
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-17-trending-stanford-ai-index-2026-us-china-lead-evaporates-ai]] · [[2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute]] · [[2026-05-18-stanford-s-annual-ai-index-the-field-s-most-cited-benchmark]] · [[2026-11-06-november-5-2026-metr]] · [[2026-08-01-the-anthropic-institute-published-an-analysis-arguing-that-a]]
+**Related:** [[2026-12-10-anthropic-institute-working-paper-puts-a-better-than-even-ch]] · [[2026-05-17-trending-stanford-ai-index-2026-us-china-lead-evaporates-ai]] · [[2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute]] · [[2026-12-10-anthropic-economists-model-ai-accelerating-its-own-capabilit]] · [[2026-05-18-stanford-s-annual-ai-index-the-field-s-most-cited-benchmark]]
 <!-- graph:end -->

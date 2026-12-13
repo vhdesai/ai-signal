@@ -3,8 +3,8 @@ article_id: 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-a
 title: Huang admits Nvidia chips are being smuggled into China at a bruising Senate
   hearing, and Warren says he lied to Congress
 date: '2026-12-03'
-source: '[The Wall Street Journal]; [December 3, 2026] · [The Information]; [December
-  4, 2026] · [DealBook]; [December 3, 2026] · [TechCrunch]; [December 4, 2026] · [Engadget]'
+source: The Wall Street Journal]; [December 3, 2026] · [The Information]; [December
+  4, 2026] · [DealBook]; [December 3, 2026] · [TechCrunch]; [December 4, 2026] · [Engadget
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,10 +24,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-04-december-3-2026-techcrunch
 - 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
-- 2026-12-07-december-7-2026-the-information
+- 2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we
+- 2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a
 embedding_id: 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
 event_name: ''
 ---
@@ -41,5 +41,5 @@ In three hours before the Senate Banking Committee, Jensen Huang acknowledged un
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-04-december-3-2026-techcrunch]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-07-december-7-2026-the-information]]
+**Related:** [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we]] · [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a]]
 <!-- graph:end -->

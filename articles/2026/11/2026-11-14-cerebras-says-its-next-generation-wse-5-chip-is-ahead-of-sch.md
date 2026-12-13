@@ -3,7 +3,7 @@ article_id: 2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-
 title: Cerebras says its next-generation WSE-5 chip is ahead of schedule, with CS-5
   systems due in early summer 2027
 date: '2026-11-14'
-source: '[The Next Platform]'
+source: The Next Platform
 url_original: https://www.nextplatform.com/compute/2026/11/14/cerebras-readies-cs-5-systems-for-2027-launch-as-it-bags-another-hyperscaler/5309932
 url_canonical: https://www.nextplatform.com/compute/2026/11/14/cerebras-readies-cs-5-systems-for-2027-launch-as-it-bags-another-hyperscaler/5309932
 url_status: ok
@@ -27,7 +27,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-14-november-12-2026-techcrunch
 - 2026-11-13-cerebras-signs-microsoft-as-its-third-hyperscaler-customer-a
 - 2026-10-10-cerebras-growth-invites-nvidia-comparisons-but-profitability
 - 2026-11-13-ai-infrastructure-finance-matures-compute-futures-near-appro
@@ -45,5 +44,5 @@ CEO Andrew Feldman said the WSE-5 chip, taped out June 15 on TSMC's 5nm process,
 
 **Entities:** [[Amazon]] · [[Cerebras]] · [[Microsoft]] · [[OpenAI]] · [[Oracle]] · [[TSMC]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-14-november-12-2026-techcrunch]] · [[2026-11-13-cerebras-signs-microsoft-as-its-third-hyperscaler-customer-a]] · [[2026-10-10-cerebras-growth-invites-nvidia-comparisons-but-profitability]] · [[2026-11-13-ai-infrastructure-finance-matures-compute-futures-near-appro]] · [[2026-04-26-cerebras-ipo-roadshow-underway-22-25b-nasdaq-listing-targets]]
+**Related:** [[2026-11-13-cerebras-signs-microsoft-as-its-third-hyperscaler-customer-a]] · [[2026-10-10-cerebras-growth-invites-nvidia-comparisons-but-profitability]] · [[2026-11-13-ai-infrastructure-finance-matures-compute-futures-near-appro]] · [[2026-04-26-cerebras-ipo-roadshow-underway-22-25b-nasdaq-listing-targets]]
 <!-- graph:end -->

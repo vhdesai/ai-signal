@@ -2,7 +2,7 @@
 article_id: 2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment
 title: SpaceX reports a roughly $40 billion GPU-financing commitment
 date: '2026-10-25'
-source: '[CNBC]'
+source: CNBC
 url_original: null
 url_canonical: null
 url_status: missing

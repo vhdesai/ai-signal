@@ -2,7 +2,7 @@
 article_id: 2026-10-31-meta-reportedly-built-a-humanoid-robot-prototype-with-a-chin
 title: Meta reportedly built a humanoid robot prototype with a Chinese startup
 date: '2026-10-31'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/articles/meta-built-humanoid-prototype-chinese-startup-ramp-robotics-push
 url_canonical: https://www.theinformation.com/articles/meta-built-humanoid-prototype-chinese-startup-ramp-robotics-push
 url_status: broken

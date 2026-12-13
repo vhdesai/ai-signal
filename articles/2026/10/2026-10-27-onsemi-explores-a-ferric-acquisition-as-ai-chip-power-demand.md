@@ -2,7 +2,7 @@
 article_id: 2026-10-27-onsemi-explores-a-ferric-acquisition-as-ai-chip-power-demand
 title: Onsemi explores a Ferric acquisition as AI-chip power demands rise
 date: '2026-10-27'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Onsemi+Ferric+acquisition
 url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=Onsemi+Ferric+acquisition
 url_status: broken

@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-08-21-broadcom-seeks-up-to-80-billion-in-debt-for-an-ai-chip-finan
 - 2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai
 - 2026-08-21-broadcom-seeks-60-80b-in-debt-to-build-ai-chip-capacity-for
-- 2026-05-18-apple-signed-a-preliminary-manufacturing-agreement-with-inte
+- 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs
 embedding_id: 2026-07-11-apple-announces-30b-custom-silicon-deal-with-broadcom-15b-ch
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Apple CEO Tim Cook announced a multiyear partnership with Broadcom worth more th
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-06-broadcom-expands-work-for-apple-supplying-products-through-2]] · [[2026-08-21-broadcom-seeks-up-to-80-billion-in-debt-for-an-ai-chip-finan]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]] · [[2026-08-21-broadcom-seeks-60-80b-in-debt-to-build-ai-chip-capacity-for]] · [[2026-05-18-apple-signed-a-preliminary-manufacturing-agreement-with-inte]]
+**Related:** [[2026-07-06-broadcom-expands-work-for-apple-supplying-products-through-2]] · [[2026-08-21-broadcom-seeks-up-to-80-billion-in-debt-for-an-ai-chip-finan]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]] · [[2026-08-21-broadcom-seeks-60-80b-in-debt-to-build-ai-chip-capacity-for]] · [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs]]
 <!-- graph:end -->

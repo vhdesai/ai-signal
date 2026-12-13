@@ -3,7 +3,7 @@ article_id: 2026-10-01-tencent-leases-100-000-ai-chips-from-oracle-in-a-7b-deal-
 title: Tencent Leases 100,000 AI Chips From Oracle in a $7B Deal — Reopens the "China
   Buys US Compute via Lease" Workaround
 date: '2026-10-01'
-source: Reuters / Benzinga / Quartz]
+source: Reuters / Benzinga / Quartz
 url_original: https://www.reuters.com/technology/tencent-oracle-100000-ai-chips-7-billion-lease-2026-10-01/
 url_canonical: https://www.reuters.com/technology/tencent-oracle-100000-ai-chips-7-billion-lease-2026-10-01/
 url_status: broken

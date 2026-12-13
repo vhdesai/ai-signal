@@ -3,7 +3,7 @@ article_id: 2026-11-19-mit-led-team-uses-llms-to-audit-code-sharing-across-nearl
 title: MIT-led team uses LLMs to audit code sharing across nearly 4,000 medical AI
   studies
 date: '2026-11-19'
-source: '[MIT News]'
+source: MIT News
 url_original: https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119
 url_canonical: https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119
 url_status: broken

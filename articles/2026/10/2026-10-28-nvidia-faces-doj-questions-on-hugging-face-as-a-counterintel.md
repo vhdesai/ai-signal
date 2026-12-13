@@ -3,7 +3,7 @@ article_id: 2026-10-28-nvidia-faces-doj-questions-on-hugging-face-as-a-counterin
 title: Nvidia faces DOJ questions on Hugging Face as a counterintelligence report
   adds pressure
 date: '2026-10-28'
-source: '[CNBC]; [October 29, 2026] · [DealBook]'
+source: CNBC]; [October 29, 2026] · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,12 +21,9 @@ themes:
 - ma-activity
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-29-october-28-2026-cnbc
-- 2026-09-05-nvidia-s-hugging-face-deal-keeps-reshaping-the-open-model-su
-- 2026-09-03-september-4-2026-the-information
+dedupe_status: duplicate
+canonical_article_id: 2026-10-28-justice-department-questions-nvidia-s-roughly-13b-hugging-fa
+related_article_ids: []
 embedding_id: 2026-10-28-nvidia-faces-doj-questions-on-hugging-face-as-a-counterintel
 event_name: ''
 ---
@@ -40,5 +37,5 @@ The Justice Department is asking how Nvidia's nearly $13 billion acquisition of 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Global AI Race]]
-**Related:** [[2026-10-29-october-28-2026-cnbc]] · [[2026-09-05-nvidia-s-hugging-face-deal-keeps-reshaping-the-open-model-su]] · [[2026-09-03-september-4-2026-the-information]]
+**Canonical:** [[2026-10-28-justice-department-questions-nvidia-s-roughly-13b-hugging-fa]]
 <!-- graph:end -->

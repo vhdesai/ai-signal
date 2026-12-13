@@ -2,7 +2,7 @@
 article_id: 2026-10-28-nvidia-and-oracle-announce-multi-gigawatt-vera-rubin-expansi
 title: NVIDIA and Oracle announce multi-gigawatt Vera Rubin expansion plans on OCI
 date: '2026-10-28'
-source: '[AiThority]'
+source: AiThority
 url_original: https://aithority.com/machine-learning/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure/
 url_canonical: https://aithority.com/machine-learning/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure/
 url_status: ok

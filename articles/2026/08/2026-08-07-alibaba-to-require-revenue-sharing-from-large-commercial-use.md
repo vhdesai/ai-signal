@@ -3,7 +3,7 @@ article_id: 2026-08-07-alibaba-to-require-revenue-sharing-from-large-commercial-
 title: Alibaba to Require Revenue Sharing From Large Commercial Users of Its Next
   Qwen Model
 date: '2026-08-07'
-source: '[Yahoo Finance]'
+source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/alibaba-plans-revenue-sharing-next-131417995.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/alibaba-plans-revenue-sharing-next-131417995.html
 url_status: ok

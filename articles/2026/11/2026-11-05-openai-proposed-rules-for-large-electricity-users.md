@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t
 - 2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co
+- 2026-12-09-openai-publishes-per-query-water-and-electricity-figures
 - 2026-07-16-ai-growth-pressures-power-prices-and-pushes-states-to-revisi
 - 2026-07-19-australia-plans-to-govern-ai-s-water-and-power-use
-- 2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati
 embedding_id: 2026-11-05-openai-proposed-rules-for-large-electricity-users
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI proposed rules for large electricity users. Under them, utilities would m
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t]] · [[2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co]] · [[2026-07-16-ai-growth-pressures-power-prices-and-pushes-states-to-revisi]] · [[2026-07-19-australia-plans-to-govern-ai-s-water-and-power-use]] · [[2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati]]
+**Related:** [[2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t]] · [[2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co]] · [[2026-12-09-openai-publishes-per-query-water-and-electricity-figures]] · [[2026-07-16-ai-growth-pressures-power-prices-and-pushes-states-to-revisi]] · [[2026-07-19-australia-plans-to-govern-ai-s-water-and-power-use]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-08-27-nvidia-posts-a-record-quarter-and-guides-for-ai-growth-throu
 title: Nvidia posts a record quarter and guides for AI growth through 2028
 date: '2026-08-27'
-source: '[TechSpot]'
+source: TechSpot
 url_original: https://www.techspot.com/news/113642-nvidia-posts-record-quarter-predicts-ai-driven-growth.html
 url_canonical: https://www.techspot.com/news/113642-nvidia-posts-record-quarter-predicts-ai-driven-growth.html
 url_status: broken

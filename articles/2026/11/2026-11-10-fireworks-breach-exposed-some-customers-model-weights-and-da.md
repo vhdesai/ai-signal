@@ -3,7 +3,7 @@ article_id: 2026-11-10-fireworks-breach-exposed-some-customers-model-weights-and
 title: Fireworks breach exposed some customers' model weights and datasets, and Hugging
   Face warns open AI platforms may tighten access
 date: '2026-11-10'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns/
 url_canonical: https://techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns/
 url_status: ok
@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-11-10-fireworks-discloses-attackers-accessed-customer-model-weight
 - 2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes
 - 2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf
-- 2026-11-12-the-fireworks-ai-breach-reached-notion-ai-chat-transcripts-s
+- 2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak
 embedding_id: 2026-11-10-fireworks-breach-exposed-some-customers-model-weights-and-da
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Fireworks, which runs and trains open-source models for developers, disclosed on
 
 **Entities:** [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-10-fireworks-discloses-attackers-accessed-customer-model-weight]] · [[2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes]] · [[2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf]] · [[2026-11-12-the-fireworks-ai-breach-reached-notion-ai-chat-transcripts-s]]
+**Related:** [[2026-11-10-fireworks-discloses-attackers-accessed-customer-model-weight]] · [[2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes]] · [[2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf]] · [[2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak]]
 <!-- graph:end -->

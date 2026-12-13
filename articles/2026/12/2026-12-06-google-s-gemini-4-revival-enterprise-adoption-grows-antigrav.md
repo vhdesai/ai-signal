@@ -3,8 +3,8 @@ article_id: 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antig
 title: 'Google''s Gemini 4 revival: enterprise adoption grows, Antigravity reaches
   5 million weekly users and distillers take aim'
 date: '2026-12-06'
-source: '[The Information]; [December 5, 2026] · [9to5Google]; [December 5, 2026]
-  · [The Decoder]'
+source: The Information]; [December 5, 2026] · [9to5Google]; [December 5, 2026] ·
+  [The Decoder
 url_original: null
 url_canonical: null
 url_status: missing
@@ -26,10 +26,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-05-december-5-2026-9to5google
 - 2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use
 - 2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil
 - 2026-11-14-google-research-says-teams-using-gemini-4-models-and-antigra
+- 2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access
 embedding_id: 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Companies including Replit and Rippling have adopted the Gemini 4 models Google 
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-05-december-5-2026-9to5google]] · [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use]] · [[2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil]] · [[2026-11-14-google-research-says-teams-using-gemini-4-models-and-antigra]]
+**Related:** [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use]] · [[2026-12-05-chinese-ai-developers-reportedly-turn-to-gemini-4-for-distil]] · [[2026-11-14-google-research-says-teams-using-gemini-4-models-and-antigra]] · [[2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access]]
 <!-- graph:end -->

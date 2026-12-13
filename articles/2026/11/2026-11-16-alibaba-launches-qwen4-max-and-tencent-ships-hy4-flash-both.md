@@ -3,8 +3,8 @@ article_id: 2026-11-16-alibaba-launches-qwen4-max-and-tencent-ships-hy4-flash-bo
 title: Alibaba launches Qwen4-Max and Tencent ships Hy4 flash, both with million-token
   context
 date: '2026-11-16'
-source: '[Alibaba Cloud] [November 16, 2026] · [ThePrint, citing Bloomberg] [November
-  16, 2026] · [Tencent News]'
+source: Alibaba Cloud] [November 16, 2026] · [ThePrint, citing Bloomberg] [November
+  16, 2026] · [Tencent News
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,7 +25,6 @@ cross_cutting_topics:
 dedupe_status: duplicate
 canonical_article_id: 2026-11-16-alibaba-introduces-qwen4-max-with-a-one-million-token-contex
 related_article_ids:
-- 2026-11-16-november-16-2026-theprint-citing-bloomberg
 - 2026-11-16-alibaba-introduces-qwen4-max-smaller-open-weight-models-rema
 - 2026-11-16-tencent-launches-hy4-flash-as-a-lower-cost-multimodal-work-m
 embedding_id: 2026-11-16-alibaba-launches-qwen4-max-and-tencent-ships-hy4-flash-both
@@ -42,5 +41,5 @@ Alibaba made Qwen4-Max generally available, a multimodal mixture-of-experts mode
 **Entities:** [[Alibaba]] · [[Tencent]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
 **Canonical:** [[2026-11-16-alibaba-introduces-qwen4-max-with-a-one-million-token-contex]]
-**Related:** [[2026-11-16-november-16-2026-theprint-citing-bloomberg]] · [[2026-11-16-alibaba-introduces-qwen4-max-smaller-open-weight-models-rema]] · [[2026-11-16-tencent-launches-hy4-flash-as-a-lower-cost-multimodal-work-m]]
+**Related:** [[2026-11-16-alibaba-introduces-qwen4-max-smaller-open-weight-models-rema]] · [[2026-11-16-tencent-launches-hy4-flash-as-a-lower-cost-multimodal-work-m]]
 <!-- graph:end -->

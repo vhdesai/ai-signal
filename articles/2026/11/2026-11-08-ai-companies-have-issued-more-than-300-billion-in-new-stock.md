@@ -3,7 +3,7 @@ article_id: 2026-11-08-ai-companies-have-issued-more-than-300-billion-in-new-sto
 title: AI companies have issued more than $300 billion in new stock this year, and
   about $100 billion more could follow
 date: '2026-11-08'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/articles/ai-stock-can-market-absorb
 url_canonical: https://www.theinformation.com/articles/ai-stock-can-market-absorb
 url_status: broken

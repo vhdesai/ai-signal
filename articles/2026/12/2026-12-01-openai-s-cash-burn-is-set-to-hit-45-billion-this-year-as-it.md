@@ -3,7 +3,7 @@ article_id: 2026-12-01-openai-s-cash-burn-is-set-to-hit-45-billion-this-year-as-
 title: OpenAI's cash burn is set to hit $45 billion this year as it negotiates a 300-megawatt
   home for its Jalapeño chips
 date: '2026-12-01'
-source: '[The Information]; [December 2, 2026] · [DealBook]'
+source: The Information]; [December 2, 2026] · [DealBook
 url_original: null
 url_canonical: null
 url_status: missing

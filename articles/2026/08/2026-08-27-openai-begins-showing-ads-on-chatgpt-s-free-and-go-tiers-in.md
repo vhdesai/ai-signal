@@ -2,7 +2,7 @@
 article_id: 2026-08-27-openai-begins-showing-ads-on-chatgpt-s-free-and-go-tiers-in
 title: OpenAI begins showing ads on ChatGPT's free and Go tiers in India
 date: '2026-08-27'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/08/27/openai-to-start-showing-ads-on-chatgpts-free-and-go-tiers-in-india/
 url_canonical: https://techcrunch.com/2026/08/27/openai-to-start-showing-ads-on-chatgpts-free-and-go-tiers-in-india/
 url_status: ok

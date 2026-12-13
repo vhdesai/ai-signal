@@ -3,7 +3,7 @@ article_id: 2026-10-31-openai-reportedly-lowers-its-funding-target-to-20-billion
 title: OpenAI reportedly lowers its funding target to $20 billion after a lukewarm
   investor response
 date: '2026-10-31'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/
 url_canonical: https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/
 url_status: ok
@@ -23,10 +23,8 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-31-openai-cuts-its-round-to-20-billion-after-raising-less-than
-related_article_ids:
-- 2026-11-01-citing-the-financial-times-and-the-wall-street-journal-techc
-- 2026-11-06-openai-raises-11-billion-at-a-1-25-trillion-valuation-well-b
+canonical_article_id: 2026-10-31-openai-cuts-its-round-target-to-20-billion-after-raising-abo
+related_article_ids: []
 embedding_id: 2026-10-31-openai-reportedly-lowers-its-funding-target-to-20-billion-af
 event_name: ''
 ---
@@ -40,6 +38,5 @@ The Financial Times reports that OpenAI cut its target for the current round fro
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-10-31-openai-cuts-its-round-to-20-billion-after-raising-less-than]]
-**Related:** [[2026-11-01-citing-the-financial-times-and-the-wall-street-journal-techc]] · [[2026-11-06-openai-raises-11-billion-at-a-1-25-trillion-valuation-well-b]]
+**Canonical:** [[2026-10-31-openai-cuts-its-round-target-to-20-billion-after-raising-abo]]
 <!-- graph:end -->

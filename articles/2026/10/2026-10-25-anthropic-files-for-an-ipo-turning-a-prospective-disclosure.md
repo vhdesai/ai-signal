@@ -3,7 +3,7 @@ article_id: 2026-10-25-anthropic-files-for-an-ipo-turning-a-prospective-disclosu
 title: Anthropic files for an IPO, turning a prospective disclosure into a public-market
   test
 date: '2026-10-25'
-source: '[The Information]; [October 26, 2026] · [Anthropic]'
+source: The Information]; [October 26, 2026] · [Anthropic
 url_original: null
 url_canonical: null
 url_status: missing

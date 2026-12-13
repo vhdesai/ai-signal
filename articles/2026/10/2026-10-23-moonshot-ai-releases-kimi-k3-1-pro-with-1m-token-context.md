@@ -2,7 +2,7 @@
 article_id: 2026-10-23-moonshot-ai-releases-kimi-k3-1-pro-with-1m-token-context
 title: Moonshot AI releases Kimi K3.1 Pro with 1M-token context
 date: '2026-10-23'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/23/moonshot-ai-kimi-k3-1-pro-open-weight-model/
 url_canonical: https://www.marktechpost.com/2026/10/23/moonshot-ai-kimi-k3-1-pro-open-weight-model/
 url_status: broken

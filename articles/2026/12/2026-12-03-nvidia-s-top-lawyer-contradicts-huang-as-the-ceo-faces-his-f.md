@@ -3,8 +3,8 @@ article_id: 2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-hi
 title: Nvidia's top lawyer contradicts Huang as the CEO faces his first public Senate
   hearing
 date: '2026-12-03'
-source: '[The Wall Street Journal]; [December 2, 2026] · [The Information]; [December
-  3, 2026] · [DealBook]; [December 2, 2026] · [The Next Web]'
+source: The Wall Street Journal]; [December 2, 2026] · [The Information]; [December
+  3, 2026] · [DealBook]; [December 2, 2026] · [The Next Web
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,9 +24,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-02-december-3-2026-dealbook-2
-- 2026-12-01-december-2-2026-dealbook
+- 2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
+- 2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel
+- 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
 embedding_id: 2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f
 event_name: ''
 ---
@@ -40,5 +41,5 @@ After more than eight hours of closed-door testimony by Nvidia general counsel T
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-02-december-3-2026-dealbook-2]] · [[2026-12-01-december-2-2026-dealbook]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]]
+**Related:** [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]]
 <!-- graph:end -->

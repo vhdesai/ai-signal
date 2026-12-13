@@ -3,8 +3,8 @@ article_id: 2026-11-06-frontier-valuations-reset-openai-banks-11-billion-as-anth
 title: 'Frontier valuations reset: OpenAI banks $11 billion as Anthropic heads into
   a cooler IPO roadshow'
 date: '2026-11-06'
-source: '[TechCrunch] [November 6, 2026] · [The Information] [November 6, 2026] ·
-  [Wall Street Journal]'
+source: TechCrunch] [November 6, 2026] · [The Information] [November 6, 2026] · [Wall
+  Street Journal
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,10 +25,10 @@ cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-11-06-frontier-lab-valuations-reset-openai-banks-11-billion-as-ant
 related_article_ids:
-- 2026-11-06-november-6-2026-the-information
-- 2026-11-06-anthropic-will-start-its-ipo-roadshow-next-week-despite-pres
 - 2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos
+- 2026-11-06-anthropic-will-start-its-ipo-roadshow-next-week-despite-pres
 - 2026-05-15-anthropic-closing-30b-round-at-900b-valuation-surpasses-open
+- 2026-05-22-anthropic-set-to-close-30b-funding-round-at-900b-valuation-s
 embedding_id: 2026-11-06-frontier-valuations-reset-openai-banks-11-billion-as-anthrop
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Citing Bloomberg, TechCrunch reports OpenAI has closed the first $11 billion of 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
 **Canonical:** [[2026-11-06-frontier-lab-valuations-reset-openai-banks-11-billion-as-ant]]
-**Related:** [[2026-11-06-november-6-2026-the-information]] · [[2026-11-06-anthropic-will-start-its-ipo-roadshow-next-week-despite-pres]] · [[2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos]] · [[2026-05-15-anthropic-closing-30b-round-at-900b-valuation-surpasses-open]]
+**Related:** [[2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos]] · [[2026-11-06-anthropic-will-start-its-ipo-roadshow-next-week-despite-pres]] · [[2026-05-15-anthropic-closing-30b-round-at-900b-valuation-surpasses-open]] · [[2026-05-22-anthropic-set-to-close-30b-funding-round-at-900b-valuation-s]]
 <!-- graph:end -->

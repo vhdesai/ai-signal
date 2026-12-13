@@ -2,7 +2,7 @@
 article_id: 2026-08-04-microsoft-rolls-out-in-meeting-reporting-in-teams-to-counter
 title: Microsoft rolls out in-meeting reporting in Teams to counter AI deepfake participants
 date: '2026-08-04'
-source: '[Windows Latest]'
+source: Windows Latest
 url_original: https://www.windowslatest.com/2026/08/04/microsoft-teams-is-fighting-ai-deepfake-meetings-with-a-new-report-button-rolling-out-august-2026/
 url_canonical: https://www.windowslatest.com/2026/08/04/microsoft-teams-is-fighting-ai-deepfake-meetings-with-a-new-report-button-rolling-out-august-2026/
 url_status: ok

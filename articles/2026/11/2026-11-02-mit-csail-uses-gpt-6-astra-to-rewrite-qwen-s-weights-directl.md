@@ -3,7 +3,7 @@ article_id: 2026-11-02-mit-csail-uses-gpt-6-astra-to-rewrite-qwen-s-weights-dire
 title: MIT CSAIL uses GPT-6 Astra to rewrite Qwen's weights directly, lifting math
   scores sixfold
 date: '2026-11-02'
-source: '[VentureBeat]'
+source: VentureBeat
 url_original: null
 url_canonical: null
 url_status: missing

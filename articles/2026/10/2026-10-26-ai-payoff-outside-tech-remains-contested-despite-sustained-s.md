@@ -2,7 +2,7 @@
 article_id: 2026-10-26-ai-payoff-outside-tech-remains-contested-despite-sustained-s
 title: AI payoff outside tech remains contested despite sustained spending
 date: '2026-10-26'
-source: '[Business Insider]'
+source: Business Insider
 url_original: null
 url_canonical: null
 url_status: missing

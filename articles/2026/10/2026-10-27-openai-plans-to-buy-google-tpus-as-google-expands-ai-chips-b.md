@@ -2,7 +2,7 @@
 article_id: 2026-10-27-openai-plans-to-buy-google-tpus-as-google-expands-ai-chips-b
 title: OpenAI plans to buy Google TPUs as Google expands AI chips beyond its own cloud
 date: '2026-10-27'
-source: '[The Information]'
+source: The Information
 url_original: https://www.theinformation.com/articles/openai-longtime-nvidia-customer-plans-buy-googles-ai-chips
 url_canonical: https://www.theinformation.com/articles/openai-longtime-nvidia-customer-plans-buy-googles-ai-chips
 url_status: broken
@@ -20,14 +20,9 @@ entities:
 themes:
 - datacenter-infrastructure
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-28-october-27-2026-the-information
-- 2026-05-18-bloomberg-reported-monday-that-google-has-sold-so-much-tpu-c
-- 2026-07-13-google-pushes-tpus-against-nvidia-s-most-loyal-customers
-- 2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch
-- 2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as
+dedupe_status: duplicate
+canonical_article_id: 2026-10-27-google-will-sell-tpus-to-openai-and-oracle-challenging-nvidi
+related_article_ids: []
 embedding_id: 2026-10-27-openai-plans-to-buy-google-tpus-as-google-expands-ai-chips-b
 event_name: ''
 ---
@@ -41,5 +36,5 @@ OpenAI’s planned TPU purchases indicate a deliberate move away from single-ven
 
 **Entities:** [[Google]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-10-28-october-27-2026-the-information]] · [[2026-05-18-bloomberg-reported-monday-that-google-has-sold-so-much-tpu-c]] · [[2026-07-13-google-pushes-tpus-against-nvidia-s-most-loyal-customers]] · [[2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch]] · [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as]]
+**Canonical:** [[2026-10-27-google-will-sell-tpus-to-openai-and-oracle-challenging-nvidi]]
 <!-- graph:end -->

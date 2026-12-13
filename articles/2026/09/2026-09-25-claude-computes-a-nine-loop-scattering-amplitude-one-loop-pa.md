@@ -3,7 +3,7 @@ article_id: 2026-09-25-claude-computes-a-nine-loop-scattering-amplitude-one-loop
 title: Claude Computes a Nine-Loop Scattering Amplitude — One Loop Past the Human
   Record
 date: '2026-09-25'
-source: Anthropic]
+source: Anthropic
 url_original: https://www.anthropic.com/research/yes-claude-can-do-nine-loops
 url_canonical: https://www.anthropic.com/research/yes-claude-can-do-nine-loops
 url_status: ok

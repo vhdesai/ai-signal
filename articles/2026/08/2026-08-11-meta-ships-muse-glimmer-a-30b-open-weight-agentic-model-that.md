@@ -2,7 +2,7 @@
 article_id: 2026-08-11-meta-ships-muse-glimmer-a-30b-open-weight-agentic-model-that
 title: Meta Ships Muse Glimmer, a 30B Open-Weight Agentic Model That Runs Locally
 date: '2026-08-11'
-source: '[Forbes]'
+source: Forbes
 url_original: null
 url_canonical: null
 url_status: missing

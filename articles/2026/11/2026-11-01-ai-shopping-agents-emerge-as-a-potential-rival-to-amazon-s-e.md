@@ -2,7 +2,7 @@
 article_id: 2026-11-01-ai-shopping-agents-emerge-as-a-potential-rival-to-amazon-s-e
 title: AI shopping agents emerge as a potential rival to Amazon's e-commerce dominance
 date: '2026-11-01'
-source: '[Wall Street Journal]'
+source: Wall Street Journal
 url_original: null
 url_canonical: null
 url_status: missing

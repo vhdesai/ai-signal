@@ -2,7 +2,7 @@
 article_id: 2026-11-15-bland-releases-tofu-1-a-full-duplex-speech-to-speech-model-f
 title: Bland releases Tofu-1, a full-duplex speech-to-speech model for phone agents
 date: '2026-11-15'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: null
 url_canonical: null
 url_status: missing

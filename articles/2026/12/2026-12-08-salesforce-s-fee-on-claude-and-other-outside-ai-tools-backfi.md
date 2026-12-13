@@ -3,7 +3,7 @@ article_id: 2026-12-08-salesforce-s-fee-on-claude-and-other-outside-ai-tools-bac
 title: Salesforce's fee on Claude and other outside AI tools backfired with customers
   and stalled deals
 date: '2026-12-08'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

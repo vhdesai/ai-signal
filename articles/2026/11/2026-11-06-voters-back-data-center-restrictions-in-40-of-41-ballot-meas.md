@@ -3,7 +3,7 @@ article_id: 2026-11-06-voters-back-data-center-restrictions-in-40-of-41-ballot-m
 title: Voters back data center restrictions in 40 of 41 ballot measures as Big Tech
   works to rebuild ties with Democrats
 date: '2026-11-06'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/06/from-the-front-row-to-the-hot-seat-what-the-midterms-mean-for-big-tech/
 url_canonical: https://techcrunch.com/2026/11/06/from-the-front-row-to-the-hot-seat-what-the-midterms-mean-for-big-tech/
 url_status: ok
@@ -29,6 +29,7 @@ related_article_ids:
 - 2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue
 - 2026-11-01-openai-plans-post-midterm-policy-push-including-rebranding-d
 - 2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co
+- 2026-11-05-in-tuesday-s-midterms-voters-sided-against-data-centers-in-e
 embedding_id: 2026-11-06-voters-back-data-center-restrictions-in-40-of-41-ballot-meas
 event_name: ''
 ---
@@ -42,5 +43,5 @@ Voters passed more restrictions on data center development in all but one of 41 
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]] · [[2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue]] · [[2026-11-01-openai-plans-post-midterm-policy-push-including-rebranding-d]] · [[2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co]]
+**Related:** [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]] · [[2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue]] · [[2026-11-01-openai-plans-post-midterm-policy-push-including-rebranding-d]] · [[2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co]] · [[2026-11-05-in-tuesday-s-midterms-voters-sided-against-data-centers-in-e]]
 <!-- graph:end -->

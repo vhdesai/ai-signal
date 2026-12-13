@@ -2,7 +2,7 @@
 article_id: 2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d
 title: Google Restructures AI Leadership; Hassabis Steps Back, Jeff Dean Departs
 date: '2026-08-07'
-source: '[TIME]'
+source: TIME
 url_original: https://time.com/article/2026/08/06/google-deepmind-ai-demis-hassabis/
 url_canonical: https://time.com/article/2026/08/06/google-deepmind-ai-demis-hassabis/
 url_status: ok

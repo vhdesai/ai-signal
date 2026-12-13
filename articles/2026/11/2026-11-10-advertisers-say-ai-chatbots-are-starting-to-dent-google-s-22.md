@@ -3,7 +3,7 @@ article_id: 2026-11-10-advertisers-say-ai-chatbots-are-starting-to-dent-google-s
 title: Advertisers say AI chatbots are starting to dent Google's $224 billion search-ads
   engine
 date: '2026-11-10'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

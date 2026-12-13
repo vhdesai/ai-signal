@@ -3,7 +3,7 @@ article_id: 2026-10-27-berkeley-linked-leann-work-highlights-major-vector-index-
 title: Berkeley-linked LEANN work highlights major vector-index memory compression
   tradeoffs
 date: '2026-10-27'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/27/leann-vector-index-mlsys-2026/
 url_canonical: https://www.marktechpost.com/2026/10/27/leann-vector-index-mlsys-2026/
 url_status: broken

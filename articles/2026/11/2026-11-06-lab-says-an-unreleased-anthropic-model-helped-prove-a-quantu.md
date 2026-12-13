@@ -3,7 +3,7 @@ article_id: 2026-11-06-lab-says-an-unreleased-anthropic-model-helped-prove-a-qua
 title: Lab says an unreleased Anthropic model helped prove a quantum-computing conjecture
   open since 2008
 date: '2026-11-06'
-source: '[Business Insider]'
+source: Business Insider
 url_original: null
 url_canonical: null
 url_status: missing

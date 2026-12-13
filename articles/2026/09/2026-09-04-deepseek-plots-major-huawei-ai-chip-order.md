@@ -5,7 +5,7 @@ date: '2026-09-04'
 source: Mobile World Live
 url_original: https://www.mobileworldlive.com/deepseek/deepseek-plots-major-huawei-ai-chip-order/
 url_canonical: https://www.mobileworldlive.com/deepseek/deepseek-plots-major-huawei-ai-chip-order/
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-09-05_061026_Inbox_Daily AI News Digest - September
   5, 2026.md
 content_hash: a6580f4d667a3c9b9c44c7ba9cc9839b2018b2e69a4c662634fe963c44a1c0c2
@@ -25,8 +25,7 @@ cross_cutting_topics:
 - china-compete
 dedupe_status: duplicate
 canonical_article_id: 2026-09-04-deepseek-plans-a-160-000-chip-huawei-cluster-at-a-1gw-inner
-related_article_ids:
-- 2026-09-04-september-4-2026-the-information
+related_article_ids: []
 embedding_id: 2026-09-04-deepseek-plots-major-huawei-ai-chip-order
 event_name: ''
 ---
@@ -41,5 +40,4 @@ Mobile World Live reports that DeepSeek plans to deploy at least 160,000 Huawei 
 **Entities:** [[DeepSeek]] · [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
 **Canonical:** [[2026-09-04-deepseek-plans-a-160-000-chip-huawei-cluster-at-a-1gw-inner]]
-**Related:** [[2026-09-04-september-4-2026-the-information]]
 <!-- graph:end -->

@@ -3,7 +3,7 @@ article_id: 2026-12-01-amazon-s-crackdown-on-ai-generated-books-cuts-off-payment
 title: Amazon's crackdown on AI-generated books cuts off payments to Stripe-backed
   startups
 date: '2026-12-01'
-source: '[The Information]'
+source: The Information
 url_original: null
 url_canonical: null
 url_status: missing

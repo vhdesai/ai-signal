@@ -2,7 +2,7 @@
 article_id: 2026-11-09-reason-machines-open-sources-aspen-a-git-server-built-for-he
 title: Reason Machines open-sources Aspen, a Git server built for heavy agent traffic
 date: '2026-11-09'
-source: '[MarkTechPost]'
+source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/11/09/reason-machines-aspen-open-source-git-server-ai-agents/
 url_canonical: https://www.marktechpost.com/2026/11/09/reason-machines-aspen-open-source-git-server-ai-agents/
 url_status: broken

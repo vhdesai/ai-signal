@@ -3,7 +3,7 @@ article_id: 2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-
 title: Anthropic argues pretraining loss alone can't pace AI as MI6's chief and an
   Anthropic investor call for global limits
 date: '2026-12-04'
-source: '[Anthropic]; [December 5, 2026] · [CBS News]; [December 5, 2026] · [BBC]'
+source: Anthropic]; [December 5, 2026] · [CBS News]; [December 5, 2026] · [BBC
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-05-december-5-2026-cbs-news
 - 2026-12-04-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo
 - 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
 - 2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing
+- 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in
 embedding_id: 2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Responding to OpenAI chief scientist Jakub Pachocki's proposal to use pretrainin
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-05-december-5-2026-cbs-news]] · [[2026-12-04-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]]
+**Related:** [[2026-12-04-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-08-22-anonymous-ox-alpha-model-gains-developer-traction-with-free
 title: Anonymous "Ox Alpha" Model Gains Developer Traction With Free 1M-Token Access
 date: '2026-08-22'
-source: '[The Next Web]'
+source: The Next Web
 url_original: https://thenextweb.com/news/ox-alpha-stealth-model-openrouter-anonymous-provider
 url_canonical: https://thenextweb.com/news/ox-alpha-stealth-model-openrouter-anonymous-provider
 url_status: ok

@@ -3,7 +3,7 @@ article_id: 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fa
 title: MIT and Carnegie Mellon's "Workspace Models" give robots fast, lightweight
   memory
 date: '2026-12-01'
-source: '[MIT News]'
+source: MIT News
 url_original: null
 url_canonical: null
 url_status: missing

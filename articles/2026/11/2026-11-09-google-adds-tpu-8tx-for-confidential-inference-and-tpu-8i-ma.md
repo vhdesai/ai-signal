@@ -3,7 +3,7 @@ article_id: 2026-11-09-google-adds-tpu-8tx-for-confidential-inference-and-tpu-8i
 title: Google adds TPU 8tx for confidential inference and TPU 8i Max for very long
   contexts
 date: '2026-11-09'
-source: '[Google Blog]'
+source: Google Blog
 url_original: https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/
 url_canonical: https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/
 url_status: ok

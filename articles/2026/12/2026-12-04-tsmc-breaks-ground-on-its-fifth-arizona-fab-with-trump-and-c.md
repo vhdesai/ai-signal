@@ -3,7 +3,7 @@ article_id: 2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-an
 title: TSMC breaks ground on its fifth Arizona fab with Trump and chip CEOs, as Huang
   stays away
 date: '2026-12-04'
-source: '[CNBC]; [December 4, 2026] · [TechCrunch]; [December 5, 2026] · [Crypto Briefing]'
+source: CNBC]; [December 4, 2026] · [TechCrunch]; [December 5, 2026] · [Crypto Briefing
 url_original: null
 url_canonical: null
 url_status: missing

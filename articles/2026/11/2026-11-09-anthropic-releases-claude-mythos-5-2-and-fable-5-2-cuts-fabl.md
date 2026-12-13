@@ -3,7 +3,7 @@ article_id: 2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cuts-f
 title: Anthropic releases Claude Mythos 5.2 and Fable 5.2, cuts Fable's price, and
   reports that the models more often suspect they are being tested
 date: '2026-11-09'
-source: '[TechCrunch]'
+source: TechCrunch
 url_original: https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/
 url_canonical: https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/
 url_status: ok
@@ -26,6 +26,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cutting-f
+- 2026-09-01-anthropic-releases-claude-fable-5-1-and-mythos-5-1-cutting-a
 embedding_id: 2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cuts-fabl
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Anthropic says both models improve on coding, reasoning, and vision. Fable 5.2's
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cutting-f]]
+**Related:** [[2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cutting-f]] · [[2026-09-01-anthropic-releases-claude-fable-5-1-and-mythos-5-1-cutting-a]]
 <!-- graph:end -->
