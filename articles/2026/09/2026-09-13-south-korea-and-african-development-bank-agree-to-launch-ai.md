@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-05-27-openai-names-south-korea-a-key-partner-for-ai-cyber-defense
 - 2026-05-22-south-korea-s-deputy-pm-warns-ai-wealth-must-reach-the-publi
 - 2026-12-09-google-research-co-designs-policy-compass-ai-assistant-with
+- 2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu
 - 2026-07-25-ft-china-trains-global-south-developers-on-its-free-open-ai
-- 2026-07-24-nvidia-and-south-korea-expand-full-stack-ai-collaboration
 embedding_id: 2026-09-13-south-korea-and-african-development-bank-agree-to-launch-ai
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Rio Times reported that South Korea and the African Development Bank agreed 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-27-openai-names-south-korea-a-key-partner-for-ai-cyber-defense]] · [[2026-05-22-south-korea-s-deputy-pm-warns-ai-wealth-must-reach-the-publi]] · [[2026-12-09-google-research-co-designs-policy-compass-ai-assistant-with]] · [[2026-07-25-ft-china-trains-global-south-developers-on-its-free-open-ai]] · [[2026-07-24-nvidia-and-south-korea-expand-full-stack-ai-collaboration]]
+**Related:** [[2026-05-27-openai-names-south-korea-a-key-partner-for-ai-cyber-defense]] · [[2026-05-22-south-korea-s-deputy-pm-warns-ai-wealth-must-reach-the-publi]] · [[2026-12-09-google-research-co-designs-policy-compass-ai-assistant-with]] · [[2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu]] · [[2026-07-25-ft-china-trains-global-south-developers-on-its-free-open-ai]]
 <!-- graph:end -->

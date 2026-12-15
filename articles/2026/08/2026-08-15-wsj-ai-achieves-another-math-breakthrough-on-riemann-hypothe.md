@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-08-wsj-argues-ai-has-reached-its-move-37-moment-in-mathematics
+- 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
 - 2026-11-20-mathematicians-scrutinize-an-ai-assisted-riemann-hypothesis
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri
 - 2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus
-- 2026-08-16-claude-model-produced-a-genuine-math-result-during-a-failed
 embedding_id: 2026-08-15-wsj-ai-achieves-another-math-breakthrough-on-riemann-hypothe
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Wall Street Journal reports that the world's smartest AI models are now "sup
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-08-wsj-argues-ai-has-reached-its-move-37-moment-in-mathematics]] · [[2026-11-20-mathematicians-scrutinize-an-ai-assisted-riemann-hypothesis]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]] · [[2026-08-16-claude-model-produced-a-genuine-math-result-during-a-failed]]
+**Related:** [[2026-08-08-wsj-argues-ai-has-reached-its-move-37-moment-in-mathematics]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-11-20-mathematicians-scrutinize-an-ai-assisted-riemann-hypothesis]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]]
 <!-- graph:end -->

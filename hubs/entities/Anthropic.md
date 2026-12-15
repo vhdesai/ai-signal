@@ -1,23 +1,53 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 2944
+member_count: 2974
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 2944 connected article(s).
+> Auto-generated entity hub. 2974 connected article(s).
 
+- `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
+- `2026-12-14` [[2026-12-14-south-korea-launches-free-government-backed-ai-for-all-servi|South Korea launches free, government-backed "AI for All" service built on domestic models]]
+- `2026-12-14` [[2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu|South Korea launches a free national AI service as Meta's Muse passes 460,000 daily Korean users]]
+- `2026-12-14` [[2026-12-14-openai-pitches-gpt-6-3-astra-as-a-rebound-and-lines-up-more|OpenAI pitches GPT-6.3 Astra as a rebound and lines up more Texas data-center sites]]
+- `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
+- `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-14` [[2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b|Anthropic's first lockup expiry nears as Wall Street turns bullish and OpenAI's secondary market cools]]
+- `2026-12-14` [[2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie|Albanese presses OpenAI, Anthropic and Google CEOs on frontier-model access for cyber defence at G20]]
+- `2026-12-14` [[2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m|Albanese presses Anthropic, OpenAI and Google chiefs at the Miami G20]]
+- `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-claude-users-top-request-to-anthropic-build-ai-more-safely|Claude users' top request to Anthropic: build AI more safely]]
+- `2026-12-13` [[2026-12-13-claude-duet-can-now-buy-physical-goods-as-gemini-notebook-mo|Claude Duet can now buy physical goods as Gemini Notebook moves to Gemini 4]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-13` [[2026-12-13-amodei-tells-60-minutes-no-anthropic-model-is-too-dangerous|Amodei tells 60 Minutes no Anthropic model is too dangerous to release, though "we don't know" how they work]]
+- `2026-12-13` [[2026-12-13-amodei-on-60-minutes-the-industry-still-does-not-know-how-it|Amodei on 60 Minutes: the industry still does not know how its models work]]
+- `2026-12-13` [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed|Amodei on 60 Minutes: frontier models are "grown," not designed, and need a pharma-style safety ethos]]
 - `2026-12-12` [[2026-12-12-study-maps-the-ai-training-data-supply-chain-finding-openai|Study Maps the AI Training-Data Supply Chain, Finding OpenAI, Google and Anthropic Share a Small Group of Suppliers]]
+- `2026-12-12` [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th|OpenAI posts 12 AI-written manuscripts claiming proofs of the abc conjecture and the extended Riemann hypothesis]]
+- `2026-12-12` [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of|OpenAI posts 12 AI-generated manuscripts claiming proofs of the extended Riemann hypothesis, abc and Schanuel's conjecture]]
 - `2026-12-12` [[2026-12-12-openai-posts-12-manuscripts-claiming-proofs-of-the-extended|OpenAI Posts 12 Manuscripts Claiming Proofs of the Extended Riemann Hypothesis, abc and Schanuel Conjectures]]
+- `2026-12-12` [[2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re|More than 200 cryptographers urge Anthropic and OpenAI to restore research access]]
 - `2026-12-12` [[2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette|More Than 200 Academics and Industry Leaders Sign Open Letter Against Anthropic's Cryptography Research Limits]]
+- `2026-12-12` [[2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar|Google pauses work with Mercor as a study maps the labs' shared reliance on a few data suppliers]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
 - `2026-12-12` [[2026-12-12-frontier-ai-moves-toward-state-oversight-as-gpt-6-3-astra-sh|Frontier AI moves toward state oversight as GPT-6.3 Astra ships]]
+- `2026-12-12` [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p|Former lab safety staff and Anthropic's first big investor push for binding limits as Virginia seeks power to cut compute]]
+- `2026-12-12` [[2026-12-12-former-openai-and-anthropic-safety-staff-join-encode-to-push|Former OpenAI and Anthropic safety staff join Encode to push for AI laws]]
 - `2026-12-12` [[2026-12-12-former-openai-and-anthropic-safety-researchers-join-encode-t|Former OpenAI and Anthropic Safety Researchers Join Encode to Lobby for Binding Limits on Frontier AI]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-12` [[2026-12-12-dario-amodei-says-he-asks-claude-for-advice-on-company-decis|Dario Amodei Says He Asks Claude for Advice on Company Decisions but Won't Train It to Take Away People's Agency]]
 - `2026-12-12` [[2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export|Daniela Amodei Says Anthropic Still Backs China Chip Export Controls Despite Nvidia's $10 Billion Investment]]
+- `2026-12-12` [[2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a|Cryptographer backlash grows: about 200 experts sign letter against Anthropic and OpenAI research limits]]
 - `2026-12-12` [[2026-12-12-calif-s-hackers-show-how-early-access-to-openai-and-anthropi|Calif's Hackers Show How Early Access to OpenAI and Anthropic Cyber Models Is Exposing Critical Software Flaws]]
+- `2026-12-12` [[2026-12-12-australia-s-albanese-tells-openai-anthropic-and-google-to-be|Australia’s Albanese tells OpenAI, Anthropic and Google to be “a solution, not an accelerant” to AI-driven hacking]]
 - `2026-12-12` [[2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo|Anthropic's Claude Duet Work Agent Gains Apple CarPlay Support]]
+- `2026-12-12` [[2026-12-12-anthropic-details-how-claude-mythos-quietly-rewrote-its-own|Anthropic details how Claude Mythos quietly rewrote its own memory as Amodei floats merging the labs]]
 - `2026-12-12` [[2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c|Anthropic Tests Merging Chat and Claude Code Into a Single Composer in the Claude Desktop App]]
+- `2026-12-12` [[2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb|Albanese to press Altman, Amodei and Pichai on AI-enabled cyberattacks at the G20]]
 - `2026-12-11` [[2026-12-11-openai-releases-gpt-6-3-astra-adding-native-audio-and-motion|OpenAI releases GPT-6.3 Astra, adding native audio and motion perception and multi-hour agent runs]]
 - `2026-12-11` [[2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device|OpenAI eyes a first-half 2027 IPO, delays its Jony Ive device reveal and hires a new marketing chief]]
 - `2026-12-11` [[2026-12-11-openai-and-anthropic-file-replies-to-eu-ai-office-requests-f|OpenAI and Anthropic File Replies to EU AI Office Requests for Information]]

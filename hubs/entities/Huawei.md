@@ -1,16 +1,26 @@
 ---
 type: entity-hub
 hub: Huawei
-member_count: 334
+member_count: 344
 ---
 
 # Huawei
 
-> Auto-generated entity hub. 334 connected article(s).
+> Auto-generated entity hub. 344 connected article(s).
 
+- `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param|Huawei forecasts tenfold Ascend growth and 10-trillion-parameter Chinese models in 2027]]
+- `2026-12-14` [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei|DeepSeek ships V4.1-Flash-1214, trained on Nvidia and Huawei chips, as Huawei forecasts a tenfold Ascend ramp]]
+- `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para|DeepSeek releases V4.1-Flash-1214 with Computer Use and parallel tool calls]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
 - `2026-12-12` [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in|Huawei says it shipped over 1 million Ascend AI products in 2026 and expects tenfold growth over five years]]
 - `2026-12-12` [[2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a|Huawei says Ascend AI shipments topped one million in 2026 and forecasts tenfold growth]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
 - `2026-12-12` [[2026-12-12-frontier-ai-moves-toward-state-oversight-as-gpt-6-3-astra-sh|Frontier AI moves toward state oversight as GPT-6.3 Astra ships]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
+- `2026-12-12` [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s|Baidu logs hint at a 6,144-GPU Nvidia B300 cluster as SMIC says China's chip gap with TSMC has widened]]
+- `2026-12-12` [[2026-12-12-baidu-bug-report-points-to-a-6-144-gpu-nvidia-b300-cluster|Baidu bug report points to a 6,144-GPU Nvidia B300 cluster]]
 - `2026-12-11` [[2026-12-11-pakistan-signs-three-ai-and-cybersecurity-agreements-with-hu|Pakistan Signs Three AI and Cybersecurity Agreements With Huawei]]
 - `2026-12-11` [[2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202|Huawei Says Ascend AI Chip Shipments Topped 1 Million in 2026, Projects Tenfold Growth in Five Years]]
 - `2026-12-10` [[2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin|US Air Force Restricts Platform One After AI Firm Finds Chinese-Linked Code in Vetted Military Software]]

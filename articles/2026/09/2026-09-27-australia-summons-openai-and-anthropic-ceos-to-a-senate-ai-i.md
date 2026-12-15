@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-27-australia-summons-openai-and-anthropic-ceos-to-senate-ai-inq
 - 2026-09-26-australian-senate-inquiry-asks-altman-and-amodei-to-testify
 - 2026-09-27-australian-senate-calls-altman-and-amodei-to-testify-after-m
-- 2026-07-26-sam-altman-expected-to-brief-the-white-house-on-openai-s-ai
+- 2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m
 embedding_id: 2026-09-27-australia-summons-openai-and-anthropic-ceos-to-a-senate-ai-i
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Australian Senate formally requested Sam Altman and Dario Amodei appear at i
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-27-australia-summons-openai-and-anthropic-ceos-to-senate-ai-inq]] · [[2026-09-26-australian-senate-inquiry-asks-altman-and-amodei-to-testify]] · [[2026-09-27-australian-senate-calls-altman-and-amodei-to-testify-after-m]] · [[2026-07-26-sam-altman-expected-to-brief-the-white-house-on-openai-s-ai]]
+**Related:** [[2026-09-27-australia-summons-openai-and-anthropic-ceos-to-senate-ai-inq]] · [[2026-09-26-australian-senate-inquiry-asks-altman-and-amodei-to-testify]] · [[2026-09-27-australian-senate-calls-altman-and-amodei-to-testify-after-m]] · [[2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m]]
 <!-- graph:end -->

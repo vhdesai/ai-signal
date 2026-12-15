@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: Palantir
-member_count: 267
+member_count: 271
 ---
 
 # Palantir
 
-> Auto-generated entity hub. 267 connected article(s).
+> Auto-generated entity hub. 271 connected article(s).
 
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-11` [[2026-12-11-pentagon-picks-anduril-palantir-and-spacex-as-winners-of-aut|Pentagon Picks Anduril, Palantir and SpaceX as Winners of Autonomous Vehicle Orchestrator Challenge]]
 - `2026-12-11` [[2026-12-11-palantir-executive-s-nomination-to-lead-top-federal-cybersec|Palantir Executive’s Nomination to Lead Top Federal Cybersecurity Agency Advances to Full Senate]]
 - `2026-12-10` [[2026-12-10-palantir-s-nhs-data-platform-contract-now-expected-to-cost-5|Palantir’s NHS Data Platform Contract Now Expected to Cost £570 Million, More Than Triple the Estimate]]

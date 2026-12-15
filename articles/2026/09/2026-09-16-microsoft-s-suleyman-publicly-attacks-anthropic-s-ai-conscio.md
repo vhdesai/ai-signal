@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-13-microsoft-anthropic-strategy
+- 2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve
 - 2026-05-26-anthropic-mythos-project-glasswing-reframed-as-boardroom-gra
 - 2026-06-04-anthropic-s-daniela-amodei-shrugs-off-doubts-about-ai-return
-- 2026-09-14-monday-september-14-2026
 embedding_id: 2026-09-16-microsoft-s-suleyman-publicly-attacks-anthropic-s-ai-conscio
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft AI chief Mustafa Suleyman publicly criticized Anthropic's growing embr
 
 **Entities:** [[Anthropic]] · [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-13-microsoft-anthropic-strategy]] · [[2026-05-26-anthropic-mythos-project-glasswing-reframed-as-boardroom-gra]] · [[2026-06-04-anthropic-s-daniela-amodei-shrugs-off-doubts-about-ai-return]] · [[2026-09-14-monday-september-14-2026]]
+**Related:** [[2026-07-13-microsoft-anthropic-strategy]] · [[2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve]] · [[2026-05-26-anthropic-mythos-project-glasswing-reframed-as-boardroom-gra]] · [[2026-06-04-anthropic-s-daniela-amodei-shrugs-off-doubts-about-ai-return]]
 <!-- graph:end -->

@@ -29,8 +29,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan
 - 2026-09-03-trending-uc-berkeley-s-stuart-russell-calls-for-a-halt-to-ai
+- 2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula
 - 2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips
-- 2026-05-17-this-edition-covers-ai-news-published-in-the-past-24-48-hour
 embedding_id: 2026-10-06-uc-berkeley-placed-a-6m-order-with-bruker-according-to-ad-ho
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Publication window: items published Oct 5 – Oct 6, 2026 (last 24 hours). Compi
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]] · [[2026-09-03-trending-uc-berkeley-s-stuart-russell-calls-for-a-halt-to-ai]] · [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips]] · [[2026-05-17-this-edition-covers-ai-news-published-in-the-past-24-48-hour]]
+**Related:** [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]] · [[2026-09-03-trending-uc-berkeley-s-stuart-russell-calls-for-a-halt-to-ai]] · [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula]] · [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips]]
 <!-- graph:end -->

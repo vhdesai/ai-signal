@@ -1,40 +1,36 @@
 ---
 type: entity-hub
 hub: TSMC
-member_count: 92
+member_count: 88
 ---
 
 # TSMC
 
-> Auto-generated entity hub. 92 connected article(s).
+> Auto-generated entity hub. 88 connected article(s).
 
-- `2026-12-05` [[2026-12-05-december-4-2026-techcrunch-2|[December 4, 2026] · [TechCrunch]]]
-- `2026-12-04` [[2026-12-04-december-4-2026-reuters|[December 4, 2026] · [Reuters]]]
+- `2026-12-13` [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula|Berkeley-led AISLE study finds AI "scientists" that ace simulations fail in real labs]]
+- `2026-12-12` [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s|Baidu logs hint at a 6,144-GPU Nvidia B300 cluster as SMIC says China's chip gap with TSMC has widened]]
 - `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]
 - `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c|TSMC breaks ground on its fifth Arizona fab with Trump and chip CEOs, as Huang stays away]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-04` [[2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy|Appeals courts in the US and Canada let news publishers' copyright cases against OpenAI proceed]]
-- `2026-11-20` [[2026-11-20-november-20-2026-dealbook|[November 20, 2026] · [DealBook]]]
-- `2026-11-20` [[2026-11-20-november-20-2026-anthropic|[November 20, 2026] · [Anthropic]]]
 - `2026-11-20` [[2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-founder-controls|Anthropic closes its $93.5 billion IPO with founder controls that make leadership hard to oust]]
 - `2026-11-20` [[2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-a-dual-class-stru|Anthropic closes its $93.5 billion IPO with a dual-class structure that makes its founders hard to oust]]
-- `2026-11-18` [[2026-11-18-november-17-2026-anthropic-pbc|November 17, 2026 · Anthropic, PBC]]
-- `2026-11-16` [[2026-11-16-november-16-2026-pitchbook|[November 16, 2026] · [PitchBook]]]
+- `2026-11-19` [[2026-11-19-anthropic-s-record-nasdaq-debut-collides-with-a-deepening-ai|Anthropic's record Nasdaq debut collides with a deepening AI selloff]]
+- `2026-11-17` [[2026-11-17-anthropic-approaches-ipo-pricing-final-terms-remain-unverifi|Anthropic approaches IPO pricing; final terms remain unverified]]
 - `2026-11-16` [[2026-11-16-nvidia-s-open-checkbook-era-is-ending-as-its-slump-rattles-a|Nvidia's open-checkbook era is ending as its slump rattles Asia's chipmakers and lifts equal-weight funds]]
 - `2026-11-15` [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp|Anthropic heads into Thursday's Nasdaq debut with $900B+ in spending commitments]]
 - `2026-11-15` [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900-billio|Anthropic heads into Thursday's Nasdaq debut with $900 billion in commitments and a $104 billion nine-month loss]]
 - `2026-11-14` [[2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-sch|Cerebras says its next-generation WSE-5 chip is ahead of schedule, with CS-5 systems due in early summer 2027]]
 - `2026-11-11` [[2026-11-11-tsmc-approves-up-to-1-billion-for-anthropic-and-openai-as-al|TSMC approves up to $1 billion for Anthropic and OpenAI as Alibaba wins approval to list its chip unit]]
 - `2026-11-11` [[2026-11-11-cornell-names-leadership-for-independent-new-york-ai-safety|Cornell names leadership for independent New York AI-safety evaluations]]
-- `2026-11-10` [[2026-11-10-november-10-2026-dealbook|[November 10, 2026] · [DealBook]]]
 - `2026-11-10` [[2026-11-10-anthropic-sets-an-ipo-price-range-of-70-to-78-per-share-valu|Anthropic sets an IPO price range of $70 to $78 per share, valuing the company at up to $1.404 trillion]]
 - `2026-11-10` [[2026-11-10-anthropic-sets-a-70-78-ipo-range-valuing-it-at-up-to-1-4-tri|Anthropic sets a $70–$78 IPO range, valuing it at up to $1.4 trillion with a $26 billion strategic side deal]]
 - `2026-11-10` [[2026-11-10-anthropic-sets-ipo-range-at-70-78-implying-up-to-1-404-trill|Anthropic sets IPO range at $70–$78, implying up to $1.404 trillion valuation]]
 - `2026-11-09` [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu|Google adds TPU 8tx and TPU 8i Max as Nvidia opens NVLink Fusion to Korean inference chips]]
 - `2026-11-08` [[2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian|Power and memory bottlenecks bite: used turbines, a Norwegian grid freeze and TSMC eyeing memory]]
-- `2026-11-08` [[2026-11-08-november-9-2026-nvidia-blog|November 9, 2026 · NVIDIA Blog]]
 - `2026-11-06` [[2026-11-06-tsmc-weighs-making-3d-dram-at-nvidia-s-request-as-the-memory|TSMC weighs making 3D DRAM at Nvidia's request as the memory shortage deepens]]
-- `2026-11-05` [[2026-11-05-november-6-2026-dealbook-2|[November 6, 2026] · [DealBook]]]
+- `2026-11-06` [[2026-11-06-house-committees-ask-jensen-huang-for-a-closed-door-briefing|House committees ask Jensen Huang for a closed-door briefing over an alleged Chinese spy asset]]
 - `2026-10-12` [[2026-10-12-microsoft-unveils-maia-300-its-latest-custom-ai-chip|Microsoft unveils Maia 300, its latest custom AI chip]]
 - `2026-09-21` [[2026-09-21-meta-s-iris-ai-chip-enters-mass-production-at-tsmc-3nm|Meta's Iris AI Chip Enters Mass Production at TSMC 3nm]]
 - `2026-09-21` [[2026-09-21-meta-s-iris-ai-accelerator-mtia-gen-3-enters-mass-production|Meta's Iris AI Accelerator (MTIA Gen 3) Enters Mass Production at TSMC 3nm]]

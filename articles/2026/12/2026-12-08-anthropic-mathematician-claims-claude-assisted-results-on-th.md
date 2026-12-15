@@ -24,6 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-assisted
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
+- 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
+- 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
 embedding_id: 2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th
 event_name: ''
 ---
@@ -37,5 +39,5 @@ Anthropic's Levent Alpöge posted on X on the evening of December 7 claiming AI-
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-assisted]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]]
+**Related:** [[2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-assisted]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
 <!-- graph:end -->

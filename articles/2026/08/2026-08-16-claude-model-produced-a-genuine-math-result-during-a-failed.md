@@ -21,7 +21,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
-- 2026-11-20-mathematicians-scrutinize-an-ai-assisted-riemann-hypothesis
+- 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
 embedding_id: 2026-08-16-claude-model-produced-a-genuine-math-result-during-a-failed
 event_name: ''
 ---
@@ -34,5 +34,5 @@ The Journal reports that a Claude model, prompted over a 54-hour session by a no
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-11-20-mathematicians-scrutinize-an-ai-assisted-riemann-hypothesis]]
+**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
 <!-- graph:end -->

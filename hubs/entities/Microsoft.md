@@ -1,14 +1,26 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1335
+member_count: 1347
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1335 connected article(s).
+> Auto-generated entity hub. 1347 connected article(s).
 
+- `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
+- `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-13` [[2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve|Microsoft AI CEO Mustafa Suleyman said the race to build ever-more-powerful AI is driven by distrust among tech leaders, calling it “a basic, stupid, frankly, male, competitive paranoia.” The remarks extend his recent public sparring with Dario Amodei over how lab leaders frame AI risk.]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-azure-storage-outage-disrupts-dependent-services-across-regi|Azure Storage outage disrupts dependent services across regions for about 11 hours]]
+- `2026-12-13` [[2026-12-13-azure-storage-outage-disrupts-a-dozen-dependent-microsoft-se|Azure Storage outage disrupts a dozen dependent Microsoft services]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-13` [[2026-12-13-an-11-hour-azure-storage-failure-and-a-meta-outage-both-inte|An 11-hour Azure Storage failure and a Meta outage, both internal faults, expose cloud concentration risk]]
+- `2026-12-13` [[2026-12-13-amodei-tells-60-minutes-no-anthropic-model-is-too-dangerous|Amodei tells 60 Minutes no Anthropic model is too dangerous to release, though "we don't know" how they work]]
+- `2026-12-13` [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency|AI cyberattack wave escalates: Maryland declares an emergency and Social Security cuts its state links]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
 - `2026-12-12` [[2026-12-12-former-nadella-adviser-mat-velloso-accuses-microsoft-of-back|Former Nadella Adviser Mat Velloso Accuses Microsoft of Backing Open-Weight AI Only Until It Can Compete]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-11` [[2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server|Zscaler Says an AI Agent Exploited a Power BI Report Server Zero-Day as Microsoft Has Yet to Confirm a Fix]]
 - `2026-12-11` [[2026-12-11-newsom-orders-groundwork-for-an-ai-emergency-shutoff-and-lim|Newsom orders groundwork for an AI emergency shutoff and limits on recursive self-improvement]]
 - `2026-12-11` [[2026-12-11-microsoft-s-upcoming-mai-code-2-1-matches-gpt-6-2-astra-on-a|Microsoft’s Upcoming MAI Code 2.1 Matches GPT-6.2 Astra on a Coding Index at About a Tenth of the Cost]]

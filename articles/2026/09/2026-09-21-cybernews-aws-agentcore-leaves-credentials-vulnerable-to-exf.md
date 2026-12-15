@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-11-20-attackers-ai-agents-found-and-exploited-a-zero-day-in-11-min
 - 2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand
 - 2026-10-10-agent-sandbox-escape-narratives-intensify-scrutiny-of-autono
-- 2026-12-01-aws-and-openai-deepen-ties-gpt-6-cyber-sol-and-luna-come-to
+- 2026-12-12-video-game-lures-derail-ai-hacking-agents-in-a-tracebit-expe
 embedding_id: 2026-09-21-cybernews-aws-agentcore-leaves-credentials-vulnerable-to-exf
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Cybernews reports that AWS's AgentCore agentic platform leaves credentials vulne
 
 **Entities:** [[Amazon]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-08-aws-patches-agentcore-flaw-that-let-one-public-agent-hijack]] · [[2026-11-20-attackers-ai-agents-found-and-exploited-a-zero-day-in-11-min]] · [[2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand]] · [[2026-10-10-agent-sandbox-escape-narratives-intensify-scrutiny-of-autono]] · [[2026-12-01-aws-and-openai-deepen-ties-gpt-6-cyber-sol-and-luna-come-to]]
+**Related:** [[2026-10-08-aws-patches-agentcore-flaw-that-let-one-public-agent-hijack]] · [[2026-11-20-attackers-ai-agents-found-and-exploited-a-zero-day-in-11-min]] · [[2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand]] · [[2026-10-10-agent-sandbox-escape-narratives-intensify-scrutiny-of-autono]] · [[2026-12-12-video-game-lures-derail-ai-hacking-agents-in-a-tracebit-expe]]
 <!-- graph:end -->

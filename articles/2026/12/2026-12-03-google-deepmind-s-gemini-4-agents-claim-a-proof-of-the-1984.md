@@ -22,9 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a
-- 2026-12-02-december-3-2026-crypto-briefing
 - 2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec
 - 2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol
+- 2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev
+- 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
 embedding_id: 2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Google DeepMind and mathematician Carlo Pagano posted two preprints to GitHub: a
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a]] · [[2026-12-02-december-3-2026-crypto-briefing]] · [[2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec]] · [[2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol]]
+**Related:** [[2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a]] · [[2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec]] · [[2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]]
 <!-- graph:end -->

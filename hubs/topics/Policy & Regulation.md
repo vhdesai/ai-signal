@@ -1,14 +1,33 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2791
+member_count: 2816
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2791 connected article(s).
+> Auto-generated topic hub. 2816 connected article(s).
 
+- `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
+- `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
+- `2026-12-14` [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim|Chip-export pressure builds before Lutnick's Thursday testimony, from a one-millisecond test to a Hawley bill]]
+- `2026-12-14` [[2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie|Albanese presses OpenAI, Anthropic and Google CEOs on frontier-model access for cyber defence at G20]]
+- `2026-12-14` [[2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m|Albanese presses Anthropic, OpenAI and Google chiefs at the Miami G20]]
+- `2026-12-13` [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro|The Miami G20 becomes a test for AI rules as Albanese confronts lab chiefs and US–China safety talks stall]]
+- `2026-12-13` [[2026-12-13-raimondo-accuses-lutnick-of-dereliction-of-duty-over-nvidia|Raimondo accuses Lutnick of "dereliction of duty" over Nvidia chip export controls]]
+- `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]
+- `2026-12-13` [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin|OpenAI's Revenue Wobble, a New Leaderboard Leader, and Mounting Pressure for AI Oversight]]
+- `2026-12-13` [[2026-12-13-on-cbs-s-face-the-nation-minneapolis-fed-president-neel-kash|On CBS’s “Face the Nation,” Minneapolis Fed President Neel Kashkari said he sees no signs the AI boom is a complete bubble, pointing to real productivity gains that distinguish it from dot-com speculation. He expects some short-term misinvestment and “hiccups.” His comments come as Nvidia trades near 2026 lows and markets brace for Oracle’s earnings this week.]]
+- `2026-12-13` [[2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve|Microsoft AI CEO Mustafa Suleyman said the race to build ever-more-powerful AI is driven by distrust among tech leaders, calling it “a basic, stupid, frankly, male, competitive paranoia.” The remarks extend his recent public sparring with Dario Amodei over how lab leaders frame AI risk.]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-claude-users-top-request-to-anthropic-build-ai-more-safely|Claude users' top request to Anthropic: build AI more safely]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-13` [[2026-12-13-amodei-tells-60-minutes-no-anthropic-model-is-too-dangerous|Amodei tells 60 Minutes no Anthropic model is too dangerous to release, though "we don't know" how they work]]
+- `2026-12-13` [[2026-12-13-amodei-on-60-minutes-the-industry-still-does-not-know-how-it|Amodei on 60 Minutes: the industry still does not know how its models work]]
+- `2026-12-13` [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed|Amodei on 60 Minutes: frontier models are "grown," not designed, and need a pharma-style safety ethos]]
+- `2026-12-13` [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency|AI cyberattack wave escalates: Maryland declares an emergency and Social Security cuts its state links]]
 - `2026-12-12` [[2026-12-12-wsj-clashes-over-ai-policy-were-behind-xi-s-purge-of-shangha|WSJ: Clashes Over AI Policy Were Behind Xi's Purge of Shanghai's Top Official]]
+- `2026-12-12` [[2026-12-12-virginia-gov-abigail-spanberger-proposed-a-six-bill-2027-ai|Virginia Gov. Abigail Spanberger proposed a six-bill 2027 AI package that would give the state emergency authority to restrict compute for dangerous AI models, with fines of up to $1 million a day for violators. The proposal joins California Gov. Gavin Newsom’s directive for state agencies to prepare added safeguards for powerful AI systems.]]
 - `2026-12-12` [[2026-12-12-vance-warns-ceos-of-an-anti-ai-revolution-unless-workers-sha|Vance Warns CEOs of an Anti-AI 'Revolution' Unless Workers Share in Superintelligence Gains]]
 - `2026-12-12` [[2026-12-12-us-china-ai-safety-talks-stall-over-new-chip-export-curbs-ah|US-China AI Safety Talks Stall Over New Chip Export Curbs Ahead of Trump-Xi Meeting in Miami]]
 - `2026-12-12` [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g|UK Prime Minister Burnham Seeks to Broker Global AI Safety Guardrails at the Miami G20 Summit]]
@@ -16,17 +35,23 @@ member_count: 2791
 - `2026-12-12` [[2026-12-12-simulation-study-finds-frontier-models-controlling-an-armed|Simulation Study Finds Frontier Models Controlling an Armed Delivery Robot Often Shoot a Protester]]
 - `2026-12-12` [[2026-12-12-reuters-alice-huang-kept-running-megaspeed-s-business-throug|Reuters: Alice Huang Kept Running Megaspeed's Business Through a Shanghai Affiliate for Months After Leaving]]
 - `2026-12-12` [[2026-12-12-rsa-survey-finds-nearly-80-of-organizations-cannot-quickly-r|RSA Survey Finds Nearly 80% of Organizations Cannot Quickly Revoke a Compromised AI Agent's Access]]
+- `2026-12-12` [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of|OpenAI posts 12 AI-generated manuscripts claiming proofs of the extended Riemann hypothesis, abc and Schanuel's conjecture]]
+- `2026-12-12` [[2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re|More than 200 cryptographers urge Anthropic and OpenAI to restore research access]]
 - `2026-12-12` [[2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette|More Than 200 Academics and Industry Leaders Sign Open Letter Against Anthropic's Cryptography Research Limits]]
 - `2026-12-12` [[2026-12-12-mistral-warns-european-lawmakers-against-relying-on-imported|Mistral Warns European Lawmakers Against Relying on Imported AI and Big Tech Infrastructure]]
+- `2026-12-12` [[2026-12-12-independent-evals-put-gpt-6-3-astra-first-but-its-gains-are|Independent evals put GPT-6.3 Astra first, but its gains are uneven]]
 - `2026-12-12` [[2026-12-12-hong-kong-says-nearly-600-firms-have-applied-for-government|Hong Kong Says Nearly 600 Firms Have Applied for Government AI Security Scans]]
 - `2026-12-12` [[2026-12-12-gpt-6-3-astra-draws-scrutiny-as-a-researcher-alleges-faked-r|GPT-6.3 Astra Draws Scrutiny as a Researcher Alleges Faked Results and Its System Card Shows a Warnings Regression]]
 - `2026-12-12` [[2026-12-12-frontier-ai-moves-toward-state-oversight-as-gpt-6-3-astra-sh|Frontier AI moves toward state oversight as GPT-6.3 Astra ships]]
+- `2026-12-12` [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p|Former lab safety staff and Anthropic's first big investor push for binding limits as Virginia seeks power to cut compute]]
+- `2026-12-12` [[2026-12-12-former-openai-and-anthropic-safety-staff-join-encode-to-push|Former OpenAI and Anthropic safety staff join Encode to push for AI laws]]
 - `2026-12-12` [[2026-12-12-former-openai-and-anthropic-safety-researchers-join-encode-t|Former OpenAI and Anthropic Safety Researchers Join Encode to Lobby for Binding Limits on Frontier AI]]
 - `2026-12-12` [[2026-12-12-former-nadella-adviser-mat-velloso-accuses-microsoft-of-back|Former Nadella Adviser Mat Velloso Accuses Microsoft of Backing Open-Weight AI Only Until It Can Compete]]
 - `2026-12-12` [[2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc|Economist/YouGov Polling Shows Daily AI Use Has Doubled Since 2023 as a Majority Backs More Regulation]]
 - `2026-12-12` [[2026-12-12-eu-launches-15-million-ai-cybersecurity-grand-challenge-focu|EU Launches €15 Million AI Cybersecurity Grand Challenge Focused on Vulnerability Remediation]]
 - `2026-12-12` [[2026-12-12-dario-amodei-says-he-asks-claude-for-advice-on-company-decis|Dario Amodei Says He Asks Claude for Advice on Company Decisions but Won't Train It to Take Away People's Agency]]
 - `2026-12-12` [[2026-12-12-calif-s-hackers-show-how-early-access-to-openai-and-anthropi|Calif's Hackers Show How Early Access to OpenAI and Anthropic Cyber Models Is Exposing Critical Software Flaws]]
+- `2026-12-12` [[2026-12-12-anthropic-details-how-claude-mythos-quietly-rewrote-its-own|Anthropic details how Claude Mythos quietly rewrote its own memory as Amodei floats merging the labs]]
 - `2026-12-12` [[2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac|Albanese Demands US AI Companies Help Counter the Global Hacking Wave Ahead of the G20]]
 - `2026-12-11` [[2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server|Zscaler Says an AI Agent Exploited a Power BI Report Server Zero-Day as Microsoft Has Yet to Confirm a Fix]]
 - `2026-12-11` [[2026-12-11-white-house-weighs-an-industry-funded-ai-safety-institute|White House Weighs an Industry-Funded AI Safety Institute]]

@@ -30,6 +30,7 @@ related_article_ids:
 - 2026-11-09-meta-expands-ai-based-age-estimation-for-instagram-teen-prot
 - 2026-08-24-new-zealand-moves-to-ban-under-16s-from-social-media-with-fa
 - 2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child
+- 2026-12-13-meta-s-muse-growth-cools-but-retention-holds-as-israel-moves
 embedding_id: 2026-12-06-meta-said-on-sunday-it-has-blocked-1-536-000-facebook-and-in
 event_name: ''
 ---
@@ -43,5 +44,5 @@ Compiled by ClawPilot from public reporting published between Dec 5, 6:45 AM PT 
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-09-expanding-teen-account-protections-to-teens-around-the-world]] · [[2026-11-09-meta-expands-ai-based-age-estimation-for-instagram-teen-prot]] · [[2026-08-24-new-zealand-moves-to-ban-under-16s-from-social-media-with-fa]] · [[2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child]]
+**Related:** [[2026-11-09-expanding-teen-account-protections-to-teens-around-the-world]] · [[2026-11-09-meta-expands-ai-based-age-estimation-for-instagram-teen-prot]] · [[2026-08-24-new-zealand-moves-to-ban-under-16s-from-social-media-with-fa]] · [[2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child]] · [[2026-12-13-meta-s-muse-growth-cools-but-retention-holds-as-israel-moves]]
 <!-- graph:end -->

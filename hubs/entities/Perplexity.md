@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Perplexity
-member_count: 109
+member_count: 110
 ---
 
 # Perplexity
 
-> Auto-generated entity hub. 109 connected article(s).
+> Auto-generated entity hub. 110 connected article(s).
 
+- `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
 - `2026-12-10` [[2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl|Apple HomeView 27.3 lets users talk to ChatGPT, Gemini and Claude]]
 - `2026-12-08` [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train|New York Times Sues SpaceX’s AI Unit, Alleging Grok Was Trained on and Reproduces Its Paywalled Journalism]]
 - `2026-12-08` [[2026-12-08-nvidia-rolls-out-perplexity-computer-to-employees-after-2-mi|NVIDIA Rolls Out Perplexity Computer to Employees After 2-Million-Session Pilot as OpenAI Details Its GPT-6 Backbone]]

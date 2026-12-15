@@ -27,8 +27,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth
-- 2026-11-22-november-23-2026-the-wall-street-journal
-- 2026-11-18-november-19-2026-pitchbook
+- 2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex
+- 2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk
 embedding_id: 2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Futures pointed to a strong rebound on Monday after the S&P 500 fell more than 8
 
 **Entities:** [[AMD]] · [[Anthropic]] · [[Apple]] · [[Google]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth]] · [[2026-11-22-november-23-2026-the-wall-street-journal]] · [[2026-11-18-november-19-2026-pitchbook]]
+**Related:** [[2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth]] · [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex]] · [[2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk]]
 <!-- graph:end -->

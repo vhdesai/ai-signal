@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-06-09-eu-orders-meta-to-reopen-whatsapp-to-rival-ai-chatbots-for-f
 - 2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc
 - 2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over
+- 2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff
 - 2026-07-13-eu-forces-meta-to-readmit-chatgpt-to-whatsapp-as-ai-distribu
-- 2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai
 embedding_id: 2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The European Union said Meta's AI policies for WhatsApp allegedly block rival AI
 ## Connections
 
 **Entities:** [[Meta]]
-**Related:** [[2026-06-09-eu-orders-meta-to-reopen-whatsapp-to-rival-ai-chatbots-for-f]] · [[2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc]] · [[2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over]] · [[2026-07-13-eu-forces-meta-to-readmit-chatgpt-to-whatsapp-as-ai-distribu]] · [[2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai]]
+**Related:** [[2026-06-09-eu-orders-meta-to-reopen-whatsapp-to-rival-ai-chatbots-for-f]] · [[2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc]] · [[2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over]] · [[2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff]] · [[2026-07-13-eu-forces-meta-to-readmit-chatgpt-to-whatsapp-as-ai-distribu]]
 <!-- graph:end -->

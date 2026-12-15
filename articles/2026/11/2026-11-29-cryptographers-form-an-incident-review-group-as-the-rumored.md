@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 - 2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan
 - 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
-- 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet
+- 2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re
 embedding_id: 2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Twenty-one cryptographers, including Stanford's Dan Boneh and Johns Hopkins' Mat
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-29-cryptographers-form-an-independent-incident-review-group-no]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]]
+**Related:** [[2026-11-29-cryptographers-form-an-independent-incident-review-group-no]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re]]
 <!-- graph:end -->

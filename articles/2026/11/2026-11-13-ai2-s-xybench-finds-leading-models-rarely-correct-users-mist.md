@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-for
 - 2026-09-12-early-benchmarks-gpt-6-astra-shows-a-step-change-in-spatial
 - 2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds
+- 2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula
 - 2026-11-24-shellbench-finds-even-the-best-ai-agents-fail-more-than-a-th
 embedding_id: 2026-11-13-ai2-s-xybench-finds-leading-models-rarely-correct-users-mist
 event_name: ''
@@ -39,5 +40,5 @@ The Allen Institute for AI, with Carnegie Mellon, Nvidia and Johns Hopkins, rele
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-for]] · [[2026-09-12-early-benchmarks-gpt-6-astra-shows-a-step-change-in-spatial]] · [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-11-24-shellbench-finds-even-the-best-ai-agents-fail-more-than-a-th]]
+**Related:** [[2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-for]] · [[2026-09-12-early-benchmarks-gpt-6-astra-shows-a-step-change-in-spatial]] · [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula]] · [[2026-11-24-shellbench-finds-even-the-best-ai-agents-fail-more-than-a-th]]
 <!-- graph:end -->

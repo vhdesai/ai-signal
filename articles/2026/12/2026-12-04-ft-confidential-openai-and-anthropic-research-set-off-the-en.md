@@ -25,11 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re
 - 2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses
 - 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet
 - 2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat
 - 2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research
-- 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
 embedding_id: 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Confidential research from OpenAI and Anthropic, not Anthropic's published latti
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]] · [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat]] · [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]]
+**Related:** [[2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re]] · [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]] · [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat]] · [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]]
 <!-- graph:end -->

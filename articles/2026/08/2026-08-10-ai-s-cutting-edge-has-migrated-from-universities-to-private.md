@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-10-academic-ai-researchers-confront-compute-and-talent-asymmetr
 - 2026-10-11-ai-s-quiet-safety-gatekeepers-step-into-the-spotlight
-- 2026-11-10-november-9-2026-education-week
+- 2026-12-12-reuters-ai-s-advances-in-mathematics-unsettle-academic-mathe
 - 2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking
 - 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
 embedding_id: 2026-08-10-ai-s-cutting-edge-has-migrated-from-universities-to-private
@@ -38,5 +38,5 @@ A survey of how AI faculty are adapting as frontier capability concentrates insi
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-10-academic-ai-researchers-confront-compute-and-talent-asymmetr]] · [[2026-10-11-ai-s-quiet-safety-gatekeepers-step-into-the-spotlight]] · [[2026-11-10-november-9-2026-education-week]] · [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]]
+**Related:** [[2026-08-10-academic-ai-researchers-confront-compute-and-talent-asymmetr]] · [[2026-10-11-ai-s-quiet-safety-gatekeepers-step-into-the-spotlight]] · [[2026-12-12-reuters-ai-s-advances-in-mathematics-unsettle-academic-mathe]] · [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]]
 <!-- graph:end -->

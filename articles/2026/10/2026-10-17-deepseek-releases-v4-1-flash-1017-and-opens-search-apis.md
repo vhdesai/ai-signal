@@ -25,6 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-19-deepseek-releases-v4-1-flash-1017-without-raising-api-prices
 - 2026-10-31-deepseek-research-prototype-explores-parallel-coding
+- 2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para
 - 2026-07-31-deepseek-launches-upgraded-v4-flash-api-with-big-agent-gains
 - 2026-04-24-deepseek-v4-enters-preview-with-1m-context-pro-and-flash-var
 embedding_id: 2026-10-17-deepseek-releases-v4-1-flash-1017-and-opens-search-apis
@@ -40,5 +41,5 @@ DeepSeek released V4.1-Flash-1017 and public Search/Fetch APIs, claiming better 
 
 **Entities:** [[DeepSeek]] · [[Microsoft]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-10-19-deepseek-releases-v4-1-flash-1017-without-raising-api-prices]] · [[2026-10-31-deepseek-research-prototype-explores-parallel-coding]] · [[2026-07-31-deepseek-launches-upgraded-v4-flash-api-with-big-agent-gains]] · [[2026-04-24-deepseek-v4-enters-preview-with-1m-context-pro-and-flash-var]]
+**Related:** [[2026-10-19-deepseek-releases-v4-1-flash-1017-without-raising-api-prices]] · [[2026-10-31-deepseek-research-prototype-explores-parallel-coding]] · [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para]] · [[2026-07-31-deepseek-launches-upgraded-v4-flash-api-with-big-agent-gains]] · [[2026-04-24-deepseek-v4-enters-preview-with-1m-context-pro-and-flash-var]]
 <!-- graph:end -->

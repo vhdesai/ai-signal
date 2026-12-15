@@ -1,17 +1,58 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 4210
+member_count: 4251
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 4210 connected article(s).
+> Auto-generated topic hub. 4251 connected article(s).
 
+- `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
+- `2026-12-14` [[2026-12-14-training-on-face-geometry-not-millions-of-photos-yields-more|Training on face geometry, not millions of photos, yields more human-like face perception]]
+- `2026-12-14` [[2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of|OpenAI posts 12 AI-generated manuscripts claiming proofs of the abc conjecture and extended Riemann hypothesis]]
+- `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof|Follow-up: mathematicians weigh OpenAI's 12 AI-written proof manuscripts]]
+- `2026-12-14` [[2026-12-14-face-geometry-training-yields-more-human-like-face-perceptio|Face-geometry training yields more human-like face perception in neural networks]]
+- `2026-12-14` [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei|DeepSeek ships V4.1-Flash-1214, trained on Nvidia and Huawei chips, as Huawei forecasts a tenfold Ascend ramp]]
+- `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para|DeepSeek releases V4.1-Flash-1214 with Computer Use and parallel tool calls]]
+- `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-13` [[2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft|UK Prime Minister Burnham takes AI Security Institute draft standards to the G20, seeking a 2027 deal on human control of AI]]
+- `2026-12-13` [[2026-12-13-tracebit-finds-decoy-video-games-slow-offensive-ai-agents|Tracebit finds decoy video games slow offensive AI agents]]
+- `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]
+- `2026-12-13` [[2026-12-13-nvidia-s-nanolize-has-coding-agents-rebuild-bloated-codebase|Nvidia's nanolize has coding agents rebuild bloated codebases from scratch]]
+- `2026-12-13` [[2026-12-13-neurips-2026-closes-its-atlanta-satellite-co-chaired-by-geor|NeurIPS 2026 closes its Atlanta satellite, co-chaired by Georgia Tech]]
+- `2026-12-13` [[2026-12-13-marktechpost-breaks-down-alphafold-kinome-deepmind-s-model-f|MarkTechPost breaks down AlphaFold Kinome, DeepMind’s model for mapping kinase signaling]]
+- `2026-12-13` [[2026-12-13-google-deepmind-s-alphafold-kinome-maps-154-million-kinase-p|Google DeepMind's AlphaFold Kinome maps 154 million kinase predictions across six species]]
+- `2026-12-13` [[2026-12-13-c4ads-says-megaspeed-is-just-the-tip-of-the-iceberg-in-ai-ch|C4ADS says Megaspeed is "just the tip of the iceberg" in AI-chip diversion]]
+- `2026-12-13` [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula|Berkeley-led AISLE study finds AI "scientists" that ace simulations fail in real labs]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-13` [[2026-12-13-amodei-tells-60-minutes-no-anthropic-model-is-too-dangerous|Amodei tells 60 Minutes no Anthropic model is too dangerous to release, though "we don't know" how they work]]
+- `2026-12-13` [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed|Amodei on 60 Minutes: frontier models are "grown," not designed, and need a pharma-style safety ethos]]
+- `2026-12-13` [[2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-open-moe-with|Aleph Alpha releases Bienenelfe-Mini, an 11.9B open MoE with 0.65B active parameters]]
+- `2026-12-13` [[2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-mixture-of-exp|Aleph Alpha releases Bienenelfe-Mini, an 11.9B mixture-of-experts model with 0.65B active parameters]]
+- `2026-12-13` [[2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear|Aleph Alpha and Mistral release small open models for research and live Darija transcription]]
+- `2026-12-12` [[2026-12-12-virginia-gov-abigail-spanberger-proposed-a-six-bill-2027-ai|Virginia Gov. Abigail Spanberger proposed a six-bill 2027 AI package that would give the state emergency authority to restrict compute for dangerous AI models, with fines of up to $1 million a day for violators. The proposal joins California Gov. Gavin Newsom’s directive for state agencies to prepare added safeguards for powerful AI systems.]]
+- `2026-12-12` [[2026-12-12-video-game-lures-derail-ai-hacking-agents-in-a-tracebit-expe|Video-game lures derail AI hacking agents in a Tracebit experiment]]
 - `2026-12-12` [[2026-12-12-study-maps-the-ai-training-data-supply-chain-finding-openai|Study Maps the AI Training-Data Supply Chain, Finding OpenAI, Google and Anthropic Share a Small Group of Suppliers]]
+- `2026-12-12` [[2026-12-12-reuters-ai-s-advances-in-mathematics-unsettle-academic-mathe|Reuters: AI’s advances in mathematics unsettle academic mathematicians]]
+- `2026-12-12` [[2026-12-12-openai-publishes-12-manuscripts-claiming-proofs-of-the-abc-c|OpenAI publishes 12 manuscripts claiming proofs of the abc conjecture, Schanuel’s conjecture and the extended Riemann hypothesis]]
+- `2026-12-12` [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th|OpenAI posts 12 AI-written manuscripts claiming proofs of the abc conjecture and the extended Riemann hypothesis]]
+- `2026-12-12` [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of|OpenAI posts 12 AI-generated manuscripts claiming proofs of the extended Riemann hypothesis, abc and Schanuel's conjecture]]
 - `2026-12-12` [[2026-12-12-openai-posts-12-manuscripts-claiming-proofs-of-the-extended|OpenAI Posts 12 Manuscripts Claiming Proofs of the Extended Riemann Hypothesis, abc and Schanuel Conjectures]]
+- `2026-12-12` [[2026-12-12-neurips-2026-test-of-time-award-goes-to-equality-of-opportun|NeurIPS 2026 Test of Time Award goes to “Equality of Opportunity in Supervised Learning”]]
+- `2026-12-12` [[2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re|More than 200 cryptographers urge Anthropic and OpenAI to restore research access]]
+- `2026-12-12` [[2026-12-12-independent-evals-put-gpt-6-3-astra-first-but-its-gains-are|Independent evals put GPT-6.3 Astra first, but its gains are uneven]]
+- `2026-12-12` [[2026-12-12-google-reportedly-pauses-work-with-data-labeling-supplier-me|Google reportedly pauses work with data-labeling supplier Mercor]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-openai-and-anthropic-safety-staff-join-encode-to-push|Former OpenAI and Anthropic safety staff join Encode to push for AI laws]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
+- `2026-12-12` [[2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a|Cryptographer backlash grows: about 200 experts sign letter against Anthropic and OpenAI research limits]]
 - `2026-12-12` [[2026-12-12-cloudflare-releases-clef-2-an-open-weight-multimodal-decisio|Cloudflare Releases Clef 2, an Open-Weight Multimodal Decision Model Built on a Qwen4 Backbone]]
+- `2026-12-12` [[2026-12-12-baidu-bug-report-points-to-a-6-144-gpu-nvidia-b300-cluster|Baidu bug report points to a 6,144-GPU Nvidia B300 cluster]]
+- `2026-12-12` [[2026-12-12-australia-s-albanese-tells-openai-anthropic-and-google-to-be|Australia’s Albanese tells OpenAI, Anthropic and Google to be “a solution, not an accelerant” to AI-driven hacking]]
 - `2026-12-12` [[2026-12-12-andon-labs-gives-gpt-claude-and-gemini-agents-1-000-each-to|Andon Labs Gives GPT, Claude and Gemini Agents $1,000 Each to Start Real Businesses, and None of 15 Turn a Profit]]
+- `2026-12-12` [[2026-12-12-ai2-releases-open-molmo-3-vision-models-as-independent-tests|Ai2 releases open Molmo 3 vision models as independent tests put GPT-6.3 Astra first, but unevenly]]
 - `2026-12-11` [[2026-12-11-zyphra-releases-zaya1-5-8b-diffusion-an-open-moe-diffusion-l|Zyphra Releases ZAYA1.5-8B-Diffusion, an Open MoE Diffusion LLM With Up to 2.1x Faster Decoding]]
 - `2026-12-11` [[2026-12-11-t-rkiye-releases-bi-lge-open-weight-turkish-language-models|Türkiye Releases BİLGE Open-Weight Turkish Language Models for On-Premises Use]]
 - `2026-12-11` [[2026-12-11-thinking-machines-releases-inkling-2-mini-base-a-26-4b-open|Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open-Weight Base Model for Research]]

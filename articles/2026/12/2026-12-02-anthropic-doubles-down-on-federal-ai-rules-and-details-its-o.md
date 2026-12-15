@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate
 - 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
+- 2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p
 - 2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6
-- 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in
 embedding_id: 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Following this week’s calls by the Anthropic and OpenAI CEOs for AI safeguards
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]]
+**Related:** [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p]] · [[2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6]]
 <!-- graph:end -->

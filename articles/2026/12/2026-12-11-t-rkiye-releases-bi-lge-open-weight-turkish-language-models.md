@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h
+- 2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear
 embedding_id: 2026-12-11-t-rkiye-releases-bi-lge-open-weight-turkish-language-models
 event_name: ''
 ---
@@ -34,5 +35,5 @@ Türkiye released BİLGE, a family of open-weight Turkish-language models develo
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h]]
+**Related:** [[2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h]] · [[2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear]]
 <!-- graph:end -->

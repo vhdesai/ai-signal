@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency
 - 2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s
 - 2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17
 - 2026-06-21-six-months-after-president-trump-warned-states-not-to-regula
-- 2026-05-22-california-governor-gavin-newsom-ordered-state-officials-thu
 embedding_id: 2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Maryland Governor Wes Moore declared a state of emergency on Friday after what h
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17]] · [[2026-06-21-six-months-after-president-trump-warned-states-not-to-regula]] · [[2026-05-22-california-governor-gavin-newsom-ordered-state-officials-thu]]
+**Related:** [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17]] · [[2026-06-21-six-months-after-president-trump-warned-states-not-to-regula]]
 <!-- graph:end -->

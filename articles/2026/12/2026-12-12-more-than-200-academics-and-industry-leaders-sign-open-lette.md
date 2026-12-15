@@ -18,13 +18,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res
-- 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
-- 2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac
-- 2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai
+dedupe_status: duplicate
+canonical_article_id: 2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a
+related_article_ids: []
 embedding_id: 2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette
 event_name: ''
 ---
@@ -38,5 +34,5 @@ A coalition of more than 200 cryptography experts, academics and industry figure
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res]] · [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]] · [[2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac]] · [[2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai]]
+**Canonical:** [[2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a]]
 <!-- graph:end -->

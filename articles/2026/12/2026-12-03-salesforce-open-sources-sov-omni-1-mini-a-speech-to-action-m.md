@@ -23,7 +23,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-03-december-3-2026-microsoft-ai
+- 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech
+- 2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear
 - 2026-08-20-meet-s1-mini-superwhisper-s-462-mb-open-weights-text-normali
 - 2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh
 embedding_id: 2026-12-03-salesforce-open-sources-sov-omni-1-mini-a-speech-to-action-m
@@ -39,5 +40,5 @@ Salesforce released a 31.4-billion-parameter, Apache 2.0 model that pairs a spee
 
 **Entities:** [[Google]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-03-december-3-2026-microsoft-ai]] · [[2026-08-20-meet-s1-mini-superwhisper-s-462-mb-open-weights-text-normali]] · [[2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh]]
+**Related:** [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]] · [[2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear]] · [[2026-08-20-meet-s1-mini-superwhisper-s-462-mb-open-weights-text-normali]] · [[2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh]]
 <!-- graph:end -->

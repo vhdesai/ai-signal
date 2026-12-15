@@ -1,14 +1,20 @@
 ---
 type: entity-hub
 hub: Mistral
-member_count: 326
+member_count: 332
 ---
 
 # Mistral
 
-> Auto-generated entity hub. 326 connected article(s).
+> Auto-generated entity hub. 332 connected article(s).
 
+- `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-13` [[2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear|Aleph Alpha and Mistral release small open models for research and live Darija transcription]]
 - `2026-12-12` [[2026-12-12-mistral-warns-european-lawmakers-against-relying-on-imported|Mistral Warns European Lawmakers Against Relying on Imported AI and Big Tech Infrastructure]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-12` [[2026-12-12-eu-launches-15-million-ai-cybersecurity-grand-challenge-focu|EU Launches €15 Million AI Cybersecurity Grand Challenge Focused on Vulnerability Remediation]]
 - `2026-12-10` [[2026-12-10-macron-calls-for-existential-ai-era-military-overhaul-and-ur|Macron Calls for ‘Existential’ AI-Era Military Overhaul and Urges Europe to Rally Behind Mistral]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]

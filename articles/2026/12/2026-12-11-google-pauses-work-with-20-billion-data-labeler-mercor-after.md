@@ -22,10 +22,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-google-reportedly-pauses-work-with-data-labeling-supplier-me
+- 2026-12-12-google-reportedly-pauses-work-with-data-labeling-startup-mer
+- 2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar
 - 2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre
 - 2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo
-- 2026-08-20-ai-data-startup-micro1-hits-500m-gross-run-rate-as-training
-- 2026-04-06-a-supply-chain-security-breach-at-mercor-a-platform-widely-u
 embedding_id: 2026-12-11-google-pauses-work-with-20-billion-data-labeler-mercor-after
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Google, one of Mercor’s largest customers, has paused work with the $20 billio
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre]] · [[2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo]] · [[2026-08-20-ai-data-startup-micro1-hits-500m-gross-run-rate-as-training]] · [[2026-04-06-a-supply-chain-security-breach-at-mercor-a-platform-widely-u]]
+**Related:** [[2026-12-12-google-reportedly-pauses-work-with-data-labeling-supplier-me]] · [[2026-12-12-google-reportedly-pauses-work-with-data-labeling-startup-mer]] · [[2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar]] · [[2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre]] · [[2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo]]
 <!-- graph:end -->

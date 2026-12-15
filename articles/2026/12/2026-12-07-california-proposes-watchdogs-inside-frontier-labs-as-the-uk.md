@@ -27,9 +27,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p
 - 2026-04-22-major-analysis-published-today-in-the-bulletin-of-the-atomic
 - 2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen
-- 2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob
 embedding_id: 2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk
 event_name: ''
 ---
@@ -43,5 +43,5 @@ California's AB 1, the ASSURE Act from Assemblymember Rebecca Bauer-Kahan and At
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-04-22-major-analysis-published-today-in-the-bulletin-of-the-atomic]] · [[2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen]] · [[2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob]]
+**Related:** [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p]] · [[2026-04-22-major-analysis-published-today-in-the-bulletin-of-the-atomic]] · [[2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen]]
 <!-- graph:end -->

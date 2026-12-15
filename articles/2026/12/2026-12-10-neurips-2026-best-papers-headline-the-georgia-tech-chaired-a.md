@@ -22,8 +22,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper
 - 2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk
+- 2026-12-13-neurips-2026-closes-its-atlanta-satellite-co-chaired-by-geor
 - 2026-12-04-bair-heads-to-neurips-2026-with-224-papers
-- 2026-12-10-microsoft-brings-175-accepted-papers-including-seven-orals-t
 embedding_id: 2026-12-10-neurips-2026-best-papers-headline-the-georgia-tech-chaired-a
 event_name: ''
 ---
@@ -36,5 +36,5 @@ NeurIPS 2026 awarded five Best Papers and four runners-up. Two Best Papers, both
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper]] · [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-04-bair-heads-to-neurips-2026-with-224-papers]] · [[2026-12-10-microsoft-brings-175-accepted-papers-including-seven-orals-t]]
+**Related:** [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper]] · [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-13-neurips-2026-closes-its-atlanta-satellite-co-chaired-by-geor]] · [[2026-12-04-bair-heads-to-neurips-2026-with-224-papers]]
 <!-- graph:end -->

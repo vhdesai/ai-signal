@@ -1,17 +1,36 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 2081
+member_count: 2100
 ---
 
 # Google
 
-> Auto-generated entity hub. 2081 connected article(s).
+> Auto-generated entity hub. 2100 connected article(s).
 
+- `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
+- `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-14` [[2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie|Albanese presses OpenAI, Anthropic and Google CEOs on frontier-model access for cyber defence at G20]]
+- `2026-12-14` [[2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m|Albanese presses Anthropic, OpenAI and Google chiefs at the Miami G20]]
+- `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]
+- `2026-12-13` [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin|OpenAI's Revenue Wobble, a New Leaderboard Leader, and Mounting Pressure for AI Oversight]]
+- `2026-12-13` [[2026-12-13-marktechpost-breaks-down-alphafold-kinome-deepmind-s-model-f|MarkTechPost breaks down AlphaFold Kinome, DeepMind’s model for mapping kinase signaling]]
+- `2026-12-13` [[2026-12-13-google-deepmind-s-alphafold-kinome-maps-154-million-kinase-p|Google DeepMind's AlphaFold Kinome maps 154 million kinase predictions across six species]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-claude-duet-can-now-buy-physical-goods-as-gemini-notebook-mo|Claude Duet can now buy physical goods as Gemini Notebook moves to Gemini 4]]
+- `2026-12-13` [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula|Berkeley-led AISLE study finds AI "scientists" that ace simulations fail in real labs]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
 - `2026-12-12` [[2026-12-12-study-maps-the-ai-training-data-supply-chain-finding-openai|Study Maps the AI Training-Data Supply Chain, Finding OpenAI, Google and Anthropic Share a Small Group of Suppliers]]
 - `2026-12-12` [[2026-12-12-simulation-study-finds-frontier-models-controlling-an-armed|Simulation Study Finds Frontier Models Controlling an Armed Delivery Robot Often Shoot a Protester]]
 - `2026-12-12` [[2026-12-12-pentagon-s-genai-mil-users-built-more-than-600-000-ai-agents|Pentagon's GenAI.mil Users Built More Than 600,000 AI Agents in the Platform's First Year, Google Says]]
 - `2026-12-12` [[2026-12-12-openai-s-asia-pacific-head-kiran-mani-exits-less-than-six-mo|OpenAI's Asia-Pacific Head Kiran Mani Exits Less Than Six Months After Joining]]
+- `2026-12-12` [[2026-12-12-google-reportedly-pauses-work-with-data-labeling-supplier-me|Google reportedly pauses work with data-labeling supplier Mercor]]
+- `2026-12-12` [[2026-12-12-google-reportedly-pauses-work-with-data-labeling-startup-mer|Google reportedly pauses work with data-labeling startup Mercor]]
+- `2026-12-12` [[2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar|Google pauses work with Mercor as a study maps the labs' shared reliance on a few data suppliers]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
+- `2026-12-12` [[2026-12-12-australia-s-albanese-tells-openai-anthropic-and-google-to-be|Australia’s Albanese tells OpenAI, Anthropic and Google to be “a solution, not an accelerant” to AI-driven hacking]]
+- `2026-12-12` [[2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb|Albanese to press Altman, Amodei and Pichai on AI-enabled cyberattacks at the G20]]
 - `2026-12-11` [[2026-12-11-senator-blumenthal-asks-doj-ftc-and-education-department-to|Senator Blumenthal Asks DOJ, FTC and Education Department to Probe Google’s AI Push in Schools]]
 - `2026-12-11` [[2026-12-11-oecd-survey-of-70-000-adults-finds-generative-ai-widely-used|OECD Survey of 70,000 Adults Finds Generative AI Widely Used but Rarely a Daily Work Tool]]
 - `2026-12-11` [[2026-12-11-microsoft-s-upcoming-mai-code-2-1-matches-gpt-6-2-astra-on-a|Microsoft’s Upcoming MAI Code 2.1 Matches GPT-6.2 Astra on a Coding Index at About a Tenth of the Cost]]

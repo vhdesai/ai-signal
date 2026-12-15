@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai
 - 2026-11-13-microsoft-apologizes-after-prolonged-microsoft-365-and-copil
+- 2026-12-13-an-11-hour-azure-storage-failure-and-a-meta-outage-both-inte
 - 2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said
-- 2026-09-01-microsoft-365-outage-enters-second-day-disrupting-teams-and
 embedding_id: 2026-11-24-microsoft-declares-a-code-red-on-reliability-after-its-histo
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Internal memos reported by Reuters show Microsoft launched a "Code Red" overhaul
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai]] · [[2026-11-13-microsoft-apologizes-after-prolonged-microsoft-365-and-copil]] · [[2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said]] · [[2026-09-01-microsoft-365-outage-enters-second-day-disrupting-teams-and]]
+**Related:** [[2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai]] · [[2026-11-13-microsoft-apologizes-after-prolonged-microsoft-365-and-copil]] · [[2026-12-13-an-11-hour-azure-storage-failure-and-a-meta-outage-both-inte]] · [[2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said]]
 <!-- graph:end -->

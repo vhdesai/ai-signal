@@ -19,8 +19,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
-- 2026-05-27-ai-generated-mathematical-proofs-land-in-peer-reviewed-journ
+- 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
+- 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
+- 2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
+- 2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof
 embedding_id: 2026-11-20-mathematicians-scrutinize-an-ai-assisted-riemann-hypothesis
 event_name: ''
 ---
@@ -33,5 +35,5 @@ TechCrunch reported on mathematicians examining an AI-assisted claim to have pro
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-05-27-ai-generated-mathematical-proofs-land-in-peer-reviewed-journ]]
+**Related:** [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]] · [[2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]] · [[2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof]]
 <!-- graph:end -->

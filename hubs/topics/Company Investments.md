@@ -1,13 +1,17 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1559
+member_count: 1563
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1559 connected article(s).
+> Auto-generated topic hub. 1563 connected article(s).
 
+- `2026-12-14` [[2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b|Anthropic's first lockup expiry nears as Wall Street turns bullish and OpenAI's secondary market cools]]
+- `2026-12-12` [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target|OpenAI reportedly missed most of its November revenue targets as enterprise sales stalled]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p|Former lab safety staff and Anthropic's first big investor push for binding limits as Virginia seeks power to cut compute]]
 - `2026-12-12` [[2026-12-12-ant-group-pledges-to-step-up-frontier-ai-investment-in-hong|Ant Group Pledges to Step Up Frontier AI Investment in Hong Kong as It Co-Hosts an Outdoor Robotics Challenge]]
 - `2026-12-11` [[2026-12-11-wsj-openai-missed-a-product-revenue-goal-by-42-and-is-bettin|WSJ: OpenAI Missed a Product Revenue Goal by 42% and Is Betting on New Models to Revive Growth]]
 - `2026-12-11` [[2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device|OpenAI eyes a first-half 2027 IPO, delays its Jony Ive device reveal and hires a new marketing chief]]

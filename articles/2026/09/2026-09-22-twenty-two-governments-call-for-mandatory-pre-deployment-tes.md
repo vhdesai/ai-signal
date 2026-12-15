@@ -21,11 +21,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft
+- 2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro
 - 2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac
 - 2026-11-10-australia-creates-an-ai-regulator-after-an-openai-agent-brea
 - 2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g
-- 2026-09-21-we-co-led-the-un-s-dialogue-on-safe-and-secure-ai-here-s-wha
-- 2026-05-18-political-pressure-is-intensifying-in-washington-and-brussel
 embedding_id: 2026-09-22-twenty-two-governments-call-for-mandatory-pre-deployment-tes
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A declaration organized by Finnish President Alexander Stubb and Norwegian Prime
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac]] · [[2026-11-10-australia-creates-an-ai-regulator-after-an-openai-agent-brea]] · [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]] · [[2026-09-21-we-co-led-the-un-s-dialogue-on-safe-and-secure-ai-here-s-wha]] · [[2026-05-18-political-pressure-is-intensifying-in-washington-and-brussel]]
+**Related:** [[2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft]] · [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro]] · [[2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac]] · [[2026-11-10-australia-creates-an-ai-regulator-after-an-openai-agent-brea]] · [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]]
 <!-- graph:end -->

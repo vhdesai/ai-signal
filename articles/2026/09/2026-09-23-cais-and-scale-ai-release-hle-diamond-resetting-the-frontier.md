@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-16-gpt-5-4-pro-openai-holds-the-top-spot-on-gpqa-diamond-gradua
+- 2026-12-12-independent-evals-put-gpt-6-3-astra-first-but-its-gains-are
 - 2026-05-13-ai-iq-benchmark-frontier-models-converge-near-human-iq-136-g
 - 2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at
 - 2026-09-05-artificial-analysis-overhauls-its-intelligence-index-after-a
-- 2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute
 embedding_id: 2026-09-23-cais-and-scale-ai-release-hle-diamond-resetting-the-frontier
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Center for AI Safety and Scale AI published HLE-Diamond, a frozen 1,000-ques
 
 **Entities:** [[Scale AI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-16-gpt-5-4-pro-openai-holds-the-top-spot-on-gpqa-diamond-gradua]] · [[2026-05-13-ai-iq-benchmark-frontier-models-converge-near-human-iq-136-g]] · [[2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at]] · [[2026-09-05-artificial-analysis-overhauls-its-intelligence-index-after-a]] · [[2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute]]
+**Related:** [[2026-05-16-gpt-5-4-pro-openai-holds-the-top-spot-on-gpqa-diamond-gradua]] · [[2026-12-12-independent-evals-put-gpt-6-3-astra-first-but-its-gains-are]] · [[2026-05-13-ai-iq-benchmark-frontier-models-converge-near-human-iq-136-g]] · [[2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at]] · [[2026-09-05-artificial-analysis-overhauls-its-intelligence-index-after-a]]
 <!-- graph:end -->

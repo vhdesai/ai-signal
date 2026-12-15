@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
+- 2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p
 - 2026-12-02-sanders-declares-ai-a-national-emergency-as-schiff-unveils-a
 - 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
-- 2026-12-11-newsom-orders-california-agencies-to-prepare-ai-emergency-sh
 embedding_id: 2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate
 event_name: ''
 ---
@@ -41,5 +41,5 @@ California Governor Gavin Newsom said he will issue an executive order next week
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-12-02-sanders-declares-ai-a-national-emergency-as-schiff-unveils-a]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-11-newsom-orders-california-agencies-to-prepare-ai-emergency-sh]]
+**Related:** [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p]] · [[2026-12-02-sanders-declares-ai-a-national-emergency-as-schiff-unveils-a]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]]
 <!-- graph:end -->

@@ -24,9 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-wsj-openai-missed-most-of-its-november-revenue-targets-as-gr
+- 2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target
 - 2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets
+- 2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin
 - 2026-09-06-openai-developer-says-astra-s-internal-use-pulled-roadmap-pl
-- 2026-09-18-anthropic-weighs-a-new-frontier-model-before-its-ipo-as-gpt
 embedding_id: 2026-12-11-wsj-openai-missed-a-product-revenue-goal-by-42-and-is-bettin
 event_name: ''
 ---
@@ -40,5 +42,5 @@ In an exclusive look at OpenAI’s financials, The Wall Street Journal reported 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets]] · [[2026-09-06-openai-developer-says-astra-s-internal-use-pulled-roadmap-pl]] · [[2026-09-18-anthropic-weighs-a-new-frontier-model-before-its-ipo-as-gpt]]
+**Related:** [[2026-12-12-wsj-openai-missed-most-of-its-november-revenue-targets-as-gr]] · [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target]] · [[2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets]] · [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin]] · [[2026-09-06-openai-developer-says-astra-s-internal-use-pulled-roadmap-pl]]
 <!-- graph:end -->

@@ -26,6 +26,8 @@ related_article_ids:
 - 2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases
 - 2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi
 - 2026-12-09-meta-fair-open-sources-universal-brain-model-spanning-five-n
+- 2026-12-13-marktechpost-breaks-down-alphafold-kinome-deepmind-s-model-f
+- 2026-12-13-google-deepmind-s-alphafold-kinome-maps-154-million-kinase-p
 embedding_id: 2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele
 event_name: ''
 ---
@@ -39,5 +41,5 @@ AlphaFold Kinome predicts how kinases switch proteins on and off to coordinate c
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases]] · [[2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi]] · [[2026-12-09-meta-fair-open-sources-universal-brain-model-spanning-five-n]]
+**Related:** [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases]] · [[2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi]] · [[2026-12-09-meta-fair-open-sources-universal-brain-model-spanning-five-n]] · [[2026-12-13-marktechpost-breaks-down-alphafold-kinome-deepmind-s-model-f]] · [[2026-12-13-google-deepmind-s-alphafold-kinome-maps-154-million-kinase-p]]
 <!-- graph:end -->

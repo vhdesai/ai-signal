@@ -20,12 +20,9 @@ themes:
 - company-storylines
 - infrastructure-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-13-chinese-firms-bought-more-than-1m-nvidia-gaming-and-workstat
-- 2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia
-- 2026-11-05-china-tightens-the-hardware-chokehold-h200s-stall-in-hong-ko
+dedupe_status: duplicate
+canonical_article_id: 2026-12-12-baidu-bug-report-points-to-a-6-144-gpu-nvidia-b300-cluster
+related_article_ids: []
 embedding_id: 2026-12-12-baidu-github-edits-point-to-a-hidden-cluster-of-6-144-export
 event_name: ''
 ---
@@ -39,5 +36,5 @@ Edit histories in public GitHub repositories for Baidu’s PaddlePaddle framewor
 
 **Entities:** [[Baidu]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-13-chinese-firms-bought-more-than-1m-nvidia-gaming-and-workstat]] · [[2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia]] · [[2026-11-05-china-tightens-the-hardware-chokehold-h200s-stall-in-hong-ko]]
+**Canonical:** [[2026-12-12-baidu-bug-report-points-to-a-6-144-gpu-nvidia-b300-cluster]]
 <!-- graph:end -->

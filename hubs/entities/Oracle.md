@@ -1,13 +1,24 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 393
+member_count: 404
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 393 connected article(s).
+> Auto-generated entity hub. 404 connected article(s).
 
+- `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-13` [[2026-12-13-oracle-and-micron-earnings-test-the-ai-trade-as-the-economy|Oracle and Micron earnings test the AI trade as the economy leans ever harder on tech]]
+- `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]
+- `2026-12-13` [[2026-12-13-on-cbs-s-face-the-nation-minneapolis-fed-president-neel-kash|On CBS’s “Face the Nation,” Minneapolis Fed President Neel Kashkari said he sees no signs the AI boom is a complete bubble, pointing to real productivity gains that distinguish it from dot-com speculation. He expects some short-term misinvestment and “hiccups.” His comments come as Nvidia trades near 2026 lows and markets brace for Oracle’s earnings this week.]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula|Berkeley-led AISLE study finds AI "scientists" that ace simulations fail in real labs]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-12` [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex|The AI debt boom cools: Oracle default odds jump, CoreWeave exits the Nasdaq-100 and Dell slides]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
+- `2026-12-12` [[2026-12-12-ai-debt-boom-cools-hyperscaler-bond-sales-slow-and-oracle-de|AI debt boom cools: hyperscaler bond sales slow, and Oracle default swaps imply 29% odds]]
 - `2026-12-10` [[2026-12-10-oracle-health-brings-ai-agent-clinical-note-capabilities-to|Oracle Health Brings AI Agent Clinical Note Capabilities to the UAE]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]

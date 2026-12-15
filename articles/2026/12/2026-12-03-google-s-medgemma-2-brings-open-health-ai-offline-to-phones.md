@@ -23,8 +23,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h
+- 2026-12-12-ai2-releases-open-molmo-3-vision-models-as-independent-tests
 - 2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32
-- 2026-04-27-meta-ai-releases-sapiens2-state-of-the-art-human-centric-vis
 embedding_id: 2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Built on Gemma 4, Google's MedGemma 2 comes as a 26-billion-parameter mixture-of
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h]] · [[2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32]] · [[2026-04-27-meta-ai-releases-sapiens2-state-of-the-art-human-centric-vis]]
+**Related:** [[2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h]] · [[2026-12-12-ai2-releases-open-molmo-3-vision-models-as-independent-tests]] · [[2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32]]
 <!-- graph:end -->

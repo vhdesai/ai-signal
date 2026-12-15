@@ -1,13 +1,21 @@
 ---
 type: entity-hub
 hub: Baidu
-member_count: 196
+member_count: 204
 ---
 
 # Baidu
 
-> Auto-generated entity hub. 196 connected article(s).
+> Auto-generated entity hub. 204 connected article(s).
 
+- `2026-12-13` [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin|OpenAI's Revenue Wobble, a New Leaderboard Leader, and Mounting Pressure for AI Oversight]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula|Berkeley-led AISLE study finds AI "scientists" that ace simulations fail in real labs]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
+- `2026-12-12` [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s|Baidu logs hint at a 6,144-GPU Nvidia B300 cluster as SMIC says China's chip gap with TSMC has widened]]
+- `2026-12-12` [[2026-12-12-baidu-bug-report-points-to-a-6-144-gpu-nvidia-b300-cluster|Baidu bug report points to a 6,144-GPU Nvidia B300 cluster]]
 - `2026-12-12` [[2026-12-12-baidu-github-edits-point-to-a-hidden-cluster-of-6-144-export|Baidu GitHub Edits Point to a Hidden Cluster of 6,144 Export-Restricted Nvidia B300 GPUs]]
 - `2026-12-10` [[2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin|US Air Force Restricts Platform One After AI Firm Finds Chinese-Linked Code in Vetted Military Software]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]

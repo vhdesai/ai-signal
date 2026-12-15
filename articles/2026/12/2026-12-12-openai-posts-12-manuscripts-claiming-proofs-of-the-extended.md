@@ -21,13 +21,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-07-13-openai-s-sol-ultra-proof-claim-draws-scrutiny-from-mathemati
-- 2026-08-03-openai-reports-ten-advances-on-long-standing-math-and-theore
-- 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
-- 2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-assisted
+dedupe_status: duplicate
+canonical_article_id: 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
+related_article_ids: []
 embedding_id: 2026-12-12-openai-posts-12-manuscripts-claiming-proofs-of-the-extended
 event_name: ''
 ---
@@ -41,5 +37,5 @@ OpenAI added 12 manuscripts and accompanying Lean formalizations to its public o
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-13-openai-s-sol-ultra-proof-claim-draws-scrutiny-from-mathemati]] · [[2026-08-03-openai-reports-ten-advances-on-long-standing-math-and-theore]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-assisted]]
+**Canonical:** [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
 <!-- graph:end -->

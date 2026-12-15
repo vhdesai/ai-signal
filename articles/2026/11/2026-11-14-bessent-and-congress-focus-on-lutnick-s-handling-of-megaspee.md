@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi
 - 2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo
 - 2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite
-- 2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings
+- 2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim
 embedding_id: 2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Treasury Secretary Scott Bessent said Treasury, War, USTR and State had pushed "
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-pen]] · [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo]] · [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite]] · [[2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings]]
+**Related:** [[2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-pen]] · [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo]] · [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite]] · [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim]]
 <!-- graph:end -->

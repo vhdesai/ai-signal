@@ -23,8 +23,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-22-u-s-and-china-weigh-an-ai-red-telephone-ahead-of-the-trump-x
+- 2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro
 - 2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g
-- 2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac
 embedding_id: 2026-12-05-mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-ask
 event_name: ''
 ---
@@ -37,5 +37,5 @@ In a Doha Forum speech, MI6 chief Blaise Metreweli told governments and business
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-22-u-s-and-china-weigh-an-ai-red-telephone-ahead-of-the-trump-x]] · [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]] · [[2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac]]
+**Related:** [[2026-09-22-u-s-and-china-weigh-an-ai-red-telephone-ahead-of-the-trump-x]] · [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro]] · [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]]
 <!-- graph:end -->

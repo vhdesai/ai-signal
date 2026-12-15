@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: Databricks
-member_count: 243
+member_count: 247
 ---
 
 # Databricks
 
-> Auto-generated entity hub. 243 connected article(s).
+> Auto-generated entity hub. 247 connected article(s).
 
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-11` [[2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc|Databricks Releases Instructed-Retriever-2, a Dedicated Search Model for Enterprise AI Agents]]
 - `2026-12-11` [[2026-12-11-bosch-brings-manufacturing-co-intelligence-to-databricks-in|Bosch Brings Manufacturing Co-Intelligence to Databricks in Data and AI Partnership]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]

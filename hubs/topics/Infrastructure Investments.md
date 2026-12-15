@@ -1,17 +1,25 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2139
+member_count: 2147
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2139 connected article(s).
+> Auto-generated topic hub. 2147 connected article(s).
 
+- `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
+- `2026-12-13` [[2026-12-13-oracle-and-micron-earnings-test-the-ai-trade-as-the-economy|Oracle and Micron earnings test the AI trade as the economy leans ever harder on tech]]
+- `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]
+- `2026-12-12` [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex|The AI debt boom cools: Oracle default odds jump, CoreWeave exits the Nasdaq-100 and Dell slides]]
 - `2026-12-12` [[2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal|Texas Regulators Approve Amazon's 1,200 MW Data Center Deal at the Comanche Peak Nuclear Plant]]
 - `2026-12-12` [[2026-12-12-openai-to-finalize-ai-computing-and-data-center-investment-r|OpenAI to Finalize AI Computing and Data Center Investment Roadmap in Telangana]]
 - `2026-12-12` [[2026-12-12-mistral-warns-european-lawmakers-against-relying-on-imported|Mistral Warns European Lawmakers Against Relying on Imported AI and Big Tech Infrastructure]]
+- `2026-12-12` [[2026-12-12-china-s-leadership-flags-ai-bust-risk-citing-exposure-to-a-u|China's leadership flags AI-bust risk, citing exposure to a US spending reversal]]
+- `2026-12-12` [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s|Baidu logs hint at a 6,144-GPU Nvidia B300 cluster as SMIC says China's chip gap with TSMC has widened]]
+- `2026-12-12` [[2026-12-12-baidu-bug-report-points-to-a-6-144-gpu-nvidia-b300-cluster|Baidu bug report points to a 6,144-GPU Nvidia B300 cluster]]
 - `2026-12-12` [[2026-12-12-baidu-github-edits-point-to-a-hidden-cluster-of-6-144-export|Baidu GitHub Edits Point to a Hidden Cluster of 6,144 Export-Restricted Nvidia B300 GPUs]]
+- `2026-12-12` [[2026-12-12-ai-debt-boom-cools-hyperscaler-bond-sales-slow-and-oracle-de|AI debt boom cools: hyperscaler bond sales slow, and Oracle default swaps imply 29% odds]]
 - `2026-12-11` [[2026-12-11-spacex-builds-a-64-foot-sound-wall-around-the-power-plant-fe|SpaceX Builds a 64-Foot Sound Wall Around the Power Plant Feeding Its Colossus Data Centers]]
 - `2026-12-11` [[2026-12-11-lam-research-commits-more-than-25-million-over-five-years-to|Lam Research Commits More Than $25 Million Over Five Years to UC Berkeley Chipmaking and AI Fab Research]]
 - `2026-12-11` [[2026-12-11-karman-industries-raises-320-million-at-a-1-6-billion-valuat|Karman Industries Raises $320 Million at a $1.6 Billion Valuation to Cool AI Data Centers]]

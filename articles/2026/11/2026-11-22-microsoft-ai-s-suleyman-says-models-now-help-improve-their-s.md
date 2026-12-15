@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve
 - 2026-12-08-microsoft-ai-ceo-mustafa-suleyman-says-ai-wealth-won-t-trick
 - 2026-12-11-newsom-orders-groundwork-for-an-ai-emergency-shutoff-and-lim
 - 2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt
@@ -38,5 +39,5 @@ In an interview with Deirdre Bosa recorded at Ignite, Microsoft AI CEO Mustafa S
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-microsoft-ai-ceo-mustafa-suleyman-says-ai-wealth-won-t-trick]] · [[2026-12-11-newsom-orders-groundwork-for-an-ai-emergency-shutoff-and-lim]] · [[2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt]]
+**Related:** [[2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve]] · [[2026-12-08-microsoft-ai-ceo-mustafa-suleyman-says-ai-wealth-won-t-trick]] · [[2026-12-11-newsom-orders-groundwork-for-an-ai-emergency-shutoff-and-lim]] · [[2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt]]
 <!-- graph:end -->

@@ -1,22 +1,51 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 2031
+member_count: 2061
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 2031 connected article(s).
+> Auto-generated topic hub. 2061 connected article(s).
 
+- `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param|Huawei forecasts tenfold Ascend growth and 10-trillion-parameter Chinese models in 2027]]
+- `2026-12-14` [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei|DeepSeek ships V4.1-Flash-1214, trained on Nvidia and Huawei chips, as Huawei forecasts a tenfold Ascend ramp]]
+- `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para|DeepSeek releases V4.1-Flash-1214 with Computer Use and parallel tool calls]]
+- `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-14` [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim|Chip-export pressure builds before Lutnick's Thursday testimony, from a one-millisecond test to a Hawley bill]]
+- `2026-12-13` [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro|The Miami G20 becomes a test for AI rules as Albanese confronts lab chiefs and US–China safety talks stall]]
+- `2026-12-13` [[2026-12-13-raimondo-accuses-lutnick-of-dereliction-of-duty-over-nvidia|Raimondo accuses Lutnick of "dereliction of duty" over Nvidia chip export controls]]
+- `2026-12-13` [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin|OpenAI's Revenue Wobble, a New Leaderboard Leader, and Mounting Pressure for AI Oversight]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-china-s-leaders-warn-of-a-us-ai-bust-as-domestic-internet-gi|China's leaders warn of a US AI bust as domestic internet giants plan $343B in AI spending]]
+- `2026-12-13` [[2026-12-13-c4ads-says-megaspeed-is-just-the-tip-of-the-iceberg-in-ai-ch|C4ADS says Megaspeed is "just the tip of the iceberg" in AI-chip diversion]]
+- `2026-12-13` [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula|Berkeley-led AISLE study finds AI "scientists" that ace simulations fail in real labs]]
+- `2026-12-13` [[2026-12-13-azure-storage-outage-disrupts-dependent-services-across-regi|Azure Storage outage disrupts dependent services across regions for about 11 hours]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-13` [[2026-12-13-an-11-hour-azure-storage-failure-and-a-meta-outage-both-inte|An 11-hour Azure Storage failure and a Meta outage, both internal faults, expose cloud concentration risk]]
+- `2026-12-13` [[2026-12-13-amodei-tells-60-minutes-no-anthropic-model-is-too-dangerous|Amodei tells 60 Minutes no Anthropic model is too dangerous to release, though "we don't know" how they work]]
+- `2026-12-13` [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency|AI cyberattack wave escalates: Maryland declares an emergency and Social Security cuts its state links]]
 - `2026-12-12` [[2026-12-12-wsj-clashes-over-ai-policy-were-behind-xi-s-purge-of-shangha|WSJ: Clashes Over AI Policy Were Behind Xi's Purge of Shanghai's Top Official]]
 - `2026-12-12` [[2026-12-12-us-china-ai-safety-talks-stall-over-new-chip-export-curbs-ah|US-China AI Safety Talks Stall Over New Chip Export Curbs Ahead of Trump-Xi Meeting in Miami]]
 - `2026-12-12` [[2026-12-12-study-maps-the-ai-training-data-supply-chain-finding-openai|Study Maps the AI Training-Data Supply Chain, Finding OpenAI, Google and Anthropic Share a Small Group of Suppliers]]
 - `2026-12-12` [[2026-12-12-reuters-alice-huang-kept-running-megaspeed-s-business-throug|Reuters: Alice Huang Kept Running Megaspeed's Business Through a Shanghai Affiliate for Months After Leaving]]
+- `2026-12-12` [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target|OpenAI reportedly missed most of its November revenue targets as enterprise sales stalled]]
+- `2026-12-12` [[2026-12-12-independent-evals-put-gpt-6-3-astra-first-but-its-gains-are|Independent evals put GPT-6.3 Astra first, but its gains are uneven]]
 - `2026-12-12` [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in|Huawei says it shipped over 1 million Ascend AI products in 2026 and expects tenfold growth over five years]]
 - `2026-12-12` [[2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a|Huawei says Ascend AI shipments topped one million in 2026 and forecasts tenfold growth]]
+- `2026-12-12` [[2026-12-12-google-reportedly-pauses-work-with-data-labeling-supplier-me|Google reportedly pauses work with data-labeling supplier Mercor]]
+- `2026-12-12` [[2026-12-12-google-reportedly-pauses-work-with-data-labeling-startup-mer|Google reportedly pauses work with data-labeling startup Mercor]]
+- `2026-12-12` [[2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar|Google pauses work with Mercor as a study maps the labs' shared reliance on a few data suppliers]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
 - `2026-12-12` [[2026-12-12-frontier-ai-moves-toward-state-oversight-as-gpt-6-3-astra-sh|Frontier AI moves toward state oversight as GPT-6.3 Astra ships]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-12` [[2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export|Daniela Amodei Says Anthropic Still Backs China Chip Export Controls Despite Nvidia's $10 Billion Investment]]
+- `2026-12-12` [[2026-12-12-china-s-leadership-flags-ai-bust-risk-citing-exposure-to-a-u|China's leadership flags AI-bust risk, citing exposure to a US spending reversal]]
+- `2026-12-12` [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s|Baidu logs hint at a 6,144-GPU Nvidia B300 cluster as SMIC says China's chip gap with TSMC has widened]]
+- `2026-12-12` [[2026-12-12-baidu-bug-report-points-to-a-6-144-gpu-nvidia-b300-cluster|Baidu bug report points to a 6,144-GPU Nvidia B300 cluster]]
 - `2026-12-12` [[2026-12-12-ant-group-pledges-to-step-up-frontier-ai-investment-in-hong|Ant Group Pledges to Step Up Frontier AI Investment in Hong Kong as It Co-Hosts an Outdoor Robotics Challenge]]
+- `2026-12-12` [[2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb|Albanese to press Altman, Amodei and Pichai on AI-enabled cyberattacks at the G20]]
 - `2026-12-11` [[2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server|Zscaler Says an AI Agent Exploited a Power BI Report Server Zero-Day as Microsoft Has Yet to Confirm a Fix]]
 - `2026-12-11` [[2026-12-11-washington-and-top-labs-weigh-a-soft-nationalization-of-fron|Washington and top labs weigh a "soft nationalization" of frontier AI, but security clearances are a snag]]
 - `2026-12-11` [[2026-12-11-security-clearance-hurdles-complicate-talk-of-a-soft-nationa|Security Clearance Hurdles Complicate Talk of a Soft Nationalization of Frontier AI]]
@@ -42,6 +71,7 @@ member_count: 2031
 - `2026-12-10` [[2026-12-10-huawei-s-ai-server-spinoff-xfusion-targets-up-to-12-billion|Huawei’s AI Server Spinoff xFusion Targets Up to $12 Billion Valuation in Shenzhen IPO]]
 - `2026-12-10` [[2026-12-10-huawei-cloud-launches-agentarts-based-enterprise-agent-platf|Huawei Cloud Launches AgentArts-Based Enterprise Agent Platforms and Partner Programs for Asia Pacific]]
 - `2026-12-10` [[2026-12-10-huawei-ascend-partners-crowd-china-telecom-and-china-mobile|Huawei Ascend Partners Crowd China Telecom and China Mobile AI Supernode Tenders Worth $8.3 Billion]]
+- `2026-12-10` [[2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv|Huang apologizes to House intelligence lawmakers and says Nvidia will own systems it supplies to regional clouds]]
 - `2026-12-10` [[2026-12-10-house-vote-failure-imperils-ai-chip-export-curbs-in-defense|House Vote Failure Imperils AI Chip Export Curbs in Defense Bill as Beijing Threatens Countermeasures]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]
 - `2026-12-10` [[2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing|Defense bill would bar Chinese firms from remotely accessing US-based compute]]

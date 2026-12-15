@@ -20,10 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-06-november-5-2026-metr
+- 2026-12-13-claude-users-top-request-to-anthropic-build-ai-more-safely
 - 2026-11-06-anthropic-examines-offline-consolidation-for-agent-memory
 - 2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data
 - 2026-07-24-anthropic-cuts-80-of-claude-code-s-system-prompt-under-new-c
+- 2026-11-05-metr-estimates-ai-help-is-roughly-doubling-the-pace-of-anthr
 embedding_id: 2026-10-27-anthropic-studies-expert-deference-to-ai-agent-preferences
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Analysts often followed agents’ randomly assigned preferences in Anthropic’s
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-06-november-5-2026-metr]] · [[2026-11-06-anthropic-examines-offline-consolidation-for-agent-memory]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-07-24-anthropic-cuts-80-of-claude-code-s-system-prompt-under-new-c]]
+**Related:** [[2026-12-13-claude-users-top-request-to-anthropic-build-ai-more-safely]] · [[2026-11-06-anthropic-examines-offline-consolidation-for-agent-memory]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-07-24-anthropic-cuts-80-of-claude-code-s-system-prompt-under-new-c]] · [[2026-11-05-metr-estimates-ai-help-is-roughly-doubling-the-pace-of-anthr]]
 <!-- graph:end -->

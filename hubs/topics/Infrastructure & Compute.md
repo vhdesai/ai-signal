@@ -1,16 +1,35 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2539
+member_count: 2558
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2539 connected article(s).
+> Auto-generated topic hub. 2558 connected article(s).
 
+- `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
+- `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-14` [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim|Chip-export pressure builds before Lutnick's Thursday testimony, from a one-millisecond test to a Hawley bill]]
+- `2026-12-13` [[2026-12-13-raimondo-accuses-lutnick-of-dereliction-of-duty-over-nvidia|Raimondo accuses Lutnick of "dereliction of duty" over Nvidia chip export controls]]
+- `2026-12-13` [[2026-12-13-oracle-and-micron-earnings-test-the-ai-trade-as-the-economy|Oracle and Micron earnings test the AI trade as the economy leans ever harder on tech]]
+- `2026-12-13` [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin|OpenAI's Revenue Wobble, a New Leaderboard Leader, and Mounting Pressure for AI Oversight]]
+- `2026-12-13` [[2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve|Microsoft AI CEO Mustafa Suleyman said the race to build ever-more-powerful AI is driven by distrust among tech leaders, calling it “a basic, stupid, frankly, male, competitive paranoia.” The remarks extend his recent public sparring with Dario Amodei over how lab leaders frame AI risk.]]
+- `2026-12-13` [[2026-12-13-c4ads-says-megaspeed-is-just-the-tip-of-the-iceberg-in-ai-ch|C4ADS says Megaspeed is "just the tip of the iceberg" in AI-chip diversion]]
+- `2026-12-13` [[2026-12-13-azure-storage-outage-disrupts-dependent-services-across-regi|Azure Storage outage disrupts dependent services across regions for about 11 hours]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-13` [[2026-12-13-an-11-hour-azure-storage-failure-and-a-meta-outage-both-inte|An 11-hour Azure Storage failure and a Meta outage, both internal faults, expose cloud concentration risk]]
+- `2026-12-13` [[2026-12-13-amodei-tells-60-minutes-no-anthropic-model-is-too-dangerous|Amodei tells 60 Minutes no Anthropic model is too dangerous to release, though "we don't know" how they work]]
+- `2026-12-13` [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed|Amodei on 60 Minutes: frontier models are "grown," not designed, and need a pharma-style safety ethos]]
+- `2026-12-12` [[2026-12-12-virginia-gov-abigail-spanberger-proposed-a-six-bill-2027-ai|Virginia Gov. Abigail Spanberger proposed a six-bill 2027 AI package that would give the state emergency authority to restrict compute for dangerous AI models, with fines of up to $1 million a day for violators. The proposal joins California Gov. Gavin Newsom’s directive for state agencies to prepare added safeguards for powerful AI systems.]]
+- `2026-12-12` [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex|The AI debt boom cools: Oracle default odds jump, CoreWeave exits the Nasdaq-100 and Dell slides]]
+- `2026-12-12` [[2026-12-12-independent-evals-put-gpt-6-3-astra-first-but-its-gains-are|Independent evals put GPT-6.3 Astra first, but its gains are uneven]]
 - `2026-12-12` [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in|Huawei says it shipped over 1 million Ascend AI products in 2026 and expects tenfold growth over five years]]
 - `2026-12-12` [[2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a|Huawei says Ascend AI shipments topped one million in 2026 and forecasts tenfold growth]]
 - `2026-12-12` [[2026-12-12-frontier-ai-moves-toward-state-oversight-as-gpt-6-3-astra-sh|Frontier AI moves toward state oversight as GPT-6.3 Astra ships]]
+- `2026-12-12` [[2026-12-12-former-openai-and-anthropic-safety-staff-join-encode-to-push|Former OpenAI and Anthropic safety staff join Encode to push for AI laws]]
+- `2026-12-12` [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s|Baidu logs hint at a 6,144-GPU Nvidia B300 cluster as SMIC says China's chip gap with TSMC has widened]]
+- `2026-12-12` [[2026-12-12-baidu-bug-report-points-to-a-6-144-gpu-nvidia-b300-cluster|Baidu bug report points to a 6,144-GPU Nvidia B300 cluster]]
 - `2026-12-11` [[2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl|Nvidia will keep ownership of AI systems sold to regional cloud providers to curb chip diversion]]
 - `2026-12-11` [[2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od|Alarm bells ring across AI financing as CoreWeave default odds climb and Nvidia rethinks how it backs neoclouds]]
 - `2026-12-10` [[2026-12-10-nvidia-will-keep-ownership-of-systems-it-supplies-to-oversea|Nvidia will keep ownership of systems it supplies to overseas cloud providers, after Huang apologizes to the House Intelligence Committee]]

@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-28-u-s-china-dialogue-on-ai-guardrails-continues-as-nvidia-expo
+- 2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve
 - 2026-05-14-breaking-trump-signals-ai-regulation-shift-after-beijing-tri
-- 2026-12-08-china-backs-a-global-ai-safety-framework-as-analysts-doubt-a
 embedding_id: 2026-09-20-microsoft-ai-chief-says-china-is-not-a-reason-to-avoid-ai-gu
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Yahoo Finance, citing Bloomberg, reported that Microsoft AI chief Mustafa Suleym
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-05-28-u-s-china-dialogue-on-ai-guardrails-continues-as-nvidia-expo]] · [[2026-05-14-breaking-trump-signals-ai-regulation-shift-after-beijing-tri]] · [[2026-12-08-china-backs-a-global-ai-safety-framework-as-analysts-doubt-a]]
+**Related:** [[2026-05-28-u-s-china-dialogue-on-ai-guardrails-continues-as-nvidia-expo]] · [[2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve]] · [[2026-05-14-breaking-trump-signals-ai-regulation-shift-after-beijing-tri]]
 <!-- graph:end -->

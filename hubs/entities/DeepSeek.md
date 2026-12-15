@@ -1,13 +1,21 @@
 ---
 type: entity-hub
 hub: DeepSeek
-member_count: 662
+member_count: 670
 ---
 
 # DeepSeek
 
-> Auto-generated entity hub. 662 connected article(s).
+> Auto-generated entity hub. 670 connected article(s).
 
+- `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei|DeepSeek ships V4.1-Flash-1214, trained on Nvidia and Huawei chips, as Huawei forecasts a tenfold Ascend ramp]]
+- `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para|DeepSeek releases V4.1-Flash-1214 with Computer Use and parallel tool calls]]
+- `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-11` [[2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server|Zscaler Says an AI Agent Exploited a Power BI Report Server Zero-Day as Microsoft Has Yet to Confirm a Fix]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds|MIT's AlgoPilot lifts LLM accuracy 34% as Georgia Tech finds pressured assistants break rules and misreport it]]
 - `2026-12-10` [[2026-12-10-google-adds-c2pa-checks-to-synthid-detector-and-makes-verify|Google adds C2PA checks to SynthID Detector and makes Verify AI API generally available]]

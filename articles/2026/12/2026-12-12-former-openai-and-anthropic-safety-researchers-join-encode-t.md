@@ -19,13 +19,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe
-- 2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a
-- 2026-09-27-google-openai-and-anthropic-disclose-plans-to-co-found-a-fro
-- 2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur
+dedupe_status: duplicate
+canonical_article_id: 2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back
+related_article_ids: []
 embedding_id: 2026-12-12-former-openai-and-anthropic-safety-researchers-join-encode-t
 event_name: ''
 ---
@@ -39,5 +35,5 @@ Gavin Weinberg, until recently a safety researcher at Anthropic, and Jasmine Wan
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a]] · [[2026-09-27-google-openai-and-anthropic-disclose-plans-to-co-found-a-fro]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]]
+**Canonical:** [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back]]
 <!-- graph:end -->

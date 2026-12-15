@@ -1,22 +1,53 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 6051
+member_count: 6082
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 6051 connected article(s).
+> Auto-generated topic hub. 6082 connected article(s).
 
+- `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
+- `2026-12-14` [[2026-12-14-unsealed-filings-detail-meta-s-project-vellum-plan-to-scan-u|Unsealed filings detail Meta's "Project Vellum" plan to scan up to 20 million books for AI]]
+- `2026-12-14` [[2026-12-14-south-korea-launches-free-government-backed-ai-for-all-servi|South Korea launches free, government-backed "AI for All" service built on domestic models]]
+- `2026-12-14` [[2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu|South Korea launches a free national AI service as Meta's Muse passes 460,000 daily Korean users]]
+- `2026-12-14` [[2026-12-14-openai-pitches-gpt-6-3-astra-as-a-rebound-and-lines-up-more|OpenAI pitches GPT-6.3 Astra as a rebound and lines up more Texas data-center sites]]
+- `2026-12-14` [[2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff|Meta's WhatsApp block on third-party AI assistants takes effect today]]
+- `2026-12-14` [[2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param|Huawei forecasts tenfold Ascend growth and 10-trillion-parameter Chinese models in 2027]]
+- `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-14` [[2026-12-14-apple-plans-a-major-private-cloud-compute-server-upgrade-in|Apple plans a major Private Cloud Compute server upgrade in 2027]]
+- `2026-12-14` [[2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b|Anthropic's first lockup expiry nears as Wall Street turns bullish and OpenAI's secondary market cools]]
+- `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]
+- `2026-12-13` [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin|OpenAI's Revenue Wobble, a New Leaderboard Leader, and Mounting Pressure for AI Oversight]]
+- `2026-12-13` [[2026-12-13-on-cbs-s-face-the-nation-minneapolis-fed-president-neel-kash|On CBS’s “Face the Nation,” Minneapolis Fed President Neel Kashkari said he sees no signs the AI boom is a complete bubble, pointing to real productivity gains that distinguish it from dot-com speculation. He expects some short-term misinvestment and “hiccups.” His comments come as Nvidia trades near 2026 lows and markets brace for Oracle’s earnings this week.]]
+- `2026-12-13` [[2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve|Microsoft AI CEO Mustafa Suleyman said the race to build ever-more-powerful AI is driven by distrust among tech leaders, calling it “a basic, stupid, frankly, male, competitive paranoia.” The remarks extend his recent public sparring with Dario Amodei over how lab leaders frame AI risk.]]
+- `2026-12-13` [[2026-12-13-meta-s-muse-growth-cools-but-retention-holds-as-israel-moves|Meta's Muse growth cools but retention holds, as Israel moves to stop Meta's WhatsApp ban on rival agents]]
+- `2026-12-13` [[2026-12-13-marktechpost-breaks-down-alphafold-kinome-deepmind-s-model-f|MarkTechPost breaks down AlphaFold Kinome, DeepMind’s model for mapping kinase signaling]]
+- `2026-12-13` [[2026-12-13-claude-duet-can-now-buy-physical-goods-as-gemini-notebook-mo|Claude Duet can now buy physical goods as Gemini Notebook moves to Gemini 4]]
+- `2026-12-13` [[2026-12-13-china-s-leaders-warn-of-a-us-ai-bust-as-domestic-internet-gi|China's leaders warn of a US AI bust as domestic internet giants plan $343B in AI spending]]
+- `2026-12-13` [[2026-12-13-azure-storage-outage-disrupts-a-dozen-dependent-microsoft-se|Azure Storage outage disrupts a dozen dependent Microsoft services]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-13` [[2026-12-13-amodei-tells-60-minutes-no-anthropic-model-is-too-dangerous|Amodei tells 60 Minutes no Anthropic model is too dangerous to release, though "we don't know" how they work]]
+- `2026-12-12` [[2026-12-12-wsj-openai-missed-most-of-its-november-revenue-targets-as-gr|WSJ: OpenAI missed most of its November revenue targets as growth slowed sharply]]
+- `2026-12-12` [[2026-12-12-virginia-gov-abigail-spanberger-proposed-a-six-bill-2027-ai|Virginia Gov. Abigail Spanberger proposed a six-bill 2027 AI package that would give the state emergency authority to restrict compute for dangerous AI models, with fines of up to $1 million a day for violators. The proposal joins California Gov. Gavin Newsom’s directive for state agencies to prepare added safeguards for powerful AI systems.]]
 - `2026-12-12` [[2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal|Texas Regulators Approve Amazon's 1,200 MW Data Center Deal at the Comanche Peak Nuclear Plant]]
 - `2026-12-12` [[2026-12-12-pentagon-s-genai-mil-users-built-more-than-600-000-ai-agents|Pentagon's GenAI.mil Users Built More Than 600,000 AI Agents in the Platform's First Year, Google Says]]
 - `2026-12-12` [[2026-12-12-openai-s-asia-pacific-head-kiran-mani-exits-less-than-six-mo|OpenAI's Asia-Pacific Head Kiran Mani Exits Less Than Six Months After Joining]]
 - `2026-12-12` [[2026-12-12-openai-to-finalize-ai-computing-and-data-center-investment-r|OpenAI to Finalize AI Computing and Data Center Investment Roadmap in Telangana]]
+- `2026-12-12` [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target|OpenAI reportedly missed most of its November revenue targets as enterprise sales stalled]]
+- `2026-12-12` [[2026-12-12-independent-evals-put-gpt-6-3-astra-first-but-its-gains-are|Independent evals put GPT-6.3 Astra first, but its gains are uneven]]
+- `2026-12-12` [[2026-12-12-google-reportedly-pauses-work-with-data-labeling-supplier-me|Google reportedly pauses work with data-labeling supplier Mercor]]
+- `2026-12-12` [[2026-12-12-google-reportedly-pauses-work-with-data-labeling-startup-mer|Google reportedly pauses work with data-labeling startup Mercor]]
+- `2026-12-12` [[2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar|Google pauses work with Mercor as a study maps the labs' shared reliance on a few data suppliers]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
 - `2026-12-12` [[2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export|Daniela Amodei Says Anthropic Still Backs China Chip Export Controls Despite Nvidia's $10 Billion Investment]]
+- `2026-12-12` [[2026-12-12-china-s-leadership-flags-ai-bust-risk-citing-exposure-to-a-u|China's leadership flags AI-bust risk, citing exposure to a US spending reversal]]
 - `2026-12-12` [[2026-12-12-baidu-github-edits-point-to-a-hidden-cluster-of-6-144-export|Baidu GitHub Edits Point to a Hidden Cluster of 6,144 Export-Restricted Nvidia B300 GPUs]]
 - `2026-12-12` [[2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo|Anthropic's Claude Duet Work Agent Gains Apple CarPlay Support]]
 - `2026-12-12` [[2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c|Anthropic Tests Merging Chat and Claude Code Into a Single Composer in the Claude Desktop App]]
 - `2026-12-12` [[2026-12-12-ant-group-pledges-to-step-up-frontier-ai-investment-in-hong|Ant Group Pledges to Step Up Frontier AI Investment in Hong Kong as It Co-Hosts an Outdoor Robotics Challenge]]
+- `2026-12-12` [[2026-12-12-ai-debt-boom-cools-hyperscaler-bond-sales-slow-and-oracle-de|AI debt boom cools: hyperscaler bond sales slow, and Oracle default swaps imply 29% odds]]
 - `2026-12-11` [[2026-12-11-zoox-co-founder-s-hyprlabs-unveils-roobot-delivery-robot-wit|Zoox Co-Founder’s Hyprlabs Unveils Roobot Delivery Robot With No Customer Delivery Fees]]
 - `2026-12-11` [[2026-12-11-wsj-openai-missed-a-product-revenue-goal-by-42-and-is-bettin|WSJ: OpenAI Missed a Product Revenue Goal by 42% and Is Betting on New Models to Revive Growth]]
 - `2026-12-11` [[2026-12-11-spacex-builds-a-64-foot-sound-wall-around-the-power-plant-fe|SpaceX Builds a 64-Foot Sound Wall Around the Power Plant Feeding Its Colossus Data Centers]]

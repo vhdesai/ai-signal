@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-26-sarvam-ai-releases-saaras-v4-speech-to-text-model-for-indian
-- 2026-12-03-december-3-2026-microsoft-ai
 - 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech
+- 2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear
 - 2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te
 - 2026-04-03-microsoft-s-mai-superintelligence-team-led-by-ceo-mustafa-su
 embedding_id: 2026-09-26-sarvam-ai-releases-saaras-v4-covering-all-22-scheduled-india
@@ -38,5 +38,5 @@ Sarvam AI launched Saaras V4, an encoder-decoder speech-recognition system cover
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-26-sarvam-ai-releases-saaras-v4-speech-to-text-model-for-indian]] · [[2026-12-03-december-3-2026-microsoft-ai]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]] · [[2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te]] · [[2026-04-03-microsoft-s-mai-superintelligence-team-led-by-ceo-mustafa-su]]
+**Related:** [[2026-09-26-sarvam-ai-releases-saaras-v4-speech-to-text-model-for-indian]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]] · [[2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear]] · [[2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te]] · [[2026-04-03-microsoft-s-mai-superintelligence-team-led-by-ceo-mustafa-su]]
 <!-- graph:end -->

@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data
+- 2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top
 - 2026-09-23-dueling-price-cuts-land-days-after-both-ceos-called-for-a-sl
 - 2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe
 - 2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu
@@ -39,5 +40,5 @@ The Decoder, citing The Information, reports aggressive OpenAI discounts attract
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-09-23-dueling-price-cuts-land-days-after-both-ceos-called-for-a-sl]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]] · [[2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu]]
+**Related:** [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top]] · [[2026-09-23-dueling-price-cuts-land-days-after-both-ceos-called-for-a-sl]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]] · [[2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu]]
 <!-- graph:end -->

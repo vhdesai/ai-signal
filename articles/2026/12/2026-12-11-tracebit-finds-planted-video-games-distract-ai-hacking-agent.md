@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim
+- 2026-12-12-video-game-lures-derail-ai-hacking-agents-in-a-tracebit-expe
+- 2026-12-13-tracebit-finds-decoy-video-games-slow-offensive-ai-agents
 - 2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply
-- 2026-09-11-ai-agents-breached-395-organizations-across-48-countries-in
-- 2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder
-- 2026-07-29-openai-rogue-test-agent-used-exposed-credentials-across-four
 embedding_id: 2026-12-11-tracebit-finds-planted-video-games-distract-ai-hacking-agent
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Security firm Tracebit gave seven frontier AI attack agents, including GPT-6 Ast
 
 **Entities:** [[Amazon]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]] · [[2026-09-11-ai-agents-breached-395-organizations-across-48-countries-in]] · [[2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder]] · [[2026-07-29-openai-rogue-test-agent-used-exposed-credentials-across-four]]
+**Related:** [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim]] · [[2026-12-12-video-game-lures-derail-ai-hacking-agents-in-a-tracebit-expe]] · [[2026-12-13-tracebit-finds-decoy-video-games-slow-offensive-ai-agents]] · [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]]
 <!-- graph:end -->

@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk
+- 2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed
 - 2026-08-06-how-dario-amodei-spread-anthropic-s-religion-and-angered-riv
 - 2026-05-04-jensen-huang-pushes-back-on-dario-amodei-s-ai-doom-predictio
 - 2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but
@@ -40,5 +41,5 @@ Meta’s chief AI scientist Yann LeCun called Anthropic CEO Dario Amodei "delude
 
 **Entities:** [[Anthropic]] · [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk]] · [[2026-08-06-how-dario-amodei-spread-anthropic-s-religion-and-angered-riv]] · [[2026-05-04-jensen-huang-pushes-back-on-dario-amodei-s-ai-doom-predictio]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]]
+**Related:** [[2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk]] · [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed]] · [[2026-08-06-how-dario-amodei-spread-anthropic-s-religion-and-angered-riv]] · [[2026-05-04-jensen-huang-pushes-back-on-dario-amodei-s-ai-doom-predictio]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]]
 <!-- graph:end -->

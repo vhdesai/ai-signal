@@ -1,14 +1,18 @@
 ---
 type: entity-hub
 hub: IBM
-member_count: 277
+member_count: 281
 ---
 
 # IBM
 
-> Auto-generated entity hub. 277 connected article(s).
+> Auto-generated entity hub. 281 connected article(s).
 
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
 - `2026-12-12` [[2026-12-12-vance-warns-ceos-of-an-anti-ai-revolution-unless-workers-sha|Vance Warns CEOs of an Anti-AI 'Revolution' Unless Workers Share in Superintelligence Gains]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-11` [[2026-12-11-ibm-and-aws-sign-five-year-pact-to-open-an-asia-pacific-ai-c|IBM and AWS Sign Five-Year Pact to Open an Asia-Pacific AI Centre of Excellence]]
 - `2026-12-11` [[2026-12-11-amd-s-moat-project-uses-ai-agents-to-port-cuda-programs-to-r|AMD’s MOAT Project Uses AI Agents to Port CUDA Programs to ROCm, With 127 Ports Completed]]
 - `2026-12-10` [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving|MIT’s AlgoPilot helps LLMs choose the right problem-solving strategy for complex planning and optimization]]

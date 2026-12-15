@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri
 - 2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp
+- 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
 - 2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th
 - 2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-assisted
-- 2026-12-05-clay-institute-holds-off-on-millennium-prize-money-for-the-c
 embedding_id: 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Anthropic mathematician Levent Alpöge released a proof of the 167-year-old Riem
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp]] · [[2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th]] · [[2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-assisted]] · [[2026-12-05-clay-institute-holds-off-on-millennium-prize-money-for-the-c]]
+**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th]] · [[2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-assisted]]
 <!-- graph:end -->

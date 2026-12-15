@@ -1,13 +1,25 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1159
+member_count: 1171
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1159 connected article(s).
+> Auto-generated entity hub. 1171 connected article(s).
 
+- `2026-12-14` [[2026-12-14-unsealed-filings-detail-meta-s-project-vellum-plan-to-scan-u|Unsealed filings detail Meta's "Project Vellum" plan to scan up to 20 million books for AI]]
+- `2026-12-14` [[2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu|South Korea launches a free national AI service as Meta's Muse passes 460,000 daily Korean users]]
+- `2026-12-14` [[2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff|Meta's WhatsApp block on third-party AI assistants takes effect today]]
+- `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-13` [[2026-12-13-meta-s-muse-growth-cools-but-retention-holds-as-israel-moves|Meta's Muse growth cools but retention holds, as Israel moves to stop Meta's WhatsApp ban on rival agents]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula|Berkeley-led AISLE study finds AI "scientists" that ace simulations fail in real labs]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-13` [[2026-12-13-an-11-hour-azure-storage-failure-and-a-meta-outage-both-inte|An 11-hour Azure Storage failure and a Meta outage, both internal faults, expose cloud concentration risk]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-11` [[2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to|OpenAI pushes the reveal of its Jony Ive-designed device to 2027]]
 - `2026-12-11` [[2026-12-11-meta-s-muse-ai-agent-tops-app-charts-in-five-major-european|Meta’s Muse AI Agent Tops App Charts in Five Major European Markets]]
 - `2026-12-11` [[2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai|Meta closes the WhatsApp Business API to general-purpose AI assistants from Dec. 14]]

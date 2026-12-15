@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
 - 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
-- 2026-05-25-alphaproof-nexus-verified-lean-proofs-at-few-hundred-dollar
 embedding_id: 2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Princeton and IAS mathematicians Bhargav Bhatt and János Kollár posted Lean co
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-05-25-alphaproof-nexus-verified-lean-proofs-at-few-hundred-dollar]]
+**Related:** [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]]
 <!-- graph:end -->

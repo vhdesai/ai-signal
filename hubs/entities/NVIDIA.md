@@ -1,17 +1,33 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2185
+member_count: 2201
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2185 connected article(s).
+> Auto-generated entity hub. 2201 connected article(s).
 
+- `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei|DeepSeek ships V4.1-Flash-1214, trained on Nvidia and Huawei chips, as Huawei forecasts a tenfold Ascend ramp]]
+- `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para|DeepSeek releases V4.1-Flash-1214 with Computer Use and parallel tool calls]]
+- `2026-12-14` [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim|Chip-export pressure builds before Lutnick's Thursday testimony, from a one-millisecond test to a Hawley bill]]
+- `2026-12-13` [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro|The Miami G20 becomes a test for AI rules as Albanese confronts lab chiefs and US–China safety talks stall]]
+- `2026-12-13` [[2026-12-13-raimondo-accuses-lutnick-of-dereliction-of-duty-over-nvidia|Raimondo accuses Lutnick of "dereliction of duty" over Nvidia chip export controls]]
+- `2026-12-13` [[2026-12-13-on-cbs-s-face-the-nation-minneapolis-fed-president-neel-kash|On CBS’s “Face the Nation,” Minneapolis Fed President Neel Kashkari said he sees no signs the AI boom is a complete bubble, pointing to real productivity gains that distinguish it from dot-com speculation. He expects some short-term misinvestment and “hiccups.” His comments come as Nvidia trades near 2026 lows and markets brace for Oracle’s earnings this week.]]
+- `2026-12-13` [[2026-12-13-nvidia-s-nanolize-has-coding-agents-rebuild-bloated-codebase|Nvidia's nanolize has coding agents rebuild bloated codebases from scratch]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-c4ads-says-megaspeed-is-just-the-tip-of-the-iceberg-in-ai-ch|C4ADS says Megaspeed is "just the tip of the iceberg" in AI-chip diversion]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
 - `2026-12-12` [[2026-12-12-us-china-ai-safety-talks-stall-over-new-chip-export-curbs-ah|US-China AI Safety Talks Stall Over New Chip Export Curbs Ahead of Trump-Xi Meeting in Miami]]
+- `2026-12-12` [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex|The AI debt boom cools: Oracle default odds jump, CoreWeave exits the Nasdaq-100 and Dell slides]]
 - `2026-12-12` [[2026-12-12-reuters-alice-huang-kept-running-megaspeed-s-business-throug|Reuters: Alice Huang Kept Running Megaspeed's Business Through a Shanghai Affiliate for Months After Leaving]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
 - `2026-12-12` [[2026-12-12-frontier-ai-moves-toward-state-oversight-as-gpt-6-3-astra-sh|Frontier AI moves toward state oversight as GPT-6.3 Astra ships]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-12` [[2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export|Daniela Amodei Says Anthropic Still Backs China Chip Export Controls Despite Nvidia's $10 Billion Investment]]
+- `2026-12-12` [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s|Baidu logs hint at a 6,144-GPU Nvidia B300 cluster as SMIC says China's chip gap with TSMC has widened]]
+- `2026-12-12` [[2026-12-12-baidu-bug-report-points-to-a-6-144-gpu-nvidia-b300-cluster|Baidu bug report points to a 6,144-GPU Nvidia B300 cluster]]
 - `2026-12-12` [[2026-12-12-baidu-github-edits-point-to-a-hidden-cluster-of-6-144-export|Baidu GitHub Edits Point to a Hidden Cluster of 6,144 Export-Restricted Nvidia B300 GPUs]]
 - `2026-12-11` [[2026-12-11-trump-s-role-in-huang-s-reinstatement-draws-scrutiny-as-maxi|Trump’s Role in Huang’s Reinstatement Draws Scrutiny as Maxine Waters Demands Investigation]]
 - `2026-12-11` [[2026-12-11-open-weight-ai-safety-lags-its-adoption-as-ai-doom-prep-spre|Open-weight AI safety lags its adoption as AI doom prep spreads among rank-and-file tech workers]]

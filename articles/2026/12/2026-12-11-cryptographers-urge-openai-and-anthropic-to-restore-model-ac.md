@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re
+- 2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a
 - 2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai
 - 2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette
-- 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
-- 2026-12-04-ft-openai-and-anthropic-model-weight-security-rated-at-or-be
 embedding_id: 2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac
 event_name: ''
 ---
@@ -40,5 +40,5 @@ A group of cryptography researchers, 77 when the letter was released and more th
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai]] · [[2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-04-ft-openai-and-anthropic-model-weight-security-rated-at-or-be]]
+**Related:** [[2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re]] · [[2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a]] · [[2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai]] · [[2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette]]
 <!-- graph:end -->

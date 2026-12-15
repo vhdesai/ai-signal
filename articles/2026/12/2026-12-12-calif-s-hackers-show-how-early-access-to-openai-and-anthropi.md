@@ -22,8 +22,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back
 - 2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur
-- 2026-04-30-breakingopenai-restricts-access-to-cyber-model-after-dissing
 embedding_id: 2026-12-12-calif-s-hackers-show-how-early-access-to-openai-and-anthropi
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Business Insider profiled Calif, a cybersecurity startup led by Thai Duong that 
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-04-30-breakingopenai-restricts-access-to-cyber-model-after-dissing]]
+**Related:** [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]]
 <!-- graph:end -->

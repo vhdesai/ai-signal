@@ -1,13 +1,18 @@
 ---
 type: entity-hub
 hub: Apple
-member_count: 647
+member_count: 652
 ---
 
 # Apple
 
-> Auto-generated entity hub. 647 connected article(s).
+> Auto-generated entity hub. 652 connected article(s).
 
+- `2026-12-14` [[2026-12-14-apple-plans-a-major-private-cloud-compute-server-upgrade-in|Apple plans a major Private Cloud Compute server upgrade in 2027]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-12` [[2026-12-12-anthropic-s-claude-duet-work-agent-gains-apple-carplay-suppo|Anthropic's Claude Duet Work Agent Gains Apple CarPlay Support]]
 - `2026-12-11` [[2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to|OpenAI pushes the reveal of its Jony Ive-designed device to 2027]]
 - `2026-12-11` [[2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int|OpenAI Pushes First Look at Its Jony Ive-Designed Device Into 2027]]

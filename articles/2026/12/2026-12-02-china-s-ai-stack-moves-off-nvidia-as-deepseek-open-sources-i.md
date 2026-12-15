@@ -28,6 +28,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua
+- 2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei
 - 2026-05-05-deepseek-s-upcoming-v4-model-widely-anticipated-as-a-follow
 embedding_id: 2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i
 event_name: ''
@@ -42,5 +43,5 @@ DeepSeek released DeepInfer under Apache 2.0, the production code it uses to ser
 
 **Entities:** [[Alibaba]] · [[ByteDance]] · [[DeepSeek]] · [[Huawei]] · [[NVIDIA]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua]] · [[2026-05-05-deepseek-s-upcoming-v4-model-widely-anticipated-as-a-follow]]
+**Related:** [[2026-12-02-deepseek-open-sources-its-production-inference-stack-for-hua]] · [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei]] · [[2026-05-05-deepseek-s-upcoming-v4-model-widely-anticipated-as-a-follow]]
 <!-- graph:end -->

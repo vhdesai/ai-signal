@@ -1,14 +1,20 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 937
+member_count: 943
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 937 connected article(s).
+> Auto-generated entity hub. 943 connected article(s).
 
+- `2026-12-13` [[2026-12-13-tracebit-finds-decoy-video-games-slow-offensive-ai-agents|Tracebit finds decoy video games slow offensive AI agents]]
+- `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
+- `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-12` [[2026-12-12-video-game-lures-derail-ai-hacking-agents-in-a-tracebit-expe|Video-game lures derail AI hacking agents in a Tracebit experiment]]
 - `2026-12-12` [[2026-12-12-texas-regulators-approve-amazon-s-1-200-mw-data-center-deal|Texas Regulators Approve Amazon's 1,200 MW Data Center Deal at the Comanche Peak Nuclear Plant]]
+- `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
+- `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-11` [[2026-12-11-tracebit-finds-planted-video-games-distract-ai-hacking-agent|Tracebit Finds Planted Video Games Distract AI Hacking Agents and Trip Decoy Credentials]]
 - `2026-12-11` [[2026-12-11-ibm-and-aws-sign-five-year-pact-to-open-an-asia-pacific-ai-c|IBM and AWS Sign Five-Year Pact to Open an Asia-Pacific AI Centre of Excellence]]
 - `2026-12-11` [[2026-12-11-google-cloud-hires-netapp-s-ashish-dhawan-to-lead-ai-go-to-m|Google Cloud Hires NetApp’s Ashish Dhawan to Lead AI Go-to-Market]]
