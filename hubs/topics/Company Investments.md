@@ -1,13 +1,20 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1563
+member_count: 1570
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1563 connected article(s).
+> Auto-generated topic hub. 1570 connected article(s).
 
+- `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
+- `2026-12-15` [[2026-12-15-nscale-discussed-a-google-investment-tied-to-buying-google-t|Nscale discussed a Google investment tied to buying Google TPUs]]
+- `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-14` [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg|Perplexity hits a $35 billion valuation as security lab Irregular and Menlo Ventures raise big]]
+- `2026-12-14` [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f|Google's free Gemini agent turns consumer AI agents into a four-horse race]]
+- `2026-12-14` [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic|Cloudflare lands an $8.6 billion AI compute deal as Anthropic leases Sydney capacity and Mistral taps state-backed debt]]
+- `2026-12-14` [[2026-12-14-capital-watch-menlo-targets-a-2b-growth-fund-as-anthropic-s|Capital watch: Menlo targets a $2B growth fund as Anthropic's first lockup expires]]
 - `2026-12-14` [[2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b|Anthropic's first lockup expiry nears as Wall Street turns bullish and OpenAI's secondary market cools]]
 - `2026-12-12` [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target|OpenAI reportedly missed most of its November revenue targets as enterprise sales stalled]]
 - `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]

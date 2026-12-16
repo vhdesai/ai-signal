@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-08-27-u-s-weighs-broader-semiconductor-tariff-regime-covering-serv
 - 2026-10-10-ai-data-center-buildout-is-increasing-u-s-reliance-on-import
 - 2026-08-27-u-s-weighs-a-broader-semiconductor-tariff-regime-covering-se
+- 2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act
 - 2026-08-28-washington-weighs-extending-chip-tariffs-to-servers-and-fini
-- 2026-09-22-opinion-why-america-s-ai-dream-is-failing-to-launch-130b-of
 embedding_id: 2026-08-08-ai-data-center-imports-are-largely-exempt-from-us-tariffs
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Bloomberg argues the AI buildout has been quietly insulated from Trump-era prote
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-27-u-s-weighs-broader-semiconductor-tariff-regime-covering-serv]] · [[2026-10-10-ai-data-center-buildout-is-increasing-u-s-reliance-on-import]] · [[2026-08-27-u-s-weighs-a-broader-semiconductor-tariff-regime-covering-se]] · [[2026-08-28-washington-weighs-extending-chip-tariffs-to-servers-and-fini]] · [[2026-09-22-opinion-why-america-s-ai-dream-is-failing-to-launch-130b-of]]
+**Related:** [[2026-08-27-u-s-weighs-broader-semiconductor-tariff-regime-covering-serv]] · [[2026-10-10-ai-data-center-buildout-is-increasing-u-s-reliance-on-import]] · [[2026-08-27-u-s-weighs-a-broader-semiconductor-tariff-regime-covering-se]] · [[2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act]] · [[2026-08-28-washington-weighs-extending-chip-tariffs-to-servers-and-fini]]
 <!-- graph:end -->

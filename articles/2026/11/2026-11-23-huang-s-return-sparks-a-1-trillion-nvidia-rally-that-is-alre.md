@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab
+- 2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs
 - 2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a
 - 2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke
-- 2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins
 embedding_id: 2026-11-23-huang-s-return-sparks-a-1-trillion-nvidia-rally-that-is-alre
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Nvidia shares jumped about 31% on Monday, their best day since 2003, adding roug
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]] · [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a]] · [[2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke]] · [[2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins]]
+**Related:** [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]] · [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a]] · [[2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke]]
 <!-- graph:end -->

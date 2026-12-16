@@ -24,10 +24,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-deepseek-releases-v4-1-flash-1214-as-mit-licensed-open-weigh
 - 2026-10-19-deepseek-is-helping-shape-huawei-s-future-ai-processors
 - 2026-05-01-deepseek-v4-reshapes-chinese-ai-compute-demand-on-huawei-asc
 - 2026-07-31-deepseek-moves-agent-focused-v4-flash-api-into-public-beta
-- 2026-05-09-a-community-driven-open-source-project-released-a-metal-base
 embedding_id: 2026-05-09-deepseek-tui-terminal-based-programming-agent-for-deepseek-v
 event_name: ''
 ---
@@ -41,5 +41,5 @@ An open-source developer released DeepSeek-TUI, a terminal user interface that i
 
 **Entities:** [[DeepSeek]] · [[Huawei]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-19-deepseek-is-helping-shape-huawei-s-future-ai-processors]] · [[2026-05-01-deepseek-v4-reshapes-chinese-ai-compute-demand-on-huawei-asc]] · [[2026-07-31-deepseek-moves-agent-focused-v4-flash-api-into-public-beta]] · [[2026-05-09-a-community-driven-open-source-project-released-a-metal-base]]
+**Related:** [[2026-12-14-deepseek-releases-v4-1-flash-1214-as-mit-licensed-open-weigh]] · [[2026-10-19-deepseek-is-helping-shape-huawei-s-future-ai-processors]] · [[2026-05-01-deepseek-v4-reshapes-chinese-ai-compute-demand-on-huawei-asc]] · [[2026-07-31-deepseek-moves-agent-focused-v4-flash-api-into-public-beta]]
 <!-- graph:end -->

@@ -1,13 +1,18 @@
 ---
 type: entity-hub
 hub: Alibaba
-member_count: 552
+member_count: 557
 ---
 
 # Alibaba
 
-> Auto-generated entity hub. 552 connected article(s).
+> Auto-generated entity hub. 557 connected article(s).
 
+- `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us|Nvidia pauses China shipments of AI chips that still meet US export rules]]
+- `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip|Nvidia halts China shipments of its export-compliant AI chips]]
+- `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la|Nvidia halts China shipments of export-compliant chips as lawmakers turn on US data vendors]]
+- `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
 - `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
 - `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
 - `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]

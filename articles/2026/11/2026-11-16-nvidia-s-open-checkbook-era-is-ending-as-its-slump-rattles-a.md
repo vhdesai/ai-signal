@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-11-17-kress-faces-her-first-nvidia-earnings-call-as-the-ai-trade-s
 - 2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a
 - 2026-11-20-nvidia-sinks-14-on-a-reported-sec-accounting-probe-extending
+- 2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi
 - 2026-11-20-nvidia-sinks-14-on-a-reported-sec-accounting-probe-as-its-go
-- 2026-08-25-nvidia-q2-fy27-earnings-land-today-as-the-ai-boom-s-scorecar
 embedding_id: 2026-11-16-nvidia-s-open-checkbook-era-is-ending-as-its-slump-rattles-a
 event_name: ''
 ---
@@ -43,5 +43,5 @@ The Wall Street Journal reports Kress is expected to rein in the deals through w
 
 **Entities:** [[NVIDIA]] · [[Samsung]] · [[TSMC]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-17-kress-faces-her-first-nvidia-earnings-call-as-the-ai-trade-s]] · [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a]] · [[2026-11-20-nvidia-sinks-14-on-a-reported-sec-accounting-probe-extending]] · [[2026-11-20-nvidia-sinks-14-on-a-reported-sec-accounting-probe-as-its-go]] · [[2026-08-25-nvidia-q2-fy27-earnings-land-today-as-the-ai-boom-s-scorecar]]
+**Related:** [[2026-11-17-kress-faces-her-first-nvidia-earnings-call-as-the-ai-trade-s]] · [[2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a]] · [[2026-11-20-nvidia-sinks-14-on-a-reported-sec-accounting-probe-extending]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-11-20-nvidia-sinks-14-on-a-reported-sec-accounting-probe-as-its-go]]
 <!-- graph:end -->

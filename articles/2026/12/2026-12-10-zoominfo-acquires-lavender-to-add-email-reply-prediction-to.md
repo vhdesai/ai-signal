@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-10-cloudflare-s-search-for-agents-gives-websites-a-search-endpo
 - 2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal
-- 2026-12-10-amazon-ses-autonomous-replies-lets-ai-agents-answer-email-co
+- 2026-07-13-aws-ships-a-low-code-ui-for-generative-ai-inference-recommen
 embedding_id: 2026-12-10-zoominfo-acquires-lavender-to-add-email-reply-prediction-to
 event_name: ''
 ---
@@ -36,5 +36,5 @@ ZoomInfo has acquired Lavender, the AI email intelligence company behind an emai
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-12-10-cloudflare-s-search-for-agents-gives-websites-a-search-endpo]] · [[2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal]] · [[2026-12-10-amazon-ses-autonomous-replies-lets-ai-agents-answer-email-co]]
+**Related:** [[2026-12-10-cloudflare-s-search-for-agents-gives-websites-a-search-endpo]] · [[2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal]] · [[2026-07-13-aws-ships-a-low-code-ui-for-generative-ai-inference-recommen]]
 <!-- graph:end -->

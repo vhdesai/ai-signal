@@ -1,22 +1,35 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 4251
+member_count: 4264
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 4251 connected article(s).
+> Auto-generated topic hub. 4264 connected article(s).
 
+- `2026-12-15` [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh|OpenAI claims a proof of Beal's conjecture as Nature asks whether AI has taken over mathematics]]
+- `2026-12-15` [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu|New usage data shows AI lifting productivity in exposed industries as the gap between firms widens]]
+- `2026-12-15` [[2026-12-15-interconnects-hugging-face-downloads-are-becoming-a-muddled|Interconnects: Hugging Face downloads are becoming a muddled measure of open-model adoption]]
+- `2026-12-15` [[2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as|Genmo's Mochi 2 world model simulates and controls robots as ByteDance ships Seed3D 3.0]]
+- `2026-12-15` [[2026-12-15-anthropic-economic-index-undercurrents-productivity-gains-in|Anthropic Economic Index "Undercurrents": productivity gains in AI-exposed industries, no visible job hit yet]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
 - `2026-12-14` [[2026-12-14-training-on-face-geometry-not-millions-of-photos-yields-more|Training on face geometry, not millions of photos, yields more human-like face perception]]
+- `2026-12-14` [[2026-12-14-stanford-hai-recaps-six-2026-seminars-from-world-model-gover|Stanford HAI recaps six 2026 seminars, from world-model governance to AI and nuclear deterrence]]
 - `2026-12-14` [[2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of|OpenAI posts 12 AI-generated manuscripts claiming proofs of the abc conjecture and extended Riemann hypothesis]]
+- `2026-12-14` [[2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth|Nature: OpenAI's maths claims stun researchers, and asks whether AI has taken over mathematics]]
 - `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-google-moves-gemini-live-onto-gemini-4-live-claiming-3x-fast|Google moves Gemini Live onto Gemini 4 Live, claiming 3x faster voice responses]]
 - `2026-12-14` [[2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof|Follow-up: mathematicians weigh OpenAI's 12 AI-written proof manuscripts]]
 - `2026-12-14` [[2026-12-14-face-geometry-training-yields-more-human-like-face-perceptio|Face-geometry training yields more human-like face perception in neural networks]]
 - `2026-12-14` [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei|DeepSeek ships V4.1-Flash-1214, trained on Nvidia and Huawei chips, as Huawei forecasts a tenfold Ascend ramp]]
 - `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para|DeepSeek releases V4.1-Flash-1214 with Computer Use and parallel tool calls]]
+- `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-as-mit-licensed-open-weigh|DeepSeek releases V4.1-Flash-1214 as MIT-licensed open weights with desktop computer use]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-dean-of-mit-s-schwarzman-co|Dan Huttenlocher to step down as dean of MIT's Schwarzman College of Computing]]
 - `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
+- `2026-12-14` [[2026-12-14-berkeley-brings-30-papers-to-ieee-cdc-2026-including-data-ce|Berkeley brings 30 papers to IEEE CDC 2026, including data-center–grid control work]]
+- `2026-12-14` [[2026-12-14-bair-shared-rosetta-neurons-become-more-specialized-as-model|BAIR: shared "Rosetta" neurons become more specialized as models scale]]
 - `2026-12-13` [[2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft|UK Prime Minister Burnham takes AI Security Institute draft standards to the G20, seeking a 2027 deal on human control of AI]]
 - `2026-12-13` [[2026-12-13-tracebit-finds-decoy-video-games-slow-offensive-ai-agents|Tracebit finds decoy video games slow offensive AI agents]]
 - `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]

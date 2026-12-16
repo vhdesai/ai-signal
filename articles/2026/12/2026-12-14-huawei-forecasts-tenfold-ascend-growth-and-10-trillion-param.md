@@ -19,11 +19,9 @@ themes:
 - company-storylines
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202
-- 2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a
+dedupe_status: duplicate
+canonical_article_id: 2026-12-14-huawei-expects-ascend-ai-chip-shipments-to-grow-tenfold-over
+related_article_ids: []
 embedding_id: 2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param
 event_name: ''
 ---
@@ -37,5 +35,5 @@ Huawei says Ascend accelerator shipments passed 1 million units in 2026 and expe
 
 **Entities:** [[Huawei]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202]] · [[2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a]]
+**Canonical:** [[2026-12-14-huawei-expects-ascend-ai-chip-shipments-to-grow-tenfold-over]]
 <!-- graph:end -->

@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r
 - 2026-12-10-gemini-in-chrome-can-now-apply-saved-skills-automatically-an
+- 2026-12-14-google-moves-gemini-live-onto-gemini-4-live-claiming-3x-fast
 - 2026-06-24-google-builds-computer-use-into-gemini-3-5-flash
 - 2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m
-- 2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar
 embedding_id: 2026-12-03-gemini-api-lets-developers-change-an-agent-s-rules-and-tools
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A new preview feature in the Gemini API lets apps add instructions and turn tool
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r]] · [[2026-12-10-gemini-in-chrome-can-now-apply-saved-skills-automatically-an]] · [[2026-06-24-google-builds-computer-use-into-gemini-3-5-flash]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar]]
+**Related:** [[2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r]] · [[2026-12-10-gemini-in-chrome-can-now-apply-saved-skills-automatically-an]] · [[2026-12-14-google-moves-gemini-live-onto-gemini-4-live-claiming-3x-fast]] · [[2026-06-24-google-builds-computer-use-into-gemini-3-5-flash]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]]
 <!-- graph:end -->

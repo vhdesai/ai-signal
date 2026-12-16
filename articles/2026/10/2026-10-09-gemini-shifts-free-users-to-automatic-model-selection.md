@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-27-gemini-3-5-flash-reaches-general-availability-as-default-ai
+- 2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents
 - 2026-05-21-google-i-o-2026-turns-gemini-into-an-agent-platform
 - 2026-05-19-google-releases-gemini-3-5-flash-agent-optimized-efficiency
 - 2026-07-30-google-connects-gemini-spark-to-chrome-for-autonomous-web-er
@@ -38,5 +39,5 @@ Google is moving free Gemini users to automatic model selection, generally routi
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-27-gemini-3-5-flash-reaches-general-availability-as-default-ai]] · [[2026-05-21-google-i-o-2026-turns-gemini-into-an-agent-platform]] · [[2026-05-19-google-releases-gemini-3-5-flash-agent-optimized-efficiency]] · [[2026-07-30-google-connects-gemini-spark-to-chrome-for-autonomous-web-er]]
+**Related:** [[2026-05-27-gemini-3-5-flash-reaches-general-availability-as-default-ai]] · [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents]] · [[2026-05-21-google-i-o-2026-turns-gemini-into-an-agent-platform]] · [[2026-05-19-google-releases-gemini-3-5-flash-agent-optimized-efficiency]] · [[2026-07-30-google-connects-gemini-spark-to-chrome-for-autonomous-web-er]]
 <!-- graph:end -->

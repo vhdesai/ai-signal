@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-06-19-openai-hired-dean-ball-the-former-lead-author-of-the-trump-w
 - 2026-06-18-openai-hires-former-white-house-ai-strategist-dean-ball
 - 2026-07-03-trump-administration-will-oppose-a-centralized-us-ai-regulat
+- 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 - 2026-06-20-axios-frames-ai-ceos-as-emerging-geopolitical-actors-after-g
-- 2026-07-26-sam-altman-expected-to-brief-the-white-house-on-openai-s-ai
 embedding_id: 2026-07-19-pentagon-official-blasts-openai-s-dean-ball-over-regulation
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A senior Trump-administration official and a key adviser publicly criticized Ope
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-19-openai-hired-dean-ball-the-former-lead-author-of-the-trump-w]] · [[2026-06-18-openai-hires-former-white-house-ai-strategist-dean-ball]] · [[2026-07-03-trump-administration-will-oppose-a-centralized-us-ai-regulat]] · [[2026-06-20-axios-frames-ai-ceos-as-emerging-geopolitical-actors-after-g]] · [[2026-07-26-sam-altman-expected-to-brief-the-white-house-on-openai-s-ai]]
+**Related:** [[2026-06-19-openai-hired-dean-ball-the-former-lead-author-of-the-trump-w]] · [[2026-06-18-openai-hires-former-white-house-ai-strategist-dean-ball]] · [[2026-07-03-trump-administration-will-oppose-a-centralized-us-ai-regulat]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-06-20-axios-frames-ai-ceos-as-emerging-geopolitical-actors-after-g]]
 <!-- graph:end -->

@@ -1,18 +1,33 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2816
+member_count: 2831
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2816 connected article(s).
+> Auto-generated topic hub. 2831 connected article(s).
 
+- `2026-12-15` [[2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on|federal panel assigned 20 lawsuits from several states to one Arkansas judge for pretrial proceedings. The plaintiffs allege that SpaceX's Grok generated sexual images depicting them as children or adults without consent. Separately, a new UN report identifies 10 areas in which AI could harm children.]]
+- `2026-12-15` [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i|OpenAI asks Washington for a federal AI agency and says it is not pursuing full recursive self-improvement]]
+- `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan|G20 leaders edge toward AI guardrails as Burnham warns a dangerous incident may be "weeks away"]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
+- `2026-12-14` [[2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act|Sen. Hawley introduces the No AI Chips to China Act]]
+- `2026-12-14` [[2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m|Regulators move on consumer AI agents as Florida subpoenas Meta over Muse and Britain forces WhatsApp open]]
+- `2026-12-14` [[2026-12-14-openai-says-it-will-not-pursue-full-recursive-self-improveme|OpenAI says it will not pursue full recursive self-improvement and renames its RSI team]]
 - `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
+- `2026-12-14` [[2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f|NemesIIS fallout widens as attackers lean on an agentic AI framework and a Trump memo flags lagging defenses]]
+- `2026-12-14` [[2026-12-14-microsoft-s-brad-smith-presses-congress-to-pass-ai-safety-la|Microsoft's Brad Smith presses Congress to pass AI safety law in the first half of 2027]]
+- `2026-12-14` [[2026-12-14-g20-leaders-find-early-consensus-on-ai-guardrails-finland-s|G20 leaders find early consensus on AI guardrails; Finland's Stubb warns of catastrophe within six months]]
+- `2026-12-14` [[2026-12-14-florida-subpoenas-meta-over-its-muse-ai-agent-s-access-to-pe|Florida subpoenas Meta over its Muse AI agent's access to personal data]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
+- `2026-12-14` [[2026-12-14-court-filings-detail-meta-s-project-vellum-plan-to-buy-and-s|Court filings detail Meta's “Project Vellum” plan to buy and scan millions of books for AI training]]
 - `2026-12-14` [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim|Chip-export pressure builds before Lutnick's Thursday testimony, from a one-millisecond test to a Hawley bill]]
+- `2026-12-14` [[2026-12-14-at-the-g20-in-miami-carney-calls-ai-driven-cyberattacks-a-cr|At the G20 in Miami, Carney calls AI-driven cyberattacks a “crisis” and presses for guardrails]]
 - `2026-12-14` [[2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie|Albanese presses OpenAI, Anthropic and Google CEOs on frontier-model access for cyber defence at G20]]
 - `2026-12-14` [[2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m|Albanese presses Anthropic, OpenAI and Google chiefs at the Miami G20]]
+- `2026-12-14` [[2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites|AI-run “NemesIIS” attacks hit 80+ US government websites]]
 - `2026-12-13` [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro|The Miami G20 becomes a test for AI rules as Albanese confronts lab chiefs and US–China safety talks stall]]
 - `2026-12-13` [[2026-12-13-raimondo-accuses-lutnick-of-dereliction-of-duty-over-nvidia|Raimondo accuses Lutnick of "dereliction of duty" over Nvidia chip export controls]]
 - `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]

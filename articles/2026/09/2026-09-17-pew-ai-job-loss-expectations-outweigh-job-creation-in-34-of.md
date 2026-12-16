@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-05-26-stanford-hai-2026-ai-index-report-industry-produces-90-of-fr
 - 2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at
 - 2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs
-- 2026-05-22-stanford-ai-index-us-ai-researcher-inflow-drops-89-since-201
+- 2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu
 embedding_id: 2026-09-17-pew-ai-job-loss-expectations-outweigh-job-creation-in-34-of
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Pew's 37-country study, based on 42,151 interviews conducted 8 February to 13 Ma
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale]] · [[2026-05-26-stanford-hai-2026-ai-index-report-industry-produces-90-of-fr]] · [[2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at]] · [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]] · [[2026-05-22-stanford-ai-index-us-ai-researcher-inflow-drops-89-since-201]]
+**Related:** [[2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale]] · [[2026-05-26-stanford-hai-2026-ai-index-report-industry-produces-90-of-fr]] · [[2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at]] · [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]] · [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu]]
 <!-- graph:end -->

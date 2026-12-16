@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-06-30-openai-posted-a-teaser-for-a-physical-codex-device-a-square
 - 2026-06-30-openai-s-developer-account-teased-a-hardware-product-reporte
 - 2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int
+- 2026-12-14-openai-pushes-its-first-hardware-reveal-to-2027-and-sets-up
 - 2026-07-15-openai-launches-a-230-physical-keyboard-for-codex-power-user
-- 2026-06-25-openai-study-97-9-of-staff-now-use-codex-as-the-shift-to-age
 embedding_id: 2026-06-30-openai-teases-its-first-hardware-codex-micro-a-codex-shortcu
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI posted a teaser for Codex Micro — a programmable macro-pad accessory fo
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-06-30-openai-posted-a-teaser-for-a-physical-codex-device-a-square]] · [[2026-06-30-openai-s-developer-account-teased-a-hardware-product-reporte]] · [[2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int]] · [[2026-07-15-openai-launches-a-230-physical-keyboard-for-codex-power-user]] · [[2026-06-25-openai-study-97-9-of-staff-now-use-codex-as-the-shift-to-age]]
+**Related:** [[2026-06-30-openai-posted-a-teaser-for-a-physical-codex-device-a-square]] · [[2026-06-30-openai-s-developer-account-teased-a-hardware-product-reporte]] · [[2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int]] · [[2026-12-14-openai-pushes-its-first-hardware-reveal-to-2027-and-sets-up]] · [[2026-07-15-openai-launches-a-230-physical-keyboard-for-codex-power-user]]
 <!-- graph:end -->

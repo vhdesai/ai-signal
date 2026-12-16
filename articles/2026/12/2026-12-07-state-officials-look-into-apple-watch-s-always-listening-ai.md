@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-apple-pulls-siri-recap-and-live-rewind-from-watchos-27-3-aft
 - 2026-10-18-ai-wearables-run-into-wiretap-law-limits-anthropic-asks-outs
 - 2026-05-24-amazon-s-bee-ai-wearable-an-always-listening-personal-assist
 - 2026-05-18-apple-is-reportedly-developing-a-major-siri-overhaul-that-wo
-- 2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors
 embedding_id: 2026-12-07-state-officials-look-into-apple-watch-s-always-listening-ai
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Hampshire's Data Privacy Unit has contacted Apple about Live Rewind and Siri Rec
 
 **Entities:** [[Apple]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-18-ai-wearables-run-into-wiretap-law-limits-anthropic-asks-outs]] · [[2026-05-24-amazon-s-bee-ai-wearable-an-always-listening-personal-assist]] · [[2026-05-18-apple-is-reportedly-developing-a-major-siri-overhaul-that-wo]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]]
+**Related:** [[2026-12-14-apple-pulls-siri-recap-and-live-rewind-from-watchos-27-3-aft]] · [[2026-10-18-ai-wearables-run-into-wiretap-law-limits-anthropic-asks-outs]] · [[2026-05-24-amazon-s-bee-ai-wearable-an-always-listening-personal-assist]] · [[2026-05-18-apple-is-reportedly-developing-a-major-siri-overhaul-that-wo]]
 <!-- graph:end -->

@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-02-oracle-files-to-raise-20-billion-in-stock-and-bonds-to-fund
-- 2026-11-03-november-3-2026-dealbook
 - 2026-11-02-the-ai-bill-comes-due-oracle-raises-20-billion-memory-costs
 - 2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y
 - 2026-09-03-trending-oracle-closes-up-5-7-on-ai-infrastructure-demand
+- 2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe
 embedding_id: 2026-11-02-oracle-prices-a-20-billion-stock-and-notes-offering
 event_name: ''
 ---
@@ -40,5 +40,5 @@ event_name: ''
 
 **Entities:** [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-02-oracle-files-to-raise-20-billion-in-stock-and-bonds-to-fund]] · [[2026-11-03-november-3-2026-dealbook]] · [[2026-11-02-the-ai-bill-comes-due-oracle-raises-20-billion-memory-costs]] · [[2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y]] · [[2026-09-03-trending-oracle-closes-up-5-7-on-ai-infrastructure-demand]]
+**Related:** [[2026-11-02-oracle-files-to-raise-20-billion-in-stock-and-bonds-to-fund]] · [[2026-11-02-the-ai-bill-comes-due-oracle-raises-20-billion-memory-costs]] · [[2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y]] · [[2026-09-03-trending-oracle-closes-up-5-7-on-ai-infrastructure-demand]] · [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe]]
 <!-- graph:end -->

@@ -1,14 +1,19 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 404
+member_count: 409
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 404 connected article(s).
+> Auto-generated entity hub. 409 connected article(s).
 
+- `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
+- `2026-12-15` [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say|Oracle beats on revenue but burns a record $24.4B of cash; says the build-out is fully funded]]
+- `2026-12-14` [[2026-12-14-oracle-says-it-re-sold-a-gpu-cluster-microsoft-returned-with|Oracle says it re-sold a GPU cluster Microsoft returned within 6.5 hours, at a 12% premium]]
 - `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
+- `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
 - `2026-12-13` [[2026-12-13-oracle-and-micron-earnings-test-the-ai-trade-as-the-economy|Oracle and Micron earnings test the AI trade as the economy leans ever harder on tech]]
 - `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]
 - `2026-12-13` [[2026-12-13-on-cbs-s-face-the-nation-minneapolis-fed-president-neel-kash|On CBS’s “Face the Nation,” Minneapolis Fed President Neel Kashkari said he sees no signs the AI boom is a complete bubble, pointing to real productivity gains that distinguish it from dot-com speculation. He expects some short-term misinvestment and “hiccups.” His comments come as Nvidia trades near 2026 lows and markets brace for Oracle’s earnings this week.]]

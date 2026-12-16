@@ -22,7 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa
-- 2026-11-23-november-22-2026-wired
+- 2026-11-23-virginia-and-oregon-announce-lawsuits-over-grok-image-genera
+- 2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on
 - 2026-08-15-fourth-plaintiff-joins-federal-class-action-over-grok-genera
 embedding_id: 2026-11-23-oregon-and-virginia-sue-spacex-and-x-over-grok-sexual-deepfa
 event_name: ''
@@ -37,5 +38,5 @@ The attorneys general of Oregon and Virginia filed separate consumer-protection 
 
 **Entities:** [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa]] · [[2026-11-23-november-22-2026-wired]] · [[2026-08-15-fourth-plaintiff-joins-federal-class-action-over-grok-genera]]
+**Related:** [[2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa]] · [[2026-11-23-virginia-and-oregon-announce-lawsuits-over-grok-image-genera]] · [[2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on]] · [[2026-08-15-fourth-plaintiff-joins-federal-class-action-over-grok-genera]]
 <!-- graph:end -->

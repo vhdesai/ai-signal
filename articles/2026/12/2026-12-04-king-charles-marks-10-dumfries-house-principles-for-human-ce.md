@@ -29,8 +29,8 @@ related_article_ids:
 - 2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon
 - 2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res
 - 2026-09-14-king-charles-to-host-ai-executives-as-safety-fears-mount
+- 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 - 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
-- 2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could
 embedding_id: 2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce
 event_name: ''
 ---
@@ -44,5 +44,5 @@ The Ditchley Foundation, which organized King Charles's September AI summit, pub
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon]] · [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res]] · [[2026-09-14-king-charles-to-host-ai-executives-as-safety-fears-mount]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could]]
+**Related:** [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon]] · [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res]] · [[2026-09-14-king-charles-to-host-ai-executives-as-safety-fears-mount]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]]
 <!-- graph:end -->

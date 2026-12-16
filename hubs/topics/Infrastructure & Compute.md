@@ -1,15 +1,17 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2558
+member_count: 2560
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2558 connected article(s).
+> Auto-generated topic hub. 2560 connected article(s).
 
+- `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
 - `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-14` [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic|Cloudflare lands an $8.6 billion AI compute deal as Anthropic leases Sydney capacity and Mistral taps state-backed debt]]
 - `2026-12-14` [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim|Chip-export pressure builds before Lutnick's Thursday testimony, from a one-millisecond test to a Hawley bill]]
 - `2026-12-13` [[2026-12-13-raimondo-accuses-lutnick-of-dereliction-of-duty-over-nvidia|Raimondo accuses Lutnick of "dereliction of duty" over Nvidia chip export controls]]
 - `2026-12-13` [[2026-12-13-oracle-and-micron-earnings-test-the-ai-trade-as-the-economy|Oracle and Micron earnings test the AI trade as the economy leans ever harder on tech]]

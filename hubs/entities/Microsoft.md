@@ -1,14 +1,21 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1347
+member_count: 1354
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1347 connected article(s).
+> Auto-generated entity hub. 1354 connected article(s).
 
+- `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
+- `2026-12-15` [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say|Oracle beats on revenue but burns a record $24.4B of cash; says the build-out is fully funded]]
+- `2026-12-15` [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i|OpenAI asks Washington for a federal AI agency and says it is not pursuing full recursive self-improvement]]
+- `2026-12-14` [[2026-12-14-oracle-says-it-re-sold-a-gpu-cluster-microsoft-returned-with|Oracle says it re-sold a GPU cluster Microsoft returned within 6.5 hours, at a 12% premium]]
 - `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
+- `2026-12-14` [[2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f|NemesIIS fallout widens as attackers lean on an agentic AI framework and a Trump memo flags lagging defenses]]
+- `2026-12-14` [[2026-12-14-microsoft-s-brad-smith-presses-congress-to-pass-ai-safety-la|Microsoft's Brad Smith presses Congress to pass AI safety law in the first half of 2027]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
 - `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
 - `2026-12-13` [[2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve|Microsoft AI CEO Mustafa Suleyman said the race to build ever-more-powerful AI is driven by distrust among tech leaders, calling it “a basic, stupid, frankly, male, competitive paranoia.” The remarks extend his recent public sparring with Dario Amodei over how lab leaders frame AI risk.]]
 - `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]

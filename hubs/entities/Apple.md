@@ -1,14 +1,20 @@
 ---
 type: entity-hub
 hub: Apple
-member_count: 652
+member_count: 658
 ---
 
 # Apple
 
-> Auto-generated entity hub. 652 connected article(s).
+> Auto-generated entity hub. 658 connected article(s).
 
+- `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-14` [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f|Google's free Gemini agent turns consumer AI agents into a four-horse race]]
+- `2026-12-14` [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents|Google releases a free Gemini agent, turning consumer agents into a four-way race]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
+- `2026-12-14` [[2026-12-14-apple-pulls-siri-recap-and-live-rewind-from-watchos-27-3-aft|Apple pulls Siri Recap and Live Rewind from watchOS 27.3 after privacy backlash]]
 - `2026-12-14` [[2026-12-14-apple-plans-a-major-private-cloud-compute-server-upgrade-in|Apple plans a major Private Cloud Compute server upgrade in 2027]]
+- `2026-12-14` [[2026-12-14-apple-expands-siri-ai-in-the-27-3-software-updates-adding-da|Apple expands Siri AI in the 27.3 software updates, adding daily usage limits]]
 - `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
 - `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
 - `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]

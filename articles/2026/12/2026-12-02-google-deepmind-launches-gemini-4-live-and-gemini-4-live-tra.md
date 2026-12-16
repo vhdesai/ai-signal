@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-02-google-launches-gemini-4-live-and-gemini-4-live-translate-wi
+- 2026-12-14-google-moves-gemini-live-onto-gemini-4-live-claiming-3x-fast
 - 2026-09-15-google-deepmind-releases-gemini-3-8-live-and-3-8-live-extend
 - 2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp
 - 2026-12-10-google-launches-the-gemini-transcribe-1-and-gemini-transcrib
@@ -38,5 +39,5 @@ Gemini 4 Live cuts time to first audio by more than 3x versus Gemini 3.8 Live, t
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-02-google-launches-gemini-4-live-and-gemini-4-live-translate-wi]] · [[2026-09-15-google-deepmind-releases-gemini-3-8-live-and-3-8-live-extend]] · [[2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp]] · [[2026-12-10-google-launches-the-gemini-transcribe-1-and-gemini-transcrib]]
+**Related:** [[2026-12-02-google-launches-gemini-4-live-and-gemini-4-live-translate-wi]] · [[2026-12-14-google-moves-gemini-live-onto-gemini-4-live-claiming-3x-fast]] · [[2026-09-15-google-deepmind-releases-gemini-3-8-live-and-3-8-live-extend]] · [[2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp]] · [[2026-12-10-google-launches-the-gemini-transcribe-1-and-gemini-transcrib]]
 <!-- graph:end -->

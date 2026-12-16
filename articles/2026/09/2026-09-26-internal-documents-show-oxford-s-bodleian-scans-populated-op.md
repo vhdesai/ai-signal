@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-26-oxford-let-openai-use-bodleian-library-texts-to-populate-its
 - 2026-09-26-oxford-let-openai-train-models-on-bodleian-library-texts-sta
 - 2026-09-26-oxford-s-bodleian-library-agrees-to-let-openai-train-on-its
-- 2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training
+- 2026-12-14-court-filings-detail-meta-s-project-vellum-plan-to-buy-and-s
 embedding_id: 2026-09-26-internal-documents-show-oxford-s-bodleian-scans-populated-op
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Internal Oxford documents reported by The Guardian show digitized Bodleian Libra
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-26-oxford-let-openai-use-bodleian-library-texts-to-populate-its]] · [[2026-09-26-oxford-let-openai-train-models-on-bodleian-library-texts-sta]] · [[2026-09-26-oxford-s-bodleian-library-agrees-to-let-openai-train-on-its]] · [[2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training]]
+**Related:** [[2026-09-26-oxford-let-openai-use-bodleian-library-texts-to-populate-its]] · [[2026-09-26-oxford-let-openai-train-models-on-bodleian-library-texts-sta]] · [[2026-09-26-oxford-s-bodleian-library-agrees-to-let-openai-train-on-its]] · [[2026-12-14-court-filings-detail-meta-s-project-vellum-plan-to-buy-and-s]]
 <!-- graph:end -->

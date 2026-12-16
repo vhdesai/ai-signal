@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks
 - 2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s
+- 2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f
 - 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 - 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
-- 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
 embedding_id: 2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Maryland Governor Wes Moore became the first governor to declare a state of emer
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]]
+**Related:** [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]]
 <!-- graph:end -->

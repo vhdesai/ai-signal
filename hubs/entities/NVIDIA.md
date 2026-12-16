@@ -1,17 +1,32 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2201
+member_count: 2216
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2201 connected article(s).
+> Auto-generated entity hub. 2216 connected article(s).
 
+- `2026-12-15` [[2026-12-15-nvidia-stock-erases-all-gains-since-jensen-huang-s-return-as|Nvidia stock erases all gains since Jensen Huang's return as new details of White House role emerge]]
+- `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us|Nvidia pauses China shipments of AI chips that still meet US export rules]]
+- `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip|Nvidia halts China shipments of its export-compliant AI chips]]
+- `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la|Nvidia halts China shipments of export-compliant chips as lawmakers turn on US data vendors]]
+- `2026-12-15` [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi|Nvidia erases its post-Huang gains as reports detail the White House's role and generous payment terms]]
+- `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as|Genmo's Mochi 2 world model simulates and controls robots as ByteDance ships Seed3D 3.0]]
+- `2026-12-15` [[2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan|G20 leaders edge toward AI guardrails as Burnham warns a dangerous incident may be "weeks away"]]
+- `2026-12-14` [[2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act|Sen. Hawley introduces the No AI Chips to China Act]]
+- `2026-12-14` [[2026-12-14-perplexity-raises-at-a-35b-valuation-with-substantial-nvidia|Perplexity raises at a $35B valuation with substantial Nvidia backing]]
+- `2026-12-14` [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg|Perplexity hits a $35 billion valuation as security lab Irregular and Menlo Ventures raise big]]
 - `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-g20-leaders-find-early-consensus-on-ai-guardrails-finland-s|G20 leaders find early consensus on AI guardrails; Finland's Stubb warns of catastrophe within six months]]
 - `2026-12-14` [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei|DeepSeek ships V4.1-Flash-1214, trained on Nvidia and Huawei chips, as Huawei forecasts a tenfold Ascend ramp]]
 - `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para|DeepSeek releases V4.1-Flash-1214 with Computer Use and parallel tool calls]]
+- `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-as-mit-licensed-open-weigh|DeepSeek releases V4.1-Flash-1214 as MIT-licensed open weights with desktop computer use]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
 - `2026-12-14` [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim|Chip-export pressure builds before Lutnick's Thursday testimony, from a one-millisecond test to a Hawley bill]]
+- `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
 - `2026-12-13` [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro|The Miami G20 becomes a test for AI rules as Albanese confronts lab chiefs and US–China safety talks stall]]
 - `2026-12-13` [[2026-12-13-raimondo-accuses-lutnick-of-dereliction-of-duty-over-nvidia|Raimondo accuses Lutnick of "dereliction of duty" over Nvidia chip export controls]]
 - `2026-12-13` [[2026-12-13-on-cbs-s-face-the-nation-minneapolis-fed-president-neel-kash|On CBS’s “Face the Nation,” Minneapolis Fed President Neel Kashkari said he sees no signs the AI boom is a complete bubble, pointing to real productivity gains that distinguish it from dot-com speculation. He expects some short-term misinvestment and “hiccups.” His comments come as Nvidia trades near 2026 lows and markets brace for Oracle’s earnings this week.]]

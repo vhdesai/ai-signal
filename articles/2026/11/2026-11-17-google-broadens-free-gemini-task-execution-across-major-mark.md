@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act
+- 2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents
+- 2026-12-14-google-launches-a-free-cross-device-gemini-agent
 - 2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan
 - 2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent
-- 2026-08-20-google-completes-gemini-in-chrome-rollout-to-android-users-i
-- 2026-11-18-november-17-2026-techcrunch
 embedding_id: 2026-11-17-google-broadens-free-gemini-task-execution-across-major-mark
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Crypto Briefing reports that Gemini task features are now free in the US, Japan,
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act]] · [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]] · [[2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent]] · [[2026-08-20-google-completes-gemini-in-chrome-rollout-to-android-users-i]] · [[2026-11-18-november-17-2026-techcrunch]]
+**Related:** [[2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act]] · [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents]] · [[2026-12-14-google-launches-a-free-cross-device-gemini-agent]] · [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]] · [[2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent]]
 <!-- graph:end -->

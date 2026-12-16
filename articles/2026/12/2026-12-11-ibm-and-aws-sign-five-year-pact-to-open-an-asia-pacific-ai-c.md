@@ -5,7 +5,7 @@ date: '2026-12-11'
 source: Express Computer
 url_original: https://www.expresscomputer.in/news/ibm-and-aws-set-up-apac-centre-to-help-enterprises-scale-ai/142331/
 url_canonical: https://www.expresscomputer.in/news/ibm-and-aws-set-up-apac-centre-to-help-enterprises-scale-ai/142331/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-11_235959_Generated_ClawPilot - Daily AI News Digest
   - December 11, 2026.md
 content_hash: 8e1795ad27473309954fb8c96eb6af3c8515161573c75b920de35d4e9ab0b3c5

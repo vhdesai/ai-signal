@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-07-14-google-expands-gemini-in-chrome-to-the-uk-and-more-desktop-u
 - 2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan
 - 2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent
+- 2026-12-14-google-launches-a-free-cross-device-gemini-agent
 - 2026-08-05-google-sets-a-september-4-deadline-to-replace-google-assista
-- 2026-07-30-google-connects-gemini-spark-to-chrome-for-autonomous-web-er
 embedding_id: 2026-08-20-google-completes-gemini-in-chrome-rollout-to-android-users-i
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google finished rolling out Gemini in Chrome to all eligible Android users in th
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-14-google-expands-gemini-in-chrome-to-the-uk-and-more-desktop-u]] · [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]] · [[2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent]] · [[2026-08-05-google-sets-a-september-4-deadline-to-replace-google-assista]] · [[2026-07-30-google-connects-gemini-spark-to-chrome-for-autonomous-web-er]]
+**Related:** [[2026-07-14-google-expands-gemini-in-chrome-to-the-uk-and-more-desktop-u]] · [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]] · [[2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent]] · [[2026-12-14-google-launches-a-free-cross-device-gemini-agent]] · [[2026-08-05-google-sets-a-september-4-deadline-to-replace-google-assista]]
 <!-- graph:end -->

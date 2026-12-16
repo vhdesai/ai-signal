@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation
 - 2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies
 - 2026-09-30-elevenlabs-doubles-its-valuation-to-22b-in-a-300m-employee-t
+- 2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg
 embedding_id: 2026-11-30-ex-apple-chip-architects-nuvacore-hits-a-2-2-billion-valuati
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Nuvacore, founded eight months ago by Gerard Williams, John Bruno and Ram Sriniv
 
 **Entities:** [[Apple]] · [[Arm]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]]
-**Related:** [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]] · [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies]] · [[2026-09-30-elevenlabs-doubles-its-valuation-to-22b-in-a-300m-employee-t]]
+**Related:** [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]] · [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies]] · [[2026-09-30-elevenlabs-doubles-its-valuation-to-22b-in-a-300m-employee-t]] · [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg]]
 <!-- graph:end -->

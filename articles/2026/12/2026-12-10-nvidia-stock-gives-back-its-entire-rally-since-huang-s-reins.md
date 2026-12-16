@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do
+- 2026-12-15-nvidia-stock-erases-all-gains-since-jensen-huang-s-return-as
+- 2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi
 - 2026-05-25-nvidia-announces-additional-80b-stock-buyback-after-record-q
-- 2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade
-- 2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke
 embedding_id: 2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Nvidia closed at $125.57, just four cents above its price before the board broug
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do]] · [[2026-05-25-nvidia-announces-additional-80b-stock-buyback-after-record-q]] · [[2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade]] · [[2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke]]
+**Related:** [[2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do]] · [[2026-12-15-nvidia-stock-erases-all-gains-since-jensen-huang-s-return-as]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-05-25-nvidia-announces-additional-80b-stock-buyback-after-record-q]]
 <!-- graph:end -->

@@ -27,7 +27,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o
 - 2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai
-- 2026-12-09-senator-warren-calls-for-possible-jail-time-for-executives-w
+- 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 embedding_id: 2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Senator Elizabeth Warren, the incoming Senate Banking Committee chair, said in a
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o]] · [[2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai]] · [[2026-12-09-senator-warren-calls-for-possible-jail-time-for-executives-w]]
+**Related:** [[2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o]] · [[2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]]
 <!-- graph:end -->

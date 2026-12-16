@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-09-27-beijing-signals-it-may-let-alibaba-and-bytedance-buy-nvidia
 - 2026-09-27-beijing-signals-it-may-let-bytedance-and-alibaba-buy-nvidia
 - 2026-08-19-china-allows-bytedance-and-tencent-to-import-10-000-nvidia-h
-- 2026-12-03-december-2-2026-the-information-2
+- 2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us
 - 2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as
 embedding_id: 2026-09-27-beijing-signals-approvals-for-nvidia-rtx-pro-5500-purchases
 event_name: ''
@@ -43,5 +43,5 @@ China's Ministry of Industry and Information Technology has contacted domestic t
 
 **Entities:** [[Alibaba]] · [[ByteDance]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-27-beijing-signals-it-may-let-alibaba-and-bytedance-buy-nvidia]] · [[2026-09-27-beijing-signals-it-may-let-bytedance-and-alibaba-buy-nvidia]] · [[2026-08-19-china-allows-bytedance-and-tencent-to-import-10-000-nvidia-h]] · [[2026-12-03-december-2-2026-the-information-2]] · [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as]]
+**Related:** [[2026-09-27-beijing-signals-it-may-let-alibaba-and-bytedance-buy-nvidia]] · [[2026-09-27-beijing-signals-it-may-let-bytedance-and-alibaba-buy-nvidia]] · [[2026-08-19-china-allows-bytedance-and-tencent-to-import-10-000-nvidia-h]] · [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us]] · [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as]]
 <!-- graph:end -->

@@ -26,10 +26,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f
+- 2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites
 - 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 - 2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server
 - 2026-11-18-ai-speed-patching-is-behind-the-wave-of-outages-at-microsoft
-- 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr
 embedding_id: 2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart
 event_name: ''
 ---
@@ -43,5 +44,5 @@ Hackers using AI breached servers at NASA, the Department of Energy and almost 8
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Microsoft]] · [[OpenAI]] · [[Perplexity]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server]] · [[2026-11-18-ai-speed-patching-is-behind-the-wave-of-outages-at-microsoft]] · [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr]]
+**Related:** [[2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f]] · [[2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server]] · [[2026-11-18-ai-speed-patching-is-behind-the-wave-of-outages-at-microsoft]]
 <!-- graph:end -->

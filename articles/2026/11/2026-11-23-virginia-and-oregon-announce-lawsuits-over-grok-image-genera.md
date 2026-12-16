@@ -16,9 +16,12 @@ entities: []
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-11-23-november-22-2026-wired
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa
+- 2026-11-23-oregon-and-virginia-sue-spacex-and-x-over-grok-sexual-deepfa
+- 2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on
 embedding_id: 2026-11-23-virginia-and-oregon-announce-lawsuits-over-grok-image-genera
 event_name: ''
 ---
@@ -31,5 +34,5 @@ Virginia and Oregon announced coordinated consumer-protection lawsuits against S
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-11-23-november-22-2026-wired]]
+**Related:** [[2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa]] · [[2026-11-23-oregon-and-virginia-sue-spacex-and-x-over-grok-sexual-deepfa]] · [[2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on]]
 <!-- graph:end -->

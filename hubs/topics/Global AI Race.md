@@ -1,19 +1,31 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 2061
+member_count: 2073
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 2061 connected article(s).
+> Auto-generated topic hub. 2073 connected article(s).
 
+- `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us|Nvidia pauses China shipments of AI chips that still meet US export rules]]
+- `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip|Nvidia halts China shipments of its export-compliant AI chips]]
+- `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la|Nvidia halts China shipments of export-compliant chips as lawmakers turn on US data vendors]]
+- `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-14` [[2026-12-14-stanford-hai-recaps-six-2026-seminars-from-world-model-gover|Stanford HAI recaps six 2026 seminars, from world-model governance to AI and nuclear deterrence]]
+- `2026-12-14` [[2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act|Sen. Hawley introduces the No AI Chips to China Act]]
+- `2026-12-14` [[2026-12-14-openai-pushes-its-first-hardware-reveal-to-2027-and-sets-up|OpenAI pushes its first hardware reveal to 2027 and sets up its first China subsidiary]]
+- `2026-12-14` [[2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f|NemesIIS fallout widens as attackers lean on an agentic AI framework and a Trump memo flags lagging defenses]]
 - `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
 - `2026-12-14` [[2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param|Huawei forecasts tenfold Ascend growth and 10-trillion-parameter Chinese models in 2027]]
+- `2026-12-14` [[2026-12-14-huawei-expects-ascend-ai-chip-shipments-to-grow-tenfold-over|Huawei expects Ascend AI chip shipments to grow tenfold over five years]]
 - `2026-12-14` [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei|DeepSeek ships V4.1-Flash-1214, trained on Nvidia and Huawei chips, as Huawei forecasts a tenfold Ascend ramp]]
 - `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para|DeepSeek releases V4.1-Flash-1214 with Computer Use and parallel tool calls]]
+- `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-as-mit-licensed-open-weigh|DeepSeek releases V4.1-Flash-1214 as MIT-licensed open weights with desktop computer use]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
 - `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
 - `2026-12-14` [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim|Chip-export pressure builds before Lutnick's Thursday testimony, from a one-millisecond test to a Hawley bill]]
+- `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
 - `2026-12-13` [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro|The Miami G20 becomes a test for AI rules as Albanese confronts lab chiefs and US–China safety talks stall]]
 - `2026-12-13` [[2026-12-13-raimondo-accuses-lutnick-of-dereliction-of-duty-over-nvidia|Raimondo accuses Lutnick of "dereliction of duty" over Nvidia chip export controls]]
 - `2026-12-13` [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin|OpenAI's Revenue Wobble, a New Leaderboard Leader, and Mounting Pressure for AI Oversight]]

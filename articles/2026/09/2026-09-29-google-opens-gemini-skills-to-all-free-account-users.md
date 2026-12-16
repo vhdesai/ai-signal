@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-28-google-is-retiring-gemini-s-gems-in-favour-of-skills
 - 2026-12-10-gemini-in-chrome-can-now-apply-saved-skills-automatically-an
+- 2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents
 - 2026-11-17-google-broadens-free-gemini-task-execution-across-major-mark
 - 2026-10-09-gemini-shifts-free-users-to-automatic-model-selection
-- 2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r
 embedding_id: 2026-09-29-google-opens-gemini-skills-to-all-free-account-users
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Following confusion over the Gems sunset, Google dropped the AI Pro/Ultra paywal
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-28-google-is-retiring-gemini-s-gems-in-favour-of-skills]] · [[2026-12-10-gemini-in-chrome-can-now-apply-saved-skills-automatically-an]] · [[2026-11-17-google-broadens-free-gemini-task-execution-across-major-mark]] · [[2026-10-09-gemini-shifts-free-users-to-automatic-model-selection]] · [[2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r]]
+**Related:** [[2026-09-28-google-is-retiring-gemini-s-gems-in-favour-of-skills]] · [[2026-12-10-gemini-in-chrome-can-now-apply-saved-skills-automatically-an]] · [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents]] · [[2026-11-17-google-broadens-free-gemini-task-execution-across-major-mark]] · [[2026-10-09-gemini-shifts-free-users-to-automatic-model-selection]]
 <!-- graph:end -->

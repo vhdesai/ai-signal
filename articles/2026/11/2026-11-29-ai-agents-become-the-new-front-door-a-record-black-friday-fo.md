@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-10-19-industry-stripe-says-ai-agent-purchases-are-adding-up-but-wo
 - 2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans
 - 2026-11-12-consumer-and-small-business-agents-start-spending-money-meta
+- 2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f
 - 2026-11-23-google-and-meta-push-personal-ai-further-as-ai-mode-taps-wal
-- 2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a
 embedding_id: 2026-11-29-ai-agents-become-the-new-front-door-a-record-black-friday-fo
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Stripe data showed agent-driven transaction volume on Black Friday ran 36% above
 
 **Entities:** [[Amazon]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-19-industry-stripe-says-ai-agent-purchases-are-adding-up-but-wo]] · [[2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans]] · [[2026-11-12-consumer-and-small-business-agents-start-spending-money-meta]] · [[2026-11-23-google-and-meta-push-personal-ai-further-as-ai-mode-taps-wal]] · [[2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a]]
+**Related:** [[2026-10-19-industry-stripe-says-ai-agent-purchases-are-adding-up-but-wo]] · [[2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans]] · [[2026-11-12-consumer-and-small-business-agents-start-spending-money-meta]] · [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f]] · [[2026-11-23-google-and-meta-push-personal-ai-further-as-ai-mode-taps-wal]]
 <!-- graph:end -->

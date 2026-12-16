@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-09-03-g20-endorses-non-binding-carolina-principles-for-light-touch
 - 2026-09-02-g20-technology-discussions-center-on-u-s-ai-adoption-and-dat
 - 2026-09-03-g20-endorses-us-backed-carolina-principles-for-sector-based
-- 2026-11-08-november-8-2026-financial-times-via-yahoo-finance
 - 2026-09-01-u-s-pushes-g20-toward-light-touch-ai-regulation-under-the-ca
+- 2026-12-14-g20-leaders-find-early-consensus-on-ai-guardrails-finland-s
 embedding_id: 2026-09-02-musk-warns-of-ai-power-shortages-at-g20-as-summit-clashes-ov
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Elon Musk told attendees at a G20 gathering in North Carolina that countries nee
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-09-03-g20-endorses-non-binding-carolina-principles-for-light-touch]] · [[2026-09-02-g20-technology-discussions-center-on-u-s-ai-adoption-and-dat]] · [[2026-09-03-g20-endorses-us-backed-carolina-principles-for-sector-based]] · [[2026-11-08-november-8-2026-financial-times-via-yahoo-finance]] · [[2026-09-01-u-s-pushes-g20-toward-light-touch-ai-regulation-under-the-ca]]
+**Related:** [[2026-09-03-g20-endorses-non-binding-carolina-principles-for-light-touch]] · [[2026-09-02-g20-technology-discussions-center-on-u-s-ai-adoption-and-dat]] · [[2026-09-03-g20-endorses-us-backed-carolina-principles-for-sector-based]] · [[2026-09-01-u-s-pushes-g20-toward-light-touch-ai-regulation-under-the-ca]] · [[2026-12-14-g20-leaders-find-early-consensus-on-ai-guardrails-finland-s]]
 <!-- graph:end -->

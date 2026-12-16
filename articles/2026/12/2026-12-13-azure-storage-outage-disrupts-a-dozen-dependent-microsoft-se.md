@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: The Register
 url_original: https://assets.theregister.com/2026/12/13/20261/
 url_canonical: https://assets.theregister.com/2026/12/13/20261/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-14_060138_Inbox_Daily AI News Digest - December
   14, 2026.md
 content_hash: 52560094f80a4e474aa93be4a13ff2b47622e050fe341df8d17fb7299135aa11

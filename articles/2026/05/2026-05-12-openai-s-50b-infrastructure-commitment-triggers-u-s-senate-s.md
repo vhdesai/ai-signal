@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-05-12-openai-to-spend-50-billion-on-infrastructure-in-2026-brockma
 - 2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi
 - 2026-06-03-sam-altman-admits-token-costs-are-a-huge-issue-rules-out-202
+- 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 - 2026-09-11-senators-from-both-parties-question-openai-over-the-hugging
-- 2026-04-10-legislators-including-bernie-sanders-and-alexandria-ocasio-c
 embedding_id: 2026-05-12-openai-s-50b-infrastructure-commitment-triggers-u-s-senate-s
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Greg Brockman's Senate testimony on $50 billion in planned 2026 infrastructure s
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-12-openai-to-spend-50-billion-on-infrastructure-in-2026-brockma]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]] · [[2026-06-03-sam-altman-admits-token-costs-are-a-huge-issue-rules-out-202]] · [[2026-09-11-senators-from-both-parties-question-openai-over-the-hugging]] · [[2026-04-10-legislators-including-bernie-sanders-and-alexandria-ocasio-c]]
+**Related:** [[2026-05-12-openai-to-spend-50-billion-on-infrastructure-in-2026-brockma]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]] · [[2026-06-03-sam-altman-admits-token-costs-are-a-huge-issue-rules-out-202]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-09-11-senators-from-both-parties-question-openai-over-the-hugging]]
 <!-- graph:end -->

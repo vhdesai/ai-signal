@@ -22,9 +22,13 @@ themes:
 - company-storylines
 cross_cutting_topics:
 - china-compete
-dedupe_status: duplicate
-canonical_article_id: 2026-11-23-november-23-2026-cnbc
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab
+- 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30
+- 2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi
+- 2026-11-23-nvidia-reinstates-jensen-huang-while-its-independent-investi
 embedding_id: 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs
 event_name: ''
 ---
@@ -38,5 +42,5 @@ Nvidia's board unanimously reinstated Jensen Huang as CEO effective immediately,
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Canonical:** [[2026-11-23-november-23-2026-cnbc]]
+**Related:** [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-11-23-nvidia-reinstates-jensen-huang-while-its-independent-investi]]
 <!-- graph:end -->

@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-12-11-commerce-officials-say-huang-s-clout-with-trump-slowed-nvidi
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs
+- 2026-12-15-nvidia-stock-erases-all-gains-since-jensen-huang-s-return-as
 embedding_id: 2026-12-11-trump-s-role-in-huang-s-reinstatement-draws-scrutiny-as-maxi
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Nvidia’s delayed quarterly filing has renewed scrutiny of President Trump’s 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-11-commerce-officials-say-huang-s-clout-with-trump-slowed-nvidi]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]]
+**Related:** [[2026-12-11-commerce-officials-say-huang-s-clout-with-trump-slowed-nvidi]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]] · [[2026-12-15-nvidia-stock-erases-all-gains-since-jensen-huang-s-return-as]]
 <!-- graph:end -->

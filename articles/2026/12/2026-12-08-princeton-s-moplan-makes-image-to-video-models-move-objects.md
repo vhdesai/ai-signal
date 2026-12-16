@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi
+- 2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as
 - 2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into
 - 2026-12-08-caltech-s-dynatokens-keeps-generated-worlds-moving-when-the
 embedding_id: 2026-12-08-princeton-s-moplan-makes-image-to-video-models-move-objects
@@ -37,5 +38,5 @@ MoPlan, from Princeton's Felix Heide with Nanjing University, UC San Diego and N
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi]] · [[2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into]] · [[2026-12-08-caltech-s-dynatokens-keeps-generated-worlds-moving-when-the]]
+**Related:** [[2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi]] · [[2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as]] · [[2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into]] · [[2026-12-08-caltech-s-dynatokens-keeps-generated-worlds-moving-when-the]]
 <!-- graph:end -->

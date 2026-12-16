@@ -1,20 +1,41 @@
 ---
 type: entity-hub
 hub: OpenAI
-member_count: 3348
+member_count: 3369
 ---
 
 # OpenAI
 
-> Auto-generated entity hub. 3348 connected article(s).
+> Auto-generated entity hub. 3369 connected article(s).
 
+- `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
+- `2026-12-15` [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say|Oracle beats on revenue but burns a record $24.4B of cash; says the build-out is fully funded]]
+- `2026-12-15` [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh|OpenAI claims a proof of Beal's conjecture as Nature asks whether AI has taken over mathematics]]
+- `2026-12-15` [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i|OpenAI asks Washington for a federal AI agency and says it is not pursuing full recursive self-improvement]]
+- `2026-12-15` [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu|New usage data shows AI lifting productivity in exposed industries as the gap between firms widens]]
+- `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
+- `2026-12-14` [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg|Perplexity hits a $35 billion valuation as security lab Irregular and Menlo Ventures raise big]]
+- `2026-12-14` [[2026-12-14-openai-s-skydive-lets-chatgpt-operate-a-mac-by-voice-in-real|OpenAI's Skydive lets ChatGPT operate a Mac by voice in real time]]
+- `2026-12-14` [[2026-12-14-openai-says-it-will-not-pursue-full-recursive-self-improveme|OpenAI says it will not pursue full recursive self-improvement and renames its RSI team]]
+- `2026-12-14` [[2026-12-14-openai-pushes-its-first-hardware-reveal-to-2027-and-sets-up|OpenAI pushes its first hardware reveal to 2027 and sets up its first China subsidiary]]
 - `2026-12-14` [[2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of|OpenAI posts 12 AI-generated manuscripts claiming proofs of the abc conjecture and extended Riemann hypothesis]]
 - `2026-12-14` [[2026-12-14-openai-pitches-gpt-6-3-astra-as-a-rebound-and-lines-up-more|OpenAI pitches GPT-6.3 Astra as a rebound and lines up more Texas data-center sites]]
+- `2026-12-14` [[2026-12-14-openai-launches-skydive-real-time-voice-and-screen-control-o|OpenAI launches Skydive: real-time voice and screen control of the Mac in ChatGPT]]
+- `2026-12-14` [[2026-12-14-openai-launches-skydive-letting-users-run-their-computer-by|OpenAI launches Skydive, letting users run their computer by voice]]
 - `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
+- `2026-12-14` [[2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth|Nature: OpenAI's maths claims stun researchers, and asks whether AI has taken over mathematics]]
 - `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f|Google's free Gemini agent turns consumer AI agents into a four-horse race]]
+- `2026-12-14` [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents|Google releases a free Gemini agent, turning consumer agents into a four-way race]]
+- `2026-12-14` [[2026-12-14-google-moves-gemini-live-onto-gemini-4-live-claiming-3x-fast|Google moves Gemini Live onto Gemini 4 Live, claiming 3x faster voice responses]]
 - `2026-12-14` [[2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof|Follow-up: mathematicians weigh OpenAI's 12 AI-written proof manuscripts]]
+- `2026-12-14` [[2026-12-14-florida-subpoenas-meta-over-its-muse-ai-agent-s-access-to-pe|Florida subpoenas Meta over its Muse AI agent's access to personal data]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
 - `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-14` [[2026-12-14-chatgpt-folds-its-work-tab-into-the-main-experience-chatgpt|ChatGPT folds its Work tab into the main experience; ChatGPT and Codex now share one usage allowance]]
+- `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
+- `2026-12-14` [[2026-12-14-bair-shared-rosetta-neurons-become-more-specialized-as-model|BAIR: shared "Rosetta" neurons become more specialized as models scale]]
 - `2026-12-14` [[2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b|Anthropic's first lockup expiry nears as Wall Street turns bullish and OpenAI's secondary market cools]]
 - `2026-12-14` [[2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie|Albanese presses OpenAI, Anthropic and Google CEOs on frontier-model access for cyber defence at G20]]
 - `2026-12-14` [[2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m|Albanese presses Anthropic, OpenAI and Google chiefs at the Miami G20]]

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-11-ltx-2-5-launches-as-an-nvidia-accelerated-open-weights-world
 - 2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into
 - 2026-07-09-nvidia-s-iterative-puzzle-compresses-a-120b-hybrid-moe-to-75
-- 2026-05-09-nvidia-releases-star-elastic-three-nested-reasoning-models-i
+- 2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as
 embedding_id: 2026-09-13-hierarchical-nerf-with-jax3d-for-volumetric-rendering-and-no
 event_name: ''
 ---
@@ -37,5 +37,5 @@ An end-to-end hierarchical Neural Radiance Field implementation built “using J
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-24-nvidia-releases-nemotron-image-weights-not-the-full-visual-c]] · [[2026-08-11-ltx-2-5-launches-as-an-nvidia-accelerated-open-weights-world]] · [[2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into]] · [[2026-07-09-nvidia-s-iterative-puzzle-compresses-a-120b-hybrid-moe-to-75]] · [[2026-05-09-nvidia-releases-star-elastic-three-nested-reasoning-models-i]]
+**Related:** [[2026-11-24-nvidia-releases-nemotron-image-weights-not-the-full-visual-c]] · [[2026-08-11-ltx-2-5-launches-as-an-nvidia-accelerated-open-weights-world]] · [[2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into]] · [[2026-07-09-nvidia-s-iterative-puzzle-compresses-a-120b-hybrid-moe-to-75]] · [[2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as]]
 <!-- graph:end -->

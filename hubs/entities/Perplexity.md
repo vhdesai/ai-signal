@@ -1,14 +1,17 @@
 ---
 type: entity-hub
 hub: Perplexity
-member_count: 110
+member_count: 113
 ---
 
 # Perplexity
 
-> Auto-generated entity hub. 110 connected article(s).
+> Auto-generated entity hub. 113 connected article(s).
 
+- `2026-12-14` [[2026-12-14-perplexity-raises-at-a-35b-valuation-with-substantial-nvidia|Perplexity raises at a $35B valuation with substantial Nvidia backing]]
+- `2026-12-14` [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg|Perplexity hits a $35 billion valuation as security lab Irregular and Menlo Ventures raise big]]
 - `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
+- `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
 - `2026-12-10` [[2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl|Apple HomeView 27.3 lets users talk to ChatGPT, Gemini and Claude]]
 - `2026-12-08` [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train|New York Times Sues SpaceX’s AI Unit, Alleging Grok Was Trained on and Reproduces Its Paywalled Journalism]]
 - `2026-12-08` [[2026-12-08-nvidia-rolls-out-perplexity-computer-to-employees-after-2-mi|NVIDIA Rolls Out Perplexity Computer to Employees After 2-Million-Session Pilot as OpenAI Details Its GPT-6 Backbone]]

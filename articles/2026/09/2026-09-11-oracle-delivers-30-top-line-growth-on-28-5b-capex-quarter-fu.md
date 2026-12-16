@@ -25,10 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say
 - 2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y
 - 2026-09-11-oracle-expands-restructuring-by-another-700m-as-ai-data-cent
+- 2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe
 - 2026-09-10-oracle-books-664b-ai-backlog-and-negative-free-cash-flow
-- 2026-09-11-oracle-books-664b-ai-cloud-backlog-then-gives-back-most-of-a
 embedding_id: 2026-09-11-oracle-delivers-30-top-line-growth-on-28-5b-capex-quarter-fu
 event_name: ''
 ---
@@ -42,5 +43,5 @@ Oracle reported 30% revenue growth to $19.3B and 57% operating-income growth for
 
 **Entities:** [[NVIDIA]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y]] · [[2026-09-11-oracle-expands-restructuring-by-another-700m-as-ai-data-cent]] · [[2026-09-10-oracle-books-664b-ai-backlog-and-negative-free-cash-flow]] · [[2026-09-11-oracle-books-664b-ai-cloud-backlog-then-gives-back-most-of-a]]
+**Related:** [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say]] · [[2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y]] · [[2026-09-11-oracle-expands-restructuring-by-another-700m-as-ai-data-cent]] · [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe]] · [[2026-09-10-oracle-books-664b-ai-backlog-and-negative-free-cash-flow]]
 <!-- graph:end -->

@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202
 - 2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in
+- 2026-12-14-huawei-expects-ascend-ai-chip-shipments-to-grow-tenfold-over
 - 2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param
 - 2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev
-- 2026-05-13-huawei-is-projecting-roughly-12-billion-in-ai-chip-revenue-i
 embedding_id: 2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Huawei's shipments of Ascend AI computing products exceeded one million in 2026,
 
 **Entities:** [[Huawei]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202]] · [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in]] · [[2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param]] · [[2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev]] · [[2026-05-13-huawei-is-projecting-roughly-12-billion-in-ai-chip-revenue-i]]
+**Related:** [[2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202]] · [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in]] · [[2026-12-14-huawei-expects-ascend-ai-chip-shipments-to-grow-tenfold-over]] · [[2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param]] · [[2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev]]
 <!-- graph:end -->

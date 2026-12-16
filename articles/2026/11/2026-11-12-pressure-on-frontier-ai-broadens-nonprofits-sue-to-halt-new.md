@@ -26,10 +26,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-12-nonprofits-sue-anthropic-google-meta-openai-and-spacex-s-ai
-- 2026-11-13-november-12-2026-crypto-briefing
+- 2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp
 - 2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate
+- 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 - 2026-05-18-political-pressure-is-intensifying-in-washington-and-brussel
-- 2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob
 embedding_id: 2026-11-12-pressure-on-frontier-ai-broadens-nonprofits-sue-to-halt-new
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Four nonprofits including Public Citizen and the Alliance for Secure AI sued Ope
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-12-nonprofits-sue-anthropic-google-meta-openai-and-spacex-s-ai]] · [[2026-11-13-november-12-2026-crypto-briefing]] · [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]] · [[2026-05-18-political-pressure-is-intensifying-in-washington-and-brussel]] · [[2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob]]
+**Related:** [[2026-11-12-nonprofits-sue-anthropic-google-meta-openai-and-spacex-s-ai]] · [[2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp]] · [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-05-18-political-pressure-is-intensifying-in-washington-and-brussel]]
 <!-- graph:end -->

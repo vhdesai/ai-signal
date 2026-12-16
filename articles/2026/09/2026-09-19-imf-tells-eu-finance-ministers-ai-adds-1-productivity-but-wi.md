@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-19-imf-tells-eu-ministers-ai-could-lift-growth-while-increasing
+- 2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu
 - 2026-08-24-us-corporate-capex-set-to-grow-three-times-faster-than-europ
 - 2026-05-31-softbank-s-french-data-center-plan-intensifies-europe-s-ai-i
 - 2026-05-22-the-stanford-university-2026-ai-index-report-documents-a-fie
-- 2026-05-30-softbank-commits-up-to-75-billion-for-french-ai-data-centers
 embedding_id: 2026-09-19-imf-tells-eu-finance-ministers-ai-adds-1-productivity-but-wi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A background note prepared for the informal EU finance ministers' meeting in Dub
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-19-imf-tells-eu-ministers-ai-could-lift-growth-while-increasing]] · [[2026-08-24-us-corporate-capex-set-to-grow-three-times-faster-than-europ]] · [[2026-05-31-softbank-s-french-data-center-plan-intensifies-europe-s-ai-i]] · [[2026-05-22-the-stanford-university-2026-ai-index-report-documents-a-fie]] · [[2026-05-30-softbank-commits-up-to-75-billion-for-french-ai-data-centers]]
+**Related:** [[2026-09-19-imf-tells-eu-ministers-ai-could-lift-growth-while-increasing]] · [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu]] · [[2026-08-24-us-corporate-capex-set-to-grow-three-times-faster-than-europ]] · [[2026-05-31-softbank-s-french-data-center-plan-intensifies-europe-s-ai-i]] · [[2026-05-22-the-stanford-university-2026-ai-index-report-documents-a-fie]]
 <!-- graph:end -->

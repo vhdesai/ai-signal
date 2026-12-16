@@ -1,22 +1,48 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 6082
+member_count: 6108
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 6082 connected article(s).
+> Auto-generated topic hub. 6108 connected article(s).
 
+- `2026-12-15` [[2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on|federal panel assigned 20 lawsuits from several states to one Arkansas judge for pretrial proceedings. The plaintiffs allege that SpaceX's Grok generated sexual images depicting them as children or adults without consent. Separately, a new UN report identifies 10 areas in which AI could harm children.]]
+- `2026-12-15` [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say|Oracle beats on revenue but burns a record $24.4B of cash; says the build-out is fully funded]]
+- `2026-12-15` [[2026-12-15-nvidia-stock-erases-all-gains-since-jensen-huang-s-return-as|Nvidia stock erases all gains since Jensen Huang's return as new details of White House role emerge]]
+- `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us|Nvidia pauses China shipments of AI chips that still meet US export rules]]
+- `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip|Nvidia halts China shipments of its export-compliant AI chips]]
+- `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la|Nvidia halts China shipments of export-compliant chips as lawmakers turn on US data vendors]]
+- `2026-12-15` [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi|Nvidia erases its post-Huang gains as reports detail the White House's role and generous payment terms]]
+- `2026-12-15` [[2026-12-15-nscale-discussed-a-google-investment-tied-to-buying-google-t|Nscale discussed a Google investment tied to buying Google TPUs]]
+- `2026-12-15` [[2026-12-15-cloudflare-signs-a-seven-year-8-6b-compute-deal-with-an-unna|Cloudflare signs a seven-year, $8.6B compute deal with an unnamed US AI company]]
+- `2026-12-15` [[2026-12-15-claude-can-now-build-custom-home-screen-widgets-on-ios-and-a|Claude can now build custom Home Screen widgets on iOS and Android]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
 - `2026-12-14` [[2026-12-14-unsealed-filings-detail-meta-s-project-vellum-plan-to-scan-u|Unsealed filings detail Meta's "Project Vellum" plan to scan up to 20 million books for AI]]
 - `2026-12-14` [[2026-12-14-south-korea-launches-free-government-backed-ai-for-all-servi|South Korea launches free, government-backed "AI for All" service built on domestic models]]
 - `2026-12-14` [[2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu|South Korea launches a free national AI service as Meta's Muse passes 460,000 daily Korean users]]
+- `2026-12-14` [[2026-12-14-perplexity-raises-at-a-35b-valuation-with-substantial-nvidia|Perplexity raises at a $35B valuation with substantial Nvidia backing]]
+- `2026-12-14` [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg|Perplexity hits a $35 billion valuation as security lab Irregular and Menlo Ventures raise big]]
+- `2026-12-14` [[2026-12-14-oracle-says-it-re-sold-a-gpu-cluster-microsoft-returned-with|Oracle says it re-sold a GPU cluster Microsoft returned within 6.5 hours, at a 12% premium]]
+- `2026-12-14` [[2026-12-14-openai-s-skydive-lets-chatgpt-operate-a-mac-by-voice-in-real|OpenAI's Skydive lets ChatGPT operate a Mac by voice in real time]]
+- `2026-12-14` [[2026-12-14-openai-pushes-its-first-hardware-reveal-to-2027-and-sets-up|OpenAI pushes its first hardware reveal to 2027 and sets up its first China subsidiary]]
 - `2026-12-14` [[2026-12-14-openai-pitches-gpt-6-3-astra-as-a-rebound-and-lines-up-more|OpenAI pitches GPT-6.3 Astra as a rebound and lines up more Texas data-center sites]]
+- `2026-12-14` [[2026-12-14-openai-launches-skydive-real-time-voice-and-screen-control-o|OpenAI launches Skydive: real-time voice and screen control of the Mac in ChatGPT]]
+- `2026-12-14` [[2026-12-14-openai-launches-skydive-letting-users-run-their-computer-by|OpenAI launches Skydive, letting users run their computer by voice]]
 - `2026-12-14` [[2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff|Meta's WhatsApp block on third-party AI assistants takes effect today]]
 - `2026-12-14` [[2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param|Huawei forecasts tenfold Ascend growth and 10-trillion-parameter Chinese models in 2027]]
+- `2026-12-14` [[2026-12-14-huawei-expects-ascend-ai-chip-shipments-to-grow-tenfold-over|Huawei expects Ascend AI chip shipments to grow tenfold over five years]]
+- `2026-12-14` [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f|Google's free Gemini agent turns consumer AI agents into a four-horse race]]
+- `2026-12-14` [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents|Google releases a free Gemini agent, turning consumer agents into a four-way race]]
+- `2026-12-14` [[2026-12-14-google-launches-a-free-cross-device-gemini-agent|Google launches a free, cross-device Gemini agent]]
 - `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-14` [[2026-12-14-cloudflare-signs-an-8-6b-seven-year-compute-deal-with-an-unn|Cloudflare signs an $8.6B+ seven-year compute deal with an unnamed frontier AI lab]]
+- `2026-12-14` [[2026-12-14-chatgpt-folds-its-work-tab-into-the-main-experience-chatgpt|ChatGPT folds its Work tab into the main experience; ChatGPT and Codex now share one usage allowance]]
+- `2026-12-14` [[2026-12-14-capital-watch-menlo-targets-a-2b-growth-fund-as-anthropic-s|Capital watch: Menlo targets a $2B growth fund as Anthropic's first lockup expires]]
+- `2026-12-14` [[2026-12-14-apple-pulls-siri-recap-and-live-rewind-from-watchos-27-3-aft|Apple pulls Siri Recap and Live Rewind from watchOS 27.3 after privacy backlash]]
 - `2026-12-14` [[2026-12-14-apple-plans-a-major-private-cloud-compute-server-upgrade-in|Apple plans a major Private Cloud Compute server upgrade in 2027]]
+- `2026-12-14` [[2026-12-14-apple-expands-siri-ai-in-the-27-3-software-updates-adding-da|Apple expands Siri AI in the 27.3 software updates, adding daily usage limits]]
 - `2026-12-14` [[2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b|Anthropic's first lockup expiry nears as Wall Street turns bullish and OpenAI's secondary market cools]]
 - `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]
 - `2026-12-13` [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin|OpenAI's Revenue Wobble, a New Leaderboard Leader, and Mounting Pressure for AI Oversight]]

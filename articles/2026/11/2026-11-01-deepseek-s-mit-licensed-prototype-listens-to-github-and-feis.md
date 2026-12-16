@@ -23,7 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-01-deepseek-open-sources-dsh-superagent-a-coding-agent-that-run
-- 2026-10-31-november-1-2026-marktechpost
+- 2026-12-14-deepseek-releases-v4-1-flash-1214-as-mit-licensed-open-weigh
 - 2026-05-09-deepseek-tui-terminal-based-programming-agent-for-deepseek-v
 - 2026-10-31-deepseek-research-prototype-explores-parallel-coding
 embedding_id: 2026-11-01-deepseek-s-mit-licensed-prototype-listens-to-github-and-feis
@@ -39,5 +39,5 @@ DeepSeek's MIT-licensed prototype listens to GitHub and Feishu requests, turns a
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-01-deepseek-open-sources-dsh-superagent-a-coding-agent-that-run]] · [[2026-10-31-november-1-2026-marktechpost]] · [[2026-05-09-deepseek-tui-terminal-based-programming-agent-for-deepseek-v]] · [[2026-10-31-deepseek-research-prototype-explores-parallel-coding]]
+**Related:** [[2026-11-01-deepseek-open-sources-dsh-superagent-a-coding-agent-that-run]] · [[2026-12-14-deepseek-releases-v4-1-flash-1214-as-mit-licensed-open-weigh]] · [[2026-05-09-deepseek-tui-terminal-based-programming-agent-for-deepseek-v]] · [[2026-10-31-deepseek-research-prototype-explores-parallel-coding]]
 <!-- graph:end -->

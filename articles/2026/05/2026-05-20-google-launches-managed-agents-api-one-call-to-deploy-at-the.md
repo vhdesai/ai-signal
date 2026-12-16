@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla
 - 2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it
 - 2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses
-- 2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb
+- 2026-12-14-google-launches-a-free-cross-device-gemini-agent
 embedding_id: 2026-05-20-google-launches-managed-agents-api-one-call-to-deploy-at-the
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Google's new Managed Agents API in the Gemini platform provisions an autonomous 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla]] · [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it]] · [[2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses]] · [[2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb]]
+**Related:** [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-10-09-google-turns-gemini-enterprise-into-a-single-hub-for-workpla]] · [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it]] · [[2026-10-08-google-brings-agentic-ai-to-gemini-for-businesses]] · [[2026-12-14-google-launches-a-free-cross-device-gemini-agent]]
 <!-- graph:end -->

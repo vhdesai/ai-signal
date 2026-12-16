@@ -1,14 +1,23 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2147
+member_count: 2156
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2147 connected article(s).
+> Auto-generated topic hub. 2156 connected article(s).
 
+- `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
+- `2026-12-15` [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say|Oracle beats on revenue but burns a record $24.4B of cash; says the build-out is fully funded]]
+- `2026-12-15` [[2026-12-15-nscale-discussed-a-google-investment-tied-to-buying-google-t|Nscale discussed a Google investment tied to buying Google TPUs]]
+- `2026-12-15` [[2026-12-15-cloudflare-signs-a-seven-year-8-6b-compute-deal-with-an-unna|Cloudflare signs a seven-year, $8.6B compute deal with an unnamed US AI company]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
+- `2026-12-14` [[2026-12-14-oracle-says-it-re-sold-a-gpu-cluster-microsoft-returned-with|Oracle says it re-sold a GPU cluster Microsoft returned within 6.5 hours, at a 12% premium]]
+- `2026-12-14` [[2026-12-14-huawei-expects-ascend-ai-chip-shipments-to-grow-tenfold-over|Huawei expects Ascend AI chip shipments to grow tenfold over five years]]
+- `2026-12-14` [[2026-12-14-cloudflare-signs-an-8-6b-seven-year-compute-deal-with-an-unn|Cloudflare signs an $8.6B+ seven-year compute deal with an unnamed frontier AI lab]]
+- `2026-12-14` [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic|Cloudflare lands an $8.6 billion AI compute deal as Anthropic leases Sydney capacity and Mistral taps state-backed debt]]
+- `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
 - `2026-12-13` [[2026-12-13-oracle-and-micron-earnings-test-the-ai-trade-as-the-economy|Oracle and Micron earnings test the AI trade as the economy leans ever harder on tech]]
 - `2026-12-13` [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to|OpenAI’s math proofs and revenue miss, and AI safety goes to the G20]]
 - `2026-12-12` [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex|The AI debt boom cools: Oracle default odds jump, CoreWeave exits the Nasdaq-100 and Dell slides]]

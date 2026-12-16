@@ -1,17 +1,20 @@
 ---
 type: entity-hub
 hub: Huawei
-member_count: 344
+member_count: 347
 ---
 
 # Huawei
 
-> Auto-generated entity hub. 344 connected article(s).
+> Auto-generated entity hub. 347 connected article(s).
 
 - `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
 - `2026-12-14` [[2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param|Huawei forecasts tenfold Ascend growth and 10-trillion-parameter Chinese models in 2027]]
+- `2026-12-14` [[2026-12-14-huawei-expects-ascend-ai-chip-shipments-to-grow-tenfold-over|Huawei expects Ascend AI chip shipments to grow tenfold over five years]]
 - `2026-12-14` [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei|DeepSeek ships V4.1-Flash-1214, trained on Nvidia and Huawei chips, as Huawei forecasts a tenfold Ascend ramp]]
 - `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para|DeepSeek releases V4.1-Flash-1214 with Computer Use and parallel tool calls]]
+- `2026-12-14` [[2026-12-14-deepseek-releases-v4-1-flash-1214-as-mit-licensed-open-weigh|DeepSeek releases V4.1-Flash-1214 as MIT-licensed open weights with desktop computer use]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
 - `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
 - `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
 - `2026-12-12` [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in|Huawei says it shipped over 1 million Ascend AI products in 2026 and expects tenfold growth over five years]]

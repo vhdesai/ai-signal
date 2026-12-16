@@ -1,20 +1,31 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 2974
+member_count: 2985
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 2974 connected article(s).
+> Auto-generated entity hub. 2985 connected article(s).
 
+- `2026-12-15` [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i|OpenAI asks Washington for a federal AI agency and says it is not pursuing full recursive self-improvement]]
+- `2026-12-15` [[2026-12-15-nscale-discussed-a-google-investment-tied-to-buying-google-t|Nscale discussed a Google investment tied to buying Google TPUs]]
+- `2026-12-15` [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu|New usage data shows AI lifting productivity in exposed industries as the gap between firms widens]]
+- `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-anthropic-economic-index-undercurrents-productivity-gains-in|Anthropic Economic Index "Undercurrents": productivity gains in AI-exposed industries, no visible job hit yet]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
 - `2026-12-14` [[2026-12-14-south-korea-launches-free-government-backed-ai-for-all-servi|South Korea launches free, government-backed "AI for All" service built on domestic models]]
 - `2026-12-14` [[2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu|South Korea launches a free national AI service as Meta's Muse passes 460,000 daily Korean users]]
+- `2026-12-14` [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg|Perplexity hits a $35 billion valuation as security lab Irregular and Menlo Ventures raise big]]
 - `2026-12-14` [[2026-12-14-openai-pitches-gpt-6-3-astra-as-a-rebound-and-lines-up-more|OpenAI pitches GPT-6.3 Astra as a rebound and lines up more Texas data-center sites]]
 - `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
 - `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
 - `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
+- `2026-12-14` [[2026-12-14-court-filings-detail-meta-s-project-vellum-plan-to-buy-and-s|Court filings detail Meta's “Project Vellum” plan to buy and scan millions of books for AI training]]
+- `2026-12-14` [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic|Cloudflare lands an $8.6 billion AI compute deal as Anthropic leases Sydney capacity and Mistral taps state-backed debt]]
+- `2026-12-14` [[2026-12-14-capital-watch-menlo-targets-a-2b-growth-fund-as-anthropic-s|Capital watch: Menlo targets a $2B growth fund as Anthropic's first lockup expires]]
+- `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
 - `2026-12-14` [[2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b|Anthropic's first lockup expiry nears as Wall Street turns bullish and OpenAI's secondary market cools]]
 - `2026-12-14` [[2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie|Albanese presses OpenAI, Anthropic and Google CEOs on frontier-model access for cyber defence at G20]]
 - `2026-12-14` [[2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m|Albanese presses Anthropic, OpenAI and Google chiefs at the Miami G20]]

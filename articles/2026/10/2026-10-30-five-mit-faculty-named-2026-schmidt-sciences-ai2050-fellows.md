@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-05-13-cmu-and-mit-top-2026-u-s-ai-university-rankings-penn-launche
 - 2026-07-30-mit-students-and-postdocs-connect-research-priorities-to-cap
 - 2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra
+- 2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc
 embedding_id: 2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Five MIT faculty members and two additional MIT alumni received Schmidt Sciences
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-31-schmidt-sciences-named-five-mit-faculty-members-and-two-alum]] · [[2026-05-13-cmu-and-mit-top-2026-u-s-ai-university-rankings-penn-launche]] · [[2026-07-30-mit-students-and-postdocs-connect-research-priorities-to-cap]] · [[2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra]]
+**Related:** [[2026-10-31-schmidt-sciences-named-five-mit-faculty-members-and-two-alum]] · [[2026-05-13-cmu-and-mit-top-2026-u-s-ai-university-rankings-penn-launche]] · [[2026-07-30-mit-students-and-postdocs-connect-research-priorities-to-cap]] · [[2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra]] · [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc]]
 <!-- graph:end -->

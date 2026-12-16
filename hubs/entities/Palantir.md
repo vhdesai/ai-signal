@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Palantir
-member_count: 271
+member_count: 274
 ---
 
 # Palantir
 
-> Auto-generated entity hub. 271 connected article(s).
+> Auto-generated entity hub. 274 connected article(s).
 
+- `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-14` [[2026-12-14-g20-leaders-find-early-consensus-on-ai-guardrails-finland-s|G20 leaders find early consensus on AI guardrails; Finland's Stubb warns of catastrophe within six months]]
+- `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
 - `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
 - `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
 - `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]

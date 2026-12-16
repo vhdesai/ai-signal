@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984
 - 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
-- 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
+- 2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh
 embedding_id: 2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google DeepMind and mathematician Carlo Pagano posted two preprints claiming a p
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
+**Related:** [[2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]]
 <!-- graph:end -->

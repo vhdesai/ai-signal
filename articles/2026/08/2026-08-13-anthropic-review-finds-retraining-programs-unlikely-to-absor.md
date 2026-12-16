@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale
+- 2026-12-15-anthropic-economic-index-undercurrents-productivity-gains-in
 - 2026-08-28-anthropic-researcher-shows-automated-ai-can-improve-alignmen
 - 2026-08-28-anthropic-shows-automated-ai-researchers-improve-alignment-f
-- 2026-08-28-anthropic-s-automated-alignment-researchers-beat-humans-at-4
 embedding_id: 2026-08-13-anthropic-review-finds-retraining-programs-unlikely-to-absor
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Anthropic's Economic Research team, with independent researcher David Roodman, r
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale]] · [[2026-08-28-anthropic-researcher-shows-automated-ai-can-improve-alignmen]] · [[2026-08-28-anthropic-shows-automated-ai-researchers-improve-alignment-f]] · [[2026-08-28-anthropic-s-automated-alignment-researchers-beat-humans-at-4]]
+**Related:** [[2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale]] · [[2026-12-15-anthropic-economic-index-undercurrents-productivity-gains-in]] · [[2026-08-28-anthropic-researcher-shows-automated-ai-can-improve-alignmen]] · [[2026-08-28-anthropic-shows-automated-ai-researchers-improve-alignment-f]]
 <!-- graph:end -->

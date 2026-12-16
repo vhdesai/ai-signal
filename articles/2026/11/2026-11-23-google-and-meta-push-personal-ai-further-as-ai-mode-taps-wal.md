@@ -25,8 +25,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode
+- 2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f
 - 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
-- 2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and
 embedding_id: 2026-11-23-google-and-meta-push-personal-ai-further-as-ai-mode-taps-wal
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google began an opt-in rollout connecting Google Wallet to Personal Intelligence
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]]
+**Related:** [[2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode]] · [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]]
 <!-- graph:end -->

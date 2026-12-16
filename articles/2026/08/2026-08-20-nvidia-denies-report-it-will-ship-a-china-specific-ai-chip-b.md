@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-08-22-nvidia-denies-it-will-ship-a-china-specific-ai-chip-by-year
 - 2026-08-20-nvidia-reported-to-ship-a-china-market-ai-chip-in-small-volu
 - 2026-08-20-nvidia-plots-china-comeback-with-new-ai-chip
-- 2026-05-15-nvidia-h200-china-sales-approved-but-no-chips-shipped-as-sta
+- 2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us
 embedding_id: 2026-08-20-nvidia-denies-report-it-will-ship-a-china-specific-ai-chip-b
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The Information reported that Nvidia planned small-volume shipments of an infere
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-08-20-nvidia-denies-report-that-it-will-ship-a-china-specific-ai-c]] · [[2026-08-22-nvidia-denies-it-will-ship-a-china-specific-ai-chip-by-year]] · [[2026-08-20-nvidia-reported-to-ship-a-china-market-ai-chip-in-small-volu]] · [[2026-08-20-nvidia-plots-china-comeback-with-new-ai-chip]] · [[2026-05-15-nvidia-h200-china-sales-approved-but-no-chips-shipped-as-sta]]
+**Related:** [[2026-08-20-nvidia-denies-report-that-it-will-ship-a-china-specific-ai-c]] · [[2026-08-22-nvidia-denies-it-will-ship-a-china-specific-ai-chip-by-year]] · [[2026-08-20-nvidia-reported-to-ship-a-china-market-ai-chip-in-small-volu]] · [[2026-08-20-nvidia-plots-china-comeback-with-new-ai-chip]] · [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us]]
 <!-- graph:end -->

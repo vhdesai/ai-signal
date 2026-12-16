@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-24-google-tests-letting-gemini-call-businesses-for-users
 - 2026-09-25-google-tests-letting-gemini-call-businesses-for-users
+- 2026-12-14-google-launches-a-free-cross-device-gemini-agent
+- 2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents
 - 2026-10-08-google-brings-agentic-ai-to-gemini-starting-with-businesses
-- 2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m
-- 2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own
 embedding_id: 2026-09-24-google-tests-call-for-me-letting-gemini-phone-businesses-on
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google is piloting an outbound-phone agent that has Gemini dial local businesses
 
 **Entities:** [[Apple]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-24-google-tests-letting-gemini-call-businesses-for-users]] · [[2026-09-25-google-tests-letting-gemini-call-businesses-for-users]] · [[2026-10-08-google-brings-agentic-ai-to-gemini-starting-with-businesses]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own]]
+**Related:** [[2026-09-24-google-tests-letting-gemini-call-businesses-for-users]] · [[2026-09-25-google-tests-letting-gemini-call-businesses-for-users]] · [[2026-12-14-google-launches-a-free-cross-device-gemini-agent]] · [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents]] · [[2026-10-08-google-brings-agentic-ai-to-gemini-starting-with-businesses]]
 <!-- graph:end -->

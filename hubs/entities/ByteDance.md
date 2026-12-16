@@ -1,13 +1,19 @@
 ---
 type: entity-hub
 hub: ByteDance
-member_count: 118
+member_count: 124
 ---
 
 # ByteDance
 
-> Auto-generated entity hub. 118 connected article(s).
+> Auto-generated entity hub. 124 connected article(s).
 
+- `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us|Nvidia pauses China shipments of AI chips that still meet US export rules]]
+- `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip|Nvidia halts China shipments of its export-compliant AI chips]]
+- `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la|Nvidia halts China shipments of export-compliant chips as lawmakers turn on US data vendors]]
+- `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as|Genmo's Mochi 2 world model simulates and controls robots as ByteDance ships Seed3D 3.0]]
+- `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
 - `2026-12-11` [[2026-12-11-chinese-tech-firms-race-to-hire-ai-safety-researchers-with-b|Chinese Tech Firms Race to Hire AI Safety Researchers, With ByteDance Offering Up to $588,000]]
 - `2026-12-10` [[2026-12-10-meta-adds-paid-plan-with-more-storage-and-higher-ai-limits-t|Meta Adds Paid Plan With More Storage and Higher AI Limits to Its Edits Video App]]
 - `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]

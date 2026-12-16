@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-chatgpt-folds-its-work-tab-into-the-main-experience-chatgpt
 - 2026-11-02-openai-told-users-it-will-combine-the-chat-and-work-tabs-in
 - 2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a
 - 2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatgpt
@@ -37,5 +38,5 @@ OpenAI will merge ChatGPT’s Chat and Work tabs, initially testing with selecte
 
 **Entities:** [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-02-openai-told-users-it-will-combine-the-chat-and-work-tabs-in]] · [[2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a]] · [[2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatgpt]]
+**Related:** [[2026-12-14-chatgpt-folds-its-work-tab-into-the-main-experience-chatgpt]] · [[2026-11-02-openai-told-users-it-will-combine-the-chat-and-work-tabs-in]] · [[2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a]] · [[2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatgpt]]
 <!-- graph:end -->

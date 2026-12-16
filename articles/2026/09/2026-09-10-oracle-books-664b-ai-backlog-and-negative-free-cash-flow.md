@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-09-11-oracle-posts-664b-ai-cloud-backlog-and-negative-free-cash-fl
 - 2026-09-11-oracle-books-664b-ai-cloud-backlog-then-gives-back-most-of-a
 - 2026-06-09-oracle-reports-earnings-with-record-553b-ai-backlog
-- 2026-06-10-oracle-reports-record-q4-oci-revenue-surges-93-yoy-ai-backlo
-- 2026-06-10-oracle-s-ai-cloud-surge-is-offset-by-software-weakness
+- 2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say
+- 2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe
 embedding_id: 2026-09-10-oracle-books-664b-ai-backlog-and-negative-free-cash-flow
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Oracle reported Q1 FY27 revenue up 30% to $19.3B, cloud infrastructure up 121% t
 
 **Entities:** [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-11-oracle-posts-664b-ai-cloud-backlog-and-negative-free-cash-fl]] · [[2026-09-11-oracle-books-664b-ai-cloud-backlog-then-gives-back-most-of-a]] · [[2026-06-09-oracle-reports-earnings-with-record-553b-ai-backlog]] · [[2026-06-10-oracle-reports-record-q4-oci-revenue-surges-93-yoy-ai-backlo]] · [[2026-06-10-oracle-s-ai-cloud-surge-is-offset-by-software-weakness]]
+**Related:** [[2026-09-11-oracle-posts-664b-ai-cloud-backlog-and-negative-free-cash-fl]] · [[2026-09-11-oracle-books-664b-ai-cloud-backlog-then-gives-back-most-of-a]] · [[2026-06-09-oracle-reports-earnings-with-record-553b-ai-backlog]] · [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say]] · [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe]]
 <!-- graph:end -->

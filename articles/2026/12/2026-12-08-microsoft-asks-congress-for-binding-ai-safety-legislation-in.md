@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la
 - 2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could
 - 2026-12-08-microsoft-says-ai-is-slipping-beyond-our-control-urges-congr
-- 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
+- 2026-12-14-microsoft-s-brad-smith-presses-congress-to-pass-ai-safety-la
 embedding_id: 2026-12-08-microsoft-asks-congress-for-binding-ai-safety-legislation-in
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Brad Smith published a white paper and five-step plan: legal limits on the most 
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-microsoft-says-ai-is-slipping-beyond-our-control-and-asks-co]] · [[2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la]] · [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could]] · [[2026-12-08-microsoft-says-ai-is-slipping-beyond-our-control-urges-congr]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]]
+**Related:** [[2026-12-08-microsoft-says-ai-is-slipping-beyond-our-control-and-asks-co]] · [[2026-12-08-microsoft-s-brad-smith-asks-congress-for-a-2027-ai-safety-la]] · [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could]] · [[2026-12-08-microsoft-says-ai-is-slipping-beyond-our-control-urges-congr]] · [[2026-12-14-microsoft-s-brad-smith-presses-congress-to-pass-ai-safety-la]]
 <!-- graph:end -->

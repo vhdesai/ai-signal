@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-openai-says-it-will-not-pursue-full-recursive-self-improveme
 - 2026-07-30-lilian-weng-returns-to-openai-for-recursive-self-improvement
 - 2026-09-28-university-of-tokyo-work-anchors-the-inference-compute-for-r
 - 2026-05-14-recursive-superintelligence-emerges-from-stealth-with-650m-b
-- 2026-09-22-openai-calls-for-international-standards-on-recursive-self-i
 embedding_id: 2026-09-24-sakana-ai-hires-j-rgen-schmidhuber-to-lead-new-recursive-sel
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Tokyo-based Sakana AI has appointed Jürgen Schmidhuber — LSTM co-inventor and
 
 **Entities:** [[Meta]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-07-30-lilian-weng-returns-to-openai-for-recursive-self-improvement]] · [[2026-09-28-university-of-tokyo-work-anchors-the-inference-compute-for-r]] · [[2026-05-14-recursive-superintelligence-emerges-from-stealth-with-650m-b]] · [[2026-09-22-openai-calls-for-international-standards-on-recursive-self-i]]
+**Related:** [[2026-12-14-openai-says-it-will-not-pursue-full-recursive-self-improveme]] · [[2026-07-30-lilian-weng-returns-to-openai-for-recursive-self-improvement]] · [[2026-09-28-university-of-tokyo-work-anchors-the-inference-compute-for-r]] · [[2026-05-14-recursive-superintelligence-emerges-from-stealth-with-650m-b]]
 <!-- graph:end -->

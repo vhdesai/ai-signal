@@ -20,10 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-g20-leaders-find-early-consensus-on-ai-guardrails-finland-s
 - 2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft
+- 2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan
 - 2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro
 - 2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res
-- 2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard
 embedding_id: 2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g
 event_name: ''
 ---
@@ -36,5 +37,5 @@ UK Prime Minister Andy Burnham will use the G20 Leaders’ Summit in Miami, host
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft]] · [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro]] · [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res]] · [[2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard]]
+**Related:** [[2026-12-14-g20-leaders-find-early-consensus-on-ai-guardrails-finland-s]] · [[2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft]] · [[2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan]] · [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro]] · [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res]]
 <!-- graph:end -->

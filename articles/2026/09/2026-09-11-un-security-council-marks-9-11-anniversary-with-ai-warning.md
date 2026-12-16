@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an
 - 2026-06-22-five-eyes-intelligence-alliance-issues-rare-joint-warning-on
 - 2026-09-21-un-publishes-first-thematic-brief-warning-governments-to-rei
-- 2026-09-24-ai-lab-chiefs-brief-the-un-security-council-as-21-nations-si
+- 2026-12-14-at-the-g20-in-miami-carney-calls-ai-driven-cyberattacks-a-cr
 embedding_id: 2026-09-11-un-security-council-marks-9-11-anniversary-with-ai-warning
 event_name: ''
 ---
@@ -36,5 +36,5 @@ teleSUR reported that the UN Security Council used the 25th anniversary of the S
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-23-ai-leaders-warn-the-un-about-security-risks-as-systems-grow]] · [[2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an]] · [[2026-06-22-five-eyes-intelligence-alliance-issues-rare-joint-warning-on]] · [[2026-09-21-un-publishes-first-thematic-brief-warning-governments-to-rei]] · [[2026-09-24-ai-lab-chiefs-brief-the-un-security-council-as-21-nations-si]]
+**Related:** [[2026-09-23-ai-leaders-warn-the-un-about-security-risks-as-systems-grow]] · [[2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an]] · [[2026-06-22-five-eyes-intelligence-alliance-issues-rare-joint-warning-on]] · [[2026-09-21-un-publishes-first-thematic-brief-warning-governments-to-rei]] · [[2026-12-14-at-the-g20-in-miami-carney-calls-ai-driven-cyberattacks-a-cr]]
 <!-- graph:end -->

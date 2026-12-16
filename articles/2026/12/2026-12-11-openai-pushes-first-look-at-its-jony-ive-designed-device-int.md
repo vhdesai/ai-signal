@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to
 - 2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device
 - 2026-07-28-openai-s-hardware-roadmap-sharpens-a-jony-ive-smart-speaker
+- 2026-12-14-openai-pushes-its-first-hardware-reveal-to-2027-and-sets-up
 - 2026-06-30-openai-teases-its-first-hardware-codex-micro-a-codex-shortcu
-- 2026-08-06-reports-detail-openai-s-hardware-device-donut-shaped-300-400
 embedding_id: 2026-12-11-openai-pushes-first-look-at-its-jony-ive-designed-device-int
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI confirmed to Fortune that it no longer plans to reveal its first consumer
 
 **Entities:** [[Apple]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to]] · [[2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device]] · [[2026-07-28-openai-s-hardware-roadmap-sharpens-a-jony-ive-smart-speaker]] · [[2026-06-30-openai-teases-its-first-hardware-codex-micro-a-codex-shortcu]] · [[2026-08-06-reports-detail-openai-s-hardware-device-donut-shaped-300-400]]
+**Related:** [[2026-12-11-openai-pushes-the-reveal-of-its-jony-ive-designed-device-to]] · [[2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device]] · [[2026-07-28-openai-s-hardware-roadmap-sharpens-a-jony-ive-smart-speaker]] · [[2026-12-14-openai-pushes-its-first-hardware-reveal-to-2027-and-sets-up]] · [[2026-06-30-openai-teases-its-first-hardware-codex-micro-a-codex-shortcu]]
 <!-- graph:end -->

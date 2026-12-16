@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-24-google-introduces-gemini-3-8-live-with-live-avatar
 - 2026-09-15-google-deepmind-releases-gemini-3-8-live-and-3-8-live-extend
+- 2026-12-14-google-moves-gemini-live-onto-gemini-4-live-claiming-3x-fast
 - 2026-08-26-gemini-live-gains-agentic-spark-tasks-daily-brief-and-voice
-- 2026-09-24-google-ships-gemini-3-8-flash-tts-with-voice-replication-and
 embedding_id: 2026-09-25-google-makes-gemini-3-8-live-generally-available-with-live-a
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google moved Gemini 3.8 Live to general availability and added Live Avatar, givi
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-24-google-introduces-gemini-3-8-live-with-live-avatar]] · [[2026-09-15-google-deepmind-releases-gemini-3-8-live-and-3-8-live-extend]] · [[2026-08-26-gemini-live-gains-agentic-spark-tasks-daily-brief-and-voice]] · [[2026-09-24-google-ships-gemini-3-8-flash-tts-with-voice-replication-and]]
+**Related:** [[2026-09-24-google-introduces-gemini-3-8-live-with-live-avatar]] · [[2026-09-15-google-deepmind-releases-gemini-3-8-live-and-3-8-live-extend]] · [[2026-12-14-google-moves-gemini-live-onto-gemini-4-live-claiming-3x-fast]] · [[2026-08-26-gemini-live-gains-agentic-spark-tasks-daily-brief-and-voice]]
 <!-- graph:end -->

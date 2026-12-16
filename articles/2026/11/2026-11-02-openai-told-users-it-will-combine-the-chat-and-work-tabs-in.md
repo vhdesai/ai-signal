@@ -23,6 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-chatgpt-folds-its-work-tab-into-the-main-experience-chatgpt
 - 2026-11-02-chatgpt-s-unified-workspace-brings-shared-usage-budgeting-in
 - 2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatgpt
 embedding_id: 2026-11-02-openai-told-users-it-will-combine-the-chat-and-work-tabs-in
@@ -38,5 +39,5 @@ OpenAI told users it will combine the Chat and Work tabs in ChatGPT so users can
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-11-02-chatgpt-s-unified-workspace-brings-shared-usage-budgeting-in]] · [[2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatgpt]]
+**Related:** [[2026-12-14-chatgpt-folds-its-work-tab-into-the-main-experience-chatgpt]] · [[2026-11-02-chatgpt-s-unified-workspace-brings-shared-usage-budgeting-in]] · [[2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatgpt]]
 <!-- graph:end -->

@@ -1,14 +1,17 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 621
+member_count: 624
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 621 connected article(s).
+> Auto-generated topic hub. 624 connected article(s).
 
+- `2026-12-15` [[2026-12-15-nscale-discussed-a-google-investment-tied-to-buying-google-t|Nscale discussed a Google investment tied to buying Google TPUs]]
 - `2026-12-14` [[2026-12-14-unsealed-filings-detail-meta-s-project-vellum-plan-to-scan-u|Unsealed filings detail Meta's "Project Vellum" plan to scan up to 20 million books for AI]]
+- `2026-12-14` [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic|Cloudflare lands an $8.6 billion AI compute deal as Anthropic leases Sydney capacity and Mistral taps state-backed debt]]
+- `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
 - `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
 - `2026-12-11` [[2026-12-11-oura-closes-625-million-acquisition-of-ai-primary-care-start|Oura Closes $625 Million Acquisition of AI Primary Care Startup Counsel Health]]
 - `2026-12-11` [[2026-12-11-cisco-acquires-six-month-old-ai-security-startup-crimson-ray|Cisco Acquires Six-Month-Old AI Security Startup Crimson Ray to Bolster Splunk]]

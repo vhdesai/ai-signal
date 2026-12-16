@@ -22,11 +22,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-openai-pushes-its-first-hardware-reveal-to-2027-and-sets-up
 - 2026-09-13-china-says-it-will-create-an-open-source-ai-development-plat
 - 2026-05-11-openai-launches-the-deployment-company-with-4b-investment-an
 - 2026-06-14-hot-openai-launches-partner-network-with-150m-investment-tar
 - 2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target
-- 2026-05-18-openai-established-the-openai-deployment-company-a-majority
 embedding_id: 2026-12-11-openai-sets-up-its-first-mainland-china-subsidiary-focused-o
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI has established its first mainland China subsidiary, Aolian (Shanghai) Su
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-13-china-says-it-will-create-an-open-source-ai-development-plat]] · [[2026-05-11-openai-launches-the-deployment-company-with-4b-investment-an]] · [[2026-06-14-hot-openai-launches-partner-network-with-150m-investment-tar]] · [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target]] · [[2026-05-18-openai-established-the-openai-deployment-company-a-majority]]
+**Related:** [[2026-12-14-openai-pushes-its-first-hardware-reveal-to-2027-and-sets-up]] · [[2026-09-13-china-says-it-will-create-an-open-source-ai-development-plat]] · [[2026-05-11-openai-launches-the-deployment-company-with-4b-investment-an]] · [[2026-06-14-hot-openai-launches-partner-network-with-150m-investment-tar]] · [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target]]
 <!-- graph:end -->

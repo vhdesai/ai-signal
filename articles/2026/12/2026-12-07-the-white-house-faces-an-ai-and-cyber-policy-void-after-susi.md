@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-08-white-house-disputes-clearing-gpt-5-6-as-u-s-frontier-model
+- 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 - 2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned
 embedding_id: 2026-12-07-the-white-house-faces-an-ai-and-cyber-policy-void-after-susi
 event_name: ''
@@ -36,5 +37,5 @@ Since chief of staff Susie Wiles left in early November, administration official
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-08-white-house-disputes-clearing-gpt-5-6-as-u-s-frontier-model]] · [[2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned]]
+**Related:** [[2026-07-08-white-house-disputes-clearing-gpt-5-6-as-u-s-frontier-model]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned]]
 <!-- graph:end -->

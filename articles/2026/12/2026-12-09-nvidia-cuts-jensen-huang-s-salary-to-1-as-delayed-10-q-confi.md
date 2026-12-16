@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-12-09-nvidia-files-its-delayed-10-q-financials-unchanged-but-expan
 - 2026-12-09-nvidia-sets-jensen-huang-s-salary-at-1-and-adds-retention-gr
 - 2026-12-09-nvidia-s-delayed-10-q-keeps-its-numbers-but-details-federal
+- 2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi
 - 2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn
 embedding_id: 2026-12-09-nvidia-cuts-jensen-huang-s-salary-to-1-as-delayed-10-q-confi
 event_name: ''
@@ -40,5 +41,5 @@ Nvidia filed its delayed quarterly 10-Q on Wednesday, disclosing that the SEC, J
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-nvidia-files-its-delayed-10-q-financials-unchanged-but-expan]] · [[2026-12-09-nvidia-sets-jensen-huang-s-salary-at-1-and-adds-retention-gr]] · [[2026-12-09-nvidia-s-delayed-10-q-keeps-its-numbers-but-details-federal]] · [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]]
+**Related:** [[2026-12-09-nvidia-files-its-delayed-10-q-financials-unchanged-but-expan]] · [[2026-12-09-nvidia-sets-jensen-huang-s-salary-at-1-and-adds-retention-gr]] · [[2026-12-09-nvidia-s-delayed-10-q-keeps-its-numbers-but-details-federal]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]]
 <!-- graph:end -->

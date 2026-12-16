@@ -29,8 +29,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the
 - 2026-12-09-senator-warren-calls-for-possible-jail-time-for-executives-w
+- 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 - 2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt
-- 2026-09-14-wsj-pressure-mounts-to-slow-down-ai-development
 embedding_id: 2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o
 event_name: ''
 ---
@@ -44,5 +44,5 @@ In a Wednesday speech, Sen. Elizabeth Warren cited the Nvidia/Huang investigatio
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-12-09-senator-warren-calls-for-possible-jail-time-for-executives-w]] · [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt]] · [[2026-09-14-wsj-pressure-mounts-to-slow-down-ai-development]]
+**Related:** [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-12-09-senator-warren-calls-for-possible-jail-time-for-executives-w]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt]]
 <!-- graph:end -->
