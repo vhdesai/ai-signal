@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: AiThority
 url_original: https://aithority.com/machine-learning/atlassian-invests-in-bitbucket-to-be-the-delivery-platform-for-agentic-development/
 url_canonical: https://aithority.com/machine-learning/atlassian-invests-in-bitbucket-to-be-the-delivery-platform-for-agentic-development/
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-12-09_235959_Generated_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 4202fd2542e533004c3cb48417bcf161242c3c61892ce62ae7ff462f3fc3446b

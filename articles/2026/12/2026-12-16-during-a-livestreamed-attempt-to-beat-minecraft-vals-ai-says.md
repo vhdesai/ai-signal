@@ -29,8 +29,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap
-- 2026-12-15-gemini-s-computer-use-goes-free-on-mac-as-meta-brings-muse-t
 - 2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen
+- 2026-09-05-openai-acknowledges-it-did-not-disclose-an-agent-swarm-that
 embedding_id: 2026-12-16-during-a-livestreamed-attempt-to-beat-minecraft-vals-ai-says
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Compiled by ClawPilot from company blogs, wire services and trade press publishe
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap]] · [[2026-12-15-gemini-s-computer-use-goes-free-on-mac-as-meta-brings-muse-t]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]]
+**Related:** [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-09-05-openai-acknowledges-it-did-not-disclose-an-agent-swarm-that]]
 <!-- graph:end -->
