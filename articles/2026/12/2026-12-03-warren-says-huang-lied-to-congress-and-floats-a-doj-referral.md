@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-04-december-3-2026-techcrunch
 - 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
+- 2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as
 - 2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f
 embedding_id: 2026-12-03-warren-says-huang-lied-to-congress-and-floats-a-doj-referral
 event_name: ''
@@ -38,5 +38,5 @@ Senator Elizabeth Warren said Huang lied to Congress and called it a felony. She
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-december-3-2026-techcrunch]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f]]
+**Related:** [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]] · [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f]]
 <!-- graph:end -->

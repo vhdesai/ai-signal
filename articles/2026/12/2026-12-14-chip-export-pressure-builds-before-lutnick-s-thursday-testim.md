@@ -27,9 +27,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act
+- 2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c
 - 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
 - 2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i
-- 2026-05-20-president-trump-disclosed-he-discussed-potential-ai-guardrai
 embedding_id: 2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Senator Josh Hawley is introducing a No AI Chips to China Act on Monday to prohi
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i]] · [[2026-05-20-president-trump-disclosed-he-discussed-potential-ai-guardrai]]
+**Related:** [[2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act]] · [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i]]
 <!-- graph:end -->

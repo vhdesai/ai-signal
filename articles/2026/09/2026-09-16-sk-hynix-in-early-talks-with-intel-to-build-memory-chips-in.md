@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-16-sk-hynix-in-early-talks-with-intel-to-make-memory-chips-in-t
 - 2026-09-16-sk-hynix-in-talks-with-intel-to-make-memory-chips-in-the-us
 - 2026-07-10-u-s-officials-urge-ai-memory-suppliers-to-build-domestic-fab
-- 2026-06-07-nvidia-and-sk-hynix-announce-multiyear-partnership-to-advanc
+- 2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an
 embedding_id: 2026-09-16-sk-hynix-in-early-talks-with-intel-to-build-memory-chips-in
 event_name: ''
 ---
@@ -39,5 +39,5 @@ SK Hynix confirmed to TechCrunch it is in early-stage discussions with Intel abo
 
 **Entities:** [[Intel]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-16-sk-hynix-in-early-talks-with-intel-to-make-memory-chips-in-t]] · [[2026-09-16-sk-hynix-in-talks-with-intel-to-make-memory-chips-in-the-us]] · [[2026-07-10-u-s-officials-urge-ai-memory-suppliers-to-build-domestic-fab]] · [[2026-06-07-nvidia-and-sk-hynix-announce-multiyear-partnership-to-advanc]]
+**Related:** [[2026-09-16-sk-hynix-in-early-talks-with-intel-to-make-memory-chips-in-t]] · [[2026-09-16-sk-hynix-in-talks-with-intel-to-make-memory-chips-in-the-us]] · [[2026-07-10-u-s-officials-urge-ai-memory-suppliers-to-build-domestic-fab]] · [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an]]
 <!-- graph:end -->

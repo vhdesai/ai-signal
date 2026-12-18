@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: Salesforce
-member_count: 126
+member_count: 130
 ---
 
 # Salesforce
 
-> Auto-generated entity hub. 126 connected article(s).
+> Auto-generated entity hub. 130 connected article(s).
 
+- `2026-12-16` [[2026-12-16-meta-will-cap-employee-ai-token-use-with-monthly-budgets-fro|Meta will cap employee AI token use with monthly budgets from January]]
+- `2026-12-16` [[2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly|Enterprise agents scale as Copilot passes 80 million weekly commercial users and Salesforce in Claude goes GA]]
+- `2026-12-15` [[2026-12-15-salesforce-in-claude-reaches-general-availability-expanding|Salesforce in Claude reaches general availability, expanding beyond sales]]
+- `2026-12-15` [[2026-12-15-georgia-tech-s-memleak-shows-deleted-ai-memories-can-be-rebu|Georgia Tech's MemLeak shows "deleted" AI memories can be rebuilt from photos and text]]
 - `2026-12-11` [[2026-12-11-google-introduces-gemini-minis-personal-and-team-agents-insi|Google introduces Gemini “minis,” personal and team agents inside Workspace]]
 - `2026-12-10` [[2026-12-10-salesforce-in-talks-to-buy-ai-security-startup-noma-security|Salesforce in Talks to Buy AI Security Startup Noma Security for Up to $1.7 Billion]]
 - `2026-12-10` [[2026-12-10-google-cloud-and-salesforce-launch-geminiforce-to-bring-sale|Google Cloud and Salesforce Launch Geminiforce to Bring Salesforce, Slack and Tableau Into Gemini]]

@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-20-databricks-in-early-talks-to-raise-at-a-225-billion-valuatio
+- 2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai
 - 2026-10-12-deepseek-backs-ex-tencent-scientist-s-400m-robotics-lab
-- 2026-04-27-alphago-creator-david-silver-raises-record-1-1b-to-build-ai
 embedding_id: 2026-12-09-latentworlds-raises-31-million-seed-to-build-a-data-layer-fo
 event_name: ''
 ---
@@ -37,5 +37,5 @@ LatentWorlds, a Swiss-Dutch startup, raised a $31 million (€28 million) seed r
 
 **Entities:** [[Databricks]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-20-databricks-in-early-talks-to-raise-at-a-225-billion-valuatio]] · [[2026-10-12-deepseek-backs-ex-tencent-scientist-s-400m-robotics-lab]] · [[2026-04-27-alphago-creator-david-silver-raises-record-1-1b-to-build-ai]]
+**Related:** [[2026-11-20-databricks-in-early-talks-to-raise-at-a-225-billion-valuatio]] · [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai]] · [[2026-10-12-deepseek-backs-ex-tencent-scientist-s-400m-robotics-lab]]
 <!-- graph:end -->

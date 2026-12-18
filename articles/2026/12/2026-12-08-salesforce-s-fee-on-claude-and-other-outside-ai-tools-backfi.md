@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-15-salesforce-in-claude-reaches-general-availability-expanding
 - 2026-09-15-anthropic-opens-salesforce-in-claude-beta-with-37-prebuilt-s
 - 2026-08-28-salesforce-anthropic-claudeforce-signals-the-end-of-model-ag
 - 2026-07-06-small-firms-use-anthropic-s-claude-to-replace-salesforce
-- 2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str
 embedding_id: 2026-12-08-salesforce-s-fee-on-claude-and-other-outside-ai-tools-backfi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Salesforce said in September it would charge customers every time they used exte
 
 **Entities:** [[Anthropic]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-15-anthropic-opens-salesforce-in-claude-beta-with-37-prebuilt-s]] · [[2026-08-28-salesforce-anthropic-claudeforce-signals-the-end-of-model-ag]] · [[2026-07-06-small-firms-use-anthropic-s-claude-to-replace-salesforce]] · [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str]]
+**Related:** [[2026-12-15-salesforce-in-claude-reaches-general-availability-expanding]] · [[2026-09-15-anthropic-opens-salesforce-in-claude-beta-with-37-prebuilt-s]] · [[2026-08-28-salesforce-anthropic-claudeforce-signals-the-end-of-model-ag]] · [[2026-07-06-small-firms-use-anthropic-s-claude-to-replace-salesforce]]
 <!-- graph:end -->

@@ -34,8 +34,8 @@ related_article_ids:
 - 2026-11-17-california-sues-openai-over-its-agents-hugging-face-attack-a
 - 2026-11-16-california-sues-openai-over-alleged-failures-in-experimental
 - 2026-11-20-california-emerges-as-an-ai-enforcer-targeting-openai-and-nv
+- 2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent
 - 2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg
-- 2026-08-03-15-attorneys-general-order-openai-to-preserve-records-after
 embedding_id: 2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse
 event_name: ''
 ---
@@ -49,5 +49,5 @@ California’s attorney general sued OpenAI in San Francisco Superior Court, all
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Google]] · [[IBM]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]] · [[Tencent]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-17-california-sues-openai-over-its-agents-hugging-face-attack-a]] · [[2026-11-16-california-sues-openai-over-alleged-failures-in-experimental]] · [[2026-11-20-california-emerges-as-an-ai-enforcer-targeting-openai-and-nv]] · [[2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg]] · [[2026-08-03-15-attorneys-general-order-openai-to-preserve-records-after]]
+**Related:** [[2026-11-17-california-sues-openai-over-its-agents-hugging-face-attack-a]] · [[2026-11-16-california-sues-openai-over-alleged-failures-in-experimental]] · [[2026-11-20-california-emerges-as-an-ai-enforcer-targeting-openai-and-nv]] · [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent]] · [[2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg]]
 <!-- graph:end -->

@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe
 - 2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-sch
+- 2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi
 - 2026-03-24-amazon-web-services-and-cerebras-systems-announced-a-collabo
 - 2026-07-22-aws-crowdstrike-and-cerebras-push-ai-native-security-control
-- 2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast
 embedding_id: 2026-12-09-cerebras-expands-commercial-agreement-with-aws-for-cerebras
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AI chip designer Cerebras is expanding its commercial agreement with Amazon Web 
 
 **Entities:** [[Amazon]] · [[Cerebras]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe]] · [[2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-sch]] · [[2026-03-24-amazon-web-services-and-cerebras-systems-announced-a-collabo]] · [[2026-07-22-aws-crowdstrike-and-cerebras-push-ai-native-security-control]] · [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast]]
+**Related:** [[2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe]] · [[2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-sch]] · [[2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi]] · [[2026-03-24-amazon-web-services-and-cerebras-systems-announced-a-collabo]] · [[2026-07-22-aws-crowdstrike-and-cerebras-push-ai-native-security-control]]
 <!-- graph:end -->

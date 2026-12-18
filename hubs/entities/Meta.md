@@ -1,17 +1,38 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1183
+member_count: 1204
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1183 connected article(s).
+> Auto-generated entity hub. 1204 connected article(s).
 
+- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint|Amazon and Microsoft join the White House Accord on Superintelligence]]
+- `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet|Microsoft and Amazon join the White House voluntary AI safety accord]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house|Microsoft and Amazon join the White House AI accord as House Democrats unveil an AI Bill of Rights]]
+- `2026-12-16` [[2026-12-16-meta-will-cap-employee-ai-token-use-with-monthly-budgets-fro|Meta will cap employee AI token use with monthly budgets from January]]
+- `2026-12-16` [[2026-12-16-meta-paper-eases-the-vae-trade-off-between-reconstruction-an|Meta paper eases the VAE trade-off between reconstruction and generation]]
+- `2026-12-16` [[2026-12-16-meta-launches-muse-video-2-and-muse-image-2-for-consumers-an|Meta launches Muse Video 2 and Muse Image 2 for consumers and developers]]
+- `2026-12-16` [[2026-12-16-meta-launches-muse-video-2-and-muse-image-2-across-its-apps|Meta launches Muse Video 2 and Muse Image 2 across its apps and ads tools]]
+- `2026-12-16` [[2026-12-16-google-s-gemini-live-duplex-1-can-talk-and-listen-at-once-an|Google's Gemini Live Duplex 1 can talk and listen at once, and Meta's Muse Video 2 tops video rankings]]
+- `2026-12-16` [[2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf|Four states sue nine AI developers, seeking court-ordered safety oversight]]
+- `2026-12-16` [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent|Four states sue US and Chinese AI labs to force independent safety oversight]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin|Four states sue OpenAI, Anthropic, Meta, Google, SpaceX and Chinese labs over frontier AI safety]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin|Four states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs to pause "ultrahazardous" frontier AI]]
+- `2026-12-16` [[2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l|Former OpenAI and Anthropic researchers say under oath the labs loosened safety rules to stay competitive]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
 - `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
 - `2026-12-15` [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say|Oracle beats on revenue but burns a record $24.4B of cash; says the build-out is fully funded]]
 - `2026-12-15` [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi|Nvidia erases its post-Huang gains as reports detail the White House's role and generous payment terms]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-gemini-s-computer-use-goes-free-on-mac-as-meta-brings-muse-t|Gemini's computer use goes free on Mac as Meta brings Muse to India and Windows]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-anthropic-openai-and-meta-disrupt-a-russian-military-recruit|Anthropic, OpenAI and Meta disrupt a Russian military-recruitment operation that used their AI tools]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-unsealed-filings-detail-meta-s-project-vellum-plan-to-scan-u|Unsealed filings detail Meta's "Project Vellum" plan to scan up to 20 million books for AI]]
 - `2026-12-14` [[2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu|South Korea launches a free national AI service as Meta's Muse passes 460,000 daily Korean users]]
 - `2026-12-14` [[2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m|Regulators move on consumer AI agents as Florida subpoenas Meta over Muse and Britain forces WhatsApp open]]

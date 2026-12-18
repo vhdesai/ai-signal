@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc
+- 2026-12-15-cornell-empire-state-poll-86-of-new-yorkers-want-ai-carefull
 - 2026-10-07-reuters-ipsos-poll-finds-most-u-s-voters-say-leaders-are-not
 - 2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p
-- 2026-08-19-ai-was-supposed-to-win-people-over-by-now-it-hasn-t
 embedding_id: 2026-10-05-quinnipiac-poll-77-of-americans-want-ai-development-slowed-o
 event_name: ''
 ---
@@ -36,5 +36,5 @@ A Quinnipiac University poll finds 77% of Americans want AI development slowed o
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc]] · [[2026-10-07-reuters-ipsos-poll-finds-most-u-s-voters-say-leaders-are-not]] · [[2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p]] · [[2026-08-19-ai-was-supposed-to-win-people-over-by-now-it-hasn-t]]
+**Related:** [[2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc]] · [[2026-12-15-cornell-empire-state-poll-86-of-new-yorkers-want-ai-carefull]] · [[2026-10-07-reuters-ipsos-poll-finds-most-u-s-voters-say-leaders-are-not]] · [[2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p]]
 <!-- graph:end -->

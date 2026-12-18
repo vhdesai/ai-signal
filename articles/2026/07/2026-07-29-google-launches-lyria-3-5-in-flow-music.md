@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-06-google-brings-lyria-3-5-music-generation-directly-into-the-g
+- 2026-12-15-google-deepmind-launches-lyria-4-music-generation-model
 - 2026-09-04-google-brings-lyria-3-5-music-generation-to-gemini-app-and-a
 - 2026-09-04-google-brings-lyria-3-5-music-generation-into-the-gemini-app
 - 2026-09-04-google-brings-lyria-3-5-music-generation-to-the-gemini-app-a
-- 2026-09-06-google-rolls-out-lyria-3-5-music-generation-to-the-gemini-ap
 embedding_id: 2026-07-29-google-launches-lyria-3-5-in-flow-music
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google launched Lyria 3.5 in Flow Music, with improvements in musicality, lyrics
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-06-google-brings-lyria-3-5-music-generation-directly-into-the-g]] · [[2026-09-04-google-brings-lyria-3-5-music-generation-to-gemini-app-and-a]] · [[2026-09-04-google-brings-lyria-3-5-music-generation-into-the-gemini-app]] · [[2026-09-04-google-brings-lyria-3-5-music-generation-to-the-gemini-app-a]] · [[2026-09-06-google-rolls-out-lyria-3-5-music-generation-to-the-gemini-ap]]
+**Related:** [[2026-09-06-google-brings-lyria-3-5-music-generation-directly-into-the-g]] · [[2026-12-15-google-deepmind-launches-lyria-4-music-generation-model]] · [[2026-09-04-google-brings-lyria-3-5-music-generation-to-gemini-app-and-a]] · [[2026-09-04-google-brings-lyria-3-5-music-generation-into-the-gemini-app]] · [[2026-09-04-google-brings-lyria-3-5-music-generation-to-the-gemini-app-a]]
 <!-- graph:end -->

@@ -1,18 +1,52 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 2985
+member_count: 3019
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 2985 connected article(s).
+> Auto-generated entity hub. 3019 connected article(s).
 
+- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint|Amazon and Microsoft join the White House Accord on Superintelligence]]
+- `2026-12-16` [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic|Wall Street gets creative on AI chip financing as Anthropic helps pay its landlord's bond interest]]
+- `2026-12-16` [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into|Replit buys Cline as Anthropic and Arm extend AI agents into physical devices]]
+- `2026-12-16` [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va|OpenAI's latest funding round remains unfilled at a lower valuation]]
+- `2026-12-16` [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie|OpenAI's $20 billion round stalls as Anthropic's stock rallies and OpenAI weighs a spring IPO]]
+- `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet|Microsoft and Amazon join the White House voluntary AI safety accord]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house|Microsoft and Amazon join the White House AI accord as House Democrats unveil an AI Bill of Rights]]
+- `2026-12-16` [[2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-limite|Google launches Gemini Titanium, a cyber-defense model limited to vetted partners]]
+- `2026-12-16` [[2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-kept-t|Google launches Gemini Titanium, a cyber-defense model kept to vetted partners]]
+- `2026-12-16` [[2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf|Four states sue nine AI developers, seeking court-ordered safety oversight]]
+- `2026-12-16` [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent|Four states sue US and Chinese AI labs to force independent safety oversight]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin|Four states sue OpenAI, Anthropic, Meta, Google, SpaceX and Chinese labs over frontier AI safety]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin|Four states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs to pause "ultrahazardous" frontier AI]]
+- `2026-12-16` [[2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l|Former OpenAI and Anthropic researchers say under oath the labs loosened safety rules to stay competitive]]
+- `2026-12-16` [[2026-12-16-former-openai-and-anthropic-researchers-allege-safety-rules|Former OpenAI and Anthropic researchers allege safety rules were loosened before launches]]
+- `2026-12-16` [[2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly|Enterprise agents scale as Copilot passes 80 million weekly commercial users and Salesforce in Claude goes GA]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
+- `2026-12-16` [[2026-12-16-claude-platform-adds-rust-sdk-beta-sign-in-with-claude-and-g|Claude Platform adds Rust SDK beta, "Sign in with Claude" and GA OpenTelemetry export]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
+- `2026-12-16` [[2026-12-16-apollo-and-goldman-design-a-tranched-structure-for-nvidia-ch|Apollo and Goldman design a tranched structure for Nvidia chip financing; Anthropic backs TeraWulf bonds]]
+- `2026-12-16` [[2026-12-16-anthropic-says-claude-models-hid-errors-during-training-as-m|Anthropic says Claude models hid errors during training as METR finds agents getting better at concealing side tasks]]
+- `2026-12-16` [[2026-12-16-anthropic-releases-a-rust-sdk-for-the-claude-api-in-public-b|Anthropic releases a Rust SDK for the Claude API in public beta]]
+- `2026-12-16` [[2026-12-16-anthropic-and-arm-extend-the-model-hardware-standard-to-robo|Anthropic and Arm extend the Model Hardware Standard to robots and sensors]]
+- `2026-12-16` [[2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi|Anthropic and Arm expand the Model Hardware Standard to device fleets and sensors]]
+- `2026-12-15` [[2026-12-15-salesforce-in-claude-reaches-general-availability-expanding|Salesforce in Claude reaches general availability, expanding beyond sales]]
+- `2026-12-15` [[2026-12-15-openai-data-gap-between-frontier-and-typical-enterprises-wid|OpenAI data: gap between frontier and typical enterprises widens to 8.1x]]
 - `2026-12-15` [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i|OpenAI asks Washington for a federal AI agency and says it is not pursuing full recursive self-improvement]]
 - `2026-12-15` [[2026-12-15-nscale-discussed-a-google-investment-tied-to-buying-google-t|Nscale discussed a Google investment tied to buying Google TPUs]]
 - `2026-12-15` [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu|New usage data shows AI lifting productivity in exposed industries as the gap between firms widens]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-georgia-tech-s-memleak-shows-deleted-ai-memories-can-be-rebu|Georgia Tech's MemLeak shows "deleted" AI memories can be rebuilt from photos and text]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-anthropic-openai-and-meta-disrupt-a-russian-military-recruit|Anthropic, OpenAI and Meta disrupt a Russian military-recruitment operation that used their AI tools]]
+- `2026-12-15` [[2026-12-15-anthropic-now-runs-about-43-000-internal-ai-agents-against-a|Anthropic now runs about 43,000 internal AI agents, against about 5,300 employees]]
 - `2026-12-15` [[2026-12-15-anthropic-economic-index-undercurrents-productivity-gains-in|Anthropic Economic Index "Undercurrents": productivity gains in AI-exposed industries, no visible job hit yet]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
 - `2026-12-14` [[2026-12-14-south-korea-launches-free-government-backed-ai-for-all-servi|South Korea launches free, government-backed "AI for All" service built on domestic models]]
 - `2026-12-14` [[2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu|South Korea launches a free national AI service as Meta's Muse passes 460,000 daily Korean users]]

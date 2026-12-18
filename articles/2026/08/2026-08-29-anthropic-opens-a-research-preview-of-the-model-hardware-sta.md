@@ -44,6 +44,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-31-anthropic-s-model-hardware-standard-draws-enterprise-scrutin
 - 2026-08-29-anthropic-previews-model-hardware-standard-for-agents-operat
+- 2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi
 embedding_id: 2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta
 event_name: ''
 ---
@@ -57,5 +58,5 @@ Anthropic's Model Hardware Standard (MHS) is a shared driver specification that 
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-08-31-anthropic-s-model-hardware-standard-draws-enterprise-scrutin]] · [[2026-08-29-anthropic-previews-model-hardware-standard-for-agents-operat]]
+**Related:** [[2026-08-31-anthropic-s-model-hardware-standard-draws-enterprise-scrutin]] · [[2026-08-29-anthropic-previews-model-hardware-standard-for-agents-operat]] · [[2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi]]
 <!-- graph:end -->

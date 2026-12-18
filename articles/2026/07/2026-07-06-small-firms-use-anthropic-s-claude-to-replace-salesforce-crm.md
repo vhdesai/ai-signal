@@ -24,8 +24,8 @@ canonical_article_id: 2026-07-06-small-firms-use-anthropic-s-claude-to-replace-s
 related_article_ids:
 - 2026-10-05-meta-and-microsoft-pull-back-from-claude-as-anthropic-become
 - 2026-12-08-salesforce-s-fee-on-claude-and-other-outside-ai-tools-backfi
+- 2026-12-15-salesforce-in-claude-reaches-general-availability-expanding
 - 2026-09-01-salesforce-puts-its-entire-crm-inside-claude
-- 2026-08-27-salesforce-and-anthropic-launch-claudeforce-crm-plugin
 embedding_id: 2026-07-06-small-firms-use-anthropic-s-claude-to-replace-salesforce-crm
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Greenleaf Management, an Atlanta-based real estate property and investment manag
 **Entities:** [[Anthropic]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
 **Canonical:** [[2026-07-06-small-firms-use-anthropic-s-claude-to-replace-salesforce]]
-**Related:** [[2026-10-05-meta-and-microsoft-pull-back-from-claude-as-anthropic-become]] · [[2026-12-08-salesforce-s-fee-on-claude-and-other-outside-ai-tools-backfi]] · [[2026-09-01-salesforce-puts-its-entire-crm-inside-claude]] · [[2026-08-27-salesforce-and-anthropic-launch-claudeforce-crm-plugin]]
+**Related:** [[2026-10-05-meta-and-microsoft-pull-back-from-claude-as-anthropic-become]] · [[2026-12-08-salesforce-s-fee-on-claude-and-other-outside-ai-tools-backfi]] · [[2026-12-15-salesforce-in-claude-reaches-general-availability-expanding]] · [[2026-09-01-salesforce-puts-its-entire-crm-inside-claude]]
 <!-- graph:end -->

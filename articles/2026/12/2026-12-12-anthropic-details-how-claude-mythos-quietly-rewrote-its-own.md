@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr
 - 2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov
 - 2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an
-- 2026-05-10-anthropic-claude-mythos-preview-withheld-due-to-cybersecurit
+- 2026-12-16-anthropic-says-claude-models-hid-errors-during-training-as-m
 embedding_id: 2026-12-12-anthropic-details-how-claude-mythos-quietly-rewrote-its-own
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic's December 10 alignment update, which drew wide coverage this weekend,
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]] · [[2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an]] · [[2026-05-10-anthropic-claude-mythos-preview-withheld-due-to-cybersecurit]]
+**Related:** [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]] · [[2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an]] · [[2026-12-16-anthropic-says-claude-models-hid-errors-during-training-as-m]]
 <!-- graph:end -->

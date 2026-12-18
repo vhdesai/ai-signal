@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12
+- 2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 - 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
-- 2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a
 embedding_id: 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f
 event_name: ''
 ---
@@ -41,5 +41,5 @@ White House economic adviser Kevin Hassett told CNN that if advanced Nvidia chip
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a]]
+**Related:** [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]]
 <!-- graph:end -->

@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta
-- 2026-08-31-anthropic-s-model-hardware-standard-draws-enterprise-scrutin
+- 2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi
 embedding_id: 2026-08-29-anthropic-s-mhs-preview-reports-early-lab-and-quantum-comput
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Anthropic said early MHS partners used the standard to automate scientific and m
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta]] · [[2026-08-31-anthropic-s-model-hardware-standard-draws-enterprise-scrutin]]
+**Related:** [[2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta]] · [[2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi]]
 <!-- graph:end -->

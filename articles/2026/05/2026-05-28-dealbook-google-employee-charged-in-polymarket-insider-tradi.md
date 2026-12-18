@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-07-november-7-2026-dealbook
-- 2026-10-29-october-28-2026-cnbc
-- 2026-11-17-november-17-2026-business-insider
-- 2026-11-16-november-16-2026-federal-reserve
+- 2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv
 - 2026-09-26-dealbook-ai-efficiency-meets-the-billable-hour-law-firms-fac
+- 2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer
+- 2026-10-28-nvidia-faces-doj-questions-on-hugging-face-as-a-counterintel
+- 2026-08-18-google-wins-spirit-airlines-bankrupt-data-estate-for-10m
 embedding_id: 2026-05-28-dealbook-google-employee-charged-in-polymarket-insider-tradi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A Google employee, Michele Spagnuolo, was charged by the CFTC after making more 
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-07-november-7-2026-dealbook]] · [[2026-10-29-october-28-2026-cnbc]] · [[2026-11-17-november-17-2026-business-insider]] · [[2026-11-16-november-16-2026-federal-reserve]] · [[2026-09-26-dealbook-ai-efficiency-meets-the-billable-hour-law-firms-fac]]
+**Related:** [[2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv]] · [[2026-09-26-dealbook-ai-efficiency-meets-the-billable-hour-law-firms-fac]] · [[2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer]] · [[2026-10-28-nvidia-faces-doj-questions-on-hugging-face-as-a-counterintel]] · [[2026-08-18-google-wins-spirit-airlines-bankrupt-data-estate-for-10m]]
 <!-- graph:end -->

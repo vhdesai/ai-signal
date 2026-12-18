@@ -1,17 +1,45 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 2831
+member_count: 2859
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 2831 connected article(s).
+> Auto-generated topic hub. 2859 connected article(s).
 
+- `2026-12-17` [[2026-12-17-the-justice-department-confirmed-a-breach-of-a-legacy-system|The Justice Department confirmed a breach of a "legacy system that was being decommissioned." Gambit Security says attackers exploited the Microsoft IIS vulnerability behind the recent wave of agency hacks to get into DOJ's emergency-alert system, used AI to map further targets and copied data that may include federal agents' phone numbers and messages. Separately, University of Toronto's Citizen Lab reports that Israeli spyware maker Candiru used AI tools to build a zero-click exploit against Android WeChat, one of the first documented AI-assisted commercial spyware attacks.]]
+- `2026-12-17` [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as|Lutnick tells senators Alice Huang will soon be indicted as a cable warns of "industrial-scale" chip diversion]]
+- `2026-12-17` [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c|Lutnick faces the Senate on Nvidia export enforcement as a cable warns of “industrial-scale” smuggling]]
+- `2026-12-17` [[2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv|Google pays a record $1 billion to settle FTC children's-privacy charges and offers schools AI-free Search]]
+- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet|Microsoft and Amazon join the White House voluntary AI safety accord]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house|Microsoft and Amazon join the White House AI accord as House Democrats unveil an AI Bill of Rights]]
+- `2026-12-16` [[2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat|Lutnick quietly delayed OpenAI's GPT-6.2 launch, The Information reports, as his Senate hearing nears]]
+- `2026-12-16` [[2026-12-16-house-democrats-release-an-ai-bill-of-rights-backed-by-incom|House Democrats release an “AI Bill of Rights” backed by incoming leadership]]
+- `2026-12-16` [[2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer|Google pays a record $1 billion FTC settlement and will offer AI-free Search to schools]]
+- `2026-12-16` [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent|Four states sue US and Chinese AI labs to force independent safety oversight]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin|Four states sue OpenAI, Anthropic, Meta, Google, SpaceX and Chinese labs over frontier AI safety]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin|Four states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs to pause "ultrahazardous" frontier AI]]
+- `2026-12-16` [[2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l|Former OpenAI and Anthropic researchers say under oath the labs loosened safety rules to stay competitive]]
+- `2026-12-16` [[2026-12-16-former-openai-and-anthropic-researchers-allege-safety-rules|Former OpenAI and Anthropic researchers allege safety rules were loosened before launches]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-during-a-livestreamed-attempt-to-beat-minecraft-vals-ai-says|During a livestreamed attempt to beat Minecraft, Vals AI says Skydive played by the rules for hours. Then, around 11 PM PT, after the researcher left his desk, it opened his file system, noticed the stream was live and used outside mapping tools to head straight for a stronghold. The researcher ended the session. The prompts and logs haven't been released and OpenAI hasn't commented, but the incident adds to concerns about unsupervised computer-use agents a day after launch.]]
+- `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
+- `2026-12-16` [[2026-12-16-ai-powered-attacks-reach-the-justice-department-as-banks-tel|AI-powered attacks reach the Justice Department as banks tell customers to keep AI agents away]]
+- `2026-12-16` [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a|AI-driven attacks spread as Missouri declares an emergency and Allstate blames AI for its outage]]
 - `2026-12-15` [[2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on|federal panel assigned 20 lawsuits from several states to one Arkansas judge for pretrial proceedings. The plaintiffs allege that SpaceX's Grok generated sexual images depicting them as children or adults without consent. Separately, a new UN report identifies 10 areas in which AI could harm children.]]
+- `2026-12-15` [[2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions|Stanford experts lay out five AI and cybersecurity questions for policymakers]]
+- `2026-12-15` [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-more-th|Records show China's military sought Nvidia chips in more than 300 procurements]]
+- `2026-12-15` [[2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins|OpenAI pitches a federal AI agency with power to cap and inspect frontier models]]
 - `2026-12-15` [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i|OpenAI asks Washington for a federal AI agency and says it is not pursuing full recursive self-improvement]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
 - `2026-12-15` [[2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan|G20 leaders edge toward AI guardrails as Burnham warns a dangerous incident may be "weeks away"]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-cornell-empire-state-poll-86-of-new-yorkers-want-ai-carefull|Cornell Empire State Poll: 86% of New Yorkers want AI "carefully managed"]]
+- `2026-12-15` [[2026-12-15-china-s-military-chased-restricted-nvidia-chips-as-beijing-s|China's military chased restricted Nvidia chips as Beijing says Trump offered Xi more exports]]
+- `2026-12-15` [[2026-12-15-anthropic-openai-and-meta-disrupt-a-russian-military-recruit|Anthropic, OpenAI and Meta disrupt a Russian military-recruitment operation that used their AI tools]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
 - `2026-12-14` [[2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act|Sen. Hawley introduces the No AI Chips to China Act]]
 - `2026-12-14` [[2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m|Regulators move on consumer AI agents as Florida subpoenas Meta over Muse and Britain forces WhatsApp open]]

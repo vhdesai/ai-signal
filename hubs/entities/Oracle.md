@@ -1,15 +1,22 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 409
+member_count: 416
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 409 connected article(s).
+> Auto-generated entity hub. 416 connected article(s).
 
+- `2026-12-16` [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic|Wall Street gets creative on AI chip financing as Anthropic helps pay its landlord's bond interest]]
+- `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
+- `2026-12-16` [[2026-12-16-anthropic-and-arm-extend-the-model-hardware-standard-to-robo|Anthropic and Arm extend the Model Hardware Standard to robots and sensors]]
+- `2026-12-16` [[2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi|Anthropic and Arm expand the Model Hardware Standard to device fleets and sensors]]
 - `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
 - `2026-12-15` [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say|Oracle beats on revenue but burns a record $24.4B of cash; says the build-out is fully funded]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-oracle-says-it-re-sold-a-gpu-cluster-microsoft-returned-with|Oracle says it re-sold a GPU cluster Microsoft returned within 6.5 hours, at a 12% premium]]
 - `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
 - `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]

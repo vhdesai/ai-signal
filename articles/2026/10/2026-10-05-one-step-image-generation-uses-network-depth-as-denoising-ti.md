@@ -19,10 +19,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-nvidia-s-causal-pdd-distills-real-time-long-streaming-video
+- 2026-12-16-meta-paper-eases-the-vae-trade-off-between-reconstruction-an
 - 2026-05-31-fresh-arxiv-wave-centers-on-inference-efficiency-and-faithfu
 - 2026-08-05-apple-research-targets-outlier-token-artifacts-in-diffusion
-- 2026-05-25-nemotron-labs-publishes-diffusion-language-models-for-real-t
-- 2026-05-29-two-speeds-of-learning-a-representation-readout-decompositio
 embedding_id: 2026-10-05-one-step-image-generation-uses-network-depth-as-denoising-ti
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Researchers find denoising-like behavior across layers in one-step generators. T
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-31-fresh-arxiv-wave-centers-on-inference-efficiency-and-faithfu]] · [[2026-08-05-apple-research-targets-outlier-token-artifacts-in-diffusion]] · [[2026-05-25-nemotron-labs-publishes-diffusion-language-models-for-real-t]] · [[2026-05-29-two-speeds-of-learning-a-representation-readout-decompositio]]
+**Related:** [[2026-12-16-nvidia-s-causal-pdd-distills-real-time-long-streaming-video]] · [[2026-12-16-meta-paper-eases-the-vae-trade-off-between-reconstruction-an]] · [[2026-05-31-fresh-arxiv-wave-centers-on-inference-efficiency-and-faithfu]] · [[2026-08-05-apple-research-targets-outlier-token-artifacts-in-diffusion]]
 <!-- graph:end -->

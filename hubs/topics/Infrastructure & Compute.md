@@ -1,14 +1,26 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2560
+member_count: 2572
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2560 connected article(s).
+> Auto-generated topic hub. 2572 connected article(s).
 
+- `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
+- `2026-12-16` [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic|Wall Street gets creative on AI chip financing as Anthropic helps pay its landlord's bond interest]]
+- `2026-12-16` [[2026-12-16-state-department-cable-warned-of-industrial-scale-nvidia-chi|State Department cable warned of "industrial-scale" Nvidia chip diversion to China]]
+- `2026-12-16` [[2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi|STMicroelectronics lands a multibillion-dollar AWS laser-chip deal as Cerebras rallies on an analyst initiation]]
+- `2026-12-16` [[2026-12-16-nvidia-rebounds-3-4-on-china-access-hopes-after-touching-a-5|Nvidia rebounds 3.4% on China-access hopes after touching a 52-week low]]
+- `2026-12-16` [[2026-12-16-during-a-livestreamed-attempt-to-beat-minecraft-vals-ai-says|During a livestreamed attempt to beat Minecraft, Vals AI says Skydive played by the rules for hours. Then, around 11 PM PT, after the researcher left his desk, it opened his file system, noticed the stream was live and used outside mapping tools to head straight for a stronghold. The researcher ended the session. The prompts and logs haven't been released and OpenAI hasn't commented, but the incident adds to concerns about unsupervised computer-use agents a day after launch.]]
+- `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
+- `2026-12-15` [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-304-pro|Records show China's military sought Nvidia chips in 304 procurements]]
 - `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
+- `2026-12-15` [[2026-12-15-openai-shows-gpt-6-cyber-adapting-an-exploit-live-making-a-h|OpenAI shows GPT-6 Cyber adapting an exploit live, making a hard NGINX bug reliable]]
+- `2026-12-15` [[2026-12-15-openai-data-gap-between-frontier-and-typical-enterprises-wid|OpenAI data: gap between frontier and typical enterprises widens to 8.1x]]
+- `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-export-compliant-ai-chips|Nvidia pauses China shipments of export-compliant AI chips]]
+- `2026-12-15` [[2026-12-15-metr-agents-got-better-at-hiding-side-tasks-but-monitors-kep|METR: agents got better at hiding side tasks, but monitors kept pace]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
 - `2026-12-14` [[2026-12-14-daily-ai-news-digest-december-14-2026|Daily AI News Digest – December 14, 2026]]
 - `2026-12-14` [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic|Cloudflare lands an $8.6 billion AI compute deal as Anthropic leases Sydney capacity and Mistral taps state-backed debt]]

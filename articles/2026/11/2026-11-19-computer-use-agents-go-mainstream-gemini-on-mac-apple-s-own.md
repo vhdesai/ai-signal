@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and
 - 2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents
+- 2026-12-15-gemini-computer-use-goes-free-on-mac-as-the-desktop-agent-ra
 - 2026-11-13-agents-get-wallets-and-phones-chatgpt-can-buy-for-you-gemini
 - 2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m
-- 2026-06-24-google-builds-computer-use-into-gemini-3-5-flash
 embedding_id: 2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Google added multi-step computer use to Gemini's Mac app, letting it work across
 
 **Entities:** [[Apple]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and]] · [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents]] · [[2026-11-13-agents-get-wallets-and-phones-chatgpt-can-buy-for-you-gemini]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-06-24-google-builds-computer-use-into-gemini-3-5-flash]]
+**Related:** [[2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and]] · [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents]] · [[2026-12-15-gemini-computer-use-goes-free-on-mac-as-the-desktop-agent-ra]] · [[2026-11-13-agents-get-wallets-and-phones-chatgpt-can-buy-for-you-gemini]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]]
 <!-- graph:end -->

@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-23-servicenow-17-ibm-9-as-ai-displacement-commentary-hits-enter
+- 2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie
 - 2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target
 - 2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but
 - 2026-11-05-capital-narrows-at-the-top-ai-venture-funding-slides-as-open
@@ -39,5 +40,5 @@ ServiceNow shares fell 19% after earnings despite 20.5% revenue growth to just o
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-23-servicenow-17-ibm-9-as-ai-displacement-commentary-hits-enter]] · [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target]] · [[2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but]] · [[2026-11-05-capital-narrows-at-the-top-ai-venture-funding-slides-as-open]]
+**Related:** [[2026-04-23-servicenow-17-ibm-9-as-ai-displacement-commentary-hits-enter]] · [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie]] · [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target]] · [[2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but]] · [[2026-11-05-capital-narrows-at-the-top-ai-venture-funding-slides-as-open]]
 <!-- graph:end -->

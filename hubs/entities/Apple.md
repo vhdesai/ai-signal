@@ -1,14 +1,26 @@
 ---
 type: entity-hub
 hub: Apple
-member_count: 658
+member_count: 670
 ---
 
 # Apple
 
-> Auto-generated entity hub. 658 connected article(s).
+> Auto-generated entity hub. 670 connected article(s).
 
+- `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
+- `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
+- `2026-12-16` [[2026-12-16-apple-commits-about-8-5-billion-to-us-made-micron-memory|Apple commits about $8.5 billion to US-made Micron memory]]
+- `2026-12-16` [[2026-12-16-apple-caps-siri-ai-use-to-push-icloud-upgrades-as-apple-inte|Apple caps Siri AI use to push iCloud+ upgrades as Apple Intelligence launches in China with Alibaba's Qwen]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-georgia-tech-s-memleak-shows-deleted-ai-memories-can-be-rebu|Georgia Tech's MemLeak shows "deleted" AI memories can be rebuilt from photos and text]]
+- `2026-12-15` [[2026-12-15-gemini-computer-use-goes-free-on-mac-as-the-desktop-agent-ra|Gemini computer use goes free on Mac as the desktop-agent race heats up]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba|Apple Intelligence goes live in mainland China, with Alibaba's Qwen behind some features]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f|Google's free Gemini agent turns consumer AI agents into a four-horse race]]
 - `2026-12-14` [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents|Google releases a free Gemini agent, turning consumer agents into a four-way race]]
 - `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]

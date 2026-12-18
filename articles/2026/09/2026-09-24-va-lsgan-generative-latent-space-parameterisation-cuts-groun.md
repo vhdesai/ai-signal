@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-28-resae-residualized-sparse-autoencoders-for-multi-layer-trans
+- 2026-12-16-meta-paper-eases-the-vae-trade-off-between-reconstruction-an
 - 2026-05-13-an-open-access-review-article-published-today-in-discover-ar
-- 2026-05-05-newarxiv-sparse-regression-benchmarks-under-correlation-and
 embedding_id: 2026-09-24-va-lsgan-generative-latent-space-parameterisation-cuts-groun
 event_name: ''
 ---
@@ -35,5 +35,5 @@ The framework compresses aquifer fields of 131,072 grid-scale parameters into a 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-28-resae-residualized-sparse-autoencoders-for-multi-layer-trans]] · [[2026-05-13-an-open-access-review-article-published-today-in-discover-ar]] · [[2026-05-05-newarxiv-sparse-regression-benchmarks-under-correlation-and]]
+**Related:** [[2026-05-28-resae-residualized-sparse-autoencoders-for-multi-layer-trans]] · [[2026-12-16-meta-paper-eases-the-vae-trade-off-between-reconstruction-an]] · [[2026-05-13-an-open-access-review-article-published-today-in-discover-ar]]
 <!-- graph:end -->

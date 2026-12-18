@@ -28,6 +28,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us
+- 2026-12-15-nvidia-pauses-china-shipments-of-export-compliant-ai-chips
 - 2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip
 - 2026-05-14-trump-administration-clears-nvidia-h200-sales-to-alibaba-ten
 - 2026-05-31-us-moves-to-halt-nvidia-and-amd-advanced-chip-shipments-to-c
@@ -44,5 +45,5 @@ Nvidia has told Chinese customers it is pausing shipments of at least four chips
 
 **Entities:** [[Alibaba]] · [[ByteDance]] · [[NVIDIA]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us]] · [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip]] · [[2026-05-14-trump-administration-clears-nvidia-h200-sales-to-alibaba-ten]] · [[2026-05-31-us-moves-to-halt-nvidia-and-amd-advanced-chip-shipments-to-c]]
+**Related:** [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us]] · [[2026-12-15-nvidia-pauses-china-shipments-of-export-compliant-ai-chips]] · [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip]] · [[2026-05-14-trump-administration-clears-nvidia-h200-sales-to-alibaba-ten]] · [[2026-05-31-us-moves-to-halt-nvidia-and-amd-advanced-chip-shipments-to-c]]
 <!-- graph:end -->

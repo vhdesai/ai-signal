@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-07-12-july-13-2026
 - 2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
+- 2026-12-17-daily-ai-news-digest-december-17-2026
 - 2026-07-06-hardware-slips-and-governance-steps-up-as-frontier-models-pa
-- 2026-08-12-daily-ai-news-digest-august-13-2026
 embedding_id: 2026-07-14-subject-daily-ai-news-digest-july-14-2026
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Executive Summary: The last 24 hours were not about a new frontier-model launch;
 
 **Entities:** [[Google]] · [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-12-july-13-2026]] · [[2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-07-06-hardware-slips-and-governance-steps-up-as-frontier-models-pa]] · [[2026-08-12-daily-ai-news-digest-august-13-2026]]
+**Related:** [[2026-07-12-july-13-2026]] · [[2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-12-17-daily-ai-news-digest-december-17-2026]] · [[2026-07-06-hardware-slips-and-governance-steps-up-as-frontier-models-pa]]
 <!-- graph:end -->

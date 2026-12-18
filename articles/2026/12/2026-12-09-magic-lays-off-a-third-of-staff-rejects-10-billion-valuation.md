@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-magic-turns-down-a-10-billion-valuation-and-cuts-a-third-of
+- 2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai
 - 2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str
 - 2026-05-18-breaking-meta-confirms-10-layoffs-on-may-20-and-7-000-employ
 - 2026-10-06-melius-raises-25-million-for-ai-creative-workflows
-- 2026-05-04-big-tech-725b-ai-capex-in-2026-up-77-funded-by-150-000-layof
 embedding_id: 2026-12-09-magic-lays-off-a-third-of-staff-rejects-10-billion-valuation
 event_name: ''
 ---
@@ -38,5 +38,5 @@ AI coding startup Magic said Wednesday it has stopped building its own frontier 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-10-magic-turns-down-a-10-billion-valuation-and-cuts-a-third-of]] · [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str]] · [[2026-05-18-breaking-meta-confirms-10-layoffs-on-may-20-and-7-000-employ]] · [[2026-10-06-melius-raises-25-million-for-ai-creative-workflows]] · [[2026-05-04-big-tech-725b-ai-capex-in-2026-up-77-funded-by-150-000-layof]]
+**Related:** [[2026-12-10-magic-turns-down-a-10-billion-valuation-and-cuts-a-third-of]] · [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai]] · [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str]] · [[2026-05-18-breaking-meta-confirms-10-layoffs-on-may-20-and-7-000-employ]] · [[2026-10-06-melius-raises-25-million-for-ai-creative-workflows]]
 <!-- graph:end -->

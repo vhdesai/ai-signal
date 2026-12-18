@@ -23,9 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-20-meta-reconsiders-its-2030-net-zero-goal-as-ai-data-center-em
+- 2026-12-16-nature-climate-change-study-ai-could-push-emissions-up-or-do
+- 2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met
 - 2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20
 - 2026-05-10-microsoft-ai-data-center-build-out-straining-clean-energy-co
-- 2026-09-11-microsoft-plans-38-gigawatts-of-data-center-capacity-by-2032
 embedding_id: 2026-07-10-microsoft-s-carbon-emissions-rose-25-as-the-ai-data-center-b
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Microsoft's 2026 Environmental Sustainability Report shows carbon emissions grew
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-11-20-meta-reconsiders-its-2030-net-zero-goal-as-ai-data-center-em]] · [[2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20]] · [[2026-05-10-microsoft-ai-data-center-build-out-straining-clean-energy-co]] · [[2026-09-11-microsoft-plans-38-gigawatts-of-data-center-capacity-by-2032]]
+**Related:** [[2026-11-20-meta-reconsiders-its-2030-net-zero-goal-as-ai-data-center-em]] · [[2026-12-16-nature-climate-change-study-ai-could-push-emissions-up-or-do]] · [[2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met]] · [[2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20]] · [[2026-05-10-microsoft-ai-data-center-build-out-straining-clean-energy-co]]
 <!-- graph:end -->

@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-09-ai-safety-testing-itself-is-becoming-a-systemic-risk
+- 2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions
 - 2026-04-20-mit-sloan-axios-april-2026-new-survey-data-show-enterprises
 - 2026-08-30-ai-labs-call-for-stronger-cyber-defenses-after-model-enabled
 - 2026-05-19-mythos-reshapes-bug-bounty-work-as-ai-assisted-vulnerability
@@ -37,5 +38,5 @@ MIT News profiled the MIT Cybersecurity Clinic, which provides free vulnerabilit
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-08-09-ai-safety-testing-itself-is-becoming-a-systemic-risk]] · [[2026-04-20-mit-sloan-axios-april-2026-new-survey-data-show-enterprises]] · [[2026-08-30-ai-labs-call-for-stronger-cyber-defenses-after-model-enabled]] · [[2026-05-19-mythos-reshapes-bug-bounty-work-as-ai-assisted-vulnerability]]
+**Related:** [[2026-08-09-ai-safety-testing-itself-is-becoming-a-systemic-risk]] · [[2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions]] · [[2026-04-20-mit-sloan-axios-april-2026-new-survey-data-show-enterprises]] · [[2026-08-30-ai-labs-call-for-stronger-cyber-defenses-after-model-enabled]] · [[2026-05-19-mythos-reshapes-bug-bounty-work-as-ai-assisted-vulnerability]]
 <!-- graph:end -->

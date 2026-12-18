@@ -1,14 +1,17 @@
 ---
 type: entity-hub
 hub: Palantir
-member_count: 274
+member_count: 277
 ---
 
 # Palantir
 
-> Auto-generated entity hub. 274 connected article(s).
+> Auto-generated entity hub. 277 connected article(s).
 
+- `2026-12-15` [[2026-12-15-palantir-makes-its-agent-sdk-generally-available-and-expands|Palantir makes its Agent SDK generally available and expands its Zeta Global partnership]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-g20-leaders-find-early-consensus-on-ai-guardrails-finland-s|G20 leaders find early consensus on AI guardrails; Finland's Stubb warns of catastrophe within six months]]
 - `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
 - `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]

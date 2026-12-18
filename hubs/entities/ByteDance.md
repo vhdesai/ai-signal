@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: ByteDance
-member_count: 124
+member_count: 127
 ---
 
 # ByteDance
 
-> Auto-generated entity hub. 124 connected article(s).
+> Auto-generated entity hub. 127 connected article(s).
 
+- `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an|China’s AI giants try to shrink memory deals with Samsung and SK Hynix as US chip curbs bite]]
+- `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
+- `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-export-compliant-ai-chips|Nvidia pauses China shipments of export-compliant AI chips]]
 - `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us|Nvidia pauses China shipments of AI chips that still meet US export rules]]
 - `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip|Nvidia halts China shipments of its export-compliant AI chips]]
 - `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la|Nvidia halts China shipments of export-compliant chips as lawmakers turn on US data vendors]]

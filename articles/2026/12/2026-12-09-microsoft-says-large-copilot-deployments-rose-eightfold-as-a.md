@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-30-microsoft-profit-jumps-31-as-azure-growth-accelerates-and-co
 - 2026-07-30-microsoft-fq4-azure-43-crosses-100b-run-rate-30m-copilot-sea
-- 2026-07-30-microsoft-shows-ai-capex-with-operating-leverage-while-meta
-- 2026-06-19-microsoft-confirmed-two-significant-copilot-cowork-changes-i
+- 2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly
+- 2026-12-16-copilot-reportedly-passes-80-million-weekly-commercial-users
 embedding_id: 2026-12-09-microsoft-says-large-copilot-deployments-rose-eightfold-as-a
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft said the number of Copilot rollouts with at least 50,000 seats grew ei
 
 **Entities:** [[Amazon]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-30-microsoft-profit-jumps-31-as-azure-growth-accelerates-and-co]] · [[2026-07-30-microsoft-fq4-azure-43-crosses-100b-run-rate-30m-copilot-sea]] · [[2026-07-30-microsoft-shows-ai-capex-with-operating-leverage-while-meta]] · [[2026-06-19-microsoft-confirmed-two-significant-copilot-cowork-changes-i]]
+**Related:** [[2026-07-30-microsoft-profit-jumps-31-as-azure-growth-accelerates-and-co]] · [[2026-07-30-microsoft-fq4-azure-43-crosses-100b-run-rate-30m-copilot-sea]] · [[2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly]] · [[2026-12-16-copilot-reportedly-passes-80-million-weekly-commercial-users]]
 <!-- graph:end -->

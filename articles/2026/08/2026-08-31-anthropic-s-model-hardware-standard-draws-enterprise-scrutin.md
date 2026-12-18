@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi
 - 2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta
 embedding_id: 2026-08-31-anthropic-s-model-hardware-standard-draws-enterprise-scrutin
 event_name: ''
@@ -35,5 +36,5 @@ Explainer coverage unpacked Anthropic's Model Hardware Standard (MHS), opened as
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta]]
+**Related:** [[2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi]] · [[2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta]]
 <!-- graph:end -->

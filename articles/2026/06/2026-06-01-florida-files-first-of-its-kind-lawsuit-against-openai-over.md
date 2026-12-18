@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent
+- 2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin
 - 2026-10-18-eight-states-sue-openai-over-chatgpt-safety
+- 2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf
 - 2026-09-28-florida-asks-a-court-to-bar-openai-from-developing-new-model
-- 2026-10-14-eight-states-challenge-openai-s-safety-representations
-- 2026-10-27-florida-advances-a-broader-state-level-ai-privacy-and-safety
-- 2026-09-28-florida-ag-seeks-temporary-injunction-barring-openai-from-ne
 embedding_id: 2026-06-01-florida-files-first-of-its-kind-lawsuit-against-openai-over
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Florida became the first U.S. state to sue OpenAI and CEO Sam Altman, alleging t
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-18-eight-states-sue-openai-over-chatgpt-safety]] · [[2026-09-28-florida-asks-a-court-to-bar-openai-from-developing-new-model]] · [[2026-10-14-eight-states-challenge-openai-s-safety-representations]] · [[2026-10-27-florida-advances-a-broader-state-level-ai-privacy-and-safety]] · [[2026-09-28-florida-ag-seeks-temporary-injunction-barring-openai-from-ne]]
+**Related:** [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent]] · [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin]] · [[2026-10-18-eight-states-sue-openai-over-chatgpt-safety]] · [[2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf]] · [[2026-09-28-florida-asks-a-court-to-bar-openai-from-developing-new-model]]
 <!-- graph:end -->

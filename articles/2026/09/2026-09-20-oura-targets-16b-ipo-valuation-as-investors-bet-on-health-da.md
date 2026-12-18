@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-11-oura-closes-625-million-acquisition-of-ai-primary-care-start
+- 2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie
 - 2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies
 - 2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat
 embedding_id: 2026-09-20-oura-targets-16b-ipo-valuation-as-investors-bet-on-health-da
@@ -37,5 +38,5 @@ Finnish smart-ring maker Oura is preparing to list as early as this month at up 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-11-oura-closes-625-million-acquisition-of-ai-primary-care-start]] · [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies]] · [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]]
+**Related:** [[2026-12-11-oura-closes-625-million-acquisition-of-ai-primary-care-start]] · [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie]] · [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies]] · [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]]
 <!-- graph:end -->

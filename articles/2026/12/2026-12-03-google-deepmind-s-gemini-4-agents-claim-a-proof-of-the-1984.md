@@ -6,7 +6,7 @@ date: '2026-12-03'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/google-deepmind-cohen-lenstra-conjecture-gemini-4/
 url_canonical: https://cryptobriefing.com/google-deepmind-cohen-lenstra-conjecture-gemini-4/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-04_061644_Inbox_Daily AI News Digest - December
   4, 2026.md
 content_hash: 3ea67f526330542ba6c44a49259af147721e4f812cfdfce7c0212c5d07a4cf4d

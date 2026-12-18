@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop
+- 2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic
 - 2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk
 - 2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i
 - 2026-11-22-anthropic-ipo-post-mortems-an-unusual-bank-process-a-blame-g
@@ -40,5 +41,5 @@ DealBook reports a split among private-credit giants: Ares calls AI chips "one o
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop]] · [[2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk]] · [[2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i]] · [[2026-11-22-anthropic-ipo-post-mortems-an-unusual-bank-process-a-blame-g]]
+**Related:** [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop]] · [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk]] · [[2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i]] · [[2026-11-22-anthropic-ipo-post-mortems-an-unusual-bank-process-a-blame-g]]
 <!-- graph:end -->

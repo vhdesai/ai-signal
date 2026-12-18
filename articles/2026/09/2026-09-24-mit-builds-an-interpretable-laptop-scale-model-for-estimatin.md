@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-24-mit-develops-text-based-model-to-estimate-imminent-suicide-r
+- 2026-12-17-mit-ai-risk-repository-nearly-doubles-using-an-llm-assisted
 - 2026-11-19-mit-led-team-uses-llms-to-audit-code-sharing-across-nearly-4
 - 2026-12-09-mit-csail-model-detects-antidepressant-use-from-breathing-me
 - 2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds
-- 2026-07-13-mit-s-new-method-detects-whether-open-source-models-were-fin
 embedding_id: 2026-09-24-mit-builds-an-interpretable-laptop-scale-model-for-estimatin
 event_name: ''
 ---
@@ -38,5 +38,5 @@ MIT researchers built a lexicon-based model covering roughly 60 words or phrases
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-24-mit-develops-text-based-model-to-estimate-imminent-suicide-r]] · [[2026-11-19-mit-led-team-uses-llms-to-audit-code-sharing-across-nearly-4]] · [[2026-12-09-mit-csail-model-detects-antidepressant-use-from-breathing-me]] · [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-07-13-mit-s-new-method-detects-whether-open-source-models-were-fin]]
+**Related:** [[2026-09-24-mit-develops-text-based-model-to-estimate-imminent-suicide-r]] · [[2026-12-17-mit-ai-risk-repository-nearly-doubles-using-an-llm-assisted]] · [[2026-11-19-mit-led-team-uses-llms-to-audit-code-sharing-across-nearly-4]] · [[2026-12-09-mit-csail-model-detects-antidepressant-use-from-breathing-me]] · [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]]
 <!-- graph:end -->

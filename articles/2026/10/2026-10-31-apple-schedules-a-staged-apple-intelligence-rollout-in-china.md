@@ -24,6 +24,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba
 - 2026-10-31-apple-schedules-a-staged-china-ai-rollout
 - 2026-07-16-apple-intelligence-cleared-for-china-with-alibaba-s-qwen-and
 - 2026-07-15-apple-intelligence-is-approved-for-china-with-alibaba-s-qwen
@@ -41,5 +42,5 @@ Apple said developer-beta testing of Apple Intelligence features in China begins
 
 **Entities:** [[Alibaba]] · [[Apple]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-10-31-apple-schedules-a-staged-china-ai-rollout]] · [[2026-07-16-apple-intelligence-cleared-for-china-with-alibaba-s-qwen-and]] · [[2026-07-15-apple-intelligence-is-approved-for-china-with-alibaba-s-qwen]] · [[2026-08-16-apple-is-training-a-custom-china-market-ai-model-with-alibab]]
+**Related:** [[2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba]] · [[2026-10-31-apple-schedules-a-staged-china-ai-rollout]] · [[2026-07-16-apple-intelligence-cleared-for-china-with-alibaba-s-qwen-and]] · [[2026-07-15-apple-intelligence-is-approved-for-china-with-alibaba-s-qwen]] · [[2026-08-16-apple-is-training-a-custom-china-market-ai-model-with-alibab]]
 <!-- graph:end -->

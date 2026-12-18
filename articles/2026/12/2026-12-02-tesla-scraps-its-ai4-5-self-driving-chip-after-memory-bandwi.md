@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-20-google-plans-new-frozen-chip-to-run-ai-models-more-efficient
+- 2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an
 - 2026-08-14-tesla-fsd-eliminates-speeding-tickets-in-real-world-testing
 embedding_id: 2026-12-02-tesla-scraps-its-ai4-5-self-driving-chip-after-memory-bandwi
 event_name: ''
@@ -35,5 +36,5 @@ Elon Musk decided to abandon Tesla's planned AI4.5 chip for full self-driving af
 
 **Entities:** [[Tesla]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-20-google-plans-new-frozen-chip-to-run-ai-models-more-efficient]] · [[2026-08-14-tesla-fsd-eliminates-speeding-tickets-in-real-world-testing]]
+**Related:** [[2026-07-20-google-plans-new-frozen-chip-to-run-ai-models-more-efficient]] · [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an]] · [[2026-08-14-tesla-fsd-eliminates-speeding-tickets-in-real-world-testing]]
 <!-- graph:end -->

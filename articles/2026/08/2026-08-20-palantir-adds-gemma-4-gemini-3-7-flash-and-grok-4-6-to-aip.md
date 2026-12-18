@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-06-xai-ships-grok-4-3-now-available-in-palantir-aip
 - 2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f
+- 2026-12-15-palantir-makes-its-agent-sdk-generally-available-and-expands
 - 2026-04-04-google-released-gemma-4-in-four-sizes-e2b-e4b-26b-moe-and-31
 - 2026-05-04-google-deepmind-ships-gemma-4-and-gemini-robotics-er-1-6
-- 2026-04-13-products-tools
 embedding_id: 2026-08-20-palantir-adds-gemma-4-gemini-3-7-flash-and-grok-4-6-to-aip
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Palantir published a batch of platform updates making Google's Gemma 4 31B via A
 
 **Entities:** [[Amazon]] · [[Google]] · [[Palantir]] · [[xAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-06-xai-ships-grok-4-3-now-available-in-palantir-aip]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-04-04-google-released-gemma-4-in-four-sizes-e2b-e4b-26b-moe-and-31]] · [[2026-05-04-google-deepmind-ships-gemma-4-and-gemini-robotics-er-1-6]] · [[2026-04-13-products-tools]]
+**Related:** [[2026-05-06-xai-ships-grok-4-3-now-available-in-palantir-aip]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-12-15-palantir-makes-its-agent-sdk-generally-available-and-expands]] · [[2026-04-04-google-released-gemma-4-in-four-sizes-e2b-e4b-26b-moe-and-31]] · [[2026-05-04-google-deepmind-ships-gemma-4-and-gemini-robotics-er-1-6]]
 <!-- graph:end -->

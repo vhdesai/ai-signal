@@ -30,7 +30,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-05-hikers-rescued-after-following-flawed-google-gemini-trip-pla
-- 2026-11-18-november-17-2026-techcrunch
+- 2026-12-15-google-and-nvidia-launch-decision-models-that-score-options
 embedding_id: 2026-09-05-hikers-rescued-after-planning-a-climb-with-google-gemini
 event_name: ''
 ---
@@ -44,5 +44,5 @@ A sheriff's office reported rescuing a group of hikers who became lost and injur
 
 **Entities:** [[Cerebras]] · [[Databricks]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Perplexity]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-05-hikers-rescued-after-following-flawed-google-gemini-trip-pla]] · [[2026-11-18-november-17-2026-techcrunch]]
+**Related:** [[2026-09-05-hikers-rescued-after-following-flawed-google-gemini-trip-pla]] · [[2026-12-15-google-and-nvidia-launch-decision-models-that-score-options]]
 <!-- graph:end -->

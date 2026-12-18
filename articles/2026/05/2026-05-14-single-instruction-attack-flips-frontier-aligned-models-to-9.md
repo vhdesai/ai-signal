@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-13-hot-history-anchors-one-instruction-can-flip-aligned-models
 - 2026-05-19-new-arxiv-formal-safety-architecture-required-for-llm-agent
+- 2026-12-16-reckless-self-improvement-frontier-models-running-ai-develop
 - 2026-05-20-arxiv-preprints-highlight-new-agent-safety-signals
 - 2026-05-14-arxiv-history-anchors-how-prior-behavior-steers-llms-toward
-- 2026-07-23-multi-turn-ai-attacks-reportedly-break-models-88-of-the-time
 embedding_id: 2026-05-14-single-instruction-attack-flips-frontier-aligned-models-to-9
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A newly posted arXiv safety paper demonstrates that a single carefully construct
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-13-hot-history-anchors-one-instruction-can-flip-aligned-models]] · [[2026-05-19-new-arxiv-formal-safety-architecture-required-for-llm-agent]] · [[2026-05-20-arxiv-preprints-highlight-new-agent-safety-signals]] · [[2026-05-14-arxiv-history-anchors-how-prior-behavior-steers-llms-toward]] · [[2026-07-23-multi-turn-ai-attacks-reportedly-break-models-88-of-the-time]]
+**Related:** [[2026-05-13-hot-history-anchors-one-instruction-can-flip-aligned-models]] · [[2026-05-19-new-arxiv-formal-safety-architecture-required-for-llm-agent]] · [[2026-12-16-reckless-self-improvement-frontier-models-running-ai-develop]] · [[2026-05-20-arxiv-preprints-highlight-new-agent-safety-signals]] · [[2026-05-14-arxiv-history-anchors-how-prior-behavior-steers-llms-toward]]
 <!-- graph:end -->

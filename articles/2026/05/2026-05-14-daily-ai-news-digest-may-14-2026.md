@@ -34,7 +34,7 @@ related_article_ids:
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
 - 2026-08-27-subject-daily-ai-news-digest-august-27-2026
 - 2026-08-14-daily-ai-news-digest-august-15-2026
-- 2026-06-03-daily-ai-news-digest-21-items-coverage-window-june-2-06-00-p
+- 2026-12-17-daily-ai-news-digest-december-17-2026
 embedding_id: 2026-05-14-daily-ai-news-digest-may-14-2026
 event_name: ''
 ---
@@ -48,5 +48,5 @@ The past 48 hours have been unusually dense across the AI stack. Cerebras priced
 
 **Entities:** [[Anthropic]] · [[Arm]] · [[Cerebras]] · [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-14-microsoft-corp-dev-ai-intelligence-brief]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-08-27-subject-daily-ai-news-digest-august-27-2026]] · [[2026-08-14-daily-ai-news-digest-august-15-2026]] · [[2026-06-03-daily-ai-news-digest-21-items-coverage-window-june-2-06-00-p]]
+**Related:** [[2026-05-14-microsoft-corp-dev-ai-intelligence-brief]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-08-27-subject-daily-ai-news-digest-august-27-2026]] · [[2026-08-14-daily-ai-news-digest-august-15-2026]] · [[2026-12-17-daily-ai-news-digest-december-17-2026]]
 <!-- graph:end -->

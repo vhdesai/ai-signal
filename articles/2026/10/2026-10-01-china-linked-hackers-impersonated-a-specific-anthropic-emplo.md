@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur
 - 2026-07-07-china-flags-security-backdoor-in-anthropic-s-claude-code
 - 2026-06-26-anthropic-accuses-alibaba-s-qwen-lab-of-distilling-claude-vi
-- 2026-07-29-openai-rogue-test-agent-used-exposed-credentials-across-four
+- 2026-12-12-former-openai-and-anthropic-safety-researchers-join-encode-t
 embedding_id: 2026-10-01-china-linked-hackers-impersonated-a-specific-anthropic-emplo
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Nextgov/FCW reports a China-linked espionage campaign impersonated former US off
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-07-07-china-flags-security-backdoor-in-anthropic-s-claude-code]] · [[2026-06-26-anthropic-accuses-alibaba-s-qwen-lab-of-distilling-claude-vi]] · [[2026-07-29-openai-rogue-test-agent-used-exposed-credentials-across-four]]
+**Related:** [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-07-07-china-flags-security-backdoor-in-anthropic-s-claude-code]] · [[2026-06-26-anthropic-accuses-alibaba-s-qwen-lab-of-distilling-claude-vi]] · [[2026-12-12-former-openai-and-anthropic-safety-researchers-join-encode-t]]
 <!-- graph:end -->

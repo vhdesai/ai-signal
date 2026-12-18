@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Tesla
-member_count: 73
+member_count: 74
 ---
 
 # Tesla
 
-> Auto-generated entity hub. 73 connected article(s).
+> Auto-generated entity hub. 74 connected article(s).
 
+- `2026-12-16` [[2026-12-16-meta-will-cap-employee-ai-token-use-with-monthly-budgets-fro|Meta will cap employee AI token use with monthly budgets from January]]
 - `2026-12-09` [[2026-12-09-rivian-unveils-d2-robotaxi-for-uber-and-brings-anthropic-s-c|Rivian Unveils D2 Robotaxi for Uber and Brings Anthropic's Claude to Its AI Assistant]]
 - `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
 - `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]

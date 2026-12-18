@@ -20,6 +20,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-02-hot-pacman-framework-gives-ai-millisecond-scale-control-of-f
+- 2026-12-16-cornell-s-ai-model-predicts-a-new-superconductor-s-transitio
 - 2026-08-23-labplot-guide-shows-scientific-data-analysis-pipelines-with
 embedding_id: 2026-12-09-princeton-plasma-physics-lab-uses-ml-to-unlock-a-decade-of-f
 event_name: ''
@@ -33,5 +34,5 @@ A machine-learning method cuts analysis of one type of plasma data from several 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-02-hot-pacman-framework-gives-ai-millisecond-scale-control-of-f]] · [[2026-08-23-labplot-guide-shows-scientific-data-analysis-pipelines-with]]
+**Related:** [[2026-09-02-hot-pacman-framework-gives-ai-millisecond-scale-control-of-f]] · [[2026-12-16-cornell-s-ai-model-predicts-a-new-superconductor-s-transitio]] · [[2026-08-23-labplot-guide-shows-scientific-data-analysis-pipelines-with]]
 <!-- graph:end -->

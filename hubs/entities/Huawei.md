@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Huawei
-member_count: 347
+member_count: 350
 ---
 
 # Huawei
 
-> Auto-generated entity hub. 347 connected article(s).
+> Auto-generated entity hub. 350 connected article(s).
 
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-china-s-military-chased-restricted-nvidia-chips-as-beijing-s|China's military chased restricted Nvidia chips as Beijing says Trump offered Xi more exports]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co|Mathematicians grapple with AI as Terence Tao describes a "Copernican revolution"]]
 - `2026-12-14` [[2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param|Huawei forecasts tenfold Ascend growth and 10-trillion-parameter Chinese models in 2027]]
 - `2026-12-14` [[2026-12-14-huawei-expects-ascend-ai-chip-shipments-to-grow-tenfold-over|Huawei expects Ascend AI chip shipments to grow tenfold over five years]]

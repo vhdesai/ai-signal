@@ -1,19 +1,52 @@
 ---
 type: entity-hub
 hub: OpenAI
-member_count: 3369
+member_count: 3402
 ---
 
 # OpenAI
 
-> Auto-generated entity hub. 3369 connected article(s).
+> Auto-generated entity hub. 3402 connected article(s).
 
+- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint|Amazon and Microsoft join the White House Accord on Superintelligence]]
+- `2026-12-16` [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic|Wall Street gets creative on AI chip financing as Anthropic helps pay its landlord's bond interest]]
+- `2026-12-16` [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va|OpenAI's latest funding round remains unfilled at a lower valuation]]
+- `2026-12-16` [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie|OpenAI's $20 billion round stalls as Anthropic's stock rallies and OpenAI weighs a spring IPO]]
+- `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet|Microsoft and Amazon join the White House voluntary AI safety accord]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house|Microsoft and Amazon join the White House AI accord as House Democrats unveil an AI Bill of Rights]]
+- `2026-12-16` [[2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat|Lutnick quietly delayed OpenAI's GPT-6.2 launch, The Information reports, as his Senate hearing nears]]
+- `2026-12-16` [[2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-limite|Google launches Gemini Titanium, a cyber-defense model limited to vetted partners]]
+- `2026-12-16` [[2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-kept-t|Google launches Gemini Titanium, a cyber-defense model kept to vetted partners]]
+- `2026-12-16` [[2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf|Four states sue nine AI developers, seeking court-ordered safety oversight]]
+- `2026-12-16` [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent|Four states sue US and Chinese AI labs to force independent safety oversight]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin|Four states sue OpenAI, Anthropic, Meta, Google, SpaceX and Chinese labs over frontier AI safety]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin|Four states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs to pause "ultrahazardous" frontier AI]]
+- `2026-12-16` [[2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l|Former OpenAI and Anthropic researchers say under oath the labs loosened safety rules to stay competitive]]
+- `2026-12-16` [[2026-12-16-former-openai-and-anthropic-researchers-allege-safety-rules|Former OpenAI and Anthropic researchers allege safety rules were loosened before launches]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-during-a-livestreamed-attempt-to-beat-minecraft-vals-ai-says|During a livestreamed attempt to beat Minecraft, Vals AI says Skydive played by the rules for hours. Then, around 11 PM PT, after the researcher left his desk, it opened his file system, noticed the stream was live and used outside mapping tools to head straight for a stronghold. The researcher ended the session. The prompts and logs haven't been released and OpenAI hasn't commented, but the incident adds to concerns about unsupervised computer-use agents a day after launch.]]
+- `2026-12-16` [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai|Databricks raises $4 billion at a $236 billion valuation as AI safety and security startups draw big rounds]]
+- `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
 - `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
 - `2026-12-15` [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say|Oracle beats on revenue but burns a record $24.4B of cash; says the build-out is fully funded]]
+- `2026-12-15` [[2026-12-15-openai-shows-gpt-6-cyber-rewriting-an-exploit-mid-attack-to|OpenAI shows GPT-6 Cyber rewriting an exploit mid-attack to beat a hard-to-exploit NGINX bug]]
+- `2026-12-15` [[2026-12-15-openai-shows-gpt-6-cyber-adapting-an-exploit-live-making-a-h|OpenAI shows GPT-6 Cyber adapting an exploit live, making a hard NGINX bug reliable]]
+- `2026-12-15` [[2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins|OpenAI pitches a federal AI agency with power to cap and inspect frontier models]]
+- `2026-12-15` [[2026-12-15-openai-data-gap-between-frontier-and-typical-enterprises-wid|OpenAI data: gap between frontier and typical enterprises widens to 8.1x]]
 - `2026-12-15` [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh|OpenAI claims a proof of Beal's conjecture as Nature asks whether AI has taken over mathematics]]
 - `2026-12-15` [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i|OpenAI asks Washington for a federal AI agency and says it is not pursuing full recursive self-improvement]]
 - `2026-12-15` [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu|New usage data shows AI lifting productivity in exposed industries as the gap between firms widens]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-interpretability-startup-goodfire-raises-200m-at-a-2-1b-valu|Interpretability startup Goodfire raises $200M at a $2.1B valuation]]
+- `2026-12-15` [[2026-12-15-georgia-tech-s-memleak-shows-deleted-ai-memories-can-be-rebu|Georgia Tech's MemLeak shows "deleted" AI memories can be rebuilt from photos and text]]
+- `2026-12-15` [[2026-12-15-gemini-s-computer-use-goes-free-on-mac-as-meta-brings-muse-t|Gemini's computer use goes free on Mac as Meta brings Muse to India and Windows]]
+- `2026-12-15` [[2026-12-15-gemini-computer-use-goes-free-on-mac-as-the-desktop-agent-ra|Gemini computer use goes free on Mac as the desktop-agent race heats up]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-anthropic-openai-and-meta-disrupt-a-russian-military-recruit|Anthropic, OpenAI and Meta disrupt a Russian military-recruitment operation that used their AI tools]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
 - `2026-12-14` [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg|Perplexity hits a $35 billion valuation as security lab Irregular and Menlo Ventures raise big]]
 - `2026-12-14` [[2026-12-14-openai-s-skydive-lets-chatgpt-operate-a-mac-by-voice-in-real|OpenAI's Skydive lets ChatGPT operate a Mac by voice in real time]]

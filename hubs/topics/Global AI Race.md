@@ -1,17 +1,46 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 2073
+member_count: 2102
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 2073 connected article(s).
+> Auto-generated topic hub. 2102 connected article(s).
 
+- `2026-12-17` [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as|Lutnick tells senators Alice Huang will soon be indicted as a cable warns of "industrial-scale" chip diversion]]
+- `2026-12-17` [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c|Lutnick faces the Senate on Nvidia export enforcement as a cable warns of “industrial-scale” smuggling]]
+- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an|China’s AI giants try to shrink memory deals with Samsung and SK Hynix as US chip curbs bite]]
+- `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
+- `2026-12-16` [[2026-12-16-state-department-cable-warned-of-industrial-scale-nvidia-chi|State Department cable warned of "industrial-scale" Nvidia chip diversion to China]]
+- `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
+- `2026-12-16` [[2026-12-16-nvidia-rebounds-3-4-on-china-access-hopes-after-touching-a-5|Nvidia rebounds 3.4% on China-access hopes after touching a 52-week low]]
+- `2026-12-16` [[2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat|Lutnick quietly delayed OpenAI's GPT-6.2 launch, The Information reports, as his Senate hearing nears]]
+- `2026-12-16` [[2026-12-16-huang-admitted-more-foreign-affairs-in-classified-testimony|Huang admitted more foreign affairs in classified testimony as Nvidia slides to a new low]]
+- `2026-12-16` [[2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf|Four states sue nine AI developers, seeking court-ordered safety oversight]]
+- `2026-12-16` [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent|Four states sue US and Chinese AI labs to force independent safety oversight]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin|Four states sue OpenAI, Anthropic, Meta, Google, SpaceX and Chinese labs over frontier AI safety]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin|Four states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs to pause "ultrahazardous" frontier AI]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
+- `2026-12-16` [[2026-12-16-apple-caps-siri-ai-use-to-push-icloud-upgrades-as-apple-inte|Apple caps Siri AI use to push iCloud+ upgrades as Apple Intelligence launches in China with Alibaba's Qwen]]
+- `2026-12-15` [[2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions|Stanford experts lay out five AI and cybersecurity questions for policymakers]]
+- `2026-12-15` [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-more-th|Records show China's military sought Nvidia chips in more than 300 procurements]]
+- `2026-12-15` [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-304-pro|Records show China's military sought Nvidia chips in 304 procurements]]
+- `2026-12-15` [[2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins|OpenAI pitches a federal AI agency with power to cap and inspect frontier models]]
+- `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-export-compliant-ai-chips|Nvidia pauses China shipments of export-compliant AI chips]]
 - `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us|Nvidia pauses China shipments of AI chips that still meet US export rules]]
 - `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip|Nvidia halts China shipments of its export-compliant AI chips]]
 - `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la|Nvidia halts China shipments of export-compliant chips as lawmakers turn on US data vendors]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-georgia-tech-s-memleak-shows-deleted-ai-memories-can-be-rebu|Georgia Tech's MemLeak shows "deleted" AI memories can be rebuilt from photos and text]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-china-s-military-chased-restricted-nvidia-chips-as-beijing-s|China's military chased restricted Nvidia chips as Beijing says Trump offered Xi more exports]]
+- `2026-12-15` [[2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba|Apple Intelligence goes live in mainland China, with Alibaba's Qwen behind some features]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
+- `2026-12-15` [[2026-12-15-alibaba-open-sources-openguardrail-an-evidence-gate-for-ai-a|Alibaba open-sources OpenGuardrail, an evidence gate for AI agent actions]]
 - `2026-12-14` [[2026-12-14-stanford-hai-recaps-six-2026-seminars-from-world-model-gover|Stanford HAI recaps six 2026 seminars, from world-model governance to AI and nuclear deterrence]]
 - `2026-12-14` [[2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act|Sen. Hawley introduces the No AI Chips to China Act]]
 - `2026-12-14` [[2026-12-14-openai-pushes-its-first-hardware-reveal-to-2027-and-sets-up|OpenAI pushes its first hardware reveal to 2027 and sets up its first China subsidiary]]

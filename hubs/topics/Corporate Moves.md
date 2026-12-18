@@ -1,14 +1,42 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 6108
+member_count: 6143
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 6108 connected article(s).
+> Auto-generated topic hub. 6143 connected article(s).
 
+- `2026-12-17` [[2026-12-17-the-justice-department-confirmed-a-breach-of-a-legacy-system|The Justice Department confirmed a breach of a "legacy system that was being decommissioned." Gambit Security says attackers exploited the Microsoft IIS vulnerability behind the recent wave of agency hacks to get into DOJ's emergency-alert system, used AI to map further targets and copied data that may include federal agents' phone numbers and messages. Separately, University of Toronto's Citizen Lab reports that Israeli spyware maker Candiru used AI tools to build a zero-click exploit against Android WeChat, one of the first documented AI-assisted commercial spyware attacks.]]
+- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an|China’s AI giants try to shrink memory deals with Samsung and SK Hynix as US chip curbs bite]]
+- `2026-12-16` [[2026-12-16-reuters-spacex-is-building-an-ai-chip-with-broadcom-musk-cal|Reuters: SpaceX is building an AI chip with Broadcom; Musk calls the report “not true”]]
+- `2026-12-16` [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into|Replit buys Cline as Anthropic and Arm extend AI agents into physical devices]]
+- `2026-12-16` [[2026-12-16-replit-acquires-cline-its-largest-deal-to-date|Replit acquires Cline, its largest deal to date]]
+- `2026-12-16` [[2026-12-16-replit-acquires-cline-its-largest-acquisition-to-date|Replit acquires Cline, its largest acquisition to date]]
+- `2026-12-16` [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va|OpenAI's latest funding round remains unfilled at a lower valuation]]
+- `2026-12-16` [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie|OpenAI's $20 billion round stalls as Anthropic's stock rallies and OpenAI weighs a spring IPO]]
+- `2026-12-16` [[2026-12-16-meta-will-cap-employee-ai-token-use-with-monthly-budgets-fro|Meta will cap employee AI token use with monthly budgets from January]]
+- `2026-12-16` [[2026-12-16-huang-admitted-more-foreign-affairs-in-classified-testimony|Huang admitted more foreign affairs in classified testimony as Nvidia slides to a new low]]
+- `2026-12-16` [[2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly|Enterprise agents scale as Copilot passes 80 million weekly commercial users and Salesforce in Claude goes GA]]
+- `2026-12-16` [[2026-12-16-during-a-livestreamed-attempt-to-beat-minecraft-vals-ai-says|During a livestreamed attempt to beat Minecraft, Vals AI says Skydive played by the rules for hours. Then, around 11 PM PT, after the researcher left his desk, it opened his file system, noticed the stream was live and used outside mapping tools to head straight for a stronghold. The researcher ended the session. The prompts and logs haven't been released and OpenAI hasn't commented, but the incident adds to concerns about unsupervised computer-use agents a day after launch.]]
+- `2026-12-16` [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ru|Databricks raises $4 billion at a $236 billion valuation as run-rate tops $8 billion]]
+- `2026-12-16` [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai|Databricks raises $4 billion at a $236 billion valuation as AI safety and security startups draw big rounds]]
+- `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
+- `2026-12-16` [[2026-12-16-copilot-reportedly-passes-80-million-weekly-commercial-users|Copilot reportedly passes 80 million weekly commercial users]]
+- `2026-12-16` [[2026-12-16-claude-platform-adds-rust-sdk-beta-sign-in-with-claude-and-g|Claude Platform adds Rust SDK beta, "Sign in with Claude" and GA OpenTelemetry export]]
+- `2026-12-16` [[2026-12-16-baidu-to-shut-down-its-wenxin-agentbuilder-platform-on-decem|Baidu to shut down its Wenxin AgentBuilder platform on December 31]]
+- `2026-12-16` [[2026-12-16-apple-commits-about-8-5-billion-to-us-made-micron-memory|Apple commits about $8.5 billion to US-made Micron memory]]
+- `2026-12-16` [[2026-12-16-apple-caps-siri-ai-use-to-push-icloud-upgrades-as-apple-inte|Apple caps Siri AI use to push iCloud+ upgrades as Apple Intelligence launches in China with Alibaba's Qwen]]
+- `2026-12-16` [[2026-12-16-apollo-and-goldman-design-a-tranched-structure-for-nvidia-ch|Apollo and Goldman design a tranched structure for Nvidia chip financing; Anthropic backs TeraWulf bonds]]
+- `2026-12-16` [[2026-12-16-anthropic-releases-a-rust-sdk-for-the-claude-api-in-public-b|Anthropic releases a Rust SDK for the Claude API in public beta]]
+- `2026-12-16` [[2026-12-16-anthropic-and-arm-extend-the-model-hardware-standard-to-robo|Anthropic and Arm extend the Model Hardware Standard to robots and sensors]]
+- `2026-12-16` [[2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi|Anthropic and Arm expand the Model Hardware Standard to device fleets and sensors]]
 - `2026-12-15` [[2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on|federal panel assigned 20 lawsuits from several states to one Arkansas judge for pretrial proceedings. The plaintiffs allege that SpaceX's Grok generated sexual images depicting them as children or adults without consent. Separately, a new UN report identifies 10 areas in which AI could harm children.]]
+- `2026-12-15` [[2026-12-15-the-new-york-times-signs-an-ai-content-licensing-deal-with-g|The New York Times signs an AI content licensing deal with Google]]
+- `2026-12-15` [[2026-12-15-salesforce-in-claude-reaches-general-availability-expanding|Salesforce in Claude reaches general availability, expanding beyond sales]]
+- `2026-12-15` [[2026-12-15-palantir-makes-its-agent-sdk-generally-available-and-expands|Palantir makes its Agent SDK generally available and expands its Zeta Global partnership]]
 - `2026-12-15` [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say|Oracle beats on revenue but burns a record $24.4B of cash; says the build-out is fully funded]]
 - `2026-12-15` [[2026-12-15-nvidia-stock-erases-all-gains-since-jensen-huang-s-return-as|Nvidia stock erases all gains since Jensen Huang's return as new details of White House role emerge]]
 - `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us|Nvidia pauses China shipments of AI chips that still meet US export rules]]
@@ -16,8 +44,15 @@ member_count: 6108
 - `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la|Nvidia halts China shipments of export-compliant chips as lawmakers turn on US data vendors]]
 - `2026-12-15` [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi|Nvidia erases its post-Huang gains as reports detail the White House's role and generous payment terms]]
 - `2026-12-15` [[2026-12-15-nscale-discussed-a-google-investment-tied-to-buying-google-t|Nscale discussed a Google investment tied to buying Google TPUs]]
+- `2026-12-15` [[2026-12-15-microsoft-s-medical-mai-transcribe-model-now-handles-every-d|Microsoft's medical MAI Transcribe model now handles every Dragon Copilot patient visit]]
+- `2026-12-15` [[2026-12-15-interpretability-startup-goodfire-raises-200m-at-a-2-1b-valu|Interpretability startup Goodfire raises $200M at a $2.1B valuation]]
+- `2026-12-15` [[2026-12-15-gemini-s-computer-use-goes-free-on-mac-as-meta-brings-muse-t|Gemini's computer use goes free on Mac as Meta brings Muse to India and Windows]]
+- `2026-12-15` [[2026-12-15-gemini-computer-use-goes-free-on-mac-as-the-desktop-agent-ra|Gemini computer use goes free on Mac as the desktop-agent race heats up]]
 - `2026-12-15` [[2026-12-15-cloudflare-signs-a-seven-year-8-6b-compute-deal-with-an-unna|Cloudflare signs a seven-year, $8.6B compute deal with an unnamed US AI company]]
 - `2026-12-15` [[2026-12-15-claude-can-now-build-custom-home-screen-widgets-on-ios-and-a|Claude can now build custom Home Screen widgets on iOS and Android]]
+- `2026-12-15` [[2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba|Apple Intelligence goes live in mainland China, with Alibaba's Qwen behind some features]]
+- `2026-12-15` [[2026-12-15-anthropic-now-runs-about-43-000-internal-ai-agents-against-a|Anthropic now runs about 43,000 internal AI agents, against about 5,300 employees]]
+- `2026-12-15` [[2026-12-15-alibaba-open-sources-openguardrail-an-evidence-gate-for-ai-a|Alibaba open-sources OpenGuardrail, an evidence gate for AI agent actions]]
 - `2026-12-14` [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt|Washington weighs new powers over frontier models as encryption warnings sat with officials for weeks]]
 - `2026-12-14` [[2026-12-14-unsealed-filings-detail-meta-s-project-vellum-plan-to-scan-u|Unsealed filings detail Meta's "Project Vellum" plan to scan up to 20 million books for AI]]
 - `2026-12-14` [[2026-12-14-south-korea-launches-free-government-backed-ai-for-all-servi|South Korea launches free, government-backed "AI for All" service built on domestic models]]

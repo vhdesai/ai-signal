@@ -1,13 +1,15 @@
 ---
 type: entity-hub
 hub: SAP
-member_count: 25
+member_count: 27
 ---
 
 # SAP
 
-> Auto-generated entity hub. 25 connected article(s).
+> Auto-generated entity hub. 27 connected article(s).
 
+- `2026-12-15` [[2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-for-a|Nvidia releases Nemotron 3.5 Decision, an open 8B model for agent decisions]]
+- `2026-12-15` [[2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-decision-mo|NVIDIA releases Nemotron 3.5 Decision, an open 8B decision model for AI agents]]
 - `2026-12-09` [[2026-12-09-hercules-raises-41-million-series-a-to-challenge-salesforce|Hercules Raises $41 Million Series A to Challenge Salesforce and SAP With AI-Built Software]]
 - `2026-09-28` [[2026-09-28-nvidia-moves-agent-enforcement-into-silicon-with-the-open-ag|Nvidia Moves Agent Enforcement Into Silicon With the Open Agent Safety Platform]]
 - `2026-09-15` [[2026-09-15-prior-labs-tabpfn-3-5-beats-a-decade-old-kaggle-winner-with|Prior Labs' TabPFN-3.5 beats a decade-old Kaggle winner with default settings]]

@@ -1,15 +1,30 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 946
+member_count: 961
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 946 connected article(s).
+> Auto-generated entity hub. 961 connected article(s).
 
+- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint|Amazon and Microsoft join the White House Accord on Superintelligence]]
+- `2026-12-16` [[2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi|STMicroelectronics lands a multibillion-dollar AWS laser-chip deal as Cerebras rallies on an analyst initiation]]
+- `2026-12-16` [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into|Replit buys Cline as Anthropic and Arm extend AI agents into physical devices]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet|Microsoft and Amazon join the White House voluntary AI safety accord]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house|Microsoft and Amazon join the White House AI accord as House Democrats unveil an AI Bill of Rights]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-claude-platform-adds-rust-sdk-beta-sign-in-with-claude-and-g|Claude Platform adds Rust SDK beta, "Sign in with Claude" and GA OpenTelemetry export]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
+- `2026-12-16` [[2026-12-16-anthropic-releases-a-rust-sdk-for-the-claude-api-in-public-b|Anthropic releases a Rust SDK for the Claude API in public beta]]
+- `2026-12-16` [[2026-12-16-anthropic-and-arm-extend-the-model-hardware-standard-to-robo|Anthropic and Arm extend the Model Hardware Standard to robots and sensors]]
+- `2026-12-16` [[2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi|Anthropic and Arm expand the Model Hardware Standard to device fleets and sensors]]
 - `2026-12-15` [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi|Nvidia erases its post-Huang gains as reports detail the White House's role and generous payment terms]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-georgia-tech-s-memleak-shows-deleted-ai-memories-can-be-rebu|Georgia Tech's MemLeak shows "deleted" AI memories can be rebuilt from photos and text]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
 - `2026-12-13` [[2026-12-13-tracebit-finds-decoy-video-games-slow-offensive-ai-agents|Tracebit finds decoy video games slow offensive AI agents]]
 - `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]

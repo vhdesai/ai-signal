@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-07-16-apple-intelligence-cleared-for-china-with-alibaba-s-qwen-and
 - 2026-07-15-china-clears-apple-intelligence-to-launch-on-alibaba-s-qwen
 - 2026-07-15-apple-receives-approval-for-alibaba-powered-ai-service-in-ch
+- 2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba
 - 2026-10-31-apple-schedules-a-staged-apple-intelligence-rollout-in-china
-- 2026-08-10-apple-briefly-posts-then-pulls-a-guide-for-connecting-siri-t
 embedding_id: 2026-07-15-apple-intelligence-is-approved-for-china-with-alibaba-s-qwen
 event_name: ''
 ---
@@ -42,5 +42,5 @@ China's Cyberspace Administration reportedly approved Apple Intelligence in Chin
 
 **Entities:** [[Alibaba]] · [[Apple]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-16-apple-intelligence-cleared-for-china-with-alibaba-s-qwen-and]] · [[2026-07-15-china-clears-apple-intelligence-to-launch-on-alibaba-s-qwen]] · [[2026-07-15-apple-receives-approval-for-alibaba-powered-ai-service-in-ch]] · [[2026-10-31-apple-schedules-a-staged-apple-intelligence-rollout-in-china]] · [[2026-08-10-apple-briefly-posts-then-pulls-a-guide-for-connecting-siri-t]]
+**Related:** [[2026-07-16-apple-intelligence-cleared-for-china-with-alibaba-s-qwen-and]] · [[2026-07-15-china-clears-apple-intelligence-to-launch-on-alibaba-s-qwen]] · [[2026-07-15-apple-receives-approval-for-alibaba-powered-ai-service-in-ch]] · [[2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba]] · [[2026-10-31-apple-schedules-a-staged-apple-intelligence-rollout-in-china]]
 <!-- graph:end -->

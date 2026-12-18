@@ -1,14 +1,22 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 624
+member_count: 632
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 624 connected article(s).
+> Auto-generated topic hub. 632 connected article(s).
 
+- `2026-12-16` [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into|Replit buys Cline as Anthropic and Arm extend AI agents into physical devices]]
+- `2026-12-16` [[2026-12-16-replit-acquires-cline-its-largest-deal-to-date|Replit acquires Cline, its largest deal to date]]
+- `2026-12-16` [[2026-12-16-replit-acquires-cline-its-largest-acquisition-to-date|Replit acquires Cline, its largest acquisition to date]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
+- `2026-12-15` [[2026-12-15-palantir-makes-its-agent-sdk-generally-available-and-expands|Palantir makes its Agent SDK generally available and expands its Zeta Global partnership]]
 - `2026-12-15` [[2026-12-15-nscale-discussed-a-google-investment-tied-to-buying-google-t|Nscale discussed a Google investment tied to buying Google TPUs]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-unsealed-filings-detail-meta-s-project-vellum-plan-to-scan-u|Unsealed filings detail Meta's "Project Vellum" plan to scan up to 20 million books for AI]]
 - `2026-12-14` [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic|Cloudflare lands an $8.6 billion AI compute deal as Anthropic leases Sydney capacity and Mistral taps state-backed debt]]
 - `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]

@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-08-19-china-allows-bytedance-and-tencent-to-import-10-000-nvidia-h
 - 2026-05-15-nvidia-h200-china-sales-approved-but-no-chips-shipped-as-sta
 - 2026-11-05-china-tightens-the-hardware-chokehold-h200s-stall-in-hong-ko
+- 2026-12-15-nvidia-pauses-china-shipments-of-export-compliant-ai-chips
 embedding_id: 2026-11-05-reuters-reports-that-about-600-000-nvidia-h200-chips-are-sit
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Reuters reports that about 600,000 Nvidia H200 chips are sitting in Hong Kong wa
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-08-19-china-allows-bytedance-and-tencent-to-import-10-000-nvidia-h]] · [[2026-05-15-nvidia-h200-china-sales-approved-but-no-chips-shipped-as-sta]] · [[2026-11-05-china-tightens-the-hardware-chokehold-h200s-stall-in-hong-ko]]
+**Related:** [[2026-08-19-china-allows-bytedance-and-tencent-to-import-10-000-nvidia-h]] · [[2026-05-15-nvidia-h200-china-sales-approved-but-no-chips-shipped-as-sta]] · [[2026-11-05-china-tightens-the-hardware-chokehold-h200s-stall-in-hong-ko]] · [[2026-12-15-nvidia-pauses-china-shipments-of-export-compliant-ai-chips]]
 <!-- graph:end -->

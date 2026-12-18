@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-14-senate-drafts-ai-duty-of-care-bill-that-could-block-risky-mo
 - 2026-09-12-thune-cruz-and-klobuchar-move-ai-safety-from-voluntary-pledg
+- 2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house
 - 2026-10-18-anthropic-proposes-federal-ai-safety-bill-with-u-s-power-to
-- 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 embedding_id: 2026-09-30-ted-cruz-blocks-a-senate-bill-that-would-have-created-a-fede
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A Senate bill sponsored by a group of Democrats to establish enforceable AI safe
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-14-senate-drafts-ai-duty-of-care-bill-that-could-block-risky-mo]] · [[2026-09-12-thune-cruz-and-klobuchar-move-ai-safety-from-voluntary-pledg]] · [[2026-10-18-anthropic-proposes-federal-ai-safety-bill-with-u-s-power-to]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]]
+**Related:** [[2026-09-14-senate-drafts-ai-duty-of-care-bill-that-could-block-risky-mo]] · [[2026-09-12-thune-cruz-and-klobuchar-move-ai-safety-from-voluntary-pledg]] · [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house]] · [[2026-10-18-anthropic-proposes-federal-ai-safety-bill-with-u-s-power-to]]
 <!-- graph:end -->

@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-21-4danyone-4d-human-reconstruction-from-a-casual-monocular-vid
+- 2026-12-16-meta-paper-eases-the-vae-trade-off-between-reconstruction-an
 - 2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into
 - 2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi
 - 2026-05-28-resae-residualized-sparse-autoencoders-for-multi-layer-trans
-- 2026-09-27-google-research-introduces-an-ai-video-co-director-four-agen
 embedding_id: 2026-08-20-4danyone-reconstructs-animatable-4d-humans-from-a-single-cas
 event_name: ''
 ---
@@ -37,5 +37,5 @@ event_name: ''
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-21-4danyone-4d-human-reconstruction-from-a-casual-monocular-vid]] · [[2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into]] · [[2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi]] · [[2026-05-28-resae-residualized-sparse-autoencoders-for-multi-layer-trans]] · [[2026-09-27-google-research-introduces-an-ai-video-co-director-four-agen]]
+**Related:** [[2026-08-21-4danyone-4d-human-reconstruction-from-a-casual-monocular-vid]] · [[2026-12-16-meta-paper-eases-the-vae-trade-off-between-reconstruction-an]] · [[2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into]] · [[2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi]] · [[2026-05-28-resae-residualized-sparse-autoencoders-for-multi-layer-trans]]
 <!-- graph:end -->

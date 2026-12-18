@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-25-openai-bans-russia-origin-accounts-running-a-fake-israeli-th
+- 2026-12-15-anthropic-openai-and-meta-disrupt-a-russian-military-recruit
 - 2026-08-25-openai-discloses-disruption-of-an-elaborate-russian-covert-i
 - 2026-06-12-openai-accuses-china-of-influence-campaign-to-shape-u-s-atti
 - 2026-07-31-openai-disrupts-cambodia-based-scam-operation-using-chatgpt
@@ -37,5 +38,5 @@ OpenAI exposed and banned accounts tied to Russia's "Dark Clark" campaign and Ir
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-25-openai-bans-russia-origin-accounts-running-a-fake-israeli-th]] · [[2026-08-25-openai-discloses-disruption-of-an-elaborate-russian-covert-i]] · [[2026-06-12-openai-accuses-china-of-influence-campaign-to-shape-u-s-atti]] · [[2026-07-31-openai-disrupts-cambodia-based-scam-operation-using-chatgpt]]
+**Related:** [[2026-08-25-openai-bans-russia-origin-accounts-running-a-fake-israeli-th]] · [[2026-12-15-anthropic-openai-and-meta-disrupt-a-russian-military-recruit]] · [[2026-08-25-openai-discloses-disruption-of-an-elaborate-russian-covert-i]] · [[2026-06-12-openai-accuses-china-of-influence-campaign-to-shape-u-s-atti]] · [[2026-07-31-openai-disrupts-cambodia-based-scam-operation-using-chatgpt]]
 <!-- graph:end -->

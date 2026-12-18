@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-15-salesforce-in-claude-reaches-general-availability-expanding
 - 2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag
 - 2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g
 - 2026-05-19-anthropic-adds-enterprise-controls-for-managed-claude-agents
-- 2026-09-02-anthropic-launches-claude-commerce-agent-blueprints-for-reta
 embedding_id: 2026-08-03-7-knowbe4-extends-agent-risk-manager-to-anthropic-s-claude
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Announced at Black Hat, KnowBe4’s agent-governance layer — previously Copilo
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]] · [[2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g]] · [[2026-05-19-anthropic-adds-enterprise-controls-for-managed-claude-agents]] · [[2026-09-02-anthropic-launches-claude-commerce-agent-blueprints-for-reta]]
+**Related:** [[2026-12-15-salesforce-in-claude-reaches-general-availability-expanding]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]] · [[2026-05-14-anthropic-announced-that-the-claude-platform-on-aws-is-now-g]] · [[2026-05-19-anthropic-adds-enterprise-controls-for-managed-claude-agents]]
 <!-- graph:end -->

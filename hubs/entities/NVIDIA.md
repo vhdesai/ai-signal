@@ -1,21 +1,48 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2216
+member_count: 2243
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2216 connected article(s).
+> Auto-generated entity hub. 2243 connected article(s).
 
+- `2026-12-17` [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as|Lutnick tells senators Alice Huang will soon be indicted as a cable warns of "industrial-scale" chip diversion]]
+- `2026-12-17` [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c|Lutnick faces the Senate on Nvidia export enforcement as a cable warns of “industrial-scale” smuggling]]
+- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
+- `2026-12-17` [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint|Amazon and Microsoft join the White House Accord on Superintelligence]]
+- `2026-12-16` [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic|Wall Street gets creative on AI chip financing as Anthropic helps pay its landlord's bond interest]]
+- `2026-12-16` [[2026-12-16-state-department-cable-warned-of-industrial-scale-nvidia-chi|State Department cable warned of "industrial-scale" Nvidia chip diversion to China]]
+- `2026-12-16` [[2026-12-16-reuters-spacex-is-building-an-ai-chip-with-broadcom-musk-cal|Reuters: SpaceX is building an AI chip with Broadcom; Musk calls the report “not true”]]
+- `2026-12-16` [[2026-12-16-nvidia-rebounds-3-4-on-china-access-hopes-after-touching-a-5|Nvidia rebounds 3.4% on China-access hopes after touching a 52-week low]]
+- `2026-12-16` [[2026-12-16-nvidia-s-causal-pdd-distills-real-time-long-streaming-video|NVIDIA’s Causal PDD distills real-time, long streaming video generation into one training stage]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet|Microsoft and Amazon join the White House voluntary AI safety accord]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house|Microsoft and Amazon join the White House AI accord as House Democrats unveil an AI Bill of Rights]]
+- `2026-12-16` [[2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat|Lutnick quietly delayed OpenAI's GPT-6.2 launch, The Information reports, as his Senate hearing nears]]
+- `2026-12-16` [[2026-12-16-huang-admitted-more-foreign-affairs-in-classified-testimony|Huang admitted more foreign affairs in classified testimony as Nvidia slides to a new low]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
+- `2026-12-16` [[2026-12-16-apollo-and-goldman-design-a-tranched-structure-for-nvidia-ch|Apollo and Goldman design a tranched structure for Nvidia chip financing; Anthropic backs TeraWulf bonds]]
+- `2026-12-15` [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-more-th|Records show China's military sought Nvidia chips in more than 300 procurements]]
+- `2026-12-15` [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-304-pro|Records show China's military sought Nvidia chips in 304 procurements]]
 - `2026-12-15` [[2026-12-15-nvidia-stock-erases-all-gains-since-jensen-huang-s-return-as|Nvidia stock erases all gains since Jensen Huang's return as new details of White House role emerge]]
+- `2026-12-15` [[2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-for-a|Nvidia releases Nemotron 3.5 Decision, an open 8B model for agent decisions]]
+- `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-export-compliant-ai-chips|Nvidia pauses China shipments of export-compliant AI chips]]
 - `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us|Nvidia pauses China shipments of AI chips that still meet US export rules]]
 - `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip|Nvidia halts China shipments of its export-compliant AI chips]]
 - `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la|Nvidia halts China shipments of export-compliant chips as lawmakers turn on US data vendors]]
 - `2026-12-15` [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi|Nvidia erases its post-Huang gains as reports detail the White House's role and generous payment terms]]
+- `2026-12-15` [[2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-decision-mo|NVIDIA releases Nemotron 3.5 Decision, an open 8B decision model for AI agents]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-google-and-nvidia-launch-decision-models-that-score-options|Google and Nvidia launch "decision models" that score options instead of writing text, and Google ships Lyria 4]]
+- `2026-12-15` [[2026-12-15-georgia-tech-s-memleak-shows-deleted-ai-memories-can-be-rebu|Georgia Tech's MemLeak shows "deleted" AI memories can be rebuilt from photos and text]]
 - `2026-12-15` [[2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as|Genmo's Mochi 2 world model simulates and controls robots as ByteDance ships Seed3D 3.0]]
 - `2026-12-15` [[2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan|G20 leaders edge toward AI guardrails as Burnham warns a dangerous incident may be "weeks away"]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-china-s-military-chased-restricted-nvidia-chips-as-beijing-s|China's military chased restricted Nvidia chips as Beijing says Trump offered Xi more exports]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act|Sen. Hawley introduces the No AI Chips to China Act]]
 - `2026-12-14` [[2026-12-14-perplexity-raises-at-a-35b-valuation-with-substantial-nvidia|Perplexity raises at a $35B valuation with substantial Nvidia backing]]
 - `2026-12-14` [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg|Perplexity hits a $35 billion valuation as security lab Irregular and Menlo Ventures raise big]]

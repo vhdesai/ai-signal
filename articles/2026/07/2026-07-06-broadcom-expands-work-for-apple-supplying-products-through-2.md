@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-07-11-apple-announces-30b-custom-silicon-deal-with-broadcom-15b-ch
 - 2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai
 - 2026-04-06-anthropic-disclosed-it-has-reached-a-30-billion-annualized-r
+- 2026-12-16-reuters-spacex-is-building-an-ai-chip-with-broadcom-musk-cal
 - 2026-08-21-broadcom-seeks-up-to-80-billion-in-debt-for-an-ai-chip-finan
-- 2026-09-05-broadcom-ai-revenue-soars-but-investor-expectations-keep-ris
 embedding_id: 2026-07-06-broadcom-expands-work-for-apple-supplying-products-through-2
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Apple reportedly extended its Broadcom partnership across multiple product gener
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-07-11-apple-announces-30b-custom-silicon-deal-with-broadcom-15b-ch]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]] · [[2026-04-06-anthropic-disclosed-it-has-reached-a-30-billion-annualized-r]] · [[2026-08-21-broadcom-seeks-up-to-80-billion-in-debt-for-an-ai-chip-finan]] · [[2026-09-05-broadcom-ai-revenue-soars-but-investor-expectations-keep-ris]]
+**Related:** [[2026-07-11-apple-announces-30b-custom-silicon-deal-with-broadcom-15b-ch]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]] · [[2026-04-06-anthropic-disclosed-it-has-reached-a-30-billion-annualized-r]] · [[2026-12-16-reuters-spacex-is-building-an-ai-chip-with-broadcom-musk-cal]] · [[2026-08-21-broadcom-seeks-up-to-80-billion-in-debt-for-an-ai-chip-finan]]
 <!-- graph:end -->

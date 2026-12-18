@@ -1,13 +1,15 @@
 ---
 type: entity-hub
 hub: Intel
-member_count: 132
+member_count: 134
 ---
 
 # Intel
 
-> Auto-generated entity hub. 132 connected article(s).
+> Auto-generated entity hub. 134 connected article(s).
 
+- `2026-12-16` [[2026-12-16-huang-admitted-more-foreign-affairs-in-classified-testimony|Huang admitted more foreign affairs in classified testimony as Nvidia slides to a new low]]
+- `2026-12-16` [[2026-12-16-apollo-and-goldman-design-a-tranched-structure-for-nvidia-ch|Apollo and Goldman design a tranched structure for Nvidia chip financing; Anthropic backs TeraWulf bonds]]
 - `2026-12-10` [[2026-12-10-huawei-s-ai-server-spinoff-xfusion-targets-up-to-12-billion|Huawei’s AI Server Spinoff xFusion Targets Up to $12 Billion Valuation in Shenzhen IPO]]
 - `2026-12-09` [[2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil|Spies and AI: the CIA reportedly briefs US labs on China while the NSA warns foreign agents are targeting them]]
 - `2026-12-07` [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8|Nvidia leads an AI chip selloff; Anthropic shares fall 8%]]

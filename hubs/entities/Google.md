@@ -1,18 +1,55 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 2113
+member_count: 2150
 ---
 
 # Google
 
-> Auto-generated entity hub. 2113 connected article(s).
+> Auto-generated entity hub. 2150 connected article(s).
 
+- `2026-12-17` [[2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv|Google pays a record $1 billion to settle FTC children's-privacy charges and offers schools AI-free Search]]
+- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-16` [[2026-12-16-stanford-hai-sets-out-how-to-make-independent-ai-safety-audi|Stanford HAI sets out how to make independent AI safety auditing credible]]
+- `2026-12-16` [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into|Replit buys Cline as Anthropic and Arm extend AI agents into physical devices]]
+- `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet|Microsoft and Amazon join the White House voluntary AI safety accord]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house|Microsoft and Amazon join the White House AI accord as House Democrats unveil an AI Bill of Rights]]
+- `2026-12-16` [[2026-12-16-google-s-gemini-live-duplex-1-can-talk-and-listen-at-once-an|Google's Gemini Live Duplex 1 can talk and listen at once, and Meta's Muse Video 2 tops video rankings]]
+- `2026-12-16` [[2026-12-16-google-ships-gemini-live-duplex-1-a-model-that-sees-listens|Google ships Gemini Live Duplex 1, a model that sees, listens and talks at the same time]]
+- `2026-12-16` [[2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer|Google pays a record $1 billion FTC settlement and will offer AI-free Search to schools]]
+- `2026-12-16` [[2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-limite|Google launches Gemini Titanium, a cyber-defense model limited to vetted partners]]
+- `2026-12-16` [[2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-kept-t|Google launches Gemini Titanium, a cyber-defense model kept to vetted partners]]
+- `2026-12-16` [[2026-12-16-google-launches-gemini-live-duplex-1-its-first-full-duplex-v|Google launches Gemini Live Duplex 1, its first full-duplex voice model]]
+- `2026-12-16` [[2026-12-16-google-introduces-gemini-titanium-a-restricted-frontier-cybe|Google introduces Gemini Titanium, a restricted frontier cyber-defense model]]
+- `2026-12-16` [[2026-12-16-google-research-applies-earth-ai-to-disease-outbreak-prepare|Google Research applies Earth AI to disease-outbreak preparedness]]
+- `2026-12-16` [[2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf|Four states sue nine AI developers, seeking court-ordered safety oversight]]
+- `2026-12-16` [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent|Four states sue US and Chinese AI labs to force independent safety oversight]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin|Four states sue OpenAI, Anthropic, Meta, Google, SpaceX and Chinese labs over frontier AI safety]]
+- `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin|Four states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs to pause "ultrahazardous" frontier AI]]
+- `2026-12-16` [[2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l|Former OpenAI and Anthropic researchers say under oath the labs loosened safety rules to stay competitive]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
+- `2026-12-16` [[2026-12-16-claude-platform-adds-rust-sdk-beta-sign-in-with-claude-and-g|Claude Platform adds Rust SDK beta, "Sign in with Claude" and GA OpenTelemetry export]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
+- `2026-12-16` [[2026-12-16-anthropic-releases-a-rust-sdk-for-the-claude-api-in-public-b|Anthropic releases a Rust SDK for the Claude API in public beta]]
+- `2026-12-15` [[2026-12-15-the-new-york-times-signs-an-ai-content-licensing-deal-with-g|The New York Times signs an AI content licensing deal with Google]]
+- `2026-12-15` [[2026-12-15-stanford-physicist-used-gemini-agents-to-show-passive-quantu|Stanford physicist used Gemini agents to show passive quantum memory is possible in three dimensions]]
 - `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
 - `2026-12-15` [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say|Oracle beats on revenue but burns a record $24.4B of cash; says the build-out is fully funded]]
+- `2026-12-15` [[2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-for-a|Nvidia releases Nemotron 3.5 Decision, an open 8B model for agent decisions]]
 - `2026-12-15` [[2026-12-15-nscale-discussed-a-google-investment-tied-to-buying-google-t|Nscale discussed a Google investment tied to buying Google TPUs]]
 - `2026-12-15` [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu|New usage data shows AI lifting productivity in exposed industries as the gap between firms widens]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha|Google ships Gemini Decision 2, a frontier "decision model" that scores options instead of writing text]]
+- `2026-12-15` [[2026-12-15-google-and-nvidia-launch-decision-models-that-score-options|Google and Nvidia launch "decision models" that score options instead of writing text, and Google ships Lyria 4]]
+- `2026-12-15` [[2026-12-15-google-research-publishes-its-2026-year-in-review|Google Research publishes its 2026 year in review]]
+- `2026-12-15` [[2026-12-15-google-deepmind-launches-lyria-4-music-model-with-enterprise|Google DeepMind launches Lyria 4 music model, with enterprise access]]
+- `2026-12-15` [[2026-12-15-google-deepmind-launches-lyria-4-music-generation-model|Google DeepMind launches Lyria 4 music generation model]]
+- `2026-12-15` [[2026-12-15-gemini-s-computer-use-goes-free-on-mac-as-meta-brings-muse-t|Gemini's computer use goes free on Mac as Meta brings Muse to India and Windows]]
+- `2026-12-15` [[2026-12-15-gemini-computer-use-goes-free-on-mac-as-the-desktop-agent-ra|Gemini computer use goes free on Mac as the desktop-agent race heats up]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-oracle-says-it-re-sold-a-gpu-cluster-microsoft-returned-with|Oracle says it re-sold a GPU cluster Microsoft returned within 6.5 hours, at a 12% premium]]
 - `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
 - `2026-12-14` [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f|Google's free Gemini agent turns consumer AI agents into a four-horse race]]

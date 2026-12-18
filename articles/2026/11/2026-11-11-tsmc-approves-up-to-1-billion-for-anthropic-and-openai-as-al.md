@@ -27,8 +27,8 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic
 - 2026-10-02-amazon-seeks-to-offload-8b-of-nvidia-chips-broadcom-amasses
-- 2026-11-20-november-20-2026-anthropic
 - 2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records
 - 2026-05-28-anthropic-raises-65b-at-965b-valuation-surpassing-openai-as
 embedding_id: 2026-11-11-tsmc-approves-up-to-1-billion-for-anthropic-and-openai-as-al
@@ -44,5 +44,5 @@ TSMC's board approved investing $500 million apiece in Anthropic and OpenAI, ext
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[TSMC]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-02-amazon-seeks-to-offload-8b-of-nvidia-chips-broadcom-amasses]] · [[2026-11-20-november-20-2026-anthropic]] · [[2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records]] · [[2026-05-28-anthropic-raises-65b-at-965b-valuation-surpassing-openai-as]]
+**Related:** [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-10-02-amazon-seeks-to-offload-8b-of-nvidia-chips-broadcom-amasses]] · [[2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records]] · [[2026-05-28-anthropic-raises-65b-at-965b-valuation-surpassing-openai-as]]
 <!-- graph:end -->

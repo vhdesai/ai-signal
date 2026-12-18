@@ -1,13 +1,19 @@
 ---
 type: entity-hub
 hub: Arm
-member_count: 44
+member_count: 50
 ---
 
 # Arm
 
-> Auto-generated entity hub. 44 connected article(s).
+> Auto-generated entity hub. 50 connected article(s).
 
+- `2026-12-16` [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into|Replit buys Cline as Anthropic and Arm extend AI agents into physical devices]]
+- `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
+- `2026-12-16` [[2026-12-16-anthropic-and-arm-extend-the-model-hardware-standard-to-robo|Anthropic and Arm extend the Model Hardware Standard to robots and sensors]]
+- `2026-12-16` [[2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi|Anthropic and Arm expand the Model Hardware Standard to device fleets and sensors]]
 - `2026-12-08` [[2026-12-08-apple-pushes-to-launch-robotic-arm-version-of-homeview-smart|Apple Pushes to Launch Robotic-Arm Version of HomeView Smart Display by End of 2027]]
 - `2026-11-30` [[2026-11-30-ex-apple-chip-architects-nuvacore-hits-a-2-2-billion-valuati|Ex-Apple chip architects' Nuvacore hits a $2.2 billion valuation to build CPUs for the agent era]]
 - `2026-11-16` [[2026-11-16-nvidia-s-board-rules-out-a-huang-comeback-despite-an-employe|Nvidia's board rules out a Huang comeback despite an employee talent warning and Trump's nod]]

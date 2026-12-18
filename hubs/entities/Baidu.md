@@ -1,14 +1,16 @@
 ---
 type: entity-hub
 hub: Baidu
-member_count: 206
+member_count: 208
 ---
 
 # Baidu
 
-> Auto-generated entity hub. 206 connected article(s).
+> Auto-generated entity hub. 208 connected article(s).
 
+- `2026-12-16` [[2026-12-16-baidu-to-shut-down-its-wenxin-agentbuilder-platform-on-decem|Baidu to shut down its Wenxin AgentBuilder platform on December 31]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc|Dan Huttenlocher to step down as founding dean of the MIT Schwarzman College of Computing]]
 - `2026-12-13` [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin|OpenAI's Revenue Wobble, a New Leaderboard Leader, and Mounting Pressure for AI Oversight]]
 - `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]

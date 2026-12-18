@@ -5,7 +5,7 @@ date: '2026-06-24'
 source: Tech Company News
 url_original: https://www.techcompanynews.com/latest-tech-news-june-24-2026/
 url_canonical: https://www.techcompanynews.com/latest-tech-news-june-24-2026/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-06-25_062805_Inbox_Daily AI News Digest - June 25,
   2026.md
 content_hash: 7e7935e31f0b10a79ec6b49574c0414368a7747b8e6633e5c2a4de0cb9eb6d74
@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-05-30-ai-infrastructure-week-cognition-raises-1b-at-26b-memory-mak
 - 2026-08-11-cognition-in-early-talks-at-40b-valuation-river-ai-raises-1
 - 2026-05-13-recursive-superintelligence-raises-650m-at-4-65b-valuation-s
-- 2026-10-29-october-30-2026-pitchbook
 - 2026-08-06-shares-of-memory-giants-drop-on-soft-guidance-alphabet-draws
+- 2026-07-14-softbank-says-ai-could-require-5t-a-year-by-2040-reflection
 embedding_id: 2026-06-24-ai-memory-startup-engram-emerges-from-stealth-with-98m
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Engram exited stealth with a $98M round at a $600M valuation, led by General Cat
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-30-ai-infrastructure-week-cognition-raises-1b-at-26b-memory-mak]] · [[2026-08-11-cognition-in-early-talks-at-40b-valuation-river-ai-raises-1]] · [[2026-05-13-recursive-superintelligence-raises-650m-at-4-65b-valuation-s]] · [[2026-10-29-october-30-2026-pitchbook]] · [[2026-08-06-shares-of-memory-giants-drop-on-soft-guidance-alphabet-draws]]
+**Related:** [[2026-05-30-ai-infrastructure-week-cognition-raises-1b-at-26b-memory-mak]] · [[2026-08-11-cognition-in-early-talks-at-40b-valuation-river-ai-raises-1]] · [[2026-05-13-recursive-superintelligence-raises-650m-at-4-65b-valuation-s]] · [[2026-08-06-shares-of-memory-giants-drop-on-soft-guidance-alphabet-draws]] · [[2026-07-14-softbank-says-ai-could-require-5t-a-year-by-2040-reflection]]
 <!-- graph:end -->

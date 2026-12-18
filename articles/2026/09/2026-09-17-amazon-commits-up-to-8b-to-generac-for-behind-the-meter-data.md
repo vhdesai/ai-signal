@@ -24,8 +24,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-16-november-17-2026-the-information
-- 2026-11-30-november-30-2026-stocktwits
+- 2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi
+- 2026-11-17-blackstone-buys-into-aws-data-centers-for-5-billion-as-the-m
 - 2026-09-30-synopsys-and-amazon-sign-a-1b-multi-year-custom-silicon-deal
 - 2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o
 embedding_id: 2026-09-17-amazon-commits-up-to-8b-to-generac-for-behind-the-meter-data
@@ -41,5 +41,5 @@ Generac disclosed in an SEC filing a long-term agreement to supply industrial ba
 
 **Entities:** [[Amazon]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-16-november-17-2026-the-information]] · [[2026-11-30-november-30-2026-stocktwits]] · [[2026-09-30-synopsys-and-amazon-sign-a-1b-multi-year-custom-silicon-deal]] · [[2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o]]
+**Related:** [[2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi]] · [[2026-11-17-blackstone-buys-into-aws-data-centers-for-5-billion-as-the-m]] · [[2026-09-30-synopsys-and-amazon-sign-a-1b-multi-year-custom-silicon-deal]] · [[2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o]]
 <!-- graph:end -->

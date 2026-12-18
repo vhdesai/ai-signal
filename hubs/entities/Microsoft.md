@@ -1,16 +1,33 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1354
+member_count: 1371
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1354 connected article(s).
+> Auto-generated entity hub. 1371 connected article(s).
 
+- `2026-12-17` [[2026-12-17-the-justice-department-confirmed-a-breach-of-a-legacy-system|The Justice Department confirmed a breach of a "legacy system that was being decommissioned." Gambit Security says attackers exploited the Microsoft IIS vulnerability behind the recent wave of agency hacks to get into DOJ's emergency-alert system, used AI to map further targets and copied data that may include federal agents' phone numbers and messages. Separately, University of Toronto's Citizen Lab reports that Israeli spyware maker Candiru used AI tools to build a zero-click exploit against Android WeChat, one of the first documented AI-assisted commercial spyware attacks.]]
+- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint|Amazon and Microsoft join the White House Accord on Superintelligence]]
+- `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet|Microsoft and Amazon join the White House voluntary AI safety accord]]
+- `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house|Microsoft and Amazon join the White House AI accord as House Democrats unveil an AI Bill of Rights]]
+- `2026-12-16` [[2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly|Enterprise agents scale as Copilot passes 80 million weekly commercial users and Salesforce in Claude goes GA]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-copilot-reportedly-passes-80-million-weekly-commercial-users|Copilot reportedly passes 80 million weekly commercial users]]
+- `2026-12-16` [[2026-12-16-claude-platform-adds-rust-sdk-beta-sign-in-with-claude-and-g|Claude Platform adds Rust SDK beta, "Sign in with Claude" and GA OpenTelemetry export]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
+- `2026-12-16` [[2026-12-16-anthropic-releases-a-rust-sdk-for-the-claude-api-in-public-b|Anthropic releases a Rust SDK for the Claude API in public beta]]
+- `2026-12-16` [[2026-12-16-ai-powered-attacks-reach-the-justice-department-as-banks-tel|AI-powered attacks reach the Justice Department as banks tell customers to keep AI agents away]]
 - `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
 - `2026-12-15` [[2026-12-15-oracle-beats-on-revenue-but-burns-a-record-24-4b-of-cash-say|Oracle beats on revenue but burns a record $24.4B of cash; says the build-out is fully funded]]
 - `2026-12-15` [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i|OpenAI asks Washington for a federal AI agency and says it is not pursuing full recursive self-improvement]]
+- `2026-12-15` [[2026-12-15-microsoft-s-medical-mai-transcribe-model-now-handles-every-d|Microsoft's medical MAI Transcribe model now handles every Dragon Copilot patient visit]]
+- `2026-12-15` [[2026-12-15-gemini-s-computer-use-goes-free-on-mac-as-meta-brings-muse-t|Gemini's computer use goes free on Mac as Meta brings Muse to India and Windows]]
+- `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
+- `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-oracle-says-it-re-sold-a-gpu-cluster-microsoft-returned-with|Oracle says it re-sold a GPU cluster Microsoft returned within 6.5 hours, at a 12% premium]]
 - `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
 - `2026-12-14` [[2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f|NemesIIS fallout widens as attackers lean on an agentic AI framework and a Trump memo flags lagging defenses]]

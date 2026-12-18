@@ -5,7 +5,7 @@ date: '2026-11-17'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/google-gemini-free-tasks-six-countries/
 url_canonical: https://cryptobriefing.com/google-gemini-free-tasks-six-countries/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-11-18_060402_Inbox_Daily AI News Digest - November
   18, 2026.md
 content_hash: 7e35ead7587962659f09effcfb1e19a45bb52dc1ace4483e5049d813fe797617

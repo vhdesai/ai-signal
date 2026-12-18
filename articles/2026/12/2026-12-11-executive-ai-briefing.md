@@ -27,11 +27,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-daily-ai-news-digest-december-17-2026
 - 2026-12-03-subject-daily-ai-news-digest-december-3-2026
 - 2026-12-05-daily-ai-news-digest-december-5-2026
 - 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
 - 2026-11-06-house-committees-ask-jensen-huang-for-a-closed-door-briefing
-- 2026-12-07-subject-daily-ai-news-digest-december-7-2026
 embedding_id: 2026-12-11-executive-ai-briefing
 event_name: ''
 ---
@@ -45,5 +45,5 @@ Nvidia dominated the day. Jensen Huang apologized to the House Intelligence Comm
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-12-03-subject-daily-ai-news-digest-december-3-2026]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-11-06-house-committees-ask-jensen-huang-for-a-closed-door-briefing]] · [[2026-12-07-subject-daily-ai-news-digest-december-7-2026]]
+**Related:** [[2026-12-17-daily-ai-news-digest-december-17-2026]] · [[2026-12-03-subject-daily-ai-news-digest-december-3-2026]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-11-06-house-committees-ask-jensen-huang-for-a-closed-door-briefing]]
 <!-- graph:end -->

@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-16-sk-hynix-in-early-talks-with-intel-to-build-memory-chips-in
+- 2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an
 - 2026-09-16-sk-hynix-in-talks-with-intel-to-make-memory-chips-in-the-us
 - 2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de
-- 2026-08-31-china-s-cxmt-makes-a-breakthrough-in-advanced-high-bandwidth
 embedding_id: 2026-07-10-u-s-officials-urge-ai-memory-suppliers-to-build-domestic-fab
 event_name: ''
 ---
@@ -38,5 +38,5 @@ In coverage of SK Hynix’s record listing, U.S. officials pressed SK Hynix and 
 
 **Entities:** [[Samsung]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-16-sk-hynix-in-early-talks-with-intel-to-build-memory-chips-in]] · [[2026-09-16-sk-hynix-in-talks-with-intel-to-make-memory-chips-in-the-us]] · [[2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de]] · [[2026-08-31-china-s-cxmt-makes-a-breakthrough-in-advanced-high-bandwidth]]
+**Related:** [[2026-09-16-sk-hynix-in-early-talks-with-intel-to-build-memory-chips-in]] · [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an]] · [[2026-09-16-sk-hynix-in-talks-with-intel-to-make-memory-chips-in-the-us]] · [[2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de]]
 <!-- graph:end -->

@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti
 - 2026-09-12-context-engineering-inside-the-agent-harness-four-mechanisms
+- 2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a
 - 2026-08-22-agent-loop-architecture-not-model-choice-drives-cost-and-rel
-- 2026-09-11-harnessdev-models-are-poor-engineers-of-their-own-agent-scaf
 embedding_id: 2026-09-29-google-research-open-sources-rrsi-agents-that-improve-their
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Regularized Recursive Self-Improvement lets an LLM agent rewrite its own prompts
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]] · [[2026-09-12-context-engineering-inside-the-agent-harness-four-mechanisms]] · [[2026-08-22-agent-loop-architecture-not-model-choice-drives-cost-and-rel]] · [[2026-09-11-harnessdev-models-are-poor-engineers-of-their-own-agent-scaf]]
+**Related:** [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]] · [[2026-09-12-context-engineering-inside-the-agent-harness-four-mechanisms]] · [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a]] · [[2026-08-22-agent-loop-architecture-not-model-choice-drives-cost-and-rel]]
 <!-- graph:end -->

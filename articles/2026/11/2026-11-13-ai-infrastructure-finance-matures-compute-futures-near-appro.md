@@ -26,9 +26,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-sch
-- 2026-11-08-november-8-2026-financial-times-via-yahoo-finance
+- 2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic
 - 2026-09-22-the-information-cftc-extends-review-of-cme-s-nvidia-gpu-rent
 - 2026-11-15-wall-street-wants-to-trade-ai-compute-like-oil-as-private-cr
+- 2026-05-31-softbank-s-french-data-center-plan-intensifies-europe-s-ai-i
 embedding_id: 2026-11-13-ai-infrastructure-finance-matures-compute-futures-near-appro
 event_name: ''
 ---
@@ -42,5 +43,5 @@ PitchBook reports that CME's compute-futures platform awaits US regulatory appro
 
 **Entities:** [[Anthropic]] · [[Cerebras]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-sch]] · [[2026-11-08-november-8-2026-financial-times-via-yahoo-finance]] · [[2026-09-22-the-information-cftc-extends-review-of-cme-s-nvidia-gpu-rent]] · [[2026-11-15-wall-street-wants-to-trade-ai-compute-like-oil-as-private-cr]]
+**Related:** [[2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-sch]] · [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-09-22-the-information-cftc-extends-review-of-cme-s-nvidia-gpu-rent]] · [[2026-11-15-wall-street-wants-to-trade-ai-compute-like-oil-as-private-cr]] · [[2026-05-31-softbank-s-french-data-center-plan-intensifies-europe-s-ai-i]]
 <!-- graph:end -->

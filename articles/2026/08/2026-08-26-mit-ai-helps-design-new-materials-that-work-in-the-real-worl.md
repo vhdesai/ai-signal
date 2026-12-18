@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-26-mit-s-crysvcd-raises-ai-generated-materials-stability-to-70
 - 2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials
 - 2026-03-30-mit-uses-ai-to-characterize-atomic-defects-in-materials-impl
-- 2026-07-06-reinforcement-learning-steers-generative-models-toward-novel
+- 2026-12-16-cornell-s-ai-model-predicts-a-new-superconductor-s-transitio
 embedding_id: 2026-08-26-mit-ai-helps-design-new-materials-that-work-in-the-real-worl
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT researchers introduced CrysVCD, a crystal generator with valence-constrained
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-26-mit-s-crysvcd-designs-ai-generated-materials-that-are-actual]] · [[2026-08-26-mit-s-crysvcd-raises-ai-generated-materials-stability-to-70]] · [[2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials]] · [[2026-03-30-mit-uses-ai-to-characterize-atomic-defects-in-materials-impl]] · [[2026-07-06-reinforcement-learning-steers-generative-models-toward-novel]]
+**Related:** [[2026-08-26-mit-s-crysvcd-designs-ai-generated-materials-that-are-actual]] · [[2026-08-26-mit-s-crysvcd-raises-ai-generated-materials-stability-to-70]] · [[2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials]] · [[2026-03-30-mit-uses-ai-to-characterize-atomic-defects-in-materials-impl]] · [[2026-12-16-cornell-s-ai-model-predicts-a-new-superconductor-s-transitio]]
 <!-- graph:end -->

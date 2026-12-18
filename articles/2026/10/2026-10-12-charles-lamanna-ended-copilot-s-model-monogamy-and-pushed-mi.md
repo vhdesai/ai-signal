@@ -25,8 +25,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-12-microsoft-s-office-copilot-turnaround-puts-product-execution
+- 2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly
 - 2026-10-06-microsoft-s-claude-optimization-illustrates-the-next-phase-o
-- 2026-07-08-microsoft-quietly-replaces-openai-anthropic-with-in-house-ma
 embedding_id: 2026-10-12-charles-lamanna-ended-copilot-s-model-monogamy-and-pushed-mi
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Information profiles how Charles Lamanna pushed Microsoft to use Anthropic m
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-12-microsoft-s-office-copilot-turnaround-puts-product-execution]] · [[2026-10-06-microsoft-s-claude-optimization-illustrates-the-next-phase-o]] · [[2026-07-08-microsoft-quietly-replaces-openai-anthropic-with-in-house-ma]]
+**Related:** [[2026-10-12-microsoft-s-office-copilot-turnaround-puts-product-execution]] · [[2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly]] · [[2026-10-06-microsoft-s-claude-optimization-illustrates-the-next-phase-o]]
 <!-- graph:end -->

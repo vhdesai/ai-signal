@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-05-skillopt-shows-optimized-agent-skills-transfer-across-model
 - 2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti
+- 2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a
 - 2026-05-23-microsoft-net-team-ships-skills-repository-to-equip-ai-agent
 - 2026-08-22-agent-loop-architecture-not-model-choice-drives-cost-and-rel
-- 2026-07-06-skillcloak-study-malicious-agent-skills-evade-every-tested-s
 embedding_id: 2026-08-05-microsoft-s-skillopt-shows-optimized-agent-skills-transfer-a
 event_name: ''
 ---
@@ -40,5 +40,5 @@ analysis of Microsoft Research's SkillOpt, which turns agent skills into trainab
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-05-skillopt-shows-optimized-agent-skills-transfer-across-model]] · [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]] · [[2026-05-23-microsoft-net-team-ships-skills-repository-to-equip-ai-agent]] · [[2026-08-22-agent-loop-architecture-not-model-choice-drives-cost-and-rel]] · [[2026-07-06-skillcloak-study-malicious-agent-skills-evade-every-tested-s]]
+**Related:** [[2026-08-05-skillopt-shows-optimized-agent-skills-transfer-across-model]] · [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]] · [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a]] · [[2026-05-23-microsoft-net-team-ships-skills-repository-to-equip-ai-agent]] · [[2026-08-22-agent-loop-architecture-not-model-choice-drives-cost-and-rel]]
 <!-- graph:end -->

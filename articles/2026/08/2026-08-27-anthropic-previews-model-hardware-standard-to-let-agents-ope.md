@@ -24,7 +24,7 @@ canonical_article_id: 2026-08-27-anthropic-introduces-the-model-hardware-standar
 related_article_ids:
 - 2026-08-29-anthropic-previews-model-hardware-standard-for-agents-operat
 - 2026-08-31-anthropic-s-model-hardware-standard-draws-enterprise-scrutin
-- 2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta
+- 2026-12-16-anthropic-and-arm-extend-the-model-hardware-standard-to-robo
 embedding_id: 2026-08-27-anthropic-previews-model-hardware-standard-to-let-agents-ope
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic introduced the Model Hardware Standard, a protocol for letting AI agen
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
 **Canonical:** [[2026-08-27-anthropic-introduces-the-model-hardware-standard-for-agent-t]]
-**Related:** [[2026-08-29-anthropic-previews-model-hardware-standard-for-agents-operat]] · [[2026-08-31-anthropic-s-model-hardware-standard-draws-enterprise-scrutin]] · [[2026-08-29-anthropic-opens-a-research-preview-of-the-model-hardware-sta]]
+**Related:** [[2026-08-29-anthropic-previews-model-hardware-standard-for-agents-operat]] · [[2026-08-31-anthropic-s-model-hardware-standard-draws-enterprise-scrutin]] · [[2026-12-16-anthropic-and-arm-extend-the-model-hardware-standard-to-robo]]
 <!-- graph:end -->

@@ -30,6 +30,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-20-supply-hotchinese-technology-firms-place-more-than-35-billio
 - 2026-08-19-china-allows-bytedance-and-tencent-to-import-10-000-nvidia-h
+- 2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-304-pro
 - 2026-05-14-trump-administration-clears-nvidia-h200-sales-to-alibaba-ten
 embedding_id: 2026-10-20-exclusive-bytedance-alibaba-tencent-place-over-35-billion-wo
 event_name: ''
@@ -44,5 +45,5 @@ Reuters reports Chinese buyers ordered over $35 billion in Nvidia chips at list 
 
 **Entities:** [[Alibaba]] · [[ByteDance]] · [[NVIDIA]] · [[Tencent]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-10-20-supply-hotchinese-technology-firms-place-more-than-35-billio]] · [[2026-08-19-china-allows-bytedance-and-tencent-to-import-10-000-nvidia-h]] · [[2026-05-14-trump-administration-clears-nvidia-h200-sales-to-alibaba-ten]]
+**Related:** [[2026-10-20-supply-hotchinese-technology-firms-place-more-than-35-billio]] · [[2026-08-19-china-allows-bytedance-and-tencent-to-import-10-000-nvidia-h]] · [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-304-pro]] · [[2026-05-14-trump-administration-clears-nvidia-h200-sales-to-alibaba-ten]]
 <!-- graph:end -->

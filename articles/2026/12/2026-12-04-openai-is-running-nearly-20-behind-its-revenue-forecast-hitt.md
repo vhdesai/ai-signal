@@ -27,10 +27,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie
 - 2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes
+- 2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va
 - 2026-05-22-curated-executive-briefing-on-the-most-significant-developme
 - 2026-09-12-anthropic-and-openai-now-capture-89-of-ai-startup-revenues
-- 2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r
 embedding_id: 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt
 event_name: ''
 ---
@@ -44,5 +45,5 @@ The Wall Street Journal reports OpenAI's annualized revenue was about $50 billio
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]] · [[2026-09-12-anthropic-and-openai-now-capture-89-of-ai-startup-revenues]] · [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]]
+**Related:** [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie]] · [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes]] · [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]] · [[2026-09-12-anthropic-and-openai-now-capture-89-of-ai-startup-revenues]]
 <!-- graph:end -->

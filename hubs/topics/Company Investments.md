@@ -1,16 +1,26 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1570
+member_count: 1580
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1570 connected article(s).
+> Auto-generated topic hub. 1580 connected article(s).
 
+- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-16` [[2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi|STMicroelectronics lands a multibillion-dollar AWS laser-chip deal as Cerebras rallies on an analyst initiation]]
+- `2026-12-16` [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va|OpenAI's latest funding round remains unfilled at a lower valuation]]
+- `2026-12-16` [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie|OpenAI's $20 billion round stalls as Anthropic's stock rallies and OpenAI weighs a spring IPO]]
+- `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ru|Databricks raises $4 billion at a $236 billion valuation as run-rate tops $8 billion]]
+- `2026-12-16` [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai|Databricks raises $4 billion at a $236 billion valuation as AI safety and security startups draw big rounds]]
+- `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
+- `2026-12-16` [[2026-12-16-apollo-and-goldman-design-a-tranched-structure-for-nvidia-ch|Apollo and Goldman design a tranched structure for Nvidia chip financing; Anthropic backs TeraWulf bonds]]
 - `2026-12-15` [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe|Oracle burns a record $24.4 billion but calms AI-financing fears with a revenue beat and a funded build-out]]
 - `2026-12-15` [[2026-12-15-nscale-discussed-a-google-investment-tied-to-buying-google-t|Nscale discussed a Google investment tied to buying Google TPUs]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
+- `2026-12-15` [[2026-12-15-interpretability-startup-goodfire-raises-200m-at-a-2-1b-valu|Interpretability startup Goodfire raises $200M at a $2.1B valuation]]
 - `2026-12-14` [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg|Perplexity hits a $35 billion valuation as security lab Irregular and Menlo Ventures raise big]]
 - `2026-12-14` [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f|Google's free Gemini agent turns consumer AI agents into a four-horse race]]
 - `2026-12-14` [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic|Cloudflare lands an $8.6 billion AI compute deal as Anthropic leases Sydney capacity and Mistral taps state-backed debt]]

@@ -1,13 +1,15 @@
 ---
 type: entity-hub
 hub: TSMC
-member_count: 88
+member_count: 90
 ---
 
 # TSMC
 
-> Auto-generated entity hub. 88 connected article(s).
+> Auto-generated entity hub. 90 connected article(s).
 
+- `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
+- `2026-12-16` [[2026-12-16-reuters-spacex-is-building-an-ai-chip-with-broadcom-musk-cal|Reuters: SpaceX is building an AI chip with Broadcom; Musk calls the report “not true”]]
 - `2026-12-13` [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula|Berkeley-led AISLE study finds AI "scientists" that ace simulations fail in real labs]]
 - `2026-12-12` [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s|Baidu logs hint at a 6,144-GPU Nvidia B300 cluster as SMIC says China's chip gap with TSMC has widened]]
 - `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]

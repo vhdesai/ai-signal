@@ -26,9 +26,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-07-december-7-2026-wsj-pro-cybersecurity
 - 2026-12-08-subject-daily-ai-news-digest-december-8-2026
 - 2026-09-14-monday-september-14-2026
+- 2026-12-17-daily-ai-news-digest-december-17-2026
 - 2026-12-03-subject-daily-ai-news-digest-december-3-2026
 - 2026-12-05-daily-ai-news-digest-december-5-2026
 embedding_id: 2026-12-07-subject-daily-ai-news-digest-december-7-2026
@@ -44,5 +44,5 @@ Washington moved to tighten its grip on AI-driven code-breaking as the NSA weigh
 
 **Entities:** [[Anthropic]] · [[Cohere]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Tesla]]
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]]
-**Related:** [[2026-12-07-december-7-2026-wsj-pro-cybersecurity]] · [[2026-12-08-subject-daily-ai-news-digest-december-8-2026]] · [[2026-09-14-monday-september-14-2026]] · [[2026-12-03-subject-daily-ai-news-digest-december-3-2026]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]]
+**Related:** [[2026-12-08-subject-daily-ai-news-digest-december-8-2026]] · [[2026-09-14-monday-september-14-2026]] · [[2026-12-17-daily-ai-news-digest-december-17-2026]] · [[2026-12-03-subject-daily-ai-news-digest-december-3-2026]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]]
 <!-- graph:end -->

@@ -27,10 +27,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-15-anthropic-closing-30b-round-at-900b-valuation-surpasses-open
+- 2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie
 - 2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat
 - 2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on
 - 2026-05-22-anthropic-set-to-close-30b-funding-round-at-900b-valuation-s
-- 2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos
 embedding_id: 2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro
 event_name: ''
 ---
@@ -44,5 +44,5 @@ OpenAI has struggled to close its latest fundraising amid investor doubts about 
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-15-anthropic-closing-30b-round-at-900b-valuation-surpasses-open]] · [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]] · [[2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on]] · [[2026-05-22-anthropic-set-to-close-30b-funding-round-at-900b-valuation-s]] · [[2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos]]
+**Related:** [[2026-05-15-anthropic-closing-30b-round-at-900b-valuation-surpasses-open]] · [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie]] · [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]] · [[2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on]] · [[2026-05-22-anthropic-set-to-close-30b-funding-round-at-900b-valuation-s]]
 <!-- graph:end -->

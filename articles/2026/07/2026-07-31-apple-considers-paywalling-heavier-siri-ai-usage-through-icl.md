@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-08-01-techcrunch-reports-that-apple-is-considering-a-model-in-whic
 - 2026-07-31-apple-reportedly-considers-paid-tiers-for-advanced-siri-ai-u
 - 2026-12-14-apple-expands-siri-ai-in-the-27-3-software-updates-adding-da
+- 2026-12-16-apple-caps-siri-ai-use-to-push-icloud-upgrades-as-apple-inte
 - 2026-05-28-apple-reportedly-renews-push-for-on-device-ai-ahead-of-wwdc
 embedding_id: 2026-07-31-apple-considers-paywalling-heavier-siri-ai-usage-through-icl
 event_name: ''
@@ -40,5 +41,5 @@ Tim Cook said Apple's long-awaited Siri AI upgrade could include paid usage tier
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-01-techcrunch-reports-that-apple-is-considering-a-model-in-whic]] · [[2026-07-31-apple-reportedly-considers-paid-tiers-for-advanced-siri-ai-u]] · [[2026-12-14-apple-expands-siri-ai-in-the-27-3-software-updates-adding-da]] · [[2026-05-28-apple-reportedly-renews-push-for-on-device-ai-ahead-of-wwdc]]
+**Related:** [[2026-08-01-techcrunch-reports-that-apple-is-considering-a-model-in-whic]] · [[2026-07-31-apple-reportedly-considers-paid-tiers-for-advanced-siri-ai-u]] · [[2026-12-14-apple-expands-siri-ai-in-the-27-3-software-updates-adding-da]] · [[2026-12-16-apple-caps-siri-ai-use-to-push-icloud-upgrades-as-apple-inte]] · [[2026-05-28-apple-reportedly-renews-push-for-on-device-ai-ahead-of-wwdc]]
 <!-- graph:end -->

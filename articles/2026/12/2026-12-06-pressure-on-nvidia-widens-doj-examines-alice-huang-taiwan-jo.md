@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn
+- 2026-12-16-huang-admitted-more-foreign-affairs-in-classified-testimony
+- 2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as
 - 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
-- 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
-- 2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f
 embedding_id: 2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan-jo
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Attorney General Todd Blanche said Sunday that the Justice Department has no evi
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]]
+**Related:** [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]] · [[2026-12-16-huang-admitted-more-foreign-affairs-in-classified-testimony]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]]
 <!-- graph:end -->

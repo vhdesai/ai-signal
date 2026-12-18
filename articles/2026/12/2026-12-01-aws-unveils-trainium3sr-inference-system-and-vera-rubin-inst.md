@@ -31,7 +31,7 @@ related_article_ids:
 - 2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo
 - 2026-09-11-amazon-s-expanded-nvidia-agreement-takes-its-gpu-commitment
 - 2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe
-- 2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a
+- 2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi
 embedding_id: 2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst
 event_name: ''
 ---
@@ -45,5 +45,5 @@ AWS paired Trainium3 with a new SRAM-based chip to speed inference, made EC2 P7 
 
 **Entities:** [[Amazon]] · [[Cerebras]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia]] · [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo]] · [[2026-09-11-amazon-s-expanded-nvidia-agreement-takes-its-gpu-commitment]] · [[2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe]] · [[2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a]]
+**Related:** [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia]] · [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo]] · [[2026-09-11-amazon-s-expanded-nvidia-agreement-takes-its-gpu-commitment]] · [[2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe]] · [[2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi]]
 <!-- graph:end -->

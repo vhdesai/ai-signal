@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency
 - 2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s
 - 2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17
-- 2026-06-21-six-months-after-president-trump-warned-states-not-to-regula
+- 2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a
 embedding_id: 2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Maryland Governor Wes Moore declared a state of emergency on Friday after what h
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17]] · [[2026-06-21-six-months-after-president-trump-warned-states-not-to-regula]]
+**Related:** [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17]] · [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a]]
 <!-- graph:end -->

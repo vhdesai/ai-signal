@@ -26,9 +26,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt
+- 2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins
 - 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
 - 2026-12-07-subject-daily-ai-news-digest-december-7-2026
-- 2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p
 embedding_id: 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Sam Altman and Greg Brockman were set to visit Washington on Tuesday to urge Con
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-07-subject-daily-ai-news-digest-december-7-2026]] · [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p]]
+**Related:** [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt]] · [[2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-07-subject-daily-ai-news-digest-december-7-2026]]
 <!-- graph:end -->

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-12-05-berkeley-s-fantasticml-finds-ai-agents-beat-the-human-state
 - 2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c
 - 2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil
-- 2026-04-15-research-breakthroughs
+- 2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a
 embedding_id: 2026-12-05-berkeley-led-fantasticml-benchmark-frontier-agents-beat-the
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A team spanning UC Berkeley, Stanford, Princeton, Carnegie Mellon and others rel
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-05-berkeley-s-fantasticml-finds-ai-agents-beat-the-human-state]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]] · [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil]] · [[2026-04-15-research-breakthroughs]]
+**Related:** [[2026-12-05-berkeley-s-fantasticml-finds-ai-agents-beat-the-human-state]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]] · [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil]] · [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a]]
 <!-- graph:end -->

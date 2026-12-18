@@ -22,7 +22,7 @@ cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-09-06-google-brings-lyria-3-5-music-generation-directly-into-the-g
 related_article_ids:
-- 2026-09-06-google-brings-ai-music-generation-into-the-gemini-app-with-l
+- 2026-12-15-google-deepmind-launches-lyria-4-music-generation-model
 embedding_id: 2026-09-06-google-rolls-out-lyria-3-5-music-generation-to-the-gemini-ap
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Google made Lyria 3.5, its newest DeepMind music generation model, available in 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-09-06-google-brings-lyria-3-5-music-generation-directly-into-the-g]]
-**Related:** [[2026-09-06-google-brings-ai-music-generation-into-the-gemini-app-with-l]]
+**Related:** [[2026-12-15-google-deepmind-launches-lyria-4-music-generation-model]]
 <!-- graph:end -->

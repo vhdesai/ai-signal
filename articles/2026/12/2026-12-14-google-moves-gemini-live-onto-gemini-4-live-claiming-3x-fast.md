@@ -24,7 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-02-google-deepmind-launches-gemini-4-live-and-gemini-4-live-tra
 - 2026-09-25-google-makes-gemini-3-8-live-generally-available-with-live-a
-- 2026-09-15-google-deepmind-releases-gemini-3-8-live-and-3-8-live-extend
+- 2026-12-16-google-ships-gemini-live-duplex-1-a-model-that-sees-listens
+- 2026-12-16-google-launches-gemini-live-duplex-1-its-first-full-duplex-v
 embedding_id: 2026-12-14-google-moves-gemini-live-onto-gemini-4-live-claiming-3x-fast
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Alongside its new consumer agent, Google is switching Gemini Live, its real-time
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-02-google-deepmind-launches-gemini-4-live-and-gemini-4-live-tra]] · [[2026-09-25-google-makes-gemini-3-8-live-generally-available-with-live-a]] · [[2026-09-15-google-deepmind-releases-gemini-3-8-live-and-3-8-live-extend]]
+**Related:** [[2026-12-02-google-deepmind-launches-gemini-4-live-and-gemini-4-live-tra]] · [[2026-09-25-google-makes-gemini-3-8-live-generally-available-with-live-a]] · [[2026-12-16-google-ships-gemini-live-duplex-1-a-model-that-sees-listens]] · [[2026-12-16-google-launches-gemini-live-duplex-1-its-first-full-duplex-v]]
 <!-- graph:end -->

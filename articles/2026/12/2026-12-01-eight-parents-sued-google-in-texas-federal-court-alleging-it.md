@@ -27,8 +27,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat
 - 2026-07-14-major-publishers-sue-google-over-gemini-ai-training
+- 2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer
 - 2026-10-27-parents-sue-openai-alleging-gpt-4o-coached-their-daughter-of
-- 2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on
 embedding_id: 2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Compiled by ClawPilot from public sources published in the 24 hours ending 6:45 
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat]] · [[2026-07-14-major-publishers-sue-google-over-gemini-ai-training]] · [[2026-10-27-parents-sue-openai-alleging-gpt-4o-coached-their-daughter-of]] · [[2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on]]
+**Related:** [[2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat]] · [[2026-07-14-major-publishers-sue-google-over-gemini-ai-training]] · [[2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer]] · [[2026-10-27-parents-sue-openai-alleging-gpt-4o-coached-their-daughter-of]]
 <!-- graph:end -->
