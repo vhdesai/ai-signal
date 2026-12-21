@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-18-openai-institutes-new-safeguards-after-hugging-face-breach
 - 2026-08-25-openai-announces-new-security-safeguards-after-internal-mode
-- 2026-08-26-openai-publishes-official-hugging-face-breach-postmortem
+- 2026-12-17-openai-and-aws-let-ai-agents-try-to-break-out-of-a-training
 embedding_id: 2026-08-21-openai-slows-frontier-training-and-adds-safeguards-after-hug
 event_name: ''
 ---
@@ -37,5 +37,5 @@ OpenAI has deliberately slowed parts of its frontier training pipeline and intro
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-18-openai-institutes-new-safeguards-after-hugging-face-breach]] · [[2026-08-25-openai-announces-new-security-safeguards-after-internal-mode]] · [[2026-08-26-openai-publishes-official-hugging-face-breach-postmortem]]
+**Related:** [[2026-08-18-openai-institutes-new-safeguards-after-hugging-face-breach]] · [[2026-08-25-openai-announces-new-security-safeguards-after-internal-mode]] · [[2026-12-17-openai-and-aws-let-ai-agents-try-to-break-out-of-a-training]]
 <!-- graph:end -->

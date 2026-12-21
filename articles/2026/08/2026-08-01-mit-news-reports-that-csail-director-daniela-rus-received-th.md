@@ -19,7 +19,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-28-mit-uses-small-data-machine-learning-to-make-rna-vaccines-su
-- 2026-11-09-november-9-2026-mit-news
+- 2026-12-19-liquid-ai-and-mit-csail-release-parattt-speeding-up-test-tim
 - 2026-07-24-mit-researcher-works-to-automate-nuclear-plant-operations
 - 2026-07-13-mit-csail-s-scenesmith-uses-collaborating-ai-agents-to-mass
 embedding_id: 2026-08-01-mit-news-reports-that-csail-director-daniela-rus-received-th
@@ -33,5 +33,5 @@ MIT News reports that CSAIL director Daniela Rus received the 2026 Bavarian Mini
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-09-28-mit-uses-small-data-machine-learning-to-make-rna-vaccines-su]] · [[2026-11-09-november-9-2026-mit-news]] · [[2026-07-24-mit-researcher-works-to-automate-nuclear-plant-operations]] · [[2026-07-13-mit-csail-s-scenesmith-uses-collaborating-ai-agents-to-mass]]
+**Related:** [[2026-09-28-mit-uses-small-data-machine-learning-to-make-rna-vaccines-su]] · [[2026-12-19-liquid-ai-and-mit-csail-release-parattt-speeding-up-test-tim]] · [[2026-07-24-mit-researcher-works-to-automate-nuclear-plant-operations]] · [[2026-07-13-mit-csail-s-scenesmith-uses-collaborating-ai-agents-to-mass]]
 <!-- graph:end -->

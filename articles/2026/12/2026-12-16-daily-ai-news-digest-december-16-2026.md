@@ -35,7 +35,7 @@ related_article_ids:
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
 - 2026-12-05-daily-ai-news-digest-december-5-2026
 - 2026-10-01-daily-ai-news-digest-october-1-2026
-- 2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i
+- 2026-12-18-daily-ai-news-digest-december-18-2026
 embedding_id: 2026-12-16-daily-ai-news-digest-december-16-2026
 event_name: ''
 ---
@@ -49,5 +49,5 @@ Accountability for frontier AI moved into the courts. Four state attorneys gener
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[Apple]] · [[Google]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]] · [[Global AI Race]]
-**Related:** [[2026-12-17-daily-ai-news-digest-december-17-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]] · [[2026-10-01-daily-ai-news-digest-october-1-2026]] · [[2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i]]
+**Related:** [[2026-12-17-daily-ai-news-digest-december-17-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]] · [[2026-10-01-daily-ai-news-digest-october-1-2026]] · [[2026-12-18-daily-ai-news-digest-december-18-2026]]
 <!-- graph:end -->

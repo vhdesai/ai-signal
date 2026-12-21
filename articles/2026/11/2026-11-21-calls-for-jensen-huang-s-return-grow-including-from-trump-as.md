@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab
+- 2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before
 - 2026-11-16-nvidia-s-board-rules-out-a-huang-comeback-despite-an-employe
-- 2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke
 embedding_id: 2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as
 event_name: ''
 ---
@@ -40,5 +40,5 @@ President Trump said Friday that Nvidia should give Jensen Huang his job back ("
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-16-nvidia-s-board-rules-out-a-huang-comeback-despite-an-employe]] · [[2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke]]
+**Related:** [[2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before]] · [[2026-11-16-nvidia-s-board-rules-out-a-huang-comeback-despite-an-employe]]
 <!-- graph:end -->

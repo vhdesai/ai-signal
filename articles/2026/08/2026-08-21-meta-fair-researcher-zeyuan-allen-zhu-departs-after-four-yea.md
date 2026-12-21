@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-24-former-openai-researcher-luke-metz-joins-meta-s-superintelli
 - 2026-09-13-meta-quietly-rebuilds-ai-management-layers-after-its-flatten
+- 2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie
 - 2026-05-20-meta-cuts-8-000-jobs-starting-may-20-to-fund-115-135b-ai-cap
-- 2026-08-24-luke-metz-leaves-openai-for-meta-superintelligence-labs
 embedding_id: 2026-08-21-meta-fair-researcher-zeyuan-allen-zhu-departs-after-four-yea
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The prominent FAIR researcher announced his resignation, crediting the lab’s l
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-24-former-openai-researcher-luke-metz-joins-meta-s-superintelli]] · [[2026-09-13-meta-quietly-rebuilds-ai-management-layers-after-its-flatten]] · [[2026-05-20-meta-cuts-8-000-jobs-starting-may-20-to-fund-115-135b-ai-cap]] · [[2026-08-24-luke-metz-leaves-openai-for-meta-superintelligence-labs]]
+**Related:** [[2026-08-24-former-openai-researcher-luke-metz-joins-meta-s-superintelli]] · [[2026-09-13-meta-quietly-rebuilds-ai-management-layers-after-its-flatten]] · [[2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie]] · [[2026-05-20-meta-cuts-8-000-jobs-starting-may-20-to-fund-115-135b-ai-cap]]
 <!-- graph:end -->

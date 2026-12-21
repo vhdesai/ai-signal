@@ -1,13 +1,19 @@
 ---
 type: entity-hub
 hub: Huawei
-member_count: 350
+member_count: 356
 ---
 
 # Huawei
 
-> Auto-generated entity hub. 350 connected article(s).
+> Auto-generated entity hub. 356 connected article(s).
 
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-20` [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe|Senate passes AI chip export-control package; House vote expected today, China vows "resolute measures"]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-17` [[2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl|Micron's revenue quadruples and it plans a $25 billion HBM plant, but shares slide as Huawei hits a memory wall]]
+- `2026-12-17` [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as|At least 211 leading academics have left for AI companies as a Stanford survey finds most chatbot users benefit]]
 - `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
 - `2026-12-15` [[2026-12-15-china-s-military-chased-restricted-nvidia-chips-as-beijing-s|China's military chased restricted Nvidia chips as Beijing says Trump offered Xi more exports]]
 - `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]

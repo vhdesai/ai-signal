@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web
 - 2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in
 - 2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l
-- 2026-11-17-nvidia-creates-board-export-control-oversight-as-doj-leads-m
+- 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
 embedding_id: 2026-12-05-softbank-quietly-bought-and-sold-a-megaspeed-linked-data-cen
 event_name: ''
 ---
@@ -42,5 +42,5 @@ SoftBank Group bought the US arm of SkyVault AI earlier this year, a young data 
 
 **Entities:** [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l]] · [[2026-11-17-nvidia-creates-board-export-control-oversight-as-doj-leads-m]]
+**Related:** [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l]] · [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]]
 <!-- graph:end -->

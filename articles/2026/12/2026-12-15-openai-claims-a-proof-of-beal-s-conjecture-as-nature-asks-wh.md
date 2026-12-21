@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank
 - 2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth
 - 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
-- 2026-12-04-openai-claims-an-ai-generated-disproof-of-the-smooth-4d-poin
 embedding_id: 2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI added four manuscripts from an unreleased internal model to its public ma
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-12-04-openai-claims-an-ai-generated-disproof-of-the-smooth-4d-poin]]
+**Related:** [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]]
 <!-- graph:end -->

@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-16-novo-nordisk-partners-with-anthropic-to-accelerate-drug-disc
 - 2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n
+- 2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology
 - 2026-06-30-anthropic-launches-claude-science-a-flagship-product-for-res
 embedding_id: 2026-09-24-anthropic-says-claude-helped-discover-a-possible-new-gene-ed
 event_name: ''
@@ -36,5 +37,5 @@ Anthropic said Claude helped discover a previously unknown molecular system that
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-16-novo-nordisk-partners-with-anthropic-to-accelerate-drug-disc]] · [[2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n]] · [[2026-06-30-anthropic-launches-claude-science-a-flagship-product-for-res]]
+**Related:** [[2026-09-16-novo-nordisk-partners-with-anthropic-to-accelerate-drug-disc]] · [[2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n]] · [[2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology]] · [[2026-06-30-anthropic-launches-claude-science-a-flagship-product-for-res]]
 <!-- graph:end -->

@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-25-databricks-makes-the-genie-one-mcp-server-generally-availabl
 - 2026-11-13-openai-and-databricks-put-governed-company-data-into-chatgpt
+- 2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent
 - 2026-12-09-databricks-says-unity-gateway-smart-router-cut-its-coding-ag
 - 2026-05-03-breakingvs-code-auto-inserting-co-authored-by-copilot-withou
-- 2026-12-09-github-copilot-app-can-now-create-and-edit-word-excel-and-po
 embedding_id: 2026-12-03-databricks-makes-external-knowledge-sources-ga-and-adds-gith
 event_name: ''
 ---
@@ -39,5 +39,5 @@ External knowledge sources are now generally available. Customers can bring thei
 
 **Entities:** [[Databricks]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-databricks-makes-the-genie-one-mcp-server-generally-availabl]] · [[2026-11-13-openai-and-databricks-put-governed-company-data-into-chatgpt]] · [[2026-12-09-databricks-says-unity-gateway-smart-router-cut-its-coding-ag]] · [[2026-05-03-breakingvs-code-auto-inserting-co-authored-by-copilot-withou]] · [[2026-12-09-github-copilot-app-can-now-create-and-edit-word-excel-and-po]]
+**Related:** [[2026-09-25-databricks-makes-the-genie-one-mcp-server-generally-availabl]] · [[2026-11-13-openai-and-databricks-put-governed-company-data-into-chatgpt]] · [[2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent]] · [[2026-12-09-databricks-says-unity-gateway-smart-router-cut-its-coding-ag]] · [[2026-05-03-breakingvs-code-auto-inserting-co-authored-by-copilot-withou]]
 <!-- graph:end -->

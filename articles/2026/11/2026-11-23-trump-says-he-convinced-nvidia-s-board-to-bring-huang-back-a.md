@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america
 - 2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f
 - 2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as
+- 2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12
-- 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 embedding_id: 2026-11-23-trump-says-he-convinced-nvidia-s-board-to-bring-huang-back-a
 event_name: ''
 ---
@@ -41,5 +41,5 @@ President Trump told CNBC he spoke to Nvidia's board and "convinced them" to rei
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f]] · [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]]
+**Related:** [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f]] · [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]] · [[2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]]
 <!-- graph:end -->

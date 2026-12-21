@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-07-29-uk-cma-investigates-microsoft-over-copilot-linked-microsoft
 - 2026-09-27-microsoft-consolidates-copilot-into-a-single-enterprise-ai-p
 - 2026-10-06-microsoft-tries-to-help-copilot-customers-cut-claude-costs
+- 2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot
 - 2026-12-09-microsoft-co-authored-paper-says-south-african-copilot-queri
 embedding_id: 2026-06-26-italy-opens-antitrust-probe-into-microsoft-365-price-hike-ti
 event_name: ''
@@ -38,5 +39,5 @@ Italy’s competition authority (AGCM) opened an investigation into Microsoft Ir
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-29-uk-cma-investigates-microsoft-over-copilot-linked-microsoft]] · [[2026-09-27-microsoft-consolidates-copilot-into-a-single-enterprise-ai-p]] · [[2026-10-06-microsoft-tries-to-help-copilot-customers-cut-claude-costs]] · [[2026-12-09-microsoft-co-authored-paper-says-south-african-copilot-queri]]
+**Related:** [[2026-07-29-uk-cma-investigates-microsoft-over-copilot-linked-microsoft]] · [[2026-09-27-microsoft-consolidates-copilot-into-a-single-enterprise-ai-p]] · [[2026-10-06-microsoft-tries-to-help-copilot-customers-cut-claude-costs]] · [[2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot]] · [[2026-12-09-microsoft-co-authored-paper-says-south-african-copilot-queri]]
 <!-- graph:end -->

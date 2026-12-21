@@ -20,9 +20,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h
+- 2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine
 - 2026-06-03-stanford-convenes-ai-for-mental-health-symposium
 - 2026-09-23-openai-publishes-mentalhealthbench-an-open-clinical-safety-b
-- 2026-07-10-stanford-s-biomni-shows-biomedical-agents-executing-end-to-e
 embedding_id: 2026-12-08-harvard-led-medlog-protocol-tracks-medical-ai-in-real-hospit
 event_name: ''
 ---
@@ -35,5 +35,5 @@ MedLog is an open-source protocol that logs every interaction a medical AI tool 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h]] · [[2026-06-03-stanford-convenes-ai-for-mental-health-symposium]] · [[2026-09-23-openai-publishes-mentalhealthbench-an-open-clinical-safety-b]] · [[2026-07-10-stanford-s-biomni-shows-biomedical-agents-executing-end-to-e]]
+**Related:** [[2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h]] · [[2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine]] · [[2026-06-03-stanford-convenes-ai-for-mental-health-symposium]] · [[2026-09-23-openai-publishes-mentalhealthbench-an-open-clinical-safety-b]]
 <!-- graph:end -->

@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-20-dealbook-ai-backlash-goes-global-as-meta-cuts-jobs-and-compa
+- 2026-12-20-seven-in-10-americans-fear-an-ai-caused-crisis-within-a-year
 - 2026-05-19-the-american-rebellion-against-ai-is-gaining-steam
 - 2026-12-09-new-pew-research-center-survey-found-americans-markedly-more
-- 2026-08-19-analysis-ai-was-supposed-to-win-people-over-by-now-it-hasn-t
 embedding_id: 2026-05-20-hot-ai-anxiety-grows-in-the-us-graduation-boos-voter-unease
 event_name: ''
 ---
@@ -36,5 +36,5 @@ A meaningful cultural backlash against AI is crystallizing in the United States:
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-20-dealbook-ai-backlash-goes-global-as-meta-cuts-jobs-and-compa]] · [[2026-05-19-the-american-rebellion-against-ai-is-gaining-steam]] · [[2026-12-09-new-pew-research-center-survey-found-americans-markedly-more]] · [[2026-08-19-analysis-ai-was-supposed-to-win-people-over-by-now-it-hasn-t]]
+**Related:** [[2026-05-20-dealbook-ai-backlash-goes-global-as-meta-cuts-jobs-and-compa]] · [[2026-12-20-seven-in-10-americans-fear-an-ai-caused-crisis-within-a-year]] · [[2026-05-19-the-american-rebellion-against-ai-is-gaining-steam]] · [[2026-12-09-new-pew-research-center-survey-found-americans-markedly-more]]
 <!-- graph:end -->

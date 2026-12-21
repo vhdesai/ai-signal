@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star
 - 2026-06-30-bridgewater-and-thinking-machines-a-fine-tuned-open-model-be
+- 2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen
 - 2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the
 - 2026-06-22-microsoft-s-satya-nadella-warns-against-ai-market-concentrat
 embedding_id: 2026-12-06-satya-nadella-the-next-ai-contest-is-the-cost-to-outcome-fro
@@ -37,5 +38,5 @@ In a Sunday essay titled "The Two Frontiers of Intelligence," Nadella separates 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star]] · [[2026-06-30-bridgewater-and-thinking-machines-a-fine-tuned-open-model-be]] · [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the]] · [[2026-06-22-microsoft-s-satya-nadella-warns-against-ai-market-concentrat]]
+**Related:** [[2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star]] · [[2026-06-30-bridgewater-and-thinking-machines-a-fine-tuned-open-model-be]] · [[2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen]] · [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the]] · [[2026-06-22-microsoft-s-satya-nadella-warns-against-ai-market-concentrat]]
 <!-- graph:end -->

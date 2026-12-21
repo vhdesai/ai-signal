@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-12-17-the-justice-department-confirmed-a-breach-of-a-legacy-system
 - 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 - 2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency
+- 2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h
 - 2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp
-- 2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white
 embedding_id: 2026-12-16-ai-powered-attacks-reach-the-justice-department-as-banks-tel
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The Justice Department confirmed a breach of a legacy system that was being deco
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-17-the-justice-department-confirmed-a-breach-of-a-legacy-system]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp]] · [[2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white]]
+**Related:** [[2026-12-17-the-justice-department-confirmed-a-breach-of-a-legacy-system]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h]] · [[2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp]]
 <!-- graph:end -->

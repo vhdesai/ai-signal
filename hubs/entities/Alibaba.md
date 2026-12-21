@@ -1,15 +1,23 @@
 ---
 type: entity-hub
 hub: Alibaba
-member_count: 571
+member_count: 579
 ---
 
 # Alibaba
 
-> Auto-generated entity hub. 571 connected article(s).
+> Auto-generated entity hub. 579 connected article(s).
 
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-20` [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe|Senate passes AI chip export-control package; House vote expected today, China vows "resolute measures"]]
+- `2026-12-19` [[2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max|Tencent's WorkBuddy office agent adds Alibaba's Qwen4-Max]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro|Google's Model Specializer lets experts fine-tune models from a plain-language brief, and Tencent's WorkBuddy adds Qwen4-Max]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an|China’s AI giants try to shrink memory deals with Samsung and SK Hynix as US chip curbs bite]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
+- `2026-12-17` [[2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c|Alibaba, Tencent and ByteDance seek to cut multiyear memory commitments with Samsung and SK hynix]]
+- `2026-12-17` [[2026-12-17-alibaba-s-ai-model-revenue-run-rate-passes-30-billion|Alibaba's AI model revenue run-rate passes ¥30 billion]]
 - `2026-12-16` [[2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf|Four states sue nine AI developers, seeking court-ordered safety oversight]]
 - `2026-12-16` [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent|Four states sue US and Chinese AI labs to force independent safety oversight]]
 - `2026-12-16` [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin|Four states sue OpenAI, Anthropic, Meta, Google, SpaceX and Chinese labs over frontier AI safety]]

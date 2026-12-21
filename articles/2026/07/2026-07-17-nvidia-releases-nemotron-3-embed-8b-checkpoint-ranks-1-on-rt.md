@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-07-09-nvidia-s-iterative-puzzle-compresses-a-120b-hybrid-moe-to-75
 - 2026-06-26-nvidia-ships-a-nemotron-3-ultra-nvfp4-checkpoint-that-runs-o
 - 2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language
+- 2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex
 - 2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus
-- 2026-11-20-nvidia-open-sources-nemotron-labs-sigma-a-family-of-continuo
 embedding_id: 2026-07-17-nvidia-releases-nemotron-3-embed-8b-checkpoint-ranks-1-on-rt
 event_name: ''
 ---
@@ -41,5 +41,5 @@ NVIDIA published Nemotron 3 Embed, an open collection of text-embedding models w
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-09-nvidia-s-iterative-puzzle-compresses-a-120b-hybrid-moe-to-75]] · [[2026-06-26-nvidia-ships-a-nemotron-3-ultra-nvfp4-checkpoint-that-runs-o]] · [[2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language]] · [[2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus]] · [[2026-11-20-nvidia-open-sources-nemotron-labs-sigma-a-family-of-continuo]]
+**Related:** [[2026-07-09-nvidia-s-iterative-puzzle-compresses-a-120b-hybrid-moe-to-75]] · [[2026-06-26-nvidia-ships-a-nemotron-3-ultra-nvfp4-checkpoint-that-runs-o]] · [[2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language]] · [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex]] · [[2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus]]
 <!-- graph:end -->

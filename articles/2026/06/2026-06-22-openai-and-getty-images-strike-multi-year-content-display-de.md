@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-05-26-microsoft-restructures-openai-deal-adds-persistent-memory-to
 - 2026-09-09-openai-cuts-off-adobe-and-others-from-advertising-competing
 - 2026-10-05-openai-launches-visual-ads-alongside-image-generation-result
-- 2026-10-29-october-28-2026-cnbc
+- 2026-12-18-newsweek-filed-the-suit-in-manhattan-federal-court-on-thursd
 embedding_id: 2026-06-22-openai-and-getty-images-strike-multi-year-content-display-de
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Getty Images and OpenAI announced a multi-year agreement to surface Getty's lice
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-06-22-openai-strikes-multi-year-getty-images-licensing-deal]] · [[2026-05-26-microsoft-restructures-openai-deal-adds-persistent-memory-to]] · [[2026-09-09-openai-cuts-off-adobe-and-others-from-advertising-competing]] · [[2026-10-05-openai-launches-visual-ads-alongside-image-generation-result]] · [[2026-10-29-october-28-2026-cnbc]]
+**Related:** [[2026-06-22-openai-strikes-multi-year-getty-images-licensing-deal]] · [[2026-05-26-microsoft-restructures-openai-deal-adds-persistent-memory-to]] · [[2026-09-09-openai-cuts-off-adobe-and-others-from-advertising-competing]] · [[2026-10-05-openai-launches-visual-ads-alongside-image-generation-result]] · [[2026-12-18-newsweek-filed-the-suit-in-manhattan-federal-court-on-thursd]]
 <!-- graph:end -->

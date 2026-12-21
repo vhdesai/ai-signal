@@ -1,13 +1,18 @@
 ---
 type: entity-hub
 hub: xAI
-member_count: 515
+member_count: 520
 ---
 
 # xAI
 
-> Auto-generated entity hub. 515 connected article(s).
+> Auto-generated entity hub. 520 connected article(s).
 
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-17` [[2026-12-17-grok-faces-its-first-wrongful-death-lawsuit-as-newsweek-sues|Grok faces its first wrongful-death lawsuit as Newsweek sues OpenAI over training data]]
+- `2026-12-17` [[2026-12-17-first-wrongful-death-lawsuit-filed-over-grok|First wrongful-death lawsuit filed over Grok]]
 - `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet|Microsoft and Amazon join the White House voluntary AI safety accord]]
 - `2026-12-16` [[2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf|Four states sue nine AI developers, seeking court-ordered safety oversight]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]

@@ -1,13 +1,24 @@
 ---
 type: entity-hub
 hub: DeepSeek
-member_count: 681
+member_count: 692
 ---
 
 # DeepSeek
 
-> Auto-generated entity hub. 681 connected article(s).
+> Auto-generated entity hub. 692 connected article(s).
 
+- `2026-12-21` [[2026-12-21-picket-lines-formed-monday-morning-across-the-bay-area-inclu|Picket lines formed Monday morning across the Bay Area, including Oakland, San Francisco and San Jose. It is one of the largest labor actions yet focused specifically on how AI is used in clinical settings, as health systems speed up AI rollouts.]]
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-20` [[2026-12-20-prime-intellect-s-intellect-4-a-284b-open-weight-agent-model|Prime Intellect's INTELLECT-4: a 284B open-weight agent model, MIT-licensed]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-openai-s-models-write-a-near-peak-kernel-for-an-unfamiliar-e|OpenAI's models write a near-peak kernel for an unfamiliar Etched chip as Anthropic unveils the verified language Rattle]]
+- `2026-12-18` [[2026-12-18-after-the-lutnick-hearing-a-chip-kill-switch-rule-nvidia-s-b|After the Lutnick hearing: a chip kill-switch rule, Nvidia's board summoned and a rift over sparing DeepSeek]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-17` [[2026-12-17-mistral-ships-open-weight-mistral-nano-and-flash-5-pretraine|Mistral ships open-weight Mistral Nano and Flash 5, pretrained with Nvidia]]
+- `2026-12-17` [[2026-12-17-mistral-releases-mistral-5-nano-and-flash-open-weight-models|Mistral releases Mistral 5 Nano and Flash open-weight models, built with Nvidia]]
+- `2026-12-17` [[2026-12-17-mistral-5-flash-and-nano-built-with-nvidia-become-the-top-op|Mistral 5 Flash and Nano, built with Nvidia, become the top open models from outside China]]
+- `2026-12-17` [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as|At least 211 leading academics have left for AI companies as a Stanford survey finds most chatbot users benefit]]
 - `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
 - `2026-12-16` [[2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf|Four states sue nine AI developers, seeking court-ordered safety oversight]]
 - `2026-12-16` [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent|Four states sue US and Chinese AI labs to force independent safety oversight]]

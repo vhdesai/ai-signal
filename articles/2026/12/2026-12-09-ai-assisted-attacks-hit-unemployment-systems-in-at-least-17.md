@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s
 - 2026-12-09-ai-driven-attacks-hit-unemployment-systems-in-at-least-17-st
+- 2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h
 - 2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks
 - 2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a
-- 2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency
 embedding_id: 2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The attacks began Friday. They included fraudulent claims filed in the names of 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-09-ai-driven-attacks-hit-unemployment-systems-in-at-least-17-st]] · [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a]] · [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]]
+**Related:** [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-09-ai-driven-attacks-hit-unemployment-systems-in-at-least-17-st]] · [[2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h]] · [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a]]
 <!-- graph:end -->

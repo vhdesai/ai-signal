@@ -24,8 +24,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th
+- 2026-12-18-mathematicians-push-back-on-anthropic-s-levent-alp-ge-who-bl
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
-- 2026-08-11-anthropic-reports-an-unreleased-claude-model-advanced-a-riem
 embedding_id: 2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-assisted
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Levent Alpöge, a Princeton-trained mathematician at Anthropic, announced on X e
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-08-11-anthropic-reports-an-unreleased-claude-model-advanced-a-riem]]
+**Related:** [[2026-12-08-anthropic-mathematician-claims-claude-assisted-results-on-th]] · [[2026-12-18-mathematicians-push-back-on-anthropic-s-levent-alp-ge-who-bl]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]]
 <!-- graph:end -->

@@ -32,8 +32,8 @@ related_article_ids:
 - 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 - 2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins
 - 2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o
+- 2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con
 - 2026-11-09-openai-describes-inference-layer-controls-for-stopping-inter
-- 2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a
 embedding_id: 2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai
 event_name: ''
 ---
@@ -47,5 +47,5 @@ OpenAI took to Washington a proposal for a federal agency requiring mandatory sa
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Arm]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins]] · [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o]] · [[2026-11-09-openai-describes-inference-layer-controls-for-stopping-inter]] · [[2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a]]
+**Related:** [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins]] · [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o]] · [[2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con]] · [[2026-11-09-openai-describes-inference-layer-controls-for-stopping-inter]]
 <!-- graph:end -->

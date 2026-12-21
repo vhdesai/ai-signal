@@ -1,14 +1,27 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1371
+member_count: 1384
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1371 connected article(s).
+> Auto-generated entity hub. 1384 connected article(s).
 
+- `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-20` [[2026-12-20-nadella-warns-ai-risks-a-permanent-tax-on-cyber-defense-and|Nadella warns AI risks a permanent tax on cyber defense and urges labs to arm defenders at cost]]
+- `2026-12-20` [[2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen|Nadella calls for at-cost frontier AI access for cyber defenders]]
+- `2026-12-20` [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op|MIT's Andrew Sutherland: all 48 independent checks pass on OpenAI's Lean proof of weak Birch–Swinnerton-Dyer]]
+- `2026-12-19` [[2026-12-19-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con|FAA whistleblower says AI rollout is leaving air traffic controllers confused]]
+- `2026-12-19` [[2026-12-19-daily-ai-news-digest-december-19-2026|Daily AI News Digest – December 19, 2026]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17|More diverse data lifts AI diagnosis of rare diseases by 17 points as UC Santa Cruz runs an LLM on 2.5 watts]]
+- `2026-12-18` [[2026-12-18-microsoft-pulls-its-post-quantum-cryptography-deadline-forwa|Microsoft pulls its post-quantum cryptography deadline forward to end-2027, citing AI]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
 - `2026-12-17` [[2026-12-17-the-justice-department-confirmed-a-breach-of-a-legacy-system|The Justice Department confirmed a breach of a "legacy system that was being decommissioned." Gambit Security says attackers exploited the Microsoft IIS vulnerability behind the recent wave of agency hacks to get into DOJ's emergency-alert system, used AI to map further targets and copied data that may include federal agents' phone numbers and messages. Separately, University of Toronto's Citizen Lab reports that Israeli spyware maker Candiru used AI tools to build a zero-click exploit against Android WeChat, one of the first documented AI-assisted commercial spyware attacks.]]
+- `2026-12-17` [[2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot|Microsoft adds OpenAI's GPT-6.3 Astra to Microsoft Copilot]]
+- `2026-12-17` [[2026-12-17-microsoft-365-copilot-paid-seat-growth-slowed-sharply-as-com|Microsoft 365 Copilot paid-seat growth slowed sharply as companies shift IT services budgets to AI models]]
 - `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
 - `2026-12-17` [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint|Amazon and Microsoft join the White House Accord on Superintelligence]]
 - `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]

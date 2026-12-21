@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s
 - 2026-12-12-baidu-github-edits-point-to-a-hidden-cluster-of-6-144-export
 - 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
+- 2026-12-18-nvidia-proposes-owning-its-overseas-servers-and-taking-the-f
 - 2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i
-- 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
 embedding_id: 2026-12-12-baidu-bug-report-points-to-a-6-144-gpu-nvidia-b300-cluster
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Pull requests in Baidu's PaddlePaddle repository briefly referenced a 768-node "
 
 **Entities:** [[Baidu]] · [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s]] · [[2026-12-12-baidu-github-edits-point-to-a-hidden-cluster-of-6-144-export]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]]
+**Related:** [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s]] · [[2026-12-12-baidu-github-edits-point-to-a-hidden-cluster-of-6-144-export]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-12-18-nvidia-proposes-owning-its-overseas-servers-and-taking-the-f]] · [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i]]
 <!-- graph:end -->

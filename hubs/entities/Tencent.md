@@ -1,15 +1,24 @@
 ---
 type: entity-hub
 hub: Tencent
-member_count: 328
+member_count: 337
 ---
 
 # Tencent
 
-> Auto-generated entity hub. 328 connected article(s).
+> Auto-generated entity hub. 337 connected article(s).
 
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-20` [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe|Senate passes AI chip export-control package; House vote expected today, China vows "resolute measures"]]
+- `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
+- `2026-12-19` [[2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max|Tencent's WorkBuddy office agent adds Alibaba's Qwen4-Max]]
+- `2026-12-19` [[2026-12-19-fewer-americans-saw-untrustworthy-sites-in-2024-but-ai-made|Fewer Americans saw untrustworthy sites in 2024 but AI-made ones reached more people, as an AI-ECG model flags leukemia risk]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro|Google's Model Specializer lets experts fine-tune models from a plain-language brief, and Tencent's WorkBuddy adds Qwen4-Max]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an|China’s AI giants try to shrink memory deals with Samsung and SK Hynix as US chip curbs bite]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
+- `2026-12-17` [[2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c|Alibaba, Tencent and ByteDance seek to cut multiyear memory commitments with Samsung and SK hynix]]
 - `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-export-compliant-ai-chips|Nvidia pauses China shipments of export-compliant AI chips]]
 - `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us|Nvidia pauses China shipments of AI chips that still meet US export rules]]
 - `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip|Nvidia halts China shipments of its export-compliant AI chips]]

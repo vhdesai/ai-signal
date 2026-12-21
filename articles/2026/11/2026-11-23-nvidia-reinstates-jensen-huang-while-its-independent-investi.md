@@ -22,8 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30
+- 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs
+- 2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before
 - 2026-11-14-tech-leaders-press-nvidia-to-reinstate-jensen-huang
-- 2026-11-23-november-23-2026-cnbc
 - 2026-11-20-wired-nvidia-s-board-acted-over-huang-s-lack-of-candor-as-a
 embedding_id: 2026-11-23-nvidia-reinstates-jensen-huang-while-its-independent-investi
 event_name: ''
@@ -38,5 +39,5 @@ Nvidia’s board unanimously reinstated Jensen Huang as president, CEO and a boa
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30]] · [[2026-11-14-tech-leaders-press-nvidia-to-reinstate-jensen-huang]] · [[2026-11-23-november-23-2026-cnbc]] · [[2026-11-20-wired-nvidia-s-board-acted-over-huang-s-lack-of-candor-as-a]]
+**Related:** [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-shares-surge-about-30]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]] · [[2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before]] · [[2026-11-14-tech-leaders-press-nvidia-to-reinstate-jensen-huang]] · [[2026-11-20-wired-nvidia-s-board-acted-over-huang-s-lack-of-candor-as-a]]
 <!-- graph:end -->

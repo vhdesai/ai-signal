@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-05-ai-model-flags-colorectal-cancer-on-routine-noncontrast-ct-s
+- 2026-12-19-fewer-americans-saw-untrustworthy-sites-in-2024-but-ai-made
 - 2026-09-18-alibaba-s-damo-academy-open-sources-damo-radar-an-ai-that-de
 - 2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er
 - 2026-09-24-md-anderson-model-flags-immunotherapy-pneumonitis-risk-from
@@ -37,5 +38,5 @@ EAGLE (Esophageal AI-Guided malignant Lesion Evaluation) was trained on 6,813 pa
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-05-ai-model-flags-colorectal-cancer-on-routine-noncontrast-ct-s]] · [[2026-09-18-alibaba-s-damo-academy-open-sources-damo-radar-an-ai-that-de]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-09-24-md-anderson-model-flags-immunotherapy-pneumonitis-risk-from]]
+**Related:** [[2026-09-05-ai-model-flags-colorectal-cancer-on-routine-noncontrast-ct-s]] · [[2026-12-19-fewer-americans-saw-untrustworthy-sites-in-2024-but-ai-made]] · [[2026-09-18-alibaba-s-damo-academy-open-sources-damo-radar-an-ai-that-de]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-09-24-md-anderson-model-flags-immunotherapy-pneumonitis-risk-from]]
 <!-- graph:end -->

@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21
+- 2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g
 - 2026-09-14-anthropic-picks-nasdaq-for-potential-ipo
 - 2026-12-10-anthropic-faces-first-post-ipo-lockup-expiry-as-303-million
-- 2026-11-18-anthropic-prices-its-ipo-ahead-of-nasdaq-debut
 embedding_id: 2026-12-11-anthropic-to-join-the-nasdaq-100-on-december-21-in-annual-re
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Nasdaq said Anthropic will join the Nasdaq 100 effective before the market opens
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21]] · [[2026-09-14-anthropic-picks-nasdaq-for-potential-ipo]] · [[2026-12-10-anthropic-faces-first-post-ipo-lockup-expiry-as-303-million]] · [[2026-11-18-anthropic-prices-its-ipo-ahead-of-nasdaq-debut]]
+**Related:** [[2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21]] · [[2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g]] · [[2026-09-14-anthropic-picks-nasdaq-for-potential-ipo]] · [[2026-12-10-anthropic-faces-first-post-ipo-lockup-expiry-as-303-million]]
 <!-- graph:end -->

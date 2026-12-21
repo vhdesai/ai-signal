@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology
 - 2026-08-27-from-in-silico-to-wet-lab-evaluating-ai-protein-design-perfo
 embedding_id: 2026-11-04-claude-assisted-lab-work-yields-the-first-structure-of-a-pro
 event_name: ''
@@ -35,5 +36,5 @@ Anthropic's biology lab reports the first 3D structure of a vault particle found
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-27-from-in-silico-to-wet-lab-evaluating-ai-protein-design-perfo]]
+**Related:** [[2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology]] · [[2026-08-27-from-in-silico-to-wet-lab-evaluating-ai-protein-design-perfo]]
 <!-- graph:end -->

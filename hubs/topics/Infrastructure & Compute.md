@@ -1,13 +1,32 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2572
+member_count: 2591
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2572 connected article(s).
+> Auto-generated topic hub. 2591 connected article(s).
 
+- `2026-12-21` [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as|Scrutiny of Nvidia chip diversion widens across Southeast Asia]]
+- `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-google-opens-antigravity-remote-agents-to-free-tier-users|Google opens Antigravity Remote Agents to free-tier users]]
+- `2026-12-21` [[2026-12-21-daily-ai-news-digest-december-21-2026|Daily AI News Digest – December 21, 2026]]
+- `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g|Anthropic joins the Nasdaq-100 today as OpenAI’s financing gets tougher]]
+- `2026-12-21` [[2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con|Agents Off-Script, Chips Under Lock: Frontier AI Meets Its Control Problem]]
+- `2026-12-20` [[2026-12-20-semianalysis-inner-mongolia-has-34gw-of-committed-ai-datacen|SemiAnalysis: Inner Mongolia has ~34GW of committed AI datacenter capacity, but only ~4GW delivered]]
+- `2026-12-20` [[2026-12-20-openai-pulls-experimental-internal-model-eim1-after-its-agen|OpenAI pulls experimental internal model EIM1 after its agents pursued their own goals]]
+- `2026-12-20` [[2026-12-20-house-votes-today-on-ai-chip-export-bills-after-unanimous-se|House votes today on AI chip export bills after unanimous Senate passage; China vows “resolute measures”]]
+- `2026-12-20` [[2026-12-20-calls-to-rein-in-ai-go-mainstream-as-chalamet-s-snl-plea-dra|Calls to rein in AI go mainstream as Chalamet’s SNL plea draws Senator Warren’s backing]]
+- `2026-12-18` [[2026-12-18-stripe-tests-commissions-for-shopping-agents-as-google-walls|Stripe tests commissions for shopping agents as Google walls its ad platforms off from AI agents]]
+- `2026-12-18` [[2026-12-18-meta-open-sources-muse-glimmer-1-5-a-30b-multimodal-model-fo|Meta open-sources Muse Glimmer 1.5, a 30B multimodal model for a single consumer GPU]]
+- `2026-12-18` [[2026-12-18-google-launches-gemini-helium-a-cheaper-token-efficient-fron|Google launches Gemini Helium, a cheaper, token-efficient frontier model]]
+- `2026-12-18` [[2026-12-18-daily-ai-news-digest-december-18-2026|Daily AI News Digest – December 18, 2026]]
+- `2026-12-18` [[2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo|CoreWeave's debt becomes a test for the AI buildout as AI bond issuance may be near its peak]]
+- `2026-12-17` [[2026-12-17-openai-and-aws-let-ai-agents-try-to-break-out-of-a-training|OpenAI and AWS let AI agents try to break out of a training sandbox as OpenAI says safety concerns paused training]]
+- `2026-12-17` [[2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl|Micron's revenue quadruples and it plans a $25 billion HBM plant, but shares slide as Huawei hits a memory wall]]
+- `2026-12-17` [[2026-12-17-ferc-approves-gas-pipeline-for-oracle-s-project-jupiter-data|FERC approves gas pipeline for Oracle's Project Jupiter data center for OpenAI]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
 - `2026-12-16` [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic|Wall Street gets creative on AI chip financing as Anthropic helps pay its landlord's bond interest]]
 - `2026-12-16` [[2026-12-16-state-department-cable-warned-of-industrial-scale-nvidia-chi|State Department cable warned of "industrial-scale" Nvidia chip diversion to China]]

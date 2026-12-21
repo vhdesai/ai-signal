@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Adobe
-member_count: 39
+member_count: 40
 ---
 
 # Adobe
 
-> Auto-generated entity hub. 39 connected article(s).
+> Auto-generated entity hub. 40 connected article(s).
 
+- `2026-12-20` [[2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c|The Information expects the AI-driven software sell-off to continue into 2027]]
 - `2026-12-10` [[2026-12-10-adobe-brings-photoshop-express-lightroom-and-acrobat-to-meta|Adobe Brings Photoshop, Express, Lightroom and Acrobat to Meta’s Muse Agent]]
 - `2026-12-09` [[2026-12-09-adobe-beats-q4-estimates-but-weak-fiscal-2027-outlook-deepen|Adobe Beats Q4 Estimates but Weak Fiscal 2027 Outlook Deepens AI Disruption Worries]]
 - `2026-12-08` [[2026-12-08-google-ships-nano-banana-3-for-layer-level-image-editing-and|Google ships Nano Banana 3 for layer-level image editing and Meta halves agent costs with Muse Ember 1.1]]

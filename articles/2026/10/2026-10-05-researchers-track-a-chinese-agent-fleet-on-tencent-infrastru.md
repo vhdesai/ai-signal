@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-05-researchers-track-ai-swarms-and-a-chinese-agent-fleet-as-rog
+- 2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max
 - 2026-06-03-alibaba-opens-qwen-to-third-party-apps-as-china-s-ai-agent-r
 - 2026-05-28-alibaba-and-tencent-pivot-from-chatbots-to-embodied-ai-and-r
 - 2026-05-14-alibaba-tencent-signal-ai-spending-surge-despite-earnings-pr
@@ -40,5 +41,5 @@ Independent researchers identified an AI agent swarm that appears to run on Tenc
 
 **Entities:** [[Alibaba]] · [[Tencent]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-10-05-researchers-track-ai-swarms-and-a-chinese-agent-fleet-as-rog]] · [[2026-06-03-alibaba-opens-qwen-to-third-party-apps-as-china-s-ai-agent-r]] · [[2026-05-28-alibaba-and-tencent-pivot-from-chatbots-to-embodied-ai-and-r]] · [[2026-05-14-alibaba-tencent-signal-ai-spending-surge-despite-earnings-pr]]
+**Related:** [[2026-10-05-researchers-track-ai-swarms-and-a-chinese-agent-fleet-as-rog]] · [[2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max]] · [[2026-06-03-alibaba-opens-qwen-to-third-party-apps-as-china-s-ai-agent-r]] · [[2026-05-28-alibaba-and-tencent-pivot-from-chatbots-to-embodied-ai-and-r]] · [[2026-05-14-alibaba-tencent-signal-ai-spending-surge-despite-earnings-pr]]
 <!-- graph:end -->

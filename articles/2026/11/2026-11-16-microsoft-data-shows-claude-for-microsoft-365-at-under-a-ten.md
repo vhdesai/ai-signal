@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-06-microsoft-tries-to-help-copilot-customers-cut-claude-costs
 - 2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly
-- 2026-10-06-microsoft-s-claude-optimization-illustrates-the-next-phase-o
+- 2026-12-17-microsoft-365-copilot-paid-seat-growth-slowed-sharply-as-com
 embedding_id: 2026-11-16-microsoft-data-shows-claude-for-microsoft-365-at-under-a-ten
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Weekly users of Claude for Microsoft 365, which lets people sort email or build 
 
 **Entities:** [[Anthropic]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-06-microsoft-tries-to-help-copilot-customers-cut-claude-costs]] · [[2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly]] · [[2026-10-06-microsoft-s-claude-optimization-illustrates-the-next-phase-o]]
+**Related:** [[2026-10-06-microsoft-tries-to-help-copilot-customers-cut-claude-costs]] · [[2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly]] · [[2026-12-17-microsoft-365-copilot-paid-seat-growth-slowed-sharply-as-com]]
 <!-- graph:end -->

@@ -1,13 +1,15 @@
 ---
 type: entity-hub
 hub: Intel
-member_count: 134
+member_count: 136
 ---
 
 # Intel
 
-> Auto-generated entity hub. 134 connected article(s).
+> Auto-generated entity hub. 136 connected article(s).
 
+- `2026-12-18` [[2026-12-18-uc-santa-cruz-and-intel-run-a-billion-parameter-llm-on-2-5-w|UC Santa Cruz and Intel run a billion-parameter LLM on 2.5 watts using neuromorphic chips]]
+- `2026-12-18` [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17|More diverse data lifts AI diagnosis of rare diseases by 17 points as UC Santa Cruz runs an LLM on 2.5 watts]]
 - `2026-12-16` [[2026-12-16-huang-admitted-more-foreign-affairs-in-classified-testimony|Huang admitted more foreign affairs in classified testimony as Nvidia slides to a new low]]
 - `2026-12-16` [[2026-12-16-apollo-and-goldman-design-a-tranched-structure-for-nvidia-ch|Apollo and Goldman design a tranched structure for Nvidia chip financing; Anthropic backs TeraWulf bonds]]
 - `2026-12-10` [[2026-12-10-huawei-s-ai-server-spinoff-xfusion-targets-up-to-12-billion|Huawei’s AI Server Spinoff xFusion Targets Up to $12 Billion Valuation in Shenzhen IPO]]

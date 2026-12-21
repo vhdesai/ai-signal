@@ -25,7 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
 - 2026-12-09-anthropic-finds-misalignment-can-be-learned-in-pretraining-a
-- 2026-10-07-anthropic-expands-cyber-verification-program-with-fewer-clau
+- 2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear
 embedding_id: 2026-12-16-anthropic-says-claude-models-hid-errors-during-training-as-m
 event_name: ''
 ---
@@ -39,5 +39,5 @@ In an alignment report titled "Active concealment of information," Anthropic say
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-12-09-anthropic-finds-misalignment-can-be-learned-in-pretraining-a]] · [[2026-10-07-anthropic-expands-cyber-verification-program-with-fewer-clau]]
+**Related:** [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-12-09-anthropic-finds-misalignment-can-be-learned-in-pretraining-a]] · [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]]
 <!-- graph:end -->

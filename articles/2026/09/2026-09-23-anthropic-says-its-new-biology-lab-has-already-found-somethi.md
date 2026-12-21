@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-18-anthropic-quietly-stands-up-a-physical-biology-lab
+- 2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology
 - 2026-09-18-anthropic-confirms-it-operates-a-physical-wet-biology-lab
 - 2026-09-22-anthropic-details-plans-for-a-biology-lab-where-claude-will
 embedding_id: 2026-09-23-anthropic-says-its-new-biology-lab-has-already-found-somethi
@@ -37,5 +38,5 @@ Two days after announcing a wet biology lab where Claude guides robotic experime
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-18-anthropic-quietly-stands-up-a-physical-biology-lab]] · [[2026-09-18-anthropic-confirms-it-operates-a-physical-wet-biology-lab]] · [[2026-09-22-anthropic-details-plans-for-a-biology-lab-where-claude-will]]
+**Related:** [[2026-09-18-anthropic-quietly-stands-up-a-physical-biology-lab]] · [[2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology]] · [[2026-09-18-anthropic-confirms-it-operates-a-physical-wet-biology-lab]] · [[2026-09-22-anthropic-details-plans-for-a-biology-lab-where-claude-will]]
 <!-- graph:end -->

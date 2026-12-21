@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
 - 2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a
-- 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
+- 2026-12-18-mathematicians-push-back-on-anthropic-s-levent-alp-ge-who-bl
 embedding_id: 2026-12-05-clay-institute-holds-off-on-millennium-prize-money-for-the-c
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Clay Mathematics Institute is still deciding who deserves credit for the Rie
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]]
+**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a]] · [[2026-12-18-mathematicians-push-back-on-anthropic-s-levent-alp-ge-who-bl]]
 <!-- graph:end -->

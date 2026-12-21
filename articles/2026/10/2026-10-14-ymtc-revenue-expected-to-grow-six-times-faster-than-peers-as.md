@@ -22,8 +22,8 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl
 - 2026-07-25-china-s-cxmt-debuts-on-shanghai-s-star-market-with-an-8-6b-r
-- 2026-08-14-china-s-cxmt-nears-intel-s-market-cap-becoming-one-of-the-wo
 embedding_id: 2026-10-14-ymtc-revenue-expected-to-grow-six-times-faster-than-peers-as
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Counterpoint expects Chinese flash-memory leader YMTC to grow revenue six times 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-07-25-china-s-cxmt-debuts-on-shanghai-s-star-market-with-an-8-6b-r]] · [[2026-08-14-china-s-cxmt-nears-intel-s-market-cap-becoming-one-of-the-wo]]
+**Related:** [[2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl]] · [[2026-07-25-china-s-cxmt-debuts-on-shanghai-s-star-market-with-an-8-6b-r]]
 <!-- graph:end -->

@@ -1,14 +1,58 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 3019
+member_count: 3063
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 3019 connected article(s).
+> Auto-generated entity hub. 3063 connected article(s).
 
+- `2026-12-21` [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s|Private lenders grow cautious on the AI buildout as Oracle's data-center bet strains its balance sheet]]
+- `2026-12-21` [[2026-12-21-openai-launches-voyager-to-give-select-partners-its-unreleas|OpenAI launches Voyager to give select partners its unreleased GPT-Ada model]]
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-daily-ai-news-digest-december-21-2026|Daily AI News Digest – December 21, 2026]]
+- `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g|Anthropic joins the Nasdaq-100 today as OpenAI’s financing gets tougher]]
+- `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re|Anthropic joins the Nasdaq-100 as criticism of its Claude research limits widens]]
+- `2026-12-21` [[2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con|Agents Off-Script, Chips Under Lock: Frontier AI Meets Its Control Problem]]
+- `2026-12-20` [[2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur|Warren backs Chalamet's plea for AI guardrails as Kaiser nurses strike over AI in patient care]]
+- `2026-12-20` [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo|Stanford finds 1,538 terms-of-service clauses that could block independent AI testing as METR flags blind spots in a perplexity speed limit]]
+- `2026-12-20` [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op|MIT's Andrew Sutherland: all 48 independent checks pass on OpenAI's Lean proof of weak Birch–Swinnerton-Dyer]]
+- `2026-12-20` [[2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr|Developers drift from Grok back to Claude inside SpaceX's Grok Build as Google opens Antigravity Remote Agents to free users]]
+- `2026-12-20` [[2026-12-20-backlash-to-anthropic-s-research-limits-widens-with-nvidia-a|Backlash to Anthropic’s research limits widens, with Nvidia and Musk weighing in]]
+- `2026-12-20` [[2026-12-20-anthropic-finds-simple-ai-agents-beat-complex-tools-at-catch|Anthropic finds simple AI agents beat complex tools at catching logic bugs in macOS, Linux and the Rust compiler]]
+- `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
+- `2026-12-19` [[2026-12-19-google-deepmind-interpretability-lead-neel-nanda-resigns-urg|Google DeepMind interpretability lead Neel Nanda resigns, urging governments to slow AI development]]
+- `2026-12-19` [[2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro|Former employees' sworn declarations allege OpenAI and Anthropic put winning ahead of safety]]
+- `2026-12-19` [[2026-12-19-fewer-americans-saw-untrustworthy-sites-in-2024-but-ai-made|Fewer Americans saw untrustworthy sites in 2024 but AI-made ones reached more people, as an AI-ECG model flags leukemia risk]]
+- `2026-12-19` [[2026-12-19-daily-ai-news-digest-december-19-2026|Daily AI News Digest – December 19, 2026]]
+- `2026-12-19` [[2026-12-19-backlash-builds-over-anthropic-s-plan-to-block-pretraining-r|Backlash builds over Anthropic's plan to block pretraining research in its next Opus model]]
+- `2026-12-19` [[2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for|Backlash builds over Anthropic's limits on using Claude for AI research]]
+- `2026-12-19` [[2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a|At least 24 senior safety staff have left OpenAI, Anthropic and Google since June as OpenAI reverses a safety reorganization]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-openai-s-models-write-a-near-peak-kernel-for-an-unfamiliar-e|OpenAI's models write a near-peak kernel for an unfamiliar Etched chip as Anthropic unveils the verified language Rattle]]
+- `2026-12-18` [[2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding|OpenAI finds researchers often can't tell what their coding agents decided, as Anthropic finds agent teams slide into bureaucracy]]
+- `2026-12-18` [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17|More diverse data lifts AI diagnosis of rare diseases by 17 points as UC Santa Cruz runs an LLM on 2.5 watts]]
+- `2026-12-18` [[2026-12-18-mathematicians-push-back-on-anthropic-s-levent-alp-ge-who-bl|Mathematicians push back on Anthropic's Levent Alpöge, who blames Claude's cryptography safeguards for messy proofs]]
+- `2026-12-18` [[2026-12-18-daily-ai-news-digest-december-18-2026|Daily AI News Digest – December 18, 2026]]
+- `2026-12-18` [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear|Anthropic will block Claude users from AI pretraining research while its own research models stay unrestricted]]
+- `2026-12-18` [[2026-12-18-anthropic-mathematician-levent-alp-ge-apologizes-to-mathemat|Anthropic mathematician Levent Alpöge apologizes to mathematicians, citing Claude safeguards]]
+- `2026-12-18` [[2026-12-18-anthropic-closes-above-2-trillion-and-is-set-to-join-the-nas|Anthropic closes above $2 trillion and is set to join the Nasdaq-100 on Monday]]
+- `2026-12-18` [[2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda|Anthropic closes above $2 trillion ahead of joining the Nasdaq-100 as analysts project $1 trillion in revenue]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-17` [[2026-12-17-voice-becomes-the-new-agent-battleground-as-thinking-machine|Voice becomes the new agent battleground as Thinking Machines, Meta and Anthropic ship real-time voice tools]]
+- `2026-12-17` [[2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie|SF Standard: at least 211 top academics have left universities for AI companies since 2022]]
+- `2026-12-17` [[2026-12-17-openai-releases-its-global-post-election-report|OpenAI releases its global post-election report]]
+- `2026-12-17` [[2026-12-17-nvidia-jumps-about-12-its-best-day-since-november-as-markets|Nvidia jumps about 12%, its best day since November, as markets read the Lutnick hearing as no "smoking gun"]]
+- `2026-12-17` [[2026-12-17-microsoft-365-copilot-paid-seat-growth-slowed-sharply-as-com|Microsoft 365 Copilot paid-seat growth slowed sharply as companies shift IT services budgets to AI models]]
+- `2026-12-17` [[2026-12-17-meta-opens-muse-realtime-voice-to-developers-as-voice-become|Meta opens Muse Realtime Voice to developers as voice becomes a key agent interface]]
 - `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-claude-adds-system-wide-dictation-live-translation-and-broad|Claude adds system-wide dictation, live translation and broader voice-language support]]
+- `2026-12-17` [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as|At least 211 leading academics have left for AI companies as a Stanford survey finds most chatbot users benefit]]
+- `2026-12-17` [[2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology|Anthropic publishes Claude Conjectures, AI-generated biology leads backed by up to $100 million in lab grants]]
+- `2026-12-17` [[2026-12-17-anthropic-publishes-claude-conjectures-and-offers-up-to-100|Anthropic publishes Claude Conjectures and offers up to $100 million to test them]]
+- `2026-12-17` [[2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch|Anthropic lines up about $17 billion in debt to buy Nvidia chips; Nvidia jumps 12%]]
+- `2026-12-17` [[2026-12-17-anthropic-launches-claude-conjectures-an-open-biology-catalo|Anthropic launches Claude Conjectures, an open biology catalog backed by up to $100M in grants]]
 - `2026-12-17` [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint|Amazon and Microsoft join the White House Accord on Superintelligence]]
 - `2026-12-16` [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic|Wall Street gets creative on AI chip financing as Anthropic helps pay its landlord's bond interest]]
 - `2026-12-16` [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into|Replit buys Cline as Anthropic and Arm extend AI agents into physical devices]]

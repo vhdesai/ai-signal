@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-30-brookfield-and-bloom-energy-scale-ai-power-partnership-to-25
 - 2026-10-05-morgan-stanley-says-nvidia-and-broadcom-are-shielded-as-ai-p
+- 2026-12-18-uc-santa-cruz-and-intel-run-a-billion-parameter-llm-on-2-5-w
 - 2026-08-26-openai-says-its-first-custom-inference-chip-beats-nvidia-bla
 - 2026-08-06-startup-raises-700-million-to-replace-data-center-wires-with
-- 2026-04-02-hot-brain-inspired-chip-delivers-2-000x-energy-efficiency-ga
 embedding_id: 2026-09-04-business-insider-spotlights-lightmatter-as-optical-computing
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Business Insider's AI Insider newsletter focused on Lightmatter and the case for
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-06-30-brookfield-and-bloom-energy-scale-ai-power-partnership-to-25]] · [[2026-10-05-morgan-stanley-says-nvidia-and-broadcom-are-shielded-as-ai-p]] · [[2026-08-26-openai-says-its-first-custom-inference-chip-beats-nvidia-bla]] · [[2026-08-06-startup-raises-700-million-to-replace-data-center-wires-with]] · [[2026-04-02-hot-brain-inspired-chip-delivers-2-000x-energy-efficiency-ga]]
+**Related:** [[2026-06-30-brookfield-and-bloom-energy-scale-ai-power-partnership-to-25]] · [[2026-10-05-morgan-stanley-says-nvidia-and-broadcom-are-shielded-as-ai-p]] · [[2026-12-18-uc-santa-cruz-and-intel-run-a-billion-parameter-llm-on-2-5-w]] · [[2026-08-26-openai-says-its-first-custom-inference-chip-beats-nvidia-bla]] · [[2026-08-06-startup-raises-700-million-to-replace-data-center-wires-with]]
 <!-- graph:end -->

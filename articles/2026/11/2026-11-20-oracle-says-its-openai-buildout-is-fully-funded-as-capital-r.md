@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-20-oracle-says-its-openai-infrastructure-commitment-is-fully-fu
+- 2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces
 - 2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took
 - 2026-08-31-the-5-5-billion-perk-softbank-s-data-center-venture-offered
-- 2026-08-31-ai-data-center-construction-sends-private-equity-into-the-tr
 embedding_id: 2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Oracle said it has secured all the funding it needs to fulfill its OpenAI contra
 
 **Entities:** [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-20-oracle-says-its-openai-infrastructure-commitment-is-fully-fu]] · [[2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took]] · [[2026-08-31-the-5-5-billion-perk-softbank-s-data-center-venture-offered]] · [[2026-08-31-ai-data-center-construction-sends-private-equity-into-the-tr]]
+**Related:** [[2026-11-20-oracle-says-its-openai-infrastructure-commitment-is-fully-fu]] · [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces]] · [[2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took]] · [[2026-08-31-the-5-5-billion-perk-softbank-s-data-center-venture-offered]]
 <!-- graph:end -->

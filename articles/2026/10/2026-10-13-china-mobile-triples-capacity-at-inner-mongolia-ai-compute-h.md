@@ -22,10 +22,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-20-semianalysis-inner-mongolia-has-34gw-of-committed-ai-datacen
 - 2026-08-01-deepseek-reportedly-plans-a-1-gigawatt-data-center-in-inner
 - 2026-07-31-deepseek-planning-1gw-data-center-in-inner-mongolia
 - 2026-05-05-huawei-has-detailed-its-2026-ai-compute-roadmap-centered-on
-- 2026-09-04-deepseek-plans-a-160-000-chip-huawei-cluster-at-a-1gw-inner
 embedding_id: 2026-10-13-china-mobile-triples-capacity-at-inner-mongolia-ai-compute-h
 event_name: ''
 ---
@@ -38,5 +38,5 @@ China Mobile tripled capacity at its Hohhot data center in Inner Mongolia to 20,
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-01-deepseek-reportedly-plans-a-1-gigawatt-data-center-in-inner]] · [[2026-07-31-deepseek-planning-1gw-data-center-in-inner-mongolia]] · [[2026-05-05-huawei-has-detailed-its-2026-ai-compute-roadmap-centered-on]] · [[2026-09-04-deepseek-plans-a-160-000-chip-huawei-cluster-at-a-1gw-inner]]
+**Related:** [[2026-12-20-semianalysis-inner-mongolia-has-34gw-of-committed-ai-datacen]] · [[2026-08-01-deepseek-reportedly-plans-a-1-gigawatt-data-center-in-inner]] · [[2026-07-31-deepseek-planning-1gw-data-center-in-inner-mongolia]] · [[2026-05-05-huawei-has-detailed-its-2026-ai-compute-roadmap-centered-on]]
 <!-- graph:end -->

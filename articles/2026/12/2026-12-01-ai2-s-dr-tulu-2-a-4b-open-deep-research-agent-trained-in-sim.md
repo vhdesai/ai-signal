@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-05-4b-open-model-post-trained-to-match-gpt-5-6-sol-on-agentic-r
 - 2026-08-12-allenai-open-instruct-reproducible-tulu-3-post-training-pipe
 - 2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-for
-- 2026-05-26-veritrace-evolving-mental-models-for-deep-research-agents
+- 2026-12-20-prime-intellect-releases-intellect-4-a-284-billion-parameter
 embedding_id: 2026-12-01-ai2-s-dr-tulu-2-a-4b-open-deep-research-agent-trained-in-sim
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Ai2, working with the University of Washington and Carnegie Mellon, released DR 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-05-4b-open-model-post-trained-to-match-gpt-5-6-sol-on-agentic-r]] · [[2026-08-12-allenai-open-instruct-reproducible-tulu-3-post-training-pipe]] · [[2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-for]] · [[2026-05-26-veritrace-evolving-mental-models-for-deep-research-agents]]
+**Related:** [[2026-08-05-4b-open-model-post-trained-to-match-gpt-5-6-sol-on-agentic-r]] · [[2026-08-12-allenai-open-instruct-reproducible-tulu-3-post-training-pipe]] · [[2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-for]] · [[2026-12-20-prime-intellect-releases-intellect-4-a-284-billion-parameter]]
 <!-- graph:end -->

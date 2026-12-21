@@ -25,10 +25,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-19-daily-ai-news-digest-december-19-2026
 - 2026-09-12-saturday-september-12-2026
 - 2026-08-11-daily-ai-news-digest-august-11-2026
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
-- 2026-05-22-curated-executive-briefing-on-the-most-significant-developme
 embedding_id: 2026-12-05-daily-ai-news-digest-december-5-2026
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Nvidia missed its quarterly filing deadline and disclosed material weaknesses in
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-09-12-saturday-september-12-2026]] · [[2026-08-11-daily-ai-news-digest-august-11-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]]
+**Related:** [[2026-12-19-daily-ai-news-digest-december-19-2026]] · [[2026-09-12-saturday-september-12-2026]] · [[2026-08-11-daily-ai-news-digest-august-11-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]]
 <!-- graph:end -->

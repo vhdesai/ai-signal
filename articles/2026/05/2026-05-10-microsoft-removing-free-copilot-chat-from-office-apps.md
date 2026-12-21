@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-04-16-as-of-yesterday-microsoft-removed-free-copilot-chat-access-f
 - 2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off
 - 2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter
-- 2026-12-04-december-4-2026-thurrott
+- 2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot
 - 2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we
 embedding_id: 2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps
 event_name: ''
@@ -39,5 +39,5 @@ Starting May 16, Microsoft will remove free Copilot Chat access from Word, Excel
 
 **Entities:** [[Google]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-16-as-of-yesterday-microsoft-removed-free-copilot-chat-access-f]] · [[2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off]] · [[2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter]] · [[2026-12-04-december-4-2026-thurrott]] · [[2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we]]
+**Related:** [[2026-04-16-as-of-yesterday-microsoft-removed-free-copilot-chat-access-f]] · [[2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off]] · [[2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter]] · [[2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot]] · [[2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we]]
 <!-- graph:end -->

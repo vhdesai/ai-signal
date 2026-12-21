@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-claude-and-an-mit-team-independently-identify-a-dwarf-planet
+- 2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology
 - 2026-08-11-anthropic-reports-an-unreleased-claude-model-advanced-a-riem
 - 2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr
 embedding_id: 2026-12-08-anthropic-says-claude-helped-a-phd-student-find-a-new-dwarf
@@ -38,5 +39,5 @@ Anthropic published an account by University of Toronto PhD student Nolan Koblis
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-claude-and-an-mit-team-independently-identify-a-dwarf-planet]] · [[2026-08-11-anthropic-reports-an-unreleased-claude-model-advanced-a-riem]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]]
+**Related:** [[2026-12-08-claude-and-an-mit-team-independently-identify-a-dwarf-planet]] · [[2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology]] · [[2026-08-11-anthropic-reports-an-unreleased-claude-model-advanced-a-riem]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]]
 <!-- graph:end -->

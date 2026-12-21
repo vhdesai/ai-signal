@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Salesforce
-member_count: 130
+member_count: 131
 ---
 
 # Salesforce
 
-> Auto-generated entity hub. 130 connected article(s).
+> Auto-generated entity hub. 131 connected article(s).
 
+- `2026-12-20` [[2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c|The Information expects the AI-driven software sell-off to continue into 2027]]
 - `2026-12-16` [[2026-12-16-meta-will-cap-employee-ai-token-use-with-monthly-budgets-fro|Meta will cap employee AI token use with monthly budgets from January]]
 - `2026-12-16` [[2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly|Enterprise agents scale as Copilot passes 80 million weekly commercial users and Salesforce in Claude goes GA]]
 - `2026-12-15` [[2026-12-15-salesforce-in-claude-reaches-general-availability-expanding|Salesforce in Claude reaches general availability, expanding beyond sales]]

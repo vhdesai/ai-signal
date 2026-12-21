@@ -27,9 +27,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit
+- 2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c
 - 2026-07-10-u-s-officials-urge-ai-memory-suppliers-to-build-domestic-fab
 - 2026-09-16-sk-hynix-in-early-talks-with-intel-to-build-memory-chips-in
-- 2026-10-13-asian-memory-chip-stocks-sell-off-despite-ai-demand
 embedding_id: 2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Alibaba, ByteDance and Tencent are each trying to cut the memory they committed 
 
 **Entities:** [[Alibaba]] · [[ByteDance]] · [[Samsung]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit]] · [[2026-07-10-u-s-officials-urge-ai-memory-suppliers-to-build-domestic-fab]] · [[2026-09-16-sk-hynix-in-early-talks-with-intel-to-build-memory-chips-in]] · [[2026-10-13-asian-memory-chip-stocks-sell-off-despite-ai-demand]]
+**Related:** [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit]] · [[2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c]] · [[2026-07-10-u-s-officials-urge-ai-memory-suppliers-to-build-domestic-fab]] · [[2026-09-16-sk-hynix-in-early-talks-with-intel-to-build-memory-chips-in]]
 <!-- graph:end -->

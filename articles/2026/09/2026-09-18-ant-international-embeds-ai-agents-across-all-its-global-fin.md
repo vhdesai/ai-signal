@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-18-jpmorgan-tests-agent-to-agent-payments-as-banks-tell-custome
+- 2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max
 - 2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a
 - 2026-06-29-embodied-ai-firm-x-square-robot-tops-a-2-8b-valuation-after
 - 2026-09-25-anthropic-opens-a-formal-submission-portal-for-claude-plugin
-- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
 embedding_id: 2026-09-18-ant-international-embeds-ai-agents-across-all-its-global-fin
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Ant International launched what it calls its largest product upgrade ever, embed
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-18-jpmorgan-tests-agent-to-agent-payments-as-banks-tell-custome]] · [[2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a]] · [[2026-06-29-embodied-ai-firm-x-square-robot-tops-a-2-8b-valuation-after]] · [[2026-09-25-anthropic-opens-a-formal-submission-portal-for-claude-plugin]] · [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]]
+**Related:** [[2026-11-18-jpmorgan-tests-agent-to-agent-payments-as-banks-tell-custome]] · [[2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max]] · [[2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a]] · [[2026-06-29-embodied-ai-firm-x-square-robot-tops-a-2-8b-valuation-after]] · [[2026-09-25-anthropic-opens-a-formal-submission-portal-for-claude-plugin]]
 <!-- graph:end -->

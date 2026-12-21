@@ -23,10 +23,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg
 - 2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi
+- 2026-12-18-after-the-lutnick-hearing-a-chip-kill-switch-rule-nvidia-s-b
 - 2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus
 - 2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as
-- 2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings
 embedding_id: 2026-12-13-raimondo-accuses-lutnick-of-dereliction-of-duty-over-nvidia
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Former Commerce Secretary Gina Raimondo said on ABC's This Week that her success
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]] · [[2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings]]
+**Related:** [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg]] · [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-12-18-after-the-lutnick-hearing-a-chip-kill-switch-rule-nvidia-s-b]] · [[2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]]
 <!-- graph:end -->

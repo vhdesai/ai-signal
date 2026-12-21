@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-03-oracle-s-ai-infrastructure-bet-draws-renewed-scrutiny
+- 2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces
 - 2026-04-06-oracle-is-reportedly-planning-layoffs-of-between-20-000-and
 - 2026-10-09-oracle-broadcom-and-spacex-seek-large-debt-packages-to-fund
 - 2026-09-30-oracle-shares-slip-on-an-unconfirmed-wisconsin-ai-mega-campu
-- 2026-08-03-oracle-s-position-highlights-the-risk-embedded-in-infrastruc
 embedding_id: 2026-10-19-credit-stress-threatens-to-unwind-ai-bull-case-oracle-remain
 event_name: ''
 ---
@@ -40,5 +40,5 @@ CNBC reports credit stress is threatening to unwind the AI bull case, with all e
 
 **Entities:** [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-08-03-oracle-s-ai-infrastructure-bet-draws-renewed-scrutiny]] · [[2026-04-06-oracle-is-reportedly-planning-layoffs-of-between-20-000-and]] · [[2026-10-09-oracle-broadcom-and-spacex-seek-large-debt-packages-to-fund]] · [[2026-09-30-oracle-shares-slip-on-an-unconfirmed-wisconsin-ai-mega-campu]] · [[2026-08-03-oracle-s-position-highlights-the-risk-embedded-in-infrastruc]]
+**Related:** [[2026-08-03-oracle-s-ai-infrastructure-bet-draws-renewed-scrutiny]] · [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces]] · [[2026-04-06-oracle-is-reportedly-planning-layoffs-of-between-20-000-and]] · [[2026-10-09-oracle-broadcom-and-spacex-seek-large-debt-packages-to-fund]] · [[2026-09-30-oracle-shares-slip-on-an-unconfirmed-wisconsin-ai-mega-campu]]
 <!-- graph:end -->

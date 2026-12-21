@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-07-04-bridgewater-s-aia-labs-and-mira-murati-s-thinking-machines-l
 - 2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight
 - 2026-05-13-thinking-machines-lab-debuts-tml-interaction-small-full-dupl
+- 2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro
 - 2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m
-- 2026-12-06-satya-nadella-the-next-ai-contest-is-the-cost-to-outcome-fro
 embedding_id: 2026-06-30-bridgewater-and-thinking-machines-a-fine-tuned-open-model-be
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Bridgewater's AIA Labs and Mira Murati's Thinking Machines Lab showed a fine-tun
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-04-bridgewater-s-aia-labs-and-mira-murati-s-thinking-machines-l]] · [[2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight]] · [[2026-05-13-thinking-machines-lab-debuts-tml-interaction-small-full-dupl]] · [[2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m]] · [[2026-12-06-satya-nadella-the-next-ai-contest-is-the-cost-to-outcome-fro]]
+**Related:** [[2026-07-04-bridgewater-s-aia-labs-and-mira-murati-s-thinking-machines-l]] · [[2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight]] · [[2026-05-13-thinking-machines-lab-debuts-tml-interaction-small-full-dupl]] · [[2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro]] · [[2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m]]
 <!-- graph:end -->

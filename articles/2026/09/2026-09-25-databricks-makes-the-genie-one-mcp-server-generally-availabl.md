@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent
 - 2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign
 - 2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and
 - 2026-11-13-openai-and-databricks-put-governed-company-data-into-chatgpt
 - 2026-12-10-databricks-makes-genie-code-cli-generally-available-as-a-loc
-- 2026-11-13-openai-and-databricks-bring-governed-enterprise-data-into-ch
 embedding_id: 2026-09-25-databricks-makes-the-genie-one-mcp-server-generally-availabl
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Databricks moved the Genie One MCP server to general availability in Unity Gatew
 
 **Entities:** [[Databricks]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and]] · [[2026-11-13-openai-and-databricks-put-governed-company-data-into-chatgpt]] · [[2026-12-10-databricks-makes-genie-code-cli-generally-available-as-a-loc]] · [[2026-11-13-openai-and-databricks-bring-governed-enterprise-data-into-ch]]
+**Related:** [[2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent]] · [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and]] · [[2026-11-13-openai-and-databricks-put-governed-company-data-into-chatgpt]] · [[2026-12-10-databricks-makes-genie-code-cli-generally-available-as-a-loc]]
 <!-- graph:end -->

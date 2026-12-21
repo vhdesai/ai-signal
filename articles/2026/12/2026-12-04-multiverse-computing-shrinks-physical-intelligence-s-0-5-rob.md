@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-25-multiverse-computing-reports-4-bit-compressed-model-matching
+- 2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable
 - 2026-07-27-multiverse-computing-raises-570m-series-c-at-a-1-7b-valuatio
 - 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
-- 2026-07-28-multiverse-computing-raises-570m-series-c-at-1-7b-valuation
 embedding_id: 2026-12-04-multiverse-computing-shrinks-physical-intelligence-s-0-5-rob
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Spain's Multiverse Computing used its compression technique to release Ash-Droid
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-25-multiverse-computing-reports-4-bit-compressed-model-matching]] · [[2026-07-27-multiverse-computing-raises-570m-series-c-at-a-1-7b-valuatio]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-07-28-multiverse-computing-raises-570m-series-c-at-1-7b-valuation]]
+**Related:** [[2026-08-25-multiverse-computing-reports-4-bit-compressed-model-matching]] · [[2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable]] · [[2026-07-27-multiverse-computing-raises-570m-series-c-at-a-1-7b-valuatio]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]]
 <!-- graph:end -->

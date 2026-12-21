@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-cornell-receives-1m-from-google-to-expand-its-ai-thought-sum
 - 2026-10-05-cornell-funds-ai-safety-evaluation-and-mathematical-verifica
 - 2026-05-22-cornell-ai-initiative-hosts-civic-leaders-summit-on-ai-gover
 - 2026-09-17-cornell-launches-ai-integration-pilots-with-2m-dake-family-g
 - 2026-08-28-cornell-what-happened-when-we-put-ai-to-work
-- 2026-05-18-new-cornell-ai-initiative-opens-community-centered-ai-three
 embedding_id: 2026-12-03-cornell-funds-ai-society-seed-grants
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Cornell AI Initiative is funding projects on the social, cultural and econom
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-05-cornell-funds-ai-safety-evaluation-and-mathematical-verifica]] · [[2026-05-22-cornell-ai-initiative-hosts-civic-leaders-summit-on-ai-gover]] · [[2026-09-17-cornell-launches-ai-integration-pilots-with-2m-dake-family-g]] · [[2026-08-28-cornell-what-happened-when-we-put-ai-to-work]] · [[2026-05-18-new-cornell-ai-initiative-opens-community-centered-ai-three]]
+**Related:** [[2026-12-17-cornell-receives-1m-from-google-to-expand-its-ai-thought-sum]] · [[2026-10-05-cornell-funds-ai-safety-evaluation-and-mathematical-verifica]] · [[2026-05-22-cornell-ai-initiative-hosts-civic-leaders-summit-on-ai-gover]] · [[2026-09-17-cornell-launches-ai-integration-pilots-with-2m-dake-family-g]] · [[2026-08-28-cornell-what-happened-when-we-put-ai-to-work]]
 <!-- graph:end -->

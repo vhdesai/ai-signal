@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-05-23-nvidia-ai-released-nemotron-labs-diffusion-a-tri-mode-langua
 - 2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus
 - 2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42
-- 2026-11-20-november-19-2026-the-information-3
-- 2026-11-20-nvidia-open-sources-nemotron-labs-sigma-a-family-of-continuo
+- 2026-11-19-nvidia-doubles-down-on-diffusion-llms-with-inception-deal-ta
+- 2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex
 embedding_id: 2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language
 event_name: ''
 ---
@@ -38,5 +38,5 @@ NVIDIA researchers introduced Nemotron-Labs-Diffusion, a model family unifying t
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-23-nvidia-ai-released-nemotron-labs-diffusion-a-tri-mode-langua]] · [[2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-11-20-november-19-2026-the-information-3]] · [[2026-11-20-nvidia-open-sources-nemotron-labs-sigma-a-family-of-continuo]]
+**Related:** [[2026-05-23-nvidia-ai-released-nemotron-labs-diffusion-a-tri-mode-langua]] · [[2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-11-19-nvidia-doubles-down-on-diffusion-llms-with-inception-deal-ta]] · [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex]]
 <!-- graph:end -->

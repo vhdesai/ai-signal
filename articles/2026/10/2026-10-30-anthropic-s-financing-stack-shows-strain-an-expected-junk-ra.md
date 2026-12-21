@@ -27,6 +27,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-30-blackstone-reportedly-expects-anthropic-to-get-a-high-junk-r
 - 2026-10-31-according-to-the-financial-times-blackstone-the-anchor-inves
+- 2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch
 - 2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia
 embedding_id: 2026-10-30-anthropic-s-financing-stack-shows-strain-an-expected-junk-ra
 event_name: ''
@@ -41,5 +42,5 @@ Citing the Financial Times, TechCrunch reports that Blackstone, anchor investor 
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-30-blackstone-reportedly-expects-anthropic-to-get-a-high-junk-r]] · [[2026-10-31-according-to-the-financial-times-blackstone-the-anchor-inves]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]]
+**Related:** [[2026-10-30-blackstone-reportedly-expects-anthropic-to-get-a-high-junk-r]] · [[2026-10-31-according-to-the-financial-times-blackstone-the-anchor-inves]] · [[2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]]
 <!-- graph:end -->

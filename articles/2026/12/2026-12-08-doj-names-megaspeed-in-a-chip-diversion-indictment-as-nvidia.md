@@ -25,8 +25,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-doj-charges-three-in-scheme-to-divert-nvidia-equipped-server
+- 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
 - 2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in
-- 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
 embedding_id: 2026-12-08-doj-names-megaspeed-in-a-chip-diversion-indictment-as-nvidia
 event_name: ''
 ---
@@ -40,5 +40,5 @@ A superseding indictment unsealed Tuesday charges Chinese executive Shuwei "Sam"
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-08-doj-charges-three-in-scheme-to-divert-nvidia-equipped-server]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]]
+**Related:** [[2026-12-08-doj-charges-three-in-scheme-to-divert-nvidia-equipped-server]] · [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]]
 <!-- graph:end -->

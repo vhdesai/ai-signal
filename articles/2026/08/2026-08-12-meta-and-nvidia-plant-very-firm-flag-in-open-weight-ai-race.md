@@ -28,6 +28,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-10-meta-launches-muse-glimmer-an-open-weight-model-family-built
+- 2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable
 embedding_id: 2026-08-12-meta-and-nvidia-plant-very-firm-flag-in-open-weight-ai-race
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Meta and Nvidia both released open-weight AI models this week, directly competin
 
 **Entities:** [[DeepSeek]] · [[Meta]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-08-10-meta-launches-muse-glimmer-an-open-weight-model-family-built]]
+**Related:** [[2026-08-10-meta-launches-muse-glimmer-an-open-weight-model-family-built]] · [[2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable]]
 <!-- graph:end -->

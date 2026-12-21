@@ -26,9 +26,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-03-december-3-2026-bloomberg
+- 2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to
 - 2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model
 - 2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned
+- 2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con
 - 2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi
 embedding_id: 2026-12-03-white-house-ai-task-force-sets-december-31-deadline-for-fron
 event_name: ''
@@ -43,5 +44,5 @@ At a meeting chaired by Director of National Intelligence Jay Clayton, the signa
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-03-december-3-2026-bloomberg]] · [[2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model]] · [[2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned]] · [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]]
+**Related:** [[2026-12-03-white-house-sets-a-december-31-deadline-for-frontier-labs-to]] · [[2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model]] · [[2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned]] · [[2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con]] · [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]]
 <!-- graph:end -->

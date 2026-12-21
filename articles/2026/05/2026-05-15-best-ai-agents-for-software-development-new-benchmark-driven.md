@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-20-field-guide-the-leading-ai-agent-frameworks-of-2026-compared
 - 2026-08-01-supabase-releases-an-open-benchmark-for-claude-code-codex-an
 - 2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific
 - 2026-08-21-swe-bench-science-coding-agents-still-fail-on-real-scientifi
-- 2026-08-01-supabase-releases-an-open-source-benchmark-for-claude-code-c
 embedding_id: 2026-05-15-best-ai-agents-for-software-development-new-benchmark-driven
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MarkTechPost published a comprehensive benchmark-driven ranking of AI coding age
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-01-supabase-releases-an-open-benchmark-for-claude-code-codex-an]] · [[2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific]] · [[2026-08-21-swe-bench-science-coding-agents-still-fail-on-real-scientifi]] · [[2026-08-01-supabase-releases-an-open-source-benchmark-for-claude-code-c]]
+**Related:** [[2026-12-20-field-guide-the-leading-ai-agent-frameworks-of-2026-compared]] · [[2026-08-01-supabase-releases-an-open-benchmark-for-claude-code-codex-an]] · [[2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific]] · [[2026-08-21-swe-bench-science-coding-agents-still-fail-on-real-scientifi]]
 <!-- graph:end -->

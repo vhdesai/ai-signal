@@ -33,11 +33,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-19-daily-ai-news-digest-december-19-2026
+- 2026-12-18-daily-ai-news-digest-december-18-2026
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
+- 2026-12-21-daily-ai-news-digest-december-21-2026
 - 2026-12-06-daily-ai-news-digest-december-6-2026
-- 2026-12-11-executive-ai-briefing
-- 2026-12-03-subject-daily-ai-news-digest-december-3-2026
-- 2026-12-16-daily-ai-news-digest-december-16-2026
 embedding_id: 2026-12-17-daily-ai-news-digest-december-17-2026
 event_name: ''
 ---
@@ -51,5 +51,5 @@ Frontier AI governance dominated the past 24 hours: four states asked a federal 
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Databricks]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-12-06-daily-ai-news-digest-december-6-2026]] · [[2026-12-11-executive-ai-briefing]] · [[2026-12-03-subject-daily-ai-news-digest-december-3-2026]] · [[2026-12-16-daily-ai-news-digest-december-16-2026]]
+**Related:** [[2026-12-19-daily-ai-news-digest-december-19-2026]] · [[2026-12-18-daily-ai-news-digest-december-18-2026]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-12-21-daily-ai-news-digest-december-21-2026]] · [[2026-12-06-daily-ai-news-digest-december-6-2026]]
 <!-- graph:end -->

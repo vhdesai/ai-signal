@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin
+- 2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con
 - 2026-11-07-executive-ai-briefing
 - 2026-07-30-openai-advances-the-price-performance-frontier-with-gpt-5-6
 - 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
-- 2026-09-04-daily-ai-news-digest-september-5-2026
 embedding_id: 2026-11-05-executive-ai-briefing
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The midterm verdict on data centers is now being priced: neoclouds absorbed the 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin]] · [[2026-11-07-executive-ai-briefing]] · [[2026-07-30-openai-advances-the-price-performance-frontier-with-gpt-5-6]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-09-04-daily-ai-news-digest-september-5-2026]]
+**Related:** [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin]] · [[2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con]] · [[2026-11-07-executive-ai-briefing]] · [[2026-07-30-openai-advances-the-price-performance-frontier-with-gpt-5-6]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]]
 <!-- graph:end -->

@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-06-openai-says-it-reached-its-automated-research-intern-goal-at
 - 2026-09-06-openai-says-it-has-hit-its-automated-research-intern-goal-3
 - 2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the
-- 2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan
+- 2026-12-18-openai-measures-how-well-researchers-keep-oversight-of-agent
 embedding_id: 2026-09-06-openai-publishes-internal-data-on-how-coding-agents-are-resh
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI published a rare internal-data post detailing how its own researchers are
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-06-openai-says-it-has-reached-its-automated-research-intern-mil]] · [[2026-09-06-openai-says-it-reached-its-automated-research-intern-goal-at]] · [[2026-09-06-openai-says-it-has-hit-its-automated-research-intern-goal-3]] · [[2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the]] · [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]]
+**Related:** [[2026-09-06-openai-says-it-has-reached-its-automated-research-intern-mil]] · [[2026-09-06-openai-says-it-reached-its-automated-research-intern-goal-at]] · [[2026-09-06-openai-says-it-has-hit-its-automated-research-intern-goal-3]] · [[2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the]] · [[2026-12-18-openai-measures-how-well-researchers-keep-oversight-of-agent]]
 <!-- graph:end -->

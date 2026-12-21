@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright
+- 2026-12-18-newsweek-filed-the-suit-in-manhattan-federal-court-on-thursd
 embedding_id: 2026-12-11-openai-disputes-news-publishers-evidence-of-copying-in-chatg
 event_name: ''
 ---
@@ -34,5 +35,5 @@ OpenAI challenged evidence presented by The Mercury News, The New York Times and
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright]]
+**Related:** [[2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright]] · [[2026-12-18-newsweek-filed-the-suit-in-manhattan-federal-court-on-thursd]]
 <!-- graph:end -->

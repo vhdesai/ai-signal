@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-11-november-12-2026-cio-dive-2
 - 2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign
+- 2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent
 - 2026-11-13-openai-and-databricks-bring-governed-enterprise-data-into-ch
+- 2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found
 - 2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f
-- 2026-11-11-databricks-turns-genie-into-an-always-on-business-agent-as-t
 embedding_id: 2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Databricks' Data+AI Summit concluded at Moscone Center with its highest-density 
 
 **Entities:** [[Databricks]] · [[Google]] · [[Microsoft]] · [[OpenAI]] · [[Snowflake]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-11-november-12-2026-cio-dive-2]] · [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-11-13-openai-and-databricks-bring-governed-enterprise-data-into-ch]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-11-11-databricks-turns-genie-into-an-always-on-business-agent-as-t]]
+**Related:** [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent]] · [[2026-11-13-openai-and-databricks-bring-governed-enterprise-data-into-ch]] · [[2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]]
 <!-- graph:end -->

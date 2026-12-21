@@ -38,8 +38,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-26-research-uc-san-diego-s-mutationprojector-predicts-cancer-tr
+- 2026-12-18-more-diverse-training-data-lifts-ai-diagnosis-of-rare-geneti
 - 2026-12-10-georgia-tech-researchers-use-ai-on-cardiac-ct-scans-to-spot
-- 2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic
 embedding_id: 2026-12-01-ai-in-the-lab-nus-finds-hidden-dna-repair-defects-in-tumours
 event_name: ''
 ---
@@ -53,5 +53,5 @@ National University of Singapore researchers built an AI model that reads tumour
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-26-research-uc-san-diego-s-mutationprojector-predicts-cancer-tr]] · [[2026-12-10-georgia-tech-researchers-use-ai-on-cardiac-ct-scans-to-spot]] · [[2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic]]
+**Related:** [[2026-05-26-research-uc-san-diego-s-mutationprojector-predicts-cancer-tr]] · [[2026-12-18-more-diverse-training-data-lifts-ai-diagnosis-of-rare-geneti]] · [[2026-12-10-georgia-tech-researchers-use-ai-on-cardiac-ct-scans-to-spot]]
 <!-- graph:end -->

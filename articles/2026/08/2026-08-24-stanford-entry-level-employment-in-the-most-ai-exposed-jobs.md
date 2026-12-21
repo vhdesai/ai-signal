@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-15-bls-data-ai-exposed-occupations-lost-ground-while-broader-ma
 - 2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled
+- 2026-12-19-reuters-more-evidence-backs-young-workers-fears-that-ai-is-t
+- 2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w
 - 2026-08-08-heavy-ai-adopters-grew-headcount-10-2-contradicting-the-layo
-- 2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu
-- 2026-10-18-anthropic-says-junior-hiring-has-fallen-as-ai-agents-log-6x
 embedding_id: 2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The August 2026 update of “Canaries in the Coal Mine?” by Brynjolfsson, Chan
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-15-bls-data-ai-exposed-occupations-lost-ground-while-broader-ma]] · [[2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled]] · [[2026-08-08-heavy-ai-adopters-grew-headcount-10-2-contradicting-the-layo]] · [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu]] · [[2026-10-18-anthropic-says-junior-hiring-has-fallen-as-ai-agents-log-6x]]
+**Related:** [[2026-05-15-bls-data-ai-exposed-occupations-lost-ground-while-broader-ma]] · [[2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled]] · [[2026-12-19-reuters-more-evidence-backs-young-workers-fears-that-ai-is-t]] · [[2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w]] · [[2026-08-08-heavy-ai-adopters-grew-headcount-10-2-contradicting-the-layo]]
 <!-- graph:end -->

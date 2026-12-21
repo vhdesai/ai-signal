@@ -35,6 +35,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-24-anthropic-says-950-claude-agents-identified-a-novel-crispr-l
 - 2026-09-23-anthropic-s-claude-autonomously-identifies-a-novel-crispr-li
+- 2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology
 - 2026-09-23-anthropic-says-claude-helped-identify-a-crispr-like-enzyme-s
 embedding_id: 2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n
 event_name: ''
@@ -49,5 +50,5 @@ Anthropic disclosed the first result from its new molecular-biology lab: roughly
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[DeepSeek]] · [[Microsoft]] · [[OpenAI]] · [[Oracle]] · [[Palantir]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-24-anthropic-says-950-claude-agents-identified-a-novel-crispr-l]] · [[2026-09-23-anthropic-s-claude-autonomously-identifies-a-novel-crispr-li]] · [[2026-09-23-anthropic-says-claude-helped-identify-a-crispr-like-enzyme-s]]
+**Related:** [[2026-09-24-anthropic-says-950-claude-agents-identified-a-novel-crispr-l]] · [[2026-09-23-anthropic-s-claude-autonomously-identifies-a-novel-crispr-li]] · [[2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology]] · [[2026-09-23-anthropic-says-claude-helped-identify-a-crispr-like-enzyme-s]]
 <!-- graph:end -->

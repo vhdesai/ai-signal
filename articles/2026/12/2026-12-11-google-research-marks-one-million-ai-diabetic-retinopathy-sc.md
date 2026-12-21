@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-tool-past
+- 2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera
 - 2026-12-08-google-org-launches-new-ai-collaboratives-for-global-health
 - 2026-08-26-google-research-introduces-glucofm-a-0-72m-parameter-foundat
-- 2026-09-27-google-research-introduces-an-ai-video-co-director-four-agen
 embedding_id: 2026-12-11-google-research-marks-one-million-ai-diabetic-retinopathy-sc
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google Research said third-party partners licensing its diabetic retinopathy mod
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-tool-past]] · [[2026-12-08-google-org-launches-new-ai-collaboratives-for-global-health]] · [[2026-08-26-google-research-introduces-glucofm-a-0-72m-parameter-foundat]] · [[2026-09-27-google-research-introduces-an-ai-video-co-director-four-agen]]
+**Related:** [[2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-tool-past]] · [[2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera]] · [[2026-12-08-google-org-launches-new-ai-collaboratives-for-global-health]] · [[2026-08-26-google-research-introduces-glucofm-a-0-72m-parameter-foundat]]
 <!-- graph:end -->

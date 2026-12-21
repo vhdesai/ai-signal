@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi
 - 2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports
+- 2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg
 - 2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c
 - 2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a
-- 2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo
 embedding_id: 2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Senate Republican Tom Cotton said Commerce Secretary Howard Lutnick repeatedly i
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports]] · [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c]] · [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a]] · [[2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo]]
+**Related:** [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports]] · [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg]] · [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c]] · [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a]]
 <!-- graph:end -->

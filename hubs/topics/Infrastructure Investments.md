@@ -1,14 +1,33 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2163
+member_count: 2182
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2163 connected article(s).
+> Auto-generated topic hub. 2182 connected article(s).
 
+- `2026-12-21` [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s|Private lenders grow cautious on the AI buildout as Oracle's data-center bet strains its balance sheet]]
+- `2026-12-21` [[2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con|Agents Off-Script, Chips Under Lock: Frontier AI Meets Its Control Problem]]
+- `2026-12-20` [[2026-12-20-wsj-nvidia-urged-southeast-asian-customers-to-drop-chinese-e|WSJ: Nvidia urged Southeast Asian customers to drop Chinese executives and investors]]
+- `2026-12-20` [[2026-12-20-semianalysis-inner-mongolia-has-34gw-of-committed-ai-datacen|SemiAnalysis: Inner Mongolia has ~34GW of committed AI datacenter capacity, but only ~4GW delivered]]
+- `2026-12-20` [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces|OpenAI's lenders demand tougher terms as AI funding outpaces the rest of venture]]
+- `2026-12-20` [[2026-12-20-openai-faces-tougher-terms-from-lenders-amid-creditworthines|OpenAI faces tougher terms from lenders amid creditworthiness concerns]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-nvidia-proposes-owning-its-overseas-servers-and-taking-the-f|Nvidia proposes owning its overseas servers and taking the first $5 per GPU-hour as its shares jump 12%]]
+- `2026-12-18` [[2026-12-18-new-u-s-chip-export-rule-stalls-ooredoo-s-indonesian-data-ce|New U.S. chip-export rule stalls Ooredoo's Indonesian data center acquisition]]
+- `2026-12-18` [[2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo|CoreWeave's debt becomes a test for the AI buildout as AI bond issuance may be near its peak]]
+- `2026-12-18` [[2026-12-18-commerce-blacklists-47-entities-as-us-chip-curbs-stall-oored|Commerce blacklists 47 entities as US chip curbs stall Ooredoo's Indonesian data-center deal]]
+- `2026-12-18` [[2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda|Anthropic closes above $2 trillion ahead of joining the Nasdaq-100 as analysts project $1 trillion in revenue]]
+- `2026-12-18` [[2026-12-18-after-the-lutnick-hearing-a-chip-kill-switch-rule-nvidia-s-b|After the Lutnick hearing: a chip kill-switch rule, Nvidia's board summoned and a rift over sparing DeepSeek]]
+- `2026-12-17` [[2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie|SF Standard: at least 211 top academics have left universities for AI companies since 2022]]
+- `2026-12-17` [[2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl|Micron's revenue quadruples and it plans a $25 billion HBM plant, but shares slide as Huawei hits a memory wall]]
+- `2026-12-17` [[2026-12-17-micron-posts-a-record-quarter-and-a-25b-new-york-fab-yet-sha|Micron posts a record quarter and a $25B New York fab, yet shares slip after hours]]
+- `2026-12-17` [[2026-12-17-ferc-approves-gas-pipeline-for-oracle-s-project-jupiter-data|FERC approves gas pipeline for Oracle's Project Jupiter data center for OpenAI]]
 - `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as|At least 211 leading academics have left for AI companies as a Stanford survey finds most chatbot users benefit]]
+- `2026-12-17` [[2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c|Alibaba, Tencent and ByteDance seek to cut multiyear memory commitments with Samsung and SK hynix]]
 - `2026-12-16` [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic|Wall Street gets creative on AI chip financing as Anthropic helps pay its landlord's bond interest]]
 - `2026-12-16` [[2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi|STMicroelectronics lands a multibillion-dollar AWS laser-chip deal as Cerebras rallies on an analyst initiation]]
 - `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]

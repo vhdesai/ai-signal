@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-05-02-the-university-of-washington-s-math-ai-laboratory-announced
 - 2026-08-12-cornell-s-ari-juels-receives-2026-usenix-security-test-of-ti
 - 2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra
-- 2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a
+- 2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17
 embedding_id: 2026-08-05-university-of-washington-s-jerry-li-wins-2026-g-del-prize-fo
 event_name: ''
 ---
@@ -36,5 +36,5 @@ University of Washington professor Jerry Li and co-authors from UW-Madison, Wate
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-02-the-university-of-washington-s-math-ai-laboratory-announced]] · [[2026-08-12-cornell-s-ari-juels-receives-2026-usenix-security-test-of-ti]] · [[2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra]] · [[2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a]]
+**Related:** [[2026-05-02-the-university-of-washington-s-math-ai-laboratory-announced]] · [[2026-08-12-cornell-s-ari-juels-receives-2026-usenix-security-test-of-ti]] · [[2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra]] · [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17]]
 <!-- graph:end -->

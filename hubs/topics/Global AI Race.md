@@ -1,18 +1,60 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 2102
+member_count: 2144
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 2102 connected article(s).
+> Auto-generated topic hub. 2144 connected article(s).
 
+- `2026-12-21` [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as|Scrutiny of Nvidia chip diversion widens across Southeast Asia]]
+- `2026-12-21` [[2026-12-21-picket-lines-formed-monday-morning-across-the-bay-area-inclu|Picket lines formed Monday morning across the Bay Area, including Oakland, San Francisco and San Jose. It is one of the largest labor actions yet focused specifically on how AI is used in clinical settings, as health systems speed up AI rollouts.]]
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-daily-ai-news-digest-december-21-2026|Daily AI News Digest – December 21, 2026]]
+- `2026-12-21` [[2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con|Agents Off-Script, Chips Under Lock: Frontier AI Meets Its Control Problem]]
+- `2026-12-20` [[2026-12-20-wsj-nvidia-urged-southeast-asian-customers-to-drop-chinese-e|WSJ: Nvidia urged Southeast Asian customers to drop Chinese executives and investors]]
+- `2026-12-20` [[2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i|WSJ: Artex, a free AI hacking tool from a Chinese researcher, is driving a surge in attacks on banks]]
+- `2026-12-20` [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin|WSJ details how Nvidia's Southeast Asia sales leaked to China as Singapore moves against Megaspeed]]
+- `2026-12-20` [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo|Stanford finds 1,538 terms-of-service clauses that could block independent AI testing as METR flags blind spots in a perplexity speed limit]]
+- `2026-12-20` [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p|Senate passes tougher AI chip export controls as the House prepares to vote on chip bills Monday]]
+- `2026-12-20` [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe|Senate passes AI chip export-control package; House vote expected today, China vows "resolute measures"]]
+- `2026-12-20` [[2026-12-20-semianalysis-inner-mongolia-has-34gw-of-committed-ai-datacen|SemiAnalysis: Inner Mongolia has ~34GW of committed AI datacenter capacity, but only ~4GW delivered]]
+- `2026-12-20` [[2026-12-20-prime-intellect-s-intellect-4-a-284b-open-weight-agent-model|Prime Intellect's INTELLECT-4: a 284B open-weight agent model, MIT-licensed]]
+- `2026-12-20` [[2026-12-20-house-votes-today-on-ai-chip-export-bills-after-unanimous-se|House votes today on AI chip export bills after unanimous Senate passage; China vows “resolute measures”]]
+- `2026-12-20` [[2026-12-20-house-may-vote-today-on-the-senate-s-chip-export-package-as|House may vote today on the Senate's chip export package as China vows "resolute measures"]]
+- `2026-12-20` [[2026-12-20-china-s-world-ai-cooperation-organization-begins-operations|China's World AI Cooperation Organization begins operations in Shanghai]]
+- `2026-12-20` [[2026-12-20-carnegie-mellon-takes-networks-offline-after-a-suspected-ai|Carnegie Mellon takes networks offline after a suspected AI-powered attack as WSJ profiles Artex's creator]]
+- `2026-12-20` [[2026-12-20-about-300-delegates-from-the-founding-countries-attended-the|About 300 delegates from the founding countries attended the first council meeting on December 19. They adopted founding documents and named Chen Jie as secretary-general. The body was set up in July by 29 countries, including Russia, Brazil, South Africa, Pakistan and Indonesia but no Western nations. Foreign Minister Wang Yi pledged funding, help for members to train and deploy their own large models, shared language datasets, and priority access to AI training programs and China's Mazu severe-weather warning system, positioning the group as a counterweight to Western AI initiatives.]]
+- `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
+- `2026-12-19` [[2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max|Tencent's WorkBuddy office agent adds Alibaba's Qwen4-Max]]
+- `2026-12-19` [[2026-12-19-fewer-americans-saw-untrustworthy-sites-in-2024-but-ai-made|Fewer Americans saw untrustworthy sites in 2024 but AI-made ones reached more people, as an AI-ECG model flags leukemia risk]]
+- `2026-12-19` [[2026-12-19-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con|FAA whistleblower says AI rollout is leaving air traffic controllers confused]]
+- `2026-12-19` [[2026-12-19-china-led-world-ai-cooperation-organization-waico-begins-ful|China-led World AI Cooperation Organization (WAICO) begins full operations]]
+- `2026-12-18` [[2026-12-18-study-finds-llms-over-reference-japan-in-open-ended-cultural|Study finds LLMs over-reference Japan in open-ended cultural questions]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-openai-s-models-write-a-near-peak-kernel-for-an-unfamiliar-e|OpenAI's models write a near-peak kernel for an unfamiliar Etched chip as Anthropic unveils the verified language Rattle]]
+- `2026-12-18` [[2026-12-18-nvidia-board-tells-congress-it-consulted-bessent-and-clayton|Nvidia board tells Congress it consulted Bessent and Clayton before reinstating Jensen Huang]]
+- `2026-12-18` [[2026-12-18-new-u-s-chip-export-rule-stalls-ooredoo-s-indonesian-data-ce|New U.S. chip-export rule stalls Ooredoo's Indonesian data center acquisition]]
+- `2026-12-18` [[2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro|Google's Model Specializer lets experts fine-tune models from a plain-language brief, and Tencent's WorkBuddy adds Qwen4-Max]]
+- `2026-12-18` [[2026-12-18-daily-ai-news-digest-december-18-2026|Daily AI News Digest – December 18, 2026]]
+- `2026-12-18` [[2026-12-18-commerce-blacklists-47-entities-as-us-chip-curbs-stall-oored|Commerce blacklists 47 entities as US chip curbs stall Ooredoo's Indonesian data-center deal]]
+- `2026-12-18` [[2026-12-18-after-the-lutnick-hearing-a-chip-kill-switch-rule-nvidia-s-b|After the Lutnick hearing: a chip kill-switch rule, Nvidia's board summoned and a rift over sparing DeepSeek]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-17` [[2026-12-17-mistral-ships-open-weight-mistral-nano-and-flash-5-pretraine|Mistral ships open-weight Mistral Nano and Flash 5, pretrained with Nvidia]]
+- `2026-12-17` [[2026-12-17-mistral-releases-mistral-5-nano-and-flash-open-weight-models|Mistral releases Mistral 5 Nano and Flash open-weight models, built with Nvidia]]
+- `2026-12-17` [[2026-12-17-mistral-5-flash-and-nano-built-with-nvidia-become-the-top-op|Mistral 5 Flash and Nano, built with Nvidia, become the top open models from outside China]]
+- `2026-12-17` [[2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl|Micron's revenue quadruples and it plans a $25 billion HBM plant, but shares slide as Huawei hits a memory wall]]
 - `2026-12-17` [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as|Lutnick tells senators Alice Huang will soon be indicted as a cable warns of "industrial-scale" chip diversion]]
+- `2026-12-17` [[2026-12-17-lutnick-says-a-coming-rule-will-require-chipmakers-to-brick|Lutnick says a coming rule will require chipmakers to "brick" restricted chips that reach China]]
+- `2026-12-17` [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg|Lutnick says Commerce is drafting a rule to make chips smuggled into China stop working]]
 - `2026-12-17` [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c|Lutnick faces the Senate on Nvidia export enforcement as a cable warns of “industrial-scale” smuggling]]
 - `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an|China’s AI giants try to shrink memory deals with Samsung and SK Hynix as US chip curbs bite]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
+- `2026-12-17` [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as|At least 211 leading academics have left for AI companies as a Stanford survey finds most chatbot users benefit]]
+- `2026-12-17` [[2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c|Alibaba, Tencent and ByteDance seek to cut multiyear memory commitments with Samsung and SK hynix]]
+- `2026-12-17` [[2026-12-17-alibaba-s-ai-model-revenue-run-rate-passes-30-billion|Alibaba's AI model revenue run-rate passes ¥30 billion]]
 - `2026-12-16` [[2026-12-16-state-department-cable-warned-of-industrial-scale-nvidia-chi|State Department cable warned of "industrial-scale" Nvidia chip diversion to China]]
 - `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
 - `2026-12-16` [[2026-12-16-nvidia-rebounds-3-4-on-china-access-hopes-after-touching-a-5|Nvidia rebounds 3.4% on China-access hopes after touching a 52-week low]]

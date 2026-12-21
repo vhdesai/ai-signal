@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent
 - 2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found
 - 2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and
 - 2026-12-10-databricks-launches-genie-for-financial-services-with-five-c
-- 2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc
 embedding_id: 2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign
 event_name: ''
 ---
@@ -39,5 +39,5 @@ TechCrunch reports that Databricks unveiled an updated Genie agent for multistep
 
 **Entities:** [[Databricks]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found]] · [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and]] · [[2026-12-10-databricks-launches-genie-for-financial-services-with-five-c]] · [[2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc]]
+**Related:** [[2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent]] · [[2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found]] · [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and]] · [[2026-12-10-databricks-launches-genie-for-financial-services-with-five-c]]
 <!-- graph:end -->

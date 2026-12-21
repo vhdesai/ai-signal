@@ -25,11 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo
 - 2026-12-12-ai-debt-boom-cools-hyperscaler-bond-sales-slow-and-oracle-de
 - 2026-11-10-the-ai-financing-squeeze-shows-up-in-results-softbank-s-7-bi
 - 2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od
-- 2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop
-- 2026-10-14-coreweave-selloff-highlights-the-financing-risk-of-ai-expans
+- 2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s
 embedding_id: 2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Hyperscaler bond issuance has slowed to a trickle since mid-November, and credit
 
 **Entities:** [[NVIDIA]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-12-ai-debt-boom-cools-hyperscaler-bond-sales-slow-and-oracle-de]] · [[2026-11-10-the-ai-financing-squeeze-shows-up-in-results-softbank-s-7-bi]] · [[2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od]] · [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop]] · [[2026-10-14-coreweave-selloff-highlights-the-financing-risk-of-ai-expans]]
+**Related:** [[2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo]] · [[2026-12-12-ai-debt-boom-cools-hyperscaler-bond-sales-slow-and-oracle-de]] · [[2026-11-10-the-ai-financing-squeeze-shows-up-in-results-softbank-s-7-bi]] · [[2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od]] · [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s]]
 <!-- graph:end -->

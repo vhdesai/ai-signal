@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-06-30-google-introduces-tabfm-a-zero-shot-foundation-model-for-tab
 - 2026-09-01-timesfm-3-a-zero-shot-foundation-model-for-multivariate-fore
 - 2026-08-31-google-research-releases-timesfm-3-a-330m-parameter-zero-sho
-- 2026-09-02-gigapath-flash-and-gigatime-flash-toward-population-scale-di
+- 2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine
 embedding_id: 2026-08-26-google-research-introduces-glucofm-a-0-72m-parameter-foundat
 event_name: ''
 ---
@@ -40,5 +40,5 @@ GlucoFM separates a slow physiological "state" stream from a transient "event" s
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-10-google-research-introduces-sensorfm-a-wearable-health-founda]] · [[2026-06-30-google-introduces-tabfm-a-zero-shot-foundation-model-for-tab]] · [[2026-09-01-timesfm-3-a-zero-shot-foundation-model-for-multivariate-fore]] · [[2026-08-31-google-research-releases-timesfm-3-a-330m-parameter-zero-sho]] · [[2026-09-02-gigapath-flash-and-gigatime-flash-toward-population-scale-di]]
+**Related:** [[2026-07-10-google-research-introduces-sensorfm-a-wearable-health-founda]] · [[2026-06-30-google-introduces-tabfm-a-zero-shot-foundation-model-for-tab]] · [[2026-09-01-timesfm-3-a-zero-shot-foundation-model-for-multivariate-fore]] · [[2026-08-31-google-research-releases-timesfm-3-a-330m-parameter-zero-sho]] · [[2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine]]
 <!-- graph:end -->

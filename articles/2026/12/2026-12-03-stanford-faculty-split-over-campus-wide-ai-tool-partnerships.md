@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as
 - 2026-12-10-stanford-review-investigation-finds-five-chinese-universitie
 - 2026-05-15-researchers-at-northwestern-university-and-american-universi
 - 2026-05-26-california-state-university-renews-systemwide-openai-contrac
 - 2026-11-17-consumers-turn-to-chatgpt-claude-and-gemini-over-bank-chatbo
-- 2026-07-29-openai-offers-advanced-chatgpt-access-to-100-000-academic-re
 embedding_id: 2026-12-03-stanford-faculty-split-over-campus-wide-ai-tool-partnerships
 event_name: ''
 ---
@@ -36,5 +36,5 @@ As of late November, about 1,800 faculty and 15,000 students had used ChatGPT Ed
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-stanford-review-investigation-finds-five-chinese-universitie]] · [[2026-05-15-researchers-at-northwestern-university-and-american-universi]] · [[2026-05-26-california-state-university-renews-systemwide-openai-contrac]] · [[2026-11-17-consumers-turn-to-chatgpt-claude-and-gemini-over-bank-chatbo]] · [[2026-07-29-openai-offers-advanced-chatgpt-access-to-100-000-academic-re]]
+**Related:** [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as]] · [[2026-12-10-stanford-review-investigation-finds-five-chinese-universitie]] · [[2026-05-15-researchers-at-northwestern-university-and-american-universi]] · [[2026-05-26-california-state-university-renews-systemwide-openai-contrac]] · [[2026-11-17-consumers-turn-to-chatgpt-claude-and-gemini-over-bank-chatbo]]
 <!-- graph:end -->

@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred
 - 2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev
 - 2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open
-- 2026-12-05-december-6-2026-officechai
+- 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank
 embedding_id: 2026-12-08-georgia-tech-s-azkaban-lets-auditors-verify-ai-models-withou
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Azkaban uses cryptographic proofs to show an auditor that a model meets safety a
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open]] · [[2026-12-05-december-6-2026-officechai]]
+**Related:** [[2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]]
 <!-- graph:end -->

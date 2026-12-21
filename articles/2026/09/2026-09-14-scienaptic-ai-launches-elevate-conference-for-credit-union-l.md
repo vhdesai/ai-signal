@@ -19,7 +19,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-29-october-28-2026-techcrunch
+- 2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces
 - 2026-05-04-trendingsierra-raises-950m-as-enterprise-ai-competition-inte
 - 2026-05-28-ecb-holds-emergency-meeting-on-anthropic-mythos-banking-syst
 - 2026-04-13-ai-safety-policy
@@ -35,5 +35,5 @@ Yahoo Finance reported that Scienaptic AI will host ELEVATE 2026, a conference f
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-29-october-28-2026-techcrunch]] · [[2026-05-04-trendingsierra-raises-950m-as-enterprise-ai-competition-inte]] · [[2026-05-28-ecb-holds-emergency-meeting-on-anthropic-mythos-banking-syst]] · [[2026-04-13-ai-safety-policy]]
+**Related:** [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces]] · [[2026-05-04-trendingsierra-raises-950m-as-enterprise-ai-competition-inte]] · [[2026-05-28-ecb-holds-emergency-meeting-on-anthropic-mythos-banking-syst]] · [[2026-04-13-ai-safety-policy]]
 <!-- graph:end -->

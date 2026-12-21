@@ -25,8 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-15-wsj-southeast-asian-data-centers-gave-chinese-ai-firms-a-bac
 - 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
-- 2026-11-14-november-15-2026-cnbc
-- 2026-11-21-november-21-2026-the-wall-street-journal
+- 2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as
+- 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
+- 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
 embedding_id: 2026-11-15-the-journal-reports-that-large-data-centers-in-southeast-asi
 event_name: ''
 ---
@@ -40,5 +41,5 @@ The Journal reports that large data centers in Southeast Asia gave Chinese compa
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-15-wsj-southeast-asian-data-centers-gave-chinese-ai-firms-a-bac]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-11-14-november-15-2026-cnbc]] · [[2026-11-21-november-21-2026-the-wall-street-journal]]
+**Related:** [[2026-11-15-wsj-southeast-asian-data-centers-gave-chinese-ai-firms-a-bac]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]]
 <!-- graph:end -->

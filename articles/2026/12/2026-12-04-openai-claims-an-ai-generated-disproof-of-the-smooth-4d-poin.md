@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
 - 2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh
 - 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
-- 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
+- 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank
 embedding_id: 2026-12-04-openai-claims-an-ai-generated-disproof-of-the-smooth-4d-poin
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A 177-page preprint credited only to "OpenAI," "Exotic four-spheres detected by 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-04-openai-posts-a-preprint-claiming-to-disprove-the-smooth-4d-p]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
+**Related:** [[2026-12-04-openai-posts-a-preprint-claiming-to-disprove-the-smooth-4d-p]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]]
 <!-- graph:end -->

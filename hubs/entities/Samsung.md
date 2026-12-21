@@ -1,15 +1,16 @@
 ---
 type: entity-hub
 hub: Samsung
-member_count: 109
+member_count: 110
 ---
 
 # Samsung
 
-> Auto-generated entity hub. 109 connected article(s).
+> Auto-generated entity hub. 110 connected article(s).
 
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an|China’s AI giants try to shrink memory deals with Samsung and SK Hynix as US chip curbs bite]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
+- `2026-12-17` [[2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c|Alibaba, Tencent and ByteDance seek to cut multiyear memory commitments with Samsung and SK hynix]]
 - `2026-12-10` [[2026-12-10-google-s-gemini-powered-intelligent-eyewear-goes-on-sale-thr|Google’s Gemini-Powered Intelligent Eyewear Goes on Sale Through Warby Parker and Gentle Monster]]
 - `2026-12-10` [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa|Consumer AI goes physical: Google's Gemini eyewear goes on sale as Meta's Muse reaches 10 million users]]
 - `2026-12-09` [[2026-12-09-world-mechanics-launches-with-30-million-from-a16z-to-build|World Mechanics Launches With $30 Million From a16z to Build Interpretability for Physical-World AI]]

@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign
+- 2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent
 - 2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found
 - 2026-09-25-databricks-makes-the-genie-one-mcp-server-generally-availabl
 - 2026-12-10-databricks-launches-genie-for-financial-services-with-five-c
@@ -39,5 +40,5 @@ Databricks made Genie Code CLI generally available to all users, a terminal-base
 
 **Entities:** [[Databricks]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found]] · [[2026-09-25-databricks-makes-the-genie-one-mcp-server-generally-availabl]] · [[2026-12-10-databricks-launches-genie-for-financial-services-with-five-c]]
+**Related:** [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent]] · [[2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found]] · [[2026-09-25-databricks-makes-the-genie-one-mcp-server-generally-availabl]] · [[2026-12-10-databricks-launches-genie-for-financial-services-with-five-c]]
 <!-- graph:end -->

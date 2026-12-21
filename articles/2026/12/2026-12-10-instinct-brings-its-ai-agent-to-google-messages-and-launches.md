@@ -25,8 +25,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff
+- 2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi
 - 2026-10-05-instinct-brings-personal-ai-agents-into-group-chats
-- 2026-06-04-apple-approves-first-ai-agent-on-messages-for-business
 embedding_id: 2026-12-10-instinct-brings-its-ai-agent-to-google-messages-and-launches
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Instinct, an AI personal-agent startup valued at $10 billion, partnered with Goo
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff]] · [[2026-10-05-instinct-brings-personal-ai-agents-into-group-chats]] · [[2026-06-04-apple-approves-first-ai-agent-on-messages-for-business]]
+**Related:** [[2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff]] · [[2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi]] · [[2026-10-05-instinct-brings-personal-ai-agents-into-group-chats]]
 <!-- graph:end -->

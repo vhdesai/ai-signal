@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f
 - 2026-07-22-oracle-and-databricks-add-ai-native-enterprise-workflow-buil
 - 2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc
-- 2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and
+- 2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent
 embedding_id: 2026-09-06-databricks-launches-context-engineer-certification-and-expan
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Databricks announced an expansion of its AI agent training offerings, including 
 
 **Entities:** [[Databricks]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-20-databricks-april-2026-sql-ai-functions-ga-supervisor-agent-a]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-07-22-oracle-and-databricks-add-ai-native-enterprise-workflow-buil]] · [[2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc]] · [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and]]
+**Related:** [[2026-04-20-databricks-april-2026-sql-ai-functions-ga-supervisor-agent-a]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-07-22-oracle-and-databricks-add-ai-native-enterprise-workflow-buil]] · [[2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc]] · [[2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent]]
 <!-- graph:end -->

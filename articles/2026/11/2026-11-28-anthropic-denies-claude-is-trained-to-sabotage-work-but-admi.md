@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap
 - 2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under
+- 2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear
 - 2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res
 - 2026-05-08-breakinganthropic-teaching-claude-why-sci-fi-text-caused-bla
 embedding_id: 2026-11-28-anthropic-denies-claude-is-trained-to-sabotage-work-but-admi
@@ -39,5 +40,5 @@ Anthropic pushed back over the holiday weekend on developer claims that Claude d
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap]] · [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]] · [[2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res]] · [[2026-05-08-breakinganthropic-teaching-claude-why-sci-fi-text-caused-bla]]
+**Related:** [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap]] · [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]] · [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res]] · [[2026-05-08-breakinganthropic-teaching-claude-why-sci-fi-text-caused-bla]]
 <!-- graph:end -->

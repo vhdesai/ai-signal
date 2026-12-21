@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-07-26-induction-labs-photon-1-models-desktop-game-and-physics-task
 - 2026-05-11-
 - 2026-05-13-thinking-machines-lab-debuts-tml-interaction-small-full-dupl
-- 2026-07-31-thinking-machines-lab-debuts-inkling-small-with-open-weights
+- 2026-12-17-thinking-machines-opens-a-limited-preview-of-inkling-interac
 embedding_id: 2026-07-26-induction-labs-details-photon-1-a-106b-parameter-lsquo-imagi
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Induction Labs detailed Photon-1, a sparse 106B-parameter (5B active) mixture-of
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-26-induction-labs-photon-1-models-desktop-game-and-physics-task]] · [[2026-05-11-]] · [[2026-05-13-thinking-machines-lab-debuts-tml-interaction-small-full-dupl]] · [[2026-07-31-thinking-machines-lab-debuts-inkling-small-with-open-weights]]
+**Related:** [[2026-07-26-induction-labs-photon-1-models-desktop-game-and-physics-task]] · [[2026-05-11-]] · [[2026-05-13-thinking-machines-lab-debuts-tml-interaction-small-full-dupl]] · [[2026-12-17-thinking-machines-opens-a-limited-preview-of-inkling-interac]]
 <!-- graph:end -->

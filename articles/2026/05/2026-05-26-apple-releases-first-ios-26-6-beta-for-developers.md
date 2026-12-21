@@ -22,8 +22,8 @@ related_article_ids:
 - 2026-05-26-apple-seeds-ios-26-6-developer-beta-1
 - 2026-07-14-apple-opens-redesigned-siri-ai-through-the-ios-27-public-bet
 - 2026-12-08-apple-starts-a-developer-video-series-on-ai-coding-agents-in
+- 2026-12-18-ios-27-4-beta-code-points-to-siri-ai-on-homepod-and-apple-in
 - 2026-05-25-apple-s-mysterious-genai-apple-com-subdomain-hints-at-major
-- 2026-09-14-apple-ships-siri-ai-and-the-next-generation-of-apple-intelli
 embedding_id: 2026-05-26-apple-releases-first-ios-26-6-beta-for-developers
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Apple seeded the first developer beta of iOS 26.6, beginning the next-cycle test
 ## Connections
 
 **Entities:** [[Apple]]
-**Related:** [[2026-05-26-apple-seeds-ios-26-6-developer-beta-1]] · [[2026-07-14-apple-opens-redesigned-siri-ai-through-the-ios-27-public-bet]] · [[2026-12-08-apple-starts-a-developer-video-series-on-ai-coding-agents-in]] · [[2026-05-25-apple-s-mysterious-genai-apple-com-subdomain-hints-at-major]] · [[2026-09-14-apple-ships-siri-ai-and-the-next-generation-of-apple-intelli]]
+**Related:** [[2026-05-26-apple-seeds-ios-26-6-developer-beta-1]] · [[2026-07-14-apple-opens-redesigned-siri-ai-through-the-ios-27-public-bet]] · [[2026-12-08-apple-starts-a-developer-video-series-on-ai-coding-agents-in]] · [[2026-12-18-ios-27-4-beta-code-points-to-siri-ai-on-homepod-and-apple-in]] · [[2026-05-25-apple-s-mysterious-genai-apple-com-subdomain-hints-at-major]]
 <!-- graph:end -->

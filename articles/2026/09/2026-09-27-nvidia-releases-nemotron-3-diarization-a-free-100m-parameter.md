@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-23-nvidia-open-weights-nemotron-3-diarization
 - 2026-10-28-voice-ai-in-vogue-nvidia-releases-new-open-transcription-mod
 - 2026-10-28-nvidia-releases-open-nemotron-transcription-weights-with-spe
-- 2026-10-28-nvidia-releases-nemotron-transcription-weights-with-multilin
+- 2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex
 embedding_id: 2026-09-27-nvidia-releases-nemotron-3-diarization-a-free-100m-parameter
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Nvidia open-released Nemotron 3 Diarization, a 100M-parameter model that identif
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-23-nvidia-open-weights-nemotron-3-diarization]] · [[2026-10-28-voice-ai-in-vogue-nvidia-releases-new-open-transcription-mod]] · [[2026-10-28-nvidia-releases-open-nemotron-transcription-weights-with-spe]] · [[2026-10-28-nvidia-releases-nemotron-transcription-weights-with-multilin]]
+**Related:** [[2026-09-23-nvidia-open-weights-nemotron-3-diarization]] · [[2026-10-28-voice-ai-in-vogue-nvidia-releases-new-open-transcription-mod]] · [[2026-10-28-nvidia-releases-open-nemotron-transcription-weights-with-spe]] · [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex]]
 <!-- graph:end -->

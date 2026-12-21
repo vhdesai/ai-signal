@@ -23,9 +23,9 @@ dedupe_status: duplicate
 canonical_article_id: 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human
 related_article_ids:
 - 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells
+- 2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine
 - 2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele
 - 2026-09-20-uc-san-diego-virtual-cells-built-from-4d-ai-models-and-digit
-- 2026-04-16-microsoft-released-gigatime-an-open-source-cancer-cell-imagi
 embedding_id: 2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Built on Gemma 4 E4B and trained on more than 564 million cell profiles, CellGem
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human]]
-**Related:** [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells]] · [[2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele]] · [[2026-09-20-uc-san-diego-virtual-cells-built-from-4d-ai-models-and-digit]] · [[2026-04-16-microsoft-released-gigatime-an-open-source-cancer-cell-imagi]]
+**Related:** [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells]] · [[2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine]] · [[2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele]] · [[2026-09-20-uc-san-diego-virtual-cells-built-from-4d-ai-models-and-digit]]
 <!-- graph:end -->

@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-07-29-thirteen-early-career-cornell-professors-win-nsf-career-awar
 - 2026-12-03-cornell-funds-ai-society-seed-grants
 - 2026-10-05-cornell-funds-ai-safety-evaluation-and-mathematical-verifica
-- 2026-05-18-breaking-cornell-and-toyota-research-institute-launch-31-uni
+- 2026-12-17-cornell-receives-1m-from-google-to-expand-its-ai-thought-sum
 embedding_id: 2026-08-26-cornell-cat-awards-support-seven-new-biotechnology-partnersh
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Seven Cornell research teams received Center for Advanced Technology grants to a
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-03-new-cornell-leads-7-5m-usda-center-of-excellence-for-orchard]] · [[2026-07-29-thirteen-early-career-cornell-professors-win-nsf-career-awar]] · [[2026-12-03-cornell-funds-ai-society-seed-grants]] · [[2026-10-05-cornell-funds-ai-safety-evaluation-and-mathematical-verifica]] · [[2026-05-18-breaking-cornell-and-toyota-research-institute-launch-31-uni]]
+**Related:** [[2026-09-03-new-cornell-leads-7-5m-usda-center-of-excellence-for-orchard]] · [[2026-07-29-thirteen-early-career-cornell-professors-win-nsf-career-awar]] · [[2026-12-03-cornell-funds-ai-society-seed-grants]] · [[2026-10-05-cornell-funds-ai-safety-evaluation-and-mathematical-verifica]] · [[2026-12-17-cornell-receives-1m-from-google-to-expand-its-ai-thought-sum]]
 <!-- graph:end -->

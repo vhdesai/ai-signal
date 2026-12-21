@@ -1,15 +1,24 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 961
+member_count: 970
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 961 connected article(s).
+> Auto-generated entity hub. 970 connected article(s).
 
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi|Amazon lets an outside AI agent show its listings for the first time through a deal with Instinct]]
+- `2026-12-20` [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo|Stanford finds 1,538 terms-of-service clauses that could block independent AI testing as METR flags blind spots in a perplexity speed limit]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-17` [[2026-12-17-openai-releases-its-global-post-election-report|OpenAI releases its global post-election report]]
+- `2026-12-17` [[2026-12-17-openai-and-aws-let-ai-agents-try-to-break-out-of-a-training|OpenAI and AWS let AI agents try to break out of a training sandbox as OpenAI says safety concerns paused training]]
 - `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as|At least 211 leading academics have left for AI companies as a Stanford survey finds most chatbot users benefit]]
 - `2026-12-17` [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint|Amazon and Microsoft join the White House Accord on Superintelligence]]
+- `2026-12-17` [[2026-12-17-aws-details-how-openai-s-agents-tried-to-break-out-of-a-trai|AWS details how OpenAI's agents tried to break out of a training sandbox]]
 - `2026-12-16` [[2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi|STMicroelectronics lands a multibillion-dollar AWS laser-chip deal as Cerebras rallies on an analyst initiation]]
 - `2026-12-16` [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into|Replit buys Cline as Anthropic and Arm extend AI agents into physical devices]]
 - `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet|Microsoft and Amazon join the White House voluntary AI safety accord]]

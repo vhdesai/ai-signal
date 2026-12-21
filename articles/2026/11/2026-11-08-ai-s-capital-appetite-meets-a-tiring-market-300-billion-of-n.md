@@ -23,8 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-gpu-backed-lo
 - 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea
-- 2026-11-09-november-9-2026-semafor
+- 2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces
 - 2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for
 embedding_id: 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n
 event_name: ''
@@ -39,5 +40,5 @@ Tech giants, chipmakers and AI clouds have sold or priced more than $300 billion
 
 **Entities:** [[Meta]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea]] · [[2026-11-09-november-9-2026-semafor]] · [[2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for]]
+**Related:** [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-gpu-backed-lo]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea]] · [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces]] · [[2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for]]
 <!-- graph:end -->

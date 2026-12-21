@@ -26,9 +26,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear
+- 2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata
 - 2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo
 - 2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins
-- 2026-12-07-december-7-2026-neurips-blog
+- 2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex
 embedding_id: 2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper
 event_name: ''
 ---
@@ -42,5 +43,5 @@ The four main-track Best Papers are Scale-Sensitive Shattering (Maryland, Tel Av
 
 **Entities:** [[DeepSeek]] · [[Google]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]] · [[2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins]] · [[2026-12-07-december-7-2026-neurips-blog]]
+**Related:** [[2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear]] · [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]] · [[2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins]] · [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex]]
 <!-- graph:end -->

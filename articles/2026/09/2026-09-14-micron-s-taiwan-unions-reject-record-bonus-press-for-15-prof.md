@@ -22,8 +22,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-21-micron-commits-10b-to-a-boise-research-hub-targeting-post-dr
 - 2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion
+- 2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl
 - 2026-08-23-micron-tells-hot-chips-2026-the-memory-wall-is-widening-not
-- 2026-07-10-micron-expands-u-s-investment-to-250b-through-2035-on-ai-mem
 embedding_id: 2026-09-14-micron-s-taiwan-unions-reject-record-bonus-press-for-15-prof
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Micron's record fiscal 2026 rewards — 35 to 68 months of pay for Taiwan direct
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-21-micron-commits-10b-to-a-boise-research-hub-targeting-post-dr]] · [[2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion]] · [[2026-08-23-micron-tells-hot-chips-2026-the-memory-wall-is-widening-not]] · [[2026-07-10-micron-expands-u-s-investment-to-250b-through-2035-on-ai-mem]]
+**Related:** [[2026-08-21-micron-commits-10b-to-a-boise-research-hub-targeting-post-dr]] · [[2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion]] · [[2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl]] · [[2026-08-23-micron-tells-hot-chips-2026-the-memory-wall-is-widening-not]]
 <!-- graph:end -->

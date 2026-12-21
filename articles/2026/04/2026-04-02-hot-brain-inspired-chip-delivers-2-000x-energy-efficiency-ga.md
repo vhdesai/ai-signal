@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-uc-santa-cruz-and-intel-run-a-billion-parameter-llm-on-2-5-w
 - 2026-04-02-research-breakthroughs
 - 2026-05-11-nature-materials-publishes-peer-reviewed-review-on-memristor
 - 2026-07-20-google-plans-new-frozen-chip-to-run-ai-models-more-efficient
 - 2026-08-26-openai-says-its-first-custom-inference-chip-beats-nvidia-bla
-- 2026-06-23-mit-s-ultra-efficient-chip-lets-tiny-robots-map-their-world
 embedding_id: 2026-04-02-hot-brain-inspired-chip-delivers-2-000x-energy-efficiency-ga
 event_name: ''
 ---
@@ -37,5 +37,5 @@ event_name: ''
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-04-02-research-breakthroughs]] · [[2026-05-11-nature-materials-publishes-peer-reviewed-review-on-memristor]] · [[2026-07-20-google-plans-new-frozen-chip-to-run-ai-models-more-efficient]] · [[2026-08-26-openai-says-its-first-custom-inference-chip-beats-nvidia-bla]] · [[2026-06-23-mit-s-ultra-efficient-chip-lets-tiny-robots-map-their-world]]
+**Related:** [[2026-12-18-uc-santa-cruz-and-intel-run-a-billion-parameter-llm-on-2-5-w]] · [[2026-04-02-research-breakthroughs]] · [[2026-05-11-nature-materials-publishes-peer-reviewed-review-on-memristor]] · [[2026-07-20-google-plans-new-frozen-chip-to-run-ai-models-more-efficient]] · [[2026-08-26-openai-says-its-first-custom-inference-chip-beats-nvidia-bla]]
 <!-- graph:end -->

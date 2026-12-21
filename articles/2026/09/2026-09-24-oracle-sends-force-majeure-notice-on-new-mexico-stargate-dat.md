@@ -21,7 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-24-oracle-sends-force-majeure-notice-on-its-new-mexico-stargate
+- 2026-12-17-ferc-approves-the-gas-pipeline-for-the-oracle-openai-stargat
 embedding_id: 2026-09-24-oracle-sends-force-majeure-notice-on-new-mexico-stargate-dat
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Oracle sent a force majeure notice to the developer of Project Jupiter, a Starga
 
 **Entities:** [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-24-oracle-sends-force-majeure-notice-on-its-new-mexico-stargate]]
+**Related:** [[2026-12-17-ferc-approves-the-gas-pipeline-for-the-oracle-openai-stargat]]
 <!-- graph:end -->

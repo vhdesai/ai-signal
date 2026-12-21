@@ -1,13 +1,22 @@
 ---
 type: entity-hub
 hub: Mistral
-member_count: 339
+member_count: 348
 ---
 
 # Mistral
 
-> Auto-generated entity hub. 339 connected article(s).
+> Auto-generated entity hub. 348 connected article(s).
 
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable|Meta's Muse Glimmer 1.5 and Nvidia's Cascade-3 push capable open models onto a single GPU]]
+- `2026-12-18` [[2026-12-18-daily-ai-news-digest-december-18-2026|Daily AI News Digest – December 18, 2026]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-17` [[2026-12-17-mistral-ships-open-weight-mistral-nano-and-flash-5-pretraine|Mistral ships open-weight Mistral Nano and Flash 5, pretrained with Nvidia]]
+- `2026-12-17` [[2026-12-17-mistral-releases-mistral-5-nano-and-flash-open-weight-models|Mistral releases Mistral 5 Nano and Flash open-weight models, built with Nvidia]]
+- `2026-12-17` [[2026-12-17-mistral-5-flash-and-nano-built-with-nvidia-become-the-top-op|Mistral 5 Flash and Nano, built with Nvidia, become the top open models from outside China]]
+- `2026-12-17` [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as|At least 211 leading academics have left for AI companies as a Stanford survey finds most chatbot users benefit]]
 - `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
 - `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]

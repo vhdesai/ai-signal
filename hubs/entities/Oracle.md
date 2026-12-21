@@ -1,13 +1,25 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 416
+member_count: 428
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 416 connected article(s).
+> Auto-generated entity hub. 428 connected article(s).
 
+- `2026-12-21` [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s|Private lenders grow cautious on the AI buildout as Oracle's data-center bet strains its balance sheet]]
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-20` [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo|Stanford finds 1,538 terms-of-service clauses that could block independent AI testing as METR flags blind spots in a perplexity speed limit]]
+- `2026-12-20` [[2026-12-20-openai-faces-tougher-terms-from-lenders-amid-creditworthines|OpenAI faces tougher terms from lenders amid creditworthiness concerns]]
+- `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
+- `2026-12-18` [[2026-12-18-ubs-expects-oracle-to-begin-supplying-openai-compute-from-ne|UBS expects Oracle to begin supplying OpenAI compute from New Mexico in early 2027]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo|CoreWeave's debt becomes a test for the AI buildout as AI bond issuance may be near its peak]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-17` [[2026-12-17-nvidia-jumps-about-12-its-best-day-since-november-as-markets|Nvidia jumps about 12%, its best day since November, as markets read the Lutnick hearing as no "smoking gun"]]
+- `2026-12-17` [[2026-12-17-ferc-approves-the-gas-pipeline-for-the-oracle-openai-stargat|FERC approves the gas pipeline for the Oracle–OpenAI Stargate site in New Mexico]]
+- `2026-12-17` [[2026-12-17-ferc-approves-gas-pipeline-for-oracle-s-project-jupiter-data|FERC approves gas pipeline for Oracle's Project Jupiter data center for OpenAI]]
 - `2026-12-16` [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic|Wall Street gets creative on AI chip financing as Anthropic helps pay its landlord's bond interest]]
 - `2026-12-16` [[2026-12-16-daily-ai-news-digest-december-16-2026|Daily AI News Digest – December 16, 2026]]
 - `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]

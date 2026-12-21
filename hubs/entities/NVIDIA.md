@@ -1,17 +1,56 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2243
+member_count: 2282
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2243 connected article(s).
+> Auto-generated entity hub. 2282 connected article(s).
 
+- `2026-12-21` [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as|Scrutiny of Nvidia chip diversion widens across Southeast Asia]]
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re|Anthropic joins the Nasdaq-100 as criticism of its Claude research limits widens]]
+- `2026-12-21` [[2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con|Agents Off-Script, Chips Under Lock: Frontier AI Meets Its Control Problem]]
+- `2026-12-20` [[2026-12-20-wsj-nvidia-urged-southeast-asian-customers-to-drop-chinese-e|WSJ: Nvidia urged Southeast Asian customers to drop Chinese executives and investors]]
+- `2026-12-20` [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin|WSJ details how Nvidia's Southeast Asia sales leaked to China as Singapore moves against Megaspeed]]
+- `2026-12-20` [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo|Stanford finds 1,538 terms-of-service clauses that could block independent AI testing as METR flags blind spots in a perplexity speed limit]]
+- `2026-12-20` [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p|Senate passes tougher AI chip export controls as the House prepares to vote on chip bills Monday]]
+- `2026-12-20` [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe|Senate passes AI chip export-control package; House vote expected today, China vows "resolute measures"]]
+- `2026-12-20` [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces|OpenAI's lenders demand tougher terms as AI funding outpaces the rest of venture]]
+- `2026-12-20` [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op|MIT's Andrew Sutherland: all 48 independent checks pass on OpenAI's Lean proof of weak Birch–Swinnerton-Dyer]]
+- `2026-12-20` [[2026-12-20-house-votes-today-on-ai-chip-export-bills-after-unanimous-se|House votes today on AI chip export bills after unanimous Senate passage; China vows “resolute measures”]]
+- `2026-12-20` [[2026-12-20-house-may-vote-today-on-the-senate-s-chip-export-package-as|House may vote today on the Senate's chip export package as China vows "resolute measures"]]
+- `2026-12-20` [[2026-12-20-backlash-to-anthropic-s-research-limits-widens-with-nvidia-a|Backlash to Anthropic’s research limits widens, with Nvidia and Musk weighing in]]
+- `2026-12-19` [[2026-12-19-daily-ai-news-digest-december-19-2026|Daily AI News Digest – December 19, 2026]]
+- `2026-12-19` [[2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for|Backlash builds over Anthropic's limits on using Claude for AI research]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before|Nvidia's board says it consulted Bessent and Clayton before reinstating Jensen Huang]]
+- `2026-12-18` [[2026-12-18-nvidia-proposes-owning-its-overseas-servers-and-taking-the-f|Nvidia proposes owning its overseas servers and taking the first $5 per GPU-hour as its shares jump 12%]]
+- `2026-12-18` [[2026-12-18-nvidia-board-tells-congress-it-consulted-bessent-and-clayton|Nvidia board tells Congress it consulted Bessent and Clayton before reinstating Jensen Huang]]
+- `2026-12-18` [[2026-12-18-new-u-s-chip-export-rule-stalls-ooredoo-s-indonesian-data-ce|New U.S. chip-export rule stalls Ooredoo's Indonesian data center acquisition]]
+- `2026-12-18` [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex|NVIDIA releases Nemotron Cascade-3, an open 30B mixture-of-experts coding model]]
+- `2026-12-18` [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17|More diverse data lifts AI diagnosis of rare diseases by 17 points as UC Santa Cruz runs an LLM on 2.5 watts]]
+- `2026-12-18` [[2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable|Meta's Muse Glimmer 1.5 and Nvidia's Cascade-3 push capable open models onto a single GPU]]
+- `2026-12-18` [[2026-12-18-daily-ai-news-digest-december-18-2026|Daily AI News Digest – December 18, 2026]]
+- `2026-12-18` [[2026-12-18-commerce-blacklists-47-entities-as-us-chip-curbs-stall-oored|Commerce blacklists 47 entities as US chip curbs stall Ooredoo's Indonesian data-center deal]]
+- `2026-12-18` [[2026-12-18-after-the-lutnick-hearing-a-chip-kill-switch-rule-nvidia-s-b|After the Lutnick hearing: a chip kill-switch rule, Nvidia's board summoned and a rift over sparing DeepSeek]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-17` [[2026-12-17-senate-banking-committee-threatens-to-compel-testimony-from|Senate Banking Committee threatens to compel testimony from Nvidia's board chair and general counsel]]
+- `2026-12-17` [[2026-12-17-nvidia-pitches-revenue-sharing-terms-to-cloud-providers-outs|Nvidia pitches revenue-sharing terms to cloud providers outside the US]]
+- `2026-12-17` [[2026-12-17-nvidia-jumps-about-12-its-best-day-since-november-as-markets|Nvidia jumps about 12%, its best day since November, as markets read the Lutnick hearing as no "smoking gun"]]
+- `2026-12-17` [[2026-12-17-mistral-ships-open-weight-mistral-nano-and-flash-5-pretraine|Mistral ships open-weight Mistral Nano and Flash 5, pretrained with Nvidia]]
+- `2026-12-17` [[2026-12-17-mistral-releases-mistral-5-nano-and-flash-open-weight-models|Mistral releases Mistral 5 Nano and Flash open-weight models, built with Nvidia]]
+- `2026-12-17` [[2026-12-17-mistral-5-flash-and-nano-built-with-nvidia-become-the-top-op|Mistral 5 Flash and Nano, built with Nvidia, become the top open models from outside China]]
 - `2026-12-17` [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as|Lutnick tells senators Alice Huang will soon be indicted as a cable warns of "industrial-scale" chip diversion]]
+- `2026-12-17` [[2026-12-17-lutnick-says-a-coming-rule-will-require-chipmakers-to-brick|Lutnick says a coming rule will require chipmakers to "brick" restricted chips that reach China]]
+- `2026-12-17` [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg|Lutnick says Commerce is drafting a rule to make chips smuggled into China stop working]]
 - `2026-12-17` [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c|Lutnick faces the Senate on Nvidia export enforcement as a cable warns of “industrial-scale” smuggling]]
+- `2026-12-17` [[2026-12-17-ftc-and-justice-department-warn-that-reverse-acquihires-can|FTC and Justice Department warn that "reverse acquihires" can require merger review]]
 - `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
+- `2026-12-17` [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as|At least 211 leading academics have left for AI companies as a Stanford survey finds most chatbot users benefit]]
+- `2026-12-17` [[2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch|Anthropic lines up about $17 billion in debt to buy Nvidia chips; Nvidia jumps 12%]]
 - `2026-12-17` [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint|Amazon and Microsoft join the White House Accord on Superintelligence]]
 - `2026-12-16` [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic|Wall Street gets creative on AI chip financing as Anthropic helps pay its landlord's bond interest]]
 - `2026-12-16` [[2026-12-16-state-department-cable-warned-of-industrial-scale-nvidia-chi|State Department cable warned of "industrial-scale" Nvidia chip diversion to China]]

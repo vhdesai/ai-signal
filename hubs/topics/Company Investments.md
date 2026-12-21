@@ -1,13 +1,20 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1580
+member_count: 1587
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1580 connected article(s).
+> Auto-generated topic hub. 1587 connected article(s).
 
+- `2026-12-21` [[2026-12-21-openai-launches-voyager-program-giving-select-partners-early|OpenAI launches Voyager program, giving select partners early access to GPT-Ada]]
+- `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g|Anthropic joins the Nasdaq-100 today as OpenAI’s financing gets tougher]]
+- `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re|Anthropic joins the Nasdaq-100 as criticism of its Claude research limits widens]]
+- `2026-12-20` [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces|OpenAI's lenders demand tougher terms as AI funding outpaces the rest of venture]]
+- `2026-12-20` [[2026-12-20-openai-faces-tougher-terms-from-lenders-amid-creditworthines|OpenAI faces tougher terms from lenders amid creditworthiness concerns]]
+- `2026-12-18` [[2026-12-18-anthropic-closes-above-2-trillion-and-is-set-to-join-the-nas|Anthropic closes above $2 trillion and is set to join the Nasdaq-100 on Monday]]
+- `2026-12-18` [[2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda|Anthropic closes above $2 trillion ahead of joining the Nasdaq-100 as analysts project $1 trillion in revenue]]
 - `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
 - `2026-12-16` [[2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi|STMicroelectronics lands a multibillion-dollar AWS laser-chip deal as Cerebras rallies on an analyst initiation]]
 - `2026-12-16` [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va|OpenAI's latest funding round remains unfilled at a lower valuation]]

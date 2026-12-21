@@ -26,7 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-26-the-cool-down-reports-researchers-have-demonstrated-an-ai-ca
 - 2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl
-- 2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l
+- 2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a
 embedding_id: 2026-09-26-researchers-unveil-ai-that-can-design-viruses-from-scratch-a
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Cool Down reports researchers demonstrated an AI capable of designing viruse
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-26-the-cool-down-reports-researchers-have-demonstrated-an-ai-ca]] · [[2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl]] · [[2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l]]
+**Related:** [[2026-09-26-the-cool-down-reports-researchers-have-demonstrated-an-ai-ca]] · [[2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl]] · [[2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a]]
 <!-- graph:end -->

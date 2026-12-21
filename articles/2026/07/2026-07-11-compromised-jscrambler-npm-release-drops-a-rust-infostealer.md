@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-11-compromised-npm-package-drops-rust-infostealer-targeting-ai
-- 2026-10-29-october-29-2026-cursor
+- 2026-12-20-anthropic-finds-simple-ai-agents-beat-complex-tools-at-catch
 - 2026-04-04-an-npm-packaging-error-exposed-512-000-lines-of-claude-code
 - 2026-05-12-mini-shai-hulud-worm-compromises-mistral-ai-pypi-tanstack-np
 - 2026-11-13-cursor-traces-a-malicious-claude-code-extension-to-a-key-lea
@@ -38,5 +38,5 @@ The official jscrambler npm package was compromised across several releases; a p
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-11-compromised-npm-package-drops-rust-infostealer-targeting-ai]] · [[2026-10-29-october-29-2026-cursor]] · [[2026-04-04-an-npm-packaging-error-exposed-512-000-lines-of-claude-code]] · [[2026-05-12-mini-shai-hulud-worm-compromises-mistral-ai-pypi-tanstack-np]] · [[2026-11-13-cursor-traces-a-malicious-claude-code-extension-to-a-key-lea]]
+**Related:** [[2026-07-11-compromised-npm-package-drops-rust-infostealer-targeting-ai]] · [[2026-12-20-anthropic-finds-simple-ai-agents-beat-complex-tools-at-catch]] · [[2026-04-04-an-npm-packaging-error-exposed-512-000-lines-of-claude-code]] · [[2026-05-12-mini-shai-hulud-worm-compromises-mistral-ai-pypi-tanstack-np]] · [[2026-11-13-cursor-traces-a-malicious-claude-code-extension-to-a-key-lea]]
 <!-- graph:end -->

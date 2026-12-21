@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi
 - 2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins
+- 2026-12-18-nvidia-board-tells-congress-it-consulted-bessent-and-clayton
 - 2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do
-- 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs
 embedding_id: 2026-12-15-nvidia-stock-erases-all-gains-since-jensen-huang-s-return-as
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Nvidia fell 3.1% on Monday to $123.62, its lowest close since May 2025, wiping o
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins]] · [[2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]]
+**Related:** [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-12-10-nvidia-stock-gives-back-its-entire-rally-since-huang-s-reins]] · [[2026-12-18-nvidia-board-tells-congress-it-consulted-bessent-and-clayton]] · [[2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do]]
 <!-- graph:end -->

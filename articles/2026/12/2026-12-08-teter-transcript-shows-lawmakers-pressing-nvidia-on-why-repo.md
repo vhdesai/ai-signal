@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel
 - 2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f
+- 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
 - 2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo
 - 2026-11-07-us-intelligence-memo-reportedly-says-china-recruited-a-tech
-- 2026-11-17-nvidia-creates-board-export-control-oversight-as-doj-leads-m
 embedding_id: 2026-12-08-teter-transcript-shows-lawmakers-pressing-nvidia-on-why-repo
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A newly released 183-page transcript of Nvidia general counsel Tim Teter’s clo
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]] · [[Global AI Race]]
-**Related:** [[2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel]] · [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f]] · [[2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo]] · [[2026-11-07-us-intelligence-memo-reportedly-says-china-recruited-a-tech]] · [[2026-11-17-nvidia-creates-board-export-control-oversight-as-doj-leads-m]]
+**Related:** [[2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel]] · [[2026-12-03-nvidia-s-top-lawyer-contradicts-huang-as-the-ceo-faces-his-f]] · [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo]] · [[2026-11-07-us-intelligence-memo-reportedly-says-china-recruited-a-tech]]
 <!-- graph:end -->

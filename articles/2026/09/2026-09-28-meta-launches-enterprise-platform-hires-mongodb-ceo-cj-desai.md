@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-28-meta-launches-an-enterprise-platform-and-hires-mongodb-s-ceo
-- 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
+- 2026-12-17-meta-plans-muse-for-enterprise-for-the-first-half-of-2027
 embedding_id: 2026-09-28-meta-launches-enterprise-platform-hires-mongodb-ceo-cj-desai
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Mark Zuckerberg announced Meta Enterprise Platform as “the next major pillar o
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-28-meta-launches-an-enterprise-platform-and-hires-mongodb-s-ceo]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]]
+**Related:** [[2026-09-28-meta-launches-an-enterprise-platform-and-hires-mongodb-s-ceo]] · [[2026-12-17-meta-plans-muse-for-enterprise-for-the-first-half-of-2027]]
 <!-- graph:end -->

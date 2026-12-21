@@ -20,7 +20,8 @@ themes:
 cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
-related_article_ids: []
+related_article_ids:
+- 2026-12-08-grubhub-co-founder-s-ai-native-food-ordering-startup-bites-r
 embedding_id: 2026-12-11-zoox-co-founder-s-hyprlabs-unveils-roobot-delivery-robot-wit
 event_name: ''
 ---
@@ -33,4 +34,5 @@ Hyprlabs, the startup founded by former Zoox CEO and co-founder Tim Kentley-Klay
 ## Connections
 
 **Topics:** [[Corporate Moves]]
+**Related:** [[2026-12-08-grubhub-co-founder-s-ai-native-food-ordering-startup-bites-r]]
 <!-- graph:end -->

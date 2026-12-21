@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: AMD
-member_count: 184
+member_count: 187
 ---
 
 # AMD
 
-> Auto-generated entity hub. 184 connected article(s).
+> Auto-generated entity hub. 187 connected article(s).
 
+- `2026-12-21` [[2026-12-21-openai-launches-voyager-to-give-select-partners-its-unreleas|OpenAI launches Voyager to give select partners its unreleased GPT-Ada model]]
+- `2026-12-21` [[2026-12-21-openai-launches-voyager-program-giving-select-partners-early|OpenAI launches Voyager program, giving select partners early access to GPT-Ada]]
+- `2026-12-17` [[2026-12-17-nvidia-jumps-about-12-its-best-day-since-november-as-markets|Nvidia jumps about 12%, its best day since November, as markets read the Lutnick hearing as no "smoking gun"]]
 - `2026-12-11` [[2026-12-11-amd-s-moat-project-uses-ai-agents-to-port-cuda-programs-to-r|AMD’s MOAT Project Uses AI Agents to Port CUDA Programs to ROCm, With 127 Ports Completed]]
 - `2026-12-10` [[2026-12-10-amd-puts-fei-fei-li-in-charge-of-amd-research-in-broader-lea|AMD Puts Fei-Fei Li in Charge of AMD Research in Broader Leadership Reshuffle]]
 - `2026-12-09` [[2026-12-09-amd-completes-acquisition-of-robotics-simulation-firm-robote|AMD Completes Acquisition of Robotics Simulation Firm Robotec.ai]]

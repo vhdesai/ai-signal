@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo
+- 2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex
 - 2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper
-- 2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language
-- 2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus
+- 2026-11-19-nvidia-doubles-down-on-diffusion-llms-with-inception-deal-ta
 embedding_id: 2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins
 event_name: ''
 ---
@@ -41,5 +41,5 @@ NVIDIA released a set of open models and research at NeurIPS, which runs in Sydn
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]] · [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper]] · [[2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language]] · [[2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus]]
+**Related:** [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]] · [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex]] · [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper]] · [[2026-11-19-nvidia-doubles-down-on-diffusion-llms-with-inception-deal-ta]]
 <!-- graph:end -->

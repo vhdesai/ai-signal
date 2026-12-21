@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-25-meta-muse-opens-early-access-program-gets-full-meta-marketin
 - 2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions
+- 2026-12-17-meta-opens-muse-realtime-voice-to-developers-as-voice-become
 - 2026-09-24-meta-connect-muse-gets-video-avatars-email-addresses-mac-con
-- 2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a
 embedding_id: 2026-09-25-meta-opens-early-access-program-for-new-muse-features
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Meta opened an early-access waitlist for the Muse features announced at Connect,
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-meta-muse-opens-early-access-program-gets-full-meta-marketin]] · [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-09-24-meta-connect-muse-gets-video-avatars-email-addresses-mac-con]] · [[2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a]]
+**Related:** [[2026-09-25-meta-muse-opens-early-access-program-gets-full-meta-marketin]] · [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-12-17-meta-opens-muse-realtime-voice-to-developers-as-voice-become]] · [[2026-09-24-meta-connect-muse-gets-video-avatars-email-addresses-mac-con]]
 <!-- graph:end -->

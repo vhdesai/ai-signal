@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr
 - 2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d
+- 2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i
 - 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 - 2026-09-05-ai-agents-in-cyberattacks-target-asian-governments
 embedding_id: 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
@@ -37,5 +38,5 @@ WSJ Pro Cybersecurity describes a Japanese security firm's attribution linking C
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-09-05-ai-agents-in-cyberattacks-target-asian-governments]]
+**Related:** [[2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]] · [[2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-09-05-ai-agents-in-cyberattacks-target-asian-governments]]
 <!-- graph:end -->

@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-18-nvidia-releases-tensorrt-model-connect-in-public-preview
 - 2026-08-29-nvidia-developer-updates-point-to-local-tensorrt-llm-deploym
+- 2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex
 - 2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42
 - 2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus
-- 2026-05-09-nvidia-releases-star-elastic-three-nested-reasoning-models-i
 embedding_id: 2026-08-28-nvidia-tensorrt-model-connect-simplifies-open-model-deployme
 event_name: ''
 ---
@@ -39,5 +39,5 @@ NVIDIA introduced TensorRT Model Connect, an open collection of reference implem
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-18-nvidia-releases-tensorrt-model-connect-in-public-preview]] · [[2026-08-29-nvidia-developer-updates-point-to-local-tensorrt-llm-deploym]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus]] · [[2026-05-09-nvidia-releases-star-elastic-three-nested-reasoning-models-i]]
+**Related:** [[2026-08-18-nvidia-releases-tensorrt-model-connect-in-public-preview]] · [[2026-08-29-nvidia-developer-updates-point-to-local-tensorrt-llm-deploym]] · [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus]]
 <!-- graph:end -->

@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-15-openai-shows-gpt-6-cyber-adapting-an-exploit-live-making-a-h
 - 2026-07-30-google-ai-helped-chrome-fix-1-072-security-bugs-in-two-relea
+- 2026-11-05-openai-releases-gpt-6-cyber-to-vetted-customers-under-a-crit
 embedding_id: 2026-12-11-mozilla-finds-146-firefox-bugs-in-about-three-weeks-using-op
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Mozilla built an agentic workflow around OpenAI’s GPT-6 Cyber that found 146 F
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-15-openai-shows-gpt-6-cyber-adapting-an-exploit-live-making-a-h]] · [[2026-07-30-google-ai-helped-chrome-fix-1-072-security-bugs-in-two-relea]]
+**Related:** [[2026-12-15-openai-shows-gpt-6-cyber-adapting-an-exploit-live-making-a-h]] · [[2026-07-30-google-ai-helped-chrome-fix-1-072-security-bugs-in-two-relea]] · [[2026-11-05-openai-releases-gpt-6-cyber-to-vetted-customers-under-a-crit]]
 <!-- graph:end -->

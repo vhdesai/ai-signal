@@ -28,6 +28,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic
 - 2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia
+- 2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch
 - 2026-10-30-anthropic-s-financing-stack-shows-strain-an-expected-junk-ra
 - 2026-08-14-goldman-sachs-courts-investors-for-nvidia-s-500b-ai-financin
 embedding_id: 2026-12-16-apollo-and-goldman-design-a-tranched-structure-for-nvidia-ch
@@ -43,5 +44,5 @@ Apollo and Goldman Sachs are discussing a structure under Nvidia’s $500 billio
 
 **Entities:** [[Anthropic]] · [[Intel]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]] · [[2026-10-30-anthropic-s-financing-stack-shows-strain-an-expected-junk-ra]] · [[2026-08-14-goldman-sachs-courts-investors-for-nvidia-s-500b-ai-financin]]
+**Related:** [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]] · [[2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch]] · [[2026-10-30-anthropic-s-financing-stack-shows-strain-an-expected-junk-ra]] · [[2026-08-14-goldman-sachs-courts-investors-for-nvidia-s-500b-ai-financin]]
 <!-- graph:end -->

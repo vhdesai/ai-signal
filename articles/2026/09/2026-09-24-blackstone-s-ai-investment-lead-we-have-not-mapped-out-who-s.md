@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing
 - 2026-05-24-ai-capex-is-showing-up-in-the-ig-bond-market-barclays-flags
 - 2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom
-- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
+- 2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces
 embedding_id: 2026-09-24-blackstone-s-ai-investment-lead-we-have-not-mapped-out-who-s
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Jas Khaira, head of Blackstone’s AI-focused investment team, said at The Infor
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-23-blackstone-we-have-not-mapped-out-who-s-going-to-buy-all-the]] · [[2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing]] · [[2026-05-24-ai-capex-is-showing-up-in-the-ig-bond-market-barclays-flags]] · [[2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom]] · [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]]
+**Related:** [[2026-09-23-blackstone-we-have-not-mapped-out-who-s-going-to-buy-all-the]] · [[2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing]] · [[2026-05-24-ai-capex-is-showing-up-in-the-ig-bond-market-barclays-flags]] · [[2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom]] · [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces]]
 <!-- graph:end -->

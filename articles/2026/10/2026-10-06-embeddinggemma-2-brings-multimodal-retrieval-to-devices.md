@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-10-06-google-releases-embeddinggemma-2-a-lightweight-multimodal-em
 - 2026-10-06-google-deepmind-releases-embeddinggemma-2-a-740m-multimodal
 - 2026-10-06-google-expands-gemma-into-multimodal-on-device-retrieval
+- 2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine
 - 2026-06-19-liquid-ai-releases-lfm2-5-embedding-and-colbert-retrieval-mo
-- 2026-09-26-google-research-s-mseb-a-multi-task-benchmark-contract-for-s
 embedding_id: 2026-10-06-embeddinggemma-2-brings-multimodal-retrieval-to-devices
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google released a 740-million-parameter embedding model spanning text, code, ima
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-06-google-releases-embeddinggemma-2-a-lightweight-multimodal-em]] · [[2026-10-06-google-deepmind-releases-embeddinggemma-2-a-740m-multimodal]] · [[2026-10-06-google-expands-gemma-into-multimodal-on-device-retrieval]] · [[2026-06-19-liquid-ai-releases-lfm2-5-embedding-and-colbert-retrieval-mo]] · [[2026-09-26-google-research-s-mseb-a-multi-task-benchmark-contract-for-s]]
+**Related:** [[2026-10-06-google-releases-embeddinggemma-2-a-lightweight-multimodal-em]] · [[2026-10-06-google-deepmind-releases-embeddinggemma-2-a-740m-multimodal]] · [[2026-10-06-google-expands-gemma-into-multimodal-on-device-retrieval]] · [[2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine]] · [[2026-06-19-liquid-ai-releases-lfm2-5-embedding-and-colbert-retrieval-mo]]
 <!-- graph:end -->

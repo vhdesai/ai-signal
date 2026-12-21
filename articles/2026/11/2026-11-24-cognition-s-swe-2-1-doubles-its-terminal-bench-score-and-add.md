@@ -6,7 +6,7 @@ date: '2026-11-24'
 source: Unite.AI
 url_original: https://www.unite.ai/cognition-releases-swe-2-1-with-major-coding-and-cybersecurity-gains/
 url_canonical: https://www.unite.ai/cognition-releases-swe-2-1-with-major-coding-and-cybersecurity-gains/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-11-25_070733_Inbox_Daily AI News Digest - November
   25, 2026.md
 content_hash: bcc5226dee498326c8e89422857ac8498e21028180122734a515dbfc4052e041

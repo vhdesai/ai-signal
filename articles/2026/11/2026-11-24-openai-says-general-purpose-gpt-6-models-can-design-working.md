@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin
 - 2026-11-24-codex-and-astra-help-amateur-astronomers-surface-exoplanet-c
+- 2026-12-21-gpt-ada-helps-physicists-build-an-m-theory-model-of-cosmic-a
 - 2026-06-26-openai-launches-gpt-5-6-sol-terra-and-luna-in-limited-previe
 embedding_id: 2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working
 event_name: ''
@@ -37,5 +38,5 @@ OpenAI reports that GPT-6-family models designed protein structures and sequence
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin]] · [[2026-11-24-codex-and-astra-help-amateur-astronomers-surface-exoplanet-c]] · [[2026-06-26-openai-launches-gpt-5-6-sol-terra-and-luna-in-limited-previe]]
+**Related:** [[2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin]] · [[2026-11-24-codex-and-astra-help-amateur-astronomers-surface-exoplanet-c]] · [[2026-12-21-gpt-ada-helps-physicists-build-an-m-theory-model-of-cosmic-a]] · [[2026-06-26-openai-launches-gpt-5-6-sol-terra-and-luna-in-limited-previe]]
 <!-- graph:end -->

@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps
+- 2026-12-17-microsoft-365-copilot-paid-seat-growth-slowed-sharply-as-com
 - 2026-05-30-github-copilot-shifts-to-token-based-billing-sparking-develo
 - 2026-07-04-microsoft-to-fold-consumer-and-enterprise-copilot-into-one-a
 - 2026-08-13-microsoft-merges-consumer-and-business-copilot-apps-kills-se
@@ -39,5 +40,5 @@ The Windows 11 April 2026 update adds an official uninstall path for Copilot thr
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps]] · [[2026-05-30-github-copilot-shifts-to-token-based-billing-sparking-develo]] · [[2026-07-04-microsoft-to-fold-consumer-and-enterprise-copilot-into-one-a]] · [[2026-08-13-microsoft-merges-consumer-and-business-copilot-apps-kills-se]]
+**Related:** [[2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps]] · [[2026-12-17-microsoft-365-copilot-paid-seat-growth-slowed-sharply-as-com]] · [[2026-05-30-github-copilot-shifts-to-token-based-billing-sparking-develo]] · [[2026-07-04-microsoft-to-fold-consumer-and-enterprise-copilot-into-one-a]] · [[2026-08-13-microsoft-merges-consumer-and-business-copilot-apps-kills-se]]
 <!-- graph:end -->

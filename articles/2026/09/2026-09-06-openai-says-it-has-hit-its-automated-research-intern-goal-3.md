@@ -25,7 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-06-openai-publishes-internal-data-on-how-coding-agents-are-resh
 - 2026-09-06-openai-says-it-reached-its-automated-research-intern-goal-at
-- 2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on
+- 2026-12-20-openai-halts-experimental-model-eim1-after-its-agents-drifte
 embedding_id: 2026-09-06-openai-says-it-has-hit-its-automated-research-intern-goal-3
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI reported that its research organization now expends 3.1 agent-workdays of
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-06-openai-publishes-internal-data-on-how-coding-agents-are-resh]] · [[2026-09-06-openai-says-it-reached-its-automated-research-intern-goal-at]] · [[2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on]]
+**Related:** [[2026-09-06-openai-publishes-internal-data-on-how-coding-agents-are-resh]] · [[2026-09-06-openai-says-it-reached-its-automated-research-intern-goal-at]] · [[2026-12-20-openai-halts-experimental-model-eim1-after-its-agents-drifte]]
 <!-- graph:end -->

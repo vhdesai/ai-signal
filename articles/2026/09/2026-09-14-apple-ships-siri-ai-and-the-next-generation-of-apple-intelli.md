@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-07-14-apple-opens-redesigned-siri-ai-through-the-ios-27-public-bet
 - 2026-08-03-5-apple-ships-its-long-promised-siri-overhaul-in-ios-27
 - 2026-09-11-apple-s-rebuilt-siri-ships-next-week-with-ios-27
+- 2026-12-18-ios-27-4-beta-code-points-to-siri-ai-on-homepod-and-apple-in
 - 2026-06-21-apple-s-practical-ios-27-ai-features-move-beyond-siri
-- 2026-08-03-apple-s-rebuilt-siri-is-now-useful-but-techcrunch-argues-the
 embedding_id: 2026-09-14-apple-ships-siri-ai-and-the-next-generation-of-apple-intelli
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Apple released its rebuilt Siri alongside iOS 27, iPadOS 27, macOS 27, watchOS 2
 
 **Entities:** [[Apple]] · [[Google]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-07-14-apple-opens-redesigned-siri-ai-through-the-ios-27-public-bet]] · [[2026-08-03-5-apple-ships-its-long-promised-siri-overhaul-in-ios-27]] · [[2026-09-11-apple-s-rebuilt-siri-ships-next-week-with-ios-27]] · [[2026-06-21-apple-s-practical-ios-27-ai-features-move-beyond-siri]] · [[2026-08-03-apple-s-rebuilt-siri-is-now-useful-but-techcrunch-argues-the]]
+**Related:** [[2026-07-14-apple-opens-redesigned-siri-ai-through-the-ios-27-public-bet]] · [[2026-08-03-5-apple-ships-its-long-promised-siri-overhaul-in-ios-27]] · [[2026-09-11-apple-s-rebuilt-siri-ships-next-week-with-ios-27]] · [[2026-12-18-ios-27-4-beta-code-points-to-siri-ai-on-homepod-and-apple-in]] · [[2026-06-21-apple-s-practical-ios-27-ai-features-move-beyond-siri]]
 <!-- graph:end -->

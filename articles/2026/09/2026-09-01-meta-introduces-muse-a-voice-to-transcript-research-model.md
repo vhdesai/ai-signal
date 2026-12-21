@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-01-meta-superintelligence-labs-releases-muse-voice-transcribe-i
 - 2026-09-06-meta-s-new-real-time-audio-model-targets-always-listening-ai
 - 2026-09-06-meta-releases-muse-voice-transcribe-for-real-time-streaming
-- 2026-09-06-meta-s-real-time-audio-model-targets-always-listening-assist
+- 2026-12-17-meta-opens-muse-realtime-voice-to-developers-as-voice-become
 embedding_id: 2026-09-01-meta-introduces-muse-a-voice-to-transcript-research-model
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Meta's research division unveiled Muse, a model designed to transcribe and struc
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-06-meta-superintelligence-labs-releases-muse-voice-transcribe]] · [[2026-09-01-meta-superintelligence-labs-releases-muse-voice-transcribe-i]] · [[2026-09-06-meta-s-new-real-time-audio-model-targets-always-listening-ai]] · [[2026-09-06-meta-releases-muse-voice-transcribe-for-real-time-streaming]] · [[2026-09-06-meta-s-real-time-audio-model-targets-always-listening-assist]]
+**Related:** [[2026-09-06-meta-superintelligence-labs-releases-muse-voice-transcribe]] · [[2026-09-01-meta-superintelligence-labs-releases-muse-voice-transcribe-i]] · [[2026-09-06-meta-s-new-real-time-audio-model-targets-always-listening-ai]] · [[2026-09-06-meta-releases-muse-voice-transcribe-for-real-time-streaming]] · [[2026-12-17-meta-opens-muse-realtime-voice-to-developers-as-voice-become]]
 <!-- graph:end -->

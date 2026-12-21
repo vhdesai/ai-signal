@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank
 - 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
+- 2026-12-19-openai-posts-a-claimed-proof-of-the-rank-part-of-the-birch-s
 - 2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh
-- 2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol
-- 2026-09-09-openai-claims-10-000-agent-system-produced-navier-stokes-pro
 embedding_id: 2026-11-25-openai-preprint-claims-the-matrix-multiplication-exponent-is
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A November 24 OpenAI preprint claims matching upper and lower bounds proving tha
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]] · [[2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol]] · [[2026-09-09-openai-claims-10-000-agent-system-produced-navier-stokes-pro]]
+**Related:** [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-12-19-openai-posts-a-claimed-proof-of-the-rank-part-of-the-birch-s]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]]
 <!-- graph:end -->

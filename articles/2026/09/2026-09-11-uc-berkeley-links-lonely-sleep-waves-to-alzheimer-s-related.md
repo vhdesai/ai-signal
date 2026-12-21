@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-05-14-mit-media-lab-researchers-used-eeg-to-measure-cognitive-load
 - 2026-05-02-mit-news-featured-beacon-biosignals-which-is-applying-ai-to
 - 2026-12-09-mit-csail-model-detects-antidepressant-use-from-breathing-me
+- 2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17
 embedding_id: 2026-09-11-uc-berkeley-links-lonely-sleep-waves-to-alzheimer-s-related
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Postdoctoral researcher Omer Sharon and colleagues, working under Matthew Walker
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-17-mit-media-lab-prolonged-llm-use-linked-to-measurable-cogniti]] · [[2026-05-14-mit-media-lab-researchers-used-eeg-to-measure-cognitive-load]] · [[2026-05-02-mit-news-featured-beacon-biosignals-which-is-applying-ai-to]] · [[2026-12-09-mit-csail-model-detects-antidepressant-use-from-breathing-me]]
+**Related:** [[2026-05-17-mit-media-lab-prolonged-llm-use-linked-to-measurable-cogniti]] · [[2026-05-14-mit-media-lab-researchers-used-eeg-to-measure-cognitive-load]] · [[2026-05-02-mit-news-featured-beacon-biosignals-which-is-applying-ai-to]] · [[2026-12-09-mit-csail-model-detects-antidepressant-use-from-breathing-me]] · [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17]]
 <!-- graph:end -->

@@ -31,10 +31,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l
+- 2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding
 - 2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev
 - 2026-08-03-google-deepmind-frames-gemini-robotics-2-as-a-step-toward-ph
 - 2026-05-09-google-deepmind-published-detailed-results-for-alphaevolve-a
-- 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
 embedding_id: 2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l
 event_name: ''
 ---
@@ -48,5 +48,5 @@ Google DeepMind VP of Research Koray Kavukcuoglu, who leads Gemini development, 
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Huawei]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-08-03-google-deepmind-frames-gemini-robotics-2-as-a-step-toward-ph]] · [[2026-05-09-google-deepmind-published-detailed-results-for-alphaevolve-a]] · [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]]
+**Related:** [[2026-11-25-on-deepmind-s-podcast-vp-of-research-koray-kavukcuoglu-who-l]] · [[2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-08-03-google-deepmind-frames-gemini-robotics-2-as-a-step-toward-ph]] · [[2026-05-09-google-deepmind-published-detailed-results-for-alphaevolve-a]]
 <!-- graph:end -->

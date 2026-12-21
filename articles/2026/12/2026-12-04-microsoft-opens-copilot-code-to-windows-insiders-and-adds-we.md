@@ -25,9 +25,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot
 - 2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off
 - 2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app
-- 2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps
 embedding_id: 2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Copilot Code, a new Code tab in the Copilot app on Windows, lets people describe
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]] · [[2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps]]
+**Related:** [[2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot]] · [[2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]]
 <!-- graph:end -->

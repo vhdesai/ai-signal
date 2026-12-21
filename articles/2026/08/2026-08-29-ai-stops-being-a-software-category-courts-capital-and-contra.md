@@ -27,10 +27,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-29-openai-will-terminate-cursor-s-model-access-on-november-12-a
+- 2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con
 - 2026-08-29-openai-to-terminate-cursor-s-model-access-after-spacex-s-60b
 - 2026-08-29-openai-will-reportedly-cut-off-models-for-spacex-owned-curso
 - 2026-08-28-subject-daily-ai-news-digest-august-28-2026
-- 2026-09-05-openai-will-reportedly-cut-off-models-for-spacex-owned-curso
 embedding_id: 2026-08-29-ai-stops-being-a-software-category-courts-capital-and-contra
 event_name: ''
 ---
@@ -44,5 +44,5 @@ The last 24 hours produced almost no new model weights and a great deal of new s
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-08-29-openai-will-terminate-cursor-s-model-access-on-november-12-a]] · [[2026-08-29-openai-to-terminate-cursor-s-model-access-after-spacex-s-60b]] · [[2026-08-29-openai-will-reportedly-cut-off-models-for-spacex-owned-curso]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-09-05-openai-will-reportedly-cut-off-models-for-spacex-owned-curso]]
+**Related:** [[2026-08-29-openai-will-terminate-cursor-s-model-access-on-november-12-a]] · [[2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con]] · [[2026-08-29-openai-to-terminate-cursor-s-model-access-after-spacex-s-60b]] · [[2026-08-29-openai-will-reportedly-cut-off-models-for-spacex-owned-curso]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]]
 <!-- graph:end -->

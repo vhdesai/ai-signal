@@ -1,15 +1,50 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 2150
+member_count: 2185
 ---
 
 # Google
 
-> Auto-generated entity hub. 2150 connected article(s).
+> Auto-generated entity hub. 2185 connected article(s).
 
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-google-opens-antigravity-remote-agents-to-free-tier-users|Google opens Antigravity Remote Agents to free-tier users]]
+- `2026-12-20` [[2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c|The Information expects the AI-driven software sell-off to continue into 2027]]
+- `2026-12-20` [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op|MIT's Andrew Sutherland: all 48 independent checks pass on OpenAI's Lean proof of weak Birch–Swinnerton-Dyer]]
+- `2026-12-20` [[2026-12-20-google-opens-antigravity-remote-agents-to-free-and-plus-user|Google opens Antigravity Remote Agents to free and Plus users]]
+- `2026-12-20` [[2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr|Developers drift from Grok back to Claude inside SpaceX's Grok Build as Google opens Antigravity Remote Agents to free users]]
+- `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
+- `2026-12-19` [[2026-12-19-google-research-s-model-specializer-an-agent-system-that-fin|Google Research's Model Specializer: an agent system that fine-tunes LLMs from a plain-language brief]]
+- `2026-12-19` [[2026-12-19-google-research-s-model-specializer-agents-that-fine-tune-an|Google Research's Model Specializer: agents that fine-tune an LLM from a plain-language brief]]
+- `2026-12-19` [[2026-12-19-google-deepmind-interpretability-lead-neel-nanda-resigns-urg|Google DeepMind interpretability lead Neel Nanda resigns, urging governments to slow AI development]]
+- `2026-12-19` [[2026-12-19-fewer-americans-saw-untrustworthy-sites-in-2024-but-ai-made|Fewer Americans saw untrustworthy sites in 2024 but AI-made ones reached more people, as an AI-ECG model flags leukemia risk]]
+- `2026-12-19` [[2026-12-19-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con|FAA whistleblower says AI rollout is leaving air traffic controllers confused]]
+- `2026-12-19` [[2026-12-19-daily-ai-news-digest-december-19-2026|Daily AI News Digest – December 19, 2026]]
+- `2026-12-19` [[2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a|At least 24 senior safety staff have left OpenAI, Anthropic and Google since June as OpenAI reverses a safety reorganization]]
+- `2026-12-18` [[2026-12-18-stripe-tests-commissions-for-shopping-agents-as-google-walls|Stripe tests commissions for shopping agents as Google walls its ad platforms off from AI agents]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-newsweek-filed-the-suit-in-manhattan-federal-court-on-thursd|Newsweek filed the suit in Manhattan federal court on Thursday, seeking compensation for journalists whose work was used without consent to train ChatGPT models. It follows a Second Circuit ruling that revived news publishers' claims that OpenAI stripped copyright information from their articles before training. Meanwhile, deals like this week's NYT–Google agreement mark the other route publishers are taking: licensing.]]
+- `2026-12-18` [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17|More diverse data lifts AI diagnosis of rare diseases by 17 points as UC Santa Cruz runs an LLM on 2.5 watts]]
+- `2026-12-18` [[2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro|Google's Model Specializer lets experts fine-tune models from a plain-language brief, and Tencent's WorkBuddy adds Qwen4-Max]]
+- `2026-12-18` [[2026-12-18-google-s-gemini-based-proof-system-makes-expert-verified-pro|Google's Gemini-based proof system makes expert-verified progress on decades-old math problems]]
+- `2026-12-18` [[2026-12-18-google-s-gemini-based-multi-agent-system-reports-new-proofs|Google's Gemini-based multi-agent system reports new proofs on long-open math problems]]
+- `2026-12-18` [[2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score|Google launches Gemini Helium, matching Hydrogen's top score with over 40% fewer output tokens]]
+- `2026-12-18` [[2026-12-18-google-launches-gemini-helium-a-cheaper-token-efficient-fron|Google launches Gemini Helium, a cheaper, token-efficient frontier model]]
+- `2026-12-18` [[2026-12-18-google-research-previews-model-specializer-an-agent-that-fin|Google Research previews Model Specializer, an agent that fine-tunes LLMs for non-ML experts]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-17` [[2026-12-17-thinking-machines-opens-a-limited-preview-of-inkling-interac|Thinking Machines opens a limited preview of Inkling Interaction, its real-time model]]
+- `2026-12-17` [[2026-12-17-openai-releases-its-global-post-election-report|OpenAI releases its global post-election report]]
+- `2026-12-17` [[2026-12-17-meta-opens-muse-realtime-voice-to-developers-as-voice-become|Meta opens Muse Realtime Voice to developers as voice becomes a key agent interface]]
+- `2026-12-17` [[2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera|Google.org and Google DeepMind fund lab testing of AI-generated scientific ideas]]
 - `2026-12-17` [[2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv|Google pays a record $1 billion to settle FTC children's-privacy charges and offers schools AI-free Search]]
+- `2026-12-17` [[2026-12-17-google-research-s-green-light-traffic-project-now-active-in|Google Research's Green Light traffic project now active in more than 100 cities]]
+- `2026-12-17` [[2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine|Google DeepMind releases EmbeddingGemma for Biomedicine]]
+- `2026-12-17` [[2026-12-17-ftc-and-justice-department-warn-that-reverse-acquihires-can|FTC and Justice Department warn that "reverse acquihires" can require merger review]]
 - `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-cornell-summit-explores-ai-designed-microbes-for-climate-res|Cornell summit explores AI-designed microbes for climate resilience]]
+- `2026-12-17` [[2026-12-17-cornell-receives-1m-from-google-to-expand-its-ai-thought-sum|Cornell receives $1M from Google to expand its AI "Thought Summits"]]
+- `2026-12-17` [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as|At least 211 leading academics have left for AI companies as a Stanford survey finds most chatbot users benefit]]
 - `2026-12-16` [[2026-12-16-stanford-hai-sets-out-how-to-make-independent-ai-safety-audi|Stanford HAI sets out how to make independent AI safety auditing credible]]
 - `2026-12-16` [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into|Replit buys Cline as Anthropic and Arm extend AI agents into physical devices]]
 - `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]

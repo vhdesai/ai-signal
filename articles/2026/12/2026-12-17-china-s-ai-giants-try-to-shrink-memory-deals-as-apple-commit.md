@@ -31,9 +31,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an
+- 2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c
+- 2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl
 - 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
 - 2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de
-- 2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la
 embedding_id: 2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit
 event_name: ''
 ---
@@ -47,5 +48,5 @@ Alibaba, ByteDance and Tencent are each trying to cut the memory they agreed to 
 
 **Entities:** [[Alibaba]] · [[Apple]] · [[ByteDance]] · [[NVIDIA]] · [[Samsung]] · [[Tencent]] · [[TSMC]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de]] · [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la]]
+**Related:** [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an]] · [[2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c]] · [[2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de]]
 <!-- graph:end -->

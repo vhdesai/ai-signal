@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th
-- 2026-11-24-november-23-2026-reuters
 - 2026-11-13-treasury-points-to-commerce-over-proposed-megaspeed-restrict
+- 2026-12-18-commerce-blacklists-47-entities-as-us-chip-curbs-stall-oored
 - 2026-11-13-malaysia-denies-clearing-megaspeed-checks-for-illegal-chip-r
 - 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
 embedding_id: 2026-11-23-u-s-export-controls-tighten-around-megaspeed-and-regional-co
@@ -37,5 +37,5 @@ Commerce added Singapore-based Megaspeed and six other entities in Singapore, Ma
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th]] · [[2026-11-24-november-23-2026-reuters]] · [[2026-11-13-treasury-points-to-commerce-over-proposed-megaspeed-restrict]] · [[2026-11-13-malaysia-denies-clearing-megaspeed-checks-for-illegal-chip-r]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]]
+**Related:** [[2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th]] · [[2026-11-13-treasury-points-to-commerce-over-proposed-megaspeed-restrict]] · [[2026-12-18-commerce-blacklists-47-entities-as-us-chip-curbs-stall-oored]] · [[2026-11-13-malaysia-denies-clearing-megaspeed-checks-for-illegal-chip-r]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]]
 <!-- graph:end -->

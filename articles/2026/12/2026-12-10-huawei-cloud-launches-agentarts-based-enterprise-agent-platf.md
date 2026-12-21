@@ -6,7 +6,7 @@ date: '2026-12-10'
 source: Unite.AI
 url_original: https://www.unite.ai/huawei-cloud-launches-apac-agent-platforms-and-partner-programs/
 url_canonical: https://www.unite.ai/huawei-cloud-launches-apac-agent-platforms-and-partner-programs/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-10_235959_Generated_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 44df1d6dad9edd60d5d3cc8a68b39be5ad7d7477f6c2d43946a8e152f58f5f74

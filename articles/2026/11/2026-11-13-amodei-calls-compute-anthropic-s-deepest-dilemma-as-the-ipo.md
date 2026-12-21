@@ -26,11 +26,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-13-november-13-2026-wall-street-journal-2
-- 2026-11-17-november-17-2026-business-insider
-- 2026-11-16-november-16-2026-business-insider
+- 2026-11-12-openai-settles-for-15-billion-at-1-25-trillion-as-anthropic
 - 2026-09-14-anthropic-picks-nasdaq-for-potential-ipo
 - 2026-09-14-monday-september-14-2026
+- 2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re
+- 2026-09-14-anthropic-s-517b-compute-book-undercuts-its-own-slowdown-mes
 embedding_id: 2026-11-13-amodei-calls-compute-anthropic-s-deepest-dilemma-as-the-ipo
 event_name: ''
 ---
@@ -44,5 +44,5 @@ In a livestream with Jamie Dimon, Dario Amodei said forecasting how much compute
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-13-november-13-2026-wall-street-journal-2]] · [[2026-11-17-november-17-2026-business-insider]] · [[2026-11-16-november-16-2026-business-insider]] · [[2026-09-14-anthropic-picks-nasdaq-for-potential-ipo]] · [[2026-09-14-monday-september-14-2026]]
+**Related:** [[2026-11-12-openai-settles-for-15-billion-at-1-25-trillion-as-anthropic]] · [[2026-09-14-anthropic-picks-nasdaq-for-potential-ipo]] · [[2026-09-14-monday-september-14-2026]] · [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re]] · [[2026-09-14-anthropic-s-517b-compute-book-undercuts-its-own-slowdown-mes]]
 <!-- graph:end -->

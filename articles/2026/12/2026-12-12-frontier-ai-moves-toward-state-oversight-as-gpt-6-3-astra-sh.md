@@ -28,6 +28,7 @@ related_article_ids:
 - 2026-09-02-frontier-capability-and-frontier-cost-moved-on-the-same-day
 - 2026-09-04-openai-s-gpt-6-astra-rollout-keeps-capability-and-cyber-gove
 - 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
+- 2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con
 embedding_id: 2026-12-12-frontier-ai-moves-toward-state-oversight-as-gpt-6-3-astra-sh
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Executive summary. On Dec. 11, OpenAI launched GPT-6.3 Astra, and governments mo
 
 **Entities:** [[Anthropic]] · [[Huawei]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-02-frontier-capability-and-frontier-cost-moved-on-the-same-day]] · [[2026-09-04-openai-s-gpt-6-astra-rollout-keeps-capability-and-cyber-gove]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]]
+**Related:** [[2026-09-02-frontier-capability-and-frontier-cost-moved-on-the-same-day]] · [[2026-09-04-openai-s-gpt-6-astra-rollout-keeps-capability-and-cyber-gove]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con]]
 <!-- graph:end -->

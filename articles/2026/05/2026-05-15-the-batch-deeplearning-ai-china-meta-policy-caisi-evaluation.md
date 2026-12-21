@@ -45,9 +45,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-14-the-center-for-ai-standards-and-innovation-caisi-under-the-u
+- 2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17
 - 2026-09-06-psychiatry-debates-whether-ai-psychosis-is-a-distinct-diagno
 - 2026-10-19-u-s-orders-deepseek-off-federal-civilian-agency-systems
-- 2026-07-27-china-vows-all-necessary-measures-against-us-ai-sanctions-th
 embedding_id: 2026-05-15-the-batch-deeplearning-ai-china-meta-policy-caisi-evaluation
 event_name: ''
 ---
@@ -61,5 +61,5 @@ This week's edition of The Batch highlights three key AI policy and research thr
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-14-the-center-for-ai-standards-and-innovation-caisi-under-the-u]] · [[2026-09-06-psychiatry-debates-whether-ai-psychosis-is-a-distinct-diagno]] · [[2026-10-19-u-s-orders-deepseek-off-federal-civilian-agency-systems]] · [[2026-07-27-china-vows-all-necessary-measures-against-us-ai-sanctions-th]]
+**Related:** [[2026-05-14-the-center-for-ai-standards-and-innovation-caisi-under-the-u]] · [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17]] · [[2026-09-06-psychiatry-debates-whether-ai-psychosis-is-a-distinct-diagno]] · [[2026-10-19-u-s-orders-deepseek-off-federal-civilian-agency-systems]]
 <!-- graph:end -->

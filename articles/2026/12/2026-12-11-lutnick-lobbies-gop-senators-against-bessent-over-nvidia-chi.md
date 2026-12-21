@@ -22,9 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee
+- 2026-12-18-after-the-lutnick-hearing-a-chip-kill-switch-rule-nvidia-s-b
 - 2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings
 - 2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo
-- 2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat
+- 2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg
 embedding_id: 2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Commerce Secretary Howard Lutnick has hired outside advisers and has been callin
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee]] · [[2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings]] · [[2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo]] · [[2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat]]
+**Related:** [[2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee]] · [[2026-12-18-after-the-lutnick-hearing-a-chip-kill-switch-rule-nvidia-s-b]] · [[2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings]] · [[2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo]] · [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg]]
 <!-- graph:end -->

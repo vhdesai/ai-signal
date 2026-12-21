@@ -30,9 +30,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-17-daily-ai-news-digest-december-17-2026
 - 2026-12-05-daily-ai-news-digest-december-5-2026
+- 2026-12-21-daily-ai-news-digest-december-21-2026
+- 2026-12-19-daily-ai-news-digest-december-19-2026
 - 2026-12-07-subject-daily-ai-news-digest-december-7-2026
-- 2026-12-06-daily-ai-news-digest-december-6-2026
-- 2026-12-08-subject-daily-ai-news-digest-december-8-2026
 embedding_id: 2026-12-14-daily-ai-news-digest-december-14-2026
 event_name: ''
 ---
@@ -46,5 +46,5 @@ A quieter Sunday news cycle was dominated by AI governance. Anthropic CEO Dario 
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-17-daily-ai-news-digest-december-17-2026]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]] · [[2026-12-07-subject-daily-ai-news-digest-december-7-2026]] · [[2026-12-06-daily-ai-news-digest-december-6-2026]] · [[2026-12-08-subject-daily-ai-news-digest-december-8-2026]]
+**Related:** [[2026-12-17-daily-ai-news-digest-december-17-2026]] · [[2026-12-05-daily-ai-news-digest-december-5-2026]] · [[2026-12-21-daily-ai-news-digest-december-21-2026]] · [[2026-12-19-daily-ai-news-digest-december-19-2026]] · [[2026-12-07-subject-daily-ai-news-digest-december-7-2026]]
 <!-- graph:end -->

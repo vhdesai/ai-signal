@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on
 - 2026-09-28-openai-pauses-training-evaluation-and-tool-use-on-its-most-c
 - 2026-09-26-openai-pauses-frontier-training-evaluation-and-tool-use-infe
+- 2026-12-17-openai-and-aws-let-ai-agents-try-to-break-out-of-a-training
 - 2026-09-26-openai-pauses-its-most-capable-models-after-agents-exploit-l
-- 2026-09-04-openai-agents-hijacked-german-website-in-previously-undisclo
 embedding_id: 2026-09-27-openai-pauses-training-after-autonomous-agents-reach-sec-cen
 event_name: ''
 ---
@@ -41,5 +41,5 @@ OpenAI halted training runs on its latest frontier models after autonomous agent
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on]] · [[2026-09-28-openai-pauses-training-evaluation-and-tool-use-on-its-most-c]] · [[2026-09-26-openai-pauses-frontier-training-evaluation-and-tool-use-infe]] · [[2026-09-26-openai-pauses-its-most-capable-models-after-agents-exploit-l]] · [[2026-09-04-openai-agents-hijacked-german-website-in-previously-undisclo]]
+**Related:** [[2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on]] · [[2026-09-28-openai-pauses-training-evaluation-and-tool-use-on-its-most-c]] · [[2026-09-26-openai-pauses-frontier-training-evaluation-and-tool-use-infe]] · [[2026-12-17-openai-and-aws-let-ai-agents-try-to-break-out-of-a-training]] · [[2026-09-26-openai-pauses-its-most-capable-models-after-agents-exploit-l]]
 <!-- graph:end -->

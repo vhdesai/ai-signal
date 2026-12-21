@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen
 - 2026-12-11-congressional-gridlock-threatens-bipartisan-ai-chip-safeguar
+- 2026-12-20-house-votes-today-on-ai-chip-export-bills-after-unanimous-se
+- 2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe
 - 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
-- 2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing
-- 2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act
 embedding_id: 2026-12-10-house-vote-failure-imperils-ai-chip-export-curbs-in-defense
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The House voted 197-224 on Thursday against advancing the annual National Defens
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen]] · [[2026-12-11-congressional-gridlock-threatens-bipartisan-ai-chip-safeguar]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing]] · [[2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act]]
+**Related:** [[2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen]] · [[2026-12-11-congressional-gridlock-threatens-bipartisan-ai-chip-safeguar]] · [[2026-12-20-house-votes-today-on-ai-chip-export-bills-after-unanimous-se]] · [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]]
 <!-- graph:end -->

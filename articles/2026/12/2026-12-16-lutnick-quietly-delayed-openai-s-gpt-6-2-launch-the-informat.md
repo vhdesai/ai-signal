@@ -27,8 +27,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 - 2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as
+- 2026-12-18-after-the-lutnick-hearing-a-chip-kill-switch-rule-nvidia-s-b
 - 2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi
-- 2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt
 embedding_id: 2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Commerce Secretary Howard Lutnick raised concerns late in pre-release review abo
 
 **Entities:** [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]] · [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt]]
+**Related:** [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]] · [[2026-12-18-after-the-lutnick-hearing-a-chip-kill-switch-rule-nvidia-s-b]] · [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]]
 <!-- graph:end -->

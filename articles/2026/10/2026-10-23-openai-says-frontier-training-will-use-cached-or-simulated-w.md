@@ -27,9 +27,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-23-openai-says-frontier-training-will-use-cached-simulated-web
 - 2026-10-23-openai-separates-frontier-training-from-the-live-web
+- 2026-12-17-openai-and-aws-let-ai-agents-try-to-break-out-of-a-training
 - 2026-08-21-openai-slows-frontier-training-and-adds-safeguards-after-hug
 - 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
-- 2026-08-10-openai-tightens-controls-on-astra-after-it-could-not-rule-ou
 embedding_id: 2026-10-23-openai-says-frontier-training-will-use-cached-or-simulated-w
 event_name: ''
 ---
@@ -43,5 +43,5 @@ TechCrunch reports OpenAI said it will stop training frontier models directly on
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-23-openai-says-frontier-training-will-use-cached-simulated-web]] · [[2026-10-23-openai-separates-frontier-training-from-the-live-web]] · [[2026-08-21-openai-slows-frontier-training-and-adds-safeguards-after-hug]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-08-10-openai-tightens-controls-on-astra-after-it-could-not-rule-ou]]
+**Related:** [[2026-10-23-openai-says-frontier-training-will-use-cached-simulated-web]] · [[2026-10-23-openai-separates-frontier-training-from-the-live-web]] · [[2026-12-17-openai-and-aws-let-ai-agents-try-to-break-out-of-a-training]] · [[2026-08-21-openai-slows-frontier-training-and-adds-safeguards-after-hug]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]]
 <!-- graph:end -->

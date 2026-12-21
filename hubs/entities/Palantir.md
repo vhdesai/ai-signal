@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Palantir
-member_count: 277
+member_count: 280
 ---
 
 # Palantir
 
-> Auto-generated entity hub. 277 connected article(s).
+> Auto-generated entity hub. 280 connected article(s).
 
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
 - `2026-12-15` [[2026-12-15-palantir-makes-its-agent-sdk-generally-available-and-expands|Palantir makes its Agent SDK generally available and expands its Zeta Global partnership]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
 - `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]

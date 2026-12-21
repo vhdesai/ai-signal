@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-for-a
 - 2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha
 - 2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-decision-mo
+- 2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score
 - 2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci
-- 2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for
 embedding_id: 2026-12-15-google-and-nvidia-launch-decision-models-that-score-options
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Gemini Decision 2 takes text, images, audio, video or PDFs plus a fixed set of a
 
 **Entities:** [[Google]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-for-a]] · [[2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha]] · [[2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-decision-mo]] · [[2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci]] · [[2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for]]
+**Related:** [[2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-for-a]] · [[2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha]] · [[2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-decision-mo]] · [[2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score]] · [[2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci]]
 <!-- graph:end -->

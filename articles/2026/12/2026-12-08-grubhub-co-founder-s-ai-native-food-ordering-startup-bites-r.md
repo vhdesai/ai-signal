@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-zoox-co-founder-s-hyprlabs-unveils-roobot-delivery-robot-wit
 - 2026-08-11-river-ai-raises-1-1-billion-two-months-after-launch
 - 2026-10-12-ambi-raises-26m-for-an-always-listening-ai-assistant
 - 2026-08-13-openai-and-anthropic-data-demand-turns-startups-slack-thread
 - 2026-09-25-ricursive-intelligence-ex-alphachip-leads-raise-335m-to-have
-- 2026-06-18-snap-spins-off-ai-video-team-into-dotmo-due-to-costs
 embedding_id: 2026-12-08-grubhub-co-founder-s-ai-native-food-ordering-startup-bites-r
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Bites, an AI-native food ordering platform that connects consumers directly with
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-11-river-ai-raises-1-1-billion-two-months-after-launch]] · [[2026-10-12-ambi-raises-26m-for-an-always-listening-ai-assistant]] · [[2026-08-13-openai-and-anthropic-data-demand-turns-startups-slack-thread]] · [[2026-09-25-ricursive-intelligence-ex-alphachip-leads-raise-335m-to-have]] · [[2026-06-18-snap-spins-off-ai-video-team-into-dotmo-due-to-costs]]
+**Related:** [[2026-12-11-zoox-co-founder-s-hyprlabs-unveils-roobot-delivery-robot-wit]] · [[2026-08-11-river-ai-raises-1-1-billion-two-months-after-launch]] · [[2026-10-12-ambi-raises-26m-for-an-always-listening-ai-assistant]] · [[2026-08-13-openai-and-anthropic-data-demand-turns-startups-slack-thread]] · [[2026-09-25-ricursive-intelligence-ex-alphachip-leads-raise-335m-to-have]]
 <!-- graph:end -->

@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-19-new-york-governor-vetoes-ai-workforce-reporting-and-newsroom
+- 2026-12-20-new-york-gov-hochul-vetoes-ai-bills-on-newsrooms-and-workfor
 - 2026-05-10-us-state-ai-legislation-surpasses-1-561-bills-across-45-stat
 - 2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove
-- 2026-06-08-new-york-legislature-passes-landmark-ai-generated-news-discl
-- 2026-12-11-new-jersey-advances-bill-to-fine-ai-companies-up-to-5-millio
 embedding_id: 2026-12-09-new-york-uses-claude-assisted-review-to-flag-516-state-rules
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Governor Kathy Hochul released a report on December 9 saying an AI-assisted swee
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-10-us-state-ai-legislation-surpasses-1-561-bills-across-45-stat]] · [[2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove]] · [[2026-06-08-new-york-legislature-passes-landmark-ai-generated-news-discl]] · [[2026-12-11-new-jersey-advances-bill-to-fine-ai-companies-up-to-5-millio]]
+**Related:** [[2026-12-19-new-york-governor-vetoes-ai-workforce-reporting-and-newsroom]] · [[2026-12-20-new-york-gov-hochul-vetoes-ai-bills-on-newsrooms-and-workfor]] · [[2026-05-10-us-state-ai-legislation-surpasses-1-561-bills-across-45-stat]] · [[2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove]]
 <!-- graph:end -->

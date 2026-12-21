@@ -1,14 +1,33 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1204
+member_count: 1223
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1204 connected article(s).
+> Auto-generated entity hub. 1223 connected article(s).
 
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-20` [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op|MIT's Andrew Sutherland: all 48 independent checks pass on OpenAI's Lean proof of weak Birch–Swinnerton-Dyer]]
+- `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
+- `2026-12-19` [[2026-12-19-meta-will-use-summaries-of-muse-chats-to-personalize-faceboo|Meta will use summaries of Muse chats to personalize Facebook and Instagram ads, on by default for new users]]
+- `2026-12-19` [[2026-12-19-daily-ai-news-digest-december-19-2026|Daily AI News Digest – December 19, 2026]]
+- `2026-12-18` [[2026-12-18-stripe-tests-commissions-for-shopping-agents-as-google-walls|Stripe tests commissions for shopping agents as Google walls its ad platforms off from AI agents]]
+- `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
+- `2026-12-18` [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17|More diverse data lifts AI diagnosis of rare diseases by 17 points as UC Santa Cruz runs an LLM on 2.5 watts]]
+- `2026-12-18` [[2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable|Meta's Muse Glimmer 1.5 and Nvidia's Cascade-3 push capable open models onto a single GPU]]
+- `2026-12-18` [[2026-12-18-meta-open-sources-muse-glimmer-1-5-a-30b-multimodal-model-fo|Meta open-sources Muse Glimmer 1.5, a 30B multimodal model for a single consumer GPU]]
+- `2026-12-18` [[2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score|Google launches Gemini Helium, matching Hydrogen's top score with over 40% fewer output tokens]]
+- `2026-12-18` [[2026-12-18-google-launches-gemini-helium-a-cheaper-token-efficient-fron|Google launches Gemini Helium, a cheaper, token-efficient frontier model]]
+- `2026-12-18` [[2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h|AI-driven attacks hit unemployment systems in 17 states as HSBC blocks AI agents from customer accounts]]
+- `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-17` [[2026-12-17-voice-becomes-the-new-agent-battleground-as-thinking-machine|Voice becomes the new agent battleground as Thinking Machines, Meta and Anthropic ship real-time voice tools]]
+- `2026-12-17` [[2026-12-17-openai-releases-its-global-post-election-report|OpenAI releases its global post-election report]]
+- `2026-12-17` [[2026-12-17-meta-plans-muse-for-enterprise-for-the-first-half-of-2027|Meta plans "Muse for Enterprise" for the first half of 2027]]
+- `2026-12-17` [[2026-12-17-meta-opens-muse-realtime-voice-to-developers-as-voice-become|Meta opens Muse Realtime Voice to developers as voice becomes a key agent interface]]
 - `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
+- `2026-12-17` [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as|At least 211 leading academics have left for AI companies as a Stanford survey finds most chatbot users benefit]]
 - `2026-12-17` [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint|Amazon and Microsoft join the White House Accord on Superintelligence]]
 - `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
 - `2026-12-16` [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet|Microsoft and Amazon join the White House voluntary AI safety accord]]

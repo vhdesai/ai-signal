@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-19-stanford-and-ut-austin-study-fewer-americans-visit-untrustwo
 - 2026-10-29-carnegie-mellon-to-host-hugging-face-protostar-challenge-on
 - 2026-11-10-advertisers-say-ai-chatbots-are-starting-to-dent-google-s-22
-- 2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m
 embedding_id: 2026-10-29-carnegie-mellon-researchers-analyzed-14-581-facebook-ad-post
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Carnegie Mellon researchers analyzed 14,581 Facebook ad posts from 310 pages lin
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-29-carnegie-mellon-to-host-hugging-face-protostar-challenge-on]] · [[2026-11-10-advertisers-say-ai-chatbots-are-starting-to-dent-google-s-22]] · [[2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m]]
+**Related:** [[2026-12-19-stanford-and-ut-austin-study-fewer-americans-visit-untrustwo]] · [[2026-10-29-carnegie-mellon-to-host-hugging-face-protostar-challenge-on]] · [[2026-11-10-advertisers-say-ai-chatbots-are-starting-to-dent-google-s-22]]
 <!-- graph:end -->

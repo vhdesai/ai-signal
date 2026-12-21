@@ -5,7 +5,7 @@ date: '2026-09-21'
 source: explainx.ai
 url_original: https://explainx.ai/blog/google-ax-agentic-orchestrator-kubernetes-2026
 url_canonical: https://explainx.ai/blog/google-ax-agentic-orchestrator-kubernetes-2026
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-09-21_060600_Inbox_Daily AI News Digest - September
   21, 2026.md
 content_hash: 85170ffe8bb4d5343a5da808e07502c4c6c85457e30df4d5f879f3d440556bf7
@@ -23,7 +23,6 @@ related_article_ids:
 - 2026-09-21-google-publishes-ax-an-open-agentic-orchestrator-for-kuberne
 - 2026-09-20-google-publishes-ax-an-apache-2-0-agentic-orchestrator-for-k
 - 2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb
-- 2026-11-09-november-9-2026-marktechpost
 embedding_id: 2026-09-21-google-open-sources-ax-an-agentic-orchestrator-for-kubernete
 event_name: ''
 ---
@@ -37,5 +36,5 @@ AX — “Agent Executor” — spent Monday at the top of Hacker News as Google
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-21-google-publishes-ax-an-open-agentic-orchestrator-for-kuberne]] · [[2026-09-20-google-publishes-ax-an-apache-2-0-agentic-orchestrator-for-k]] · [[2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb]] · [[2026-11-09-november-9-2026-marktechpost]]
+**Related:** [[2026-09-21-google-publishes-ax-an-open-agentic-orchestrator-for-kuberne]] · [[2026-09-20-google-publishes-ax-an-apache-2-0-agentic-orchestrator-for-k]] · [[2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb]]
 <!-- graph:end -->

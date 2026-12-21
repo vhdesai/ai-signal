@@ -25,6 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-03-coreweave-tightens-pricing-on-4-3b-meta-backed-gpu-loan-as-o
 - 2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge
+- 2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo
 - 2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru
 embedding_id: 2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba
 event_name: ''
@@ -39,5 +40,5 @@ CoreWeave cut pricing on a $4.3 billion investment-grade loan backed by AI chips
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-03-coreweave-tightens-pricing-on-4-3b-meta-backed-gpu-loan-as-o]] · [[2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge]] · [[2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru]]
+**Related:** [[2026-12-03-coreweave-tightens-pricing-on-4-3b-meta-backed-gpu-loan-as-o]] · [[2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge]] · [[2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo]] · [[2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru]]
 <!-- graph:end -->

@@ -25,6 +25,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo
 - 2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates
 - 2026-08-16-nvidia-s-500b-vendor-financing-draws-investor-scrutiny-as-ba
 - 2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru
@@ -41,5 +42,5 @@ The Wall Street Journal says alarm bells are ringing across the AI build-out: An
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates]] · [[2026-08-16-nvidia-s-500b-vendor-financing-draws-investor-scrutiny-as-ba]] · [[2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru]]
+**Related:** [[2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo]] · [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates]] · [[2026-08-16-nvidia-s-500b-vendor-financing-draws-investor-scrutiny-as-ba]] · [[2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru]]
 <!-- graph:end -->

@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web
 - 2026-11-23-u-s-export-controls-tighten-around-megaspeed-and-regional-co
-- 2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia
-- 2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs
+- 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
+- 2026-12-18-commerce-blacklists-47-entities-as-us-chip-curbs-stall-oored
 embedding_id: 2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Commerce Department added Singapore-based Megaspeed and six other entities i
 
 **Entities:** [[Alibaba]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]] · [[2026-11-23-u-s-export-controls-tighten-around-megaspeed-and-regional-co]] · [[2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia]] · [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs]]
+**Related:** [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]] · [[2026-11-23-u-s-export-controls-tighten-around-megaspeed-and-regional-co]] · [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-12-18-commerce-blacklists-47-entities-as-us-chip-curbs-stall-oored]]
 <!-- graph:end -->

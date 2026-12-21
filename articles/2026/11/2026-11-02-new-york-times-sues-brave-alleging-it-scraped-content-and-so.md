@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-03-copyright-pressure-moves-down-the-ai-supply-chain-eu-adviser
+- 2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics
 - 2026-05-31-ai-regulation-fractures-on-three-fronts-cnn-sues-perplexity
 - 2026-08-29-music-publishers-anthropic-lawsuit-escalates-training-data-l
-- 2026-08-30-business-insider-reported-that-sony-and-warner-chappell-accu
 embedding_id: 2026-11-02-new-york-times-sues-brave-alleging-it-scraped-content-and-so
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The lawsuit, filed in federal court in Manhattan, alleges that Brave built an in
 
 **Entities:** [[Anthropic]] · [[Cohere]] · [[Mistral]] · [[Perplexity]] · [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-03-copyright-pressure-moves-down-the-ai-supply-chain-eu-adviser]] · [[2026-05-31-ai-regulation-fractures-on-three-fronts-cnn-sues-perplexity]] · [[2026-08-29-music-publishers-anthropic-lawsuit-escalates-training-data-l]] · [[2026-08-30-business-insider-reported-that-sony-and-warner-chappell-accu]]
+**Related:** [[2026-11-03-copyright-pressure-moves-down-the-ai-supply-chain-eu-adviser]] · [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics]] · [[2026-05-31-ai-regulation-fractures-on-three-fronts-cnn-sues-perplexity]] · [[2026-08-29-music-publishers-anthropic-lawsuit-escalates-training-data-l]]
 <!-- graph:end -->

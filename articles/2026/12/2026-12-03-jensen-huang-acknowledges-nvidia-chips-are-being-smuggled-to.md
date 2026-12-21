@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a
 - 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
 - 2026-06-08-nvidia-ceo-declines-senate-testimony-on-ai-china-and-exports
+- 2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg
 - 2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit
-- 2026-12-01-december-1-2026-the-information
 embedding_id: 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Testifying for more than three hours before the Senate Banking Committee, Nvidia
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-06-08-nvidia-ceo-declines-senate-testimony-on-ai-china-and-exports]] · [[2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit]] · [[2026-12-01-december-1-2026-the-information]]
+**Related:** [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-06-08-nvidia-ceo-declines-senate-testimony-on-ai-china-and-exports]] · [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg]] · [[2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit]]
 <!-- graph:end -->

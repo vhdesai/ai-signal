@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-30-business-insider-reported-that-sony-and-warner-chappell-accu
+- 2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics
 - 2026-08-29-sony-music-and-warner-sue-anthropic-alleging-brazen-campaign
 - 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-song-lyric
 - 2026-08-31-sony-music-publishing-and-warner-chappell-sue-anthropic-over
-- 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co
 embedding_id: 2026-08-29-music-publishers-anthropic-lawsuit-escalates-training-data-l
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Axios reported that music publishers sued Anthropic, alleging blatant theft of c
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-08-30-business-insider-reported-that-sony-and-warner-chappell-accu]] · [[2026-08-29-sony-music-and-warner-sue-anthropic-alleging-brazen-campaign]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-song-lyric]] · [[2026-08-31-sony-music-publishing-and-warner-chappell-sue-anthropic-over]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]]
+**Related:** [[2026-08-30-business-insider-reported-that-sony-and-warner-chappell-accu]] · [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics]] · [[2026-08-29-sony-music-and-warner-sue-anthropic-alleging-brazen-campaign]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-song-lyric]] · [[2026-08-31-sony-music-publishing-and-warner-chappell-sue-anthropic-over]]
 <!-- graph:end -->

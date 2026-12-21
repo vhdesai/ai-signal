@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-09-11-openai-pulls-caltech-mathathon-sponsorship-amid-navier-stoke
 - 2026-10-13-openai-withdraws-three-ai-mathematics-papers-over-proof-erro
 - 2026-10-08-mathematicians-call-for-openai-boycott-after-ai-generated-pr
-- 2026-07-13-stop-the-ai-race-protesters-march-on-openai-anthropic-and-de
+- 2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie
 embedding_id: 2026-09-14-openai-pulls-1m-sponsorship-of-caltech-ai-maths-contest-afte
 event_name: ''
 ---
@@ -42,5 +42,5 @@ OpenAI withdrew its $1 million sponsorship of a student-run AI mathematics event
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai]] · [[2026-09-11-openai-pulls-caltech-mathathon-sponsorship-amid-navier-stoke]] · [[2026-10-13-openai-withdraws-three-ai-mathematics-papers-over-proof-erro]] · [[2026-10-08-mathematicians-call-for-openai-boycott-after-ai-generated-pr]] · [[2026-07-13-stop-the-ai-race-protesters-march-on-openai-anthropic-and-de]]
+**Related:** [[2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai]] · [[2026-09-11-openai-pulls-caltech-mathathon-sponsorship-amid-navier-stoke]] · [[2026-10-13-openai-withdraws-three-ai-mathematics-papers-over-proof-erro]] · [[2026-10-08-mathematicians-call-for-openai-boycott-after-ai-generated-pr]] · [[2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie]]
 <!-- graph:end -->

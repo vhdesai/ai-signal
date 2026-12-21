@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy
 - 2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su
+- 2026-12-18-newsweek-filed-the-suit-in-manhattan-federal-court-on-thursd
 - 2026-09-02-justice-department-backs-openai-s-fair-use-defense-in-publis
-- 2026-12-04-december-4-2026-reuters
 embedding_id: 2026-12-04-appeals-court-revives-raw-story-and-alternet-s-dmca-suit-aga
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Second Circuit ruled that the publishers plausibly have standing to sue over
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy]] · [[2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su]] · [[2026-09-02-justice-department-backs-openai-s-fair-use-defense-in-publis]] · [[2026-12-04-december-4-2026-reuters]]
+**Related:** [[2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy]] · [[2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su]] · [[2026-12-18-newsweek-filed-the-suit-in-manhattan-federal-court-on-thursd]] · [[2026-09-02-justice-department-backs-openai-s-fair-use-defense-in-publis]]
 <!-- graph:end -->

@@ -1,13 +1,18 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 632
+member_count: 637
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 632 connected article(s).
+> Auto-generated topic hub. 637 connected article(s).
 
+- `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-18` [[2026-12-18-new-u-s-chip-export-rule-stalls-ooredoo-s-indonesian-data-ce|New U.S. chip-export rule stalls Ooredoo's Indonesian data center acquisition]]
+- `2026-12-18` [[2026-12-18-daily-ai-news-digest-december-18-2026|Daily AI News Digest – December 18, 2026]]
+- `2026-12-17` [[2026-12-17-ftc-and-justice-department-warn-that-reverse-acquihires-can|FTC and Justice Department warn that "reverse acquihires" can require merger review]]
+- `2026-12-17` [[2026-12-17-ftc-and-doj-say-reverse-acquihires-can-trigger-merger-review|FTC and DOJ say "reverse acquihires" can trigger merger review]]
 - `2026-12-16` [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into|Replit buys Cline as Anthropic and Arm extend AI agents into physical devices]]
 - `2026-12-16` [[2026-12-16-replit-acquires-cline-its-largest-deal-to-date|Replit acquires Cline, its largest deal to date]]
 - `2026-12-16` [[2026-12-16-replit-acquires-cline-its-largest-acquisition-to-date|Replit acquires Cline, its largest acquisition to date]]

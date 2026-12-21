@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-02-chinese-labs-ship-hydrogen-1-0-for-science-baidu-s-apollo-wo
-- 2026-11-03-november-3-2026-reuters
 - 2026-11-02-deep-principle-releases-hydrogen-1-0-a-753b-open-weight-mode
-- 2026-05-23-nvidia-concedes-china-ai-chip-market-to-huawei-china-races-o
-- 2026-11-05-open-weights-advance-baidu-releases-ernie-5-5-flash-base-as
+- 2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f
+- 2026-12-17-mistral-ships-open-weight-mistral-nano-and-flash-5-pretraine
+- 2026-12-17-mistral-5-flash-and-nano-built-with-nvidia-become-the-top-op
 embedding_id: 2026-11-02-china-ships-hydrogen-1-0-for-science-baidu-s-apollo-world-an
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Hangzhou-based Deep Principle released Hydrogen-1.0, a 753B-parameter MIT-licens
 
 **Entities:** [[Baidu]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-02-chinese-labs-ship-hydrogen-1-0-for-science-baidu-s-apollo-wo]] · [[2026-11-03-november-3-2026-reuters]] · [[2026-11-02-deep-principle-releases-hydrogen-1-0-a-753b-open-weight-mode]] · [[2026-05-23-nvidia-concedes-china-ai-chip-market-to-huawei-china-races-o]] · [[2026-11-05-open-weights-advance-baidu-releases-ernie-5-5-flash-base-as]]
+**Related:** [[2026-11-02-chinese-labs-ship-hydrogen-1-0-for-science-baidu-s-apollo-wo]] · [[2026-11-02-deep-principle-releases-hydrogen-1-0-a-753b-open-weight-mode]] · [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]] · [[2026-12-17-mistral-ships-open-weight-mistral-nano-and-flash-5-pretraine]] · [[2026-12-17-mistral-5-flash-and-nano-built-with-nvidia-become-the-top-op]]
 <!-- graph:end -->

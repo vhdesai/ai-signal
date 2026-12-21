@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding
 - 2026-08-18-survey-85-of-companies-burned-by-an-ai-mistake-are-cutting-h
 - 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
 - 2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability
 - 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
-- 2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r
 embedding_id: 2026-08-07-cambridge-study-human-reviewers-miss-one-third-of-risky-ai-c
 event_name: ''
 ---
@@ -36,5 +36,5 @@ A University of Cambridge study found that human reviewers fail to catch approxi
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-18-survey-85-of-companies-burned-by-an-ai-mistake-are-cutting-h]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-11-24-venturebeat-ai-written-code-increasingly-returns-to-ai-for-r]]
+**Related:** [[2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding]] · [[2026-08-18-survey-85-of-companies-burned-by-an-ai-mistake-are-cutting-h]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]]
 <!-- graph:end -->

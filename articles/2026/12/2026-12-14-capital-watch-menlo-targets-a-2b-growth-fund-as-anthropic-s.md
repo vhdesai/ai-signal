@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion
+- 2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda
 - 2026-07-03-anthropic-taps-freshfields-to-steer-a-potential-trillion-dol
 - 2026-09-12-anjney-midha-s-anthropic-bet-nears-a-trillion-dollar-payoff
 - 2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b
-- 2026-11-17-anthropic-prepares-to-price-its-ipo-above-range-at-a-valuati
 embedding_id: 2026-12-14-capital-watch-menlo-targets-a-2b-growth-fund-as-anthropic-s
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Menlo Ventures filed a Form D for Menlo Inflection V with a $2B target, five mon
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion]] · [[2026-07-03-anthropic-taps-freshfields-to-steer-a-potential-trillion-dol]] · [[2026-09-12-anjney-midha-s-anthropic-bet-nears-a-trillion-dollar-payoff]] · [[2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b]] · [[2026-11-17-anthropic-prepares-to-price-its-ipo-above-range-at-a-valuati]]
+**Related:** [[2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion]] · [[2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda]] · [[2026-07-03-anthropic-taps-freshfields-to-steer-a-potential-trillion-dol]] · [[2026-09-12-anjney-midha-s-anthropic-bet-nears-a-trillion-dollar-payoff]] · [[2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b]]
 <!-- graph:end -->

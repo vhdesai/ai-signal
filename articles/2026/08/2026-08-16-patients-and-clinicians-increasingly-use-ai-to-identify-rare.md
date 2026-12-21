@@ -29,8 +29,8 @@ related_article_ids:
 - 2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-screening
 - 2026-05-27-stanford-health-care-patient-panels-surface-fault-lines-in-h
 - 2026-09-12-healthcare-ai-progress-remains-constrained-by-the-research-t
+- 2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17
 - 2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-tool-past
-- 2026-10-05-nvidia-highlights-ai-startups-targeting-breast-cancer-screen
 embedding_id: 2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Patients, families, doctors, and nurses are turning to AI tools — including ph
 
 **Entities:** [[Arm]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-screening]] · [[2026-05-27-stanford-health-care-patient-panels-surface-fault-lines-in-h]] · [[2026-09-12-healthcare-ai-progress-remains-constrained-by-the-research-t]] · [[2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-tool-past]] · [[2026-10-05-nvidia-highlights-ai-startups-targeting-breast-cancer-screen]]
+**Related:** [[2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-screening]] · [[2026-05-27-stanford-health-care-patient-panels-surface-fault-lines-in-h]] · [[2026-09-12-healthcare-ai-progress-remains-constrained-by-the-research-t]] · [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17]] · [[2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-tool-past]]
 <!-- graph:end -->

@@ -22,8 +22,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex
 - 2026-12-15-google-and-nvidia-launch-decision-models-that-score-options
-- 2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins
 embedding_id: 2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-decision-mo
 event_name: ''
 ---
@@ -37,5 +37,5 @@ NVIDIA's first decision model is an open, customizable 8B model that picks from 
 
 **Entities:** [[NVIDIA]] · [[SAP]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-15-google-and-nvidia-launch-decision-models-that-score-options]] · [[2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins]]
+**Related:** [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex]] · [[2026-12-15-google-and-nvidia-launch-decision-models-that-score-options]]
 <!-- graph:end -->

@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-05-13-microsoft-vp-of-copilot-security-shawn-bice-joins-aws-to-lea
 - 2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server
 - 2026-11-17-consumers-turn-to-chatgpt-claude-and-gemini-over-bank-chatbo
-- 2026-12-08-brex-acquires-seattle-ai-startup-logic-to-build-agents-for-f
+- 2026-12-20-carnegie-mellon-takes-networks-offline-after-a-suspected-ai
 - 2026-12-09-reuters-ipsos-poll-finds-americans-souring-on-nvidia-s-huang
 embedding_id: 2026-12-08-former-x-product-chief-nikita-bier-co-founds-foil-to-detect
 event_name: ''
@@ -37,5 +37,5 @@ Nikita Bier, former head of product at X, is co-founder and adviser of Foil, a n
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-05-13-microsoft-vp-of-copilot-security-shawn-bice-joins-aws-to-lea]] · [[2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server]] · [[2026-11-17-consumers-turn-to-chatgpt-claude-and-gemini-over-bank-chatbo]] · [[2026-12-08-brex-acquires-seattle-ai-startup-logic-to-build-agents-for-f]] · [[2026-12-09-reuters-ipsos-poll-finds-americans-souring-on-nvidia-s-huang]]
+**Related:** [[2026-05-13-microsoft-vp-of-copilot-security-shawn-bice-joins-aws-to-lea]] · [[2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server]] · [[2026-11-17-consumers-turn-to-chatgpt-claude-and-gemini-over-bank-chatbo]] · [[2026-12-20-carnegie-mellon-takes-networks-offline-after-a-suspected-ai]] · [[2026-12-09-reuters-ipsos-poll-finds-americans-souring-on-nvidia-s-huang]]
 <!-- graph:end -->

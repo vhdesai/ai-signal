@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-10-microsoft-ai-data-center-build-out-straining-clean-energy-co
 - 2026-06-18-ai-data-centers-receive-a-government-mandated-fast-lane-to-t
+- 2026-12-17-ferc-approves-gas-pipeline-for-oracle-s-project-jupiter-data
 - 2026-08-14-hyperscaler-natural-gas-bets-may-create-new-ai-data-center-c
 - 2026-07-18-oracle-data-centers-reportedly-face-multibillion-dollar-cost
-- 2026-08-01-techcrunch-reports-that-spacex-is-building-dedicated-power-i
 embedding_id: 2026-10-09-oracle-trucks-natural-gas-to-ai-data-centers-as-pipeline-del
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Quartz reports Oracle is trucking natural gas to AI data centers because pipelin
 
 **Entities:** [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-10-microsoft-ai-data-center-build-out-straining-clean-energy-co]] · [[2026-06-18-ai-data-centers-receive-a-government-mandated-fast-lane-to-t]] · [[2026-08-14-hyperscaler-natural-gas-bets-may-create-new-ai-data-center-c]] · [[2026-07-18-oracle-data-centers-reportedly-face-multibillion-dollar-cost]] · [[2026-08-01-techcrunch-reports-that-spacex-is-building-dedicated-power-i]]
+**Related:** [[2026-05-10-microsoft-ai-data-center-build-out-straining-clean-energy-co]] · [[2026-06-18-ai-data-centers-receive-a-government-mandated-fast-lane-to-t]] · [[2026-12-17-ferc-approves-gas-pipeline-for-oracle-s-project-jupiter-data]] · [[2026-08-14-hyperscaler-natural-gas-bets-may-create-new-ai-data-center-c]] · [[2026-07-18-oracle-data-centers-reportedly-face-multibillion-dollar-cost]]
 <!-- graph:end -->

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai
 - 2026-09-05-pitchbook-factory-robotics-still-needs-more-than-smarter-fou
 - 2026-06-29-embodied-ai-firm-x-square-robot-tops-a-2-8b-valuation-after
-- 2026-08-31-perceptron-ai-launches-isaac-0-5-a-36b-open-weight-embodied
+- 2026-12-21-roadmap-for-ai-foundation-models-in-computational-fluid-dyna
 embedding_id: 2026-09-13-china-s-data-regulator-plans-standards-for-embodied-ai-train
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Next Web reported that China's National Data Administration plans to develop
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai]] · [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-09-05-pitchbook-factory-robotics-still-needs-more-than-smarter-fou]] · [[2026-06-29-embodied-ai-firm-x-square-robot-tops-a-2-8b-valuation-after]] · [[2026-08-31-perceptron-ai-launches-isaac-0-5-a-36b-open-weight-embodied]]
+**Related:** [[2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai]] · [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-09-05-pitchbook-factory-robotics-still-needs-more-than-smarter-fou]] · [[2026-06-29-embodied-ai-firm-x-square-robot-tops-a-2-8b-valuation-after]] · [[2026-12-21-roadmap-for-ai-foundation-models-in-computational-fluid-dyna]]
 <!-- graph:end -->

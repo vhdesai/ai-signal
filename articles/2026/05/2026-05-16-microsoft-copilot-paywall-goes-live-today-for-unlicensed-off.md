@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-04-16-as-of-yesterday-microsoft-removed-free-copilot-chat-access-f
 - 2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps
 - 2026-05-25-microsoft-copilot-multi-model-story-and-agent-365-take-shape
+- 2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot
 - 2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365
-- 2026-12-04-december-4-2026-thurrott
 embedding_id: 2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Effective today, Microsoft 365 Copilot Chat is no longer available inside Word, 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-16-as-of-yesterday-microsoft-removed-free-copilot-chat-access-f]] · [[2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps]] · [[2026-05-25-microsoft-copilot-multi-model-story-and-agent-365-take-shape]] · [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365]] · [[2026-12-04-december-4-2026-thurrott]]
+**Related:** [[2026-04-16-as-of-yesterday-microsoft-removed-free-copilot-chat-access-f]] · [[2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps]] · [[2026-05-25-microsoft-copilot-multi-model-story-and-agent-365-take-shape]] · [[2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot]] · [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365]]
 <!-- graph:end -->

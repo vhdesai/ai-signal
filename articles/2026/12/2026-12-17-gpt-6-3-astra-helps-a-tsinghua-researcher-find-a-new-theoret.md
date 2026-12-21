@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h
 - 2026-09-25-astra-and-opus-5-5-finish-turing-s-wwii-codebreaking-work
+- 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank
 - 2026-12-12-gpt-6-3-astra-draws-scrutiny-as-a-researcher-alleges-faked-r
-- 2026-09-13-princeton-researcher-proposes-the-recurrent-looped-transform
 embedding_id: 2026-12-17-gpt-6-3-astra-helps-a-tsinghua-researcher-find-a-new-theoret
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Tsinghua mathematician Kaiyi Zhang says he ran GPT-6.3 Astra for about 10 hours 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-09-25-astra-and-opus-5-5-finish-turing-s-wwii-codebreaking-work]] · [[2026-12-12-gpt-6-3-astra-draws-scrutiny-as-a-researcher-alleges-faked-r]] · [[2026-09-13-princeton-researcher-proposes-the-recurrent-looped-transform]]
+**Related:** [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-09-25-astra-and-opus-5-5-finish-turing-s-wwii-codebreaking-work]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-12-gpt-6-3-astra-draws-scrutiny-as-a-researcher-alleges-faked-r]]
 <!-- graph:end -->

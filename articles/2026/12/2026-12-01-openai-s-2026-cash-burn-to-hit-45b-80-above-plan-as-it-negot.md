@@ -26,9 +26,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-01-openai-s-cash-burn-is-set-to-hit-45-billion-this-year-as-it
-- 2026-12-02-december-1-2026-the-information
 - 2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan
 - 2026-09-18-ft-openai-forecasts-280b-in-cumulative-cash-burn-through-203
+- 2026-12-20-openai-faces-tougher-terms-from-lenders-amid-creditworthines
 - 2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen
 embedding_id: 2026-12-01-openai-s-2026-cash-burn-to-hit-45b-80-above-plan-as-it-negot
 event_name: ''
@@ -43,5 +43,5 @@ The Information reports OpenAI is on track to burn $45 billion this year, versus
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-01-openai-s-cash-burn-is-set-to-hit-45-billion-this-year-as-it]] · [[2026-12-02-december-1-2026-the-information]] · [[2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan]] · [[2026-09-18-ft-openai-forecasts-280b-in-cumulative-cash-burn-through-203]] · [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen]]
+**Related:** [[2026-12-01-openai-s-cash-burn-is-set-to-hit-45-billion-this-year-as-it]] · [[2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan]] · [[2026-09-18-ft-openai-forecasts-280b-in-cumulative-cash-burn-through-203]] · [[2026-12-20-openai-faces-tougher-terms-from-lenders-amid-creditworthines]] · [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen]]
 <!-- graph:end -->

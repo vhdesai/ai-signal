@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c
 - 2026-05-27-snowflake-jumps-35-as-it-shows-immunity-to-the-saas-pocalyps
 - 2026-07-31-big-tech-earnings-diverge-on-ai-amazon-rallies-11-apple-fall
 - 2026-06-10-oracle-s-ai-cloud-surge-is-offset-by-software-weakness
 - 2026-04-23-servicenow-17-ibm-9-as-ai-displacement-commentary-hits-enter
-- 2026-08-28-salesforce-rockets-23-saasaissance-declared-as-software-stoc
 embedding_id: 2026-08-07-atlassian-stock-jumps-35-as-ai-appears-to-expand-not-shrink
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Atlassian shares surged 35% after earnings driven by seat growth in Jira and Con
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-27-snowflake-jumps-35-as-it-shows-immunity-to-the-saas-pocalyps]] · [[2026-07-31-big-tech-earnings-diverge-on-ai-amazon-rallies-11-apple-fall]] · [[2026-06-10-oracle-s-ai-cloud-surge-is-offset-by-software-weakness]] · [[2026-04-23-servicenow-17-ibm-9-as-ai-displacement-commentary-hits-enter]] · [[2026-08-28-salesforce-rockets-23-saasaissance-declared-as-software-stoc]]
+**Related:** [[2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c]] · [[2026-05-27-snowflake-jumps-35-as-it-shows-immunity-to-the-saas-pocalyps]] · [[2026-07-31-big-tech-earnings-diverge-on-ai-amazon-rallies-11-apple-fall]] · [[2026-06-10-oracle-s-ai-cloud-surge-is-offset-by-software-weakness]] · [[2026-04-23-servicenow-17-ibm-9-as-ai-displacement-commentary-hits-enter]]
 <!-- graph:end -->

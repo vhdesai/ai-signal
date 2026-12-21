@@ -22,7 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-29-openai-brings-codex-computer-use-to-windows
 - 2026-05-22-openai-codex-can-now-operate-locked-macs-expanding-autonomou
-- 2026-07-08-microsoft-research-introduces-flint-an-open-source-visualiza
+- 2026-12-20-anthropic-finds-simple-ai-agents-beat-complex-tools-at-catch
 embedding_id: 2026-10-31-vercel-labs-open-sources-agent-desktop-for-cross-os-computer
 event_name: ''
 ---
@@ -35,5 +35,5 @@ agent-desktop is an Apache-2.0 Rust command-line tool that lets an AI agent oper
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-05-29-openai-brings-codex-computer-use-to-windows]] · [[2026-05-22-openai-codex-can-now-operate-locked-macs-expanding-autonomou]] · [[2026-07-08-microsoft-research-introduces-flint-an-open-source-visualiza]]
+**Related:** [[2026-05-29-openai-brings-codex-computer-use-to-windows]] · [[2026-05-22-openai-codex-can-now-operate-locked-macs-expanding-autonomou]] · [[2026-12-20-anthropic-finds-simple-ai-agents-beat-complex-tools-at-catch]]
 <!-- graph:end -->
