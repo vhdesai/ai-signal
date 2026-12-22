@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-chatgpt-s-traffic-rebounds-as-it-holds-more-than-81-of-chatb
 - 2026-08-31-openai-s-chatgpt-advertising-business-reaches-1b-annualized
+- 2026-11-09-chatgpt-still-holds-81-of-ai-chatbot-traffic-graphite-finds
 - 2026-08-27-openai-begins-showing-ads-on-chatgpt-in-india-its-largest-no
 - 2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth
-- 2026-08-25-openai-details-chatgpt-work-agent-strategy-cites-20-million
 embedding_id: 2026-07-29-chatgpt-nears-1-billion-weekly-active-users
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI’s ChatGPT is nearing 1 billion weekly active users, according to intern
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-chatgpt-s-traffic-rebounds-as-it-holds-more-than-81-of-chatb]] · [[2026-08-31-openai-s-chatgpt-advertising-business-reaches-1b-annualized]] · [[2026-08-27-openai-begins-showing-ads-on-chatgpt-in-india-its-largest-no]] · [[2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth]] · [[2026-08-25-openai-details-chatgpt-work-agent-strategy-cites-20-million]]
+**Related:** [[2026-11-09-chatgpt-s-traffic-rebounds-as-it-holds-more-than-81-of-chatb]] · [[2026-08-31-openai-s-chatgpt-advertising-business-reaches-1b-annualized]] · [[2026-11-09-chatgpt-still-holds-81-of-ai-chatbot-traffic-graphite-finds]] · [[2026-08-27-openai-begins-showing-ads-on-chatgpt-in-india-its-largest-no]] · [[2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth]]
 <!-- graph:end -->

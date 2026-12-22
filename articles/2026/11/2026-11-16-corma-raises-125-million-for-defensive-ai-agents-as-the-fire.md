@@ -31,7 +31,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes
-- 2026-08-28-subject-daily-ai-news-digest-august-28-2026
 - 2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak
 - 2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white
 - 2026-08-27-100-companies-call-for-rogue-ai-defense-continued
@@ -48,5 +47,5 @@ Cybersecurity startup Corma raised $125 million at a $1 billion valuation to bui
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[Apple]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak]] · [[2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white]] · [[2026-08-27-100-companies-call-for-rogue-ai-defense-continued]]
+**Related:** [[2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes]] · [[2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak]] · [[2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white]] · [[2026-08-27-100-companies-call-for-rogue-ai-defense-continued]]
 <!-- graph:end -->

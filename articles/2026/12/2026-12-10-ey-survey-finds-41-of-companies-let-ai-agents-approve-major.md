@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-12-10-hpe-study-finds-82-of-enterprises-piloting-agentic-ai-but-on
 - 2026-07-23-survey-says-54-of-enterprises-have-already-had-an-ai-agent-i
 - 2026-12-10-rsa-report-says-ai-agents-have-already-caused-security-incid
+- 2026-12-18-openai-researchers-correctly-identified-their-codex-agents-i
 - 2026-12-12-rsa-survey-finds-nearly-80-of-organizations-cannot-quickly-r
-- 2026-05-14-agentic-cybersecurity-goes-mainstream-93-task-success-report
 embedding_id: 2026-12-10-ey-survey-finds-41-of-companies-let-ai-agents-approve-major
 event_name: ''
 ---
@@ -37,5 +37,5 @@ An EY survey of 1,754 senior leaders at organizations with at least $250 million
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-10-hpe-study-finds-82-of-enterprises-piloting-agentic-ai-but-on]] · [[2026-07-23-survey-says-54-of-enterprises-have-already-had-an-ai-agent-i]] · [[2026-12-10-rsa-report-says-ai-agents-have-already-caused-security-incid]] · [[2026-12-12-rsa-survey-finds-nearly-80-of-organizations-cannot-quickly-r]] · [[2026-05-14-agentic-cybersecurity-goes-mainstream-93-task-success-report]]
+**Related:** [[2026-12-10-hpe-study-finds-82-of-enterprises-piloting-agentic-ai-but-on]] · [[2026-07-23-survey-says-54-of-enterprises-have-already-had-an-ai-agent-i]] · [[2026-12-10-rsa-report-says-ai-agents-have-already-caused-security-incid]] · [[2026-12-18-openai-researchers-correctly-identified-their-codex-agents-i]] · [[2026-12-12-rsa-survey-finds-nearly-80-of-organizations-cannot-quickly-r]]
 <!-- graph:end -->

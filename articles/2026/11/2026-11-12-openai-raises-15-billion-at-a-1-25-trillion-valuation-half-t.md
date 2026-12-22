@@ -26,9 +26,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-12-openai-raises-15b-at-a-1-25-trillion-valuation
 - 2026-11-06-openai-raises-11-billion-at-a-1-25-trillion-valuation-well-b
-- 2026-10-06-nvidia-heads-toward-6t-while-openai-and-anthropic-face-custo
-- 2026-05-22-curated-executive-briefing-on-the-most-significant-developme
 - 2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va
 embedding_id: 2026-11-12-openai-raises-15-billion-at-a-1-25-trillion-valuation-half-t
 event_name: ''
@@ -43,5 +42,5 @@ CNBC's David Faber reported that OpenAI first sought up to $30 billion at a $1.4
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-06-openai-raises-11-billion-at-a-1-25-trillion-valuation-well-b]] · [[2026-10-06-nvidia-heads-toward-6t-while-openai-and-anthropic-face-custo]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]] · [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]]
+**Related:** [[2026-11-12-openai-raises-15b-at-a-1-25-trillion-valuation]] · [[2026-11-06-openai-raises-11-billion-at-a-1-25-trillion-valuation-well-b]] · [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]]
 <!-- graph:end -->

@@ -18,13 +18,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i
-- 2026-06-02-hassabis-companies-have-ai-backwards-on-jobs
-- 2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body
-- 2026-08-06-demis-hassabis-named-alphabet-chief-scientist-koray-kavukcuo
+dedupe_status: duplicate
+canonical_article_id: 2026-12-07-at-mit-demis-hassabis-says-ai-s-speed-is-his-biggest-worry
+related_article_ids: []
 embedding_id: 2026-12-07-demis-hassabis-at-mit-ai-s-commercial-race-is-outpacing-care
 event_name: ''
 ---
@@ -38,5 +34,5 @@ In a conversation with MIT President Sally Kornbluth, the Google DeepMind CEO sa
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i]] · [[2026-06-02-hassabis-companies-have-ai-backwards-on-jobs]] · [[2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body]] · [[2026-08-06-demis-hassabis-named-alphabet-chief-scientist-koray-kavukcuo]]
+**Canonical:** [[2026-12-07-at-mit-demis-hassabis-says-ai-s-speed-is-his-biggest-worry]]
 <!-- graph:end -->

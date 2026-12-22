@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-30-zoominfo-acquires-doubleo-ai-to-make-go-to-market-agents-rel
 - 2026-12-10-cloudflare-s-search-for-agents-gives-websites-a-search-endpo
 - 2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal
 - 2026-12-10-amazon-ses-autonomous-replies-lets-ai-agents-answer-email-co
@@ -36,5 +37,5 @@ ZoomInfo has acquired Lavender, the AI email intelligence company behind an emai
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-12-10-cloudflare-s-search-for-agents-gives-websites-a-search-endpo]] · [[2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal]] · [[2026-12-10-amazon-ses-autonomous-replies-lets-ai-agents-answer-email-co]]
+**Related:** [[2026-09-30-zoominfo-acquires-doubleo-ai-to-make-go-to-market-agents-rel]] · [[2026-12-10-cloudflare-s-search-for-agents-gives-websites-a-search-endpo]] · [[2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal]] · [[2026-12-10-amazon-ses-autonomous-replies-lets-ai-agents-answer-email-co]]
 <!-- graph:end -->

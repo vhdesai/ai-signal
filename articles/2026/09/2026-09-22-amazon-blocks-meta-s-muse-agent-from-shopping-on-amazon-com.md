@@ -22,8 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping
+- 2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
 - 2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com
-- 2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss
 embedding_id: 2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Amazon blocked Meta's Muse agent from making purchases on its storefront, citing
 
 **Entities:** [[Amazon]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com]] · [[2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss]]
+**Related:** [[2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping]] · [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]] · [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com]]
 <!-- graph:end -->

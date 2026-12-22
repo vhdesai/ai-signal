@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-12-jensen-huang-resigns-as-nvidia-ceo-cfo-colette-kress-named-i
 - 2026-11-12-jensen-huang-resigns-as-nvidia-ceo-cfo-colette-kress-steps-i
 - 2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an
 - 2026-11-13-nvidia-startup-funding-faces-uncertainty-after-huang-departu
 - 2026-12-09-nvidia-sets-jensen-huang-s-salary-at-1-and-adds-retention-gr
-- 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs
 embedding_id: 2026-11-12-jensen-huang-resigns-as-nvidia-ceo-cfo-colette-kress-becomes
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Nvidia co-founder Jensen Huang resigned on Thursday, three days after the board 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-12-jensen-huang-resigns-as-nvidia-ceo-cfo-colette-kress-steps-i]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]] · [[2026-11-13-nvidia-startup-funding-faces-uncertainty-after-huang-departu]] · [[2026-12-09-nvidia-sets-jensen-huang-s-salary-at-1-and-adds-retention-gr]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]]
+**Related:** [[2026-11-12-jensen-huang-resigns-as-nvidia-ceo-cfo-colette-kress-named-i]] · [[2026-11-12-jensen-huang-resigns-as-nvidia-ceo-cfo-colette-kress-steps-i]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]] · [[2026-11-13-nvidia-startup-funding-faces-uncertainty-after-huang-departu]] · [[2026-12-09-nvidia-sets-jensen-huang-s-salary-at-1-and-adds-retention-gr]]
 <!-- graph:end -->

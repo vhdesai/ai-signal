@@ -4,14 +4,14 @@ title: 'Nvidia Q1 FY2027 blowout: $81.6B revenue (+85% YoY), data-center revenue
   doubles; Q2 guided +95%'
 date: '2026-05-20'
 source: CNBC  / The Information  · Nvidia
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.cnbc.com/2026/05/20/nvidia-nvda-earnings-report-q1-2027.html
+url_canonical: https://www.cnbc.com/2026/05/20/nvidia-nvda-earnings-report-q1-2027.html
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 4a18f18dfbcd0ae8d2fa204aa609ffc533e255c586b8fece0cdc2f0793c67a74
 normalized_title_hash: eb3b7a2327c6b064
-canonical_url_hash: ''
+canonical_url_hash: d8a25ffe5bd84357
 tags:
 - Breaking
 - Hot

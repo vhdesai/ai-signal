@@ -22,8 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-cerebras-picks-scala-for-its-first-ai-inference-deployment-i
 - 2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center
-- 2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da
+- 2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in
 - 2026-07-09-cerebras-accelerates-european-expansion-with-200mw-of-ai-com
 embedding_id: 2026-12-08-cerebras-signs-scala-data-centers-deal-for-32-5-mw-ai-infere
 event_name: ''
@@ -38,5 +39,5 @@ Cerebras Systems and Scala Data Centers agreed to deploy Cerebras AI inference i
 
 **Entities:** [[Cerebras]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center]] · [[2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da]] · [[2026-07-09-cerebras-accelerates-european-expansion-with-200mw-of-ai-com]]
+**Related:** [[2026-12-07-cerebras-picks-scala-for-its-first-ai-inference-deployment-i]] · [[2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center]] · [[2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in]] · [[2026-07-09-cerebras-accelerates-european-expansion-with-200mw-of-ai-com]]
 <!-- graph:end -->

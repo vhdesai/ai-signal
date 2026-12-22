@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-07-29-thinking-machines-co-founder-lilian-weng-departs-rejoins-ope
 - 2026-07-30-lilian-weng-rejoins-openai-after-co-founding-thinking-machin
 - 2026-06-05-tencent-poaches-former-openai-researcher-as-ai-chief-targets
-- 2026-06-01-openai-stands-up-a-robotics-division-altman-lays-out-humanoi
+- 2026-12-14-talent-shuffle-noam-shazeer-reportedly-joins-openai-chatgpt
 embedding_id: 2026-08-11-xai-co-founder-leaves-to-build-open-source-ai-startup-river
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Igor Babuschkin, a key researcher who previously worked at OpenAI, Google, and x
 
 **Entities:** [[Anthropic]] · [[Google]] · [[NVIDIA]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-07-29-thinking-machines-co-founder-lilian-weng-departs-rejoins-ope]] · [[2026-07-30-lilian-weng-rejoins-openai-after-co-founding-thinking-machin]] · [[2026-06-05-tencent-poaches-former-openai-researcher-as-ai-chief-targets]] · [[2026-06-01-openai-stands-up-a-robotics-division-altman-lays-out-humanoi]]
+**Related:** [[2026-07-29-thinking-machines-co-founder-lilian-weng-departs-rejoins-ope]] · [[2026-07-30-lilian-weng-rejoins-openai-after-co-founding-thinking-machin]] · [[2026-06-05-tencent-poaches-former-openai-researcher-as-ai-chief-targets]] · [[2026-12-14-talent-shuffle-noam-shazeer-reportedly-joins-openai-chatgpt]]
 <!-- graph:end -->

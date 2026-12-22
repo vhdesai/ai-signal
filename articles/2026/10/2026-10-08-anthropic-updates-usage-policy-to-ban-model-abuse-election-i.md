@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-10-08-2026-usage-policy-update
 - 2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely
 - 2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under
-- 2026-08-31-anthropic-publishes-new-alignment-and-security-measures-afte
+- 2026-12-08-anthropic-bans-using-claude-to-develop-new-ways-to-break-enc
 embedding_id: 2026-10-08-anthropic-updates-usage-policy-to-ban-model-abuse-election-i
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic updated its usage policy to prohibit repeated extreme abuse of Claude,
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-08-2026-usage-policy-update]] · [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely]] · [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]] · [[2026-08-31-anthropic-publishes-new-alignment-and-security-measures-afte]]
+**Related:** [[2026-10-08-2026-usage-policy-update]] · [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely]] · [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]] · [[2026-12-08-anthropic-bans-using-claude-to-develop-new-ways-to-break-enc]]
 <!-- graph:end -->

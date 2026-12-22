@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-11-22-openrouter-removes-providers-and-revises-zero-retention-elig
 - 2026-11-22-ai-supply-chain-risk-widens-openrouter-drops-three-inference
 - 2026-12-09-openrouter-report-finds-open-weight-models-now-carry-78-of-i
-- 2026-05-26-model-routing-platform-openrouter-has-closed-a-113m-round-le
+- 2026-12-13-openrouter-82-of-tokens-now-go-to-models-less-than-three-mon
 embedding_id: 2026-11-22-openrouter-off-boards-three-inference-providers-and-pulls-12
 event_name: ''
 ---
@@ -36,5 +36,5 @@ OpenRouter removed three inference providers and made 125 endpoints ineligible f
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-22-openrouter-removes-providers-and-revises-zero-retention-elig]] · [[2026-11-22-ai-supply-chain-risk-widens-openrouter-drops-three-inference]] · [[2026-12-09-openrouter-report-finds-open-weight-models-now-carry-78-of-i]] · [[2026-05-26-model-routing-platform-openrouter-has-closed-a-113m-round-le]]
+**Related:** [[2026-11-22-openrouter-removes-providers-and-revises-zero-retention-elig]] · [[2026-11-22-ai-supply-chain-risk-widens-openrouter-drops-three-inference]] · [[2026-12-09-openrouter-report-finds-open-weight-models-now-carry-78-of-i]] · [[2026-12-13-openrouter-82-of-tokens-now-go-to-models-less-than-three-mon]]
 <!-- graph:end -->

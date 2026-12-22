@@ -21,7 +21,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back
+canonical_article_id: 2026-12-12-former-anthropic-and-openai-safety-researchers-join-encode-t
 related_article_ids: []
 embedding_id: 2026-12-12-former-openai-and-anthropic-safety-staff-join-encode-to-push
 event_name: ''
@@ -36,5 +36,5 @@ Former Anthropic safety researcher Gavin Weinberg and former OpenAI staffer Jasm
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Canonical:** [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back]]
+**Canonical:** [[2026-12-12-former-anthropic-and-openai-safety-researchers-join-encode-t]]
 <!-- graph:end -->

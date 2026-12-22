@@ -23,6 +23,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-22-xai-ships-grok-4-7-at-same-price-with-faster-coding-but-unde
+- 2026-09-21-xai-releases-grok-4-7-at-the-same-2-6-price-as-grok-4-6
 - 2026-09-21-grok-4-7-ships-at-2-6-pricing-but-real-cost-per-task-runs-2
 embedding_id: 2026-09-22-xai-ships-grok-4-7-at-same-2-6-price-with-faster-coding
 event_name: ''
@@ -37,5 +39,5 @@ xAI launched Grok 4.7 at the same $2/$6 per-million-token price as v4.5, claimin
 
 **Entities:** [[Anthropic]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-21-grok-4-7-ships-at-2-6-pricing-but-real-cost-per-task-runs-2]]
+**Related:** [[2026-09-22-xai-ships-grok-4-7-at-same-price-with-faster-coding-but-unde]] · [[2026-09-21-xai-releases-grok-4-7-at-the-same-2-6-price-as-grok-4-6]] · [[2026-09-21-grok-4-7-ships-at-2-6-pricing-but-real-cost-per-task-runs-2]]
 <!-- graph:end -->

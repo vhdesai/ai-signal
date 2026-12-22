@@ -20,7 +20,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-23-openai-details-how-gpt-5-helped-an-immunologist-crack-a-thre
-- 2026-08-22-the-information-questions-near-term-claims-that-ai-will-cure
+- 2026-10-13-mit-reprograms-nk-immune-cells-to-target-cancer-and-autoimmu
 embedding_id: 2026-12-15-ai-could-help-predict-rheumatoid-arthritis-years-before-symp
 event_name: ''
 ---
@@ -33,5 +33,5 @@ A University of Colorado Anschutz review in Nature Reviews Rheumatology describe
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-23-openai-details-how-gpt-5-helped-an-immunologist-crack-a-thre]] · [[2026-08-22-the-information-questions-near-term-claims-that-ai-will-cure]]
+**Related:** [[2026-06-23-openai-details-how-gpt-5-helped-an-immunologist-crack-a-thre]] · [[2026-10-13-mit-reprograms-nk-immune-cells-to-target-cancer-and-autoimmu]]
 <!-- graph:end -->

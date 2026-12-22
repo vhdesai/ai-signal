@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-pulled-job-post-reveals-anthropic-is-building-robots-in-hous
 - 2026-08-05-anthropic-builds-an-in-house-ai-chip-design-team-for-claude
 - 2026-09-30-anthropic-robots-can-do-34-of-us-work-hours-but-are-cheaper
 embedding_id: 2026-12-08-anthropic-job-listing-reveals-in-house-robot-builds-before-t
@@ -36,5 +37,5 @@ Anthropic advertised a security researcher role paying over $400,000 to work wit
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-05-anthropic-builds-an-in-house-ai-chip-design-team-for-claude]] · [[2026-09-30-anthropic-robots-can-do-34-of-us-work-hours-but-are-cheaper]]
+**Related:** [[2026-12-08-pulled-job-post-reveals-anthropic-is-building-robots-in-hous]] · [[2026-08-05-anthropic-builds-an-in-house-ai-chip-design-team-for-claude]] · [[2026-09-30-anthropic-robots-can-do-34-of-us-work-hours-but-are-cheaper]]
 <!-- graph:end -->

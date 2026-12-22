@@ -19,7 +19,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-03-google-deepmind-releases-weathernext-3-with-higher-resolutio
+canonical_article_id: 2026-09-03-google-deepmind-introduces-weathernext-3-for-hourly-5-km-glo
 related_article_ids: []
 embedding_id: 2026-09-03-google-deepmind-releases-weathernext-3-with-hourly-5-km-fore
 event_name: ''
@@ -34,5 +34,5 @@ Google DeepMind and Google Research introduced WeatherNext 3, a global AI weathe
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-09-03-google-deepmind-releases-weathernext-3-with-higher-resolutio]]
+**Canonical:** [[2026-09-03-google-deepmind-introduces-weathernext-3-for-hourly-5-km-glo]]
 <!-- graph:end -->

@@ -22,10 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim
+- 2026-12-14-chip-export-pressure-builds-before-wednesday-s-lutnick-heari
+- 2026-11-15-congress-moves-to-pass-tighter-ai-chip-export-rules-after-th
 - 2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p
-- 2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen
-- 2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg
-- 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
 embedding_id: 2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act
 event_name: ''
 ---
@@ -39,5 +38,5 @@ The bill would bar exports of AI technology and IP to China, support for Chinese
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim]] · [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p]] · [[2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen]] · [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]]
+**Related:** [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim]] · [[2026-12-14-chip-export-pressure-builds-before-wednesday-s-lutnick-heari]] · [[2026-11-15-congress-moves-to-pass-tighter-ai-chip-export-rules-after-th]] · [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p]]
 <!-- graph:end -->

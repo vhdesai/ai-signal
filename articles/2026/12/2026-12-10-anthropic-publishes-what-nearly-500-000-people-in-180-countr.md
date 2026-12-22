@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-anthropic-survey-of-490-000-claude-users-safety-is-the-top-r
 - 2026-12-13-claude-users-top-request-to-anthropic-build-ai-more-safely
 - 2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top
 - 2026-09-17-anthropic-claude-now-leads-26-of-its-own-ai-r-d-up-from-unde
-- 2026-05-16-for-the-first-time-anthropic-s-claude-has-surpassed-openai-s
 embedding_id: 2026-12-10-anthropic-publishes-what-nearly-500-000-people-in-180-countr
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The Anthropic Institute published analysis of 490,074 interviews with Claude use
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-13-claude-users-top-request-to-anthropic-build-ai-more-safely]] · [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top]] · [[2026-09-17-anthropic-claude-now-leads-26-of-its-own-ai-r-d-up-from-unde]] · [[2026-05-16-for-the-first-time-anthropic-s-claude-has-surpassed-openai-s]]
+**Related:** [[2026-12-14-anthropic-survey-of-490-000-claude-users-safety-is-the-top-r]] · [[2026-12-13-claude-users-top-request-to-anthropic-build-ai-more-safely]] · [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top]] · [[2026-09-17-anthropic-claude-now-leads-26-of-its-own-ai-r-d-up-from-unde]]
 <!-- graph:end -->

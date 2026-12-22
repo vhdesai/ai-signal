@@ -3,14 +3,14 @@ article_id: 2026-07-09-anthropic-adds-reflect-a-claude-usage-recap-dashboard
 title: Anthropic adds Reflect, a Claude usage-recap dashboard
 date: '2026-07-09'
 source: 'Source: eWeek'
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.eweek.com/news/anthropic-reflect-claude-memory/
+url_canonical: https://www.eweek.com/news/anthropic-reflect-claude-memory/
+url_status: found
 digest_source: digests\raw\2026-07-10_060949_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: 68568a17ac280269ac479a19acd59784340ee6119ce2fd58e75ba6803f99638c
 normalized_title_hash: bea5901ffa1ec682
-canonical_url_hash: ''
+canonical_url_hash: f6a1f76f3d0e60cd
 tags:
 - New
 entities:

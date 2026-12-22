@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-10-adobe-goes-all-in-on-agents-at-max-and-opens-creative-cloud
 - 2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini-ca
 - 2026-06-19-adobe-embeds-firefly-creative-agent-into-chatgpt-claude-and
 - 2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v
 - 2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete
-- 2026-12-10-adobe-brings-photoshop-express-lightroom-and-acrobat-to-meta
 embedding_id: 2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Adobe expanded its Firefly agent to be proactive and always on, added a Builder 
 
 **Entities:** [[Adobe]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini-ca]] · [[2026-06-19-adobe-embeds-firefly-creative-agent-into-chatgpt-claude-and]] · [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete]] · [[2026-12-10-adobe-brings-photoshop-express-lightroom-and-acrobat-to-meta]]
+**Related:** [[2026-11-10-adobe-goes-all-in-on-agents-at-max-and-opens-creative-cloud]] · [[2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini-ca]] · [[2026-06-19-adobe-embeds-firefly-creative-agent-into-chatgpt-claude-and]] · [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete]]
 <!-- graph:end -->

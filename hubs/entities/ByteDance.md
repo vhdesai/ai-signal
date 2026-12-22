@@ -1,23 +1,26 @@
 ---
 type: entity-hub
 hub: ByteDance
-member_count: 129
+member_count: 132
 ---
 
 # ByteDance
 
-> Auto-generated entity hub. 129 connected article(s).
+> Auto-generated entity hub. 132 connected article(s).
 
 - `2026-12-20` [[2026-12-20-wsj-nvidia-urged-southeast-asian-customers-to-drop-chinese-e|WSJ: Nvidia urged Southeast Asian customers to drop Chinese executives and investors]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an|China’s AI giants try to shrink memory deals with Samsung and SK Hynix as US chip curbs bite]]
+- `2026-12-17` [[2026-12-17-china-alibaba-bytedance-and-tencent-seek-to-cut-memory-contr|China: Alibaba, ByteDance and Tencent seek to cut memory contracts; Hygon unveils a challenger to Nvidia's GB300]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
 - `2026-12-17` [[2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c|Alibaba, Tencent and ByteDance seek to cut multiyear memory commitments with Samsung and SK hynix]]
 - `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-export-compliant-ai-chips|Nvidia pauses China shipments of export-compliant AI chips]]
 - `2026-12-15` [[2026-12-15-nvidia-pauses-china-shipments-of-ai-chips-that-still-meet-us|Nvidia pauses China shipments of AI chips that still meet US export rules]]
 - `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-its-export-compliant-ai-chip|Nvidia halts China shipments of its export-compliant AI chips]]
+- `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-four-ai-chips-that-comply-wi|Nvidia halts China shipments of four AI chips that comply with US export rules]]
 - `2026-12-15` [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la|Nvidia halts China shipments of export-compliant chips as lawmakers turn on US data vendors]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
 - `2026-12-15` [[2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as|Genmo's Mochi 2 world model simulates and controls robots as ByteDance ships Seed3D 3.0]]
+- `2026-12-14` [[2026-12-14-bytedance-s-seed3d-3-0-generates-3d-assets-with-4k-geometry|ByteDance's Seed3D 3.0 generates 3D assets with 4K geometry and 8K textures]]
 - `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
 - `2026-12-11` [[2026-12-11-chinese-tech-firms-race-to-hire-ai-safety-researchers-with-b|Chinese Tech Firms Race to Hire AI Safety Researchers, With ByteDance Offering Up to $588,000]]
 - `2026-12-10` [[2026-12-10-meta-adds-paid-plan-with-more-storage-and-higher-ai-limits-t|Meta Adds Paid Plan With More Storage and Higher AI Limits to Its Edits Video App]]
@@ -26,6 +29,7 @@ member_count: 129
 - `2026-12-08` [[2026-12-08-bytedance-ceo-liang-rubo-takes-direct-control-of-seed-model|ByteDance CEO Liang Rubo Takes Direct Control of Seed Model Unit in AI Reorganization]]
 - `2026-12-08` [[2026-12-08-alibaba-launches-happywan-video-model-with-45-second-single|Alibaba Launches HappyWan Video Model With 45-Second Single-Pass Clips and Native Audio to Challenge ByteDance]]
 - `2026-12-08` [[2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt|Alibaba Forms Enterprise AI Unit Combining Qwen Office, DingTalk, Qoder and Lingyang Teams]]
+- `2026-12-08` [[2026-12-08-alibaba-consolidates-workplace-ai-into-a-new-enterprise-ai-u|Alibaba Consolidates Workplace AI Into a New Enterprise AI Unit]]
 - `2026-12-02` [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as|Chinese labs turn to Nvidia desktop chips for AI training, as a report ties Nvidia A800s to an Iran-linked satellite]]
 - `2026-12-02` [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i|China's AI stack moves off Nvidia as DeepSeek open-sources its Huawei Ascend inference engine]]
 - `2026-11-18` [[2026-11-18-openai-director-paul-christiano-now-puts-the-risk-of-ai-take|OpenAI director Paul Christiano now puts the risk of AI takeover within a year near 10%]]
@@ -34,6 +38,8 @@ member_count: 129
 - `2026-10-20` [[2026-10-20-supply-hotchinese-technology-firms-place-more-than-35-billio|SUPPLY HOTChinese technology firms place more than $35 billion in Nvidia chip orders]]
 - `2026-10-20` [[2026-10-20-exclusive-bytedance-alibaba-tencent-place-over-35-billion-wo|EXCLUSIVE: ByteDance, Alibaba, Tencent place over $35 billion worth of Nvidia chip orders]]
 - `2026-10-12` [[2026-10-12-deepseek-s-memory-saving-technique-may-hurt-model-accuracy-r|DeepSeek's memory-saving technique may hurt model accuracy, researchers find]]
+- `2026-09-30` [[2026-09-30-tencent-s-workbuddy-tops-10m-mau-as-china-s-office-ai-race-c|Tencent's WorkBuddy Tops 10M MAU as China's Office-AI Race Consolidates]]
+- `2026-09-28` [[2026-09-28-china-may-allow-bytedance-and-alibaba-to-buy-nvidia-rtx-pro|China May Allow ByteDance and Alibaba to Buy Nvidia RTX Pro 5500 Chips]]
 - `2026-09-27` [[2026-09-27-beijing-signals-it-may-let-bytedance-and-alibaba-buy-nvidia|Beijing signals it may let ByteDance and Alibaba buy Nvidia's RTX Pro 5500]]
 - `2026-09-27` [[2026-09-27-beijing-signals-it-may-let-alibaba-and-bytedance-buy-nvidia|Beijing signals it may let Alibaba and ByteDance buy Nvidia's RTX Pro 5500]]
 - `2026-09-27` [[2026-09-27-beijing-signals-approvals-for-nvidia-rtx-pro-5500-purchases|Beijing Signals Approvals for Nvidia RTX Pro 5500 Purchases; ByteDance Weighs ~1M Units]]
@@ -41,6 +47,7 @@ member_count: 129
 - `2026-09-24` [[2026-09-24-nscale-ipo-filing-puts-customer-concentration-at-the-center|Nscale IPO filing puts customer concentration at the center of the neocloud model]]
 - `2026-09-23` [[2026-09-23-nvidia-backed-nscale-keeps-its-biggest-customer-bytedance-ou|Nvidia-backed Nscale keeps its biggest customer, ByteDance, out of its IPO filing]]
 - `2026-09-23` [[2026-09-23-alibaba-s-zhenwu-v900-accelerator-supports-500-000-chip-clus|Alibaba's Zhenwu V900 accelerator supports 500,000-chip cluster systems]]
+- `2026-09-23` [[2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-supporting-500-000-c|Alibaba unveils Zhenwu V900 accelerator supporting 500,000-chip systems]]
 - `2026-09-22` [[2026-09-22-tencent-launches-hy-image-3-5-preview-shares-rise-about-5|Tencent launches Hy Image 3.5 Preview; shares rise about 5%]]
 - `2026-09-21` [[2026-09-21-bytedance-launches-dramagic-a-full-pipeline-ai-system-for-pr|ByteDance launches Dramagic — a full-pipeline AI system for producing short dramas from script to screen]]
 - `2026-09-19` [[2026-09-19-google-deepmind-s-dream-rsi-helps-agents-self-improve-by-dre|Google DeepMind's Dream-RSI helps agents self-improve by "dreaming" through past search runs]]
@@ -55,7 +62,6 @@ member_count: 129
 - `2026-09-04` [[2026-09-04-deepseek-plans-major-huawei-chip-deployment-as-bytedance-rai|DeepSeek plans major Huawei chip deployment as ByteDance raises AI capital]]
 - `2026-09-04` [[2026-09-04-deepseek-and-bytedance-accelerate-china-aligned-ai-infrastru|DeepSeek and ByteDance accelerate China-aligned AI infrastructure plans]]
 - `2026-09-03` [[2026-09-03-mark-zuckerberg-opposed-a-national-ai-regulator-in-a-private|Mark Zuckerberg opposed a national AI regulator in a private call with Trump]]
-- `2026-09-03` [[2026-09-03-daily-ai-news-digest-september-4-2026|Daily AI News Digest – September 4, 2026]]
 - `2026-08-25` [[2026-08-25-bytedance-launches-doubao-work-a-unified-office-ai-suitenew|ByteDance launches Doubao Work, a unified office AI suiteNew]]
 - `2026-08-24` [[2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending|ByteDance merges AI teams to compete with TencentTrending]]
 - `2026-08-24` [[2026-08-24-bytedance-folds-trae-and-coze-into-doubao-to-challenge-tence|ByteDance folds Trae and Coze into Doubao to challenge Tencent’s WorkBuddy]]
@@ -73,7 +79,6 @@ member_count: 129
 - `2026-08-07` [[2026-08-07-bytedance-reportedly-pre-training-a-10-trillion-parameter-mo|ByteDance Reportedly Pre-Training a 10-Trillion-Parameter Model]]
 - `2026-08-05` [[2026-08-05-wsj-wealth-adviser-tech-giants-ai-spending-under-the-microsc|WSJ Wealth Adviser: Tech Giants' AI Spending Under the Microscope]]
 - `2026-08-05` [[2026-08-05-bytedance-founder-rules-out-distillation-on-ai-models|ByteDance Founder Rules Out Distillation on AI Models]]
-- `2026-08-01` [[2026-08-01-the-ai-brief-august-1-2026|The AI Brief — August 1, 2026]]
 - `2026-07-31` [[2026-07-31-minimax-releases-h3-video-model-with-open-weights-to-follow|MiniMax releases H3 video model, with open weights to follow]]
 - `2026-07-31` [[2026-07-31-minimax-releases-h3-a-unified-text-image-video-audio-generat|MiniMax Releases H3, a Unified Text-Image-Video-Audio Generation Model]]
 - `2026-07-31` [[2026-07-31-china-s-minimax-releases-h3-multimodal-video-model|China's MiniMax releases H3 multimodal video model]]
@@ -89,8 +94,6 @@ member_count: 129
 - `2026-07-07` [[2026-07-07-beijing-weighs-curbing-overseas-access-to-china-s-most-advan|Beijing Weighs Curbing Overseas Access to China's Most Advanced AI Models]]
 - `2026-07-07` [[2026-07-07-beijing-reportedly-weighs-restricting-overseas-access-to-adv|Beijing Reportedly Weighs Restricting Overseas Access to Advanced Chinese Models]]
 - `2026-07-06` [[2026-07-06-policy-china-china-s-humanlike-ai-rules-force-bytedance-and|Policy China China's "humanlike AI" rules force ByteDance and Alibaba to pull consumer agents July 5, 2026 · The Next…]]
-- `2026-07-06` [[2026-07-06-nvidia-s-next-gen-rack-slips-to-2028-amazon-winds-down-mecha|Nvidia's next-gen rack slips to 2028, Amazon winds down Mechanical Turk, and Beijing's companion-AI rules force shutdowns]]
-- `2026-07-06` [[2026-07-06-hardware-slips-and-governance-steps-up-as-frontier-models-pa|Hardware Slips and Governance Steps Up as Frontier Models Pause]]
 - `2026-07-06` [[2026-07-06-chinese-platforms-curb-ai-companion-features-ahead-of-july-1|Chinese Platforms Curb "AI Companion" Features Ahead of July 15 Rules]]
 - `2026-07-06` [[2026-07-06-bytedance-and-alibaba-to-shut-down-user-ai-agent-creation-as|ByteDance and Alibaba to shut down user AI-agent creation as China's anthropomorphic-AI rules take effect]]
 - `2026-07-06` [[2026-07-06-bytedance-alibaba-pull-ai-companion-features-ahead-of-beijin|ByteDance & Alibaba Pull AI Companion Features Ahead of Beijing Rules]]

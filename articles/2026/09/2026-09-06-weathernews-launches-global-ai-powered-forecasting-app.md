@@ -20,7 +20,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-06-weathernews-launches-global-app-with-ai-powered-high-resolut
-- 2026-09-03-google-deepmind-releases-weathernext-3-with-higher-resolutio
+- 2026-09-03-google-deepmind-introduces-weathernext-3-for-hourly-5-km-glo
 embedding_id: 2026-09-06-weathernews-launches-global-ai-powered-forecasting-app
 event_name: ''
 ---
@@ -33,5 +33,5 @@ Weathernews launched a global weather app using AI-powered forecasting with 1 km
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-06-weathernews-launches-global-app-with-ai-powered-high-resolut]] · [[2026-09-03-google-deepmind-releases-weathernext-3-with-higher-resolutio]]
+**Related:** [[2026-09-06-weathernews-launches-global-app-with-ai-powered-high-resolut]] · [[2026-09-03-google-deepmind-introduces-weathernext-3-for-hourly-5-km-glo]]
 <!-- graph:end -->

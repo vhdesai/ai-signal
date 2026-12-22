@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-13_101657_Inbox_Fw Daily AI News Digest - August
   13, 2026.md
-content_hash: 28a9a182fe3adbc7f61c6df4bda04c67dd37becc4e67add112e5bd3d192faf72
+content_hash: 03d9a171839a8f71a2b396d0c1c536d3214aff0be10cfdf29e0972ff7711d399
 normalized_title_hash: 1a1a34a7114c17db
 canonical_url_hash: ''
 tags: []
@@ -32,7 +32,7 @@ event_name: ''
 
 # Nvidia Developing Nemotron 4 — a ~1 Trillion-Parameter Open Model
 
-Nvidia is building a ~1T-parameter open-model family optimized for its own hardware. The strategic logic differs from closed-lab economics: Nvidia doesn’t need the model to be profitable — it needs it to drive downstream GPU, networking, and software-stack demand. A trillion-parameter open model optimized for Nvidia silicon would create a powerful pull-through effect, deepening ecosystem lock-in. The effort is in active development rather than shipping, and traces to a single originating outlet — treat as directional. For enterprise planning, it signals the open-weight tier is about to get materially more competitive at the frontier, further pressuring closed API unit economics. The Information NEW EDGE AI
+Nvidia is building a ~1T-parameter open-model family optimized for its own hardware. The strategic logic differs from closed-lab economics: Nvidia doesn’t need the model to be profitable — it needs it to drive downstream GPU, networking, and software-stack demand. A trillion-parameter open model optimized for Nvidia silicon would create a powerful pull-through effect, deepening ecosystem lock-in. The effort is in active development rather than shipping, and traces to a single originating outlet — treat as directional. For enterprise planning, it signals the open-weight tier is about to get materially more competitive at the frontier, further pressuring closed API unit economics. The Information EDGE AI
 
 <!-- graph:start -->
 ## Connections

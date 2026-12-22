@@ -18,13 +18,9 @@ entities: []
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h
-- 2026-09-25-astra-and-opus-5-5-finish-turing-s-wwii-codebreaking-work
-- 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank
-- 2026-12-12-gpt-6-3-astra-draws-scrutiny-as-a-researcher-alleges-faked-r
+dedupe_status: duplicate
+canonical_article_id: 2026-12-17-gpt-6-3-astra-helps-a-tsinghua-researcher-devise-a-new-theor
+related_article_ids: []
 embedding_id: 2026-12-17-gpt-6-3-astra-helps-a-tsinghua-researcher-find-a-new-theoret
 event_name: ''
 ---
@@ -37,5 +33,5 @@ Tsinghua mathematician Kaiyi Zhang says he ran GPT-6.3 Astra for about 10 hours 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-09-25-astra-and-opus-5-5-finish-turing-s-wwii-codebreaking-work]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-12-gpt-6-3-astra-draws-scrutiny-as-a-researcher-alleges-faked-r]]
+**Canonical:** [[2026-12-17-gpt-6-3-astra-helps-a-tsinghua-researcher-devise-a-new-theor]]
 <!-- graph:end -->

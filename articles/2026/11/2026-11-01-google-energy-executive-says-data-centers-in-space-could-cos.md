@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-07-google-s-energy-chief-space-data-centers-could-cost-up-to-10
 - 2026-11-07-google-s-energy-chief-dismisses-orbital-data-centers-as-prot
 - 2026-11-02-the-information-reports-that-google-s-energy-chief-put-the-c
 - 2026-05-12-google-and-spacex-in-talks-to-place-ai-data-centers-in-orbit
 - 2026-05-13-techcrunch-reported-today-that-google-and-spacex-are-in-earl
-- 2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl
 embedding_id: 2026-11-01-google-energy-executive-says-data-centers-in-space-could-cos
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Amanda Peterson Corio, Google's head of data center energy, said at The Informat
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-07-google-s-energy-chief-dismisses-orbital-data-centers-as-prot]] · [[2026-11-02-the-information-reports-that-google-s-energy-chief-put-the-c]] · [[2026-05-12-google-and-spacex-in-talks-to-place-ai-data-centers-in-orbit]] · [[2026-05-13-techcrunch-reported-today-that-google-and-spacex-are-in-earl]] · [[2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl]]
+**Related:** [[2026-11-07-google-s-energy-chief-space-data-centers-could-cost-up-to-10]] · [[2026-11-07-google-s-energy-chief-dismisses-orbital-data-centers-as-prot]] · [[2026-11-02-the-information-reports-that-google-s-energy-chief-put-the-c]] · [[2026-05-12-google-and-spacex-in-talks-to-place-ai-data-centers-in-orbit]] · [[2026-05-13-techcrunch-reported-today-that-google-and-spacex-are-in-earl]]
 <!-- graph:end -->

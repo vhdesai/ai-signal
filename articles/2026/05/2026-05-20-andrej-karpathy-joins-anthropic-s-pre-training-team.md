@@ -3,14 +3,14 @@ article_id: 2026-05-20-andrej-karpathy-joins-anthropic-s-pre-training-team
 title: Andrej Karpathy joins Anthropic's pre-training team
 date: '2026-05-20'
 source: VentureBeat · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://venturebeat.com/technology/andrej-karpathy-announces-hes-joining-anthropic
+url_canonical: https://venturebeat.com/technology/andrej-karpathy-announces-hes-joining-anthropic
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 7b3ede79832d6b72fc787912eded4f084015a7a397524537ad1c599d4c5a3f85
 normalized_title_hash: 1906c4a4a72e390f
-canonical_url_hash: ''
+canonical_url_hash: 8e22279541aa2494
 tags:
 - Breaking
 - Hot

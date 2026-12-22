@@ -21,11 +21,9 @@ themes:
 - infrastructure-investments
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us
-- 2026-05-13-huawei-ai-chip-trajectory-accelerates-amid-china-s-compute-p
+dedupe_status: duplicate
+canonical_article_id: 2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro
+related_article_ids: []
 embedding_id: 2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de
 event_name: ''
 ---
@@ -39,5 +37,5 @@ Malaysia is seriously evaluating Huawei AI hardware as the backbone of a 2 billi
 
 **Entities:** [[DeepSeek]] · [[Huawei]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us]] · [[2026-05-13-huawei-ai-chip-trajectory-accelerates-amid-china-s-compute-p]]
+**Canonical:** [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro]]
 <!-- graph:end -->

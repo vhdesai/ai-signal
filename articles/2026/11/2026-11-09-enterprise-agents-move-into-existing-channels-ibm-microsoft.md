@@ -27,9 +27,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-10-november-10-2026-openai
+- 2026-11-10-enterprise-agents-ride-existing-channels-ibm-microsoft-imagi
+- 2026-11-10-ibm-and-microsoft-unveil-imagine-enterprise-for-industry-spe
 - 2026-05-28-weave-launches-ai-receptionist-on-google-gemini-enterprise-a
-- 2026-07-24-enterprise-ai-consolidates-as-infrastructure-provenance-and
 - 2026-11-09-chatgpt-enterprise-is-now-available-through-aws-marketplace
 - 2026-04-22-openai-launches-workspace-agents-in-chatgpt-for-teams
 embedding_id: 2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft
@@ -45,5 +45,5 @@ IBM and Microsoft launched Imagine Enterprise, which pairs more than 6,000 prebu
 
 **Entities:** [[Amazon]] · [[Google]] · [[IBM]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-10-november-10-2026-openai]] · [[2026-05-28-weave-launches-ai-receptionist-on-google-gemini-enterprise-a]] · [[2026-07-24-enterprise-ai-consolidates-as-infrastructure-provenance-and]] · [[2026-11-09-chatgpt-enterprise-is-now-available-through-aws-marketplace]] · [[2026-04-22-openai-launches-workspace-agents-in-chatgpt-for-teams]]
+**Related:** [[2026-11-10-enterprise-agents-ride-existing-channels-ibm-microsoft-imagi]] · [[2026-11-10-ibm-and-microsoft-unveil-imagine-enterprise-for-industry-spe]] · [[2026-05-28-weave-launches-ai-receptionist-on-google-gemini-enterprise-a]] · [[2026-11-09-chatgpt-enterprise-is-now-available-through-aws-marketplace]] · [[2026-04-22-openai-launches-workspace-agents-in-chatgpt-for-teams]]
 <!-- graph:end -->

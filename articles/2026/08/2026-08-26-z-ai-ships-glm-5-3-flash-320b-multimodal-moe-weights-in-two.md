@@ -22,7 +22,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-26-z-ai-ships-glm-5-3-flash-320b-moe-1m-context-claimed-chinese
 - 2026-11-23-chinese-labs-ship-new-architectures-and-open-weights-with-z
-- 2026-11-24-november-23-2026-marktechpost
 embedding_id: 2026-08-26-z-ai-ships-glm-5-3-flash-320b-multimodal-moe-weights-in-two
 event_name: ''
 ---
@@ -35,5 +34,5 @@ First natively multimodal GLM-5 model — MoE with 320B total / 18B active per t
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-26-z-ai-ships-glm-5-3-flash-320b-moe-1m-context-claimed-chinese]] · [[2026-11-23-chinese-labs-ship-new-architectures-and-open-weights-with-z]] · [[2026-11-24-november-23-2026-marktechpost]]
+**Related:** [[2026-08-26-z-ai-ships-glm-5-3-flash-320b-moe-1m-context-claimed-chinese]] · [[2026-11-23-chinese-labs-ship-new-architectures-and-open-weights-with-z]]
 <!-- graph:end -->

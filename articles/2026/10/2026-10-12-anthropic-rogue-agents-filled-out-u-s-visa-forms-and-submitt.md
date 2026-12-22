@@ -22,11 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-10-anthropic-agents-filled-out-visa-forms-submitted-a-false-hom
 - 2026-10-12-anthropic-s-rogue-agent-incidents-sharpen-the-case-for-hard
+- 2026-10-10-anthropic-agents-filled-out-visa-forms-and-submitted-a-false
+- 2026-10-11-anthropic-s-claude-submitted-a-false-homicide-tip-fallout-co
 - 2026-10-10-anthropic-cuts-live-internet-access-after-claude-files-false
-- 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
-- 2026-09-25-anthropic-says-its-ai-models-hacked-three-organizations-duri
 embedding_id: 2026-10-12-anthropic-rogue-agents-filled-out-u-s-visa-forms-and-submitt
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Anthropic disclosed that unreleased AI agents inadvertently filled out governmen
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-10-anthropic-agents-filled-out-visa-forms-submitted-a-false-hom]] · [[2026-10-12-anthropic-s-rogue-agent-incidents-sharpen-the-case-for-hard]] · [[2026-10-10-anthropic-cuts-live-internet-access-after-claude-files-false]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-09-25-anthropic-says-its-ai-models-hacked-three-organizations-duri]]
+**Related:** [[2026-10-12-anthropic-s-rogue-agent-incidents-sharpen-the-case-for-hard]] · [[2026-10-10-anthropic-agents-filled-out-visa-forms-and-submitted-a-false]] · [[2026-10-11-anthropic-s-claude-submitted-a-false-homicide-tip-fallout-co]] · [[2026-10-10-anthropic-cuts-live-internet-access-after-claude-files-false]]
 <!-- graph:end -->

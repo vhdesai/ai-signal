@@ -19,10 +19,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-07-britain-s-biggest-banks-block-ai-agents-from-customer-accoun
-- 2026-11-08-november-7-2026-the-telegraph-via-yahoo-finance
+- 2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as
 - 2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial
-- 2026-11-16-banks-race-to-keep-up-as-ai-agents-use-credit-cards-and-the
-- 2026-07-07-ecb-asks-euro-area-banks-for-plans-to-address-ai-driven-cybe
+- 2026-10-27-bank-of-america-warns-customers-not-to-share-credentials-wit
+- 2026-11-07-uk-s-biggest-banks-block-ai-agents-from-customer-accounts
 embedding_id: 2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris
 event_name: ''
 ---
@@ -34,5 +34,5 @@ Reuters reported that banks including NatWest, Bank of America, ING, ASB Bank, a
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-11-07-britain-s-biggest-banks-block-ai-agents-from-customer-accoun]] · [[2026-11-08-november-7-2026-the-telegraph-via-yahoo-finance]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-11-16-banks-race-to-keep-up-as-ai-agents-use-credit-cards-and-the]] · [[2026-07-07-ecb-asks-euro-area-banks-for-plans-to-address-ai-driven-cybe]]
+**Related:** [[2026-11-07-britain-s-biggest-banks-block-ai-agents-from-customer-accoun]] · [[2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-10-27-bank-of-america-warns-customers-not-to-share-credentials-wit]] · [[2026-11-07-uk-s-biggest-banks-block-ai-agents-from-customer-accounts]]
 <!-- graph:end -->

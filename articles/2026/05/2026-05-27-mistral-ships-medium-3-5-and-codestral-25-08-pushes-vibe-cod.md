@@ -2,7 +2,7 @@
 article_id: 2026-05-27-mistral-ships-medium-3-5-and-codestral-25-08-pushes-vibe-cod
 title: Mistral Ships Medium 3.5 and Codestral 25.08, Pushes "Vibe Coding" Agents
 date: '2026-05-27'
-source: 'Source: Mistral AI News'
+source: Mistral AI News
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-05-04-mistral-ships-medium-3-5-with-vibe-remote-agents-and-le-chat
 - 2026-05-02-newmistral-ships-medium-3-5-with-vibe-remote-agents-and-le-c
 - 2026-05-15-mistral-ai-s-vibe-remote-agents-powered-by-its-new-medium-3
-- 2026-05-09-mistral-released-medium-3-5-128b-dense-256k-context-window-7
 - 2026-05-02-mistral-has-shipped-medium-3-5-a-128-billion-parameter-dense
+- 2026-05-09-mistral-released-medium-3-5-128b-dense-256k-context-window-7
 embedding_id: 2026-05-27-mistral-ships-medium-3-5-and-codestral-25-08-pushes-vibe-cod
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Mistral updated its public news page on May 27 with the release of Mistral Mediu
 
 **Entities:** [[Mistral]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-04-mistral-ships-medium-3-5-with-vibe-remote-agents-and-le-chat]] · [[2026-05-02-newmistral-ships-medium-3-5-with-vibe-remote-agents-and-le-c]] · [[2026-05-15-mistral-ai-s-vibe-remote-agents-powered-by-its-new-medium-3]] · [[2026-05-09-mistral-released-medium-3-5-128b-dense-256k-context-window-7]] · [[2026-05-02-mistral-has-shipped-medium-3-5-a-128-billion-parameter-dense]]
+**Related:** [[2026-05-04-mistral-ships-medium-3-5-with-vibe-remote-agents-and-le-chat]] · [[2026-05-02-newmistral-ships-medium-3-5-with-vibe-remote-agents-and-le-c]] · [[2026-05-15-mistral-ai-s-vibe-remote-agents-powered-by-its-new-medium-3]] · [[2026-05-02-mistral-has-shipped-medium-3-5-a-128-billion-parameter-dense]] · [[2026-05-09-mistral-released-medium-3-5-128b-dense-256k-context-window-7]]
 <!-- graph:end -->

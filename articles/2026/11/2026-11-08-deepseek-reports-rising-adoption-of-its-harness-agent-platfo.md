@@ -18,13 +18,9 @@ themes:
 - company-storylines
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-09-consumer-agents-scale-deepseek-harness-passes-1-5-million-da
-- 2026-11-09-november-9-2026-yahoo-finance
-- 2026-11-08-consumer-agent-platforms-scale-deepseek-harness-passes-1-5-m
-- 2026-08-13-deepseek-ships-v4-pro-and-open-source-harness-agent-framewor
+dedupe_status: duplicate
+canonical_article_id: 2026-11-08-deepseek-harness-passes-1-5m-daily-users-plugin-marketplace
+related_article_ids: []
 embedding_id: 2026-11-08-deepseek-reports-rising-adoption-of-its-harness-agent-platfo
 event_name: ''
 ---
@@ -38,5 +34,5 @@ Bloomberg reports that DeepSeek said its open-source Harness agent application r
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-09-consumer-agents-scale-deepseek-harness-passes-1-5-million-da]] · [[2026-11-09-november-9-2026-yahoo-finance]] · [[2026-11-08-consumer-agent-platforms-scale-deepseek-harness-passes-1-5-m]] · [[2026-08-13-deepseek-ships-v4-pro-and-open-source-harness-agent-framewor]]
+**Canonical:** [[2026-11-08-deepseek-harness-passes-1-5m-daily-users-plugin-marketplace]]
 <!-- graph:end -->

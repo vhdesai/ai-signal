@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-10-09-chinese-optical-chip-stocks-sell-off-on-fears-of-possible-us
 - 2026-09-19-marvell-and-globalfoundries-rise-after-expanded-sige-capacit
 - 2026-09-06-report-china-s-ai-giants-stretch-each-compute-dollar-further
-- 2026-07-05-demand-signals-hold-as-china-presses-on-science-and-washingt
+- 2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu
 embedding_id: 2026-09-27-globalfoundries-chinese-optical-module-demand-is-strong-amid
 event_name: ''
 ---
@@ -39,5 +39,5 @@ GlobalFoundries' SVP of photonics and RF Shankaran Janardhanan told SCMP demand 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-10-09-chinese-optical-chip-stocks-sell-off-on-fears-of-possible-us]] · [[2026-09-19-marvell-and-globalfoundries-rise-after-expanded-sige-capacit]] · [[2026-09-06-report-china-s-ai-giants-stretch-each-compute-dollar-further]] · [[2026-07-05-demand-signals-hold-as-china-presses-on-science-and-washingt]]
+**Related:** [[2026-10-09-chinese-optical-chip-stocks-sell-off-on-fears-of-possible-us]] · [[2026-09-19-marvell-and-globalfoundries-rise-after-expanded-sige-capacit]] · [[2026-09-06-report-china-s-ai-giants-stretch-each-compute-dollar-further]] · [[2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu]]
 <!-- graph:end -->

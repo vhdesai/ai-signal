@@ -17,13 +17,9 @@ entities: []
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-17-mit-csail-s-lars-method-cuts-fine-tuning-memory-for-on-devic
-- 2026-12-17-mit-s-lars-cuts-on-device-fine-tuning-memory-as-uc-san-diego
-- 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
-- 2026-12-09-mit-csail-s-network-of-theseus-moves-a-trained-model-into-a
+dedupe_status: duplicate
+canonical_article_id: 2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-ai-mode
+related_article_ids: []
 embedding_id: 2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-models
 event_name: ''
 ---
@@ -36,5 +32,5 @@ Researchers at MIT CSAIL and Harvard developed LARS, which keeps a compact summa
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-17-mit-csail-s-lars-method-cuts-fine-tuning-memory-for-on-devic]] · [[2026-12-17-mit-s-lars-cuts-on-device-fine-tuning-memory-as-uc-san-diego]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-12-09-mit-csail-s-network-of-theseus-moves-a-trained-model-into-a]]
+**Canonical:** [[2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-ai-mode]]
 <!-- graph:end -->

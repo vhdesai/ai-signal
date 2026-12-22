@@ -20,7 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-02-the-u-s-government-filed-a-brief-supporting-openai-s-positio
+- 2026-09-02-u-s-government-sides-with-openai-in-copyright-training-data
 - 2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in
 embedding_id: 2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training
 event_name: ''
@@ -35,5 +35,5 @@ The Trump administration filed a brief supporting OpenAI in The New York Times' 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-02-the-u-s-government-filed-a-brief-supporting-openai-s-positio]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]]
+**Related:** [[2026-09-02-u-s-government-sides-with-openai-in-copyright-training-data]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]]
 <!-- graph:end -->

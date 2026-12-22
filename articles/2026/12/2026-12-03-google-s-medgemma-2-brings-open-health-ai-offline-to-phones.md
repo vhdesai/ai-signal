@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h
+- 2026-12-12-ai2-releases-molmo-3-open-vision-models-with-3d-spatial-unde
 - 2026-12-12-ai2-releases-open-molmo-3-vision-models-as-independent-tests
 - 2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine
 - 2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32
@@ -39,5 +40,5 @@ Built on Gemma 4, Google's MedGemma 2 comes as a 26-billion-parameter mixture-of
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h]] · [[2026-12-12-ai2-releases-open-molmo-3-vision-models-as-independent-tests]] · [[2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine]] · [[2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32]]
+**Related:** [[2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h]] · [[2026-12-12-ai2-releases-molmo-3-open-vision-models-with-3d-spatial-unde]] · [[2026-12-12-ai2-releases-open-molmo-3-vision-models-as-independent-tests]] · [[2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine]] · [[2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32]]
 <!-- graph:end -->

@@ -27,10 +27,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-res
+- 2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs
 - 2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on
+- 2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t
 - 2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun
-- 2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its
-- 2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo
 embedding_id: 2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo
 event_name: ''
 ---
@@ -44,5 +45,5 @@ Stanford researchers analyzed 30,003 current terms of service and license agreem
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on]] · [[2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun]] · [[2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its]] · [[2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo]]
+**Related:** [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-res]] · [[2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on]] · [[2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t]] · [[2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun]]
 <!-- graph:end -->

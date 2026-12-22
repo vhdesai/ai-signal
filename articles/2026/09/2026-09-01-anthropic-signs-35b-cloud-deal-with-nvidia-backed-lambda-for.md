@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-09-01-anthropic-signs-reported-35b-cloud-agreement-with-nvidia-bac
 - 2026-09-01-anthropic-signs-35b-nvidia-backed-lambda-cloud-deal-in-texas
 - 2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l
+- 2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia
 embedding_id: 2026-09-01-anthropic-signs-35b-cloud-deal-with-nvidia-backed-lambda-for
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Anthropic contracted roughly $35 billion of capacity with neocloud provider Lamb
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-01-anthropic-signs-reported-35b-cloud-agreement-with-nvidia-bac]] · [[2026-09-01-anthropic-signs-35b-nvidia-backed-lambda-cloud-deal-in-texas]] · [[2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l]]
+**Related:** [[2026-09-01-anthropic-signs-reported-35b-cloud-agreement-with-nvidia-bac]] · [[2026-09-01-anthropic-signs-35b-nvidia-backed-lambda-cloud-deal-in-texas]] · [[2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l]] · [[2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia]]
 <!-- graph:end -->

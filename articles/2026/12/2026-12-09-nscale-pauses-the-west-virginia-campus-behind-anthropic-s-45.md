@@ -27,9 +27,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over
 - 2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for
 - 2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro
-- 2026-09-20-nscale-files-for-35b-us-ipo-microsoft-and-anthropic-account
 embedding_id: 2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Nvidia-backed Nscale began a "managed ramp-down" of construction at its Monarch 
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for]] · [[2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro]] · [[2026-09-20-nscale-files-for-35b-us-ipo-microsoft-and-anthropic-account]]
+**Related:** [[2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over]] · [[2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for]] · [[2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro]]
 <!-- graph:end -->

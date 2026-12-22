@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra
+- 2026-12-08-uc-berkeley-haas-and-three-universities-launch-an-ai-in-educ
 - 2026-05-13-cmu-and-mit-top-2026-u-s-ai-university-rankings-penn-launche
+- 2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra
 - 2026-12-09-uc-san-diego-creates-chancellor-s-ai-council-and-showcases-c
 - 2026-10-31-university-coverage-uc-berkeley-stanford-mit-purdue-georgia
-- 2026-11-06-search-index-checks-universities-all-11-requested-news-ecosy
 embedding_id: 2026-12-08-uc-berkeley-and-three-universities-launch-google-backed-ai-i
 event_name: ''
 ---
@@ -38,5 +38,5 @@ UC Berkeley, American University, Arizona State University and Elon University l
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra]] · [[2026-05-13-cmu-and-mit-top-2026-u-s-ai-university-rankings-penn-launche]] · [[2026-12-09-uc-san-diego-creates-chancellor-s-ai-council-and-showcases-c]] · [[2026-10-31-university-coverage-uc-berkeley-stanford-mit-purdue-georgia]] · [[2026-11-06-search-index-checks-universities-all-11-requested-news-ecosy]]
+**Related:** [[2026-12-08-uc-berkeley-haas-and-three-universities-launch-an-ai-in-educ]] · [[2026-05-13-cmu-and-mit-top-2026-u-s-ai-university-rankings-penn-launche]] · [[2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra]] · [[2026-12-09-uc-san-diego-creates-chancellor-s-ai-council-and-showcases-c]] · [[2026-10-31-university-coverage-uc-berkeley-stanford-mit-purdue-georgia]]
 <!-- graph:end -->

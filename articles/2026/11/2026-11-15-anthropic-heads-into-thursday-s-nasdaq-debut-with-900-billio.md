@@ -29,7 +29,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp
-- 2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion
+- 2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a
 embedding_id: 2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900-billio
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Anthropic is expected to list on Thursday at $70 to $78 a share, with AMD, Broad
 
 **Entities:** [[Amazon]] · [[AMD]] · [[Anthropic]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[TSMC]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp]] · [[2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion]]
+**Related:** [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp]] · [[2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a]]
 <!-- graph:end -->

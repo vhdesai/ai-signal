@@ -23,8 +23,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-13-china-says-it-will-create-an-open-source-ai-development-plat
-- 2026-10-07-scmp-reports-china-s-open-ai-models-are-winning-global-users
 - 2026-07-21-china-weighs-export-controls-on-its-own-advanced-ai-models-c
+- 2026-07-25-ft-china-trains-global-south-developers-on-its-free-open-ai
 embedding_id: 2026-10-20-china-launches-state-owned-company-to-develop-national-ai-da
 event_name: ''
 ---
@@ -37,5 +37,5 @@ China established National Data Group Co. to develop and use national data resou
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-13-china-says-it-will-create-an-open-source-ai-development-plat]] · [[2026-10-07-scmp-reports-china-s-open-ai-models-are-winning-global-users]] · [[2026-07-21-china-weighs-export-controls-on-its-own-advanced-ai-models-c]]
+**Related:** [[2026-09-13-china-says-it-will-create-an-open-source-ai-development-plat]] · [[2026-07-21-china-weighs-export-controls-on-its-own-advanced-ai-models-c]] · [[2026-07-25-ft-china-trains-global-south-developers-on-its-free-open-ai]]
 <!-- graph:end -->

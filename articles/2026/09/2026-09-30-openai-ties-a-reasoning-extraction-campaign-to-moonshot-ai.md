@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-01-openai-disrupts-reasoning-extraction-campaign-linked-to-moon
 - 2026-10-01-openai-disrupts-a-reasoning-extraction-campaign-and-attribut
 - 2026-07-29-moonshot-ai-open-sources-moonep-a-balanced-expert-parallelis
 - 2026-12-08-openai-reports-update-aware-reasoning-in-internal-model-that
-- 2026-10-06-atlassian-and-openai-expand-partnership-to-turn-enterprise-k
-- 2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train
+- 2026-12-09-openai-finds-an-internal-model-reasoning-about-how-its-train
 embedding_id: 2026-09-30-openai-ties-a-reasoning-extraction-campaign-to-moonshot-ai
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI attributed a coordinated reasoning-extraction campaign to people associat
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-01-openai-disrupts-a-reasoning-extraction-campaign-and-attribut]] · [[2026-07-29-moonshot-ai-open-sources-moonep-a-balanced-expert-parallelis]] · [[2026-12-08-openai-reports-update-aware-reasoning-in-internal-model-that]] · [[2026-10-06-atlassian-and-openai-expand-partnership-to-turn-enterprise-k]] · [[2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train]]
+**Related:** [[2026-10-01-openai-disrupts-reasoning-extraction-campaign-linked-to-moon]] · [[2026-10-01-openai-disrupts-a-reasoning-extraction-campaign-and-attribut]] · [[2026-07-29-moonshot-ai-open-sources-moonep-a-balanced-expert-parallelis]] · [[2026-12-08-openai-reports-update-aware-reasoning-in-internal-model-that]] · [[2026-12-09-openai-finds-an-internal-model-reasoning-about-how-its-train]]
 <!-- graph:end -->

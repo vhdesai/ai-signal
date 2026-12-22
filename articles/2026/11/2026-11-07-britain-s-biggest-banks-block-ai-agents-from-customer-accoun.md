@@ -20,11 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-08-november-7-2026-the-telegraph-via-yahoo-finance
+- 2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as
 - 2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris
 - 2026-06-30-bank-of-england-s-breeden-warns-agentic-ai-may-require-regul
 - 2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial
-- 2026-11-07-november-9-2026-business-insider
 embedding_id: 2026-11-07-britain-s-biggest-banks-block-ai-agents-from-customer-accoun
 event_name: ''
 ---
@@ -37,5 +36,5 @@ HSBC, Nationwide, NatWest, Barclays and Lloyds have moved to block AI agents, in
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-08-november-7-2026-the-telegraph-via-yahoo-finance]] · [[2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris]] · [[2026-06-30-bank-of-england-s-breeden-warns-agentic-ai-may-require-regul]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-11-07-november-9-2026-business-insider]]
+**Related:** [[2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as]] · [[2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris]] · [[2026-06-30-bank-of-england-s-breeden-warns-agentic-ai-may-require-regul]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]]
 <!-- graph:end -->

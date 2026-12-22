@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-30-openai-halts-a-new-model-over-safety-worries-second-pause-in
 - 2026-08-07-openai-pauses-astra-after-first-ever-critical-cyber-risk-cla
 - 2026-08-07-openai-pauses-astra-model-development-after-reaching-critica
 embedding_id: 2026-09-30-openai-halts-a-new-astra-model-over-safety-its-second-pause
@@ -35,5 +36,5 @@ WSJ reports OpenAI halted release of a new Astra model over safety concerns — 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-07-openai-pauses-astra-after-first-ever-critical-cyber-risk-cla]] · [[2026-08-07-openai-pauses-astra-model-development-after-reaching-critica]]
+**Related:** [[2026-09-30-openai-halts-a-new-model-over-safety-worries-second-pause-in]] · [[2026-08-07-openai-pauses-astra-after-first-ever-critical-cyber-risk-cla]] · [[2026-08-07-openai-pauses-astra-model-development-after-reaching-critica]]
 <!-- graph:end -->

@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-funding-roundup-viktor-hits-2b-inco-ai-and-photonic-chip-sta
 - 2026-09-27-globalfoundries-chinese-optical-module-demand-is-strong-amid
 - 2026-08-19-cerebras-launches-cs-4-its-first-multi-wafer-inference-syste
 - 2026-08-06-startup-raises-700-million-to-replace-data-center-wires-with
-- 2026-05-26-ai-powered-spectrometer-shrinks-to-grain-of-sand-scale
 embedding_id: 2026-12-08-photonic-chip-startup-ceres-emerges-from-stealth-with-65m-fo
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Berkeley-based Ceres, formerly Opticore, emerged from stealth with $65 million l
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-27-globalfoundries-chinese-optical-module-demand-is-strong-amid]] · [[2026-08-19-cerebras-launches-cs-4-its-first-multi-wafer-inference-syste]] · [[2026-08-06-startup-raises-700-million-to-replace-data-center-wires-with]] · [[2026-05-26-ai-powered-spectrometer-shrinks-to-grain-of-sand-scale]]
+**Related:** [[2026-12-07-funding-roundup-viktor-hits-2b-inco-ai-and-photonic-chip-sta]] · [[2026-09-27-globalfoundries-chinese-optical-module-demand-is-strong-amid]] · [[2026-08-19-cerebras-launches-cs-4-its-first-multi-wafer-inference-syste]] · [[2026-08-06-startup-raises-700-million-to-replace-data-center-wires-with]]
 <!-- graph:end -->

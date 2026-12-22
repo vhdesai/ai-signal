@@ -25,8 +25,7 @@ related_article_ids:
 - 2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st
 - 2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate
 - 2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal
-- 2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin
-- 2026-09-04-gpt-6-astra-hallucinates-less-but-remains-vulnerable-to-hidd
+- 2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod
 embedding_id: 2026-12-10-openai-and-ligo-biosciences-launch-cryoanalysisbench-as-gpt
 event_name: ''
 ---
@@ -40,5 +39,5 @@ OpenAI and Ligo Biosciences built CryoAnalysisBench, a benchmark of 100 cryo-ele
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st]] · [[2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate]] · [[2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal]] · [[2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin]] · [[2026-09-04-gpt-6-astra-hallucinates-less-but-remains-vulnerable-to-hidd]]
+**Related:** [[2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st]] · [[2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate]] · [[2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal]] · [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]]
 <!-- graph:end -->

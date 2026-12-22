@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-06-nvidia-heads-toward-6t-while-openai-and-anthropic-face-custo
 - 2026-09-11-positron-ai-raises-875m-at-a-5b-valuation-for-memory-first-i
+- 2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again
+- 2026-09-07-wafer-a-non-nvidia-inference-provider-receives-acquisition-o
 - 2026-05-08-deepseek-eyes-50b-valuation-in-first-external-round-as-huawe
-- 2026-05-06-new-deepseek-targeting-45-billion-valuation-in-first-ever-in
-- 2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh
 embedding_id: 2026-08-03-deepx-s-new-valuation-highlights-persistent-investor-appetit
 event_name: ''
 ---
@@ -39,5 +39,5 @@ DeepX’s new valuation highlights persistent investor appetite for AI silicon c
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-10-06-nvidia-heads-toward-6t-while-openai-and-anthropic-face-custo]] · [[2026-09-11-positron-ai-raises-875m-at-a-5b-valuation-for-memory-first-i]] · [[2026-05-08-deepseek-eyes-50b-valuation-in-first-external-round-as-huawe]] · [[2026-05-06-new-deepseek-targeting-45-billion-valuation-in-first-ever-in]] · [[2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh]]
+**Related:** [[2026-10-06-nvidia-heads-toward-6t-while-openai-and-anthropic-face-custo]] · [[2026-09-11-positron-ai-raises-875m-at-a-5b-valuation-for-memory-first-i]] · [[2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again]] · [[2026-09-07-wafer-a-non-nvidia-inference-provider-receives-acquisition-o]] · [[2026-05-08-deepseek-eyes-50b-valuation-in-first-external-round-as-huawe]]
 <!-- graph:end -->

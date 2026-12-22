@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-05-14-physical-ai-milestone-humanoid-robots-from-schaeffler-humano
 - 2026-12-08-global-humanoid-robot-shipments-top-38-000-this-year-led-by
 - 2026-10-31-meta-built-a-humanoid-prototype-with-china-s-fourier-as-its
-- 2026-10-31-meta-reportedly-built-a-humanoid-robot-prototype-with-a-chin
+- 2026-10-11-amazon-uses-data-from-one-million-robots-to-power-real-world
 embedding_id: 2026-05-15-figure-ai-humanoid-sorts-packages-on-24-hour-livestream-watc
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Figure AI live-streamed its humanoid robots performing package-sorting tasks; th
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-05-14-physical-ai-moves-closer-to-live-factory-floors-as-humanoid]] · [[2026-05-14-physical-ai-milestone-humanoid-robots-from-schaeffler-humano]] · [[2026-12-08-global-humanoid-robot-shipments-top-38-000-this-year-led-by]] · [[2026-10-31-meta-built-a-humanoid-prototype-with-china-s-fourier-as-its]] · [[2026-10-31-meta-reportedly-built-a-humanoid-robot-prototype-with-a-chin]]
+**Related:** [[2026-05-14-physical-ai-moves-closer-to-live-factory-floors-as-humanoid]] · [[2026-05-14-physical-ai-milestone-humanoid-robots-from-schaeffler-humano]] · [[2026-12-08-global-humanoid-robot-shipments-top-38-000-this-year-led-by]] · [[2026-10-31-meta-built-a-humanoid-prototype-with-china-s-fourier-as-its]] · [[2026-10-11-amazon-uses-data-from-one-million-robots-to-power-real-world]]
 <!-- graph:end -->

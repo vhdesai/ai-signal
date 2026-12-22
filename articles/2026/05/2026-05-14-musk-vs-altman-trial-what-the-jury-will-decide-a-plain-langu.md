@@ -3,14 +3,14 @@ article_id: 2026-05-14-musk-vs-altman-trial-what-the-jury-will-decide-a-plain-la
 title: 'Musk vs. Altman Trial: What the Jury Will Decide — A Plain-Language Explainer'
 date: '2026-05-14'
 source: TechCrunch
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/
+url_canonical: https://techcrunch.com/
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: 079095bca34a30fa89ae8173de0906e36febc7c241dd09cb1b71eccf103a2224
 normalized_title_hash: 60b58faf306f3e7f
-canonical_url_hash: ''
+canonical_url_hash: b2f30b8ca0dd850e
 tags: []
 entities:
 - OpenAI

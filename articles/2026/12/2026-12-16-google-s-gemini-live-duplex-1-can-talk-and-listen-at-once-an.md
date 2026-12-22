@@ -23,7 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-google-releases-gemini-live-1-and-gemini-live-duplex-1-which
 - 2026-12-16-google-launches-gemini-live-duplex-1-its-first-full-duplex-v
+- 2026-12-18-voice-model-race-meta-opens-muse-realtime-voice-to-developer
 embedding_id: 2026-12-16-google-s-gemini-live-duplex-1-can-talk-and-listen-at-once-an
 event_name: ''
 ---
@@ -37,5 +39,5 @@ Gemini Live Duplex 1 processes audio and video continuously rather than taking t
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-16-google-launches-gemini-live-duplex-1-its-first-full-duplex-v]]
+**Related:** [[2026-12-17-google-releases-gemini-live-1-and-gemini-live-duplex-1-which]] · [[2026-12-16-google-launches-gemini-live-duplex-1-its-first-full-duplex-v]] · [[2026-12-18-voice-model-race-meta-opens-muse-realtime-voice-to-developer]]
 <!-- graph:end -->

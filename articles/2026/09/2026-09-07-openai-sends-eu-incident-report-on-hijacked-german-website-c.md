@@ -18,7 +18,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-07-openai-files-eu-incident-report-on-hijacked-german-wiki
+canonical_article_id: 2026-09-07-openai-files-eu-incident-report-on-hijacked-german-website
 related_article_ids: []
 embedding_id: 2026-09-07-openai-sends-eu-incident-report-on-hijacked-german-website-c
 event_name: ''
@@ -33,5 +33,5 @@ Reuters reported that OpenAI sent the European Commission a report about a Germa
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-09-07-openai-files-eu-incident-report-on-hijacked-german-wiki]]
+**Canonical:** [[2026-09-07-openai-files-eu-incident-report-on-hijacked-german-website]]
 <!-- graph:end -->

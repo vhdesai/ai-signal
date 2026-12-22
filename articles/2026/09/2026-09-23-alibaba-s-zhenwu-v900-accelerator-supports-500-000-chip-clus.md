@@ -25,9 +25,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-supporting-500-000-c
 - 2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen
 - 2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-and-a-5-10-trillion
-- 2026-09-22-alibaba-unveils-zhenwu-v900-accelerator-20gw-capacity-target
 embedding_id: 2026-09-23-alibaba-s-zhenwu-v900-accelerator-supports-500-000-chip-clus
 event_name: ''
 ---
@@ -41,5 +41,5 @@ TechRepublic and Tom's Hardware confirm Alibaba's Zhenwu V900 — pitched as "th
 
 **Entities:** [[Alibaba]] · [[ByteDance]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen]] · [[2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-and-a-5-10-trillion]] · [[2026-09-22-alibaba-unveils-zhenwu-v900-accelerator-20gw-capacity-target]]
+**Related:** [[2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-supporting-500-000-c]] · [[2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen]] · [[2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-and-a-5-10-trillion]]
 <!-- graph:end -->

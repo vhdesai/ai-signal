@@ -20,8 +20,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-02-nvidia-ceo-urges-g20-to-avoid-regulating-theoretical-ai-harm
 - 2026-11-11-hot-nvidia-faces-reported-ceo-succession-uncertainty
-- 2026-05-04-jensen-huang-pushes-back-on-dario-amodei-s-ai-doom-predictio
 embedding_id: 2026-12-09-apollo-ceo-warns-of-risks-to-the-ai-ecosystem-if-nvidia-step
 event_name: ''
 ---
@@ -35,5 +35,5 @@ The chief executive of Apollo Global Management warned of some risks to the AI e
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-11-hot-nvidia-faces-reported-ceo-succession-uncertainty]] · [[2026-05-04-jensen-huang-pushes-back-on-dario-amodei-s-ai-doom-predictio]]
+**Related:** [[2026-09-02-nvidia-ceo-urges-g20-to-avoid-regulating-theoretical-ai-harm]] · [[2026-11-11-hot-nvidia-faces-reported-ceo-succession-uncertainty]]
 <!-- graph:end -->

@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-24-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag
 - 2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi
+- 2026-10-24-text-message-native-ai-agents-accelerate-as-no-new-app-assis
 - 2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m
 - 2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr
-- 2026-07-21-jack-dorsey-s-buzz-puts-humans-and-ai-agents-in-the-same-wor
 embedding_id: 2026-09-25-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag
 event_name: ''
 ---
@@ -36,5 +36,5 @@ TechCrunch reported that Ando is building a team-messaging app designed for huma
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-24-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag]] · [[2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi]] · [[2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m]] · [[2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr]] · [[2026-07-21-jack-dorsey-s-buzz-puts-humans-and-ai-agents-in-the-same-wor]]
+**Related:** [[2026-09-24-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag]] · [[2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi]] · [[2026-10-24-text-message-native-ai-agents-accelerate-as-no-new-app-assis]] · [[2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m]] · [[2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr]]
 <!-- graph:end -->

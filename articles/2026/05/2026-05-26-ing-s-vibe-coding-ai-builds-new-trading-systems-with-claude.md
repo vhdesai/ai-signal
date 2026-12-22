@@ -3,14 +3,14 @@ article_id: 2026-05-26-ing-s-vibe-coding-ai-builds-new-trading-systems-with-clau
 title: ING's "vibe coding" AI builds new trading systems with Claude Code + Codex
 date: '2026-05-26'
 source: Bloomberg
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.bloomberg.com/
+url_canonical: https://www.bloomberg.com/
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: f5f44eaa4b877a3447342b720ab21d3f4676f4667facb5df5d8f1949686f8372
 normalized_title_hash: 84889fcbe7af2c50
-canonical_url_hash: ''
+canonical_url_hash: d1bff2d5077e813f
 tags: []
 entities:
 - Anthropic

@@ -21,6 +21,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-04-nsf-renews-mit-led-ai-and-physics-institute-for-a-second-fiv
 - 2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc
+- 2026-12-14-mit-s-dan-huttenlocher-to-step-down-as-dean-of-the-schwarzma
 - 2026-07-24-mit-researcher-works-to-automate-nuclear-plant-operations
 embedding_id: 2026-07-07-mit-names-ai-for-science-leader-jesse-thaler-director-of-the
 event_name: ''
@@ -33,5 +34,5 @@ MIT physics professor Jesse Thaler — inaugural director of the NSF AI Institut
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-06-04-nsf-renews-mit-led-ai-and-physics-institute-for-a-second-fiv]] · [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc]] · [[2026-07-24-mit-researcher-works-to-automate-nuclear-plant-operations]]
+**Related:** [[2026-06-04-nsf-renews-mit-led-ai-and-physics-institute-for-a-second-fiv]] · [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc]] · [[2026-12-14-mit-s-dan-huttenlocher-to-step-down-as-dean-of-the-schwarzma]] · [[2026-07-24-mit-researcher-works-to-automate-nuclear-plant-operations]]
 <!-- graph:end -->

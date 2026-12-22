@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-28_103358_Inbox_Fw Daily AI News Digest – August
   28, 2026.md
-content_hash: b74a5bbe29d357597d1840c131ca8a80e4aa468e7210fb1d70a25004f4bff130
+content_hash: 7756d0fa2691c56855b9bbf8f766df32752abdfe4694732eb18290c049ba6c0f
 normalized_title_hash: 571f6edc014a84a7
 canonical_url_hash: ''
 tags: []
@@ -36,7 +36,7 @@ event_name: ''
 
 # 100+ Companies Call for Coordinated Defense Against Rogue AI
 
-CrowdStrike, Okta, Fortinet alongside OpenAI, Anthropic, Google, and Microsoft. Warn AI-enabled attacks will target hospitals, water treatment, and internet infrastructure. The signatories occupy a conflicted position: shipping capable models while marketing defensive programs — OpenAI’s Daybreak, Anthropic’s Mythos, and Microsoft’s Perception platform. TechCrunch → BREAKING POLICY
+CrowdStrike, Okta, Fortinet alongside OpenAI, Anthropic, Google, and Microsoft. Warn AI-enabled attacks will target hospitals, water treatment, and internet infrastructure. The signatories occupy a conflicted position: shipping capable models while marketing defensive programs — OpenAI’s Daybreak, Anthropic’s Mythos, and Microsoft’s Perception platform. TechCrunch → POLICY
 
 <!-- graph:start -->
 ## Connections

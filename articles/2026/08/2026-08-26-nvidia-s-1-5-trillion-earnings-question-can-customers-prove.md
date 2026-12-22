@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-26-nvidia-s-1-5-trillion-earnings-question-the-return-on-invest
 - 2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel
+- 2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again
 - 2026-11-17-nvidia-earnings-put-ai-infrastructure-demand-back-in-focus
-- 2026-05-18-trending-nvidia-reports-fiscal-q1-2027-earnings-may-20-79b-r
 embedding_id: 2026-08-26-nvidia-s-1-5-trillion-earnings-question-can-customers-prove
 event_name: ''
 ---
@@ -38,5 +38,5 @@ WSJ frames today's Nvidia earnings report as the most consequential since the AI
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-26-nvidia-s-1-5-trillion-earnings-question-the-return-on-invest]] · [[2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel]] · [[2026-11-17-nvidia-earnings-put-ai-infrastructure-demand-back-in-focus]] · [[2026-05-18-trending-nvidia-reports-fiscal-q1-2027-earnings-may-20-79b-r]]
+**Related:** [[2026-08-26-nvidia-s-1-5-trillion-earnings-question-the-return-on-invest]] · [[2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel]] · [[2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again]] · [[2026-11-17-nvidia-earnings-put-ai-infrastructure-demand-back-in-focus]]
 <!-- graph:end -->

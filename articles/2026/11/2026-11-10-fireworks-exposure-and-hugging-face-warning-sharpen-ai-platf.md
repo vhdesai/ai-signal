@@ -28,10 +28,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-10-november-10-2026-techcrunch-2
+- 2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes
 - 2026-08-26-openai-publishes-its-official-report-on-the-hugging-face-bre
 - 2026-11-12-the-fireworks-ai-breach-reached-notion-ai-chat-transcripts-s
-- 2026-11-10-fireworks-breach-exposed-some-customers-model-weights-and-da
 embedding_id: 2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf
 event_name: ''
 ---
@@ -45,5 +44,5 @@ TechCrunch reports a Fireworks security incident involving account and billing i
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Cerebras]] · [[IBM]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-10-november-10-2026-techcrunch-2]] · [[2026-08-26-openai-publishes-its-official-report-on-the-hugging-face-bre]] · [[2026-11-12-the-fireworks-ai-breach-reached-notion-ai-chat-transcripts-s]] · [[2026-11-10-fireworks-breach-exposed-some-customers-model-weights-and-da]]
+**Related:** [[2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes]] · [[2026-08-26-openai-publishes-its-official-report-on-the-hugging-face-bre]] · [[2026-11-12-the-fireworks-ai-breach-reached-notion-ai-chat-transcripts-s]]
 <!-- graph:end -->

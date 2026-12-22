@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-11-14-tesla-opens-cybercab-pre-orders-for-personal-use-limited-to
 - 2026-08-17-tesla-readies-august-launch-of-cybercab-its-first-robotaxi-w
 - 2026-08-24-tesla-sets-september-3-cybercab-launch-event-in-austin
+- 2026-11-02-musk-throttles-grok-bot-usage-citing-unsustainably-high-serv
 - 2026-09-06-tesla-s-cybercab-reaches-public-roads-and-its-first-operatio
 embedding_id: 2026-11-15-select-customers-can-now-pre-order-the-29-990-cybercab-for-p
 event_name: ''
@@ -38,5 +39,5 @@ Select customers can now pre-order the $29,990 Cybercab for personal use, with d
 
 **Entities:** [[Tesla]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-14-tesla-opens-cybercab-pre-orders-for-personal-use-limited-to]] · [[2026-08-17-tesla-readies-august-launch-of-cybercab-its-first-robotaxi-w]] · [[2026-08-24-tesla-sets-september-3-cybercab-launch-event-in-austin]] · [[2026-09-06-tesla-s-cybercab-reaches-public-roads-and-its-first-operatio]]
+**Related:** [[2026-11-14-tesla-opens-cybercab-pre-orders-for-personal-use-limited-to]] · [[2026-08-17-tesla-readies-august-launch-of-cybercab-its-first-robotaxi-w]] · [[2026-08-24-tesla-sets-september-3-cybercab-launch-event-in-austin]] · [[2026-11-02-musk-throttles-grok-bot-usage-citing-unsustainably-high-serv]] · [[2026-09-06-tesla-s-cybercab-reaches-public-roads-and-its-first-operatio]]
 <!-- graph:end -->

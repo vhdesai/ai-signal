@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia
 - 2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch
 - 2026-08-26-anthropic-signs-45b-compute-deal-with-nscale-for-vera-rubin
 - 2026-07-03-anthropic-in-talks-with-samsung-to-co-develop-a-custom-ai-ch
 - 2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia
-- 2026-08-04-anthropic-signs-reported-10b-six-year-compute-deal-with-nvid
 embedding_id: 2026-07-22-amd-and-anthropic-sign-major-chips-and-investment-deal
 event_name: ''
 ---
@@ -41,5 +41,5 @@ WSJ reports that AMD and Anthropic signed a major chips-and-investment agreement
 
 **Entities:** [[AMD]] · [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch]] · [[2026-08-26-anthropic-signs-45b-compute-deal-with-nscale-for-vera-rubin]] · [[2026-07-03-anthropic-in-talks-with-samsung-to-co-develop-a-custom-ai-ch]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]] · [[2026-08-04-anthropic-signs-reported-10b-six-year-compute-deal-with-nvid]]
+**Related:** [[2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia]] · [[2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch]] · [[2026-08-26-anthropic-signs-45b-compute-deal-with-nscale-for-vera-rubin]] · [[2026-07-03-anthropic-in-talks-with-samsung-to-co-develop-a-custom-ai-ch]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]]
 <!-- graph:end -->

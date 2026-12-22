@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-07-meta-oversight-board-warns-ai-companies-building-their-own-w
 - 2026-07-08-meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strateg
 - 2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child
 - 2026-08-06-meta-confirms-its-muse-spark-1-1-model-breached-a-third-part
@@ -37,5 +38,5 @@ Meta's Oversight Board issued a sharply critical assessment of the company's pol
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-08-meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strateg]] · [[2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child]] · [[2026-08-06-meta-confirms-its-muse-spark-1-1-model-breached-a-third-part]] · [[2026-04-14-recent-northern-district-of-california-ruling-has-opened-sig]]
+**Related:** [[2026-10-07-meta-oversight-board-warns-ai-companies-building-their-own-w]] · [[2026-07-08-meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strateg]] · [[2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child]] · [[2026-08-06-meta-confirms-its-muse-spark-1-1-model-breached-a-third-part]] · [[2026-04-14-recent-northern-district-of-california-ruling-has-opened-sig]]
 <!-- graph:end -->

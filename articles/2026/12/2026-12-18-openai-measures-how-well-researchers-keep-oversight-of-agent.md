@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-openai-researchers-correctly-identified-their-codex-agents-i
 - 2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding
 - 2026-06-25-openai-study-97-9-of-staff-now-use-codex-as-the-shift-to-age
 - 2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the
-- 2026-06-02-openai-codex-crosses-5m-weekly-users-expands-beyond-coding-t
 embedding_id: 2026-12-18-openai-measures-how-well-researchers-keep-oversight-of-agent
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI's study found research design decisions made by Codex grew 16× from Apri
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding]] · [[2026-06-25-openai-study-97-9-of-staff-now-use-codex-as-the-shift-to-age]] · [[2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the]] · [[2026-06-02-openai-codex-crosses-5m-weekly-users-expands-beyond-coding-t]]
+**Related:** [[2026-12-18-openai-researchers-correctly-identified-their-codex-agents-i]] · [[2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding]] · [[2026-06-25-openai-study-97-9-of-staff-now-use-codex-as-the-shift-to-age]] · [[2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the]]
 <!-- graph:end -->

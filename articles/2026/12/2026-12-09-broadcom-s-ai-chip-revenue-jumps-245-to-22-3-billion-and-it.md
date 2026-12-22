@@ -28,7 +28,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b
 - 2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui
-- 2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai
+- 2026-12-10-broadcom-revenue-nearly-doubles-as-ai-demand-exceeds-our-abi
 embedding_id: 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Broadcom's fiscal fourth-quarter revenue rose 97% to $35.4 billion as AI chip sa
 
 **Entities:** [[Amazon]] · [[Cerebras]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]]
+**Related:** [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-12-10-broadcom-revenue-nearly-doubles-as-ai-demand-exceeds-our-abi]]
 <!-- graph:end -->

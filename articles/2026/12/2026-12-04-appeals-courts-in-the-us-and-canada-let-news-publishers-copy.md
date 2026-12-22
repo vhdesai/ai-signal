@@ -27,10 +27,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su
 - 2026-12-04-appeals-court-revives-raw-story-and-alternet-s-dmca-suit-aga
 - 2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in
-- 2026-12-18-newsweek-filed-the-suit-in-manhattan-federal-court-on-thursd
+- 2026-12-18-newsweek-files-a-proposed-class-action-against-openai-over-a
 embedding_id: 2026-12-04-appeals-courts-in-the-us-and-canada-let-news-publishers-copy
 event_name: ''
 ---
@@ -44,5 +43,5 @@ The US Court of Appeals for the Second Circuit revived a suit by Raw Story and A
 
 **Entities:** [[Anthropic]] · [[IBM]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[TSMC]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-04-the-u-s-court-of-appeals-for-the-second-circuit-revived-a-su]] · [[2026-12-04-appeals-court-revives-raw-story-and-alternet-s-dmca-suit-aga]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]] · [[2026-12-18-newsweek-filed-the-suit-in-manhattan-federal-court-on-thursd]]
+**Related:** [[2026-12-04-appeals-court-revives-raw-story-and-alternet-s-dmca-suit-aga]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]] · [[2026-12-18-newsweek-files-a-proposed-class-action-against-openai-over-a]]
 <!-- graph:end -->

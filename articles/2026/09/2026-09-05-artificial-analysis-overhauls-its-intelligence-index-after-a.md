@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-bloomberg-gpt-6-3-astra-off-to-a-strong-start-after-its-pred
 - 2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul
 - 2026-09-22-openai-s-gpt-6-astra-overtakes-anthropic-s-claude-opus-5-in
 - 2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate
-- 2026-11-06-november-7-2026-the-decoder
 - 2026-09-18-anthropic-weighs-a-new-frontier-model-before-its-ipo-as-gpt
 embedding_id: 2026-09-05-artificial-analysis-overhauls-its-intelligence-index-after-a
 event_name: ''
@@ -39,5 +39,5 @@ Benchmarking firm Artificial Analysis shipped version 4.2 of its Intelligence In
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul]] · [[2026-09-22-openai-s-gpt-6-astra-overtakes-anthropic-s-claude-opus-5-in]] · [[2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate]] · [[2026-11-06-november-7-2026-the-decoder]] · [[2026-09-18-anthropic-weighs-a-new-frontier-model-before-its-ipo-as-gpt]]
+**Related:** [[2026-12-14-bloomberg-gpt-6-3-astra-off-to-a-strong-start-after-its-pred]] · [[2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul]] · [[2026-09-22-openai-s-gpt-6-astra-overtakes-anthropic-s-claude-opus-5-in]] · [[2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate]] · [[2026-09-18-anthropic-weighs-a-new-frontier-model-before-its-ipo-as-gpt]]
 <!-- graph:end -->

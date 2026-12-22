@@ -21,10 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-chatgpt-web-and-codex-web-hit-by-outage-openai-restores-serv
 - 2026-09-07-post-mortem-chatgpt-claude-and-grok-all-failed-within-roughl
 - 2026-09-03-breaking-hot-simultaneous-outage-takes-down-chatgpt-claude-g
+- 2026-09-03-openai-anthropic-and-xai-suffer-overlapping-chatbot-outages
 - 2026-09-03-chatgpt-claude-and-grok-hit-by-overlapping-outages
-- 2026-05-14-openai-forces-chatgpt-mac-app-update-after-tanstack-supply-c
 embedding_id: 2026-12-10-chatgpt-web-and-codex-hit-by-global-outage-that-locked-users
 event_name: ''
 ---
@@ -38,5 +39,5 @@ ChatGPT on the web failed to load conversations for users worldwide early Thursd
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-07-post-mortem-chatgpt-claude-and-grok-all-failed-within-roughl]] · [[2026-09-03-breaking-hot-simultaneous-outage-takes-down-chatgpt-claude-g]] · [[2026-09-03-chatgpt-claude-and-grok-hit-by-overlapping-outages]] · [[2026-05-14-openai-forces-chatgpt-mac-app-update-after-tanstack-supply-c]]
+**Related:** [[2026-12-10-chatgpt-web-and-codex-web-hit-by-outage-openai-restores-serv]] · [[2026-09-07-post-mortem-chatgpt-claude-and-grok-all-failed-within-roughl]] · [[2026-09-03-breaking-hot-simultaneous-outage-takes-down-chatgpt-claude-g]] · [[2026-09-03-openai-anthropic-and-xai-suffer-overlapping-chatbot-outages]] · [[2026-09-03-chatgpt-claude-and-grok-hit-by-overlapping-outages]]
 <!-- graph:end -->

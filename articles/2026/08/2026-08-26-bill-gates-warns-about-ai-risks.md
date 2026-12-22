@@ -28,11 +28,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-17-november-18-2026-the-information
-- 2026-11-23-november-24-2026-axios
-- 2026-11-08-november-7-2026-techcrunch
+- 2026-11-18-openai-director-paul-christiano-now-puts-the-risk-of-ai-take
 - 2026-08-28-nvidia-warns-of-supply-constraints-enterprises-bet-on-agents
 - 2026-10-07-subject-daily-ai-news-digest-october-7-2026
+- 2026-10-09-subject-daily-ai-news-digest-october-9-2026
+- 2026-06-04-forbes
 embedding_id: 2026-08-26-bill-gates-warns-about-ai-risks
 event_name: ''
 ---
@@ -46,5 +46,5 @@ Business Insider highlights a new AI warning from Bill Gates, though details are
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[DeepSeek]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Global AI Race]]
-**Related:** [[2026-11-17-november-18-2026-the-information]] · [[2026-11-23-november-24-2026-axios]] · [[2026-11-08-november-7-2026-techcrunch]] · [[2026-08-28-nvidia-warns-of-supply-constraints-enterprises-bet-on-agents]] · [[2026-10-07-subject-daily-ai-news-digest-october-7-2026]]
+**Related:** [[2026-11-18-openai-director-paul-christiano-now-puts-the-risk-of-ai-take]] · [[2026-08-28-nvidia-warns-of-supply-constraints-enterprises-bet-on-agents]] · [[2026-10-07-subject-daily-ai-news-digest-october-7-2026]] · [[2026-10-09-subject-daily-ai-news-digest-october-9-2026]] · [[2026-06-04-forbes]]
 <!-- graph:end -->

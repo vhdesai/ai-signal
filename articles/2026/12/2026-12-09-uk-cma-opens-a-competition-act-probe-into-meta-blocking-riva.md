@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-09-uk-competition-regulator-investigates-meta-for-blocking-riva
 - 2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over
+- 2026-12-09-uk-regulator-probes-meta-for-blocking-rival-ai-agents-from-w
+- 2026-12-14-uk-cma-orders-meta-to-let-rival-ai-agents-onto-whatsapp-fran
 - 2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m
-- 2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle
-- 2026-06-09-eu-orders-meta-to-reopen-whatsapp-to-rival-ai-chatbots-for-f
 embedding_id: 2026-12-09-uk-cma-opens-a-competition-act-probe-into-meta-blocking-riva
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The CMA is investigating whether Meta is unlawfully preventing rival AI agents f
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-09-uk-competition-regulator-investigates-meta-for-blocking-riva]] · [[2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over]] · [[2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m]] · [[2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle]] · [[2026-06-09-eu-orders-meta-to-reopen-whatsapp-to-rival-ai-chatbots-for-f]]
+**Related:** [[2026-12-09-uk-competition-regulator-investigates-meta-for-blocking-riva]] · [[2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over]] · [[2026-12-09-uk-regulator-probes-meta-for-blocking-rival-ai-agents-from-w]] · [[2026-12-14-uk-cma-orders-meta-to-let-rival-ai-agents-onto-whatsapp-fran]] · [[2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m]]
 <!-- graph:end -->

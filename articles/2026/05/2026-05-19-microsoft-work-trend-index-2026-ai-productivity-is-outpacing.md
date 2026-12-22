@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-19-microsoft-work-trend-index-2026-ai-agents-in-m365-grew-15-ye
 - 2026-08-23-study-finds-90-of-executives-report-no-ai-productivity-gain
+- 2026-10-15-hbr-team-dynamics-weaken-when-employees-turn-to-ai-instead-o
 - 2026-09-03-for-all-their-talk-about-ai-few-companies-are-quantifying-ga
 - 2026-07-15-bipartisan-policy-center-examines-how-ai-is-actually-changin
-- 2026-04-10-mit-economics-faculty-have-published-analysis-examining-how
 embedding_id: 2026-05-19-microsoft-work-trend-index-2026-ai-productivity-is-outpacing
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft's annual Work Trend Index finds that enterprise AI productivity gains 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-19-microsoft-work-trend-index-2026-ai-agents-in-m365-grew-15-ye]] · [[2026-08-23-study-finds-90-of-executives-report-no-ai-productivity-gain]] · [[2026-09-03-for-all-their-talk-about-ai-few-companies-are-quantifying-ga]] · [[2026-07-15-bipartisan-policy-center-examines-how-ai-is-actually-changin]] · [[2026-04-10-mit-economics-faculty-have-published-analysis-examining-how]]
+**Related:** [[2026-05-19-microsoft-work-trend-index-2026-ai-agents-in-m365-grew-15-ye]] · [[2026-08-23-study-finds-90-of-executives-report-no-ai-productivity-gain]] · [[2026-10-15-hbr-team-dynamics-weaken-when-employees-turn-to-ai-instead-o]] · [[2026-09-03-for-all-their-talk-about-ai-few-companies-are-quantifying-ga]] · [[2026-07-15-bipartisan-policy-center-examines-how-ai-is-actually-changin]]
 <!-- graph:end -->

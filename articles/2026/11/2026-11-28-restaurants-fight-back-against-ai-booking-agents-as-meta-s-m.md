@@ -21,9 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-11-united-airlines-bans-personal-ai-agents-from-booking-flights
 - 2026-09-18-meta-muse-launches-for-iphone-and-mac-muse-and-rival-instinc
 - 2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over
-- 2026-09-27-can-muse-overcome-meta-s-trust-issues
+- 2026-11-12-meta-s-muse-agent-can-now-phone-us-businesses-for-paying-use
 embedding_id: 2026-11-28-restaurants-fight-back-against-ai-booking-agents-as-meta-s-m
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Restaurant owners are battling AI bots and returning to phone bookings as agents
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-18-meta-muse-launches-for-iphone-and-mac-muse-and-rival-instinc]] · [[2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over]] · [[2026-09-27-can-muse-overcome-meta-s-trust-issues]]
+**Related:** [[2026-11-11-united-airlines-bans-personal-ai-agents-from-booking-flights]] · [[2026-09-18-meta-muse-launches-for-iphone-and-mac-muse-and-rival-instinc]] · [[2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over]] · [[2026-11-12-meta-s-muse-agent-can-now-phone-us-businesses-for-paying-use]]
 <!-- graph:end -->

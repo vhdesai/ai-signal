@@ -19,7 +19,7 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-07-november-7-2026-dealbook
+canonical_article_id: 2026-11-07-who-pays-when-agents-misfire-ai-liability-insurance-arrives
 related_article_ids: []
 embedding_id: 2026-11-07-who-pays-when-agents-misfire-insurers-carve-out-ai-as-a-rogu
 event_name: ''
@@ -33,5 +33,5 @@ DealBook reports AI law firm Crosby secured $5 million of AI liability cover fro
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-11-07-november-7-2026-dealbook]]
+**Canonical:** [[2026-11-07-who-pays-when-agents-misfire-ai-liability-insurance-arrives]]
 <!-- graph:end -->

@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-cia-reportedly-shares-classified-china-ai-intelligence-with
 - 2026-12-09-trump-administration-recruits-ai-savvy-engineers-through-us
 - 2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil
 - 2026-09-26-top-ai-companies-are-probing-tens-of-thousands-of-security-i
-- 2026-12-10-officials-warn-frontier-ai-models-are-being-built-in-loosely
 embedding_id: 2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The US National Security Agency said it is working with artificial intelligence 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-09-trump-administration-recruits-ai-savvy-engineers-through-us]] · [[2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil]] · [[2026-09-26-top-ai-companies-are-probing-tens-of-thousands-of-security-i]] · [[2026-12-10-officials-warn-frontier-ai-models-are-being-built-in-loosely]]
+**Related:** [[2026-12-09-cia-reportedly-shares-classified-china-ai-intelligence-with]] · [[2026-12-09-trump-administration-recruits-ai-savvy-engineers-through-us]] · [[2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil]] · [[2026-09-26-top-ai-companies-are-probing-tens-of-thousands-of-security-i]]
 <!-- graph:end -->

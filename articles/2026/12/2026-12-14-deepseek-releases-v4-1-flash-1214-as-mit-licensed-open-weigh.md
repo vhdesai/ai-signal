@@ -27,6 +27,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para
+- 2026-12-14-deepseek-releases-v4-1-flash-1214-trained-on-both-nvidia-and
 - 2026-09-11-deepseek-v4-1-flash-resets-inference-price-performance-with
 - 2026-09-10-deepseek-releases-v4-1-flash-with-1m-context-fp4-kv-cache-an
 embedding_id: 2026-12-14-deepseek-releases-v4-1-flash-1214-as-mit-licensed-open-weigh
@@ -42,5 +43,5 @@ DeepSeek's update is a 763B-parameter model (552B mixture-of-experts plus 196.6B
 
 **Entities:** [[DeepSeek]] · [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para]] · [[2026-09-11-deepseek-v4-1-flash-resets-inference-price-performance-with]] · [[2026-09-10-deepseek-releases-v4-1-flash-with-1m-context-fp4-kv-cache-an]]
+**Related:** [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para]] · [[2026-12-14-deepseek-releases-v4-1-flash-1214-trained-on-both-nvidia-and]] · [[2026-09-11-deepseek-v4-1-flash-resets-inference-price-performance-with]] · [[2026-09-10-deepseek-releases-v4-1-flash-with-1m-context-fp4-kv-cache-an]]
 <!-- graph:end -->

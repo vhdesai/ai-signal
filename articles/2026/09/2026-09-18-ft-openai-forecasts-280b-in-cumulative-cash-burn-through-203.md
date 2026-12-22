@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-18-ft-openai-forecasts-cash-burn-near-280b-by-2030
 - 2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan
 - 2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen
 - 2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va
-- 2026-06-21-both-openai-and-anthropic-are-approaching-public-markets-at
 embedding_id: 2026-09-18-ft-openai-forecasts-280b-in-cumulative-cash-burn-through-203
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Financial Times reports OpenAI is projecting close to $280 billion in cumula
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan]] · [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen]] · [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]] · [[2026-06-21-both-openai-and-anthropic-are-approaching-public-markets-at]]
+**Related:** [[2026-09-18-ft-openai-forecasts-cash-burn-near-280b-by-2030]] · [[2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan]] · [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen]] · [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]]
 <!-- graph:end -->

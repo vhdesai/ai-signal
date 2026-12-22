@@ -3,13 +3,13 @@ article_id: 2026-05-04-musk-brockman-texts-surface-days-before-openai-trial-open
 title: Musk–Brockman texts surface days before OpenAI trial opens
 date: '2026-05-04'
 source: CNBC / Techmeme
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://llm-stats.com/ai-news
+url_canonical: https://llm-stats.com/ai-news
+url_status: found
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: 40fcabad31722913b0d94b16187d8c80c15fcbf55dfd17f506379dc182bd86f8
 normalized_title_hash: b9b836ffbab2830d
-canonical_url_hash: ''
+canonical_url_hash: 9d0ea901574f5f48
 tags: []
 entities:
 - OpenAI

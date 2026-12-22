@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-kept-t
 - 2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-limite
-- 2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant
+- 2026-12-16-google-launches-gemini-titanium-its-first-model-built-specif
 embedding_id: 2026-12-16-google-introduces-gemini-titanium-a-restricted-frontier-cybe
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Gemini Titanium is available only through a new Fairwind Beacon tier for vetted 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-kept-t]] · [[2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-limite]] · [[2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant]]
+**Related:** [[2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-kept-t]] · [[2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-limite]] · [[2026-12-16-google-launches-gemini-titanium-its-first-model-built-specif]]
 <!-- graph:end -->

@@ -19,8 +19,11 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-12-mit-trains-faster-more-trustworthy-ai-climate-emulators-with
-related_article_ids: []
+canonical_article_id: 2026-11-12-new-mit-explores-more-data-efficient-training-for-climate-em
+related_article_ids:
+- 2026-11-12-mit-explores-more-data-efficient-training-for-ai-climate-emu
+- 2026-11-12-mit-technique-builds-faster-more-trustworthy-ai-climate-emul
+- 2026-10-18-mit-researchers-improve-weather-forecasts-two-to-six-weeks-o
 embedding_id: 2026-11-12-new-research-could-lead-to-faster-trustworthy-ai-models-for
 event_name: ''
 ---
@@ -33,5 +36,6 @@ MIT researchers optimized synthetic emissions scenarios to train climate emulato
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Canonical:** [[2026-11-12-mit-trains-faster-more-trustworthy-ai-climate-emulators-with]]
+**Canonical:** [[2026-11-12-new-mit-explores-more-data-efficient-training-for-climate-em]]
+**Related:** [[2026-11-12-mit-explores-more-data-efficient-training-for-ai-climate-emu]] · [[2026-11-12-mit-technique-builds-faster-more-trustworthy-ai-climate-emul]] · [[2026-10-18-mit-researchers-improve-weather-forecasts-two-to-six-weeks-o]]
 <!-- graph:end -->

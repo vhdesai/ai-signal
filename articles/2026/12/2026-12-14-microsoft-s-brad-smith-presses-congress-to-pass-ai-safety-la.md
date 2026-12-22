@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-microsoft-s-brad-smith-ai-is-slipping-beyond-our-control-con
 - 2026-12-08-microsoft-asks-congress-for-binding-ai-safety-legislation-in
 embedding_id: 2026-12-14-microsoft-s-brad-smith-presses-congress-to-pass-ai-safety-la
 event_name: ''
@@ -35,5 +36,5 @@ On NBC's Meet the Press, Smith repeated Microsoft's call for bipartisan AI safet
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-microsoft-asks-congress-for-binding-ai-safety-legislation-in]]
+**Related:** [[2026-12-08-microsoft-s-brad-smith-ai-is-slipping-beyond-our-control-con]] · [[2026-12-08-microsoft-asks-congress-for-binding-ai-safety-legislation-in]]
 <!-- graph:end -->

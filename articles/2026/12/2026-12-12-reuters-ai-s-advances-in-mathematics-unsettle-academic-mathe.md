@@ -19,10 +19,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-01-mit-survey-76-of-young-mathematicians-are-less-likely-to-sta
 - 2026-08-15-wsj-ai-achieves-another-math-breakthrough-on-riemann-hypothe
+- 2026-10-11-chinese-mathematicians-unite-behind-ai-in-research
 - 2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus
-- 2026-08-11-ai-systems-begin-producing-solutions-to-long-standing-open-m
-- 2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co
 embedding_id: 2026-12-12-reuters-ai-s-advances-in-mathematics-unsettle-academic-mathe
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Reuters interviewed faculty at MIT, Stanford, NYU and Northwestern about AI syst
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-15-wsj-ai-achieves-another-math-breakthrough-on-riemann-hypothe]] · [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]] · [[2026-08-11-ai-systems-begin-producing-solutions-to-long-standing-open-m]] · [[2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co]]
+**Related:** [[2026-11-01-mit-survey-76-of-young-mathematicians-are-less-likely-to-sta]] · [[2026-08-15-wsj-ai-achieves-another-math-breakthrough-on-riemann-hypothe]] · [[2026-10-11-chinese-mathematicians-unite-behind-ai-in-research]] · [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]]
 <!-- graph:end -->

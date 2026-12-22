@@ -23,10 +23,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-11-alibaba-s-tsai-open-source-is-europe-s-path-to-tech-independ
 - 2026-09-13-china-says-it-will-create-an-open-source-ai-development-plat
 - 2026-09-22-alibaba-declares-asi-ambition-teases-10t-parameter-model-and
 - 2026-07-17-xi-jinping-pushes-open-source-ai-as-china-challenges-u-s-dom
-- 2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen
 embedding_id: 2026-10-10-alibaba-s-joe-tsai-says-open-source-ai-is-europe-s-only-path
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Alibaba chairman Joe Tsai argued that Europe should embrace open-source AI as it
 
 **Entities:** [[Alibaba]] · [[DeepSeek]] · [[Mistral]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-13-china-says-it-will-create-an-open-source-ai-development-plat]] · [[2026-09-22-alibaba-declares-asi-ambition-teases-10t-parameter-model-and]] · [[2026-07-17-xi-jinping-pushes-open-source-ai-as-china-challenges-u-s-dom]] · [[2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen]]
+**Related:** [[2026-10-11-alibaba-s-tsai-open-source-is-europe-s-path-to-tech-independ]] · [[2026-09-13-china-says-it-will-create-an-open-source-ai-development-plat]] · [[2026-09-22-alibaba-declares-asi-ambition-teases-10t-parameter-model-and]] · [[2026-07-17-xi-jinping-pushes-open-source-ai-as-china-challenges-u-s-dom]]
 <!-- graph:end -->

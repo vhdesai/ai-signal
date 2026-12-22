@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-05-19-google-deepmind-publishes-co-scientist-in-nature-multi-agent
 - 2026-05-21-google-deepmind-publishes-co-scientist-multi-agent-ai-for-sc
 - 2026-05-20-google-deepmind-publishes-co-scientist-in-nature
-- 2026-12-09-google-deepmind-s-first-asia-pacific-ai-for-the-planet-accel
+- 2026-10-14-google-deepmind-and-google-cloud-open-science-ai-models-to-e
 embedding_id: 2026-12-09-google-deepmind-funds-cancer-research-uk-fellowship-to-build
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google DeepMind is funding a three-year independent postdoctoral fellowship host
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera]] · [[2026-05-19-google-deepmind-publishes-co-scientist-in-nature-multi-agent]] · [[2026-05-21-google-deepmind-publishes-co-scientist-multi-agent-ai-for-sc]] · [[2026-05-20-google-deepmind-publishes-co-scientist-in-nature]] · [[2026-12-09-google-deepmind-s-first-asia-pacific-ai-for-the-planet-accel]]
+**Related:** [[2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera]] · [[2026-05-19-google-deepmind-publishes-co-scientist-in-nature-multi-agent]] · [[2026-05-21-google-deepmind-publishes-co-scientist-multi-agent-ai-for-sc]] · [[2026-05-20-google-deepmind-publishes-co-scientist-in-nature]] · [[2026-10-14-google-deepmind-and-google-cloud-open-science-ai-models-to-e]]
 <!-- graph:end -->

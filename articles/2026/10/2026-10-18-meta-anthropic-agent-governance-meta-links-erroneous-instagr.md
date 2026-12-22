@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-01-hackers-hijack-instagram-accounts-by-exploiting-meta-s-ai-su
+- 2026-12-14-meta-s-instagram-facebook-and-whatsapp-recover-from-overnigh
 - 2026-07-10-meta-pulls-controversial-instagram-ai-photo-editing-feature
 - 2026-06-02-hackers-hijack-instagram-accounts-via-meta-s-ai-support-chat
-- 2026-07-27-claude-shared-chats-and-artifacts-appeared-in-google-search
 embedding_id: 2026-10-18-meta-anthropic-agent-governance-meta-links-erroneous-instagr
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Meta attributed an erroneous Instagram suspension to activity from an unspecifie
 
 **Entities:** [[Anthropic]] · [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-01-hackers-hijack-instagram-accounts-by-exploiting-meta-s-ai-su]] · [[2026-07-10-meta-pulls-controversial-instagram-ai-photo-editing-feature]] · [[2026-06-02-hackers-hijack-instagram-accounts-via-meta-s-ai-support-chat]] · [[2026-07-27-claude-shared-chats-and-artifacts-appeared-in-google-search]]
+**Related:** [[2026-06-01-hackers-hijack-instagram-accounts-by-exploiting-meta-s-ai-su]] · [[2026-12-14-meta-s-instagram-facebook-and-whatsapp-recover-from-overnigh]] · [[2026-07-10-meta-pulls-controversial-instagram-ai-photo-editing-feature]] · [[2026-06-02-hackers-hijack-instagram-accounts-via-meta-s-ai-support-chat]]
 <!-- graph:end -->

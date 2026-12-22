@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-31-apple-ceo-john-ternus-says-apple-won-t-ship-ai-for-ai-s-sake
+- 2026-10-31-apple-ceo-john-ternus-we-don-t-want-to-ship-ai-for-ai-s-sake
 - 2026-11-01-in-a-wired-interview-summarized-by-techcrunch-new-apple-ceo
 - 2026-10-31-apple-emphasizes-product-value-over-ai-for-its-own-sake
 - 2026-09-04-john-ternus-takes-the-helm-at-apple-as-ai-pressure-builds
@@ -38,5 +39,5 @@ In a Wired interview summarized by TechCrunch, Apple CEO John Ternus said Apple 
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-31-apple-ceo-john-ternus-says-apple-won-t-ship-ai-for-ai-s-sake]] · [[2026-11-01-in-a-wired-interview-summarized-by-techcrunch-new-apple-ceo]] · [[2026-10-31-apple-emphasizes-product-value-over-ai-for-its-own-sake]] · [[2026-09-04-john-ternus-takes-the-helm-at-apple-as-ai-pressure-builds]]
+**Related:** [[2026-10-31-apple-ceo-john-ternus-says-apple-won-t-ship-ai-for-ai-s-sake]] · [[2026-10-31-apple-ceo-john-ternus-we-don-t-want-to-ship-ai-for-ai-s-sake]] · [[2026-11-01-in-a-wired-interview-summarized-by-techcrunch-new-apple-ceo]] · [[2026-10-31-apple-emphasizes-product-value-over-ai-for-its-own-sake]] · [[2026-09-04-john-ternus-takes-the-helm-at-apple-as-ai-pressure-builds]]
 <!-- graph:end -->

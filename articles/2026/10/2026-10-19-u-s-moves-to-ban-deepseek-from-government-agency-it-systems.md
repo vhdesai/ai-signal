@@ -19,13 +19,9 @@ themes:
 - policy-regulation
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-20-policy-governmentu-s-federal-agencies-told-to-remove-deepsee
-- 2026-10-19-u-s-orders-deepseek-off-federal-civilian-agency-systems
-- 2026-06-22-china-closes-the-a-i-gap-as-microsoft-considers-deepseek-int
-- 2026-07-28-china-rejects-u-s-claims-that-chinese-ai-firms-are-stealing
+dedupe_status: duplicate
+canonical_article_id: 2026-10-19-hot-u-s-moves-to-ban-deepseek-from-government-agency-it-syst
+related_article_ids: []
 embedding_id: 2026-10-19-u-s-moves-to-ban-deepseek-from-government-agency-it-systems
 event_name: ''
 ---
@@ -39,5 +35,5 @@ Reuters reports the U.S. is banning Chinese AI model DeepSeek from government ag
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-10-20-policy-governmentu-s-federal-agencies-told-to-remove-deepsee]] · [[2026-10-19-u-s-orders-deepseek-off-federal-civilian-agency-systems]] · [[2026-06-22-china-closes-the-a-i-gap-as-microsoft-considers-deepseek-int]] · [[2026-07-28-china-rejects-u-s-claims-that-chinese-ai-firms-are-stealing]]
+**Canonical:** [[2026-10-19-hot-u-s-moves-to-ban-deepseek-from-government-agency-it-syst]]
 <!-- graph:end -->

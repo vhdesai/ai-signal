@@ -20,9 +20,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market
 - 2026-10-30-intel-shares-fall-as-ai-demand-for-components-pushes-up-pc-c
-- 2026-10-30-october-30-2026-wall-street-journal
 - 2026-08-10-memory-chip-crunch-driven-by-ai-demand-pushes-costs-into-con
 - 2026-05-15-amd-intel-lead-2026-shift-from-training-to-inference-cpu-mar
+- 2026-08-30-chipmakers-displace-big-tech-as-ai-era-winners-nvidia-s-quar
 embedding_id: 2026-05-09-pc-motherboard-sales-are-forecast-to-decline-more-than-25-ye
 event_name: ''
 ---
@@ -34,5 +34,5 @@ PC motherboard sales are forecast to decline more than 25% year-over-year in 202
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market]] · [[2026-10-30-intel-shares-fall-as-ai-demand-for-components-pushes-up-pc-c]] · [[2026-10-30-october-30-2026-wall-street-journal]] · [[2026-08-10-memory-chip-crunch-driven-by-ai-demand-pushes-costs-into-con]] · [[2026-05-15-amd-intel-lead-2026-shift-from-training-to-inference-cpu-mar]]
+**Related:** [[2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market]] · [[2026-10-30-intel-shares-fall-as-ai-demand-for-components-pushes-up-pc-c]] · [[2026-08-10-memory-chip-crunch-driven-by-ai-demand-pushes-costs-into-con]] · [[2026-05-15-amd-intel-lead-2026-shift-from-training-to-inference-cpu-mar]] · [[2026-08-30-chipmakers-displace-big-tech-as-ai-era-winners-nvidia-s-quar]]
 <!-- graph:end -->

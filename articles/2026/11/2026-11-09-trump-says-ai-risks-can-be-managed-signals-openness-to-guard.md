@@ -21,7 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-trump-signals-openness-to-ai-guardrails-as-federal-safety-te
-- 2026-11-08-november-9-2026-semafor
+- 2026-11-09-trump-on-60-minutes-i-don-t-mind-guardrails-and-an-ai-leader
 - 2026-11-09-trump-says-he-doesn-t-mind-guardrails-as-anthropic-backed-sa
 - 2026-05-14-breaking-trump-signals-ai-regulation-shift-after-beijing-tri
 - 2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg
@@ -37,5 +37,5 @@ Reuters reports that President Trump told CBS’s 60 Minutes he was open to AI s
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-09-trump-signals-openness-to-ai-guardrails-as-federal-safety-te]] · [[2026-11-08-november-9-2026-semafor]] · [[2026-11-09-trump-says-he-doesn-t-mind-guardrails-as-anthropic-backed-sa]] · [[2026-05-14-breaking-trump-signals-ai-regulation-shift-after-beijing-tri]] · [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg]]
+**Related:** [[2026-11-09-trump-signals-openness-to-ai-guardrails-as-federal-safety-te]] · [[2026-11-09-trump-on-60-minutes-i-don-t-mind-guardrails-and-an-ai-leader]] · [[2026-11-09-trump-says-he-doesn-t-mind-guardrails-as-anthropic-backed-sa]] · [[2026-05-14-breaking-trump-signals-ai-regulation-shift-after-beijing-tri]] · [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg]]
 <!-- graph:end -->

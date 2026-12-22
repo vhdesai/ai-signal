@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-27-comparative-review-of-agent-sandbox-platforms-normalizes-col
+- 2026-08-30-voice-agent-benchmark-warns-that-ttft-alone-misleads-realtim
 - 2026-08-30-time-to-first-token-benchmark-for-voice-and-realtime-agent-i
 - 2026-08-03-supabase-s-benchmark-matters-because-it-evaluates-coding-age
 - 2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici
@@ -36,5 +37,5 @@ A comparative benchmark of the leading agent execution sandboxes evaluates measu
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-27-comparative-review-of-agent-sandbox-platforms-normalizes-col]] · [[2026-08-30-time-to-first-token-benchmark-for-voice-and-realtime-agent-i]] · [[2026-08-03-supabase-s-benchmark-matters-because-it-evaluates-coding-age]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]]
+**Related:** [[2026-08-27-comparative-review-of-agent-sandbox-platforms-normalizes-col]] · [[2026-08-30-voice-agent-benchmark-warns-that-ttft-alone-misleads-realtim]] · [[2026-08-30-time-to-first-token-benchmark-for-voice-and-realtime-agent-i]] · [[2026-08-03-supabase-s-benchmark-matters-because-it-evaluates-coding-age]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]]
 <!-- graph:end -->

@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-22-aws-turns-security-hub-into-an-ai-and-multicloud-security-co
+- 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
 - 2026-05-10-aws-labs-introduces-ai-dlc-workflow-governance-for-ai-progra
 - 2026-07-22-aws-crowdstrike-and-cerebras-push-ai-native-security-control
 - 2026-08-17-cloudways-launches-managed-ai-agents-with-openclaw-and-herme
-- 2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud
 embedding_id: 2026-12-09-aws-adds-88-managed-proactive-controls-to-cloudformation-and
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AWS CloudFormation and the AWS CDK now support 88 AWS managed proactive controls
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-22-aws-turns-security-hub-into-an-ai-and-multicloud-security-co]] · [[2026-05-10-aws-labs-introduces-ai-dlc-workflow-governance-for-ai-progra]] · [[2026-07-22-aws-crowdstrike-and-cerebras-push-ai-native-security-control]] · [[2026-08-17-cloudways-launches-managed-ai-agents-with-openclaw-and-herme]] · [[2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud]]
+**Related:** [[2026-07-22-aws-turns-security-hub-into-an-ai-and-multicloud-security-co]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-05-10-aws-labs-introduces-ai-dlc-workflow-governance-for-ai-progra]] · [[2026-07-22-aws-crowdstrike-and-cerebras-push-ai-native-security-control]] · [[2026-08-17-cloudways-launches-managed-ai-agents-with-openclaw-and-herme]]
 <!-- graph:end -->

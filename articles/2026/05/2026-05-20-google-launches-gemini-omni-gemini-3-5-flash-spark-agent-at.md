@@ -3,14 +3,14 @@ article_id: 2026-05-20-google-launches-gemini-omni-gemini-3-5-flash-spark-agent-
 title: Google launches Gemini Omni, Gemini 3.5 Flash & Spark agent at I/O 2026
 date: '2026-05-20'
 source: The Next Web  / Google DeepMind Blog  / eWeek  · Google / DeepMind
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://thenextweb.com/news/google-gemini-omni-flash-video-model-io-2026
+url_canonical: https://thenextweb.com/news/google-gemini-omni-flash-video-model-io-2026
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 65c302ece6c892e67fe7460b4db72555fc1f632c92a088eb94570cca89d6f969
 normalized_title_hash: 08e406d9a3a55c22
-canonical_url_hash: ''
+canonical_url_hash: 01bd3b5bf0eacf26
 tags:
 - Hot
 - Breaking

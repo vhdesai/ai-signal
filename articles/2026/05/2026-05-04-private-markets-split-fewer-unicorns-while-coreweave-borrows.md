@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-19-october-20-2026-the-information
-- 2026-11-21-november-20-2026-the-wall-street-journal
+- 2026-11-12-capital-chases-ai-chips-robots-and-security-even-as-pitchboo
 - 2026-10-20-financingcredit-riskcoreweave-s-debt-puts-ai-infrastructure
 - 2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for
+- 2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru
 - 2026-08-14-pitchbook-analysts-examine-what-nvidia-s-500b-financing-play
 embedding_id: 2026-05-04-private-markets-split-fewer-unicorns-while-coreweave-borrows
 event_name: ''
@@ -37,5 +37,5 @@ Half as many startups crossed the $1B unicorn threshold in April as in March —
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-10-19-october-20-2026-the-information]] · [[2026-11-21-november-20-2026-the-wall-street-journal]] · [[2026-10-20-financingcredit-riskcoreweave-s-debt-puts-ai-infrastructure]] · [[2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for]] · [[2026-08-14-pitchbook-analysts-examine-what-nvidia-s-500b-financing-play]]
+**Related:** [[2026-11-12-capital-chases-ai-chips-robots-and-security-even-as-pitchboo]] · [[2026-10-20-financingcredit-riskcoreweave-s-debt-puts-ai-infrastructure]] · [[2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for]] · [[2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru]] · [[2026-08-14-pitchbook-analysts-examine-what-nvidia-s-500b-financing-play]]
 <!-- graph:end -->

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-12-google-deepmind-ships-sl2t-sign-language-translation-into-an
 - 2026-08-12-google-deepmind-frames-sign-language-ai-as-a-governed-deploy
 - 2026-08-12-google-deepmind-ships-sign-language-translation-to-android-p
-- 2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki
+- 2026-10-07-google-deepmind-launches-embeddinggemma-2-for-multimodal-on
 embedding_id: 2026-08-12-google-deepmind-puts-sign-language-ai-into-gboard-and-live-t
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google DeepMind detailed SL2T 1.0, a sign-language-to-text capability integrated
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-12-google-deepmind-ships-sl2t-sign-language-translation-on-andr]] · [[2026-08-12-google-deepmind-ships-sl2t-sign-language-translation-into-an]] · [[2026-08-12-google-deepmind-frames-sign-language-ai-as-a-governed-deploy]] · [[2026-08-12-google-deepmind-ships-sign-language-translation-to-android-p]] · [[2026-05-19-openai-adopts-c2pa-conformance-and-google-synthid-watermarki]]
+**Related:** [[2026-08-12-google-deepmind-ships-sl2t-sign-language-translation-on-andr]] · [[2026-08-12-google-deepmind-ships-sl2t-sign-language-translation-into-an]] · [[2026-08-12-google-deepmind-frames-sign-language-ai-as-a-governed-deploy]] · [[2026-08-12-google-deepmind-ships-sign-language-translation-to-android-p]] · [[2026-10-07-google-deepmind-launches-embeddinggemma-2-for-multimodal-on]]
 <!-- graph:end -->

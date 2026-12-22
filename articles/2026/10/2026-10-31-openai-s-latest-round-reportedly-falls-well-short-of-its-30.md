@@ -21,7 +21,7 @@ themes:
 - company-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-31-openai-cuts-its-round-target-to-20-billion-after-raising-abo
+canonical_article_id: 2026-10-31-openai-raises-less-than-half-of-its-30-billion-funding-targe
 related_article_ids: []
 embedding_id: 2026-10-31-openai-s-latest-round-reportedly-falls-well-short-of-its-30
 event_name: ''
@@ -36,5 +36,5 @@ The Wall Street Journal reports that OpenAI raised less than half of the $30 bil
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Canonical:** [[2026-10-31-openai-cuts-its-round-target-to-20-billion-after-raising-abo]]
+**Canonical:** [[2026-10-31-openai-raises-less-than-half-of-its-30-billion-funding-targe]]
 <!-- graph:end -->

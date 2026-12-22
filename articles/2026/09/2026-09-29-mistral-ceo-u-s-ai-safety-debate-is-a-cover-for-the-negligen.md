@@ -26,7 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-28-france-s-mistral-warns-of-the-dangers-of-u-s-ai-tech-dominan
 - 2026-09-08-mistral-raises-3b-at-24b-valuation-in-a-samsung-led-series-d
-- 2026-09-06-mistral-reportedly-closes-3b-round-with-samsung-nvidia-and-s
+- 2026-10-02-mistral-hits-24b-valuation-and-opens-up-an-ai-safety-tool
 embedding_id: 2026-09-29-mistral-ceo-u-s-ai-safety-debate-is-a-cover-for-the-negligen
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Speaking at the launch of Mistral’s Munich hub, Arthur Mensch argued the answe
 
 **Entities:** [[Anthropic]] · [[Mistral]] · [[OpenAI]] · [[Samsung]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-28-france-s-mistral-warns-of-the-dangers-of-u-s-ai-tech-dominan]] · [[2026-09-08-mistral-raises-3b-at-24b-valuation-in-a-samsung-led-series-d]] · [[2026-09-06-mistral-reportedly-closes-3b-round-with-samsung-nvidia-and-s]]
+**Related:** [[2026-05-28-france-s-mistral-warns-of-the-dangers-of-u-s-ai-tech-dominan]] · [[2026-09-08-mistral-raises-3b-at-24b-valuation-in-a-samsung-led-series-d]] · [[2026-10-02-mistral-hits-24b-valuation-and-opens-up-an-ai-safety-tool]]
 <!-- graph:end -->

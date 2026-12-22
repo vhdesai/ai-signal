@@ -21,8 +21,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-15-gartner-projects-ai-will-create-10-6-million-jobs-and-elimin
 - 2026-11-15-gartner-sees-ai-adding-jobs-on-net-by-2030-but-junior-and-yo
-- 2026-11-15-november-14-2026-cio-dive
 - 2026-05-18-a-gartner-study-found-that-while-80-of-companies-surveyed-ha
+- 2026-09-16-gartner-fewer-than-1-of-2025-job-losses-were-ai-driven-one-t
 embedding_id: 2026-11-15-gartner-projects-ai-will-add-net-jobs-by-2030-as-near-term-h
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Gartner projects AI will create 10.6 million jobs and eliminate 8.9 million glob
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-15-gartner-projects-ai-will-create-10-6-million-jobs-and-elimin]] · [[2026-11-15-gartner-sees-ai-adding-jobs-on-net-by-2030-but-junior-and-yo]] · [[2026-11-15-november-14-2026-cio-dive]] · [[2026-05-18-a-gartner-study-found-that-while-80-of-companies-surveyed-ha]]
+**Related:** [[2026-11-15-gartner-projects-ai-will-create-10-6-million-jobs-and-elimin]] · [[2026-11-15-gartner-sees-ai-adding-jobs-on-net-by-2030-but-junior-and-yo]] · [[2026-05-18-a-gartner-study-found-that-while-80-of-companies-surveyed-ha]] · [[2026-09-16-gartner-fewer-than-1-of-2025-job-losses-were-ai-driven-one-t]]
 <!-- graph:end -->

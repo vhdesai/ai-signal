@@ -21,10 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-google-adds-tpu-8i-max-and-tpu-8tx-to-its-eighth-generation
 - 2026-11-09-google-adds-tpu-8tx-for-confidential-inference-and-tpu-8i-ma
 - 2026-11-09-google-expands-its-tpu-portfolio-for-regulated-and-large-sca
 - 2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as
-- 2026-11-09-november-9-2026-google-blog
+- 2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-to
 embedding_id: 2026-11-09-google-adds-tpu-8i-max-and-confidential-tpu-8tx-to-its-eight
 event_name: ''
 ---
@@ -38,5 +39,5 @@ TPU 8i Max packages two TPU 8i chips together for double the compute, SRAM and H
 
 **Entities:** [[AMD]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-google-adds-tpu-8tx-for-confidential-inference-and-tpu-8i-ma]] · [[2026-11-09-google-expands-its-tpu-portfolio-for-regulated-and-large-sca]] · [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as]] · [[2026-11-09-november-9-2026-google-blog]]
+**Related:** [[2026-11-09-google-adds-tpu-8i-max-and-tpu-8tx-to-its-eighth-generation]] · [[2026-11-09-google-adds-tpu-8tx-for-confidential-inference-and-tpu-8i-ma]] · [[2026-11-09-google-expands-its-tpu-portfolio-for-regulated-and-large-sca]] · [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as]] · [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-to]]
 <!-- graph:end -->

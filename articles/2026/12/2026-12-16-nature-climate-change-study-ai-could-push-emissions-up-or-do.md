@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-07-10-microsoft-s-carbon-emissions-rose-25-as-the-ai-data-center-b
 - 2026-11-12-mit-explores-more-data-efficient-training-for-ai-climate-emu
 - 2026-08-13-ai-may-extend-fossil-fuel-dominance-more-than-data-center-po
-- 2026-12-09-pew-survey-finds-americans-views-of-ai-turned-sharply-more-n
 embedding_id: 2026-12-16-nature-climate-change-study-ai-could-push-emissions-up-or-do
 event_name: ''
 ---
@@ -37,5 +36,5 @@ Researchers from Imperial College London, CICERO, Oxford, the Potsdam Institute 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-10-microsoft-s-carbon-emissions-rose-25-as-the-ai-data-center-b]] · [[2026-11-12-mit-explores-more-data-efficient-training-for-ai-climate-emu]] · [[2026-08-13-ai-may-extend-fossil-fuel-dominance-more-than-data-center-po]] · [[2026-12-09-pew-survey-finds-americans-views-of-ai-turned-sharply-more-n]]
+**Related:** [[2026-07-10-microsoft-s-carbon-emissions-rose-25-as-the-ai-data-center-b]] · [[2026-11-12-mit-explores-more-data-efficient-training-for-ai-climate-emu]] · [[2026-08-13-ai-may-extend-fossil-fuel-dominance-more-than-data-center-po]]
 <!-- graph:end -->

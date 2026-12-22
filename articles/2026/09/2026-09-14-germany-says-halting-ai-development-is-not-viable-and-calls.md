@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-china-backs-a-global-ai-safety-framework-as-analysts-doubt-a
+- 2026-12-08-china-says-it-backs-a-global-ai-safety-framework
 - 2026-09-20-microsoft-ai-chief-says-china-is-not-a-reason-to-avoid-ai-gu
 - 2026-09-03-french-finance-minister-warns-europe-cannot-rely-on-mistral
-- 2026-09-14-beijing-pushes-back-on-anthropic-ceo-s-call-to-curb-china-s
 embedding_id: 2026-09-14-germany-says-halting-ai-development-is-not-viable-and-calls
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Reuters reported that Germany's digital affairs ministry said stopping AI develo
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-08-china-backs-a-global-ai-safety-framework-as-analysts-doubt-a]] · [[2026-09-20-microsoft-ai-chief-says-china-is-not-a-reason-to-avoid-ai-gu]] · [[2026-09-03-french-finance-minister-warns-europe-cannot-rely-on-mistral]] · [[2026-09-14-beijing-pushes-back-on-anthropic-ceo-s-call-to-curb-china-s]]
+**Related:** [[2026-12-08-china-backs-a-global-ai-safety-framework-as-analysts-doubt-a]] · [[2026-12-08-china-says-it-backs-a-global-ai-safety-framework]] · [[2026-09-20-microsoft-ai-chief-says-china-is-not-a-reason-to-avoid-ai-gu]] · [[2026-09-03-french-finance-minister-warns-europe-cannot-rely-on-mistral]]
 <!-- graph:end -->

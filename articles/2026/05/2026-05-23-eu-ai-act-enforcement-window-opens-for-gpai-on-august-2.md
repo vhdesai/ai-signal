@@ -2,7 +2,7 @@
 article_id: 2026-05-23-eu-ai-act-enforcement-window-opens-for-gpai-on-august-2
 title: EU AI Act enforcement window opens for GPAI on August 2
 date: '2026-05-23'
-source: 'Source: Beyond Tomorrow / GDPR Local'
+source: Beyond Tomorrow / GDPR Local
 url_original: null
 url_canonical: null
 url_status: missing

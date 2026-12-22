@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing
 - 2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation
-- 2026-07-31-smallest-ai-raises-13-million-to-build-ultra-fast-humanlike
+- 2026-05-22-curated-executive-briefing-on-the-most-significant-developme
 embedding_id: 2026-09-14-former-apple-researchers-raise-50m-for-ai-models-with-more-n
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Business Insider reported that Seattle startup Nuance, founded by three former A
 
 **Entities:** [[Apple]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing]] · [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]] · [[2026-07-31-smallest-ai-raises-13-million-to-build-ultra-fast-humanlike]]
+**Related:** [[2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing]] · [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]]
 <!-- graph:end -->

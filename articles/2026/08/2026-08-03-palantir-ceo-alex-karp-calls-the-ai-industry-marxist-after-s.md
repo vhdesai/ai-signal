@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-05-palantir-ceo-says-businesses-are-unhappy-with-frontier-ai-la
 - 2026-05-26-palantir-ceo-pushes-saas-is-dead-supply-chain-narrative
 - 2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight
 - 2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio
@@ -39,5 +40,5 @@ TechCrunch reports that Palantir posted a strong Q2 and that CEO Alex Karp used 
 
 **Entities:** [[Palantir]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-26-palantir-ceo-pushes-saas-is-dead-supply-chain-narrative]] · [[2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight]] · [[2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio]] · [[2026-08-01-palantir-earnings-framed-as-a-bellwether-for-the-real-shape]]
+**Related:** [[2026-10-05-palantir-ceo-says-businesses-are-unhappy-with-frontier-ai-la]] · [[2026-05-26-palantir-ceo-pushes-saas-is-dead-supply-chain-narrative]] · [[2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight]] · [[2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio]] · [[2026-08-01-palantir-earnings-framed-as-a-bellwether-for-the-real-shape]]
 <!-- graph:end -->

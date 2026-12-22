@@ -33,11 +33,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-11-lam-research-commits-more-than-25-million-over-five-years-to
+- 2026-12-10-lam-research-commits-more-than-25m-to-uc-berkeley-engineerin
 - 2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula
 - 2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17
 - 2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele
-- 2026-08-28-subject-daily-ai-news-digest-august-28-2026
-- 2026-09-04-berkeley-founded-xdof-discusses-a-1-2b-valuation-for-robot-t
 embedding_id: 2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips
 event_name: ''
 ---
@@ -51,5 +51,5 @@ Lam Research committed more than $25 million over five years to UC Berkeley Engi
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Google]] · [[Huawei]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula]] · [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-09-04-berkeley-founded-xdof-discusses-a-1-2b-valuation-for-robot-t]]
+**Related:** [[2026-12-11-lam-research-commits-more-than-25-million-over-five-years-to]] · [[2026-12-10-lam-research-commits-more-than-25m-to-uc-berkeley-engineerin]] · [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula]] · [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]]
 <!-- graph:end -->

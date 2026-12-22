@@ -9,7 +9,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-09-04_075752_Inbox_Fw Daily AI News Digest – September
   4, 2026.md
-content_hash: 7869fae35efabe04fc4012d8b749b30f389bdc7a540cfeee0153b44a9d35a101
+content_hash: 3465ed79ad1d8d55cc50a9026bccc573786e6a566435e62ec5acc5571a294b30
 normalized_title_hash: e18b76fcf565dbee
 canonical_url_hash: ''
 tags: []
@@ -34,7 +34,7 @@ event_name: ''
 
 # Business Insider spotlights Lightmatter as optical computing gains executive attention
 
-Business Insider's AI Insider newsletter focused on Lightmatter and the case for photonic computing as the next major efficiency frontier after the current GPU buildout. CEO Nick Harris argues that optical chips can deliver more intelligence per watt by using light rather than electronic switching for core computation, with practical deployment still five to 10 years out. The item maps directly to the biggest constraint in the AI stack: power efficiency. Source URL could not be independently verified within the search budget; story retained per editorial policy. Industry News BREAKING M&A
+Business Insider's AI Insider newsletter focused on Lightmatter and the case for photonic computing as the next major efficiency frontier after the current GPU buildout. CEO Nick Harris argues that optical chips can deliver more intelligence per watt by using light rather than electronic switching for core computation, with practical deployment still five to 10 years out. The item maps directly to the biggest constraint in the AI stack: power efficiency. Source URL could not be independently verified within the search budget; story retained per editorial policy. Industry News M&A
 
 <!-- graph:start -->
 ## Connections

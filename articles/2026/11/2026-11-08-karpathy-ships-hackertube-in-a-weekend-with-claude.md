@@ -16,10 +16,9 @@ tags:
 entities: []
 themes: []
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-05-26-andrej-karpathy-skills-github-repo-packages-karpathy-s-llm-t
+dedupe_status: duplicate
+canonical_article_id: 2026-11-08-andrej-karpathy-builds-hackertube-in-a-weekend-with-claude
+related_article_ids: []
 embedding_id: 2026-11-08-karpathy-ships-hackertube-in-a-weekend-with-claude
 event_name: ''
 ---
@@ -31,5 +30,5 @@ Andrej Karpathy used Claude Opus 5.5 to mine 43 million comments from 20 years o
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-05-26-andrej-karpathy-skills-github-repo-packages-karpathy-s-llm-t]]
+**Canonical:** [[2026-11-08-andrej-karpathy-builds-hackertube-in-a-weekend-with-claude]]
 <!-- graph:end -->

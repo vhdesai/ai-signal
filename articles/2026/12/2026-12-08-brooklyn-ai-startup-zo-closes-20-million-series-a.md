@@ -20,9 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-funding-roundup-viktor-hits-2b-inco-ai-and-photonic-chip-sta
 - 2026-12-08-inco-ai-emerges-from-stealth-with-45m-seed-to-use-ai-agents
+- 2026-12-07-ai-video-startup-higgsfield-nears-a-15-billion-valuation
 - 2026-08-28-z-ai-s-latest-model-intensifies-low-cost-competition-tencent
-- 2026-08-20-ai-data-startup-micro1-hits-500m-gross-run-rate-as-training
 embedding_id: 2026-12-08-brooklyn-ai-startup-zo-closes-20-million-series-a
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Brooklyn-based artificial intelligence startup Zo closed a $20 million Series A 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-08-inco-ai-emerges-from-stealth-with-45m-seed-to-use-ai-agents]] · [[2026-08-28-z-ai-s-latest-model-intensifies-low-cost-competition-tencent]] · [[2026-08-20-ai-data-startup-micro1-hits-500m-gross-run-rate-as-training]]
+**Related:** [[2026-12-07-funding-roundup-viktor-hits-2b-inco-ai-and-photonic-chip-sta]] · [[2026-12-08-inco-ai-emerges-from-stealth-with-45m-seed-to-use-ai-agents]] · [[2026-12-07-ai-video-startup-higgsfield-nears-a-15-billion-valuation]] · [[2026-08-28-z-ai-s-latest-model-intensifies-low-cost-competition-tencent]]
 <!-- graph:end -->

@@ -20,13 +20,9 @@ themes:
 - policy-regulation
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-08-cia-is-sharing-top-secret-intelligence-on-china-with-leading
-- 2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th
-- 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
-- 2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus
+dedupe_status: duplicate
+canonical_article_id: 2026-12-09-cia-reportedly-shares-classified-china-ai-intelligence-with
+related_article_ids: []
 embedding_id: 2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil
 event_name: ''
 ---
@@ -40,5 +36,5 @@ A new CIA unit is briefing leading US model developers on where China's AI work 
 
 **Entities:** [[Intel]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-08-cia-is-sharing-top-secret-intelligence-on-china-with-leading]] · [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus]]
+**Canonical:** [[2026-12-09-cia-reportedly-shares-classified-china-ai-intelligence-with]]
 <!-- graph:end -->

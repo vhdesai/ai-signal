@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-04-23-cursor-and-replit-push-deeper-agentic-coding-workflows
 - 2026-05-18-startuphub-ai-s-2026-ranking-of-the-top-20-coding-agents-con
 - 2026-04-04-cursor-shipped-a-complete-redesign-centering-the-product-aro
+- 2026-10-29-the-ai-developer-toolchain-becomes-a-primary-attack-surface
 - 2026-05-09-cursor-3-0-launches-agents-window-for-parallel-agentic-code
-- 2026-05-10-cursor-3-0-parallel-agent-coding-ide
 embedding_id: 2026-09-26-cursor-s-ai-bots-gain-security-flaw-detection-and-bad-deploy
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Martin Cid Magazine reports Cursor's AI bots now automatically catch security fl
 
 **Entities:** [[Meta]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-04-23-cursor-and-replit-push-deeper-agentic-coding-workflows]] · [[2026-05-18-startuphub-ai-s-2026-ranking-of-the-top-20-coding-agents-con]] · [[2026-04-04-cursor-shipped-a-complete-redesign-centering-the-product-aro]] · [[2026-05-09-cursor-3-0-launches-agents-window-for-parallel-agentic-code]] · [[2026-05-10-cursor-3-0-parallel-agent-coding-ide]]
+**Related:** [[2026-04-23-cursor-and-replit-push-deeper-agentic-coding-workflows]] · [[2026-05-18-startuphub-ai-s-2026-ranking-of-the-top-20-coding-agents-con]] · [[2026-04-04-cursor-shipped-a-complete-redesign-centering-the-product-aro]] · [[2026-10-29-the-ai-developer-toolchain-becomes-a-primary-attack-surface]] · [[2026-05-09-cursor-3-0-launches-agents-window-for-parallel-agentic-code]]
 <!-- graph:end -->

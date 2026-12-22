@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-15-hbr-team-dynamics-weaken-when-employees-turn-to-ai-instead-o
 - 2026-04-10-mit-economics-faculty-have-published-analysis-examining-how
 - 2026-05-18-a-gartner-study-found-that-while-80-of-companies-surveyed-ha
 - 2026-08-23-study-finds-90-of-executives-report-no-ai-productivity-gain
 - 2026-05-19-microsoft-work-trend-index-2026-ai-productivity-is-outpacing
-- 2026-04-02-new-ai-behind-25-of-recent-layoffs-apr-2-a-new-industry-anal
 embedding_id: 2026-05-26-ai-may-make-work-more-productive-but-less-social
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Business Insider argues that AI may not only reduce headcount, but also weaken t
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-10-mit-economics-faculty-have-published-analysis-examining-how]] · [[2026-05-18-a-gartner-study-found-that-while-80-of-companies-surveyed-ha]] · [[2026-08-23-study-finds-90-of-executives-report-no-ai-productivity-gain]] · [[2026-05-19-microsoft-work-trend-index-2026-ai-productivity-is-outpacing]] · [[2026-04-02-new-ai-behind-25-of-recent-layoffs-apr-2-a-new-industry-anal]]
+**Related:** [[2026-10-15-hbr-team-dynamics-weaken-when-employees-turn-to-ai-instead-o]] · [[2026-04-10-mit-economics-faculty-have-published-analysis-examining-how]] · [[2026-05-18-a-gartner-study-found-that-while-80-of-companies-surveyed-ha]] · [[2026-08-23-study-finds-90-of-executives-report-no-ai-productivity-gain]] · [[2026-05-19-microsoft-work-trend-index-2026-ai-productivity-is-outpacing]]
 <!-- graph:end -->

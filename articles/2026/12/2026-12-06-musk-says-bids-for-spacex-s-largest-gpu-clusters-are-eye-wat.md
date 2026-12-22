@@ -22,8 +22,7 @@ related_article_ids:
 - 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
 - 2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m
 - 2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment
-- 2026-12-07-december-5-2026-wccftech
-- 2026-09-27-xai-s-colossus-2-on-track-to-roughly-double-its-nvidia-gpu-f
+- 2026-11-09-gpu-loan-market-sours-as-lenders-shop-data-center-debt-at-di
 embedding_id: 2026-12-06-musk-says-bids-for-spacex-s-largest-gpu-clusters-are-eye-wat
 event_name: ''
 ---
@@ -36,5 +35,5 @@ Musk said rental bids for the company's biggest GPU clusters are very high, whil
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]] · [[2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m]] · [[2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment]] · [[2026-12-07-december-5-2026-wccftech]] · [[2026-09-27-xai-s-colossus-2-on-track-to-roughly-double-its-nvidia-gpu-f]]
+**Related:** [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]] · [[2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m]] · [[2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment]] · [[2026-11-09-gpu-loan-market-sours-as-lenders-shop-data-center-debt-at-di]]
 <!-- graph:end -->

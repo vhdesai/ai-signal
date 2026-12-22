@@ -25,10 +25,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-30-investors-turn-on-ai-capex-as-big-tech-free-cash-flow-goes-n
-- 2026-10-31-october-30-2026-wall-street-journal
+- 2026-10-30-cracks-emerge-in-the-ai-spending-boom-as-nasdaq-falls-2-9
+- 2026-10-29-alphabet-posts-its-worst-day-ever-as-amazon-follows-it-lower
+- 2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec
 - 2026-07-30-meta-q4-profit-falls-14-free-cash-flow-plunges-91-as-capex-n
-- 2026-05-03-hyperscaler-2026-ai-capex-tracking-700b-combined
 embedding_id: 2026-10-31-alphabet-amazon-meta-and-microsoft-have-outlined-more-than-7
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Alphabet, Amazon, Meta, and Microsoft have outlined more than $740 billion in ca
 
 **Entities:** [[Amazon]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-30-investors-turn-on-ai-capex-as-big-tech-free-cash-flow-goes-n]] · [[2026-10-31-october-30-2026-wall-street-journal]] · [[2026-07-30-meta-q4-profit-falls-14-free-cash-flow-plunges-91-as-capex-n]] · [[2026-05-03-hyperscaler-2026-ai-capex-tracking-700b-combined]]
+**Related:** [[2026-10-30-cracks-emerge-in-the-ai-spending-boom-as-nasdaq-falls-2-9]] · [[2026-10-29-alphabet-posts-its-worst-day-ever-as-amazon-follows-it-lower]] · [[2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec]] · [[2026-07-30-meta-q4-profit-falls-14-free-cash-flow-plunges-91-as-capex-n]]
 <!-- graph:end -->

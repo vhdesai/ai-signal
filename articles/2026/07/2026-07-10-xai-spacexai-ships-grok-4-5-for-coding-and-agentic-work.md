@@ -3,14 +3,14 @@ article_id: 2026-07-10-xai-spacexai-ships-grok-4-5-for-coding-and-agentic-work
 title: xAI (SpaceXAI) ships Grok 4.5 for coding and agentic work
 date: '2026-07-10'
 source: 'Source: Reuters / ET BrandEquity'
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://brandequity.economictimes.indiatimes.com/news/digital/spacexai-launches-grok-4-5-model-for-coding-agentic-tasks/132308507
+url_canonical: https://brandequity.economictimes.indiatimes.com/news/digital/spacexai-launches-grok-4-5-model-for-coding-agentic-tasks/132308507
+url_status: found
 digest_source: digests\raw\2026-07-10_060949_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: 688decceac68170f355ee7e02e3c31249283749b5b87dadf2b98ade528d2a16e
 normalized_title_hash: 35834ba241b34643
-canonical_url_hash: ''
+canonical_url_hash: 379e8e22afa80cb8
 tags:
 - New
 entities:

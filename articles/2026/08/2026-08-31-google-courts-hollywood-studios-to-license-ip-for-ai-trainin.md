@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-31-google-approaches-disney-universal-and-warner-bros-discovery
 - 2026-07-05-in-the-copyright-suit-brought-by-disney-universal-and-warner
 - 2026-07-02-midjourney-moves-to-force-disney-universal-and-warner-bros-t
-- 2026-07-04-midjourney-moves-to-force-disney-universal-and-warner-bros-t
+- 2026-12-15-the-new-york-times-signs-an-ai-licensing-deal-with-google
 embedding_id: 2026-08-31-google-courts-hollywood-studios-to-license-ip-for-ai-trainin
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google executives have approached Disney, Universal, and Warner Bros. Discovery 
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-31-google-approaches-disney-universal-and-warner-bros-discovery]] · [[2026-07-05-in-the-copyright-suit-brought-by-disney-universal-and-warner]] · [[2026-07-02-midjourney-moves-to-force-disney-universal-and-warner-bros-t]] · [[2026-07-04-midjourney-moves-to-force-disney-universal-and-warner-bros-t]]
+**Related:** [[2026-08-31-google-approaches-disney-universal-and-warner-bros-discovery]] · [[2026-07-05-in-the-copyright-suit-brought-by-disney-universal-and-warner]] · [[2026-07-02-midjourney-moves-to-force-disney-universal-and-warner-bros-t]] · [[2026-12-15-the-new-york-times-signs-an-ai-licensing-deal-with-google]]
 <!-- graph:end -->

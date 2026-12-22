@@ -28,8 +28,7 @@ related_article_ids:
 - 2026-09-14-anthropic-s-517b-compute-commitments-collide-with-its-own-sl
 - 2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen
 - 2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov
-- 2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin
-- 2026-09-12-anthropic-in-talks-for-a-record-100b-ipo-at-a-2-trillion-val
+- 2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract
 embedding_id: 2026-09-14-anthropic-s-517b-compute-book-undercuts-its-own-slowdown-mes
 event_name: ''
 ---
@@ -43,5 +42,5 @@ Anthropic contracted roughly $517 billion in compute commitments covering 14.8 g
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-14-anthropic-s-517b-compute-commitments-collide-with-its-own-sl]] · [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen]] · [[2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov]] · [[2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin]] · [[2026-09-12-anthropic-in-talks-for-a-record-100b-ipo-at-a-2-trillion-val]]
+**Related:** [[2026-09-14-anthropic-s-517b-compute-commitments-collide-with-its-own-sl]] · [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen]] · [[2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov]] · [[2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract]]
 <!-- graph:end -->

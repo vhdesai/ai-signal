@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-11-01-data-centers-on-the-ballot-as-openai-pledges-grid-relief
 - 2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam
 - 2026-11-02-openai-proposes-emergency-power-curtailment-in-georgia
+- 2026-11-02-openai-pledges-to-cut-data-center-power-use-during-grid-emer
 embedding_id: 2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Under the national program, OpenAI will work out agreements with utilities and r
 
 **Entities:** [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-01-data-centers-on-the-ballot-as-openai-pledges-grid-relief]] · [[2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam]] · [[2026-11-02-openai-proposes-emergency-power-curtailment-in-georgia]]
+**Related:** [[2026-11-01-data-centers-on-the-ballot-as-openai-pledges-grid-relief]] · [[2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam]] · [[2026-11-02-openai-proposes-emergency-power-curtailment-in-georgia]] · [[2026-11-02-openai-pledges-to-cut-data-center-power-use-during-grid-emer]]
 <!-- graph:end -->

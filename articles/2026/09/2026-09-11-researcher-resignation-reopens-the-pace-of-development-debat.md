@@ -31,7 +31,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-09-anthropic-pretraining-researcher-resigns-alignment-lead-puts
 - 2026-09-12-another-anthropic-researcher-resigns-citing-ai-extinction-ri
-- 2026-09-12-saturday-september-12-2026
+- 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
 embedding_id: 2026-09-11-researcher-resignation-reopens-the-pace-of-development-debat
 event_name: ''
 ---
@@ -45,5 +45,5 @@ Jacob Coxon, a researcher who worked at both Anthropic and OpenAI, resigned publ
 
 **Entities:** [[AMD]] · [[Anthropic]] · [[Intel]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-09-anthropic-pretraining-researcher-resigns-alignment-lead-puts]] · [[2026-09-12-another-anthropic-researcher-resigns-citing-ai-extinction-ri]] · [[2026-09-12-saturday-september-12-2026]]
+**Related:** [[2026-09-09-anthropic-pretraining-researcher-resigns-alignment-lead-puts]] · [[2026-09-12-another-anthropic-researcher-resigns-citing-ai-extinction-ri]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]]
 <!-- graph:end -->

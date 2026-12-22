@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased
 - 2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe
+- 2026-09-28-anthropic-investor-ai-firms-are-inflating-risks-to-influence
 - 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in
 - 2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute
-- 2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed
 embedding_id: 2026-06-04-anthropic-calls-for-coordinated-global-pause-in-frontier-ai
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Anthropic warned that frontier AI models are approaching recursive self-improvem
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]]
-**Related:** [[2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]] · [[2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute]] · [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed]]
+**Related:** [[2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]] · [[2026-09-28-anthropic-investor-ai-firms-are-inflating-risks-to-influence]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]] · [[2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute]]
 <!-- graph:end -->

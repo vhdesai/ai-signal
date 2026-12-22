@@ -21,8 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-19-uw-nobel-laureate-david-baker-apologizes-after-an-ai-scan-fi
+- 2026-12-16-ai-paper-audit-flags-work-from-nobel-laureate-david-baker-s
 - 2026-10-13-openai-withdraws-three-ai-mathematics-papers-over-proof-erro
-- 2026-09-03-hot-university-of-washington-allen-institute-and-fred-hutch
 embedding_id: 2026-12-19-nobel-laureate-david-baker-apologizes-after-an-ai-scan-finds
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Blacklight Science, which scanned the source data of more than a million papers 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-13-openai-withdraws-three-ai-mathematics-papers-over-proof-erro]] · [[2026-09-03-hot-university-of-washington-allen-institute-and-fred-hutch]]
+**Related:** [[2026-12-19-uw-nobel-laureate-david-baker-apologizes-after-an-ai-scan-fi]] · [[2026-12-16-ai-paper-audit-flags-work-from-nobel-laureate-david-baker-s]] · [[2026-10-13-openai-withdraws-three-ai-mathematics-papers-over-proof-erro]]
 <!-- graph:end -->

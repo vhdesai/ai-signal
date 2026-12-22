@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-11-openai-tells-the-ipo-industry-it-aims-to-go-public-in-the-fi
 - 2026-09-13-openai-rules-out-a-2026-ipo-citing-safety-concerns
+- 2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027
 - 2026-11-08-ai-companies-have-issued-more-than-300-billion-in-new-stock
-- 2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on
-- 2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety
+- 2026-09-13-sam-altman-confirms-openai-will-not-go-public-in-2026
 embedding_id: 2026-05-02-openai-cfo-sarah-friar-said-to-have-privately-advocated-dela
 event_name: ''
 ---
@@ -42,5 +42,5 @@ A WSJ profile of OpenAI CFO Sarah Friar reveals she privately counseled waiting 
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-11-openai-tells-the-ipo-industry-it-aims-to-go-public-in-the-fi]] · [[2026-09-13-openai-rules-out-a-2026-ipo-citing-safety-concerns]] · [[2026-11-08-ai-companies-have-issued-more-than-300-billion-in-new-stock]] · [[2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on]] · [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]]
+**Related:** [[2026-12-11-openai-tells-the-ipo-industry-it-aims-to-go-public-in-the-fi]] · [[2026-09-13-openai-rules-out-a-2026-ipo-citing-safety-concerns]] · [[2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027]] · [[2026-11-08-ai-companies-have-issued-more-than-300-billion-in-new-stock]] · [[2026-09-13-sam-altman-confirms-openai-will-not-go-public-in-2026]]
 <!-- graph:end -->

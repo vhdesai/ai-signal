@@ -22,11 +22,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-alibaba-open-sources-openguardrail-an-evidence-gate-for-risk
 - 2026-05-26-ft-testing-open-source-ai-guardrails-on-meta-and-google-mode
 - 2026-07-14-ant-group-open-sources-singguard-nsfa-a-133-language-guardra
 - 2026-05-26-forge-open-source-project-guardrails-push-8b-model-from-53-t
 - 2026-09-06-stripping-safety-guardrails-from-open-weight-models-is-now-a
-- 2026-07-24-ai-guardrails-are-impeding-legitimate-offensive-security-res
 embedding_id: 2026-12-15-alibaba-open-sources-openguardrail-an-evidence-gate-for-ai-a
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenGuardrail is an Apache 2.0 tool that turns submitted evidence into an ALLOW 
 
 **Entities:** [[Alibaba]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-26-ft-testing-open-source-ai-guardrails-on-meta-and-google-mode]] · [[2026-07-14-ant-group-open-sources-singguard-nsfa-a-133-language-guardra]] · [[2026-05-26-forge-open-source-project-guardrails-push-8b-model-from-53-t]] · [[2026-09-06-stripping-safety-guardrails-from-open-weight-models-is-now-a]] · [[2026-07-24-ai-guardrails-are-impeding-legitimate-offensive-security-res]]
+**Related:** [[2026-12-16-alibaba-open-sources-openguardrail-an-evidence-gate-for-risk]] · [[2026-05-26-ft-testing-open-source-ai-guardrails-on-meta-and-google-mode]] · [[2026-07-14-ant-group-open-sources-singguard-nsfa-a-133-language-guardra]] · [[2026-05-26-forge-open-source-project-guardrails-push-8b-model-from-53-t]] · [[2026-09-06-stripping-safety-guardrails-from-open-weight-models-is-now-a]]
 <!-- graph:end -->

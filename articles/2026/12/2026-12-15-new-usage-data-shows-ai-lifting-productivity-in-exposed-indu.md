@@ -26,10 +26,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-15-anthropic-economic-index-undercurrents-productivity-gains-in
+- 2026-12-15-usage-data-google-s-atlas-2-0-60m-interactions-and-anthropic
 - 2026-12-15-openai-data-gap-between-frontier-and-typical-enterprises-wid
 - 2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale
 - 2026-10-17-anthropic-report-says-ai-heavy-workflows-are-changing-hiring
-- 2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs
 embedding_id: 2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Anthropic's December Economic Index report finds that annual labor productivity 
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-15-anthropic-economic-index-undercurrents-productivity-gains-in]] · [[2026-12-15-openai-data-gap-between-frontier-and-typical-enterprises-wid]] · [[2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale]] · [[2026-10-17-anthropic-report-says-ai-heavy-workflows-are-changing-hiring]] · [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]]
+**Related:** [[2026-12-15-anthropic-economic-index-undercurrents-productivity-gains-in]] · [[2026-12-15-usage-data-google-s-atlas-2-0-60m-interactions-and-anthropic]] · [[2026-12-15-openai-data-gap-between-frontier-and-typical-enterprises-wid]] · [[2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale]] · [[2026-10-17-anthropic-report-says-ai-heavy-workflows-are-changing-hiring]]
 <!-- graph:end -->

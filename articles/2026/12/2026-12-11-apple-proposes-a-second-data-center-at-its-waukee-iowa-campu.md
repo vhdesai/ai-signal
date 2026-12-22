@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-coreweave-plans-192-5-mw-ai-data-center-campus-on-former-flo
+- 2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in
 - 2026-08-18-openai-nvidia-and-sb-energy-detail-an-eight-gigawatt-ohio-co
 - 2026-09-11-microsoft-aims-to-triple-azure-capacity-to-38gw-by-2032-amid
-- 2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da
 embedding_id: 2026-12-11-apple-proposes-a-second-data-center-at-its-waukee-iowa-campu
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Apple is proposing a second data center of nearly 200,000 square feet at its 639
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-10-coreweave-plans-192-5-mw-ai-data-center-campus-on-former-flo]] · [[2026-08-18-openai-nvidia-and-sb-energy-detail-an-eight-gigawatt-ohio-co]] · [[2026-09-11-microsoft-aims-to-triple-azure-capacity-to-38gw-by-2032-amid]] · [[2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da]]
+**Related:** [[2026-12-10-coreweave-plans-192-5-mw-ai-data-center-campus-on-former-flo]] · [[2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in]] · [[2026-08-18-openai-nvidia-and-sb-energy-detail-an-eight-gigawatt-ohio-co]] · [[2026-09-11-microsoft-aims-to-triple-azure-capacity-to-38gw-by-2032-amid]]
 <!-- graph:end -->

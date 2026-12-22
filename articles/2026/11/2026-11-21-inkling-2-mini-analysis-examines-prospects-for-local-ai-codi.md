@@ -22,6 +22,7 @@ related_article_ids:
 - 2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo
 - 2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m
 - 2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t
+- 2026-11-20-open-weight-wave-thinking-machines-inkling-2-mini-baseten-s
 embedding_id: 2026-11-21-inkling-2-mini-analysis-examines-prospects-for-local-ai-codi
 event_name: ''
 ---
@@ -34,5 +35,5 @@ Published November 21, 2026, 18:29 UTC / 10:29 PST. This newly published technic
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo]] · [[2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m]] · [[2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t]]
+**Related:** [[2026-11-20-inkling-2-mini-brings-open-weights-and-long-context-to-a-loo]] · [[2026-07-30-thinking-machines-releases-inkling-small-276b-open-weights-m]] · [[2026-11-21-thinking-machines-releases-inkling-2-mini-a-26b-looped-moe-t]] · [[2026-11-20-open-weight-wave-thinking-machines-inkling-2-mini-baseten-s]]
 <!-- graph:end -->

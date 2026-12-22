@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-09-11-anthropic-details-eight-months-of-disrupted-state-linked-cla
 - 2026-09-11-anthropic-publishes-eight-months-of-disrupted-claude-misuse
 - 2026-09-12-anthropic-threat-report-names-five-distinct-misuse-patterns
+- 2026-09-12-anthropic-threat-report-five-claude-misuse-patterns-spanning
 - 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
-- 2026-09-10-anthropic-details-eight-months-of-claude-misuse-and-four-con
 embedding_id: 2026-09-10-anthropic-publishes-its-most-detailed-misuse-casebook-weapon
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The report covers operations disrupted between December 2025 and August 2026 acr
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-11-anthropic-details-eight-months-of-disrupted-state-linked-cla]] · [[2026-09-11-anthropic-publishes-eight-months-of-disrupted-claude-misuse]] · [[2026-09-12-anthropic-threat-report-names-five-distinct-misuse-patterns]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-09-10-anthropic-details-eight-months-of-claude-misuse-and-four-con]]
+**Related:** [[2026-09-11-anthropic-details-eight-months-of-disrupted-state-linked-cla]] · [[2026-09-11-anthropic-publishes-eight-months-of-disrupted-claude-misuse]] · [[2026-09-12-anthropic-threat-report-names-five-distinct-misuse-patterns]] · [[2026-09-12-anthropic-threat-report-five-claude-misuse-patterns-spanning]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]]
 <!-- graph:end -->

@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-06-29-mozilla-s-0din-team-published-a-proof-of-concept-in-which-a
 - 2026-06-27-researchers-turn-agentic-coding-tools-into-malware-vectors-v
 - 2026-06-29-researchers-at-0din-the-bug-bounty-platform-run-by-mozilla-s
 - 2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit
 - 2026-05-16-cmu-benchmark-ai-agents-can-autonomously-exploit-real-browse
-- 2026-09-04-reports-warn-hackers-are-turning-claude-qwen-and-deepseek-in
 embedding_id: 2026-06-27-mozilla-researchers-show-ai-coding-agents-can-be-coerced-int
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Mozilla's 0DIN (Zero Day Investigative Network) demonstrated that AI coding assi
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-27-researchers-turn-agentic-coding-tools-into-malware-vectors-v]] · [[2026-06-29-researchers-at-0din-the-bug-bounty-platform-run-by-mozilla-s]] · [[2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit]] · [[2026-05-16-cmu-benchmark-ai-agents-can-autonomously-exploit-real-browse]] · [[2026-09-04-reports-warn-hackers-are-turning-claude-qwen-and-deepseek-in]]
+**Related:** [[2026-06-29-mozilla-s-0din-team-published-a-proof-of-concept-in-which-a]] · [[2026-06-27-researchers-turn-agentic-coding-tools-into-malware-vectors-v]] · [[2026-06-29-researchers-at-0din-the-bug-bounty-platform-run-by-mozilla-s]] · [[2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit]] · [[2026-05-16-cmu-benchmark-ai-agents-can-autonomously-exploit-real-browse]]
 <!-- graph:end -->

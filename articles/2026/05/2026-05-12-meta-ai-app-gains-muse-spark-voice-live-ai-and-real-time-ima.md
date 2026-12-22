@@ -3,14 +3,14 @@ article_id: 2026-05-12-meta-ai-app-gains-muse-spark-voice-live-ai-and-real-time-
 title: Meta AI app gains Muse Spark voice, live-AI, and real-time image generation
 date: '2026-05-12'
 source: 9to5Mac
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://9to5mac.com/2026/05/12/meta-ai-app-enhanced-with-new-features-using-muse-spark-heres-whats-new/
+url_canonical: https://9to5mac.com/2026/05/12/meta-ai-app-enhanced-with-new-features-using-muse-spark-heres-whats-new/
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 7ec632f61b1711f38d774000442a8f18de32602ce301fca26f63984cf1978dab
 normalized_title_hash: bf71e1afc3a3e441
-canonical_url_hash: ''
+canonical_url_hash: 341aad9a4ff83b2a
 tags:
 - New
 entities:
@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-04-20-meta-ai-april-8-2026-updated-apr-19-meta-expanded-access-to
 - 2026-07-09-meta-enters-the-crowded-ai-coding-battle-with-muse-spark-1-1
+- 2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c
+- 2026-10-14-meta-muse-wonder-continues-its-rollout-as-meta-s-most-advanc
 - 2026-07-07-meta-launches-muse-image-generator
-- 2026-09-03-meta-releases-muse-spark-1-3-as-agent-inference-economics-ti
-- 2026-07-10-meta-enters-the-coding-model-race-with-muse-spark-1-1
 embedding_id: 2026-05-12-meta-ai-app-gains-muse-spark-voice-live-ai-and-real-time-ima
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Meta detailed new Meta AI app capabilities powered by Muse Spark, the model fami
 
 **Entities:** [[Meta]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-04-20-meta-ai-april-8-2026-updated-apr-19-meta-expanded-access-to]] · [[2026-07-09-meta-enters-the-crowded-ai-coding-battle-with-muse-spark-1-1]] · [[2026-07-07-meta-launches-muse-image-generator]] · [[2026-09-03-meta-releases-muse-spark-1-3-as-agent-inference-economics-ti]] · [[2026-07-10-meta-enters-the-coding-model-race-with-muse-spark-1-1]]
+**Related:** [[2026-04-20-meta-ai-april-8-2026-updated-apr-19-meta-expanded-access-to]] · [[2026-07-09-meta-enters-the-crowded-ai-coding-battle-with-muse-spark-1-1]] · [[2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c]] · [[2026-10-14-meta-muse-wonder-continues-its-rollout-as-meta-s-most-advanc]] · [[2026-07-07-meta-launches-muse-image-generator]]
 <!-- graph:end -->

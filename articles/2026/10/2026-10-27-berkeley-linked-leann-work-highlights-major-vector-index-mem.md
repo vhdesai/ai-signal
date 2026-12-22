@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys
 - 2026-05-26-cmu-and-ut-austin-detail-new-methods-for-long-context-retrie
 - 2026-09-19-linkup-releases-sparseup-a-149m-parameter-open-source-sparse
 - 2026-10-28-princeton-and-collaborators-release-flashmap-speculative-dec
 - 2026-10-25-marktechpost-s-technical-walkthrough-examines-a-heavily-quan
-- 2026-09-05-perplexity-details-its-gpu-embedding-stack-how-ivy-tulip-and
 embedding_id: 2026-10-27-berkeley-linked-leann-work-highlights-major-vector-index-mem
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MarkTechPost reports LEANN, from UC Berkeley-linked researchers, reduces memory 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-26-cmu-and-ut-austin-detail-new-methods-for-long-context-retrie]] · [[2026-09-19-linkup-releases-sparseup-a-149m-parameter-open-source-sparse]] · [[2026-10-28-princeton-and-collaborators-release-flashmap-speculative-dec]] · [[2026-10-25-marktechpost-s-technical-walkthrough-examines-a-heavily-quan]] · [[2026-09-05-perplexity-details-its-gpu-embedding-stack-how-ivy-tulip-and]]
+**Related:** [[2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys]] · [[2026-05-26-cmu-and-ut-austin-detail-new-methods-for-long-context-retrie]] · [[2026-09-19-linkup-releases-sparseup-a-149m-parameter-open-source-sparse]] · [[2026-10-28-princeton-and-collaborators-release-flashmap-speculative-dec]] · [[2026-10-25-marktechpost-s-technical-walkthrough-examines-a-heavily-quan]]
 <!-- graph:end -->

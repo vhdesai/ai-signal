@@ -17,8 +17,9 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-12-mit-trains-faster-more-trustworthy-ai-climate-emulators-with
-related_article_ids: []
+canonical_article_id: 2026-11-12-mit-technique-builds-faster-more-trustworthy-ai-climate-emul
+related_article_ids:
+- 2026-11-12-new-research-could-lead-to-faster-trustworthy-ai-models-for
 embedding_id: 2026-11-12-new-mit-explores-more-data-efficient-training-for-climate-em
 event_name: ''
 ---
@@ -31,5 +32,6 @@ MIT researchers describe a training approach that uses deliberately constructed 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-11-12-mit-trains-faster-more-trustworthy-ai-climate-emulators-with]]
+**Canonical:** [[2026-11-12-mit-technique-builds-faster-more-trustworthy-ai-climate-emul]]
+**Related:** [[2026-11-12-new-research-could-lead-to-faster-trustworthy-ai-models-for]]
 <!-- graph:end -->

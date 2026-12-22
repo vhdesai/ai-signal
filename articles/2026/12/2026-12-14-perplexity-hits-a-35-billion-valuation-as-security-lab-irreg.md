@@ -27,8 +27,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-perplexity-raises-at-a-35b-valuation-with-substantial-backin
 - 2026-12-14-perplexity-raises-at-a-35b-valuation-with-substantial-nvidia
-- 2026-08-24-nvidia-discusses-perplexity-investment-at-30-billion-plus-va
 embedding_id: 2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Perplexity CEO Aravind Srinivas said the company recently closed a round at a $3
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[Perplexity]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-14-perplexity-raises-at-a-35b-valuation-with-substantial-nvidia]] · [[2026-08-24-nvidia-discusses-perplexity-investment-at-30-billion-plus-va]]
+**Related:** [[2026-12-14-perplexity-raises-at-a-35b-valuation-with-substantial-backin]] · [[2026-12-14-perplexity-raises-at-a-35b-valuation-with-substantial-nvidia]]
 <!-- graph:end -->

@@ -3,14 +3,14 @@ article_id: 2026-05-19-companies-say-ai-is-reviving-entry-level-jobs-not-killing
 title: Companies say AI is reviving entry-level jobs, not killing them
 date: '2026-05-19'
 source: The Wall Street Journal · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.wsj.com/lifestyle/careers/ai-entry-level-jobs-graduates-595cee28
+url_canonical: https://www.wsj.com/lifestyle/careers/ai-entry-level-jobs-graduates-595cee28
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 2cf53ccd362a555e3f26cae311ce6dd89219fbe1040b360124d7d5ac5871ec3a
 normalized_title_hash: 9d3f0aa55a9e4245
-canonical_url_hash: ''
+canonical_url_hash: 76eee85872f18d06
 tags:
 - New
 entities: []

@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-micron-s-revenue-more-than-quadruples-to-63-6b-and-it-plans
 - 2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl
 - 2026-07-10-micron-expands-u-s-investment-to-250b-through-2035-on-ai-mem
 - 2026-10-01-micron-reports-a-380-revenue-jump-as-ai-memory-demand-lifts
 - 2026-09-06-micron-s-fully-booked-advanced-fabs-spotlight-ai-memory-cons
-- 2026-06-19-investors-and-analysts-are-positioning-micron-technology-s-j
 embedding_id: 2026-12-17-micron-posts-a-record-quarter-and-a-25b-new-york-fab-yet-sha
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Micron reported quarterly revenue of $63.61 billion, up from $54.23 billion last
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl]] · [[2026-07-10-micron-expands-u-s-investment-to-250b-through-2035-on-ai-mem]] · [[2026-10-01-micron-reports-a-380-revenue-jump-as-ai-memory-demand-lifts]] · [[2026-09-06-micron-s-fully-booked-advanced-fabs-spotlight-ai-memory-cons]] · [[2026-06-19-investors-and-analysts-are-positioning-micron-technology-s-j]]
+**Related:** [[2026-12-18-micron-s-revenue-more-than-quadruples-to-63-6b-and-it-plans]] · [[2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl]] · [[2026-07-10-micron-expands-u-s-investment-to-250b-through-2035-on-ai-mem]] · [[2026-10-01-micron-reports-a-380-revenue-jump-as-ai-memory-demand-lifts]] · [[2026-09-06-micron-s-fully-booked-advanced-fabs-spotlight-ai-memory-cons]]
 <!-- graph:end -->

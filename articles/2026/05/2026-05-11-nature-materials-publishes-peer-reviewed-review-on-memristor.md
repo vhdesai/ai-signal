@@ -4,14 +4,14 @@ title: Nature Materials Publishes Peer-Reviewed Review on Memristor-Based Analog
   AI Computing
 date: '2026-05-11'
 source: 🔗 Nature Materials  · 🏛 Nature Portfolio
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.nature.com/nmat/
+url_canonical: https://www.nature.com/nmat/
+url_status: found
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: ab6622892f49d67572f123eac2532bf0671dc40cfcbf72218654b6f6936b233b
 normalized_title_hash: d67f3fab1e16b9d1
-canonical_url_hash: ''
+canonical_url_hash: a4654e4138f464ac
 tags:
 - New
 entities:

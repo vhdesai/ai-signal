@@ -24,8 +24,8 @@ canonical_article_id: 2026-08-26-anthropic-signs-45b-compute-deal-with-nscale
 related_article_ids:
 - 2026-10-19-anthropic-and-nscale-reportedly-discuss-another-45-billion-c
 - 2026-10-19-nscale-anthropic-in-talks-for-45-billion-cloud-computing-dea
+- 2026-09-22-bloomberg-anthropic-and-microsoft-dominate-nscale-s-103b-dat
 - 2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale
-- 2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin
 embedding_id: 2026-08-26-anthropic-strikes-45-billion-cloud-deal-with-nscale
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic has agreed to a roughly $45 billion cloud arrangement with Nscale, ren
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
 **Canonical:** [[2026-08-26-anthropic-signs-45b-compute-deal-with-nscale]]
-**Related:** [[2026-10-19-anthropic-and-nscale-reportedly-discuss-another-45-billion-c]] · [[2026-10-19-nscale-anthropic-in-talks-for-45-billion-cloud-computing-dea]] · [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale]] · [[2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin]]
+**Related:** [[2026-10-19-anthropic-and-nscale-reportedly-discuss-another-45-billion-c]] · [[2026-10-19-nscale-anthropic-in-talks-for-45-billion-cloud-computing-dea]] · [[2026-09-22-bloomberg-anthropic-and-microsoft-dominate-nscale-s-103b-dat]] · [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale]]
 <!-- graph:end -->

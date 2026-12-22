@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-04-11-princeton-s-center-for-information-technology-policy-publish
 - 2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er
 - 2026-09-23-openai-publishes-mentalhealthbench-an-open-clinical-safety-b
+- 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
 embedding_id: 2026-12-07-princeton-benchmark-finds-ai-research-tools-often-misread-me
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Princeton researchers turned more than 9,000 Cochrane systematic-review summarie
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-09-23-openai-publishes-mentalhealthbench-an-open-clinical-safety-b]]
+**Related:** [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-09-23-openai-publishes-mentalhealthbench-an-open-clinical-safety-b]] · [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]]
 <!-- graph:end -->

@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-08-04-anthropic-signs-reported-10b-six-year-compute-deal-with-nvid
 - 2026-08-04-anthropic-signs-six-year-10b-compute-deal-with-volta
 - 2026-08-04-anthropic-signs-six-year-10b-compute-deal-with-nvidia-backed
-- 2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l
+- 2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia
 embedding_id: 2026-08-04-anthropic-signs-10-billion-compute-deal-with-ai-cloud-startu
 event_name: ''
 ---
@@ -41,5 +41,5 @@ TechCrunch reports that Anthropic signed a six-year, $10 billion cloud compute d
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-04-anthropic-signs-a-10b-compute-deal-with-ai-cloud-startup-vol]] · [[2026-08-04-anthropic-signs-reported-10b-six-year-compute-deal-with-nvid]] · [[2026-08-04-anthropic-signs-six-year-10b-compute-deal-with-volta]] · [[2026-08-04-anthropic-signs-six-year-10b-compute-deal-with-nvidia-backed]] · [[2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l]]
+**Related:** [[2026-08-04-anthropic-signs-a-10b-compute-deal-with-ai-cloud-startup-vol]] · [[2026-08-04-anthropic-signs-reported-10b-six-year-compute-deal-with-nvid]] · [[2026-08-04-anthropic-signs-six-year-10b-compute-deal-with-volta]] · [[2026-08-04-anthropic-signs-six-year-10b-compute-deal-with-nvidia-backed]] · [[2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia]]
 <!-- graph:end -->

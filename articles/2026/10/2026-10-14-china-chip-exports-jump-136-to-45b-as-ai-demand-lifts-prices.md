@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-09-09-taiwan-s-august-exports-hit-record-82-4b-on-ai-and-hpc-deman
 - 2026-09-10-china-s-ai-chip-prices-jump-20-50-as-hbm-shortage-bites
 - 2026-10-10-ai-data-center-buildout-is-increasing-u-s-reliance-on-import
+- 2026-12-09-congress-moves-new-china-ai-chip-export-curbs-into-the-2027
 embedding_id: 2026-10-14-china-chip-exports-jump-136-to-45b-as-ai-demand-lifts-prices
 event_name: ''
 ---
@@ -37,5 +38,5 @@ China's integrated-circuit exports surged 136% year over year in September to $4
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-08-14-smic-raises-chip-prices-as-ai-demand-pushes-utilization-to-9]] · [[2026-09-09-taiwan-s-august-exports-hit-record-82-4b-on-ai-and-hpc-deman]] · [[2026-09-10-china-s-ai-chip-prices-jump-20-50-as-hbm-shortage-bites]] · [[2026-10-10-ai-data-center-buildout-is-increasing-u-s-reliance-on-import]]
+**Related:** [[2026-08-14-smic-raises-chip-prices-as-ai-demand-pushes-utilization-to-9]] · [[2026-09-09-taiwan-s-august-exports-hit-record-82-4b-on-ai-and-hpc-deman]] · [[2026-09-10-china-s-ai-chip-prices-jump-20-50-as-hbm-shortage-bites]] · [[2026-10-10-ai-data-center-buildout-is-increasing-u-s-reliance-on-import]] · [[2026-12-09-congress-moves-new-china-ai-chip-export-curbs-into-the-2027]]
 <!-- graph:end -->

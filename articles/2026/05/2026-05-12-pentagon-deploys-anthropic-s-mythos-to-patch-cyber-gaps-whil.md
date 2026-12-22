@@ -4,14 +4,14 @@ title: Pentagon deploys Anthropic's Mythos to patch cyber gaps — while racing 
   Anthropic
 date: '2026-05-12'
 source: Reuters / U.S. News
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://money.usnews.com/investing/news/articles/2026-05-12/pentagon-deploys-anthropics-mythos-to-patch-cyber-gaps-while-planning-to-ditch-firm
+url_canonical: https://money.usnews.com/investing/news/articles/2026-05-12/pentagon-deploys-anthropics-mythos-to-patch-cyber-gaps-while-planning-to-ditch-firm
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 98f4f8bdbb7bf6ed0fbfa46717c1def69311ea7724ed2e323cccd35d5689de7f
 normalized_title_hash: 8a990d1b02521e5e
-canonical_url_hash: ''
+canonical_url_hash: 19ae4e8ef2efb9fe
 tags:
 - Breaking
 - Hot

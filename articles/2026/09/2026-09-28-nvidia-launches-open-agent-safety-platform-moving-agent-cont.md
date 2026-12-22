@@ -22,9 +22,10 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-09-28-nvidia-launches-an-open-agent-safety-platform-to-stop-ai-age
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-09-28-nvidia-launches-openshell-open-agent-safety-platform-to-stop
 embedding_id: 2026-09-28-nvidia-launches-open-agent-safety-platform-moving-agent-cont
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Nvidia released the Open Agent Safety Platform, pairing OpenShell — an Apache 
 
 **Entities:** [[Anthropic]] · [[Arm]] · [[Microsoft]] · [[NVIDIA]] · [[Palantir]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-09-28-nvidia-launches-an-open-agent-safety-platform-to-stop-ai-age]]
+**Related:** [[2026-09-28-nvidia-launches-openshell-open-agent-safety-platform-to-stop]]
 <!-- graph:end -->

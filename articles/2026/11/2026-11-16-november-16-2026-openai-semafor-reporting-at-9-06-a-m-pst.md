@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-11-16-openai-expands-academic-researcher-grants-with-applications
 - 2026-07-29-openai-offers-advanced-chatgpt-access-to-100-000-academic-re
 - 2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment
+- 2026-08-06-openai-publishes-from-asking-to-doing-on-how-the-world-uses
 embedding_id: 2026-11-16-november-16-2026-openai-semafor-reporting-at-9-06-a-m-pst
 event_name: ''
 ---
@@ -36,5 +37,5 @@ OpenAI announced 50,000 new grants, offered first come to eligible applicants, w
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-16-openai-expands-academic-researcher-grants-with-applications]] · [[2026-07-29-openai-offers-advanced-chatgpt-access-to-100-000-academic-re]] · [[2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment]]
+**Related:** [[2026-11-16-openai-expands-academic-researcher-grants-with-applications]] · [[2026-07-29-openai-offers-advanced-chatgpt-access-to-100-000-academic-re]] · [[2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment]] · [[2026-08-06-openai-publishes-from-asking-to-doing-on-how-the-world-uses]]
 <!-- graph:end -->

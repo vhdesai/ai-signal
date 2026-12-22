@@ -21,11 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-08-nvidia-s-board-opens-an-independent-investigation-after-repo
-- 2026-11-08-nvidia-s-board-opens-an-independent-probe-and-key-person-ris
 - 2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an
-- 2026-11-08-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an
-- 2026-12-11-commerce-officials-say-huang-s-clout-with-trump-slowed-nvidi
+- 2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi
 embedding_id: 2026-11-08-nvidia-opens-an-independent-board-review-into-reported-forei
 event_name: ''
 ---
@@ -39,5 +36,5 @@ Nvidia's board has initiated an independent review of reports that CEO Jensen Hu
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-08-nvidia-s-board-opens-an-independent-investigation-after-repo]] · [[2026-11-08-nvidia-s-board-opens-an-independent-probe-and-key-person-ris]] · [[2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-11-08-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-12-11-commerce-officials-say-huang-s-clout-with-trump-slowed-nvidi]]
+**Related:** [[2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi]]
 <!-- graph:end -->

@@ -25,11 +25,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-10-november-9-2026-techcrunch-2
+- 2026-11-09-fervo-s-geothermal-backlog-nears-12-billion-as-microsoft-fig
 - 2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca
+- 2026-11-10-microsoft-lobbies-trump-to-scrap-an-expected-ban-on-chinese
 - 2026-11-23-ai-s-power-crunch-revives-geothermal-with-tech-companies-now
 - 2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba
-- 2026-05-14-fervo-energy-pops-33-in-ipo-fueled-by-ai-data-center-demand
 embedding_id: 2026-11-09-data-center-supply-chains-reshape-fervo-s-geothermal-backlog
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Fervo's contracted revenue rose to $11.9 billion from $7.2 billion a quarter ear
 
 **Entities:** [[Google]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-10-november-9-2026-techcrunch-2]] · [[2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca]] · [[2026-11-23-ai-s-power-crunch-revives-geothermal-with-tech-companies-now]] · [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-05-14-fervo-energy-pops-33-in-ipo-fueled-by-ai-data-center-demand]]
+**Related:** [[2026-11-09-fervo-s-geothermal-backlog-nears-12-billion-as-microsoft-fig]] · [[2026-11-09-fervo-s-contracted-revenue-rises-to-11-9-billion-as-hypersca]] · [[2026-11-10-microsoft-lobbies-trump-to-scrap-an-expected-ban-on-chinese]] · [[2026-11-23-ai-s-power-crunch-revives-geothermal-with-tech-companies-now]] · [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]]
 <!-- graph:end -->

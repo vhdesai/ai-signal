@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-28-meta-announces-muse-charm-a-tamagotchi-like-physical-device
 - 2026-09-23-meta-unveils-muse-charm-a-keychain-sized-ai-wearable
 - 2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag
 - 2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar
@@ -38,5 +39,5 @@ Meta previewed Muse Charm, a small Tamagotchi-like wearable that keeps users con
 
 **Entities:** [[Meta]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-09-23-meta-unveils-muse-charm-a-keychain-sized-ai-wearable]] · [[2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag]] · [[2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar]] · [[2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for]]
+**Related:** [[2026-09-28-meta-announces-muse-charm-a-tamagotchi-like-physical-device]] · [[2026-09-23-meta-unveils-muse-charm-a-keychain-sized-ai-wearable]] · [[2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag]] · [[2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar]] · [[2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for]]
 <!-- graph:end -->

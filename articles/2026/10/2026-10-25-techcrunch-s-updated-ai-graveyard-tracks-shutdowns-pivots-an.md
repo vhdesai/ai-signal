@@ -20,8 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-24-the-ai-graveyard-narrative-highlights-faster-shutdown-and-pi
-- 2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl
+- 2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo
 embedding_id: 2026-10-25-techcrunch-s-updated-ai-graveyard-tracks-shutdowns-pivots-an
 event_name: ''
 ---
@@ -34,5 +33,5 @@ TechCrunch’s updated "AI graveyard" tracks shutdowns, pivots, and rollbacks ac
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-24-the-ai-graveyard-narrative-highlights-faster-shutdown-and-pi]] · [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl]]
+**Related:** [[2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo]]
 <!-- graph:end -->

@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-20-google-s-gemma-open-models-pass-1-billion-downloads
+- 2026-10-19-grok-4-7-and-gpt-6-family-roundups-show-fall-model-stack-shi
 - 2026-08-03-as-open-source-ai-adoption-grows-the-attack-surface-expands
 - 2026-08-25-liquid-ai-open-sources-pipette-a-reproducible-benchmarking-s
-- 2026-07-21-openai-says-its-pre-release-models-breached-hugging-face-dur
 embedding_id: 2026-12-15-interconnects-hugging-face-downloads-are-becoming-a-muddled
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Nathan Lambert finds measured downloads of top open models are slowing, largely 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-20-google-s-gemma-open-models-pass-1-billion-downloads]] · [[2026-08-03-as-open-source-ai-adoption-grows-the-attack-surface-expands]] · [[2026-08-25-liquid-ai-open-sources-pipette-a-reproducible-benchmarking-s]] · [[2026-07-21-openai-says-its-pre-release-models-breached-hugging-face-dur]]
+**Related:** [[2026-08-20-google-s-gemma-open-models-pass-1-billion-downloads]] · [[2026-10-19-grok-4-7-and-gpt-6-family-roundups-show-fall-model-stack-shi]] · [[2026-08-03-as-open-source-ai-adoption-grows-the-attack-surface-expands]] · [[2026-08-25-liquid-ai-open-sources-pipette-a-reproducible-benchmarking-s]]
 <!-- graph:end -->

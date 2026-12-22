@@ -21,8 +21,8 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-17-nvidia-creates-board-export-control-oversight-as-doj-leads-m
 - 2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus
-- 2026-11-17-november-17-2026-nvidia-newsroom
 - 2026-11-08-nvidia-opens-an-independent-board-review-into-reported-forei
 - 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
 - 2026-11-30-nvidia-tightens-gpu-compliance-and-monitoring-requirements
@@ -39,5 +39,5 @@ NVIDIA established a standing board committee chaired by Suzanne Nora Johnson to
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus]] · [[2026-11-17-november-17-2026-nvidia-newsroom]] · [[2026-11-08-nvidia-opens-an-independent-board-review-into-reported-forei]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-30-nvidia-tightens-gpu-compliance-and-monitoring-requirements]]
+**Related:** [[2026-11-17-nvidia-creates-board-export-control-oversight-as-doj-leads-m]] · [[2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus]] · [[2026-11-08-nvidia-opens-an-independent-board-review-into-reported-forei]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-30-nvidia-tightens-gpu-compliance-and-monitoring-requirements]]
 <!-- graph:end -->

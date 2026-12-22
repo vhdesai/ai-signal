@@ -28,7 +28,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-founder-controls
-- 2026-11-20-november-20-2026-anthropic
 - 2026-09-29-anthropic-s-518b-buildout-rests-largely-on-non-cancelable-de
 embedding_id: 2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-a-dual-class-stru
 event_name: ''
@@ -43,5 +42,5 @@ Anthropic closed the sale of 1.127 billion shares at $83 for about $93.5 billion
 
 **Entities:** [[AMD]] · [[Anthropic]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[TSMC]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-founder-controls]] · [[2026-11-20-november-20-2026-anthropic]] · [[2026-09-29-anthropic-s-518b-buildout-rests-largely-on-non-cancelable-de]]
+**Related:** [[2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-founder-controls]] · [[2026-09-29-anthropic-s-518b-buildout-rests-largely-on-non-cancelable-de]]
 <!-- graph:end -->

@@ -26,8 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb
 - 2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac
+- 2026-12-13-albanese-to-tell-altman-amodei-and-pichai-be-a-solution-not
 - 2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan
-- 2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m
 embedding_id: 2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Australian Prime Minister Anthony Albanese said he will hold one-on-one talks in
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb]] · [[2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac]] · [[2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan]] · [[2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m]]
+**Related:** [[2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb]] · [[2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac]] · [[2026-12-13-albanese-to-tell-altman-amodei-and-pichai-be-a-solution-not]] · [[2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan]]
 <!-- graph:end -->

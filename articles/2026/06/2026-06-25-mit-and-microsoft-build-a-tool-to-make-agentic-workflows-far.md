@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-10-aws-labs-introduces-ai-dlc-workflow-governance-for-ai-progra
 - 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
+- 2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed
 - 2026-08-03-google-s-report-is-one-of-the-strongest-production-scale-exa
 - 2026-05-14-the-inaugural-acm-conference-on-ai-and-agentic-systems-accep
-- 2026-10-09-google-unifies-fragmented-agents-while-microsoft-turns-windo
 embedding_id: 2026-06-25-mit-and-microsoft-build-a-tool-to-make-agentic-workflows-far
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Researchers from MIT and Microsoft developed a system that lets developers descr
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-10-aws-labs-introduces-ai-dlc-workflow-governance-for-ai-progra]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-08-03-google-s-report-is-one-of-the-strongest-production-scale-exa]] · [[2026-05-14-the-inaugural-acm-conference-on-ai-and-agentic-systems-accep]] · [[2026-10-09-google-unifies-fragmented-agents-while-microsoft-turns-windo]]
+**Related:** [[2026-05-10-aws-labs-introduces-ai-dlc-workflow-governance-for-ai-progra]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-08-03-google-s-report-is-one-of-the-strongest-production-scale-exa]] · [[2026-05-14-the-inaugural-acm-conference-on-ai-and-agentic-systems-accep]]
 <!-- graph:end -->

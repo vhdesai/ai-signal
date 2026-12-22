@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-04-23-huawei-commits-11-7b-to-autonomous-driving-ai-compute-build
 - 2026-09-12-china-s-ai-industry-pivots-from-models-to-agents-inference-f
 - 2026-05-13-huawei-ai-chip-trajectory-accelerates-amid-china-s-compute-p
-- 2026-05-26-huawei-s-ai-chip-progress-sharpens-the-geopolitics-of-comput
+- 2026-10-05-researchers-track-a-chinese-ai-agent-fleet-likely-running-on
 embedding_id: 2026-09-17-huawei-forecasts-agents-will-drive-over-90-of-ai-traffic-by
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Huawei's "Intelligent World 2035" report, released ahead of Connect, projects gl
 
 **Entities:** [[Huawei]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-09-16-huawei-predicts-90-of-global-token-traffic-will-come-from-au]] · [[2026-04-23-huawei-commits-11-7b-to-autonomous-driving-ai-compute-build]] · [[2026-09-12-china-s-ai-industry-pivots-from-models-to-agents-inference-f]] · [[2026-05-13-huawei-ai-chip-trajectory-accelerates-amid-china-s-compute-p]] · [[2026-05-26-huawei-s-ai-chip-progress-sharpens-the-geopolitics-of-comput]]
+**Related:** [[2026-09-16-huawei-predicts-90-of-global-token-traffic-will-come-from-au]] · [[2026-04-23-huawei-commits-11-7b-to-autonomous-driving-ai-compute-build]] · [[2026-09-12-china-s-ai-industry-pivots-from-models-to-agents-inference-f]] · [[2026-05-13-huawei-ai-chip-trajectory-accelerates-amid-china-s-compute-p]] · [[2026-10-05-researchers-track-a-chinese-ai-agent-fleet-likely-running-on]]
 <!-- graph:end -->

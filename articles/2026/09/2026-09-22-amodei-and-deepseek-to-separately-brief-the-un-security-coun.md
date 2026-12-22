@@ -25,9 +25,9 @@ cross_cutting_topics:
 dedupe_status: duplicate
 canonical_article_id: 2026-09-22-amodei-and-altman-to-brief-the-un-security-council-on-fronti
 related_article_ids:
+- 2026-09-22-anthropic-s-amodei-and-deepseek-to-separately-brief-un-secur
 - 2026-09-22-anthropic-s-amodei-and-deepseek-will-separately-brief-the-un
 - 2026-09-22-altman-and-amodei-to-brief-the-un-security-council-on-ai
-- 2026-09-23-altman-and-amodei-brief-the-un-security-council-on-frontier
 embedding_id: 2026-09-22-amodei-and-deepseek-to-separately-brief-the-un-security-coun
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Bloomberg reports Anthropic CEO Dario Amodei will brief the UN Security Council 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Global AI Race]]
 **Canonical:** [[2026-09-22-amodei-and-altman-to-brief-the-un-security-council-on-fronti]]
-**Related:** [[2026-09-22-anthropic-s-amodei-and-deepseek-will-separately-brief-the-un]] · [[2026-09-22-altman-and-amodei-to-brief-the-un-security-council-on-ai]] · [[2026-09-23-altman-and-amodei-brief-the-un-security-council-on-frontier]]
+**Related:** [[2026-09-22-anthropic-s-amodei-and-deepseek-to-separately-brief-un-secur]] · [[2026-09-22-anthropic-s-amodei-and-deepseek-will-separately-brief-the-un]] · [[2026-09-22-altman-and-amodei-to-brief-the-un-security-council-on-ai]]
 <!-- graph:end -->

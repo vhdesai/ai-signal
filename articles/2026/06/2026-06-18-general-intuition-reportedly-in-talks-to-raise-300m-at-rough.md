@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-25-general-intuition-raises-320m-series-a-at-a-2-3b-valuation-t
+- 2026-11-11-applied-intuition-in-talks-to-raise-1-5b-at-about-30b-valuat
 - 2026-06-25-general-intuition-raises-320m-to-train-agents-on-video-game
 - 2026-08-12-ai-coding-startup-cognition-reportedly-in-talks-to-raise-at
 - 2026-09-15-instinct-in-talks-to-raise-1b-at-10b-valuation-up-from-2-25b
-- 2026-08-26-instinct-raises-350m-at-a-2-5b-valuation
 embedding_id: 2026-06-18-general-intuition-reportedly-in-talks-to-raise-300m-at-rough
 event_name: ''
 ---
@@ -38,5 +38,5 @@ General Intuition is reportedly discussing a $300 million raise at about a $2 bi
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-06-25-general-intuition-raises-320m-series-a-at-a-2-3b-valuation-t]] · [[2026-06-25-general-intuition-raises-320m-to-train-agents-on-video-game]] · [[2026-08-12-ai-coding-startup-cognition-reportedly-in-talks-to-raise-at]] · [[2026-09-15-instinct-in-talks-to-raise-1b-at-10b-valuation-up-from-2-25b]] · [[2026-08-26-instinct-raises-350m-at-a-2-5b-valuation]]
+**Related:** [[2026-06-25-general-intuition-raises-320m-series-a-at-a-2-3b-valuation-t]] · [[2026-11-11-applied-intuition-in-talks-to-raise-1-5b-at-about-30b-valuat]] · [[2026-06-25-general-intuition-raises-320m-to-train-agents-on-video-game]] · [[2026-08-12-ai-coding-startup-cognition-reportedly-in-talks-to-raise-at]] · [[2026-09-15-instinct-in-talks-to-raise-1b-at-10b-valuation-up-from-2-25b]]
 <!-- graph:end -->

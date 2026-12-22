@@ -20,14 +20,9 @@ themes:
 - datacenter-infrastructure
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-13-cerebras-signs-microsoft-as-its-third-hyperscaler-customer-a
-- 2026-11-14-november-12-2026-techcrunch
-- 2026-11-12-cerebras-lands-microsoft-and-raises-guidance-as-delivery-not
-- 2026-08-13-cerebras-shares-fall-16-despite-revenue-growth-and-25b-backl
-- 2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-sch
+dedupe_status: duplicate
+canonical_article_id: 2026-11-12-cerebras-beats-estimates-lands-microsoft-deal-and-projects-r
+related_article_ids: []
 embedding_id: 2026-11-12-cerebras-surges-17-after-beating-on-quarterly-revenue-and-an
 event_name: ''
 ---
@@ -41,5 +36,5 @@ Cerebras disclosed a Microsoft agreement alongside quarterly results that exceed
 
 **Entities:** [[Cerebras]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-11-13-cerebras-signs-microsoft-as-its-third-hyperscaler-customer-a]] · [[2026-11-14-november-12-2026-techcrunch]] · [[2026-11-12-cerebras-lands-microsoft-and-raises-guidance-as-delivery-not]] · [[2026-08-13-cerebras-shares-fall-16-despite-revenue-growth-and-25b-backl]] · [[2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-sch]]
+**Canonical:** [[2026-11-12-cerebras-beats-estimates-lands-microsoft-deal-and-projects-r]]
 <!-- graph:end -->

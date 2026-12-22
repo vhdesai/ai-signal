@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv
-- 2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it
+- 2026-12-17-google-will-pay-a-record-1b-ftc-penalty-and-let-schools-and
+- 2026-11-09-sen-markey-presses-google-to-offer-ai-free-search-for-school
 - 2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us
 - 2026-07-19-advocates-tell-google-to-fix-ai-mode-or-leave-classrooms
-- 2026-08-24-tiktok-to-pay-400-million-to-settle-children-s-privacy-case
 embedding_id: 2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The FTC said Google turned on Gemini and AI search features by default for child
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv]] · [[2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it]] · [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us]] · [[2026-07-19-advocates-tell-google-to-fix-ai-mode-or-leave-classrooms]] · [[2026-08-24-tiktok-to-pay-400-million-to-settle-children-s-privacy-case]]
+**Related:** [[2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv]] · [[2026-12-17-google-will-pay-a-record-1b-ftc-penalty-and-let-schools-and]] · [[2026-11-09-sen-markey-presses-google-to-offer-ai-free-search-for-school]] · [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us]] · [[2026-07-19-advocates-tell-google-to-fix-ai-mode-or-leave-classrooms]]
 <!-- graph:end -->

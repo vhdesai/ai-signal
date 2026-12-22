@@ -33,11 +33,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-mit-uses-a-nasa-satellite-to-measure-an-ai-data-center-s-pol
 - 2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
 - 2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss
 - 2026-12-08-mit-satellite-study-finds-power-plant-for-spacex-s-colossus
 - 2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th
-- 2026-12-08-mit-researchers-link-data-center-air-pollution-to-about-650
 embedding_id: 2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
 event_name: ''
 ---
@@ -51,5 +51,5 @@ MIT engineers used NASA's TEMPO satellite to estimate nitrogen-oxide emissions f
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[ByteDance]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Salesforce]] · [[Samsung]]
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss]] · [[2026-12-08-mit-satellite-study-finds-power-plant-for-spacex-s-colossus]] · [[2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th]] · [[2026-12-08-mit-researchers-link-data-center-air-pollution-to-about-650]]
+**Related:** [[2026-12-08-mit-uses-a-nasa-satellite-to-measure-an-ai-data-center-s-pol]] · [[2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss]] · [[2026-12-08-mit-satellite-study-finds-power-plant-for-spacex-s-colossus]] · [[2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th]]
 <!-- graph:end -->

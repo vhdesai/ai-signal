@@ -21,7 +21,7 @@ themes:
 cross_cutting_topics:
 - china-compete
 dedupe_status: duplicate
-canonical_article_id: 2026-11-08-nvidia-opens-an-independent-board-review-into-reported-forei
+canonical_article_id: 2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi
 related_article_ids: []
 embedding_id: 2026-11-08-nvidia-s-board-opens-an-independent-investigation-after-repo
 event_name: ''
@@ -36,5 +36,5 @@ On Sunday, Nvidia's board said independent directors and outside counsel will re
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Canonical:** [[2026-11-08-nvidia-opens-an-independent-board-review-into-reported-forei]]
+**Canonical:** [[2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi]]
 <!-- graph:end -->

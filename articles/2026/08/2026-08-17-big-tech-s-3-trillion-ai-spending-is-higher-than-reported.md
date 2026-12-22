@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-08-05-wsj-wealth-adviser-tech-giants-ai-spending-under-the-microsc
 - 2026-07-28-big-tech-stocks-are-pricing-in-a-miracle-on-costs
 - 2026-07-09-can-ai-answer-the-3-trillion-question
-- 2026-07-26-daily-ai-news-digest-july-27-2026
+- 2026-09-24-michael-burry-warns-3t-of-off-balance-sheet-ai-commitments-c
 embedding_id: 2026-08-17-big-tech-s-3-trillion-ai-spending-is-higher-than-reported
 event_name: ''
 ---
@@ -43,5 +43,5 @@ The WSJ 10-Point highlights that Big Tech's $3 trillion in planned AI infrastruc
 
 **Entities:** [[Arm]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-17-wsj-says-big-tech-s-ai-spending-is-3-trillion-higher-than-it]] · [[2026-08-05-wsj-wealth-adviser-tech-giants-ai-spending-under-the-microsc]] · [[2026-07-28-big-tech-stocks-are-pricing-in-a-miracle-on-costs]] · [[2026-07-09-can-ai-answer-the-3-trillion-question]] · [[2026-07-26-daily-ai-news-digest-july-27-2026]]
+**Related:** [[2026-08-17-wsj-says-big-tech-s-ai-spending-is-3-trillion-higher-than-it]] · [[2026-08-05-wsj-wealth-adviser-tech-giants-ai-spending-under-the-microsc]] · [[2026-07-28-big-tech-stocks-are-pricing-in-a-miracle-on-costs]] · [[2026-07-09-can-ai-answer-the-3-trillion-question]] · [[2026-09-24-michael-burry-warns-3t-of-off-balance-sheet-ai-commitments-c]]
 <!-- graph:end -->

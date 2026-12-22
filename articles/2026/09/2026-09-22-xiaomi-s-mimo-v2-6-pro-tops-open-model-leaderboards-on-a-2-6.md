@@ -9,7 +9,7 @@ url_canonical: https://the-decoder.com/xiaomis-affordable-flagship-ai-leads-the-
 url_status: ok
 digest_source: digests\raw\2026-09-22_090723_Inbox_Fw Daily AI News Digest - September
   22, 2026.md
-content_hash: c9c086b3b5fcc30f61adc1b5326de2fac3b674727f141e06a88bbec93e907bc7
+content_hash: 04a73c44d08e1a0c355022ca68f3a29ec911f8fb17180a530085abfd229e6599
 normalized_title_hash: aea0a3a531f3bfc8
 canonical_url_hash: f47484d354ef443d
 tags:
@@ -31,7 +31,7 @@ event_name: ''
 
 # Xiaomi's MiMo-V2.6-Pro Tops Open-Model Leaderboards on a $2.62M RL Run — Anthropic Alleges Claude Distillation
 
-Xiaomi’s MiMo-V2.6-Pro moved to the top of open-model leaderboards, trained on a $2.62M reinforcement-learning run and priced well below competitors. Anthropic simultaneously accused Xiaomi of siphoning training data from Claude — the third public distillation allegation in a week, following similar claims against Alibaba, Moonshot, and DeepSeek. For enterprise buyers, MiMo is now a credible open-weight option in the Qwen/DeepSeek size class, but the distillation allegation adds regulatory and procurement risk that should factor into vendor selection alongside the Chinese-model licensing shift away from permissive terms. Products & Tools HOT NEW AGENTS
+Xiaomi’s MiMo-V2.6-Pro moved to the top of open-model leaderboards, trained on a $2.62M reinforcement-learning run and priced well below competitors. Anthropic simultaneously accused Xiaomi of siphoning training data from Claude — the third public distillation allegation in a week, following similar claims against Alibaba, Moonshot, and DeepSeek. For enterprise buyers, MiMo is now a credible open-weight option in the Qwen/DeepSeek size class, but the distillation allegation adds regulatory and procurement risk that should factor into vendor selection alongside the Chinese-model licensing shift away from permissive terms. Products & Tools AGENTS
 
 <!-- graph:start -->
 ## Connections

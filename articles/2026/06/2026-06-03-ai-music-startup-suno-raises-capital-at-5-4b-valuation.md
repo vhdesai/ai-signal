@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-07-deepseek-s-pre-ipo-round-swells-toward-15b-at-a-75b-valuatio
 - 2026-05-02-cerebras-targets-up-to-4b-ipo-at-40b-valuation
 - 2026-08-06-deepseek-restarts-8b-raise-at-a-74b-valuation-and-plans-pric
 - 2026-05-03-cerebras-formalizes-4b-ipo-targeting-a-40b-valuation
-- 2026-05-05-cerebras-prices-ipo-at-up-to-a-40b-valuation
-- 2026-10-21-fireworks-ai-reportedly-seeks-funding-at-a-30b-40b-valuation
+- 2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original
 embedding_id: 2026-06-03-ai-music-startup-suno-raises-capital-at-5-4b-valuation
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Suno closed roughly $400M at a $5.4B valuation, a sharp markup that reflects con
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-02-cerebras-targets-up-to-4b-ipo-at-40b-valuation]] · [[2026-08-06-deepseek-restarts-8b-raise-at-a-74b-valuation-and-plans-pric]] · [[2026-05-03-cerebras-formalizes-4b-ipo-targeting-a-40b-valuation]] · [[2026-05-05-cerebras-prices-ipo-at-up-to-a-40b-valuation]] · [[2026-10-21-fireworks-ai-reportedly-seeks-funding-at-a-30b-40b-valuation]]
+**Related:** [[2026-10-07-deepseek-s-pre-ipo-round-swells-toward-15b-at-a-75b-valuatio]] · [[2026-05-02-cerebras-targets-up-to-4b-ipo-at-40b-valuation]] · [[2026-08-06-deepseek-restarts-8b-raise-at-a-74b-valuation-and-plans-pric]] · [[2026-05-03-cerebras-formalizes-4b-ipo-targeting-a-40b-valuation]] · [[2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original]]
 <!-- graph:end -->

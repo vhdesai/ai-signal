@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-06-how-dario-amodei-spread-anthropic-s-religion-and-angered-riv
 - 2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but
-- 2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed
-- 2026-09-14-beijing-formally-rebukes-amodei-s-call-to-curb-china-s-ai-de
+- 2026-12-07-amodei-says-an-investor-made-mafia-style-threats-over-califo
+- 2026-12-07-amodei-backs-a-global-ai-pause-only-if-it-is-verifiable-and
 embedding_id: 2026-12-12-dario-amodei-says-he-asks-claude-for-advice-on-company-decis
 event_name: ''
 ---
@@ -38,5 +38,5 @@ In a new excerpt from a 60 Minutes interview with correspondent Ross Douthat, An
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-06-how-dario-amodei-spread-anthropic-s-religion-and-angered-riv]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed]] · [[2026-09-14-beijing-formally-rebukes-amodei-s-call-to-curb-china-s-ai-de]]
+**Related:** [[2026-08-06-how-dario-amodei-spread-anthropic-s-religion-and-angered-riv]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-12-07-amodei-says-an-investor-made-mafia-style-threats-over-califo]] · [[2026-12-07-amodei-backs-a-global-ai-pause-only-if-it-is-verifiable-and]]
 <!-- graph:end -->

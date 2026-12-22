@@ -44,7 +44,7 @@ related_article_ids:
 - 2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling
 - 2026-09-03-mark-zuckerberg-opposed-a-national-ai-regulator-in-a-private
 - 2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr
-- 2026-07-14-subject-daily-ai-news-digest-july-14-2026
+- 2026-07-31-judge-denies-elon-musk-s-xai-bid-to-block-minnesota-nudifica
 embedding_id: 2026-08-03-25-industry-splits-over-superintelligence-rules-head-to-wash
 event_name: ''
 ---
@@ -58,5 +58,5 @@ Leading figures are staking out divergent positions on how to regulate advanced 
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w]] · [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]] · [[2026-09-03-mark-zuckerberg-opposed-a-national-ai-regulator-in-a-private]] · [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]]
+**Related:** [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w]] · [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]] · [[2026-09-03-mark-zuckerberg-opposed-a-national-ai-regulator-in-a-private]] · [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr]] · [[2026-07-31-judge-denies-elon-musk-s-xai-bid-to-block-minnesota-nudifica]]
 <!-- graph:end -->

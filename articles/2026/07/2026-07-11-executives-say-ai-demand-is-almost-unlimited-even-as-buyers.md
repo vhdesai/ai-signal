@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-07-13-meta-signals-ai-compute-may-be-overbuilt-even-as-it-commits
 - 2026-05-31-an-ai-affordability-reckoning-hits-enterprise-adopters
 - 2026-06-01-dell-s-ai-server-surge-underscores-enterprise-demand-for-com
-- 2026-10-21-spacex-cloud-demand-from-ai-labs-highlights-persistent-capac
 - 2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-to-s
+- 2026-10-25-yahoo-finance-highlights-surging-ai-agent-demand-tied-to-tok
 embedding_id: 2026-07-11-executives-say-ai-demand-is-almost-unlimited-even-as-buyers
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Enterprise appetite for AI compute remains "almost unlimited," even as buyers pi
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-13-meta-signals-ai-compute-may-be-overbuilt-even-as-it-commits]] · [[2026-05-31-an-ai-affordability-reckoning-hits-enterprise-adopters]] · [[2026-06-01-dell-s-ai-server-surge-underscores-enterprise-demand-for-com]] · [[2026-10-21-spacex-cloud-demand-from-ai-labs-highlights-persistent-capac]] · [[2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-to-s]]
+**Related:** [[2026-07-13-meta-signals-ai-compute-may-be-overbuilt-even-as-it-commits]] · [[2026-05-31-an-ai-affordability-reckoning-hits-enterprise-adopters]] · [[2026-06-01-dell-s-ai-server-surge-underscores-enterprise-demand-for-com]] · [[2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-to-s]] · [[2026-10-25-yahoo-finance-highlights-surging-ai-agent-demand-tied-to-tok]]
 <!-- graph:end -->

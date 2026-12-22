@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-apple-ships-ios-27-3-with-expanded-siri-ai-but-indefinitely
 - 2026-12-07-state-officials-look-into-apple-watch-s-always-listening-ai
 - 2026-07-14-apple-opens-redesigned-siri-ai-through-the-ios-27-public-bet
+- 2026-11-02-apple-watch-audio-intelligence-enters-beta-with-live-rewind
 - 2026-06-21-apple-s-practical-ios-27-ai-features-move-beyond-siri
-- 2026-07-06-apple-adds-siri-pace-and-expressivity-controls-in-the-ios-27
-- 2026-05-27-apple-s-ios-27-siri-overhaul-and-ai-features-previewed
 embedding_id: 2026-12-14-apple-pulls-siri-recap-and-live-rewind-from-watchos-27-3-aft
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Apple removed the two ambient-capture features from the public watchOS 27.3 rele
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-07-state-officials-look-into-apple-watch-s-always-listening-ai]] · [[2026-07-14-apple-opens-redesigned-siri-ai-through-the-ios-27-public-bet]] · [[2026-06-21-apple-s-practical-ios-27-ai-features-move-beyond-siri]] · [[2026-07-06-apple-adds-siri-pace-and-expressivity-controls-in-the-ios-27]] · [[2026-05-27-apple-s-ios-27-siri-overhaul-and-ai-features-previewed]]
+**Related:** [[2026-12-14-apple-ships-ios-27-3-with-expanded-siri-ai-but-indefinitely]] · [[2026-12-07-state-officials-look-into-apple-watch-s-always-listening-ai]] · [[2026-07-14-apple-opens-redesigned-siri-ai-through-the-ios-27-public-bet]] · [[2026-11-02-apple-watch-audio-intelligence-enters-beta-with-live-rewind]] · [[2026-06-21-apple-s-practical-ios-27-ai-features-move-beyond-siri]]
 <!-- graph:end -->

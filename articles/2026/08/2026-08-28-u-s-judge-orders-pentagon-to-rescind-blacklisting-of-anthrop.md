@@ -25,6 +25,7 @@ canonical_article_id: 2026-08-28-federal-judge-orders-pentagon-to-rescind-blackl
 related_article_ids:
 - 2026-08-27-federal-judge-rules-pentagon-s-blacklisting-of-anthropic-unl
 - 2026-09-25-appeals-court-rules-the-pentagon-can-blacklist-anthropic-ove
+- 2026-09-28-u-s-appeals-court-upholds-pentagon-labeling-anthropic-a-secu
 embedding_id: 2026-08-28-u-s-judge-orders-pentagon-to-rescind-blacklisting-of-anthrop
 event_name: ''
 ---
@@ -39,5 +40,5 @@ A judge ruled the Trump administration was wrong to blacklist Anthropic and orde
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]]
 **Canonical:** [[2026-08-28-federal-judge-orders-pentagon-to-rescind-blacklisting-of-ant]]
-**Related:** [[2026-08-27-federal-judge-rules-pentagon-s-blacklisting-of-anthropic-unl]] · [[2026-09-25-appeals-court-rules-the-pentagon-can-blacklist-anthropic-ove]]
+**Related:** [[2026-08-27-federal-judge-rules-pentagon-s-blacklisting-of-anthropic-unl]] · [[2026-09-25-appeals-court-rules-the-pentagon-can-blacklist-anthropic-ove]] · [[2026-09-28-u-s-appeals-court-upholds-pentagon-labeling-anthropic-a-secu]]
 <!-- graph:end -->

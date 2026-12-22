@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-07-wsj-data-center-backlash-gets-a-partisan-reframe
 - 2026-06-07-wsj-the-artificial-intelligence-backlash
 - 2026-08-03-palantir-ceo-alex-karp-calls-the-ai-industry-marxist-after-s
-- 2026-09-21-fortune-published-excerpts-from-openai-s-rogue-agent-transcr
+- 2026-10-02-palantir-signs-infrastructure-deal-with-armada-ignores-dow-f
 embedding_id: 2026-04-20-palantir-wsj-april-19-2026-palantir-leadership-posted-a-publ
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Palantir / WSJ • April 19, 2026 Palantir leadership posted a public manifesto 
 
 **Entities:** [[Palantir]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-28-palantir-faces-growing-european-backlash-over-dependence]] · [[2026-09-07-wsj-data-center-backlash-gets-a-partisan-reframe]] · [[2026-06-07-wsj-the-artificial-intelligence-backlash]] · [[2026-08-03-palantir-ceo-alex-karp-calls-the-ai-industry-marxist-after-s]] · [[2026-09-21-fortune-published-excerpts-from-openai-s-rogue-agent-transcr]]
+**Related:** [[2026-07-28-palantir-faces-growing-european-backlash-over-dependence]] · [[2026-09-07-wsj-data-center-backlash-gets-a-partisan-reframe]] · [[2026-06-07-wsj-the-artificial-intelligence-backlash]] · [[2026-08-03-palantir-ceo-alex-karp-calls-the-ai-industry-marxist-after-s]] · [[2026-10-02-palantir-signs-infrastructure-deal-with-armada-ignores-dow-f]]
 <!-- graph:end -->

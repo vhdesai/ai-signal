@@ -24,8 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-05-meta-and-microsoft-pull-back-from-claude-as-anthropic-become
 - 2026-10-06-microsoft-tries-to-help-copilot-customers-cut-claude-costs
+- 2026-10-06-meta-and-microsoft-reportedly-cut-employee-use-of-claude
 - 2026-10-06-microsoft-s-claude-optimization-illustrates-the-next-phase-o
-- 2026-08-27-microsoft-cracks-down-on-employee-ai-tokenmaxxing
+- 2026-11-16-microsoft-data-shows-claude-for-microsoft-365-at-under-a-ten
 embedding_id: 2026-10-05-microsoft-trims-internal-claude-spending-meta-also-pulls-bac
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Microsoft is reportedly cutting internal Claude spending by a third. Meta is als
 
 **Entities:** [[Meta]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-05-meta-and-microsoft-pull-back-from-claude-as-anthropic-become]] · [[2026-10-06-microsoft-tries-to-help-copilot-customers-cut-claude-costs]] · [[2026-10-06-microsoft-s-claude-optimization-illustrates-the-next-phase-o]] · [[2026-08-27-microsoft-cracks-down-on-employee-ai-tokenmaxxing]]
+**Related:** [[2026-10-05-meta-and-microsoft-pull-back-from-claude-as-anthropic-become]] · [[2026-10-06-microsoft-tries-to-help-copilot-customers-cut-claude-costs]] · [[2026-10-06-meta-and-microsoft-reportedly-cut-employee-use-of-claude]] · [[2026-10-06-microsoft-s-claude-optimization-illustrates-the-next-phase-o]] · [[2026-11-16-microsoft-data-shows-claude-for-microsoft-365-at-under-a-ten]]
 <!-- graph:end -->

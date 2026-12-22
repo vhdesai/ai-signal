@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-08-04-coreweave-expands-ai-cloud-platform-to-indonesia
 - 2026-04-10-coreweave-has-signed-a-multiyear-deal-with-anthropic-coverin
 - 2026-07-10-coreweave-named-a-visionary-in-the-2026-gartner-magic-quadra
+- 2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in
 - 2026-08-24-coreweave-lands-new-ai-cloud-deal-as-data-center-siting-rule
-- 2026-12-11-apple-proposes-a-second-data-center-at-its-waukee-iowa-campu
 embedding_id: 2026-12-10-coreweave-plans-192-5-mw-ai-data-center-campus-on-former-flo
 event_name: ''
 ---
@@ -38,5 +38,5 @@ CoreWeave announced its intent to establish an AI data center campus in Indianto
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-04-coreweave-expands-ai-cloud-platform-to-indonesia]] · [[2026-04-10-coreweave-has-signed-a-multiyear-deal-with-anthropic-coverin]] · [[2026-07-10-coreweave-named-a-visionary-in-the-2026-gartner-magic-quadra]] · [[2026-08-24-coreweave-lands-new-ai-cloud-deal-as-data-center-siting-rule]] · [[2026-12-11-apple-proposes-a-second-data-center-at-its-waukee-iowa-campu]]
+**Related:** [[2026-08-04-coreweave-expands-ai-cloud-platform-to-indonesia]] · [[2026-04-10-coreweave-has-signed-a-multiyear-deal-with-anthropic-coverin]] · [[2026-07-10-coreweave-named-a-visionary-in-the-2026-gartner-magic-quadra]] · [[2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in]] · [[2026-08-24-coreweave-lands-new-ai-cloud-deal-as-data-center-siting-rule]]
 <!-- graph:end -->

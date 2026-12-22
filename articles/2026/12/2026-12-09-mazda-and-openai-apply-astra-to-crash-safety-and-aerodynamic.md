@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-12-09-openai-s-astra-agents-redesign-a-mazda-crash-component-in-si
 - 2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r
 - 2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe
-- 2026-11-17-q-a-why-building-math-muscles-remains-important-in-the-ai-er
+- 2026-12-08-tcs-becomes-first-systems-integrator-for-mistral-s-crash-dyn
 embedding_id: 2026-12-09-mazda-and-openai-apply-astra-to-crash-safety-and-aerodynamic
 event_name: ''
 ---
@@ -37,5 +37,5 @@ OpenAI shared results from a collaboration in which its forward-deployed enginee
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-09-openai-s-astra-agents-redesign-a-mazda-crash-component-in-si]] · [[2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-11-17-q-a-why-building-math-muscles-remains-important-in-the-ai-er]]
+**Related:** [[2026-12-09-openai-s-astra-agents-redesign-a-mazda-crash-component-in-si]] · [[2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-12-08-tcs-becomes-first-systems-integrator-for-mistral-s-crash-dyn]]
 <!-- graph:end -->

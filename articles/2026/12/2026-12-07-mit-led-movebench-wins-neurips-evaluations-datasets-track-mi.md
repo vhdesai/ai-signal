@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai
 - 2026-09-12-early-benchmarks-gpt-6-astra-shows-a-step-change-in-spatial
 - 2026-12-10-apple-ml-research-publishes-knack-on-the-job-learning-astra
-- 2026-09-04-anthropic-researcher-offers-a-look-at-automated-alignment-im
 embedding_id: 2026-12-07-mit-led-movebench-wins-neurips-evaluations-datasets-track-mi
 event_name: ''
 ---
@@ -40,5 +39,5 @@ MoveBench is a global wildlife-movement forecasting benchmark covering 2.6 milli
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper]] · [[2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai]] · [[2026-09-12-early-benchmarks-gpt-6-astra-shows-a-step-change-in-spatial]] · [[2026-12-10-apple-ml-research-publishes-knack-on-the-job-learning-astra]] · [[2026-09-04-anthropic-researcher-offers-a-look-at-automated-alignment-im]]
+**Related:** [[2026-12-07-full-neurips-2026-award-list-emerges-mit-wins-two-best-paper]] · [[2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai]] · [[2026-09-12-early-benchmarks-gpt-6-astra-shows-a-step-change-in-spatial]] · [[2026-12-10-apple-ml-research-publishes-knack-on-the-job-learning-astra]]
 <!-- graph:end -->

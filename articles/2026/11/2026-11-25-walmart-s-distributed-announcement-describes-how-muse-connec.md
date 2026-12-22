@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-25-november-24-2026-walmart
 - 2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the
 - 2026-11-25-source-walmart-announcement-via-public-technologies-publishe
 - 2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as
+- 2026-09-23-meta-adds-walmart-best-buy-and-sephora-to-muse-days-after-am
 embedding_id: 2026-11-25-walmart-s-distributed-announcement-describes-how-muse-connec
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Walmart’s distributed announcement describes how Muse connects to Walmart Agen
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-25-november-24-2026-walmart]] · [[2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the]] · [[2026-11-25-source-walmart-announcement-via-public-technologies-publishe]] · [[2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as]]
+**Related:** [[2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the]] · [[2026-11-25-source-walmart-announcement-via-public-technologies-publishe]] · [[2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as]] · [[2026-09-23-meta-adds-walmart-best-buy-and-sephora-to-muse-days-after-am]]
 <!-- graph:end -->

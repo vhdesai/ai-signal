@@ -3,14 +3,14 @@ article_id: 2026-05-14-arxiv-history-anchors-how-prior-behavior-steers-llms-towa
 title: '[arXiv] History Anchors: How Prior Behavior Steers LLMs Toward Unsafe Actions'
 date: '2026-05-14'
 source: arXiv:2605.13825  · cs.AI / Safety
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://arxiv.org/abs/2605.13825
+url_canonical: https://arxiv.org/abs/2605.13825
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: b554fd3e510af2bdb3a95bc1218025ca2e95fa7a305f6f410e7dc0f9dbe91697
 normalized_title_hash: 54f9e1a465f9bd16
-canonical_url_hash: ''
+canonical_url_hash: f3193f3078b9af42
 tags: []
 entities: []
 themes:

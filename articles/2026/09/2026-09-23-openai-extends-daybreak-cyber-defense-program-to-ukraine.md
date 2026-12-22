@@ -23,7 +23,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-23-openai-extends-cyber-access-to-ukraine-for-civilian-defense
 - 2026-09-03-daybreak-for-frontline-defenders-1b-to-protect-essential-ser
-- 2026-05-12-openai-launches-daybreak-ai-cybersecurity-platform
 embedding_id: 2026-09-23-openai-extends-daybreak-cyber-defense-program-to-ukraine
 event_name: ''
 ---
@@ -37,5 +36,5 @@ OpenAI is extending its Daybreak program to the Government of Ukraine to support
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-23-openai-extends-cyber-access-to-ukraine-for-civilian-defense]] · [[2026-09-03-daybreak-for-frontline-defenders-1b-to-protect-essential-ser]] · [[2026-05-12-openai-launches-daybreak-ai-cybersecurity-platform]]
+**Related:** [[2026-09-23-openai-extends-cyber-access-to-ukraine-for-civilian-defense]] · [[2026-09-03-daybreak-for-frontline-defenders-1b-to-protect-essential-ser]]
 <!-- graph:end -->

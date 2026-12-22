@@ -9,7 +9,7 @@ url_canonical: https://techcrunch.com/2026/07/09/openai-says-gpt-5-6-is-the-pref
 url_status: ok
 digest_source: digests\raw\2026-07-10_082135_Inbox_Fw Daily AI News Digest - July
   10, 2026.md
-content_hash: 93717e4759f406da8b86a0810711bdce31a98a1ecf0dbe036f174b7f68a83214
+content_hash: 1d8d5128553540d3e56befde0868c6ab28124eae0e5c7f10e83b741a6b35e353
 normalized_title_hash: 6b9f50e6febd628c
 canonical_url_hash: 5390181be54fda4b
 tags: []
@@ -28,7 +28,7 @@ event_name: ''
 
 # OpenAI says GPT-5.6 is the preferred model for Microsoft 365 Copilot amid breakup chatter
 
-OpenAI said GPT-5.6 will be the preferred model across Microsoft 365 Copilot in Word, Excel, PowerPoint, Chat, and Cowork. The disclosure follows reporting that Microsoft was substituting in-house MAI models to reduce costs, leaving competing narratives: strategic diversification versus deeper model integration. Microsoft surfaces the model as “Quick Response” and “Think Deeper.” HOT OPEN SOURCE
+OpenAI said GPT-5.6 will be the preferred model across Microsoft 365 Copilot in Word, Excel, PowerPoint, Chat, and Cowork. The disclosure follows reporting that Microsoft was substituting in-house MAI models to reduce costs, leaving competing narratives: strategic diversification versus deeper model integration. Microsoft surfaces the model as “Quick Response” and “Think Deeper.” OPEN SOURCE
 
 <!-- graph:start -->
 ## Connections

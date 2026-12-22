@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-10-huawei-raises-ascend-ai-chip-prices-60-as-china-s-nvidia-alt
 - 2026-09-10-huawei-lifts-ascend-950dt-pricing-60-as-hbm-shortage-reaches
+- 2026-12-18-reuters-huawei-targets-more-than-2m-ai-chips-in-2027-but-mem
 - 2026-05-23-huawei-projects-its-ai-chip-revenue-will-grow-60-to-approxim
-- 2026-06-30-the-ap-reports-that-chinese-chipmakers-led-by-huawei-have-ov
 embedding_id: 2026-09-10-china-s-ai-chip-prices-jump-20-50-as-hbm-shortage-bites
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Huawei lifted the indicated price of its Ascend 950DT accelerator above 250,000 
 
 **Entities:** [[Huawei]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-10-huawei-raises-ascend-ai-chip-prices-60-as-china-s-nvidia-alt]] · [[2026-09-10-huawei-lifts-ascend-950dt-pricing-60-as-hbm-shortage-reaches]] · [[2026-05-23-huawei-projects-its-ai-chip-revenue-will-grow-60-to-approxim]] · [[2026-06-30-the-ap-reports-that-chinese-chipmakers-led-by-huawei-have-ov]]
+**Related:** [[2026-09-10-huawei-raises-ascend-ai-chip-prices-60-as-china-s-nvidia-alt]] · [[2026-09-10-huawei-lifts-ascend-950dt-pricing-60-as-hbm-shortage-reaches]] · [[2026-12-18-reuters-huawei-targets-more-than-2m-ai-chips-in-2027-but-mem]] · [[2026-05-23-huawei-projects-its-ai-chip-revenue-will-grow-60-to-approxim]]
 <!-- graph:end -->

@@ -22,9 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-anthropic-publishes-270-claude-generated-biology-hypotheses
+- 2026-12-21-harvard-biologist-says-anthropic-s-claude-conjectures-contai
 - 2026-12-17-anthropic-launches-claude-conjectures-an-open-biology-catalo
 - 2026-09-23-anthropic-says-claude-helped-identify-a-crispr-like-enzyme-s
-- 2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n
 embedding_id: 2026-12-17-anthropic-publishes-claude-conjectures-and-offers-up-to-100
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Over two months, teams of thousands of Claude agents analyzed public genome and 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-17-anthropic-launches-claude-conjectures-an-open-biology-catalo]] · [[2026-09-23-anthropic-says-claude-helped-identify-a-crispr-like-enzyme-s]] · [[2026-09-24-anthropic-says-950-claude-agents-autonomously-identified-a-n]]
+**Related:** [[2026-12-18-anthropic-publishes-270-claude-generated-biology-hypotheses]] · [[2026-12-21-harvard-biologist-says-anthropic-s-claude-conjectures-contai]] · [[2026-12-17-anthropic-launches-claude-conjectures-an-open-biology-catalo]] · [[2026-09-23-anthropic-says-claude-helped-identify-a-crispr-like-enzyme-s]]
 <!-- graph:end -->

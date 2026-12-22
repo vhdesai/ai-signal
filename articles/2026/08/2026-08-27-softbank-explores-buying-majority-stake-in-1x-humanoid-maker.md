@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-27-softbank-in-talks-to-buy-majority-stake-in-humanoid-maker-1x
+- 2026-11-12-softbank-leads-500m-round-in-agile-robots-at-8-5b-valuation
 - 2026-08-24-xpeng-robotics-raises-900m-at-a-6-3b-valuation-in-record-chi
 embedding_id: 2026-08-27-softbank-explores-buying-majority-stake-in-1x-humanoid-maker
 event_name: ''
@@ -37,5 +38,5 @@ SoftBank is in talks for a majority stake in 1X Technologies, an OpenAI-backed h
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-08-27-softbank-in-talks-to-buy-majority-stake-in-humanoid-maker-1x]] · [[2026-08-24-xpeng-robotics-raises-900m-at-a-6-3b-valuation-in-record-chi]]
+**Related:** [[2026-08-27-softbank-in-talks-to-buy-majority-stake-in-humanoid-maker-1x]] · [[2026-11-12-softbank-leads-500m-round-in-agile-robots-at-8-5b-valuation]] · [[2026-08-24-xpeng-robotics-raises-900m-at-a-6-3b-valuation-in-record-chi]]
 <!-- graph:end -->

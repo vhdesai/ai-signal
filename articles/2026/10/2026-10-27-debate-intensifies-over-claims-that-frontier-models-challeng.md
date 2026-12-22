@@ -19,9 +19,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-27-frontier-lab-math-claims-spark-active-verification-on-expone
 - 2026-10-24-rapid-model-progress-is-aging-benchmark-assumptions-faster-t
 - 2026-09-20-is-the-ai-industry-really-ready-to-slow-down
-- 2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod
 embedding_id: 2026-10-27-debate-intensifies-over-claims-that-frontier-models-challeng
 event_name: ''
 ---
@@ -34,5 +34,5 @@ TechCrunch examines claims that frontier model outputs challenge assumptions aro
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-24-rapid-model-progress-is-aging-benchmark-assumptions-faster-t]] · [[2026-09-20-is-the-ai-industry-really-ready-to-slow-down]] · [[2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod]]
+**Related:** [[2026-10-27-frontier-lab-math-claims-spark-active-verification-on-expone]] · [[2026-10-24-rapid-model-progress-is-aging-benchmark-assumptions-faster-t]] · [[2026-09-20-is-the-ai-industry-really-ready-to-slow-down]]
 <!-- graph:end -->

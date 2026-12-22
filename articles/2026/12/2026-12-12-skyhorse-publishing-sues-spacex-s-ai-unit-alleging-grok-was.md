@@ -23,7 +23,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train
 - 2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai
-- 2026-05-21-reuters-exclusive-xai-s-grok-has-failed-to-win-us-federal-co
 embedding_id: 2026-12-12-skyhorse-publishing-sues-spacex-s-ai-unit-alleging-grok-was
 event_name: ''
 ---
@@ -37,5 +36,5 @@ Independent publisher Skyhorse Publishing filed a federal lawsuit in Northern Ca
 
 **Entities:** [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train]] · [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai]] · [[2026-05-21-reuters-exclusive-xai-s-grok-has-failed-to-win-us-federal-co]]
+**Related:** [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train]] · [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai]]
 <!-- graph:end -->

@@ -1,22 +1,25 @@
 ---
 type: entity-hub
 hub: Perplexity
-member_count: 114
+member_count: 120
 ---
 
 # Perplexity
 
-> Auto-generated entity hub. 114 connected article(s).
+> Auto-generated entity hub. 120 connected article(s).
 
+- `2026-12-18` [[2026-12-18-perplexity-launches-a-coding-agent-that-can-switch-ai-models|Perplexity launches a coding agent that can switch AI models mid-task]]
+- `2026-12-17` [[2026-12-17-perplexity-open-sources-hydra-1-flash-a-321b-multi-agent-res|Perplexity open-sources Hydra 1 Flash, a 321B multi-agent research model, and adds a security decision model]]
 - `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
 - `2026-12-14` [[2026-12-14-perplexity-raises-at-a-35b-valuation-with-substantial-nvidia|Perplexity raises at a $35B valuation with substantial Nvidia backing]]
+- `2026-12-14` [[2026-12-14-perplexity-raises-at-a-35b-valuation-with-substantial-backin|Perplexity raises at a $35B valuation with "substantial backing" from Nvidia]]
 - `2026-12-14` [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg|Perplexity hits a $35 billion valuation as security lab Irregular and Menlo Ventures raise big]]
 - `2026-12-14` [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart|New AI-assisted hacking wave hits NASA and the Energy Department within hours of a Microsoft patch]]
 - `2026-12-14` [[2026-12-14-berkeley-finds-shared-rosetta-neurons-become-a-shrinking-mor|Berkeley finds shared "Rosetta" neurons become a shrinking, more specialized share as models scale]]
 - `2026-12-10` [[2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl|Apple HomeView 27.3 lets users talk to ChatGPT, Gemini and Claude]]
 - `2026-12-08` [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train|New York Times Sues SpaceX’s AI Unit, Alleging Grok Was Trained on and Reproduces Its Paywalled Journalism]]
+- `2026-12-08` [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-over-grok|New York Times Sues SpaceX’s AI Unit Over Grok]]
 - `2026-12-08` [[2026-12-08-nvidia-rolls-out-perplexity-computer-to-employees-after-2-mi|NVIDIA Rolls Out Perplexity Computer to Employees After 2-Million-Session Pilot as OpenAI Details Its GPT-6 Backbone]]
-- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
 - `2026-12-02` [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h|UK AI Security Institute finds frontier models are getting harder to monitor, as Perplexity details fending off an autonomous AI attacker]]
 - `2026-12-02` [[2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker|Perplexity details how it repelled an autonomous AI attacker]]
 - `2026-12-02` [[2026-12-02-berkeley-s-frontiercs-2-benchmark-asks-ai-agents-to-beat-the|Berkeley's FrontierCS 2 benchmark asks AI agents to beat the authors of published computer science papers]]
@@ -26,6 +29,8 @@ member_count: 114
 - `2026-11-13` [[2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy|The White House AI task force's second meeting focuses on cyber threats, critical infrastructure and the labs' safety accord]]
 - `2026-11-13` [[2026-11-13-perplexity-releases-open-weight-decider-v1-3-models-that-ret|Perplexity releases open-weight Decider v1.3 models that return probabilities instead of text]]
 - `2026-11-13` [[2026-11-13-perplexity-open-sources-decider-v1-3-small-models-that-retur|Perplexity open-sources Decider v1.3, small models that return probabilities instead of text]]
+- `2026-11-13` [[2026-11-13-perplexity-releases-decider-v1-3-open-weight-decision-models|Perplexity Releases Decider v1.3 Open-Weight Decision Models With New 'Locate' Capability]]
+- `2026-11-13` [[2026-11-13-perplexity-brings-its-teammates-background-agents-to-the-mac|Perplexity Brings Its 'Teammates' Background Agents to the Mac App]]
 - `2026-11-13` [[2026-11-13-openai-and-databricks-bring-governed-enterprise-data-into-ch|OpenAI and Databricks bring governed enterprise data into ChatGPT as Perplexity's Teammates agents reach the Mac]]
 - `2026-11-12` [[2026-11-12-google-makes-gemini-4-hydrogen-the-fast-default-as-perplexit|Google makes Gemini 4 Hydrogen the fast default as Perplexity open-sources Decider v1.3]]
 - `2026-11-12` [[2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak|Free Chinese models, a Fireworks key leak and AI-made deepfakes raise the stakes in cybersecurity]]
@@ -43,6 +48,7 @@ member_count: 114
 - `2026-09-22` [[2026-09-22-amazon-blocks-meta-s-muse-palo-alto-networks-ceo-calls-it-a|Amazon blocks Meta's Muse; Palo Alto Networks CEO calls it "a bigger battle than anyone anticipates"]]
 - `2026-09-22` [[2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss|Amazon Blocks Meta's Muse Agent, Opening the Platform-Permission Fight]]
 - `2026-09-21` [[2026-09-21-amazon-blocks-meta-s-muse-agent-opening-a-platform-control-f|Amazon blocks Meta's Muse agent, opening a platform-control fight over agentic shopping]]
+- `2026-09-21` [[2026-09-21-amazon-blocks-meta-s-muse-ai-agent-from-shopping-its-store|Amazon blocks Meta's Muse AI agent from shopping its store]]
 - `2026-09-21` [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com-as-muse-outp|Amazon Blocks Meta's Muse Agent from Amazon.com as Muse Outpaces ChatGPT's Early Mobile Curve]]
 - `2026-09-21` [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com|Amazon Blocks Meta's Muse Agent From Shopping on Amazon.com]]
 - `2026-09-21` [[2026-09-21-amazon-blocks-meta-s-muse-ai-agent-from-shopping-the-amazon|Amazon Blocks Meta's Muse AI Agent from Shopping the Amazon Store]]

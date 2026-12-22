@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-15-g20-miami-burnham-warns-a-dangerous-ai-incident-may-be-weeks
 - 2026-12-14-g20-leaders-find-early-consensus-on-ai-guardrails-finland-s
 - 2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g
 - 2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro
 - 2026-05-23-presidents-trump-and-xi-had-direct-discussions-about-possibl
-- 2026-12-12-us-china-ai-safety-talks-stall-over-new-chip-export-curbs-ah
 embedding_id: 2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan
 event_name: ''
 ---
@@ -41,5 +41,5 @@ After meeting AI industry executives on the sidelines of the Miami G20, UK Prime
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-14-g20-leaders-find-early-consensus-on-ai-guardrails-finland-s]] · [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]] · [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro]] · [[2026-05-23-presidents-trump-and-xi-had-direct-discussions-about-possibl]] · [[2026-12-12-us-china-ai-safety-talks-stall-over-new-chip-export-curbs-ah]]
+**Related:** [[2026-12-15-g20-miami-burnham-warns-a-dangerous-ai-incident-may-be-weeks]] · [[2026-12-14-g20-leaders-find-early-consensus-on-ai-guardrails-finland-s]] · [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]] · [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro]] · [[2026-05-23-presidents-trump-and-xi-had-direct-discussions-about-possibl]]
 <!-- graph:end -->

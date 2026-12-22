@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-17-senate-blocks-data-center-ratepayer-bill-a-day-after-417-3-h
+- 2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli
 - 2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog
 - 2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow
 - 2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi
@@ -37,5 +38,5 @@ The US House voted 417–3 to require large AI data centers to pay their own gri
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-17-senate-blocks-data-center-ratepayer-bill-a-day-after-417-3-h]] · [[2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog]] · [[2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]]
+**Related:** [[2026-09-17-senate-blocks-data-center-ratepayer-bill-a-day-after-417-3-h]] · [[2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli]] · [[2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog]] · [[2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]]
 <!-- graph:end -->

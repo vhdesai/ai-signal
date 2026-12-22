@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-20-oracle-says-its-openai-infrastructure-commitment-is-fully-fu
 - 2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r
-- 2026-11-21-november-20-2026-oracle
+- 2026-10-14-s-p-downgrade-leaves-oracle-financing-openai-s-bet-years-bef
 - 2026-09-25-oracle-issues-force-majeure-notice-on-project-jupiter-openai
 - 2026-09-24-wsj-bloomberg-cracks-in-oracle-s-stargate-new-mexico-buildou
 embedding_id: 2026-11-20-oracle-says-openai-contract-funding-is-secured
@@ -40,5 +40,5 @@ event_name: ''
 
 **Entities:** [[OpenAI]] · [[Oracle]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-20-oracle-says-its-openai-infrastructure-commitment-is-fully-fu]] · [[2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r]] · [[2026-11-21-november-20-2026-oracle]] · [[2026-09-25-oracle-issues-force-majeure-notice-on-project-jupiter-openai]] · [[2026-09-24-wsj-bloomberg-cracks-in-oracle-s-stargate-new-mexico-buildou]]
+**Related:** [[2026-11-20-oracle-says-its-openai-infrastructure-commitment-is-fully-fu]] · [[2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r]] · [[2026-10-14-s-p-downgrade-leaves-oracle-financing-openai-s-bet-years-bef]] · [[2026-09-25-oracle-issues-force-majeure-notice-on-project-jupiter-openai]] · [[2026-09-24-wsj-bloomberg-cracks-in-oracle-s-stargate-new-mexico-buildou]]
 <!-- graph:end -->

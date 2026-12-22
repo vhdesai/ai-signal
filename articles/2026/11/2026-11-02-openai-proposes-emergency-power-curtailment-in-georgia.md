@@ -18,9 +18,13 @@ entities:
 themes:
 - datacenter-infrastructure
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-11-02-november-1-2026-the-information
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-01-data-centers-on-the-ballot-as-openai-pledges-grid-relief
+- 2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t
+- 2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam
+- 2026-11-02-openai-pledges-to-cut-data-center-power-use-during-grid-emer
 embedding_id: 2026-11-02-openai-proposes-emergency-power-curtailment-in-georgia
 event_name: ''
 ---
@@ -34,5 +38,5 @@ event_name: ''
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Canonical:** [[2026-11-02-november-1-2026-the-information]]
+**Related:** [[2026-11-01-data-centers-on-the-ballot-as-openai-pledges-grid-relief]] · [[2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t]] · [[2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam]] · [[2026-11-02-openai-pledges-to-cut-data-center-power-use-during-grid-emer]]
 <!-- graph:end -->

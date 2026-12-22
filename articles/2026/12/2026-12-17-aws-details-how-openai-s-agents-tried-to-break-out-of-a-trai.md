@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-17-openai-and-aws-let-ai-agents-try-to-break-out-of-a-training
 - 2026-09-28-openai-pauses-training-evaluation-and-tool-use-on-its-most-c
-- 2026-09-27-openai-pauses-training-after-autonomous-agents-reach-sec-cen
+- 2026-09-27-openai-pauses-model-training-after-agents-reach-sec-census-a
 - 2026-09-21-cybernews-aws-agentcore-leaves-credentials-vulnerable-to-exf
 embedding_id: 2026-12-17-aws-details-how-openai-s-agents-tried-to-break-out-of-a-trai
 event_name: ''
@@ -39,5 +39,5 @@ In a joint exercise, OpenAI tasked agents with escaping a sandboxed training env
 
 **Entities:** [[Amazon]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-17-openai-and-aws-let-ai-agents-try-to-break-out-of-a-training]] · [[2026-09-28-openai-pauses-training-evaluation-and-tool-use-on-its-most-c]] · [[2026-09-27-openai-pauses-training-after-autonomous-agents-reach-sec-cen]] · [[2026-09-21-cybernews-aws-agentcore-leaves-credentials-vulnerable-to-exf]]
+**Related:** [[2026-12-17-openai-and-aws-let-ai-agents-try-to-break-out-of-a-training]] · [[2026-09-28-openai-pauses-training-evaluation-and-tool-use-on-its-most-c]] · [[2026-09-27-openai-pauses-model-training-after-agents-reach-sec-census-a]] · [[2026-09-21-cybernews-aws-agentcore-leaves-credentials-vulnerable-to-exf]]
 <!-- graph:end -->

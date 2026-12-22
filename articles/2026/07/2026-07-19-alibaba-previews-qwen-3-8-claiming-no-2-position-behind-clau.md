@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-19-alibaba-previews-qwen-3-8-its-new-flagship-model
 - 2026-08-04-alibaba-qwen3-8-max-intensifies-frontier-and-price-competiti
+- 2026-05-23-alibaba-previews-qwen-3-7-max-as-china-s-price-performance-l
 - 2026-07-20-alibaba-debuts-qwen3-8-max-preview-a-2-4t-parameter-multimod
 - 2026-08-03-alibaba-unveils-qwen3-8-max-its-largest-and-most-capable-mod
-- 2026-05-23-alibaba-previews-qwen-3-7-max-as-china-s-price-performance-l
 embedding_id: 2026-07-19-alibaba-previews-qwen-3-8-claiming-no-2-position-behind-clau
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Alibaba unveiled a preview of Qwen 3.8, branded Qwen3.8 Max, positioning it as i
 
 **Entities:** [[Alibaba]] · [[Anthropic]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-07-19-alibaba-previews-qwen-3-8-its-new-flagship-model]] · [[2026-08-04-alibaba-qwen3-8-max-intensifies-frontier-and-price-competiti]] · [[2026-07-20-alibaba-debuts-qwen3-8-max-preview-a-2-4t-parameter-multimod]] · [[2026-08-03-alibaba-unveils-qwen3-8-max-its-largest-and-most-capable-mod]] · [[2026-05-23-alibaba-previews-qwen-3-7-max-as-china-s-price-performance-l]]
+**Related:** [[2026-07-19-alibaba-previews-qwen-3-8-its-new-flagship-model]] · [[2026-08-04-alibaba-qwen3-8-max-intensifies-frontier-and-price-competiti]] · [[2026-05-23-alibaba-previews-qwen-3-7-max-as-china-s-price-performance-l]] · [[2026-07-20-alibaba-debuts-qwen3-8-max-preview-a-2-4t-parameter-multimod]] · [[2026-08-03-alibaba-unveils-qwen3-8-max-its-largest-and-most-capable-mod]]
 <!-- graph:end -->

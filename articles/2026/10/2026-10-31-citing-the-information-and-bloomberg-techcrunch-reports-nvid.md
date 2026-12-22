@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-30-nvidia-reportedly-in-talks-to-guarantee-debt-for-nscale-s-an
+- 2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over
 - 2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for
 - 2026-09-05-nvidia-backed-nscale-discloses-103b-in-contracted-revenue-ah
-- 2026-10-30-anthropic-s-financing-stack-shows-strain-an-expected-junk-ra
 embedding_id: 2026-10-31-citing-the-information-and-bloomberg-techcrunch-reports-nvid
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Citing The Information and Bloomberg, TechCrunch reports Nvidia is discussing a 
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-30-nvidia-reportedly-in-talks-to-guarantee-debt-for-nscale-s-an]] · [[2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for]] · [[2026-09-05-nvidia-backed-nscale-discloses-103b-in-contracted-revenue-ah]] · [[2026-10-30-anthropic-s-financing-stack-shows-strain-an-expected-junk-ra]]
+**Related:** [[2026-10-30-nvidia-reportedly-in-talks-to-guarantee-debt-for-nscale-s-an]] · [[2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over]] · [[2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for]] · [[2026-09-05-nvidia-backed-nscale-discloses-103b-in-contracted-revenue-ah]]
 <!-- graph:end -->

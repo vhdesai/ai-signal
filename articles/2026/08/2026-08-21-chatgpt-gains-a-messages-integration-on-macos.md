@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-20-chatgpt-can-now-send-texts-for-you-with-new-apple-messages-p
+- 2026-12-18-chatgpt-s-skydive-computer-control-comes-to-windows-with-tem
 - 2026-05-26-openai-quietly-launched-a-beta-chatgpt-add-in-for-powerpoint
-- 2026-04-01-openai-has-expanded-chatgpt-s-reach-to-apple-carplay-enablin
 embedding_id: 2026-08-21-chatgpt-gains-a-messages-integration-on-macos
 event_name: ''
 ---
@@ -36,5 +36,5 @@ OpenAI began rolling out a Messages integration for ChatGPT on macOS that can re
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-20-chatgpt-can-now-send-texts-for-you-with-new-apple-messages-p]] · [[2026-05-26-openai-quietly-launched-a-beta-chatgpt-add-in-for-powerpoint]] · [[2026-04-01-openai-has-expanded-chatgpt-s-reach-to-apple-carplay-enablin]]
+**Related:** [[2026-08-20-chatgpt-can-now-send-texts-for-you-with-new-apple-messages-p]] · [[2026-12-18-chatgpt-s-skydive-computer-control-comes-to-windows-with-tem]] · [[2026-05-26-openai-quietly-launched-a-beta-chatgpt-add-in-for-powerpoint]]
 <!-- graph:end -->

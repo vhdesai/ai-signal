@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-new-lawsuit
 - 2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train
+- 2026-12-08-new-york-times-sues-spacex-s-ai-unit-over-grok
 - 2026-08-15-new-plaintiff-joins-csam-lawsuit-against-xai-over-grok
 - 2026-08-28-xai-faces-child-safety-lawsuits-over-grok-imagery-and-counte
-- 2026-08-20-grok-sends-gibberish-responses-amid-xai-staff-exodus
 embedding_id: 2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-lawsuit-cla
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A former xAI engineer filed a lawsuit claiming he was fired for raising safety c
 
 **Entities:** [[Google]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-new-lawsuit]] · [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train]] · [[2026-08-15-new-plaintiff-joins-csam-lawsuit-against-xai-over-grok]] · [[2026-08-28-xai-faces-child-safety-lawsuits-over-grok-imagery-and-counte]] · [[2026-08-20-grok-sends-gibberish-responses-amid-xai-staff-exodus]]
+**Related:** [[2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-new-lawsuit]] · [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train]] · [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-over-grok]] · [[2026-08-15-new-plaintiff-joins-csam-lawsuit-against-xai-over-grok]] · [[2026-08-28-xai-faces-child-safety-lawsuits-over-grok-imagery-and-counte]]
 <!-- graph:end -->

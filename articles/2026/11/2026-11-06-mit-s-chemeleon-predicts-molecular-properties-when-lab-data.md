@@ -19,7 +19,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-06-mit-s-chemeleon-model-predicts-molecular-properties-from-ver
+canonical_article_id: 2026-11-06-mit-s-chemeleon-foundation-model-predicts-molecular-properti
 related_article_ids: []
 embedding_id: 2026-11-06-mit-s-chemeleon-predicts-molecular-properties-when-lab-data
 event_name: ''
@@ -33,5 +33,5 @@ MIT chemical engineers, working with BASF researchers, describe CheMeleon, an op
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Canonical:** [[2026-11-06-mit-s-chemeleon-model-predicts-molecular-properties-from-ver]]
+**Canonical:** [[2026-11-06-mit-s-chemeleon-foundation-model-predicts-molecular-properti]]
 <!-- graph:end -->

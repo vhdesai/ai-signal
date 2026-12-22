@@ -3,14 +3,14 @@ article_id: 2026-07-09-purdue-makes-ai-competency-a-graduation-requirement-acros
 title: Purdue makes AI competency a graduation requirement across ~200 degree plans
 date: '2026-07-09'
 source: 'Source: Newsmax'
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.newsmax.com/us/purdue-ai-degree/2026/07/09/id/1262307/
+url_canonical: https://www.newsmax.com/us/purdue-ai-degree/2026/07/09/id/1262307/
+url_status: found
 digest_source: digests\raw\2026-07-10_060949_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: 8ca9caeb1c4a6be249b99f80b672859860939d13fa965a3cd2d7e68ee9ce146a
 normalized_title_hash: 9a92188ffa437432
-canonical_url_hash: ''
+canonical_url_hash: ee457c6d321c4d57
 tags:
 - Trending
 entities:

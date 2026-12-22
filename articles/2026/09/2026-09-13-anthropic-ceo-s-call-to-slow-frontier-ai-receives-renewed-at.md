@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an
 - 2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha
+- 2026-09-27-google-openai-and-anthropic-plan-joint-frontier-ai-standards
 - 2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but
 - 2026-09-12-amodei-publishes-pace-the-frontier-plan-altman-musk-and-hass
-- 2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed
 embedding_id: 2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anadolu summarized key points from Anthropic CEO Dario Amodei's call to slow fro
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]] · [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-09-12-amodei-publishes-pace-the-frontier-plan-altman-musk-and-hass]] · [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed]]
+**Related:** [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]] · [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]] · [[2026-09-27-google-openai-and-anthropic-plan-joint-frontier-ai-standards]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-09-12-amodei-publishes-pace-the-frontier-plan-altman-musk-and-hass]]
 <!-- graph:end -->

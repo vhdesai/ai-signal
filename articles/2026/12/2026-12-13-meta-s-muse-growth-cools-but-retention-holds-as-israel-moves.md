@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-israel-moves-to-stop-meta-blocking-rival-ai-agents-on-whatsa
+- 2026-12-13-meta-s-muse-growth-cools-though-retention-remains-strong
 - 2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m
 - 2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff
-- 2026-09-12-meta-s-muse-agent-climbs-to-no-2-on-the-us-app-store
-- 2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com-as-muse-outp
 embedding_id: 2026-12-13-meta-s-muse-growth-cools-but-retention-holds-as-israel-moves
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Sensor Tower data shows week-over-week growth in Muse's weekly active users has 
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m]] · [[2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff]] · [[2026-09-12-meta-s-muse-agent-climbs-to-no-2-on-the-us-app-store]] · [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com-as-muse-outp]]
+**Related:** [[2026-12-13-israel-moves-to-stop-meta-blocking-rival-ai-agents-on-whatsa]] · [[2026-12-13-meta-s-muse-growth-cools-though-retention-remains-strong]] · [[2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m]] · [[2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff]]
 <!-- graph:end -->

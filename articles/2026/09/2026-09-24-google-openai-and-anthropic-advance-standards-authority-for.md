@@ -9,7 +9,7 @@ url_canonical: https://www.theinformation.com/articles/new-ai-safety-group-backe
 url_status: broken
 digest_source: digests\raw\2026-09-24_083752_Inbox_Fw Daily AI News Digest - September
   24, 2026.md
-content_hash: a382dbac62e1e5059f6d9c6e523a64ed02e81750ce9245a09141e6251f14350b
+content_hash: 08157f740bfc9b4770edfb21e1c37d1c87c5a635712963ee9671be951e0bc117
 normalized_title_hash: 2ea8fcd7c0d09999
 canonical_url_hash: 6d1c48059bba5f55
 tags:
@@ -31,7 +31,7 @@ event_name: ''
 
 # Google, OpenAI, and Anthropic advance "Standards Authority for Frontier AI" — no government oversight
 
-The Information reports Google, OpenAI, and Anthropic are pushing to launch the "Standards Authority for Frontier AI" (SAFA) by late 2026 or early 2027, deliberately without government oversight. The self-regulatory body will define safety commitments and support third-party model testing, filling what the labs frame as a government regulatory vacuum. The working group has approached Sriram Krishnan — a former VC and top Trump-admin AI policy adviser — to be CEO. The move extends yesterday's DeepMind Institute launch and Hassabis's US-led standards-body proposal, and lands as Sam Altman and Dario Amodei brief the UN Security Council together in person on Wednesday. HOT POLICY
+The Information reports Google, OpenAI, and Anthropic are pushing to launch the "Standards Authority for Frontier AI" (SAFA) by late 2026 or early 2027, deliberately without government oversight. The self-regulatory body will define safety commitments and support third-party model testing, filling what the labs frame as a government regulatory vacuum. The working group has approached Sriram Krishnan — a former VC and top Trump-admin AI policy adviser — to be CEO. The move extends yesterday's DeepMind Institute launch and Hassabis's US-led standards-body proposal, and lands as Sam Altman and Dario Amodei brief the UN Security Council together in person on Wednesday. POLICY
 
 <!-- graph:start -->
 ## Connections

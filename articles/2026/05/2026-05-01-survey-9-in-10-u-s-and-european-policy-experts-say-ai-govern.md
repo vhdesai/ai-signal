@@ -22,7 +22,7 @@ related_article_ids:
 - 2026-10-07-reuters-ipsos-poll-finds-most-u-s-voters-say-leaders-are-not
 - 2026-08-01-most-us-companies-lack-mature-ai-governance-frameworks
 - 2026-05-04-hotai-researcher-inflow-to-us-down-89-since-2017
-- 2026-12-09-new-pew-research-center-survey-found-americans-markedly-more
+- 2026-12-20-public-alarm-grows-7-in-10-americans-fear-an-ai-caused-crisi
 - 2026-10-07-us-risks-ceding-ai-governance-leadership-to-china-and-the-eu
 embedding_id: 2026-05-01-survey-9-in-10-u-s-and-european-policy-experts-say-ai-govern
 event_name: ''
@@ -36,5 +36,5 @@ A newly released Povaddo survey of 301 U.S. and European public policy experts �
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-07-reuters-ipsos-poll-finds-most-u-s-voters-say-leaders-are-not]] · [[2026-08-01-most-us-companies-lack-mature-ai-governance-frameworks]] · [[2026-05-04-hotai-researcher-inflow-to-us-down-89-since-2017]] · [[2026-12-09-new-pew-research-center-survey-found-americans-markedly-more]] · [[2026-10-07-us-risks-ceding-ai-governance-leadership-to-china-and-the-eu]]
+**Related:** [[2026-10-07-reuters-ipsos-poll-finds-most-u-s-voters-say-leaders-are-not]] · [[2026-08-01-most-us-companies-lack-mature-ai-governance-frameworks]] · [[2026-05-04-hotai-researcher-inflow-to-us-down-89-since-2017]] · [[2026-12-20-public-alarm-grows-7-in-10-americans-fear-an-ai-caused-crisi]] · [[2026-10-07-us-risks-ceding-ai-governance-leadership-to-china-and-the-eu]]
 <!-- graph:end -->

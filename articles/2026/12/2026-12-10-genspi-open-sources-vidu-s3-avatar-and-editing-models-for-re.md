@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-12-08-vidu-s3-tops-hugging-face-s-daily-papers-with-open-real-time
 - 2026-07-16-google-vids-adds-personal-ai-avatars-and-gemini-omni-video-g
 - 2026-04-03-google-upgraded-vids-with-veo-3-1-video-generation-lyria-3-m
+- 2026-10-10-vidu-q4-preview-makes-flagship-ai-video-creation-more-access
 - 2026-11-05-openai-introduced-images-2-6-across-chatgpt-codex-and-the-ap
 embedding_id: 2026-12-10-genspi-open-sources-vidu-s3-avatar-and-editing-models-for-re
 event_name: ''
@@ -37,5 +38,5 @@ GensPI released the code and model weights for S3-Avatar and S3-Editing, two mod
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-vidu-s3-tops-hugging-face-s-daily-papers-with-open-real-time]] · [[2026-07-16-google-vids-adds-personal-ai-avatars-and-gemini-omni-video-g]] · [[2026-04-03-google-upgraded-vids-with-veo-3-1-video-generation-lyria-3-m]] · [[2026-11-05-openai-introduced-images-2-6-across-chatgpt-codex-and-the-ap]]
+**Related:** [[2026-12-08-vidu-s3-tops-hugging-face-s-daily-papers-with-open-real-time]] · [[2026-07-16-google-vids-adds-personal-ai-avatars-and-gemini-omni-video-g]] · [[2026-04-03-google-upgraded-vids-with-veo-3-1-video-generation-lyria-3-m]] · [[2026-10-10-vidu-q4-preview-makes-flagship-ai-video-creation-more-access]] · [[2026-11-05-openai-introduced-images-2-6-across-chatgpt-codex-and-the-ap]]
 <!-- graph:end -->

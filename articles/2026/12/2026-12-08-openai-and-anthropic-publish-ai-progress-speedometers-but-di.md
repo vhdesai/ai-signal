@@ -24,10 +24,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-amodei-backs-a-global-ai-pause-only-if-it-is-verifiable-and
 - 2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an
 - 2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but
 - 2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a
-- 2026-09-12-amodei-publishes-pace-the-frontier-plan-altman-musk-and-hass
 embedding_id: 2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di
 event_name: ''
 ---
@@ -41,5 +41,5 @@ For the first time, OpenAI and Anthropic have each published metrics on how fast
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a]] · [[2026-09-12-amodei-publishes-pace-the-frontier-plan-altman-musk-and-hass]]
+**Related:** [[2026-12-07-amodei-backs-a-global-ai-pause-only-if-it-is-verifiable-and]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a]]
 <!-- graph:end -->

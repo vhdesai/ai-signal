@@ -25,7 +25,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-20-oracle-says-openai-contract-funding-is-secured
 - 2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r
-- 2026-11-21-november-20-2026-oracle
 - 2026-08-15-nvidia-reportedly-close-to-guaranteeing-about-100-billion-in
 - 2026-09-25-oracle-issues-force-majeure-notice-on-project-jupiter-openai
 embedding_id: 2026-11-20-oracle-says-its-openai-infrastructure-commitment-is-fully-fu
@@ -41,5 +40,5 @@ Oracle said its final capital raise this month fully funds its OpenAI infrastruc
 
 **Entities:** [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-20-oracle-says-openai-contract-funding-is-secured]] · [[2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r]] · [[2026-11-21-november-20-2026-oracle]] · [[2026-08-15-nvidia-reportedly-close-to-guaranteeing-about-100-billion-in]] · [[2026-09-25-oracle-issues-force-majeure-notice-on-project-jupiter-openai]]
+**Related:** [[2026-11-20-oracle-says-openai-contract-funding-is-secured]] · [[2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r]] · [[2026-08-15-nvidia-reportedly-close-to-guaranteeing-about-100-billion-in]] · [[2026-09-25-oracle-issues-force-majeure-notice-on-project-jupiter-openai]]
 <!-- graph:end -->

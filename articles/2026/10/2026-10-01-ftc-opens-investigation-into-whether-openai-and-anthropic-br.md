@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-15-ftc-subpoenas-openai-and-anthropic-over-safety-incidents
 - 2026-09-30-ftc-opens-probe-of-openai-anthropic-and-other-ai-labs
 - 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 - 2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face
 - 2026-10-01-senate-hearing-weighs-threats-from-unrestrained-ai-agents-af
-- 2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l
 embedding_id: 2026-10-01-ftc-opens-investigation-into-whether-openai-and-anthropic-br
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A day after President Trump announced the voluntary "super-intelligence" safety 
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-30-ftc-opens-probe-of-openai-anthropic-and-other-ai-labs]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face]] · [[2026-10-01-senate-hearing-weighs-threats-from-unrestrained-ai-agents-af]] · [[2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l]]
+**Related:** [[2026-10-15-ftc-subpoenas-openai-and-anthropic-over-safety-incidents]] · [[2026-09-30-ftc-opens-probe-of-openai-anthropic-and-other-ai-labs]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face]] · [[2026-10-01-senate-hearing-weighs-threats-from-unrestrained-ai-agents-af]]
 <!-- graph:end -->

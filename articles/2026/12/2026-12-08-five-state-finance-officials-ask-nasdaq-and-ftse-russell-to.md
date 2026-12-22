@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-five-states-urge-nasdaq-and-ftse-russell-to-delay-anthropic
 - 2026-09-20-anthropic-reportedly-pushes-ipo-from-october-to-november-2t
 - 2026-07-15-anthropic-moves-closer-to-a-mega-ipo-as-bankers-line-up-inve
 - 2026-11-17-anthropic-prepares-to-price-its-ipo-above-range-at-a-valuati
-- 2026-09-20-anthropic-reportedly-delays-ipo-to-november-to-present-a-str
 embedding_id: 2026-12-08-five-state-finance-officials-ask-nasdaq-and-ftse-russell-to
 event_name: ''
 ---
@@ -40,5 +40,5 @@ In letters sent Monday, five US state finance officials asked the index provider
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-20-anthropic-reportedly-pushes-ipo-from-october-to-november-2t]] · [[2026-07-15-anthropic-moves-closer-to-a-mega-ipo-as-bankers-line-up-inve]] · [[2026-11-17-anthropic-prepares-to-price-its-ipo-above-range-at-a-valuati]] · [[2026-09-20-anthropic-reportedly-delays-ipo-to-november-to-present-a-str]]
+**Related:** [[2026-12-08-five-states-urge-nasdaq-and-ftse-russell-to-delay-anthropic]] · [[2026-09-20-anthropic-reportedly-pushes-ipo-from-october-to-november-2t]] · [[2026-07-15-anthropic-moves-closer-to-a-mega-ipo-as-bankers-line-up-inve]] · [[2026-11-17-anthropic-prepares-to-price-its-ipo-above-range-at-a-valuati]]
 <!-- graph:end -->

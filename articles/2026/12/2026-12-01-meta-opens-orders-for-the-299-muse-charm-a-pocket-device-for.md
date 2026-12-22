@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-meta-s-299-muse-charm-ai-gadget-goes-on-sale
 - 2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar
 - 2026-09-23-meta-previews-muse-charm-a-pocket-wearable-for-its-ai-agent
-- 2026-11-19-november-19-2026-the-information
 - 2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag
 embedding_id: 2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for
 event_name: ''
@@ -38,5 +38,5 @@ Meta’s Muse Charm is a small, largely screenless device built around its Muse 
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar]] · [[2026-09-23-meta-previews-muse-charm-a-pocket-wearable-for-its-ai-agent]] · [[2026-11-19-november-19-2026-the-information]] · [[2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag]]
+**Related:** [[2026-12-07-meta-s-299-muse-charm-ai-gadget-goes-on-sale]] · [[2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar]] · [[2026-09-23-meta-previews-muse-charm-a-pocket-wearable-for-its-ai-agent]] · [[2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag]]
 <!-- graph:end -->

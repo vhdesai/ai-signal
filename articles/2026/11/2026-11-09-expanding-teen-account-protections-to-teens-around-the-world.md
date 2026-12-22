@@ -42,8 +42,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-meta-expands-ai-based-age-estimation-for-instagram-teen-prot
-- 2026-11-09-november-9-2026-meta-newsroom
 - 2026-11-09-meta-expands-ai-age-estimation-worldwide-as-washington-press
+- 2026-11-09-meta-expands-instagram-s-ai-age-detection-worldwide
 - 2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment
 - 2026-10-11-chatgpt-for-teens-puts-openai-s-age-aware-safeguards-into-th
 embedding_id: 2026-11-09-expanding-teen-account-protections-to-teens-around-the-world
@@ -59,5 +59,5 @@ Meta announced global expansion of AI age estimation on Instagram to place suspe
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-09-meta-expands-ai-based-age-estimation-for-instagram-teen-prot]] · [[2026-11-09-november-9-2026-meta-newsroom]] · [[2026-11-09-meta-expands-ai-age-estimation-worldwide-as-washington-press]] · [[2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment]] · [[2026-10-11-chatgpt-for-teens-puts-openai-s-age-aware-safeguards-into-th]]
+**Related:** [[2026-11-09-meta-expands-ai-based-age-estimation-for-instagram-teen-prot]] · [[2026-11-09-meta-expands-ai-age-estimation-worldwide-as-washington-press]] · [[2026-11-09-meta-expands-instagram-s-ai-age-detection-worldwide]] · [[2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment]] · [[2026-10-11-chatgpt-for-teens-puts-openai-s-age-aware-safeguards-into-th]]
 <!-- graph:end -->

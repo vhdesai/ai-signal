@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-22-xai-ships-grok-4-7-at-same-2-6-price-with-faster-coding
+- 2026-09-22-xai-ships-grok-4-7-at-same-price-with-faster-coding-but-unde
 - 2026-09-21-grok-4-7-ships-at-2-6-pricing-but-real-cost-per-task-runs-2
 embedding_id: 2026-09-21-xai-ships-grok-4-7-cheap-but-benchmarks-show-a-wide-gap-to-c
 event_name: ''
@@ -36,5 +37,5 @@ xAI released Grok 4.7 at aggressive price points, but the Artificial Analysis In
 
 **Entities:** [[xAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-22-xai-ships-grok-4-7-at-same-2-6-price-with-faster-coding]] · [[2026-09-21-grok-4-7-ships-at-2-6-pricing-but-real-cost-per-task-runs-2]]
+**Related:** [[2026-09-22-xai-ships-grok-4-7-at-same-2-6-price-with-faster-coding]] · [[2026-09-22-xai-ships-grok-4-7-at-same-price-with-faster-coding-but-unde]] · [[2026-09-21-grok-4-7-ships-at-2-6-pricing-but-real-cost-per-task-runs-2]]
 <!-- graph:end -->

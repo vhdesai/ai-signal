@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-20-agentic-commerce-scales-up-retail-shopping-agents-and-aws-ag
 - 2026-12-01-aws-adds-hard-guardrails-spend-caps-and-model-routing-for-en
+- 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
 - 2026-03-31-amazon-and-openai-build-stateful-model-runtime-on-amazon-bed
 - 2026-07-10-amazon-cto-enterprises-are-shifting-to-cheaper-open-source-m
-- 2026-12-09-aws-details-agentic-checkout-in-agentcore-payments-with-stri
 embedding_id: 2026-12-08-aws-adds-free-ai-cost-governance-to-billing-console-covering
 event_name: ''
 ---
@@ -40,5 +40,5 @@ AWS announced AI cost governance in AWS Billing and Cost Management, a free capa
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-20-agentic-commerce-scales-up-retail-shopping-agents-and-aws-ag]] · [[2026-12-01-aws-adds-hard-guardrails-spend-caps-and-model-routing-for-en]] · [[2026-03-31-amazon-and-openai-build-stateful-model-runtime-on-amazon-bed]] · [[2026-07-10-amazon-cto-enterprises-are-shifting-to-cheaper-open-source-m]] · [[2026-12-09-aws-details-agentic-checkout-in-agentcore-payments-with-stri]]
+**Related:** [[2026-11-20-agentic-commerce-scales-up-retail-shopping-agents-and-aws-ag]] · [[2026-12-01-aws-adds-hard-guardrails-spend-caps-and-model-routing-for-en]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-03-31-amazon-and-openai-build-stateful-model-runtime-on-amazon-bed]] · [[2026-07-10-amazon-cto-enterprises-are-shifting-to-cheaper-open-source-m]]
 <!-- graph:end -->

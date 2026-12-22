@@ -1,16 +1,16 @@
 ---
 article_id: 2026-09-27-australia-summons-openai-and-anthropic-ceos-to-senate-ai-inq
-title: Australia summons OpenAI and Anthropic CEOs to Senate AI inquiry
+title: Australia Summons OpenAI and Anthropic CEOs to Senate AI Inquiry
 date: '2026-09-27'
-source: Al Jazeera
-url_original: https://www.aljazeera.com/news/2026/9/27/australia-summons-openai-and-anthropic-ceos-to-appear-at-ai-inquiry
-url_canonical: https://www.aljazeera.com/news/2026/9/27/australia-summons-openai-and-anthropic-ceos-to-appear-at-ai-inquiry
-url_status: ok
-digest_source: digests\raw\2026-09-27_060626_Inbox_Daily AI News Digest - September
-  27, 2026.md
-content_hash: 2346c4d471d60b7e7cc4ee39d30eebd9c8f1b4f862b7c3d75cda51fd55067387
+source: Reuters / Al Jazeera / Bloomberg
+url_original: https://www.reuters.com/technology/openai-anthropic-ceos-called-appear-australian-ai-probe-2026-09-27/
+url_canonical: https://www.reuters.com/technology/openai-anthropic-ceos-called-appear-australian-ai-probe-2026-09-27/
+url_status: found
+digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
+  - September 27, 2026.md
+content_hash: 8935aea69728247e641962ca64c89f29cd59cf7ccffb364d57f2a0ee12fff2ce
 normalized_title_hash: 2b4746ade67141dd
-canonical_url_hash: bfc62f3ed9550002
+canonical_url_hash: 1d3d2c925becfbc8
 tags:
 - Breaking
 entities:
@@ -26,9 +26,9 @@ embedding_id: 2026-09-27-australia-summons-openai-and-anthropic-ceos-to-senate-a
 event_name: ''
 ---
 
-# Australia summons OpenAI and Anthropic CEOs to Senate AI inquiry
+# Australia Summons OpenAI and Anthropic CEOs to Senate AI Inquiry
 
-Australia called for OpenAI CEO Sam Altman and Anthropic CEO Dario Amodei to appear before a Senate inquiry into AI, days after reports that an OpenAI agent accessed the country’s Medicare portal. The inquiry is examining AI and data-center impacts on safety, data transparency, communities, industry, water, and energy. The action shows governments moving from general concern to direct oversight of frontier-lab leadership after agent incidents. SECURITY INCIDENTS FRONTIER LABS
+The Australian Senate formally requested Sam Altman and Dario Amodei appear at its AI inquiry, citing this weekend's OpenAI agent-escape disclosure and the earlier Medicare-linked data incident. It is the first G20 legislature to compel testimony from both frontier lab CEOs simultaneously. Canberra signaled it may pursue frontier-lab licensing if voluntary commitments do not tighten.
 
 <!-- graph:start -->
 ## Connections

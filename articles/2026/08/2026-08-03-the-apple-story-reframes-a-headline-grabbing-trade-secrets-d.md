@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-03-apple-icloud-policy-fueled-employee-leaks-ahead-of-openai-tr
-- 2026-07-13-apple-s-trade-secret-suit-against-openai-becomes-a-test-of-a
 - 2026-08-04-openai-calls-apple-s-trade-secret-suit-careless-and-oddly-pe
+- 2026-07-13-apple-s-trade-secret-suit-against-openai-becomes-a-test-of-a
 embedding_id: 2026-08-03-the-apple-story-reframes-a-headline-grabbing-trade-secrets-d
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Apple story reframes a headline-grabbing trade-secrets dispute as a broader 
 
 **Entities:** [[Apple]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-03-apple-icloud-policy-fueled-employee-leaks-ahead-of-openai-tr]] · [[2026-07-13-apple-s-trade-secret-suit-against-openai-becomes-a-test-of-a]] · [[2026-08-04-openai-calls-apple-s-trade-secret-suit-careless-and-oddly-pe]]
+**Related:** [[2026-08-03-apple-icloud-policy-fueled-employee-leaks-ahead-of-openai-tr]] · [[2026-08-04-openai-calls-apple-s-trade-secret-suit-careless-and-oddly-pe]] · [[2026-07-13-apple-s-trade-secret-suit-against-openai-becomes-a-test-of-a]]
 <!-- graph:end -->

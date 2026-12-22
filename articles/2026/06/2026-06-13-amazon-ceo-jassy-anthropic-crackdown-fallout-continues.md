@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-13-amazon-ceo-jassy-s-talks-with-u-s-officials-triggered-crackd
 - 2026-06-21-anthropic-crackdown-debate-shifts-to-who-benefits
-- 2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an
 - 2026-06-05-anthropic-previously-blacklisted-eases-white-house-tensions
+- 2026-12-07-amodei-says-an-investor-made-mafia-style-threats-over-califo
 - 2026-06-19-trump-anthropic-no-longer-a-national-security-threat
 embedding_id: 2026-06-13-amazon-ceo-jassy-anthropic-crackdown-fallout-continues
 event_name: ''
@@ -40,5 +40,5 @@ The fallout from The Information's exclusive — that Amazon CEO Jassy raised co
 
 **Entities:** [[Amazon]] · [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-13-amazon-ceo-jassy-s-talks-with-u-s-officials-triggered-crackd]] · [[2026-06-21-anthropic-crackdown-debate-shifts-to-who-benefits]] · [[2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an]] · [[2026-06-05-anthropic-previously-blacklisted-eases-white-house-tensions]] · [[2026-06-19-trump-anthropic-no-longer-a-national-security-threat]]
+**Related:** [[2026-06-13-amazon-ceo-jassy-s-talks-with-u-s-officials-triggered-crackd]] · [[2026-06-21-anthropic-crackdown-debate-shifts-to-who-benefits]] · [[2026-06-05-anthropic-previously-blacklisted-eases-white-house-tensions]] · [[2026-12-07-amodei-says-an-investor-made-mafia-style-threats-over-califo]] · [[2026-06-19-trump-anthropic-no-longer-a-national-security-threat]]
 <!-- graph:end -->

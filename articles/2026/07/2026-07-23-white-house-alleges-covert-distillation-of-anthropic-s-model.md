@@ -26,8 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-22-treasury-threatens-sanctions-after-white-house-claims-moonsh
 - 2026-07-23-experts-question-claim-that-kimi-k3-got-strong-primarily-by
+- 2026-12-09-uk-ai-security-institute-downloadable-chinese-model-now-hack
 - 2026-07-23-experts-say-exploiting-anthropic-s-fable-is-not-enough-to-ex
-- 2026-12-09-december-9-2026-the-record
 embedding_id: 2026-07-23-white-house-alleges-covert-distillation-of-anthropic-s-model
 event_name: ''
 ---
@@ -41,5 +41,5 @@ OSTP Director Kratsios publicly accused Moonshot AI of large-scale covert distil
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-07-22-treasury-threatens-sanctions-after-white-house-claims-moonsh]] · [[2026-07-23-experts-question-claim-that-kimi-k3-got-strong-primarily-by]] · [[2026-07-23-experts-say-exploiting-anthropic-s-fable-is-not-enough-to-ex]] · [[2026-12-09-december-9-2026-the-record]]
+**Related:** [[2026-07-22-treasury-threatens-sanctions-after-white-house-claims-moonsh]] · [[2026-07-23-experts-question-claim-that-kimi-k3-got-strong-primarily-by]] · [[2026-12-09-uk-ai-security-institute-downloadable-chinese-model-now-hack]] · [[2026-07-23-experts-say-exploiting-anthropic-s-fable-is-not-enough-to-ex]]
 <!-- graph:end -->

@@ -22,9 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-02-openai-told-users-it-will-combine-the-chat-and-work-tabs-in
 - 2026-11-02-chatgpt-s-unified-workspace-brings-shared-usage-budgeting-in
-- 2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatgpt
 embedding_id: 2026-12-14-chatgpt-folds-its-work-tab-into-the-main-experience-chatgpt
 event_name: ''
 ---
@@ -38,5 +36,5 @@ In a December 14 update, OpenAI said it is bringing Work's agentic capabilities 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-02-openai-told-users-it-will-combine-the-chat-and-work-tabs-in]] · [[2026-11-02-chatgpt-s-unified-workspace-brings-shared-usage-budgeting-in]] · [[2026-11-02-openai-merges-chatgpt-s-chat-and-work-tabs-and-puts-chatgpt]]
+**Related:** [[2026-11-02-chatgpt-s-unified-workspace-brings-shared-usage-budgeting-in]]
 <!-- graph:end -->

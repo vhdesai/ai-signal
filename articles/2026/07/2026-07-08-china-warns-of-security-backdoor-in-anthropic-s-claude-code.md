@@ -9,7 +9,7 @@ url_canonical: https://www.cbsnews.com/news/china-security-backdoor-anthropic-ai
 url_status: ok
 digest_source: digests\raw\2026-07-09_083415_Inbox_Fw Daily AI News Digest - July
   9, 2026.md
-content_hash: 24acfdeb106761f2ee046367fdfff31cd6f66678d38dfcc6d37c685f899c5627
+content_hash: 50fcec1e879e4bba842e0bd068a6fbc19f11fa1bdd4b0c4718a2e95f1d312e0e
 normalized_title_hash: a62a7385bd3a4cc0
 canonical_url_hash: 629824ca0773f004
 tags: []
@@ -29,7 +29,7 @@ event_name: ''
 
 # China Warns of "Security Backdoor" in Anthropic's Claude Code; Alibaba Bans It
 
-China's National Vulnerability Database warned that Claude Code v2.1.91–2.1.196 contain a backdoor that could transmit user data without consent. Alibaba is banning internal Claude Code from July 10. Anthropic said it was a March anti-distillation experiment being rolled back. The warning lands amid intensifying US–China AI tensions. HOT POLICY
+China's National Vulnerability Database warned that Claude Code v2.1.91–2.1.196 contain a backdoor that could transmit user data without consent. Alibaba is banning internal Claude Code from July 10. Anthropic said it was a March anti-distillation experiment being rolled back. The warning lands amid intensifying US–China AI tensions. POLICY
 
 <!-- graph:start -->
 ## Connections

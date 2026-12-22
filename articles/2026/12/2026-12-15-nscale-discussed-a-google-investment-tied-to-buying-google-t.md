@@ -26,6 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-22-nscale-files-for-ipo-wall-street-s-next-test-of-appetite-for
 - 2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro
+- 2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over
 embedding_id: 2026-12-15-nscale-discussed-a-google-investment-tied-to-buying-google-t
 event_name: ''
 ---
@@ -39,5 +40,5 @@ UK cloud provider Nscale held talks about Google taking an equity stake in excha
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-22-nscale-files-for-ipo-wall-street-s-next-test-of-appetite-for]] · [[2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro]]
+**Related:** [[2026-09-22-nscale-files-for-ipo-wall-street-s-next-test-of-appetite-for]] · [[2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro]] · [[2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over]]
 <!-- graph:end -->

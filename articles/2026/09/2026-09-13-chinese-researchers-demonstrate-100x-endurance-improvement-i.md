@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-31-china-s-cxmt-makes-a-breakthrough-in-advanced-high-bandwidth
 - 2026-08-23-memory-supercycle-shows-no-near-term-break-as-hbm-remains-th
-- 2026-05-11-nature-materials-publishes-peer-reviewed-review-on-memristor
+- 2026-12-18-reuters-huawei-targets-more-than-2m-ai-chips-in-2027-but-mem
 embedding_id: 2026-09-13-chinese-researchers-demonstrate-100x-endurance-improvement-i
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A Chinese research team demonstrated more than 10 billion write cycles in wurtzi
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-31-china-s-cxmt-makes-a-breakthrough-in-advanced-high-bandwidth]] · [[2026-08-23-memory-supercycle-shows-no-near-term-break-as-hbm-remains-th]] · [[2026-05-11-nature-materials-publishes-peer-reviewed-review-on-memristor]]
+**Related:** [[2026-08-31-china-s-cxmt-makes-a-breakthrough-in-advanced-high-bandwidth]] · [[2026-08-23-memory-supercycle-shows-no-near-term-break-as-hbm-remains-th]] · [[2026-12-18-reuters-huawei-targets-more-than-2m-ai-chips-in-2027-but-mem]]
 <!-- graph:end -->

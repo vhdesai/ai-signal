@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-pew-survey-finds-americans-views-of-ai-turned-sharply-more-n
+- 2026-12-09-pew-americans-have-soured-sharply-on-ai-in-2026
 - 2026-08-19-analysis-ai-was-supposed-to-win-people-over-by-now-it-hasn-t
 - 2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc
 - 2026-08-19-ai-was-supposed-to-win-people-over-by-now-it-hasn-t
-- 2026-04-13-source-mit-csail-uc-berkeley-national-day-today
 embedding_id: 2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A new University of Pennsylvania Annenberg Public Policy Center survey finds jus
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-09-pew-survey-finds-americans-views-of-ai-turned-sharply-more-n]] · [[2026-08-19-analysis-ai-was-supposed-to-win-people-over-by-now-it-hasn-t]] · [[2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc]] · [[2026-08-19-ai-was-supposed-to-win-people-over-by-now-it-hasn-t]] · [[2026-04-13-source-mit-csail-uc-berkeley-national-day-today]]
+**Related:** [[2026-12-09-pew-survey-finds-americans-views-of-ai-turned-sharply-more-n]] · [[2026-12-09-pew-americans-have-soured-sharply-on-ai-in-2026]] · [[2026-08-19-analysis-ai-was-supposed-to-win-people-over-by-now-it-hasn-t]] · [[2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc]] · [[2026-08-19-ai-was-supposed-to-win-people-over-by-now-it-hasn-t]]
 <!-- graph:end -->

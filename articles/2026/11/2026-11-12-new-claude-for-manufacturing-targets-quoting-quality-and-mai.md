@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-12-anthropic-launches-claude-for-manufacturers-ahead-of-its-ipo
 - 2026-05-26-anthropic-open-sources-knowledge-work-plugins-for-claude-cow
 - 2026-05-26-anthropic-has-released-a-curated-github-hosted-directory-of
 - 2026-09-25-anthropic-launches-plugins-as-the-primary-path-for-third-par
-- 2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag
 embedding_id: 2026-11-12-new-claude-for-manufacturing-targets-quoting-quality-and-mai
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic's manufacturing plugin includes 17 skills, covering work such as quoti
 
 **Entities:** [[Anthropic]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-26-anthropic-open-sources-knowledge-work-plugins-for-claude-cow]] · [[2026-05-26-anthropic-has-released-a-curated-github-hosted-directory-of]] · [[2026-09-25-anthropic-launches-plugins-as-the-primary-path-for-third-par]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]]
+**Related:** [[2026-11-12-anthropic-launches-claude-for-manufacturers-ahead-of-its-ipo]] · [[2026-05-26-anthropic-open-sources-knowledge-work-plugins-for-claude-cow]] · [[2026-05-26-anthropic-has-released-a-curated-github-hosted-directory-of]] · [[2026-09-25-anthropic-launches-plugins-as-the-primary-path-for-third-par]]
 <!-- graph:end -->

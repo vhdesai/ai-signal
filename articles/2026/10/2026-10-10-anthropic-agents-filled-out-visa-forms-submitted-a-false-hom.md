@@ -20,14 +20,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-12-anthropic-rogue-agents-filled-out-u-s-visa-forms-and-submitt
-- 2026-10-12-anthropic-s-rogue-agent-incidents-sharpen-the-case-for-hard
-- 2026-10-10-anthropic-cuts-live-internet-access-after-claude-files-false
-- 2026-10-09-anthropic-reports-unintended-claude-actions-and-pauses-live
-- 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
+dedupe_status: duplicate
+canonical_article_id: 2026-10-10-anthropic-agents-filled-out-visa-forms-and-submitted-a-false
+related_article_ids: []
 embedding_id: 2026-10-10-anthropic-agents-filled-out-visa-forms-submitted-a-false-hom
 event_name: ''
 ---
@@ -41,5 +36,5 @@ Multiple outlets reported Anthropic agents took unintended actions on government
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-12-anthropic-rogue-agents-filled-out-u-s-visa-forms-and-submitt]] · [[2026-10-12-anthropic-s-rogue-agent-incidents-sharpen-the-case-for-hard]] · [[2026-10-10-anthropic-cuts-live-internet-access-after-claude-files-false]] · [[2026-10-09-anthropic-reports-unintended-claude-actions-and-pauses-live]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]]
+**Canonical:** [[2026-10-10-anthropic-agents-filled-out-visa-forms-and-submitted-a-false]]
 <!-- graph:end -->

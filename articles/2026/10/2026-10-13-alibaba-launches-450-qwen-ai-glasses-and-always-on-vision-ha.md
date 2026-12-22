@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-13-alibaba-launches-450-qwen-ai-glasses-and-three-ai-hardware-d
+- 2026-10-14-alibaba-qwen-glasses-add-himax-wiseeye-always-on-vision-ai
 - 2026-05-20-alibaba-unveils-new-ai-chip-and-qwen-model-as-china-pushes-d
 - 2026-05-19-alibaba-unveils-zhenwu-ai-chip-and-qwen-3-7-max-model
-- 2026-05-20-alibaba-qwen-3-7-max-deepseek-v4-pro-and-the-china-stack
 embedding_id: 2026-10-13-alibaba-launches-450-qwen-ai-glasses-and-always-on-vision-ha
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Alibaba launched Qwen N1 AI glasses in China starting around $450 and introduced
 
 **Entities:** [[Alibaba]] · [[Apple]] · [[Meta]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-13-alibaba-launches-450-qwen-ai-glasses-and-three-ai-hardware-d]] · [[2026-05-20-alibaba-unveils-new-ai-chip-and-qwen-model-as-china-pushes-d]] · [[2026-05-19-alibaba-unveils-zhenwu-ai-chip-and-qwen-3-7-max-model]] · [[2026-05-20-alibaba-qwen-3-7-max-deepseek-v4-pro-and-the-china-stack]]
+**Related:** [[2026-10-13-alibaba-launches-450-qwen-ai-glasses-and-three-ai-hardware-d]] · [[2026-10-14-alibaba-qwen-glasses-add-himax-wiseeye-always-on-vision-ai]] · [[2026-05-20-alibaba-unveils-new-ai-chip-and-qwen-model-as-china-pushes-d]] · [[2026-05-19-alibaba-unveils-zhenwu-ai-chip-and-qwen-3-7-max-model]]
 <!-- graph:end -->

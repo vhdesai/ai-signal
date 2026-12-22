@@ -3,14 +3,14 @@ article_id: 2026-05-14-raindrop-releases-workshop-open-source-local-ai-agent-deb
 title: Raindrop Releases "Workshop" — Open-Source Local AI Agent Debugger
 date: '2026-05-14'
 source: VentureBeat
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://venturebeat.com/technology/developers-can-now-debug-and-evaluate-ai-agents-locally-with-raindrops-open-source-tool-workshop
+url_canonical: https://venturebeat.com/technology/developers-can-now-debug-and-evaluate-ai-agents-locally-with-raindrops-open-source-tool-workshop
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: 8305cc174a8d6369d8ad2e68565a955514f85532dea89dee6fedb327b69918b6
 normalized_title_hash: 5fc2218488ab95c3
-canonical_url_hash: ''
+canonical_url_hash: 256e5933769819c1
 tags: []
 entities: []
 themes:
@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-10-openai-opens-the-codex-harness-to-developers-via-the-agents
 - 2026-09-20-google-open-sources-envharness-for-training-agents-in-evolvi
+- 2026-05-22-ai-direct-corpus-access-emerges-as-the-next-agent-primitive
 - 2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb
 - 2026-09-12-openai-s-agents-api-puts-the-codex-harness-behind-a-single-c
-- 2026-09-10-openai-opens-the-agents-api-in-public-beta
 embedding_id: 2026-05-14-raindrop-releases-workshop-open-source-local-ai-agent-debugg
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Raindrop has open-sourced "Workshop," a local-first debugging and evaluation fra
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-09-10-openai-opens-the-codex-harness-to-developers-via-the-agents]] · [[2026-09-20-google-open-sources-envharness-for-training-agents-in-evolvi]] · [[2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb]] · [[2026-09-12-openai-s-agents-api-puts-the-codex-harness-behind-a-single-c]] · [[2026-09-10-openai-opens-the-agents-api-in-public-beta]]
+**Related:** [[2026-09-10-openai-opens-the-codex-harness-to-developers-via-the-agents]] · [[2026-09-20-google-open-sources-envharness-for-training-agents-in-evolvi]] · [[2026-05-22-ai-direct-corpus-access-emerges-as-the-next-agent-primitive]] · [[2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb]] · [[2026-09-12-openai-s-agents-api-puts-the-codex-harness-behind-a-single-c]]
 <!-- graph:end -->

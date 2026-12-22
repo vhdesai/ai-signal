@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-06-01-nvidia-releases-alpamayo-2-reasoning-model-and-physical-ai-t
 - 2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re
 - 2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up
-- 2026-06-07-nvidia-and-doosan-advance-physical-ai-and-robotics
+- 2026-11-09-nvidia-opens-gr00t-2-a-world-action-model-for-dexterous-robo
 embedding_id: 2026-06-01-unitree-s-h2-plus-gives-academic-robotics-a-nvidia-isaac-gr0
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Unitree announced H2 Plus, a humanoid robot positioned as an NVIDIA Isaac GR00T 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-21-nvidia-expands-isaac-robotics-assets-for-general-purpose-dev]] · [[2026-06-01-nvidia-releases-alpamayo-2-reasoning-model-and-physical-ai-t]] · [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re]] · [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up]] · [[2026-06-07-nvidia-and-doosan-advance-physical-ai-and-robotics]]
+**Related:** [[2026-10-21-nvidia-expands-isaac-robotics-assets-for-general-purpose-dev]] · [[2026-06-01-nvidia-releases-alpamayo-2-reasoning-model-and-physical-ai-t]] · [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re]] · [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up]] · [[2026-11-09-nvidia-opens-gr00t-2-a-world-action-model-for-dexterous-robo]]
 <!-- graph:end -->

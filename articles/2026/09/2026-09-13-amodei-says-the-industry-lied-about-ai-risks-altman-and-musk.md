@@ -26,9 +26,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-13-amodei-the-industry-lied-about-ai-risks-altman-and-hassabis
+- 2026-09-13-anthropic-s-dario-amodei-for-too-long-the-industry-lied-abou
 - 2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety
 - 2026-09-12-ai-rivals-converge-on-slowing-frontier-development-while-rus
-- 2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing
 embedding_id: 2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Anthropic CEO Dario Amodei told CBS News that "for too long the industry lied" a
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]]
-**Related:** [[2026-09-13-amodei-the-industry-lied-about-ai-risks-altman-and-hassabis]] · [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]] · [[2026-09-12-ai-rivals-converge-on-slowing-frontier-development-while-rus]] · [[2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing]]
+**Related:** [[2026-09-13-amodei-the-industry-lied-about-ai-risks-altman-and-hassabis]] · [[2026-09-13-anthropic-s-dario-amodei-for-too-long-the-industry-lied-abou]] · [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]] · [[2026-09-12-ai-rivals-converge-on-slowing-frontier-development-while-rus]]
 <!-- graph:end -->

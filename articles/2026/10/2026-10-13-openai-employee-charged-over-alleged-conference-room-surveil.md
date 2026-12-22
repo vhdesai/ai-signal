@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-14-alleged-openai-spy-vibe-coded-surveillance-device-using-wife
 - 2026-05-14-openai-discloses-security-incident-code-repository-data-stol
-- 2026-09-04-september-5-2026-bleepingcomputer
-- 2026-11-29-november-28-2026-techcrunch
 - 2026-10-01-reports-cover-openai-departures-over-information-handling-al
+- 2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in
+- 2026-11-28-openai-countersuit-puts-apple-supplier-relationships-under-s
 embedding_id: 2026-10-13-openai-employee-charged-over-alleged-conference-room-surveil
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Authorities arrested an OpenAI employee over an alleged hidden recording device.
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-14-alleged-openai-spy-vibe-coded-surveillance-device-using-wife]] · [[2026-05-14-openai-discloses-security-incident-code-repository-data-stol]] · [[2026-09-04-september-5-2026-bleepingcomputer]] · [[2026-11-29-november-28-2026-techcrunch]] · [[2026-10-01-reports-cover-openai-departures-over-information-handling-al]]
+**Related:** [[2026-10-14-alleged-openai-spy-vibe-coded-surveillance-device-using-wife]] · [[2026-05-14-openai-discloses-security-incident-code-repository-data-stol]] · [[2026-10-01-reports-cover-openai-departures-over-information-handling-al]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]] · [[2026-11-28-openai-countersuit-puts-apple-supplier-relationships-under-s]]
 <!-- graph:end -->

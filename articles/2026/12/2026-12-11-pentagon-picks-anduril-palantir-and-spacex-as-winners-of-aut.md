@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-21-palantir-sues-pentagon-to-compete-for-dia-ai-analytics-contr
 - 2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai
-- 2026-12-07-the-stockholm-international-peace-research-institute-said-re
-- 2026-07-20-anduril-and-archer-unveil-thunder-a-jointly-developed-autono
-- 2026-10-12-palantir-and-ondas-launch-regna-ai-for-sovereign-defense-ope
+- 2026-12-07-anduril-and-palantir-enter-sipri-s-top-100-arms-makers-as-sa
+- 2026-09-21-thales-unveils-hexaforce-as-european-alternative-to-palantir
+- 2026-09-27-nvidia-palantir-pitch-to-speed-up-the-ai-build-out-nvidia-fi
 embedding_id: 2026-12-11-pentagon-picks-anduril-palantir-and-spacex-as-winners-of-aut
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The US Department of War selected Anduril Industries, Palantir Technologies and 
 
 **Entities:** [[Palantir]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-21-palantir-sues-pentagon-to-compete-for-dia-ai-analytics-contr]] · [[2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai]] · [[2026-12-07-the-stockholm-international-peace-research-institute-said-re]] · [[2026-07-20-anduril-and-archer-unveil-thunder-a-jointly-developed-autono]] · [[2026-10-12-palantir-and-ondas-launch-regna-ai-for-sovereign-defense-ope]]
+**Related:** [[2026-05-21-palantir-sues-pentagon-to-compete-for-dia-ai-analytics-contr]] · [[2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai]] · [[2026-12-07-anduril-and-palantir-enter-sipri-s-top-100-arms-makers-as-sa]] · [[2026-09-21-thales-unveils-hexaforce-as-european-alternative-to-palantir]] · [[2026-09-27-nvidia-palantir-pitch-to-speed-up-the-ai-build-out-nvidia-fi]]
 <!-- graph:end -->

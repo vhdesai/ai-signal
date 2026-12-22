@@ -22,8 +22,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-17-consumers-turn-to-chatgpt-claude-and-gemini-over-bank-chatbo
 - 2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate
+- 2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move
 - 2026-05-15-researchers-at-northwestern-university-and-american-universi
-- 2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode
 - 2026-08-31-bank-of-england-s-bailey-warns-g20-that-frontier-ai-threaten
 embedding_id: 2026-07-06-fca-weighs-bringing-general-purpose-ai-models-inside-the-reg
 event_name: ''
@@ -37,5 +37,5 @@ The FCA's Sheldon Mills said Britain should consider whether large language mode
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-17-consumers-turn-to-chatgpt-claude-and-gemini-over-bank-chatbo]] · [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate]] · [[2026-05-15-researchers-at-northwestern-university-and-american-universi]] · [[2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode]] · [[2026-08-31-bank-of-england-s-bailey-warns-g20-that-frontier-ai-threaten]]
+**Related:** [[2026-11-17-consumers-turn-to-chatgpt-claude-and-gemini-over-bank-chatbo]] · [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate]] · [[2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move]] · [[2026-05-15-researchers-at-northwestern-university-and-american-universi]] · [[2026-08-31-bank-of-england-s-bailey-warns-g20-that-frontier-ai-threaten]]
 <!-- graph:end -->

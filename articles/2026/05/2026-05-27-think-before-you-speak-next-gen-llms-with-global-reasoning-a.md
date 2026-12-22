@@ -4,14 +4,14 @@ title: 'Think Before You Speak: Next-Gen LLMs with Global Reasoning and External
 date: '2026-05-27'
 source: Kilian Q. Weinberger (Cornell) — opening keynote at Cornell Tech Frontiers
   of AI Summit
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://tech.cornell.edu/frontiers-of-ai-summit/frontiers-of-ai-summit-2026-program/
+url_canonical: https://tech.cornell.edu/frontiers-of-ai-summit/frontiers-of-ai-summit-2026-program/
+url_status: found
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: a7c796bd5a37b87f8466e34234ec0572ec1553253d7043e0d0c30e60d1501c69
 normalized_title_hash: 1a06e424726780c6
-canonical_url_hash: ''
+canonical_url_hash: 9a9591632ee01a81
 tags: []
 entities: []
 themes:

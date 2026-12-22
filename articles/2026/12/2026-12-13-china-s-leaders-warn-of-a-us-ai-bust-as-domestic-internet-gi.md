@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-12-china-s-leadership-flags-ai-bust-risk-citing-exposure-to-a-u
+- 2026-12-13-an-ai-spending-bust-gets-xi-s-attention
 - 2026-09-06-report-china-s-ai-giants-stretch-each-compute-dollar-further
 - 2026-09-12-china-s-ai-industry-pivots-from-models-to-agents-inference-f
 embedding_id: 2026-12-13-china-s-leaders-warn-of-a-us-ai-bust-as-domestic-internet-gi
@@ -39,5 +40,5 @@ Xi Jinping, his premier and the central bank governor have each warned that a pu
 
 **Entities:** [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-12-china-s-leadership-flags-ai-bust-risk-citing-exposure-to-a-u]] · [[2026-09-06-report-china-s-ai-giants-stretch-each-compute-dollar-further]] · [[2026-09-12-china-s-ai-industry-pivots-from-models-to-agents-inference-f]]
+**Related:** [[2026-12-12-china-s-leadership-flags-ai-bust-risk-citing-exposure-to-a-u]] · [[2026-12-13-an-ai-spending-bust-gets-xi-s-attention]] · [[2026-09-06-report-china-s-ai-giants-stretch-each-compute-dollar-further]] · [[2026-09-12-china-s-ai-industry-pivots-from-models-to-agents-inference-f]]
 <!-- graph:end -->

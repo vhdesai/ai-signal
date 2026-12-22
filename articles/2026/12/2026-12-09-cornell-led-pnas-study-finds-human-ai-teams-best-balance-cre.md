@@ -16,14 +16,10 @@ entities: []
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-12-09-cornell-human-ai-teams-strike-the-best-balance-of-creativity
 related_article_ids:
 - 2026-12-09-cornell-mixed-human-ai-teams-beat-ai-only-groups-on-creative
-- 2026-05-02-carnegie-mellon-researchers-and-collaborators-published-towa
-- 2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at
-- 2026-08-28-cornell-what-happened-when-we-put-ai-to-work
-- 2026-05-22-cornell-ai-initiative-hosts-civic-leaders-summit-on-ai-gover
 embedding_id: 2026-12-09-cornell-led-pnas-study-finds-human-ai-teams-best-balance-cre
 event_name: ''
 ---
@@ -36,5 +32,6 @@ A Cornell-led international study published December 8 in PNAS found that groups
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-09-cornell-mixed-human-ai-teams-beat-ai-only-groups-on-creative]] · [[2026-05-02-carnegie-mellon-researchers-and-collaborators-published-towa]] · [[2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at]] · [[2026-08-28-cornell-what-happened-when-we-put-ai-to-work]] · [[2026-05-22-cornell-ai-initiative-hosts-civic-leaders-summit-on-ai-gover]]
+**Canonical:** [[2026-12-09-cornell-human-ai-teams-strike-the-best-balance-of-creativity]]
+**Related:** [[2026-12-09-cornell-mixed-human-ai-teams-beat-ai-only-groups-on-creative]]
 <!-- graph:end -->

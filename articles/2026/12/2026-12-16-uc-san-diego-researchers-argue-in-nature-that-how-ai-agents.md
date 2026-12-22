@@ -21,11 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability
+- 2026-10-09-mit-tech-review-we-put-too-much-faith-in-ai-s-ability-to-say
 - 2026-05-14-a-paper-from-researchers-at-harvard-mit-stanford-cmu-northea
 - 2026-05-22-agents-of-chaos-mit-stanford-cmu-paper-documents-10-critical
 - 2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding
-- 2026-09-12-ai-builders-own-warnings-intensify-after-rogue-agent-inciden
 embedding_id: 2026-12-16-uc-san-diego-researchers-argue-in-nature-that-how-ai-agents
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Mikhail Belkin and Eddy Keming Chen warn against training persistent agents on i
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]] · [[2026-05-14-a-paper-from-researchers-at-harvard-mit-stanford-cmu-northea]] · [[2026-05-22-agents-of-chaos-mit-stanford-cmu-paper-documents-10-critical]] · [[2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding]] · [[2026-09-12-ai-builders-own-warnings-intensify-after-rogue-agent-inciden]]
+**Related:** [[2026-10-09-mit-tech-review-we-put-too-much-faith-in-ai-s-ability-to-say]] · [[2026-05-14-a-paper-from-researchers-at-harvard-mit-stanford-cmu-northea]] · [[2026-05-22-agents-of-chaos-mit-stanford-cmu-paper-documents-10-critical]] · [[2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding]]
 <!-- graph:end -->

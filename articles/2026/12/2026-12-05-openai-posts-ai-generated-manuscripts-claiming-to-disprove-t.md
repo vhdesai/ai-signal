@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-04-openai-claims-an-ai-generated-disproof-of-the-smooth-4d-poin
 - 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
+- 2026-12-15-openai-posts-a-model-generated-proof-of-beal-s-conjecture-wi
 - 2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut
 embedding_id: 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
 event_name: ''
@@ -38,5 +39,5 @@ OpenAI added six manuscripts from an unnamed internal model to its public math r
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-04-openai-claims-an-ai-generated-disproof-of-the-smooth-4d-poin]] · [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]]
+**Related:** [[2026-12-04-openai-claims-an-ai-generated-disproof-of-the-smooth-4d-poin]] · [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]] · [[2026-12-15-openai-posts-a-model-generated-proof-of-beal-s-conjecture-wi]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]]
 <!-- graph:end -->

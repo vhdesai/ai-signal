@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-05-27-arxiv-cs-ai-sustains-its-may-submission-cadence-as-private-l
 - 2026-05-27-arxiv-cs-ai-submissions-sustain-high-volume-through-the-wind
 - 2026-05-19-arxiv-cs-ai-cs-lg-cs-cl-312-new-submissions-in-the-may-19-20
-- 2026-03-31-arxiv-cs-ai-337-new-papers-on-march-31-agentic-rl-llm-monito
+- 2026-05-23-arxiv-cs-ai-publishes-new-agentic-rl-and-world-model-work
 embedding_id: 2026-05-14-arxiv-cs-ai-259-new-submissions-on-may-14-2026-arxiv-may-14
 event_name: ''
 ---
@@ -37,5 +37,5 @@ arXiv cs.AI: 259 new submissions on May 14, 2026 — arXiv, May 14, 2026 Notable
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-13-arxiv-cs-ai-daily-drop-116-new-ai-preprints-posted-july-13]] · [[2026-05-27-arxiv-cs-ai-sustains-its-may-submission-cadence-as-private-l]] · [[2026-05-27-arxiv-cs-ai-submissions-sustain-high-volume-through-the-wind]] · [[2026-05-19-arxiv-cs-ai-cs-lg-cs-cl-312-new-submissions-in-the-may-19-20]] · [[2026-03-31-arxiv-cs-ai-337-new-papers-on-march-31-agentic-rl-llm-monito]]
+**Related:** [[2026-07-13-arxiv-cs-ai-daily-drop-116-new-ai-preprints-posted-july-13]] · [[2026-05-27-arxiv-cs-ai-sustains-its-may-submission-cadence-as-private-l]] · [[2026-05-27-arxiv-cs-ai-submissions-sustain-high-volume-through-the-wind]] · [[2026-05-19-arxiv-cs-ai-cs-lg-cs-cl-312-new-submissions-in-the-may-19-20]] · [[2026-05-23-arxiv-cs-ai-publishes-new-agentic-rl-and-world-model-work]]
 <!-- graph:end -->

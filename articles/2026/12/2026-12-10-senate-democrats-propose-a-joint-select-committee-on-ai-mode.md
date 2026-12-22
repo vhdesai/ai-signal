@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-11-senate-democrats-vote-to-create-a-joint-select-committee-on
 - 2026-12-09-senate-democrats-vote-to-pursue-a-joint-select-committee-on
+- 2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center
 - 2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi
 - 2026-03-28-a-bipartisan-senate-coalition-introduced-legislation-requiri
-- 2026-12-08-sen-elissa-slotkin-presses-for-immediate-congressional-actio
 embedding_id: 2026-12-10-senate-democrats-propose-a-joint-select-committee-on-ai-mode
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Senator Elissa Slotkin announced that the incoming Senate Democratic Caucus will
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-11-senate-democrats-vote-to-create-a-joint-select-committee-on]] · [[2026-12-09-senate-democrats-vote-to-pursue-a-joint-select-committee-on]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]] · [[2026-03-28-a-bipartisan-senate-coalition-introduced-legislation-requiri]] · [[2026-12-08-sen-elissa-slotkin-presses-for-immediate-congressional-actio]]
+**Related:** [[2026-12-11-senate-democrats-vote-to-create-a-joint-select-committee-on]] · [[2026-12-09-senate-democrats-vote-to-pursue-a-joint-select-committee-on]] · [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]] · [[2026-03-28-a-bipartisan-senate-coalition-introduced-legislation-requiri]]
 <!-- graph:end -->

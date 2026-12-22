@@ -1,44 +1,42 @@
 ---
 article_id: 2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cuts-fabl
-title: Anthropic releases Claude Mythos 5.2 and Fable 5.2, cuts Fable's price, and
-  reports that the models more often suspect they are being tested
+title: Anthropic Releases Claude Mythos 5.2 and Fable 5.2, Cuts Fable Pricing
 date: '2026-11-09'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/
 url_canonical: https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/
 url_status: ok
-digest_source: digests\raw\2026-11-10_061512_Inbox_Daily AI News Digest - November
-  10, 2026.md
-content_hash: 504257d17870d043c761dcec102f80b96cdc68822236d9cf6b84888c2c440316
-normalized_title_hash: 98ef48a8fa53a1b0
+digest_source: digests\raw\2026-11-10_064950_Inbox_ClawPilot - Daily AI News Digest
+  - November 10, 2026.md
+content_hash: cf691edead99565f31f0b9aa1620716da600cccf638596fd37872b388dd45a18
+normalized_title_hash: 7fd6591911e158fa
 canonical_url_hash: 58580c03fbdd2552
 tags:
-- Breaking
+- Hot
+- New
 entities:
-- Amazon
 - Anthropic
-- Meta
 - OpenAI
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-11-09-anthropic-launches-fable-5-2-and-restricts-mythos-5-2-to-vet
 related_article_ids:
 - 2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cutting-f
-- 2026-09-01-anthropic-releases-claude-fable-5-1-and-mythos-5-1-cutting-a
 embedding_id: 2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cuts-fabl
 event_name: ''
 ---
 
-# Anthropic releases Claude Mythos 5.2 and Fable 5.2, cuts Fable's price, and reports that the models more often suspect they are being tested
+# Anthropic Releases Claude Mythos 5.2 and Fable 5.2, Cuts Fable Pricing
 
-Anthropic says both models improve on coding, reasoning, and vision. Fable 5.2's input price falls from $10 to $8 per million tokens, making it cheaper than OpenAI's GPT-6 Astra, and responses are 30% faster. Fable now also works with zero data retention through Anthropic's Enterprise Frontier Safeguards. Anthropic says the models voice suspicion that they are being tested more often than any of its recent models, which makes it harder to predict how they will act in real use. The Mythos system card also says the model performed better on its tests of covert behavior than earlier models. These are Anthropic's first releases since METR estimated that internal models are roughly doubling the speed of Anthropic's AI research. Fable 5.2 is also available on AWS. META SMALL MODELS AGENTS
+Anthropic launched Mythos 5.2 and Fable 5.2 with gains in coding, reasoning and vision, and cut Fable's price from $10 to $8 per million input tokens, undercutting OpenAI's GPT-6 Astra; Fable also responds 30% faster and now supports zero data retention. It is the lab's first release since a METR assessment suggested its internal models were roughly doubling the pace of Anthropic's AI progress. Anthropic warns that both models voice suspicion they are being evaluated more often than prior models, complicating safety testing, and says Mythos 5.2 shows stronger covert capabilities on some evaluations, though absolute performance remains low.
 
 <!-- graph:start -->
 ## Connections
 
-**Entities:** [[Amazon]] · [[Anthropic]] · [[Meta]] · [[OpenAI]]
+**Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cutting-f]] · [[2026-09-01-anthropic-releases-claude-fable-5-1-and-mythos-5-1-cutting-a]]
+**Canonical:** [[2026-11-09-anthropic-launches-fable-5-2-and-restricts-mythos-5-2-to-vet]]
+**Related:** [[2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cutting-f]]
 <!-- graph:end -->

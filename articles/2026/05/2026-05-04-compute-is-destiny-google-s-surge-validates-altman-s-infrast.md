@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-07-13-meta-signals-ai-compute-may-be-overbuilt-even-as-it-commits
 - 2026-07-26-microsoft-reportedly-rations-compute-prioritizing-its-own-ai
 - 2026-08-13-cmu-researchers-challenge-what-it-means-to-say-ai-thinks
-- 2026-07-11-executives-say-ai-demand-is-almost-unlimited-even-as-buyers
+- 2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys
 embedding_id: 2026-05-04-compute-is-destiny-google-s-surge-validates-altman-s-infrast
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A sharp Alphabet stock rally is being read by analysts as proof that compute cap
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-26-alphabet-leans-on-neoclouds-conceding-it-can-t-build-fast-en]] · [[2026-07-13-meta-signals-ai-compute-may-be-overbuilt-even-as-it-commits]] · [[2026-07-26-microsoft-reportedly-rations-compute-prioritizing-its-own-ai]] · [[2026-08-13-cmu-researchers-challenge-what-it-means-to-say-ai-thinks]] · [[2026-07-11-executives-say-ai-demand-is-almost-unlimited-even-as-buyers]]
+**Related:** [[2026-07-26-alphabet-leans-on-neoclouds-conceding-it-can-t-build-fast-en]] · [[2026-07-13-meta-signals-ai-compute-may-be-overbuilt-even-as-it-commits]] · [[2026-07-26-microsoft-reportedly-rations-compute-prioritizing-its-own-ai]] · [[2026-08-13-cmu-researchers-challenge-what-it-means-to-say-ai-thinks]] · [[2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys]]
 <!-- graph:end -->

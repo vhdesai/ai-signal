@@ -3,14 +3,14 @@ article_id: 2026-05-19-anthropic-lets-mythos-users-share-cyber-threats-with-one-
 title: Anthropic lets Mythos users share cyber threats with one another
 date: '2026-05-19'
 source: The Wall Street Journal · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.wsj.com/tech/ai/anthropic-lets-mythos-users-share-cyber-threats-with-others-26d17bc6
+url_canonical: https://www.wsj.com/tech/ai/anthropic-lets-mythos-users-share-cyber-threats-with-others-26d17bc6
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 1b74a090e326be8cca8b5f96b30a8b5be256b6909e62d52f7ceccaeb01159b4c
 normalized_title_hash: 936ee57c9ecf9645
-canonical_url_hash: ''
+canonical_url_hash: 7f2d96dcf0676f09
 tags:
 - Trending
 entities:

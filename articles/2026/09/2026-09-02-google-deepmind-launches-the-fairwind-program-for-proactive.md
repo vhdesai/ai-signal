@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-02-google-launches-fairwind-to-give-trusted-defenders-proactive
 - 2026-09-02-google-s-fairwind-program-gates-advanced-cyber-ai-to-trusted
 - 2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant
+- 2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe
 - 2026-09-02-google-releases-gemini-3-8-flash-and-gates-its-cyber-variant
-- 2026-09-03-google-ships-gemini-3-8-flash-and-a-restricted-gemini-3-8-fl
-- 2026-09-02-google-ships-gemini-3-8-flash-and-gates-its-cyber-variant-be
 embedding_id: 2026-09-02-google-deepmind-launches-the-fairwind-program-for-proactive
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google and DeepMind launched Fairwind, a limited-access program giving governmen
 
 **Entities:** [[Google]] · [[Snowflake]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-02-google-s-fairwind-program-gates-advanced-cyber-ai-to-trusted]] · [[2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant]] · [[2026-09-02-google-releases-gemini-3-8-flash-and-gates-its-cyber-variant]] · [[2026-09-03-google-ships-gemini-3-8-flash-and-a-restricted-gemini-3-8-fl]] · [[2026-09-02-google-ships-gemini-3-8-flash-and-gates-its-cyber-variant-be]]
+**Related:** [[2026-09-02-google-launches-fairwind-to-give-trusted-defenders-proactive]] · [[2026-09-02-google-s-fairwind-program-gates-advanced-cyber-ai-to-trusted]] · [[2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant]] · [[2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe]] · [[2026-09-02-google-releases-gemini-3-8-flash-and-gates-its-cyber-variant]]
 <!-- graph:end -->

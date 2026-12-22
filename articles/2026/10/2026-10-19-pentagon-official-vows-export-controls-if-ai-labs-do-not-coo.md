@@ -21,10 +21,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-19-pentagon-vows-export-controls-if-ai-labs-do-not-cooperate
 - 2026-11-05-pentagon-cto-emil-michael-vice-chair-of-the-white-house-s-su
 - 2026-10-18-china-proposes-export-controls-on-23-ai-technologies-includi
 - 2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th
-- 2026-07-07-beijing-weighs-export-controls-on-its-own-best-ai-models
 embedding_id: 2026-10-19-pentagon-official-vows-export-controls-if-ai-labs-do-not-coo
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Information reports Defense Under Secretary Emil Michael warned that export 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-05-pentagon-cto-emil-michael-vice-chair-of-the-white-house-s-su]] · [[2026-10-18-china-proposes-export-controls-on-23-ai-technologies-includi]] · [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]] · [[2026-07-07-beijing-weighs-export-controls-on-its-own-best-ai-models]]
+**Related:** [[2026-10-19-pentagon-vows-export-controls-if-ai-labs-do-not-cooperate]] · [[2026-11-05-pentagon-cto-emil-michael-vice-chair-of-the-white-house-s-su]] · [[2026-10-18-china-proposes-export-controls-on-23-ai-technologies-includi]] · [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]]
 <!-- graph:end -->

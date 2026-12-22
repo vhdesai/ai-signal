@@ -28,10 +28,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-25-november-25-2026-the-decoder
 - 2026-09-22-opinion-why-america-s-ai-dream-is-failing-to-launch-130b-of
-- 2026-11-23-november-24-2026-axios
-- 2026-11-08-november-7-2026-techcrunch
+- 2026-09-16-wsj-an-ai-slowdown-has-to-happen-regardless-of-safety
+- 2026-10-09-subject-daily-ai-news-digest-october-9-2026
+- 2026-10-06-subject-daily-ai-news-digest-october-6-2026
+- 2026-10-02-stanford-china-s-ai-talent-pipeline-may-eclipse-the-us
 embedding_id: 2026-09-12-ai-data-centers-may-create-far-fewer-jobs-than-projected-thi
 event_name: ''
 ---
@@ -45,5 +46,5 @@ A think-tank analysis surfaced in the CIO Dive Weekender warns that projected jo
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-25-november-25-2026-the-decoder]] · [[2026-09-22-opinion-why-america-s-ai-dream-is-failing-to-launch-130b-of]] · [[2026-11-23-november-24-2026-axios]] · [[2026-11-08-november-7-2026-techcrunch]]
+**Related:** [[2026-09-22-opinion-why-america-s-ai-dream-is-failing-to-launch-130b-of]] · [[2026-09-16-wsj-an-ai-slowdown-has-to-happen-regardless-of-safety]] · [[2026-10-09-subject-daily-ai-news-digest-october-9-2026]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-10-02-stanford-china-s-ai-talent-pipeline-may-eclipse-the-us]]
 <!-- graph:end -->

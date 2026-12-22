@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-09-04-nvidia-agrees-to-buy-hugging-face-taking-control-of-a-key-op
 - 2026-08-27-nvidia-agrees-to-acquire-hugging-face-for-12-9b
 - 2026-08-26-nvidia-reportedly-agrees-to-acquire-hugging-face-for-12-9b
+- 2026-09-04-nvidia-s-hugging-face-agreement-puts-hardware-neutrality-und
 embedding_id: 2026-09-04-nvidia-agrees-to-buy-hugging-face-for-12-93b-taking-control
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Nvidia agreed to acquire Hugging Face for $12.93B, giving the dominant AI accele
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[M&A Activity]]
-**Related:** [[2026-09-04-nvidia-agrees-to-buy-hugging-face-taking-control-of-a-key-op]] · [[2026-08-27-nvidia-agrees-to-acquire-hugging-face-for-12-9b]] · [[2026-08-26-nvidia-reportedly-agrees-to-acquire-hugging-face-for-12-9b]]
+**Related:** [[2026-09-04-nvidia-agrees-to-buy-hugging-face-taking-control-of-a-key-op]] · [[2026-08-27-nvidia-agrees-to-acquire-hugging-face-for-12-9b]] · [[2026-08-26-nvidia-reportedly-agrees-to-acquire-hugging-face-for-12-9b]] · [[2026-09-04-nvidia-s-hugging-face-agreement-puts-hardware-neutrality-und]]
 <!-- graph:end -->

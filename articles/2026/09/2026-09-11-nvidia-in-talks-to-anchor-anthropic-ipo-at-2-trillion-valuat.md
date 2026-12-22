@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-09-13-nvidia-weighs-up-to-10b-as-anchor-investor-in-anthropic-s-2t
 - 2026-09-12-anthropic-in-talks-for-a-record-100b-ipo-at-a-2-trillion-val
 - 2026-09-13-nvidia-weighs-up-to-10b-anchor-stake-in-anthropic-ipo-at-rou
-- 2026-09-12-nvidia-weighing-a-10b-anchor-investment-in-an-anthropic-ipo
+- 2026-09-11-reuters-nvidia-in-talks-to-invest-up-to-10-billion-in-anthro
 embedding_id: 2026-09-11-nvidia-in-talks-to-anchor-anthropic-ipo-at-2-trillion-valuat
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Anthropic is in talks to bring Nvidia in as an anchor investor in an offering se
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-11-nvidia-in-talks-to-invest-up-to-10b-as-anchor-investor-in-an]] · [[2026-09-13-nvidia-weighs-up-to-10b-as-anchor-investor-in-anthropic-s-2t]] · [[2026-09-12-anthropic-in-talks-for-a-record-100b-ipo-at-a-2-trillion-val]] · [[2026-09-13-nvidia-weighs-up-to-10b-anchor-stake-in-anthropic-ipo-at-rou]] · [[2026-09-12-nvidia-weighing-a-10b-anchor-investment-in-an-anthropic-ipo]]
+**Related:** [[2026-09-11-nvidia-in-talks-to-invest-up-to-10b-as-anchor-investor-in-an]] · [[2026-09-13-nvidia-weighs-up-to-10b-as-anchor-investor-in-anthropic-s-2t]] · [[2026-09-12-anthropic-in-talks-for-a-record-100b-ipo-at-a-2-trillion-val]] · [[2026-09-13-nvidia-weighs-up-to-10b-anchor-stake-in-anthropic-ipo-at-rou]] · [[2026-09-11-reuters-nvidia-in-talks-to-invest-up-to-10-billion-in-anthro]]
 <!-- graph:end -->

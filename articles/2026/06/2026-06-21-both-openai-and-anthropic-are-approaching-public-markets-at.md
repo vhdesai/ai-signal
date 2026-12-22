@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-06-21-openai-and-anthropic-ipos-approaching-1t-while-both-remain-u
 - 2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen
 - 2026-05-18-anthropic-valuation-reaches-930b-in-secondary-trades-openai
-- 2026-08-17-anthropic-s-annualized-revenue-surges-to-65b-ipo-expected-th
+- 2026-11-12-openai-settles-for-15-billion-at-1-25-trillion-as-anthropic
 embedding_id: 2026-06-21-both-openai-and-anthropic-are-approaching-public-markets-at
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Both OpenAI and Anthropic are approaching public markets at valuations near $1 t
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-21-openai-and-anthropic-ipos-approaching-1t-while-both-remain-u]] · [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen]] · [[2026-05-18-anthropic-valuation-reaches-930b-in-secondary-trades-openai]] · [[2026-08-17-anthropic-s-annualized-revenue-surges-to-65b-ipo-expected-th]]
+**Related:** [[2026-06-21-openai-and-anthropic-ipos-approaching-1t-while-both-remain-u]] · [[2026-12-06-wall-street-split-on-whether-newly-public-anthropic-will-gen]] · [[2026-05-18-anthropic-valuation-reaches-930b-in-secondary-trades-openai]] · [[2026-11-12-openai-settles-for-15-billion-at-1-25-trillion-as-anthropic]]
 <!-- graph:end -->

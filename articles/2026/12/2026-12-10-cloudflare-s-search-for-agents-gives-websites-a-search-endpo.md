@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-15-cloudflare-and-openai-partner-to-improve-ai-discovery
 - 2026-08-17-cloudways-launches-managed-ai-agents-with-openclaw-and-herme
 - 2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage
 - 2026-08-07-cloudflare-launches-kitesurf-a-browser-built-for-ai-agents
@@ -37,5 +38,5 @@ Cloudflare has introduced Search for Agents, a toggle that indexes a website wit
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-17-cloudways-launches-managed-ai-agents-with-openclaw-and-herme]] · [[2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage]] · [[2026-08-07-cloudflare-launches-kitesurf-a-browser-built-for-ai-agents]] · [[2026-08-05-cloudflare-gives-ai-agents-an-identity-and-a-wallet-with-clo]]
+**Related:** [[2026-10-15-cloudflare-and-openai-partner-to-improve-ai-discovery]] · [[2026-08-17-cloudways-launches-managed-ai-agents-with-openclaw-and-herme]] · [[2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage]] · [[2026-08-07-cloudflare-launches-kitesurf-a-browser-built-for-ai-agents]] · [[2026-08-05-cloudflare-gives-ai-agents-an-identity-and-a-wallet-with-clo]]
 <!-- graph:end -->

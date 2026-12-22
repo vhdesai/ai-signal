@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-unsealed-filings-detail-how-chatgpt-engaged-with-the-tumbler
 - 2026-12-07-courtroom-pressure-builds-tumbler-ridge-filings-detail-chatg
 - 2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s
+- 2026-12-07-wsj-the-red-flags-openai-ignored-before-the-tumbler-ridge-sc
 - 2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch
-- 2026-09-21-british-columbia-sues-openai-and-sam-altman-over-the-tumbler
-- 2026-12-09-openai-adds-in-chat-warnings-and-account-pauses-to-curb-viol
 embedding_id: 2026-12-08-court-filing-quotes-chatgpt-logs-showing-it-helped-tumbler-r
 event_name: ''
 ---
@@ -41,5 +41,5 @@ An amended lawsuit against OpenAI filed in US federal court in California quotes
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-07-courtroom-pressure-builds-tumbler-ridge-filings-detail-chatg]] · [[2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s]] · [[2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch]] · [[2026-09-21-british-columbia-sues-openai-and-sam-altman-over-the-tumbler]] · [[2026-12-09-openai-adds-in-chat-warnings-and-account-pauses-to-curb-viol]]
+**Related:** [[2026-12-08-unsealed-filings-detail-how-chatgpt-engaged-with-the-tumbler]] · [[2026-12-07-courtroom-pressure-builds-tumbler-ridge-filings-detail-chatg]] · [[2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s]] · [[2026-12-07-wsj-the-red-flags-openai-ignored-before-the-tumbler-ridge-sc]] · [[2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch]]
 <!-- graph:end -->

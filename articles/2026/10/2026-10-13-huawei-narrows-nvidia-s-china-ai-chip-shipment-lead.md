@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-13-nvidia-s-china-ai-chip-share-falls-as-huawei-gains
+- 2026-10-15-nvidia-s-china-ai-market-share-falls-to-34-as-huawei-gains
 - 2026-06-30-the-ap-reports-that-chinese-chipmakers-led-by-huawei-have-ov
 embedding_id: 2026-10-13-huawei-narrows-nvidia-s-china-ai-chip-shipment-lead
 event_name: ''
@@ -38,5 +39,5 @@ Reuters reported IDC estimates showing Nvidia with 34% of China accelerator ship
 
 **Entities:** [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-13-nvidia-s-china-ai-chip-share-falls-as-huawei-gains]] · [[2026-06-30-the-ap-reports-that-chinese-chipmakers-led-by-huawei-have-ov]]
+**Related:** [[2026-10-13-nvidia-s-china-ai-chip-share-falls-as-huawei-gains]] · [[2026-10-15-nvidia-s-china-ai-market-share-falls-to-34-as-huawei-gains]] · [[2026-06-30-the-ap-reports-that-chinese-chipmakers-led-by-huawei-have-ov]]
 <!-- graph:end -->

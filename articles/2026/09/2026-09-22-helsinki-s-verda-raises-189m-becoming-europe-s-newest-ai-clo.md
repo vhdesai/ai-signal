@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-04-23-helsinki-based-verda-raises-100m-to-build-european-ai-cloud
 - 2026-06-01-ardian-and-verne-target-a-5b-500mw-ai-gigafactory-near-paris
 - 2026-08-12-openai-backed-thrive-holdings-raises-2-billion-to-bring-ai-i
+- 2026-05-26-ai-startup-funding-hits-25b-across-37-deals-in-may-lambda-ra
 embedding_id: 2026-09-22-helsinki-s-verda-raises-189m-becoming-europe-s-newest-ai-clo
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Verda, the Helsinki-founded full-stack AI cloud formerly known as DataCrunch, ra
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-22-verda-raises-189m-series-b-becomes-europe-s-newest-ai-cloud]] · [[2026-04-23-helsinki-based-verda-raises-100m-to-build-european-ai-cloud]] · [[2026-06-01-ardian-and-verne-target-a-5b-500mw-ai-gigafactory-near-paris]] · [[2026-08-12-openai-backed-thrive-holdings-raises-2-billion-to-bring-ai-i]]
+**Related:** [[2026-09-22-verda-raises-189m-series-b-becomes-europe-s-newest-ai-cloud]] · [[2026-04-23-helsinki-based-verda-raises-100m-to-build-european-ai-cloud]] · [[2026-06-01-ardian-and-verne-target-a-5b-500mw-ai-gigafactory-near-paris]] · [[2026-08-12-openai-backed-thrive-holdings-raises-2-billion-to-bring-ai-i]] · [[2026-05-26-ai-startup-funding-hits-25b-across-37-deals-in-may-lambda-ra]]
 <!-- graph:end -->

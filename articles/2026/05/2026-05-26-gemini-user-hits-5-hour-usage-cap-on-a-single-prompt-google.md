@@ -3,14 +3,14 @@ article_id: 2026-05-26-gemini-user-hits-5-hour-usage-cap-on-a-single-prompt-goog
 title: Gemini user hits 5-hour usage cap on a single prompt; Google responds
 date: '2026-05-26'
 source: Android Authority
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.androidauthority.com/
+url_canonical: https://www.androidauthority.com/
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: ef373cd29383e39063922f23421472bab86793309cff598445acbe6f52937c81
 normalized_title_hash: 40a21bc49c741cae
-canonical_url_hash: ''
+canonical_url_hash: 295608ef6a07aa8d
 tags: []
 entities:
 - Google

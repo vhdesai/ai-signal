@@ -22,8 +22,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-in-a-since-deleted-post-google-staff-said-ai-answers-are-bre
 - 2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str
-- 2026-09-25-saturday-september-26-2026
 - 2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s
 embedding_id: 2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c
 event_name: ''
@@ -38,5 +38,5 @@ The Information predicts that the sell-off in enterprise software driven by fear
 
 **Entities:** [[Adobe]] · [[Google]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str]] · [[2026-09-25-saturday-september-26-2026]] · [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s]]
+**Related:** [[2026-12-21-in-a-since-deleted-post-google-staff-said-ai-answers-are-bre]] · [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str]] · [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s]]
 <!-- graph:end -->

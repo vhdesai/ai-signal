@@ -26,8 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for
 - 2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci
+- 2026-11-11-google-launches-gemini-decisions-api-with-gemini-decision-1
+- 2026-12-15-google-releases-gemini-decision-2-which-ties-for-first-on-th
 - 2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha
-- 2026-12-15-google-and-nvidia-launch-decision-models-that-score-options
 embedding_id: 2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Gemini Decision 1 is designed for bounded choices such as tool selection, policy
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for]] · [[2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci]] · [[2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha]] · [[2026-12-15-google-and-nvidia-launch-decision-models-that-score-options]]
+**Related:** [[2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for]] · [[2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci]] · [[2026-11-11-google-launches-gemini-decisions-api-with-gemini-decision-1]] · [[2026-12-15-google-releases-gemini-decision-2-which-ties-for-first-on-th]] · [[2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha]]
 <!-- graph:end -->

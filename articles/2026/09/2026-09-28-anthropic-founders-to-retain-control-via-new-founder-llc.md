@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-a-nasda
 - 2026-09-24-anthropic-seeks-palantir-style-voting-control-for-its-seven
 - 2026-11-01-anthropic-s-s-1-locks-in-founder-control-and-unusual-equity
-- 2026-11-01-november-1-2026-pitchbook
+- 2026-09-25-anthropic-s-founders-move-to-lock-in-50-1-voting-control-ahe
 embedding_id: 2026-09-28-anthropic-founders-to-retain-control-via-new-founder-llc
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The IPO filing reveals a Founder LLC comprising Anthropic’s seven co-founders,
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-a-nasda]] · [[2026-09-24-anthropic-seeks-palantir-style-voting-control-for-its-seven]] · [[2026-11-01-anthropic-s-s-1-locks-in-founder-control-and-unusual-equity]] · [[2026-11-01-november-1-2026-pitchbook]]
+**Related:** [[2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-a-nasda]] · [[2026-09-24-anthropic-seeks-palantir-style-voting-control-for-its-seven]] · [[2026-11-01-anthropic-s-s-1-locks-in-founder-control-and-unusual-equity]] · [[2026-09-25-anthropic-s-founders-move-to-lock-in-50-1-voting-control-ahe]]
 <!-- graph:end -->

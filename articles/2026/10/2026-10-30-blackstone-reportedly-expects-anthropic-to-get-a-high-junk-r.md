@@ -21,7 +21,7 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-30-anthropic-s-financing-stack-shows-strain-an-expected-junk-ra
+canonical_article_id: 2026-10-30-anthropic-expected-to-get-a-high-junk-credit-rating-after-it
 related_article_ids: []
 embedding_id: 2026-10-30-blackstone-reportedly-expects-anthropic-to-get-a-high-junk-r
 event_name: ''
@@ -36,5 +36,5 @@ Citing the Financial Times, TechCrunch reports that Blackstone, the anchor inves
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-10-30-anthropic-s-financing-stack-shows-strain-an-expected-junk-ra]]
+**Canonical:** [[2026-10-30-anthropic-expected-to-get-a-high-junk-credit-rating-after-it]]
 <!-- graph:end -->

@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-automattic-launches-spacefast-to-host-vibe-coded-apps
 - 2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal
 - 2026-04-04-cursor-shipped-a-complete-redesign-centering-the-product-aro
 - 2026-07-10-openai-launches-chatgpt-work-an-autonomous-cross-app-work-ag
@@ -35,5 +36,5 @@ The WordPress.com owner's new service provides the backend that AI-built apps ne
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal]] · [[2026-04-04-cursor-shipped-a-complete-redesign-centering-the-product-aro]] · [[2026-07-10-openai-launches-chatgpt-work-an-autonomous-cross-app-work-ag]]
+**Related:** [[2026-11-09-automattic-launches-spacefast-to-host-vibe-coded-apps]] · [[2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal]] · [[2026-04-04-cursor-shipped-a-complete-redesign-centering-the-product-aro]] · [[2026-07-10-openai-launches-chatgpt-work-an-autonomous-cross-app-work-ag]]
 <!-- graph:end -->

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-28-elevenlabs-releases-eleven-v4-and-v4-turbo-adding-90-languag
 - 2026-08-09-nvidia-releases-nemotronlabs-voicechat-11b-an-open-full-dupl
 - 2026-09-30-elevenlabs-doubles-its-valuation-to-22b-in-a-300m-employee-t
-- 2026-09-24-alibaba-ships-qwen-audio-3-1-and-cuts-voice-api-prices-by-up
+- 2026-11-13-elevenlabs-previews-elevenai-a-team-app-for-meeting-notes-di
 embedding_id: 2026-09-28-elevenlabs-releases-eleven-v4-and-v4-turbo
 event_name: ''
 ---
@@ -37,5 +37,5 @@ ElevenLabs launched Eleven v4, built on a new architecture for expressive speech
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-28-elevenlabs-releases-eleven-v4-and-v4-turbo-adding-90-languag]] · [[2026-08-09-nvidia-releases-nemotronlabs-voicechat-11b-an-open-full-dupl]] · [[2026-09-30-elevenlabs-doubles-its-valuation-to-22b-in-a-300m-employee-t]] · [[2026-09-24-alibaba-ships-qwen-audio-3-1-and-cuts-voice-api-prices-by-up]]
+**Related:** [[2026-09-28-elevenlabs-releases-eleven-v4-and-v4-turbo-adding-90-languag]] · [[2026-08-09-nvidia-releases-nemotronlabs-voicechat-11b-an-open-full-dupl]] · [[2026-09-30-elevenlabs-doubles-its-valuation-to-22b-in-a-300m-employee-t]] · [[2026-11-13-elevenlabs-previews-elevenai-a-team-app-for-meeting-notes-di]]
 <!-- graph:end -->

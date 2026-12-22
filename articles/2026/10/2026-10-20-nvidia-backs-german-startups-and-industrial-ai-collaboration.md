@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-19-germany-and-nvidia-sign-an-industrial-ai-initiative
 - 2026-04-20-nvidia-april-20-2026-at-hannover-messe-nvidia-announced-a-sw
 - 2026-06-17-nvidia-advances-france-s-national-ai-factory-infrastructure
 - 2026-06-22-europe-unveils-a-record-35-new-nvidia-ai-supercomputers
-- 2026-09-26-nvidia-commits-to-morocco-for-two-african-ai-compute-project
 embedding_id: 2026-10-20-nvidia-backs-german-startups-and-industrial-ai-collaboration
 event_name: ''
 ---
@@ -40,5 +40,5 @@ CNBC reports Nvidia named four German startups for investment and signed an indu
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-04-20-nvidia-april-20-2026-at-hannover-messe-nvidia-announced-a-sw]] · [[2026-06-17-nvidia-advances-france-s-national-ai-factory-infrastructure]] · [[2026-06-22-europe-unveils-a-record-35-new-nvidia-ai-supercomputers]] · [[2026-09-26-nvidia-commits-to-morocco-for-two-african-ai-compute-project]]
+**Related:** [[2026-10-19-germany-and-nvidia-sign-an-industrial-ai-initiative]] · [[2026-04-20-nvidia-april-20-2026-at-hannover-messe-nvidia-announced-a-sw]] · [[2026-06-17-nvidia-advances-france-s-national-ai-factory-infrastructure]] · [[2026-06-22-europe-unveils-a-record-35-new-nvidia-ai-supercomputers]]
 <!-- graph:end -->

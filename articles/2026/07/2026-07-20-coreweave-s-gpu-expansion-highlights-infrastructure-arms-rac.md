@@ -21,7 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-19-october-20-2026-the-information
+- 2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru
 - 2026-10-20-financingcredit-riskcoreweave-s-debt-puts-ai-infrastructure
 - 2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge
 - 2026-08-21-gpu-neocloud-comparison-ranks-providers-by-pricing-and-contr
@@ -38,5 +38,5 @@ PitchBook flagged CoreWeave's latest GPU-related move as part of a broader capit
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-19-october-20-2026-the-information]] · [[2026-10-20-financingcredit-riskcoreweave-s-debt-puts-ai-infrastructure]] · [[2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge]] · [[2026-08-21-gpu-neocloud-comparison-ranks-providers-by-pricing-and-contr]] · [[2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n]]
+**Related:** [[2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru]] · [[2026-10-20-financingcredit-riskcoreweave-s-debt-puts-ai-infrastructure]] · [[2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge]] · [[2026-08-21-gpu-neocloud-comparison-ranks-providers-by-pricing-and-contr]] · [[2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n]]
 <!-- graph:end -->

@@ -19,7 +19,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant
+canonical_article_id: 2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe
 related_article_ids: []
 embedding_id: 2026-09-02-google-launches-gemini-3-8-flash-and-a-restricted-gemini-3-8
 event_name: ''
@@ -34,5 +34,5 @@ Google released Gemini 3.8 Flash, targeting coding and agentic workloads, alongs
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant]]
+**Canonical:** [[2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe]]
 <!-- graph:end -->

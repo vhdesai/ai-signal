@@ -23,12 +23,11 @@ themes:
 - company-storylines
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-10-18-oppo-partners-with-manus-to-bring-ai-agents
 related_article_ids:
 - 2026-05-14-chinese-regulators-blocked-meta-s-attempted-acquisition-of-m
 - 2026-08-12-manus-to-return-as-independent-company-as-meta-deal-unwinds
-- 2026-04-27-china-blocks-meta-s-2b-acquisition-of-ai-agent-startup-manus
 embedding_id: 2026-10-18-oppo-partners-with-manus-to-bring-ai-agents-to-devices
 event_name: ''
 ---
@@ -42,5 +41,6 @@ OPPO is partnering with Manus to bring AI agents into its device ecosystem. The 
 
 **Entities:** [[Alibaba]] · [[Apple]] · [[Huawei]] · [[Meta]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-14-chinese-regulators-blocked-meta-s-attempted-acquisition-of-m]] · [[2026-08-12-manus-to-return-as-independent-company-as-meta-deal-unwinds]] · [[2026-04-27-china-blocks-meta-s-2b-acquisition-of-ai-agent-startup-manus]]
+**Canonical:** [[2026-10-18-oppo-partners-with-manus-to-bring-ai-agents]]
+**Related:** [[2026-05-14-chinese-regulators-blocked-meta-s-attempted-acquisition-of-m]] · [[2026-08-12-manus-to-return-as-independent-company-as-meta-deal-unwinds]]
 <!-- graph:end -->

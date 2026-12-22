@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-09-16-two-more-google-deepmind-researchers-resign-over-ai-safety
 - 2026-09-16-two-more-google-deepmind-safety-researchers-resign
 - 2026-09-12-two-more-frontier-lab-safety-researchers-resign-and-both-mov
+- 2026-12-19-axios-counts-at-least-24-senior-safety-staff-who-have-left-o
 - 2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a
-- 2026-09-25-another-deepmind-researcher-quits-calls-near-term-superintel
 embedding_id: 2026-09-12-two-more-safety-researchers-leave-anthropic-and-deepmind-for
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Joe Benton, former lead of Anthropic's Scalable Oversight team, and Google DeepM
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-16-two-more-google-deepmind-researchers-resign-over-ai-safety]] · [[2026-09-16-two-more-google-deepmind-safety-researchers-resign]] · [[2026-09-12-two-more-frontier-lab-safety-researchers-resign-and-both-mov]] · [[2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a]] · [[2026-09-25-another-deepmind-researcher-quits-calls-near-term-superintel]]
+**Related:** [[2026-09-16-two-more-google-deepmind-researchers-resign-over-ai-safety]] · [[2026-09-16-two-more-google-deepmind-safety-researchers-resign]] · [[2026-09-12-two-more-frontier-lab-safety-researchers-resign-and-both-mov]] · [[2026-12-19-axios-counts-at-least-24-senior-safety-staff-who-have-left-o]] · [[2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a]]
 <!-- graph:end -->

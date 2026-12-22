@@ -24,8 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in
 - 2026-04-23-huawei-commits-11-7b-to-autonomous-driving-ai-compute-build
-- 2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de
-- 2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a
+- 2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro
 embedding_id: 2026-12-10-huawei-ascend-partners-crowd-china-telecom-and-china-mobile
 event_name: ''
 ---
@@ -39,5 +38,5 @@ China Telecom and China Mobile have launched back-to-back AI supernode procureme
 
 **Entities:** [[Huawei]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in]] · [[2026-04-23-huawei-commits-11-7b-to-autonomous-driving-ai-compute-build]] · [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de]] · [[2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a]]
+**Related:** [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in]] · [[2026-04-23-huawei-commits-11-7b-to-autonomous-driving-ai-compute-build]] · [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro]]
 <!-- graph:end -->

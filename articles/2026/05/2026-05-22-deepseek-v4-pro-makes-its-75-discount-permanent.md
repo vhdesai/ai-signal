@@ -2,7 +2,7 @@
 article_id: 2026-05-22-deepseek-v4-pro-makes-its-75-discount-permanent
 title: DeepSeek V4-Pro makes its 75% discount permanent
 date: '2026-05-22'
-source: 'Source: Codersera / Tech Times'
+source: Codersera / Tech Times
 url_original: null
 url_canonical: null
 url_status: missing

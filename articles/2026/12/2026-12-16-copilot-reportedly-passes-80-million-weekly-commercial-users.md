@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-15-microsoft-copilot-passes-80-million-weekly-commercial-users
 - 2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly
 - 2026-07-30-microsoft-profit-jumps-31-as-azure-growth-accelerates-and-co
+- 2026-12-18-the-information-paid-microsoft-365-copilot-seat-growth-slowe
 - 2026-12-09-microsoft-says-large-copilot-deployments-rose-eightfold-as-a
-- 2026-07-30-microsoft-365-copilot-paid-subscriptions-double-to-30-millio
-- 2026-12-17-microsoft-365-copilot-paid-seat-growth-slowed-sharply-as-com
 embedding_id: 2026-12-16-copilot-reportedly-passes-80-million-weekly-commercial-users
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft's Copilot has passed 80 million weekly commercial users, more than dou
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly]] · [[2026-07-30-microsoft-profit-jumps-31-as-azure-growth-accelerates-and-co]] · [[2026-12-09-microsoft-says-large-copilot-deployments-rose-eightfold-as-a]] · [[2026-07-30-microsoft-365-copilot-paid-subscriptions-double-to-30-millio]] · [[2026-12-17-microsoft-365-copilot-paid-seat-growth-slowed-sharply-as-com]]
+**Related:** [[2026-12-15-microsoft-copilot-passes-80-million-weekly-commercial-users]] · [[2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly]] · [[2026-07-30-microsoft-profit-jumps-31-as-azure-growth-accelerates-and-co]] · [[2026-12-18-the-information-paid-microsoft-365-copilot-seat-growth-slowe]] · [[2026-12-09-microsoft-says-large-copilot-deployments-rose-eightfold-as-a]]
 <!-- graph:end -->

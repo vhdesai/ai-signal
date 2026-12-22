@@ -27,6 +27,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-23-huang-s-return-sparks-a-1-trillion-nvidia-rally-that-is-alre
 - 2026-12-18-nvidia-proposes-owning-its-overseas-servers-and-taking-the-f
+- 2026-07-05-nvidia-is-up-about-5-year-to-date-versus-10-for-the-s-p-500
 embedding_id: 2026-12-17-nvidia-jumps-about-12-its-best-day-since-november-as-markets
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Nvidia added roughly $350 billion in market value in a single session, its best 
 
 **Entities:** [[AMD]] · [[Anthropic]] · [[NVIDIA]] · [[Oracle]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-23-huang-s-return-sparks-a-1-trillion-nvidia-rally-that-is-alre]] · [[2026-12-18-nvidia-proposes-owning-its-overseas-servers-and-taking-the-f]]
+**Related:** [[2026-11-23-huang-s-return-sparks-a-1-trillion-nvidia-rally-that-is-alre]] · [[2026-12-18-nvidia-proposes-owning-its-overseas-servers-and-taking-the-f]] · [[2026-07-05-nvidia-is-up-about-5-year-to-date-versus-10-for-the-s-p-500]]
 <!-- graph:end -->

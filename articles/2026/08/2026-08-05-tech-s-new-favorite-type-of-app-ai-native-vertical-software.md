@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-01-how-ai-native-companies-turn-workflows-into-operating-capabi
+- 2026-09-01-openai-spotlights-how-ai-native-companies-turn-workflows-int
 - 2026-07-11-the-ai-industry-is-focused-on-agentic-ai-ai-native-software
 - 2026-05-25-enterprise-software-incumbents-face-the-next-ai-demand-test
 - 2026-08-23-legal-tech-startups-put-ai-disruption-in-a-risky-new-wrapper
-- 2026-09-30-pitchbook-software-dealmaking-goes-underground-ai-native-mul
 embedding_id: 2026-08-05-tech-s-new-favorite-type-of-app-ai-native-vertical-software
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Business Insider reports that the technology industry's latest investment thesis
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-01-how-ai-native-companies-turn-workflows-into-operating-capabi]] · [[2026-07-11-the-ai-industry-is-focused-on-agentic-ai-ai-native-software]] · [[2026-05-25-enterprise-software-incumbents-face-the-next-ai-demand-test]] · [[2026-08-23-legal-tech-startups-put-ai-disruption-in-a-risky-new-wrapper]] · [[2026-09-30-pitchbook-software-dealmaking-goes-underground-ai-native-mul]]
+**Related:** [[2026-09-01-how-ai-native-companies-turn-workflows-into-operating-capabi]] · [[2026-09-01-openai-spotlights-how-ai-native-companies-turn-workflows-int]] · [[2026-07-11-the-ai-industry-is-focused-on-agentic-ai-ai-native-software]] · [[2026-05-25-enterprise-software-incumbents-face-the-next-ai-demand-test]] · [[2026-08-23-legal-tech-startups-put-ai-disruption-in-a-risky-new-wrapper]]
 <!-- graph:end -->

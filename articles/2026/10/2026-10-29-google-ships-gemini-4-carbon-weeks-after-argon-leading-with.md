@@ -24,10 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-google-doubles-input-token-prices-for-gemini-4-carbon-and-ar
+- 2026-12-07-google-doubles-api-prices-for-gemini-4-carbon-and-argon-as-l
 - 2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access
 - 2026-11-10-google-widens-gemini-4-carbon-to-paying-api-customers-at-2-p
-- 2026-11-18-google-launches-gemini-4-neon-for-enterprise-and-agent-workl
-- 2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f
 embedding_id: 2026-10-29-google-ships-gemini-4-carbon-weeks-after-argon-leading-with
 event_name: ''
 ---
@@ -41,5 +40,5 @@ Google unveiled Gemini 4 Carbon less than a month after Gemini 4 Argon, at the s
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-google-doubles-input-token-prices-for-gemini-4-carbon-and-ar]] · [[2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access]] · [[2026-11-10-google-widens-gemini-4-carbon-to-paying-api-customers-at-2-p]] · [[2026-11-18-google-launches-gemini-4-neon-for-enterprise-and-agent-workl]] · [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]]
+**Related:** [[2026-12-08-google-doubles-input-token-prices-for-gemini-4-carbon-and-ar]] · [[2026-12-07-google-doubles-api-prices-for-gemini-4-carbon-and-argon-as-l]] · [[2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access]] · [[2026-11-10-google-widens-gemini-4-carbon-to-paying-api-customers-at-2-p]]
 <!-- graph:end -->

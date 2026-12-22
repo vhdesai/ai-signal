@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-11-databricks-turns-genie-into-an-always-on-business-agent-as-t
+- 2026-11-11-databricks-turns-genie-into-an-always-on-agent-for-business
 - 2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign
 - 2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent
-- 2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and
-- 2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc
+- 2026-12-16-databricks-raises-4b-at-a-236b-valuation-as-its-revenue-run
 embedding_id: 2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Databricks unveiled an updated Genie agent that runs long, multistep jobs unsupe
 
 **Entities:** [[Databricks]] · [[Microsoft]] · [[Salesforce]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-11-databricks-turns-genie-into-an-always-on-business-agent-as-t]] · [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent]] · [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and]] · [[2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc]]
+**Related:** [[2026-11-11-databricks-turns-genie-into-an-always-on-business-agent-as-t]] · [[2026-11-11-databricks-turns-genie-into-an-always-on-agent-for-business]] · [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent]] · [[2026-12-16-databricks-raises-4b-at-a-236b-valuation-as-its-revenue-run]]
 <!-- graph:end -->

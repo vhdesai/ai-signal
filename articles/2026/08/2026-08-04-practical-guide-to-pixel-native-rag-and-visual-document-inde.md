@@ -3,14 +3,14 @@ article_id: 2026-08-04-practical-guide-to-pixel-native-rag-and-visual-document-i
 title: Practical guide to pixel-native RAG and visual document indexing
 date: '2026-08-04'
 source: MarkTechPost · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.marktechpost.com/2026/08/04/pixel-native-rag-a-practical-guide-to-visual-document-indexing/
+url_canonical: https://www.marktechpost.com/2026/08/04/pixel-native-rag-a-practical-guide-to-visual-document-indexing/
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: d6ddf3c7b5910242679c0e9cb2b58aeabb9bef694049a63c532456b77908d482
 normalized_title_hash: b562625344b462be
-canonical_url_hash: ''
+canonical_url_hash: 0d57d34619a69a6f
 tags: []
 entities: []
 themes:

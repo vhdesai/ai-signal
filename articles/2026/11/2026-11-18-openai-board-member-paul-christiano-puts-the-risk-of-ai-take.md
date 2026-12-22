@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-10-openai-board-member-says-lab-is-not-on-track-to-reduce-catas
 - 2026-09-09-openai-appoints-paul-christiano-to-foundation-board-and-safe
 - 2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan
-- 2026-07-14-subject-daily-ai-news-digest-july-14-2026
+- 2026-11-24-uk-cyber-agency-sees-a-marked-rise-in-ai-driven-attacks-as-p
 embedding_id: 2026-11-18-openai-board-member-paul-christiano-puts-the-risk-of-ai-take
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Paul Christiano, who sits on the board of the OpenAI Foundation, told podcaster 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-18-openai-director-paul-christiano-now-puts-the-risk-of-ai-take]] · [[2026-09-10-openai-board-member-says-lab-is-not-on-track-to-reduce-catas]] · [[2026-09-09-openai-appoints-paul-christiano-to-foundation-board-and-safe]] · [[2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]]
+**Related:** [[2026-11-18-openai-director-paul-christiano-now-puts-the-risk-of-ai-take]] · [[2026-09-10-openai-board-member-says-lab-is-not-on-track-to-reduce-catas]] · [[2026-09-09-openai-appoints-paul-christiano-to-foundation-board-and-safe]] · [[2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan]] · [[2026-11-24-uk-cyber-agency-sees-a-marked-rise-in-ai-driven-attacks-as-p]]
 <!-- graph:end -->

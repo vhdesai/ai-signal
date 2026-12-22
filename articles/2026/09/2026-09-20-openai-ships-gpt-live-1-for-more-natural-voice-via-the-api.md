@@ -21,12 +21,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-21-openai-brings-gpt-live-1-1-to-its-api-with-cheaper-standby-b
-- 2026-07-28-openai-moves-gpt-transcribe-and-gpt-live-transcribe-to-gener
-- 2026-07-08-openai-launches-gpt-live-a-full-duplex-voice-upgrade-for-cha
+dedupe_status: duplicate
+canonical_article_id: 2026-09-20-openai-ships-gpt-live-1-for-more-natural-voice-experiences-v
+related_article_ids: []
 embedding_id: 2026-09-20-openai-ships-gpt-live-1-for-more-natural-voice-via-the-api
 event_name: ''
 ---
@@ -40,5 +37,5 @@ OpenAI released GPT-Live-1 for developers to build more natural voice experience
 
 **Entities:** [[Google]] · [[Meta]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-21-openai-brings-gpt-live-1-1-to-its-api-with-cheaper-standby-b]] · [[2026-07-28-openai-moves-gpt-transcribe-and-gpt-live-transcribe-to-gener]] · [[2026-07-08-openai-launches-gpt-live-a-full-duplex-voice-upgrade-for-cha]]
+**Canonical:** [[2026-09-20-openai-ships-gpt-live-1-for-more-natural-voice-experiences-v]]
 <!-- graph:end -->

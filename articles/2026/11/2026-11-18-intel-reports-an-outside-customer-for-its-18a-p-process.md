@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-05-18-apple-signed-a-preliminary-manufacturing-agreement-with-inte
 - 2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o
 - 2026-08-10-intel-announces-15-billion-common-stock-offering-citing-ai-d
-- 2026-10-28-october-27-2026-the-information
-- 2026-07-05-demand-signals-hold-as-china-presses-on-science-and-washingt
+- 2026-05-31-us-moves-to-halt-nvidia-and-amd-advanced-chip-shipments-to-c
+- 2026-11-18-openai-reports-model-written-optimizations-entering-chip-des
 embedding_id: 2026-11-18-intel-reports-an-outside-customer-for-its-18a-p-process
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Intel CEO Lip-Bu Tan said the company signed its first outside customer for its 
 
 **Entities:** [[Intel]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-18-apple-signed-a-preliminary-manufacturing-agreement-with-inte]] · [[2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o]] · [[2026-08-10-intel-announces-15-billion-common-stock-offering-citing-ai-d]] · [[2026-10-28-october-27-2026-the-information]] · [[2026-07-05-demand-signals-hold-as-china-presses-on-science-and-washingt]]
+**Related:** [[2026-05-18-apple-signed-a-preliminary-manufacturing-agreement-with-inte]] · [[2026-10-12-hyperscalers-growth-hinges-on-how-fast-they-can-ship-their-o]] · [[2026-08-10-intel-announces-15-billion-common-stock-offering-citing-ai-d]] · [[2026-05-31-us-moves-to-halt-nvidia-and-amd-advanced-chip-shipments-to-c]] · [[2026-11-18-openai-reports-model-written-optimizations-entering-chip-des]]
 <!-- graph:end -->

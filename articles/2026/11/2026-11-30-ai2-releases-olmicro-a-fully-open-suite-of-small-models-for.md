@@ -23,7 +23,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-04-13-stanford-ai-index-world-ai-compute-grows-3-3-per-year-traini
 - 2026-06-26-epoch-ai-and-metr-launch-mirrorcode-a-long-horizon-coding-be
-- 2026-11-13-ai2-s-xybench-finds-leading-models-rarely-correct-users-mist
 - 2026-05-03-openai-releases-gpt-5-5-biggest-single-jump-in-usefulness-ho
 embedding_id: 2026-11-30-ai2-releases-olmicro-a-fully-open-suite-of-small-models-for
 event_name: ''
@@ -37,5 +36,5 @@ The Allen Institute for AI released five fully open base models from 275 million
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-13-stanford-ai-index-world-ai-compute-grows-3-3-per-year-traini]] · [[2026-06-26-epoch-ai-and-metr-launch-mirrorcode-a-long-horizon-coding-be]] · [[2026-11-13-ai2-s-xybench-finds-leading-models-rarely-correct-users-mist]] · [[2026-05-03-openai-releases-gpt-5-5-biggest-single-jump-in-usefulness-ho]]
+**Related:** [[2026-04-13-stanford-ai-index-world-ai-compute-grows-3-3-per-year-traini]] · [[2026-06-26-epoch-ai-and-metr-launch-mirrorcode-a-long-horizon-coding-be]] · [[2026-05-03-openai-releases-gpt-5-5-biggest-single-jump-in-usefulness-ho]]
 <!-- graph:end -->

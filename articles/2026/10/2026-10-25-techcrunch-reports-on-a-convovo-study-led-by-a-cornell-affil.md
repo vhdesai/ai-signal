@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at
 - 2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod
 - 2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m
-- 2026-10-24-forced-to-pick-grok-s-ai-model-chooses-republicans-openai-s
 embedding_id: 2026-10-25-techcrunch-reports-on-a-convovo-study-led-by-a-cornell-affil
 event_name: ''
 ---
@@ -37,5 +36,5 @@ TechCrunch reports on a Convovo study led by a Cornell-affiliated researcher exa
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-24-cross-model-political-preference-findings-raise-governance-a]] · [[2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at]] · [[2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod]] · [[2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m]] · [[2026-10-24-forced-to-pick-grok-s-ai-model-chooses-republicans-openai-s]]
+**Related:** [[2026-10-24-cross-model-political-preference-findings-raise-governance-a]] · [[2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at]] · [[2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod]] · [[2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m]]
 <!-- graph:end -->

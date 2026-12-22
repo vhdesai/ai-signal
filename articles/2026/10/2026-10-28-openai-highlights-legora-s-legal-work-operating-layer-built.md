@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-28-openai-spotlights-legora-as-an-agentic-legal-work-operating
 - 2026-07-14-openai-publishes-chatgpt-work-playbooks-for-data-science-and
 - 2026-06-02-openai-codex-expands-beyond-coding-to-knowledge-workers
 embedding_id: 2026-10-28-openai-highlights-legora-s-legal-work-operating-layer-built
@@ -36,5 +37,5 @@ OpenAI profiles Legora as a legal workflow platform using OpenAI models for cont
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-14-openai-publishes-chatgpt-work-playbooks-for-data-science-and]] · [[2026-06-02-openai-codex-expands-beyond-coding-to-knowledge-workers]]
+**Related:** [[2026-10-28-openai-spotlights-legora-as-an-agentic-legal-work-operating]] · [[2026-07-14-openai-publishes-chatgpt-work-playbooks-for-data-science-and]] · [[2026-06-02-openai-codex-expands-beyond-coding-to-knowledge-workers]]
 <!-- graph:end -->

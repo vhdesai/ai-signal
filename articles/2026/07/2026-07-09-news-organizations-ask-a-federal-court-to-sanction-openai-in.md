@@ -3,14 +3,14 @@ article_id: 2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai
 title: News organizations ask a federal court to sanction OpenAI in copyright case
 date: '2026-07-09'
 source: 'Source: UPI'
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.upi.com/Top_News/US/2026/07/09/news-organizations-file-sanctions-openai-copyright-infringement/5221783621572/
+url_canonical: https://www.upi.com/Top_News/US/2026/07/09/news-organizations-file-sanctions-openai-copyright-infringement/5221783621572/
+url_status: found
 digest_source: digests\raw\2026-07-10_060949_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: fd298c32c350beddf5739fe5c72128c5c9e0310de1813b9ac12287c17ef79c13
 normalized_title_hash: 57b9c23c9642b13f
-canonical_url_hash: ''
+canonical_url_hash: 12ce1abd8badc3c7
 tags:
 - Breaking
 entities:
@@ -42,8 +42,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-09-news-organizations-ask-federal-court-to-sanction-openai-in-c
 - 2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training
+- 2026-12-18-newsweek-files-a-proposed-class-action-against-openai-over-a
 - 2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright
-- 2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai
 embedding_id: 2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in
 event_name: ''
 ---
@@ -57,5 +57,5 @@ A coalition of 17 news organizations — including The New York Times, New York 
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-07-09-news-organizations-ask-federal-court-to-sanction-openai-in-c]] · [[2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training]] · [[2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright]] · [[2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai]]
+**Related:** [[2026-07-09-news-organizations-ask-federal-court-to-sanction-openai-in-c]] · [[2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training]] · [[2026-12-18-newsweek-files-a-proposed-class-action-against-openai-over-a]] · [[2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright]]
 <!-- graph:end -->

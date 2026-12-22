@@ -19,14 +19,10 @@ themes:
 - company-storylines
 - company-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-10-31-openai-cuts-its-funding-target-to-20b-and-has-secured-11b-so
 related_article_ids:
-- 2026-10-31-openai-cuts-its-round-to-20-billion-after-raising-less-than
-- 2026-10-31-openai-s-latest-round-reportedly-falls-well-short-of-its-30
-- 2026-11-01-citing-the-financial-times-and-the-wall-street-journal-techc
-- 2026-10-31-openai-reportedly-lowers-its-funding-target-to-20-billion-af
-- 2026-11-06-openai-raises-11-billion-at-a-1-25-trillion-valuation-well-b
+- 2026-10-31-openai-raises-less-than-half-of-its-30-billion-funding-targe
 embedding_id: 2026-10-31-openai-cuts-its-round-target-to-20-billion-after-raising-abo
 event_name: ''
 ---
@@ -40,5 +36,6 @@ The Wall Street Journal reports OpenAI has raised less than half of the $30 bill
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-10-31-openai-cuts-its-round-to-20-billion-after-raising-less-than]] · [[2026-10-31-openai-s-latest-round-reportedly-falls-well-short-of-its-30]] · [[2026-11-01-citing-the-financial-times-and-the-wall-street-journal-techc]] · [[2026-10-31-openai-reportedly-lowers-its-funding-target-to-20-billion-af]] · [[2026-11-06-openai-raises-11-billion-at-a-1-25-trillion-valuation-well-b]]
+**Canonical:** [[2026-10-31-openai-cuts-its-funding-target-to-20b-and-has-secured-11b-so]]
+**Related:** [[2026-10-31-openai-raises-less-than-half-of-its-30-billion-funding-targe]]
 <!-- graph:end -->

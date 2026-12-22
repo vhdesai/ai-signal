@@ -17,14 +17,9 @@ entities: []
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-12-new-mit-explores-more-data-efficient-training-for-climate-em
-- 2026-11-12-new-research-could-lead-to-faster-trustworthy-ai-models-for
-- 2026-11-12-mit-explores-more-data-efficient-training-for-ai-climate-emu
-- 2026-10-18-mit-researchers-improve-weather-forecasts-two-to-six-weeks-o
-- 2026-09-18-mit-researchers-map-extreme-weather-risks-and-build-ai-tools
+dedupe_status: duplicate
+canonical_article_id: 2026-11-12-mit-technique-builds-faster-more-trustworthy-ai-climate-emul
+related_article_ids: []
 embedding_id: 2026-11-12-mit-trains-faster-more-trustworthy-ai-climate-emulators-with
 event_name: ''
 ---
@@ -37,5 +32,5 @@ MIT researchers developed a training method that uses a small set of optimized s
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-12-new-mit-explores-more-data-efficient-training-for-climate-em]] · [[2026-11-12-new-research-could-lead-to-faster-trustworthy-ai-models-for]] · [[2026-11-12-mit-explores-more-data-efficient-training-for-ai-climate-emu]] · [[2026-10-18-mit-researchers-improve-weather-forecasts-two-to-six-weeks-o]] · [[2026-09-18-mit-researchers-map-extreme-weather-risks-and-build-ai-tools]]
+**Canonical:** [[2026-11-12-mit-technique-builds-faster-more-trustworthy-ai-climate-emul]]
 <!-- graph:end -->

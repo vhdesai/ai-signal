@@ -34,10 +34,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-03-31-nvidia-invests-2b-in-marvell-launches-nvlink-fusion-for-ai-i
-- 2026-07-28-nvidia-anchors-a-750b-compute-frenzy-as-opus-5-and-kimi-k3-r
-- 2026-08-11-daily-ai-news-digest-august-12-2026
-- 2026-11-23-november-24-2026-axios
 - 2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i
+- 2026-07-11-nvidia-remains-central-to-ai-infrastructure-demand-for-gpus
+- 2026-07-12-openai-launched-gpt-5-6-sol-terra-luna-gpt-live-voice-model
+- 2026-09-30-nvidia-physis-lang-self-evolving-physical-language-beats-goo
 embedding_id: 2026-03-31-openai-president-greg-brockman-declared-on-the-big-technolog
 event_name: ''
 ---
@@ -51,5 +51,5 @@ Nvidia Invests $2B in Marvell, Launches NVLink Fusion — Opens AI Ecosystem to 
 
 **Entities:** [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-03-31-nvidia-invests-2b-in-marvell-launches-nvlink-fusion-for-ai-i]] · [[2026-07-28-nvidia-anchors-a-750b-compute-frenzy-as-opus-5-and-kimi-k3-r]] · [[2026-08-11-daily-ai-news-digest-august-12-2026]] · [[2026-11-23-november-24-2026-axios]] · [[2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i]]
+**Related:** [[2026-03-31-nvidia-invests-2b-in-marvell-launches-nvlink-fusion-for-ai-i]] · [[2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i]] · [[2026-07-11-nvidia-remains-central-to-ai-infrastructure-demand-for-gpus]] · [[2026-07-12-openai-launched-gpt-5-6-sol-terra-luna-gpt-live-voice-model]] · [[2026-09-30-nvidia-physis-lang-self-evolving-physical-language-beats-goo]]
 <!-- graph:end -->

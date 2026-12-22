@@ -30,8 +30,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf
+- 2026-11-12-nonprofits-sue-openai-google-anthropic-meta-and-spacex-s-ai
 - 2026-11-12-nonprofits-sue-anthropic-google-meta-openai-and-spacex-s-ai
-- 2026-11-12-pressure-on-frontier-ai-broadens-nonprofits-sue-to-halt-new
 embedding_id: 2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin
 event_name: ''
 ---
@@ -45,5 +45,5 @@ The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire su
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf]] · [[2026-11-12-nonprofits-sue-anthropic-google-meta-openai-and-spacex-s-ai]] · [[2026-11-12-pressure-on-frontier-ai-broadens-nonprofits-sue-to-halt-new]]
+**Related:** [[2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf]] · [[2026-11-12-nonprofits-sue-openai-google-anthropic-meta-and-spacex-s-ai]] · [[2026-11-12-nonprofits-sue-anthropic-google-meta-openai-and-spacex-s-ai]]
 <!-- graph:end -->

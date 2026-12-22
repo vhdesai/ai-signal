@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-03-this-investment-highlights-how-ai-infrastructure-demand-is-n
 - 2026-08-10-discovered-materials-raises-seed-funding-to-use-ai-for-coole
 - 2026-08-10-discovered-materials-applies-ai-to-the-search-for-cooler-run
-- 2026-08-10-discovered-materials-raises-9m-to-use-ai-agent-swarms-for-co
+- 2026-10-06-applied-materials-and-intel-collaborate-on-ai-driven-chipmak
 embedding_id: 2026-08-03-cuspai-illustrates-how-capital-is-spreading-into-the-physica
 event_name: ''
 ---
@@ -37,5 +37,5 @@ CuspAI illustrates how capital is spreading into the physical-materials layer th
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-13-applied-materials-and-lam-research-emerge-as-less-obvious-ai]] · [[2026-08-03-this-investment-highlights-how-ai-infrastructure-demand-is-n]] · [[2026-08-10-discovered-materials-raises-seed-funding-to-use-ai-for-coole]] · [[2026-08-10-discovered-materials-applies-ai-to-the-search-for-cooler-run]] · [[2026-08-10-discovered-materials-raises-9m-to-use-ai-agent-swarms-for-co]]
+**Related:** [[2026-10-13-applied-materials-and-lam-research-emerge-as-less-obvious-ai]] · [[2026-08-03-this-investment-highlights-how-ai-infrastructure-demand-is-n]] · [[2026-08-10-discovered-materials-raises-seed-funding-to-use-ai-for-coole]] · [[2026-08-10-discovered-materials-applies-ai-to-the-search-for-cooler-run]] · [[2026-10-06-applied-materials-and-intel-collaborate-on-ai-driven-chipmak]]
 <!-- graph:end -->

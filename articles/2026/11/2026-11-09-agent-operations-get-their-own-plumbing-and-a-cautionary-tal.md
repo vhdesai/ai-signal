@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-09-november-9-2026-marktechpost
+- 2026-11-09-agent-operations-get-their-own-plumbing-plus-a-cautionary-ta
+- 2026-11-09-automattic-launches-spacefast-to-host-vibe-coded-apps
 - 2026-11-09-automattic-launches-spacefast-to-host-and-deploy-apps-built
 - 2026-11-09-reason-machines-open-sources-aspen-a-git-server-built-for-he
 - 2026-11-09-founder-s-test-of-openai-s-dot-agent-sent-about-300-emails-t
-- 2026-09-21-google-open-sources-ax-an-agentic-orchestrator-for-kubernete
 embedding_id: 2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Automattic launched Spacefast, which supplies databases, authentication, file up
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-november-9-2026-marktechpost]] · [[2026-11-09-automattic-launches-spacefast-to-host-and-deploy-apps-built]] · [[2026-11-09-reason-machines-open-sources-aspen-a-git-server-built-for-he]] · [[2026-11-09-founder-s-test-of-openai-s-dot-agent-sent-about-300-emails-t]] · [[2026-09-21-google-open-sources-ax-an-agentic-orchestrator-for-kubernete]]
+**Related:** [[2026-11-09-agent-operations-get-their-own-plumbing-plus-a-cautionary-ta]] · [[2026-11-09-automattic-launches-spacefast-to-host-vibe-coded-apps]] · [[2026-11-09-automattic-launches-spacefast-to-host-and-deploy-apps-built]] · [[2026-11-09-reason-machines-open-sources-aspen-a-git-server-built-for-he]] · [[2026-11-09-founder-s-test-of-openai-s-dot-agent-sent-about-300-emails-t]]
 <!-- graph:end -->

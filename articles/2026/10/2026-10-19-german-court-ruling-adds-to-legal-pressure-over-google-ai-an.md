@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-06-19-google-to-appeal-german-ruling-holding-it-liable-for-ai-over
 - 2026-10-18-german-courts-increasingly-hold-google-liable-for-ai-overvie
 - 2026-06-10-german-court-says-google-is-responsible-for-ai-overview-clai
-- 2026-05-20-google-fights-manipulation-of-ai-search-results
+- 2026-11-03-eu-court-adviser-gemini-s-answers-may-infringe-press-publish
 embedding_id: 2026-10-19-german-court-ruling-adds-to-legal-pressure-over-google-ai-an
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Decoder reports that the Aachen Regional Court barred Google from spreading 
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-06-19-google-to-appeal-german-ruling-holding-it-liable-for-ai-over]] · [[2026-10-18-german-courts-increasingly-hold-google-liable-for-ai-overvie]] · [[2026-06-10-german-court-says-google-is-responsible-for-ai-overview-clai]] · [[2026-05-20-google-fights-manipulation-of-ai-search-results]]
+**Related:** [[2026-06-19-google-to-appeal-german-ruling-holding-it-liable-for-ai-over]] · [[2026-10-18-german-courts-increasingly-hold-google-liable-for-ai-overvie]] · [[2026-06-10-german-court-says-google-is-responsible-for-ai-overview-clai]] · [[2026-11-03-eu-court-adviser-gemini-s-answers-may-infringe-press-publish]]
 <!-- graph:end -->

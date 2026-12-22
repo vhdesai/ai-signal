@@ -25,10 +25,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-huang-admitted-to-more-affairs-with-foreign-women-in-classif
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 - 2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi
 - 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
-- 2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan-jo
 embedding_id: 2026-12-16-huang-admitted-more-foreign-affairs-in-classified-testimony
 event_name: ''
 ---
@@ -42,5 +42,5 @@ The New York Times reports that Jensen Huang told the House Intelligence Committ
 
 **Entities:** [[Intel]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan-jo]]
+**Related:** [[2026-12-16-huang-admitted-to-more-affairs-with-foreign-women-in-classif]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]]
 <!-- graph:end -->

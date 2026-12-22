@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-09-subject-daily-ai-news-digest-october-9-2026
 - 2026-10-06-subject-daily-ai-news-digest-october-6-2026
-- 2026-04-10-daily-ai-news-digest-compiled-for-vik-desai-microsoft-corp-d
 - 2026-05-20-ai-news-digest-may-20-2026
-- 2026-08-09-daily-ai-news-digest-august-10-2026
+- 2026-10-07-subject-daily-ai-news-digest-october-7-2026
+- 2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i
 embedding_id: 2026-04-02-daily-ai-news-digest
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Today: Microsoft launches its first in-house AI models, OpenAI declares "line of
 
 **Entities:** [[Microsoft]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-09-subject-daily-ai-news-digest-october-9-2026]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-04-10-daily-ai-news-digest-compiled-for-vik-desai-microsoft-corp-d]] · [[2026-05-20-ai-news-digest-may-20-2026]] · [[2026-08-09-daily-ai-news-digest-august-10-2026]]
+**Related:** [[2026-10-09-subject-daily-ai-news-digest-october-9-2026]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-05-20-ai-news-digest-may-20-2026]] · [[2026-10-07-subject-daily-ai-news-digest-october-7-2026]] · [[2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i]]
 <!-- graph:end -->

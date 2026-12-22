@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c
 - 2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as
+- 2026-12-17-lutnick-tells-the-senate-that-alice-huang-will-soon-be-indic
 - 2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg
-- 2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p
-- 2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings
+- 2026-12-21-china-vows-resolute-measures-as-the-house-votes-today-on-the
 embedding_id: 2026-12-16-state-department-cable-warned-of-industrial-scale-nvidia-chi
 event_name: ''
 ---
@@ -41,5 +41,5 @@ CBS News reports a June 2026 cable from US officials in Taiwan described at leas
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]] · [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg]] · [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p]] · [[2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings]]
+**Related:** [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]] · [[2026-12-17-lutnick-tells-the-senate-that-alice-huang-will-soon-be-indic]] · [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg]] · [[2026-12-21-china-vows-resolute-measures-as-the-house-votes-today-on-the]]
 <!-- graph:end -->

@@ -3,14 +3,14 @@ article_id: 2026-05-16-anthropic-cfo-more-than-90-of-code-at-anthropic-now-writt
 title: 'Anthropic CFO: More Than 90% of Code at Anthropic Now Written by Claude Code'
 date: '2026-05-16'
 source: 📰 The Economic Times
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropics-claude-writes-90-of-code-cfo-krishna-rao-reveals-productivity-gains/articleshow/131121594.cms
+url_canonical: https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropics-claude-writes-90-of-code-cfo-krishna-rao-reveals-productivity-gains/articleshow/131121594.cms
+url_status: found
 digest_source: digests\raw\2026-05-16_071157_Inbox_Daily AI News Digest – May 16,
   2026.md
 content_hash: b8d6f491d76aef2ab3f63918d6dfd11b71416cc167fae5b8dc748b75ed81756d
 normalized_title_hash: 8dd012626702edeb
-canonical_url_hash: ''
+canonical_url_hash: 2e2b147872e8a76c
 tags: []
 entities:
 - Anthropic

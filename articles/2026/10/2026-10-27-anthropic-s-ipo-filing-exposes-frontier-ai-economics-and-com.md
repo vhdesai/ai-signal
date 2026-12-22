@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-25-anthropic-s-expected-ipo-filing-could-reset-transparency-exp
 - 2026-05-29-anthropic-s-valuation-leap-intensifies-the-frontier-ai-ipo-r
+- 2026-10-28-anthropic-ipo-economics-spotlight-strategic-hyperscaler-upsi
 - 2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion
 - 2026-08-21-anthropic-ipo-filing-expected-to-name-ai-backlash-as-a-risk
-- 2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute
 embedding_id: 2026-10-27-anthropic-s-ipo-filing-exposes-frontier-ai-economics-and-com
 event_name: ''
 ---
@@ -40,5 +40,5 @@ PitchBook’s coverage highlights Anthropic’s filing as a rare public look int
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-10-25-anthropic-s-expected-ipo-filing-could-reset-transparency-exp]] · [[2026-05-29-anthropic-s-valuation-leap-intensifies-the-frontier-ai-ipo-r]] · [[2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion]] · [[2026-08-21-anthropic-ipo-filing-expected-to-name-ai-backlash-as-a-risk]] · [[2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute]]
+**Related:** [[2026-10-25-anthropic-s-expected-ipo-filing-could-reset-transparency-exp]] · [[2026-05-29-anthropic-s-valuation-leap-intensifies-the-frontier-ai-ipo-r]] · [[2026-10-28-anthropic-ipo-economics-spotlight-strategic-hyperscaler-upsi]] · [[2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion]] · [[2026-08-21-anthropic-ipo-filing-expected-to-name-ai-backlash-as-a-risk]]
 <!-- graph:end -->

@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-meta-s-299-muse-charm-ai-gadget-goes-on-sale
 - 2026-09-23-meta-previews-muse-charm-a-pocket-wearable-for-its-ai-agent
 - 2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag
 - 2026-09-20-vocci-ships-an-ai-meeting-notes-ring-at-249-new-form-factor
 - 2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar
-- 2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for
 embedding_id: 2026-10-08-natura-s-99-smart-ring-puts-ai-agents-on-a-finger-worn-inter
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Natura launched the $99 Interface smart ring, letting users summon AI agents wit
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-23-meta-previews-muse-charm-a-pocket-wearable-for-its-ai-agent]] · [[2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag]] · [[2026-09-20-vocci-ships-an-ai-meeting-notes-ring-at-249-new-form-factor]] · [[2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar]] · [[2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for]]
+**Related:** [[2026-12-07-meta-s-299-muse-charm-ai-gadget-goes-on-sale]] · [[2026-09-23-meta-previews-muse-charm-a-pocket-wearable-for-its-ai-agent]] · [[2026-09-25-meta-unveils-muse-charm-a-keychain-device-for-its-muse-ai-ag]] · [[2026-09-20-vocci-ships-an-ai-meeting-notes-ring-at-249-new-form-factor]] · [[2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar]]
 <!-- graph:end -->

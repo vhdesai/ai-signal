@@ -28,8 +28,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-27-anthropic-s-ipo-filing-exposes-frontier-ai-economics-and-com
 - 2026-08-13-anthropic-reportedly-weighing-2t-ipo-valuation-secondary-mar
-- 2026-11-09-november-9-2026-pitchbook
 - 2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute
+- 2026-10-28-anthropic-ipo-economics-spotlight-strategic-hyperscaler-upsi
 - 2026-11-06-frontier-lab-valuations-reset-openai-banks-11-billion-as-ant
 embedding_id: 2026-05-29-anthropic-s-valuation-leap-intensifies-the-frontier-ai-ipo-r
 event_name: ''
@@ -44,5 +44,5 @@ Multiple newsletters led with Anthropic’s new financing and valuation, portray
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-27-anthropic-s-ipo-filing-exposes-frontier-ai-economics-and-com]] · [[2026-08-13-anthropic-reportedly-weighing-2t-ipo-valuation-secondary-mar]] · [[2026-11-09-november-9-2026-pitchbook]] · [[2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute]] · [[2026-11-06-frontier-lab-valuations-reset-openai-banks-11-billion-as-ant]]
+**Related:** [[2026-10-27-anthropic-s-ipo-filing-exposes-frontier-ai-economics-and-com]] · [[2026-08-13-anthropic-reportedly-weighing-2t-ipo-valuation-secondary-mar]] · [[2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute]] · [[2026-10-28-anthropic-ipo-economics-spotlight-strategic-hyperscaler-upsi]] · [[2026-11-06-frontier-lab-valuations-reset-openai-banks-11-billion-as-ant]]
 <!-- graph:end -->

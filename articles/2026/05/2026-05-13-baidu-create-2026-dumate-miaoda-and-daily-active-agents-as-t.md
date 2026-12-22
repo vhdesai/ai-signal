@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one
+- 2026-11-12-baidu-unveils-token-exchange-marketplace-and-ernie-5-5-flash
 - 2026-11-12-baidu-launches-ernie-5-5-flash-preview-and-a-token-exchange
 - 2026-08-31-baidu-cloud-reportedly-separates-its-ai-agent-and-maas-busin
 - 2026-12-16-baidu-to-shut-down-its-wenxin-agentbuilder-platform-on-decem
-- 2026-11-12-baidu-pairs-ernie-5-5-flash-preview-with-a-wider-enterprise
 embedding_id: 2026-05-13-baidu-create-2026-dumate-miaoda-and-daily-active-agents-as-t
 event_name: ''
 ---
@@ -40,5 +40,5 @@ At its annual developer conference in Beijing, Baidu CEO Robin Li proposed "Dail
 
 **Entities:** [[Baidu]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one]] · [[2026-11-12-baidu-launches-ernie-5-5-flash-preview-and-a-token-exchange]] · [[2026-08-31-baidu-cloud-reportedly-separates-its-ai-agent-and-maas-busin]] · [[2026-12-16-baidu-to-shut-down-its-wenxin-agentbuilder-platform-on-decem]] · [[2026-11-12-baidu-pairs-ernie-5-5-flash-preview-with-a-wider-enterprise]]
+**Related:** [[2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one]] · [[2026-11-12-baidu-unveils-token-exchange-marketplace-and-ernie-5-5-flash]] · [[2026-11-12-baidu-launches-ernie-5-5-flash-preview-and-a-token-exchange]] · [[2026-08-31-baidu-cloud-reportedly-separates-its-ai-agent-and-maas-busin]] · [[2026-12-16-baidu-to-shut-down-its-wenxin-agentbuilder-platform-on-decem]]
 <!-- graph:end -->

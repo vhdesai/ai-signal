@@ -2,7 +2,7 @@
 article_id: 2026-05-23-stanford-ai-index-2026-u-s-china-model-gap-narrows-to-2-7
 title: 'Stanford AI Index 2026: U.S.–China model gap narrows to 2.7%'
 date: '2026-05-23'
-source: 'Source: Stanford HAI / IEEE Spectrum syndication'
+source: Stanford HAI / IEEE Spectrum syndication
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,8 +24,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-14-stanford-2026-ai-index-updates-u-s-china-gap-narrows-to-2-7
-- 2026-04-13-stanford-ai-index-2026-us-china-performance-gap-narrows-to-2
 - 2026-05-17-trending-stanford-ai-index-2026-us-china-lead-evaporates-ai
+- 2026-04-13-stanford-ai-index-2026-us-china-performance-gap-narrows-to-2
 embedding_id: 2026-05-23-stanford-ai-index-2026-u-s-china-model-gap-narrows-to-2-7
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The 2026 AI Index, now circulating broadly, shows U.S. and Chinese frontier mode
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-14-stanford-2026-ai-index-updates-u-s-china-gap-narrows-to-2-7]] · [[2026-04-13-stanford-ai-index-2026-us-china-performance-gap-narrows-to-2]] · [[2026-05-17-trending-stanford-ai-index-2026-us-china-lead-evaporates-ai]]
+**Related:** [[2026-05-14-stanford-2026-ai-index-updates-u-s-china-gap-narrows-to-2-7]] · [[2026-05-17-trending-stanford-ai-index-2026-us-china-lead-evaporates-ai]] · [[2026-04-13-stanford-ai-index-2026-us-china-performance-gap-narrows-to-2]]
 <!-- graph:end -->

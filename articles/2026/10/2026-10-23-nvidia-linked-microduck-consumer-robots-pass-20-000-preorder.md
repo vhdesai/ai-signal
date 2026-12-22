@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-23-nvidia-linked-microduck-robots-surge-past-20-000-preorders-a
 - 2026-04-04-for-national-robotics-week-nvidia-is-highlighting-physical-a
 - 2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re
 embedding_id: 2026-10-23-nvidia-linked-microduck-consumer-robots-pass-20-000-preorder
@@ -37,5 +38,5 @@ TechCrunch reports Microduck robot preorders exceeded 20,000 after Nvidia CEO Je
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-04-for-national-robotics-week-nvidia-is-highlighting-physical-a]] · [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re]]
+**Related:** [[2026-10-23-nvidia-linked-microduck-robots-surge-past-20-000-preorders-a]] · [[2026-04-04-for-national-robotics-week-nvidia-is-highlighting-physical-a]] · [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re]]
 <!-- graph:end -->

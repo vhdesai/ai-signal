@@ -22,13 +22,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa
-- 2026-05-18-google-i-o-eve-gemini-intelligence-android-xr-smart-glasses
-- 2026-11-05-google-makes-gemini-omni-1-2-flash-generally-available-as-th
-- 2026-06-30-google-brings-nano-banana-2-lite-and-gemini-omni-flash-to-de
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-google-s-gemini-powered-intelligent-eyewear-goes-on-sale-tak
+related_article_ids: []
 embedding_id: 2026-12-10-google-s-gemini-powered-intelligent-eyewear-goes-on-sale-thr
 event_name: ''
 ---
@@ -42,5 +38,5 @@ Google’s Intelligent Eyewear, built on Android XR with Samsung handling most o
 
 **Entities:** [[Google]] · [[Meta]] · [[Samsung]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa]] · [[2026-05-18-google-i-o-eve-gemini-intelligence-android-xr-smart-glasses]] · [[2026-11-05-google-makes-gemini-omni-1-2-flash-generally-available-as-th]] · [[2026-06-30-google-brings-nano-banana-2-lite-and-gemini-omni-flash-to-de]]
+**Canonical:** [[2026-12-10-google-s-gemini-powered-intelligent-eyewear-goes-on-sale-tak]]
 <!-- graph:end -->

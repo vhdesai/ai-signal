@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-06-llm-as-a-verifier-verification-proposed-as-a-new-scaling-axi
 - 2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar
+- 2026-05-26-cmu-and-ut-austin-detail-new-methods-for-long-context-retrie
 - 2026-05-31-fresh-arxiv-wave-centers-on-inference-efficiency-and-faithfu
 - 2026-07-07-llm-as-a-verifier-a-general-purpose-verification-framework
-- 2026-04-23-georgia-tech-and-ut-austin-release-open-benchmark-for-multi
 embedding_id: 2026-10-05-ut-austin-studies-joint-execution-and-verification-of-llm-ta
 event_name: ''
 ---
@@ -36,5 +36,5 @@ JOVE selects models and verification checks for LLM subtasks. UT Austin research
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-06-llm-as-a-verifier-verification-proposed-as-a-new-scaling-axi]] · [[2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar]] · [[2026-05-31-fresh-arxiv-wave-centers-on-inference-efficiency-and-faithfu]] · [[2026-07-07-llm-as-a-verifier-a-general-purpose-verification-framework]] · [[2026-04-23-georgia-tech-and-ut-austin-release-open-benchmark-for-multi]]
+**Related:** [[2026-07-06-llm-as-a-verifier-verification-proposed-as-a-new-scaling-axi]] · [[2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar]] · [[2026-05-26-cmu-and-ut-austin-detail-new-methods-for-long-context-retrie]] · [[2026-05-31-fresh-arxiv-wave-centers-on-inference-efficiency-and-faithfu]] · [[2026-07-07-llm-as-a-verifier-a-general-purpose-verification-framework]]
 <!-- graph:end -->

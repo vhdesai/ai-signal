@@ -23,7 +23,6 @@ related_article_ids:
 - 2026-07-31-openai-publishes-on-scientific-computing-in-the-age-of-agent
 - 2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan
 - 2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the
-- 2026-05-29-openai-brings-codex-computer-use-to-windows
 embedding_id: 2026-10-06-openai-and-ironclad-publish-work-on-computer-use-agents-for
 event_name: ''
 ---
@@ -37,5 +36,5 @@ OpenAI and Ironclad published work on training and evaluating AI agents for comp
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-31-openai-publishes-on-scientific-computing-in-the-age-of-agent]] · [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the]] · [[2026-05-29-openai-brings-codex-computer-use-to-windows]]
+**Related:** [[2026-07-31-openai-publishes-on-scientific-computing-in-the-age-of-agent]] · [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the]]
 <!-- graph:end -->

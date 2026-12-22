@@ -8,7 +8,7 @@ url_canonical: https://money.usnews.com/investing/news/articles/2026-07-08/ai-ch
 url_status: broken
 digest_source: digests\raw\2026-07-09_083415_Inbox_Fw Daily AI News Digest - July
   9, 2026.md
-content_hash: d2530bf874abf06d7076b1abd48862f99faba6aa201ce6361e0fc7d6f9525af2
+content_hash: 626c332b1dacd3091b8dbe3bdd62f2d6553b2348bbd5c35446cce50923278a72
 normalized_title_hash: 6d850162d3a0a31d
 canonical_url_hash: 4caed858629be426
 tags: []
@@ -30,7 +30,7 @@ event_name: ''
 
 # SambaNova Raises $1B at $11B Valuation; JPMorgan Named Inference Partner
 
-AI chip startup SambaNova raised $1B in a Series F led by General Atlantic at $11B valuation, with T. Rowe Price, Capital Group, BlackRock, Intel Capital, and Qatar Investment Authority. JPMorgan Chase will deploy SN40 and SN50 systems for secure on-premises inference. The round reflects conviction that inference — not training — is where AI economics are hardening. Research Breakthroughs HOT RESEARCH
+AI chip startup SambaNova raised $1B in a Series F led by General Atlantic at $11B valuation, with T. Rowe Price, Capital Group, BlackRock, Intel Capital, and Qatar Investment Authority. JPMorgan Chase will deploy SN40 and SN50 systems for secure on-premises inference. The round reflects conviction that inference — not training — is where AI economics are hardening. Research Breakthroughs RESEARCH
 
 <!-- graph:start -->
 ## Connections

@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-27-databricks-acquires-row-zero-to-accelerate-agentic-ai-strate
 - 2026-09-06-databricks-launches-context-engineer-certification-and-expan
 - 2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc
 - 2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f
 - 2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and
-- 2026-07-22-oracle-and-databricks-add-ai-native-enterprise-workflow-buil
 embedding_id: 2026-08-03-databricks-completes-panther-acquisition-to-build-security-l
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Databricks announced completion of its acquisition of Panther, an AI-native secu
 
 **Entities:** [[Databricks]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]]
-**Related:** [[2026-09-06-databricks-launches-context-engineer-certification-and-expan]] · [[2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and]] · [[2026-07-22-oracle-and-databricks-add-ai-native-enterprise-workflow-buil]]
+**Related:** [[2026-09-27-databricks-acquires-row-zero-to-accelerate-agentic-ai-strate]] · [[2026-09-06-databricks-launches-context-engineer-certification-and-expan]] · [[2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and]]
 <!-- graph:end -->

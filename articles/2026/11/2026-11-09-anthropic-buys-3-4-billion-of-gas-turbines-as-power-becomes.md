@@ -22,9 +22,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-07-november-8-2026-financial-times-via-yahoo-finance
-- 2026-11-06-november-7-2026-the-information
-- 2026-11-08-november-8-2026-financial-times-via-yahoo-finance
+- 2026-11-08-anthropic-buys-1-7-gw-of-gas-generators-for-3-4-billion-as-i
+- 2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par
 embedding_id: 2026-11-09-anthropic-buys-3-4-billion-of-gas-turbines-as-power-becomes
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Citing the Financial Times, TechCrunch reports Anthropic is buying Caterpillar g
 
 **Entities:** [[Anthropic]] · [[xAI]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-07-november-8-2026-financial-times-via-yahoo-finance]] · [[2026-11-06-november-7-2026-the-information]] · [[2026-11-08-november-8-2026-financial-times-via-yahoo-finance]]
+**Related:** [[2026-11-08-anthropic-buys-1-7-gw-of-gas-generators-for-3-4-billion-as-i]] · [[2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par]]
 <!-- graph:end -->

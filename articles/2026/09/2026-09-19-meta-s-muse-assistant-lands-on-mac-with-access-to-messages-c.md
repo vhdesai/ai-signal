@@ -17,13 +17,12 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-09-19-meta-launches-muse-for-mac-with-cross-app-file-mail-and-cale
 related_article_ids:
 - 2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions
 - 2026-11-10-meta-brings-its-muse-assistant-to-apple-watch-and-wear-os
 - 2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions
-- 2026-09-19-meta-launches-muse-for-mac-with-a-separate-agent-gating-all
 embedding_id: 2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c
 event_name: ''
 ---
@@ -37,5 +36,6 @@ Meta brought its Muse AI assistant to macOS, following iOS, Android and web rele
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-11-10-meta-brings-its-muse-assistant-to-apple-watch-and-wear-os]] · [[2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions]] · [[2026-09-19-meta-launches-muse-for-mac-with-a-separate-agent-gating-all]]
+**Canonical:** [[2026-09-19-meta-launches-muse-for-mac-with-cross-app-file-mail-and-cale]]
+**Related:** [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-11-10-meta-brings-its-muse-assistant-to-apple-watch-and-wear-os]] · [[2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions]]
 <!-- graph:end -->

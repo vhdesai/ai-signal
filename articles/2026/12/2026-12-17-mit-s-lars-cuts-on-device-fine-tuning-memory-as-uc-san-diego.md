@@ -21,10 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-models
+- 2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-ai-mode
 - 2026-12-17-uc-san-diego-s-proteinchat-answers-plain-language-questions
 - 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
-- 2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe
 embedding_id: 2026-12-17-mit-s-lars-cuts-on-device-fine-tuning-memory-as-uc-san-diego
 event_name: ''
 ---
@@ -37,5 +36,5 @@ Researchers at MIT CSAIL and Harvard developed LARS (Low-memory Activation Rank 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-models]] · [[2026-12-17-uc-san-diego-s-proteinchat-answers-plain-language-questions]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe]]
+**Related:** [[2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-ai-mode]] · [[2026-12-17-uc-san-diego-s-proteinchat-answers-plain-language-questions]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]]
 <!-- graph:end -->

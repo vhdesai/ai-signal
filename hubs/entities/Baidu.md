@@ -1,18 +1,19 @@
 ---
 type: entity-hub
 hub: Baidu
-member_count: 213
+member_count: 222
 ---
 
 # Baidu
 
-> Auto-generated entity hub. 213 connected article(s).
+> Auto-generated entity hub. 222 connected article(s).
 
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-20` [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe|Senate passes AI chip export-control package; House vote expected today, China vows "resolute measures"]]
 - `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
 - `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
 - `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
+- `2026-12-16` [[2026-12-16-china-ai-baidu-shuts-its-ernie-agent-platform-china-mobile-s|China AI: Baidu shuts its ERNIE Agent Platform; China Mobile shortlists Huawei partners for a $4B Ascend order]]
 - `2026-12-16` [[2026-12-16-baidu-to-shut-down-its-wenxin-agentbuilder-platform-on-decem|Baidu to shut down its Wenxin AgentBuilder platform on December 31]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
 - `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]
@@ -21,6 +22,7 @@ member_count: 213
 - `2026-12-13` [[2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w|David Sacks says Amodei "has achieved regulatory capture of Washington"]]
 - `2026-12-13` [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula|Berkeley-led AISLE study finds AI "scientists" that ace simulations fail in real labs]]
 - `2026-12-13` [[2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top|Anthropic survey of 490,074 Claude users: safer AI is the top request]]
+- `2026-12-12` [[2026-12-12-huawei-ships-over-1-million-ascend-ai-chips-baidu-logs-expos|Huawei Ships Over 1 Million Ascend AI Chips; Baidu Logs Expose a 6,144-GPU Nvidia B300 Cluster]]
 - `2026-12-12` [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim|Game "lures" slowed AI attack agents in a Tracebit AWS experiment]]
 - `2026-12-12` [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back|Former Anthropic and OpenAI safety staff join Encode to back California’s SB 27]]
 - `2026-12-12` [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s|Baidu logs hint at a 6,144-GPU Nvidia B300 cluster as SMIC says China's chip gap with TSMC has widened]]
@@ -35,7 +37,6 @@ member_count: 213
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
-- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
@@ -65,6 +66,7 @@ member_count: 213
 - `2026-11-12` [[2026-11-12-lawmakers-seek-records-on-nvidia-s-china-chip-sales-approval|Lawmakers seek records on Nvidia's China chip-sales approvals]]
 - `2026-11-12` [[2026-11-12-baidu-pairs-ernie-5-5-flash-preview-with-a-wider-enterprise|Baidu pairs ERNIE 5.5 Flash Preview with a wider enterprise AI stack]]
 - `2026-11-12` [[2026-11-12-baidu-launches-ernie-5-5-flash-preview-and-a-token-exchange|Baidu launches ERNIE 5.5 Flash Preview and a Token Exchange marketplace for model services]]
+- `2026-11-12` [[2026-11-12-baidu-unveils-token-exchange-marketplace-and-ernie-5-5-flash|Baidu Unveils Token Exchange Marketplace and ERNIE 5.5 Flash Preview at Baidu World 2026]]
 - `2026-11-11` [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a|Reported U.S. rule would restrict remote access to advanced AI chips]]
 - `2026-11-11` [[2026-11-11-new-york-names-leaders-for-an-independent-ai-safety-evaluati|New York names leaders for an independent AI-safety evaluation center]]
 - `2026-11-11` [[2026-11-11-cornell-names-leadership-for-independent-new-york-ai-safety|Cornell names leadership for independent New York AI-safety evaluations]]
@@ -76,16 +78,18 @@ member_count: 213
 - `2026-11-09` [[2026-11-09-baidu-s-ernie-evolve-runs-its-own-experiments-and-speeds-up|Baidu's ERNIE Evolve runs its own experiments and speeds up production inference]]
 - `2026-11-09` [[2026-11-09-baidu-s-ernie-evolve-automates-ml-research-and-lifts-product|Baidu's ERNIE Evolve automates ML research and lifts production inference throughput]]
 - `2026-11-09` [[2026-11-09-baidu-s-ernie-evolve-agents-beat-public-benchmark-records-an|Baidu's ERNIE Evolve agents beat public benchmark records and speed up its production models]]
+- `2026-11-09` [[2026-11-09-baidu-s-ernie-evolve-runs-its-own-experiments-to-speed-up-ai|Baidu's ERNIE Evolve Runs Its Own Experiments to Speed Up AI Code]]
 - `2026-11-09` [[2026-11-09-baidu-introduces-ernie-evolve-for-automated-research|Baidu introduces ERNIE Evolve for automated research]]
+- `2026-11-09` [[2026-11-09-apple-intelligence-registered-in-china-for-ipads-and-macs|Apple Intelligence Registered in China for iPads and Macs]]
 - `2026-11-09` [[2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes|AI infrastructure becomes a target: Fireworks breach exposes model weights as insider and open-platform risks rise]]
 - `2026-11-07` [[2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo|Intelligence memo alleges recruitment to spy on Nvidia’s CEO]]
 - `2026-11-06` [[2026-11-06-search-index-checks-official-company-sources-openai-news-blo|Search-index checks — official company sources: OpenAI news, blog, and system card; Google Blog, Cloud, and Workspace;…]]
-- `2026-11-06` [[2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google|Crusoe sells troubled Wyoming data center project to Google]]
 - `2026-11-05` [[2026-11-05-open-weights-advance-baidu-releases-ernie-5-5-flash-base-as|Open weights advance: Baidu releases ERNIE 5.5 Flash Base as Ricursive claims a US open coding lead]]
 - `2026-11-05` [[2026-11-05-baidu-released-downloadable-weights-for-ernie-5-5-flash-base|Baidu released downloadable weights for ERNIE-5.5-Flash-Base, a text-only mixture-of-experts model with 280B total…]]
 - `2026-11-05` [[2026-11-05-additional-bounded-checks-covered-mistral-cursor-replit-xai|Additional bounded checks covered Mistral, Cursor, Replit, xAI, Alibaba/Qwen, Baidu Research, Huawei, SenseTime,…]]
 - `2026-11-03` [[2026-11-03-ncsc-warns-of-ai-powered-attacks-on-critical-infrastructure|NCSC warns of AI-powered attacks on critical infrastructure]]
 - `2026-11-03` [[2026-11-03-copyright-pressure-moves-down-the-ai-supply-chain-eu-adviser|Copyright pressure moves down the AI supply chain: EU adviser on Gemini, NYT sues Brave]]
+- `2026-11-03` [[2026-11-03-baidu-launches-apollo-world-a-world-model-that-simulates-roa|Baidu Launches Apollo World, a World Model That Simulates Roads for Robotaxi Training]]
 - `2026-11-02` [[2026-11-02-openai-announces-grid-flexibility-pilot-power-pledge-predate|OpenAI announces grid-flexibility pilot; power pledge predates it]]
 - `2026-11-02` [[2026-11-02-chinese-labs-ship-hydrogen-1-0-for-science-baidu-s-apollo-wo|Chinese labs ship Hydrogen-1.0 for science, Baidu's Apollo World and SenseNova 6.8 Flash]]
 - `2026-11-02` [[2026-11-02-china-ships-hydrogen-1-0-for-science-baidu-s-apollo-world-an|China ships: Hydrogen-1.0 for science, Baidu's Apollo World and SenseNova 6.8 Flash]]
@@ -100,11 +104,16 @@ member_count: 213
 - `2026-10-10` [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr|Nadella advocates stronger AI containment and shutdown controls]]
 - `2026-10-09` [[2026-10-09-3-questions-what-is-the-best-path-forward-for-ai-in-academia|3 Questions: What is the best path forward for AI in academia?]]
 - `2026-10-06` [[2026-10-06-wikimedia-openai-trending-wikimedia-raises-concerns-over-sus|Wikimedia / OpenAI Trending Wikimedia raises concerns over suspected OpenAI agent activity]]
+- `2026-10-06` [[2026-10-06-moonshot-ai-eyes-hong-kong-ipo-at-a-reported-50b-valuation|Moonshot AI Eyes Hong Kong IPO at a Reported $50B Valuation]]
 - `2026-10-02` [[2026-10-02-us-arrests-man-for-smuggling-nvidia-chips-to-china-bloomberg|US arrests man for smuggling Nvidia chips to China — Bloomberg flags Nvidia's export-control "blind spots"]]
+- `2026-10-02` [[2026-10-02-u-s-arrests-man-for-smuggling-nvidia-chips-to-china-bloomber|U.S. Arrests Man for Smuggling Nvidia Chips to China — Bloomberg Flags "Blind Spots"]]
 - `2026-10-02` [[2026-10-02-stanford-china-s-ai-talent-pipeline-may-eclipse-the-us|Stanford: China's AI talent pipeline may eclipse the US]]
 - `2026-10-02` [[2026-10-02-huawei-openjiuwen-adds-full-duplex-voice-video-rotating-chai|Huawei openJiuwen adds full-duplex voice + video; Rotating Chairman claims Ascend has surpassed Nvidia in China]]
+- `2026-10-02` [[2026-10-02-baidu-s-chip-unit-reportedly-pursues-50b-hong-kong-ipo|Baidu's Chip Unit Reportedly Pursues $50B Hong Kong IPO]]
 - `2026-10-02` [[2026-10-02-baidu-chip-unit-pursues-50b-hong-kong-ipo-infinigence-files|Baidu chip unit pursues $50B Hong Kong IPO; Infinigence files confidentially]]
 - `2026-10-01` [[2026-10-01-researchers-report-failed-agent-probes-of-government-website|Researchers report failed agent probes of government websites]]
+- `2026-10-01` [[2026-10-01-baidu-backed-infinigence-ai-plans-hong-kong-ipo|Baidu-Backed Infinigence AI Plans Hong Kong IPO]]
+- `2026-10-01` [[2026-10-01-anthropic-delay-would-pose-a-real-problem-for-the-market-say|Anthropic Delay Would Pose a Real Problem for the Market, Says Yoseloff]]
 - `2026-09-28` [[2026-09-28-mit-sloan-lessons-from-kaiser-permanente-s-ai-labor-agreemen|MIT Sloan: Lessons From Kaiser Permanente’s AI Labor Agreement]]
 - `2026-09-27` [[2026-09-27-twenty-agentic-use-cases-for-typed-calibrated-decision-model|Twenty agentic use cases for typed, calibrated decision models]]
 - `2026-09-26` [[2026-09-26-how-reliable-are-ai-writing-detectors-the-same-text-scored-v|How reliable are AI writing detectors? The same text scored “very likely human” and “100% AI”]]
@@ -175,10 +184,10 @@ member_count: 213
 - `2026-07-08` [[2026-07-08-china-warns-of-backdoor-security-risk-in-anthropic-s-claude|China Warns of “Backdoor” Security Risk in Anthropic’s Claude Code; Alibaba to Ban It from July 10]]
 - `2026-07-06` [[2026-07-06-infrastructure-china-china-s-biren-raises-892-5m-to-scale-gp|Infrastructure China China's Biren raises ~$892.5M to scale GPUs against Nvidia July 6, 2026 · The Next Web Shanghai…]]
 - `2026-07-06` [[2026-07-06-chinese-platforms-curb-ai-companion-features-ahead-of-july-1|Chinese Platforms Curb "AI Companion" Features Ahead of July 15 Rules]]
+- `2026-07-05` [[2026-07-05-kuaishou-said-investors-including-alibaba-tencent-and-baidu|Kuaishou said investors including Alibaba, Tencent and Baidu will inject more than 19 billion yuan (~$2.8B) into its…]]
 - `2026-07-04` [[2026-07-04-kling-ai-raises-2-8b-from-alibaba-tencent-and-baidu-at-a-15b|Kling AI raises >$2.8B from Alibaba, Tencent and Baidu at a ~$15B valuation]]
 - `2026-07-04` [[2026-07-04-companies-blogs-nvidia-google-deepmind-openai-anthropic-mist|Companies & blogs: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon, Cerebras,…]]
 - `2026-07-02` [[2026-07-02-sources-scanned-companies-nvidia-google-deepmind-openai-anth|Sources scanned — Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]
-- `2026-06-30` [[2026-06-30-tuesday-june-30-2026|Tuesday, June 30, 2026]]
 - `2026-06-30` [[2026-06-30-sources-scanned-companies-nvidia-google-alphabet-deepmind-op|Sources scanned: Companies — Nvidia, Google / Alphabet / DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta,…]]
 - `2026-06-30` [[2026-06-30-mit-s-phillip-isola-on-what-agentic-ai-is-and-what-we-want-i|MIT's Phillip Isola on what agentic AI is — and what we want it to be]]
 - `2026-06-29` [[2026-06-29-sources-scanned-companies-nvidia-google-deepmind-openai-anth|Sources scanned — Companies: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon,…]]

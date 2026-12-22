@@ -1,40 +1,20 @@
 ---
 article_id: 2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center
-title: Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced
-  chip sales to China
+title: Sen. Slotkin Calls for a Pause on Frontier AI, New Data Centers and Chip Sales
+  to China
 date: '2026-12-07'
 source: TIME
-url_original: https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/
-url_canonical: https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/
-url_status: ok
-digest_source: digests\raw\2026-12-07_060122_Inbox_Daily AI News Digest - December
+url_original: https://www.yahoo.com/news/politics/articles/exclusive-slotkin-calls-pause-advanced-110000140.html
+url_canonical: https://www.yahoo.com/news/politics/articles/exclusive-slotkin-calls-pause-advanced-110000140.html
+url_status: found
+digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
-content_hash: 017ec2268d356c28a04f5a15b1c050ab8c015f1ff55f032f92e91498867de3bb
-normalized_title_hash: 874936ce05c87936
-canonical_url_hash: e7c464cad9be071c
+content_hash: c16f01b8286bab0a669cabc0098b276a5b275db3ce151c34ce5383c57387b9b1
+normalized_title_hash: 0bfd3c451ee74ad1
+canonical_url_hash: 33dd14ce6481a69b
 tags:
-- New
-entities:
-- Alibaba
-- Amazon
-- Anthropic
-- Apple
-- Baidu
-- Cerebras
-- Databricks
-- DeepSeek
-- Google
-- Huawei
-- IBM
-- Meta
-- Microsoft
-- Mistral
-- NVIDIA
-- OpenAI
-- Oracle
-- Palantir
-- Tencent
-- xAI
+- Breaking
+entities: []
 themes:
 - policy-regulation
 - infrastructure-investments
@@ -43,23 +23,22 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-07-subject-daily-ai-news-digest-december-7-2026
-- 2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con
-- 2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing
 - 2026-12-08-sen-elissa-slotkin-presses-for-immediate-congressional-actio
-- 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
+- 2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing
+- 2026-08-10-sanders-calls-for-a-pause-in-frontier-ai-development
+- 2026-12-10-senate-democrats-propose-a-joint-select-committee-on-ai-mode
+- 2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi
 embedding_id: 2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center
 event_name: ''
 ---
 
-# Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China
+# Sen. Slotkin Calls for a Pause on Frontier AI, New Data Centers and Chip Sales to China
 
-In an interview, Sen. Elissa Slotkin called for an immediate pause on developing the most advanced AI models, building new data centers and selling powerful chips to China. She also proposed a joint congressional AI committee modeled on the 1946 Joint Committee on Atomic Energy, an independent AI Safety Agency, and an AI tax of up to 10% of revenue. The proposals are unlikely to pass soon but mark a sharp escalation in congressional rhetoric. Sources scanned: OpenAI Blog, Google DeepMind Blog, Meta AI Blog, BAIR Blog, Apple Machine Learning Research; company news for Nvidia, Google, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon, Cerebras, Microsoft, Palantir, Oracle, IBM, Tencent, Baidu, Databricks, xAI, Alibaba, Huawei, SenseTime and DeepSeek; university news from UC Berkeley, Stanford HAI, MIT News, CMU, University of Washington and UC San Diego (Princeton, Purdue, Georgia Tech, UT Austin and Cornell were covered through search only); NeurIPS 2026; WSJ, MarkTechPost, TechCrunch, VentureBeat, Axios, AI News, AiThority, The Batch, Hugging Face Daily Papers, The Information, Business Insider, Pitchbook, Reuters, CNBC, The Verge, TIME, Forbes and Fortune. Method: Only items with a publication date confirmed inside the source window are included; undated items and stories dated December 5 or earlier (for example, the Dec 5 OpenAI–Anthropic cryptography statement and BAIR's FantasticML benchmark) were excluded. Several NeurIPS award details rest on a single detailed report and may be refined when official and university announcements post this week.
+In a TIME interview Sunday, Michigan Democrat Elissa Slotkin called for an immediate, temporary pause on frontier model development and recursive self-improvement, on data-center construction until states set their own safeguards, and on exports of the most capable AI chips to China. She also proposed a bipartisan, bicameral congressional committee on AI safety modeled on the 1946 Joint Committee on Atomic Energy, and IBTimes reported she wants AI firms to contribute up to 10% of revenue to help displaced workers. The plan is an early signal of how Democrats may legislate when they take control of both chambers in January.
 
 <!-- graph:start -->
 ## Connections
 
-**Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-07-subject-daily-ai-news-digest-december-7-2026]] · [[2026-12-21-agents-off-script-chips-under-lock-frontier-ai-meets-its-con]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]] · [[2026-12-08-sen-elissa-slotkin-presses-for-immediate-congressional-actio]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]]
+**Related:** [[2026-12-08-sen-elissa-slotkin-presses-for-immediate-congressional-actio]] · [[2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing]] · [[2026-08-10-sanders-calls-for-a-pause-in-frontier-ai-development]] · [[2026-12-10-senate-democrats-propose-a-joint-select-committee-on-ai-mode]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]]
 <!-- graph:end -->

@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc
 - 2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff
 - 2026-06-09-eu-orders-meta-to-reopen-whatsapp-to-rival-ai-chatbots-for-f
+- 2026-12-13-israel-moves-to-stop-meta-blocking-rival-ai-agents-on-whatsa
 - 2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle
 embedding_id: 2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai
 event_name: ''
@@ -39,5 +40,5 @@ Meta will block outside general-purpose AI assistants from the WhatsApp Business
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc]] · [[2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff]] · [[2026-06-09-eu-orders-meta-to-reopen-whatsapp-to-rival-ai-chatbots-for-f]] · [[2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle]]
+**Related:** [[2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc]] · [[2026-12-14-meta-s-whatsapp-block-on-third-party-ai-assistants-takes-eff]] · [[2026-06-09-eu-orders-meta-to-reopen-whatsapp-to-rival-ai-chatbots-for-f]] · [[2026-12-13-israel-moves-to-stop-meta-blocking-rival-ai-agents-on-whatsa]] · [[2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle]]
 <!-- graph:end -->

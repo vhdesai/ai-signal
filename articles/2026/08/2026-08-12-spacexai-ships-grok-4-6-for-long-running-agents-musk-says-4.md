@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-13_101657_Inbox_Fw Daily AI News Digest - August
   13, 2026.md
-content_hash: b34b07b0396f2caaa5e2a9268ed86e4c29fff0b342ee702bbeda824a8ae9a03f
+content_hash: bf76b58a140579b100af7d4cae84f0408cefb308cd0898ffd406215164e050b6
 normalized_title_hash: a3212502d418958e
 canonical_url_hash: ''
 tags: []
@@ -30,7 +30,7 @@ event_name: ''
 
 # SpaceXAI Ships Grok 4.6 for Long-Running Agents; Musk Says 4.7 Is Weeks Away
 
-SpaceXAI (formerly xAI) released Grok 4.6, a flagship model tuned for long-running agents, coding, and sustained knowledge work, with same-day availability in Cursor, Grok Build, and the API at $2/$6 per million tokens. Vendor-reported benchmarks place it at 61 on the Artificial Analysis Intelligence Index. Musk previewed Grok 4.7 as “significantly better,” said it has finished initial training on SpaceX operational data, with a 3–4 week timeline. The company credited engineering work from Cursor, the coding company it is acquiring — signaling the competitive axis is shifting from single-answer quality benchmarks to sustained, multi-hour tool-use reliability. For enterprises evaluating coding agents, Grok 4.6 represents another credible option alongside Claude Code, Codex, and Devin. Unite.AI TRENDING SILICON
+SpaceXAI (formerly xAI) released Grok 4.6, a flagship model tuned for long-running agents, coding, and sustained knowledge work, with same-day availability in Cursor, Grok Build, and the API at $2/$6 per million tokens. Vendor-reported benchmarks place it at 61 on the Artificial Analysis Intelligence Index. Musk previewed Grok 4.7 as “significantly better,” said it has finished initial training on SpaceX operational data, with a 3–4 week timeline. The company credited engineering work from Cursor, the coding company it is acquiring — signaling the competitive axis is shifting from single-answer quality benchmarks to sustained, multi-hour tool-use reliability. For enterprises evaluating coding agents, Grok 4.6 represents another credible option alongside Claude Code, Codex, and Devin. Unite.AI SILICON
 
 <!-- graph:start -->
 ## Connections

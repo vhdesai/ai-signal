@@ -24,10 +24,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-20-huawei-opens-10-000-npu-access-for-ai-developers-via-cloud-c
+- 2026-12-12-huawei-ships-over-1-million-ascend-ai-chips-baidu-logs-expos
 - 2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in
+- 2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro
 - 2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev
-- 2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de
-- 2026-12-10-huawei-ascend-partners-crowd-china-telecom-and-china-mobile
 embedding_id: 2026-09-20-huawei-opens-10-000-npu-access-for-ai-developers-at-cloud-co
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Huawei opened access to 10,000 Ascend NPUs for AI developers as part of Cloud Co
 
 **Entities:** [[Amazon]] · [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in]] · [[2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev]] · [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de]] · [[2026-12-10-huawei-ascend-partners-crowd-china-telecom-and-china-mobile]]
+**Related:** [[2026-09-20-huawei-opens-10-000-npu-access-for-ai-developers-via-cloud-c]] · [[2026-12-12-huawei-ships-over-1-million-ascend-ai-chips-baidu-logs-expos]] · [[2026-12-12-huawei-says-it-shipped-over-1-million-ascend-ai-products-in]] · [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro]] · [[2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev]]
 <!-- graph:end -->

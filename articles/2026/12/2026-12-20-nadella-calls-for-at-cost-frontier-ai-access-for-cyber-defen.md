@@ -21,11 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta
 - 2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax
-- 2026-12-20-nadella-warns-ai-risks-a-permanent-tax-on-cyber-defense-and
 - 2026-12-06-satya-nadella-the-next-ai-contest-is-the-cost-to-outcome-fro
-- 2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at
-- 2026-10-10-satya-nadella-argues-ai-systems-need-an-emergency-brake-and
+- 2026-12-07-nadella-the-ai-race-is-about-how-much-intelligence-the-task
 embedding_id: 2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen
 event_name: ''
 ---
@@ -39,5 +38,5 @@ In an essay posted on X, "The asymmetry of fire and new physics of cyber," Satya
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax]] · [[2026-12-20-nadella-warns-ai-risks-a-permanent-tax-on-cyber-defense-and]] · [[2026-12-06-satya-nadella-the-next-ai-contest-is-the-cost-to-outcome-fro]] · [[2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at]] · [[2026-10-10-satya-nadella-argues-ai-systems-need-an-emergency-brake-and]]
+**Related:** [[2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta]] · [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax]] · [[2026-12-06-satya-nadella-the-next-ai-contest-is-the-cost-to-outcome-fro]] · [[2026-12-07-nadella-the-ai-race-is-about-how-much-intelligence-the-task]]
 <!-- graph:end -->

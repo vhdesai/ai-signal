@@ -8,14 +8,13 @@ url_canonical: https://techcrunch.com/2026/07/13/the-wildest-allegations-in-appl
 url_status: ok
 digest_source: digests\raw\2026-07-14_082213_Inbox_Fw Daily AI News Digest - July
   14, 2026.md
-content_hash: 0795c0165357e895ddc6cafbad9172a49a742b40a837f4ca9f9940bce274336f
+content_hash: 3f4bc36b5e7d4c701557404aa5d71c54ead2c97497e2b7d0f5f75708444d832b
 normalized_title_hash: 74bf7955dac9c49f
 canonical_url_hash: 0c4f5217216fc39e
 tags:
 - Hot
 entities:
 - Apple
-- Microsoft
 - OpenAI
 themes:
 - policy-regulation
@@ -35,12 +34,12 @@ event_name: ''
 
 # Apple's trade-secret suit against OpenAI becomes a test of AI talent migration
 
-Apple's complaint alleges a former employee exploited a rare bug to download confidential files after leaving for OpenAI, tied to Apple's unreleased AI-hardware program. The case could set a template for how courts view senior technical hiring, device ambitions, and trade-secret controls in the AI talent wars. BREAKING EXPORT CONTROLS
+Apple's complaint alleges a former employee exploited a rare bug to download confidential files after leaving for OpenAI, tied to Apple's unreleased AI-hardware program. The case could set a template for how courts view senior technical hiring, device ambitions, and trade-secret controls in the AI talent wars. EXPORT CONTROLS
 
 <!-- graph:start -->
 ## Connections
 
-**Entities:** [[Apple]] · [[Microsoft]] · [[OpenAI]]
+**Entities:** [[Apple]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
 **Related:** [[2026-07-13-new-filings-sharpen-apple-s-trade-secret-lawsuit-against-ope]] · [[2026-07-13-new-filings-sharpen-apple-s-trade-secrets-lawsuit-against-op]] · [[2026-08-04-openai-calls-apple-s-trade-secret-suit-careless-and-oddly-pe]] · [[2026-08-04-apple-tells-court-its-openai-trade-secrets-probe-has-widened]] · [[2026-07-11-apple-sues-openai-over-alleged-ai-hardware-trade-secret-thef]]
 <!-- graph:end -->

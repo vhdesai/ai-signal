@@ -3,14 +3,14 @@ article_id: 2026-05-19-google-s-gemini-omni-turns-images-audio-and-text-into-vid
 title: Google's Gemini Omni turns images, audio, and text into video
 date: '2026-05-19'
 source: TechCrunch · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/2026/05/19/google-updates-its-gemini-app-to-take-on-chatgpt-and-claude-at-io-2026/
+url_canonical: https://techcrunch.com/2026/05/19/google-updates-its-gemini-app-to-take-on-chatgpt-and-claude-at-io-2026/
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 9330d97fec68ff4e6fa9b407d49b80d1852a6ea1f2d66068b4f415d5576a5838
 normalized_title_hash: 43334e473a6529a7
-canonical_url_hash: ''
+canonical_url_hash: 6e66548913224e39
 tags:
 - Trending
 entities:

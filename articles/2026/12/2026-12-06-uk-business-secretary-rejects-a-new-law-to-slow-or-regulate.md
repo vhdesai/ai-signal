@@ -44,7 +44,7 @@ related_article_ids:
 - 2026-10-12-britain-steps-up-national-defences-against-growing-ai-risks
 - 2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm
 - 2026-10-11-uk-regains-pre-release-access-to-frontier-models-for-safety
-- 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
+- 2026-08-18-uk-assesses-economic-exposure-to-losing-access-to-foreign-fr
 embedding_id: 2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate
 event_name: ''
 ---
@@ -58,5 +58,5 @@ On BBC's Sunday with Laura Kuenssberg, Jonathan Reynolds argued that frontier-AI
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-24-white-house-asks-openai-and-anthropic-to-withhold-new-models]] · [[2026-10-12-britain-steps-up-national-defences-against-growing-ai-risks]] · [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]] · [[2026-10-11-uk-regains-pre-release-access-to-frontier-models-for-safety]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]]
+**Related:** [[2026-09-24-white-house-asks-openai-and-anthropic-to-withhold-new-models]] · [[2026-10-12-britain-steps-up-national-defences-against-growing-ai-risks]] · [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]] · [[2026-10-11-uk-regains-pre-release-access-to-frontier-models-for-safety]] · [[2026-08-18-uk-assesses-economic-exposure-to-losing-access-to-foreign-fr]]
 <!-- graph:end -->

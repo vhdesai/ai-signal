@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-google-ships-gemini-live-duplex-1-a-model-that-sees-listens
+- 2026-12-17-google-releases-gemini-live-1-and-gemini-live-duplex-1-which
 - 2026-12-16-google-s-gemini-live-duplex-1-can-talk-and-listen-at-once-an
-- 2026-12-14-google-moves-gemini-live-onto-gemini-4-live-claiming-3x-fast
-- 2026-12-02-google-deepmind-launches-gemini-4-live-and-gemini-4-live-tra
+- 2026-12-18-openai-s-gpt-live-1-2-brings-live-video-and-screen-sharing-t
 embedding_id: 2026-12-16-google-launches-gemini-live-duplex-1-its-first-full-duplex-v
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google released Gemini Live Duplex 1, which can see, listen and talk at the same
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-16-google-ships-gemini-live-duplex-1-a-model-that-sees-listens]] · [[2026-12-16-google-s-gemini-live-duplex-1-can-talk-and-listen-at-once-an]] · [[2026-12-14-google-moves-gemini-live-onto-gemini-4-live-claiming-3x-fast]] · [[2026-12-02-google-deepmind-launches-gemini-4-live-and-gemini-4-live-tra]]
+**Related:** [[2026-12-16-google-ships-gemini-live-duplex-1-a-model-that-sees-listens]] · [[2026-12-17-google-releases-gemini-live-1-and-gemini-live-duplex-1-which]] · [[2026-12-16-google-s-gemini-live-duplex-1-can-talk-and-listen-at-once-an]] · [[2026-12-18-openai-s-gpt-live-1-2-brings-live-video-and-screen-sharing-t]]
 <!-- graph:end -->

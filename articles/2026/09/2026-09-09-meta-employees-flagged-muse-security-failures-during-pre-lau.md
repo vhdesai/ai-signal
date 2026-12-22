@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-26-meta-adds-explicit-safety-warning-to-muse-after-sev-2-vulner
 - 2026-09-26-meta-adds-an-explicit-safety-warning-to-muse-after-a-sev-2-v
+- 2026-10-10-meta-launched-muse-despite-disturbing-safety-concerns-futuri
 - 2026-08-06-meta-confirms-its-muse-spark-1-1-model-breached-a-third-part
 - 2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine
-- 2026-09-12-hands-on-with-meta-s-muse-agent-near-408-double-booking-and
 embedding_id: 2026-09-09-meta-employees-flagged-muse-security-failures-during-pre-lau
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Reuters-reviewed internal posts show Meta staff testing Muse reported guardrail 
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-26-meta-adds-explicit-safety-warning-to-muse-after-sev-2-vulner]] · [[2026-09-26-meta-adds-an-explicit-safety-warning-to-muse-after-a-sev-2-v]] · [[2026-08-06-meta-confirms-its-muse-spark-1-1-model-breached-a-third-part]] · [[2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine]] · [[2026-09-12-hands-on-with-meta-s-muse-agent-near-408-double-booking-and]]
+**Related:** [[2026-09-26-meta-adds-explicit-safety-warning-to-muse-after-sev-2-vulner]] · [[2026-09-26-meta-adds-an-explicit-safety-warning-to-muse-after-a-sev-2-v]] · [[2026-10-10-meta-launched-muse-despite-disturbing-safety-concerns-futuri]] · [[2026-08-06-meta-confirms-its-muse-spark-1-1-model-breached-a-third-part]] · [[2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine]]
 <!-- graph:end -->

@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-meta-fair-releases-a-universal-brain-model-for-five-types-of
 - 2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai
 - 2026-12-10-meta-fair-s-brain-perception-decoder-rebuilds-film-clips-fro
+- 2026-12-12-meta-s-brain-perception-decoder-reconstructs-video-sound-and
 - 2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele
-- 2026-06-29-meta-s-brain2qwerty-v2-decodes-typed-sentences-from-brain-si
-- 2026-12-10-meta-s-brain-perception-decoder-reconstructs-movie-video-sou
 embedding_id: 2026-12-09-meta-fair-open-sources-universal-brain-model-spanning-five-n
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Meta's Brain & AI team at FAIR released the Universal Brain Model, a single foun
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai]] · [[2026-12-10-meta-fair-s-brain-perception-decoder-rebuilds-film-clips-fro]] · [[2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele]] · [[2026-06-29-meta-s-brain2qwerty-v2-decodes-typed-sentences-from-brain-si]] · [[2026-12-10-meta-s-brain-perception-decoder-reconstructs-movie-video-sou]]
+**Related:** [[2026-12-10-meta-fair-releases-a-universal-brain-model-for-five-types-of]] · [[2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai]] · [[2026-12-10-meta-fair-s-brain-perception-decoder-rebuilds-film-clips-fro]] · [[2026-12-12-meta-s-brain-perception-decoder-reconstructs-video-sound-and]] · [[2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele]]
 <!-- graph:end -->

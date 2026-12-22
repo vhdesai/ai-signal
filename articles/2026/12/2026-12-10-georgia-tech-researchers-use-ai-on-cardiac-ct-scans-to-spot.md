@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-21-cmu-cleveland-clinic-ai-interprets-cardiac-mri-without-label
 - 2026-04-11-princeton-s-center-for-information-technology-policy-publish
+- 2026-10-18-stanford-team-finds-atypical-gpcr-pathway-driving-heart-scar
 - 2026-05-04-mayo-clinic-ai-flags-pancreatic-cancer-risk-earlier-than-cur
 - 2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare
-- 2026-05-21-cmu-cleveland-clinic-develop-cmr-clip-cardiac-mri-foundation
 embedding_id: 2026-12-10-georgia-tech-researchers-use-ai-on-cardiac-ct-scans-to-spot
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Georgia Tech biomedical engineers used AI to analyze the portion of the liver vi
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-21-cmu-cleveland-clinic-ai-interprets-cardiac-mri-without-label]] · [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]] · [[2026-05-04-mayo-clinic-ai-flags-pancreatic-cancer-risk-earlier-than-cur]] · [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-05-21-cmu-cleveland-clinic-develop-cmr-clip-cardiac-mri-foundation]]
+**Related:** [[2026-05-21-cmu-cleveland-clinic-ai-interprets-cardiac-mri-without-label]] · [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]] · [[2026-10-18-stanford-team-finds-atypical-gpcr-pathway-driving-heart-scar]] · [[2026-05-04-mayo-clinic-ai-flags-pancreatic-cancer-risk-earlier-than-cur]] · [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]]
 <!-- graph:end -->

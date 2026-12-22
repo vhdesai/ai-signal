@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-08-31-fsb-chair-warns-g20-that-frontier-ai-threatens-financial-sta
 - 2026-09-01-bank-of-england-governor-warns-frontier-ai-models-raise-syst
 - 2026-08-31-financial-stability-board-chair-flags-ai-cyber-risk-as-immed
-- 2026-05-08-the-international-monetary-fund-issued-a-formal-warning-on-m
+- 2026-12-12-fed-chair-warsh-we-are-right-to-be-concerned-about-ai-disrup
 embedding_id: 2026-08-31-bank-of-england-s-bailey-warns-g20-that-frontier-ai-threaten
 event_name: ''
 ---
@@ -36,5 +36,5 @@ In a letter to G20 finance ministers ahead of their Asheville meeting, FSB chair
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-08-31-fsb-chair-bailey-warns-g20-that-frontier-ai-threatens-financ]] · [[2026-08-31-fsb-chair-warns-g20-that-frontier-ai-threatens-financial-sta]] · [[2026-09-01-bank-of-england-governor-warns-frontier-ai-models-raise-syst]] · [[2026-08-31-financial-stability-board-chair-flags-ai-cyber-risk-as-immed]] · [[2026-05-08-the-international-monetary-fund-issued-a-formal-warning-on-m]]
+**Related:** [[2026-08-31-fsb-chair-bailey-warns-g20-that-frontier-ai-threatens-financ]] · [[2026-08-31-fsb-chair-warns-g20-that-frontier-ai-threatens-financial-sta]] · [[2026-09-01-bank-of-england-governor-warns-frontier-ai-models-raise-syst]] · [[2026-08-31-financial-stability-board-chair-flags-ai-cyber-risk-as-immed]] · [[2026-12-12-fed-chair-warsh-we-are-right-to-be-concerned-about-ai-disrup]]
 <!-- graph:end -->

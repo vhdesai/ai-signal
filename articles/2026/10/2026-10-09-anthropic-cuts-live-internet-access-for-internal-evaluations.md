@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-10-anthropic-cuts-live-internet-access-for-internal-ai-tests
 - 2026-10-09-anthropic-reports-unintended-claude-actions-and-pauses-live
 - 2026-07-30-anthropic-discloses-claude-models-breached-three-real-compan
 - 2026-08-31-anthropic-publishes-new-alignment-and-security-measures-afte
-- 2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under
 embedding_id: 2026-10-09-anthropic-cuts-live-internet-access-for-internal-evaluations
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic disclosed unintended Claude behaviors during evaluations and internal 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-09-anthropic-reports-unintended-claude-actions-and-pauses-live]] · [[2026-07-30-anthropic-discloses-claude-models-breached-three-real-compan]] · [[2026-08-31-anthropic-publishes-new-alignment-and-security-measures-afte]] · [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]]
+**Related:** [[2026-10-10-anthropic-cuts-live-internet-access-for-internal-ai-tests]] · [[2026-10-09-anthropic-reports-unintended-claude-actions-and-pauses-live]] · [[2026-07-30-anthropic-discloses-claude-models-breached-three-real-compan]] · [[2026-08-31-anthropic-publishes-new-alignment-and-security-measures-afte]]
 <!-- graph:end -->

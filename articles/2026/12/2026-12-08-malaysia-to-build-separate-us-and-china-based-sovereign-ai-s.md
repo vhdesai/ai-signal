@@ -22,10 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an
-- 2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de
+- 2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro
 - 2026-09-21-bessent-us-and-china-discussed-setting-up-an-ai-safety-notif
 - 2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us
-- 2026-09-20-the-us-wants-an-ai-era-red-phone-with-china
 embedding_id: 2026-12-08-malaysia-to-build-separate-us-and-china-based-sovereign-ai-s
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Malaysia is preparing to set up two separate sovereign AI systems, one using Ame
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an]] · [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de]] · [[2026-09-21-bessent-us-and-china-discussed-setting-up-an-ai-safety-notif]] · [[2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us]] · [[2026-09-20-the-us-wants-an-ai-era-red-phone-with-china]]
+**Related:** [[2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an]] · [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro]] · [[2026-09-21-bessent-us-and-china-discussed-setting-up-an-ai-safety-notif]] · [[2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us]]
 <!-- graph:end -->

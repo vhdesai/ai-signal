@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-25-ricursive-intelligence-ex-alphachip-leads-raise-335m-to-have
+- 2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i
 - 2026-05-14-recursive-superintelligence-emerges-from-stealth-with-650m-b
-- 2026-10-14-ricursive-pursues-ai-designed-chips-to-improve-compute-effic
 embedding_id: 2026-11-05-ricursive-intelligence-a-startup-founded-by-former-googlers
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Ricursive Intelligence, a startup founded by former Googlers, released Ripple-65
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-25-ricursive-intelligence-ex-alphachip-leads-raise-335m-to-have]] · [[2026-05-14-recursive-superintelligence-emerges-from-stealth-with-650m-b]] · [[2026-10-14-ricursive-pursues-ai-designed-chips-to-improve-compute-effic]]
+**Related:** [[2026-09-25-ricursive-intelligence-ex-alphachip-leads-raise-335m-to-have]] · [[2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i]] · [[2026-05-14-recursive-superintelligence-emerges-from-stealth-with-650m-b]]
 <!-- graph:end -->

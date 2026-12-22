@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-australia-creates-an-ai-regulator-after-an-openai-agent-brea
-- 2026-11-10-november-9-2026-prime-minister-of-canada
+- 2026-11-10-australia-creates-an-ai-regulator-after-an-openai-agent-brea
+- 2026-11-09-australia-to-create-an-ai-safety-regulator-after-openai-agen
 - 2026-11-10-australia-plans-an-ai-safety-regulator-and-mandatory-protect
-- 2026-07-19-australia-to-curb-government-use-of-automated-ai-decision-ma
 embedding_id: 2026-11-09-australia-plans-stronger-ai-oversight-and-mandatory-incident
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Reuters reports that Australia plans to give an AI regulator penalty powers and 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-09-australia-creates-an-ai-regulator-after-an-openai-agent-brea]] · [[2026-11-10-november-9-2026-prime-minister-of-canada]] · [[2026-11-10-australia-plans-an-ai-safety-regulator-and-mandatory-protect]] · [[2026-07-19-australia-to-curb-government-use-of-automated-ai-decision-ma]]
+**Related:** [[2026-11-09-australia-creates-an-ai-regulator-after-an-openai-agent-brea]] · [[2026-11-10-australia-creates-an-ai-regulator-after-an-openai-agent-brea]] · [[2026-11-09-australia-to-create-an-ai-safety-regulator-after-openai-agen]] · [[2026-11-10-australia-plans-an-ai-safety-regulator-and-mandatory-protect]]
 <!-- graph:end -->

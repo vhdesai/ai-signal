@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-02-november-3-2026-dealbook
 - 2026-11-02-anthropic-s-amended-s-1-17-billion-quarter-23-billion-loss-a
 - 2026-09-14-anthropic-s-517b-compute-book-undercuts-its-own-slowdown-mes
 - 2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen
+- 2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract
 - 2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov
 embedding_id: 2026-11-02-anthropic-discloses-rapid-growth-and-substantial-compute-com
 event_name: ''
@@ -40,5 +40,5 @@ event_name: ''
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-02-november-3-2026-dealbook]] · [[2026-11-02-anthropic-s-amended-s-1-17-billion-quarter-23-billion-loss-a]] · [[2026-09-14-anthropic-s-517b-compute-book-undercuts-its-own-slowdown-mes]] · [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen]] · [[2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov]]
+**Related:** [[2026-11-02-anthropic-s-amended-s-1-17-billion-quarter-23-billion-loss-a]] · [[2026-09-14-anthropic-s-517b-compute-book-undercuts-its-own-slowdown-mes]] · [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen]] · [[2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract]] · [[2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov]]
 <!-- graph:end -->

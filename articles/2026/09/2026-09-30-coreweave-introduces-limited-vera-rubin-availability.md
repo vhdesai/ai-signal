@@ -18,14 +18,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-30-coreweave-ships-nvidia-vera-rubin-nvl72-at-production-scale
-- 2026-06-01-coreweave-validates-nvidia-vera-rubin-nvl72-raising-the-bar
-- 2026-07-21-nvidia-ramps-vera-rubin-around-tokens-per-megawatt-and-sover
-- 2026-05-16-nvidia-vera-rubin-platform-launches-with-seven-new-chips-for
-- 2026-05-26-nvidia-vera-rubin-coverage-continues-1t-demand-through-2027
+dedupe_status: duplicate
+canonical_article_id: 2026-09-30-coreweave-delivers-nvidia-vera-rubin-nvl72-at-production-sca
+related_article_ids: []
 embedding_id: 2026-09-30-coreweave-introduces-limited-vera-rubin-availability
 event_name: ''
 ---
@@ -39,5 +34,5 @@ Cognition is the first production customer for CoreWeave’s limited NVIDIA Vera
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-30-coreweave-ships-nvidia-vera-rubin-nvl72-at-production-scale]] · [[2026-06-01-coreweave-validates-nvidia-vera-rubin-nvl72-raising-the-bar]] · [[2026-07-21-nvidia-ramps-vera-rubin-around-tokens-per-megawatt-and-sover]] · [[2026-05-16-nvidia-vera-rubin-platform-launches-with-seven-new-chips-for]] · [[2026-05-26-nvidia-vera-rubin-coverage-continues-1t-demand-through-2027]]
+**Canonical:** [[2026-09-30-coreweave-delivers-nvidia-vera-rubin-nvl72-at-production-sca]]
 <!-- graph:end -->

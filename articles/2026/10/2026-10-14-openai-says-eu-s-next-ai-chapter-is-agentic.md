@@ -17,14 +17,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan
-- 2026-07-31-openai-publishes-on-scientific-computing-in-the-age-of-agent
-- 2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the
-- 2026-07-31-openai-outlines-responsible-ai-practices-for-europe-as-the-e
-- 2026-08-24-openai-is-building-ai-agents-for-everything-will-everyone-us
+dedupe_status: duplicate
+canonical_article_id: 2026-10-14-google-and-openai-push-agentic-ai-in-europe
+related_article_ids: []
 embedding_id: 2026-10-14-openai-says-eu-s-next-ai-chapter-is-agentic
 event_name: ''
 ---
@@ -38,5 +33,5 @@ OpenAI published new analysis arguing that agentic AI adoption is growing across
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-07-31-openai-publishes-on-scientific-computing-in-the-age-of-agent]] · [[2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the]] · [[2026-07-31-openai-outlines-responsible-ai-practices-for-europe-as-the-e]] · [[2026-08-24-openai-is-building-ai-agents-for-everything-will-everyone-us]]
+**Canonical:** [[2026-10-14-google-and-openai-push-agentic-ai-in-europe]]
 <!-- graph:end -->

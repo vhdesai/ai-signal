@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-30-dili-raises-21-7-million-to-bring-ai-compliance-to-infrastru
 - 2026-09-11-openai-pauses-200-chatgpt-pro-sign-ups-as-astra-demand-outru
-- 2026-07-31-ai-at-the-collision-of-capability-and-reality
+- 2026-09-24-blackstone-s-ai-investment-lead-we-have-not-mapped-out-who-s
 - 2026-04-28-big-tech-ai-earnings-week-opens-wall-street-demands-measurab
 embedding_id: 2026-11-02-larridin-raises-30-million-to-measure-what-companies-get-fro
 event_name: ''
@@ -38,5 +38,5 @@ Pelion Ventures led the Series A, with participation from Andreessen Horowitz an
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-07-30-dili-raises-21-7-million-to-bring-ai-compliance-to-infrastru]] · [[2026-09-11-openai-pauses-200-chatgpt-pro-sign-ups-as-astra-demand-outru]] · [[2026-07-31-ai-at-the-collision-of-capability-and-reality]] · [[2026-04-28-big-tech-ai-earnings-week-opens-wall-street-demands-measurab]]
+**Related:** [[2026-07-30-dili-raises-21-7-million-to-bring-ai-compliance-to-infrastru]] · [[2026-09-11-openai-pauses-200-chatgpt-pro-sign-ups-as-astra-demand-outru]] · [[2026-09-24-blackstone-s-ai-investment-lead-we-have-not-mapped-out-who-s]] · [[2026-04-28-big-tech-ai-earnings-week-opens-wall-street-demands-measurab]]
 <!-- graph:end -->

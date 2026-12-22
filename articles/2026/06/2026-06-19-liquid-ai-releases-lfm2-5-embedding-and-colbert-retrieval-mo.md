@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-07-29-liquid-ai-releases-lfm2-5-encoder-230m-and-350m-fast-at-8k-c
 - 2026-09-25-liquid-ai-brings-speculative-decoding-to-vision-language-mod
 - 2026-08-20-liquid-ai-releases-lfm2-5-dspark-draft-models-delivering-up
-- 2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13-faster-deco
+- 2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13x-faster-dec
 embedding_id: 2026-06-19-liquid-ai-releases-lfm2-5-embedding-and-colbert-retrieval-mo
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Liquid AI introduced LFM2.5-Embedding-350M and LFM2.5-ColBERT-350M, retrieval mo
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-29-liquid-ai-releases-cpu-friendly-lfm2-5-encoder-models]] · [[2026-07-29-liquid-ai-releases-lfm2-5-encoder-230m-and-350m-fast-at-8k-c]] · [[2026-09-25-liquid-ai-brings-speculative-decoding-to-vision-language-mod]] · [[2026-08-20-liquid-ai-releases-lfm2-5-dspark-draft-models-delivering-up]] · [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13-faster-deco]]
+**Related:** [[2026-07-29-liquid-ai-releases-cpu-friendly-lfm2-5-encoder-models]] · [[2026-07-29-liquid-ai-releases-lfm2-5-encoder-230m-and-350m-fast-at-8k-c]] · [[2026-09-25-liquid-ai-brings-speculative-decoding-to-vision-language-mod]] · [[2026-08-20-liquid-ai-releases-lfm2-5-dspark-draft-models-delivering-up]] · [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13x-faster-dec]]
 <!-- graph:end -->

@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-20-chatgpt-gains-an-apple-messages-integration-on-macos
+- 2026-12-18-chatgpt-s-skydive-computer-control-comes-to-windows-with-tem
 - 2026-09-23-chatgpt-s-mobile-app-gains-voice-driven-agentic-workflows
 - 2026-12-08-meta-brings-its-muse-ai-agent-to-apple-carplay-joining-chatg
 - 2026-08-21-chatgpt-gains-a-messages-integration-on-macos
-- 2026-08-20-chatgpt-launches-apple-messages-plug-in-can-send-texts-on-yo
 embedding_id: 2026-04-01-openai-has-expanded-chatgpt-s-reach-to-apple-carplay-enablin
 event_name: ''
 ---
@@ -42,5 +42,5 @@ OpenAI has expanded ChatGPT's reach to Apple CarPlay, enabling hands-free conver
 
 **Entities:** [[Apple]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-20-chatgpt-gains-an-apple-messages-integration-on-macos]] · [[2026-09-23-chatgpt-s-mobile-app-gains-voice-driven-agentic-workflows]] · [[2026-12-08-meta-brings-its-muse-ai-agent-to-apple-carplay-joining-chatg]] · [[2026-08-21-chatgpt-gains-a-messages-integration-on-macos]] · [[2026-08-20-chatgpt-launches-apple-messages-plug-in-can-send-texts-on-yo]]
+**Related:** [[2026-08-20-chatgpt-gains-an-apple-messages-integration-on-macos]] · [[2026-12-18-chatgpt-s-skydive-computer-control-comes-to-windows-with-tem]] · [[2026-09-23-chatgpt-s-mobile-app-gains-voice-driven-agentic-workflows]] · [[2026-12-08-meta-brings-its-muse-ai-agent-to-apple-carplay-joining-chatg]] · [[2026-08-21-chatgpt-gains-a-messages-integration-on-macos]]
 <!-- graph:end -->

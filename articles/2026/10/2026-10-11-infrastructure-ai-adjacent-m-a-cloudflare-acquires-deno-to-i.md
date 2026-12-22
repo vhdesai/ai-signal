@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-15-cloudflare-and-openai-partner-to-improve-ai-discovery
 - 2026-12-15-cloudflare-signs-a-seven-year-8-6b-compute-deal-with-an-unna
 - 2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage
 - 2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic
-- 2026-12-14-cloudflare-signs-an-8-6b-seven-year-compute-deal-with-an-unn
 embedding_id: 2026-10-11-infrastructure-ai-adjacent-m-a-cloudflare-acquires-deno-to-i
 event_name: ''
 ---
@@ -37,5 +37,5 @@ INFRASTRUCTURE AI-ADJACENT M&A Cloudflare acquires Deno to improve its Workers p
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[M&A Activity]]
-**Related:** [[2026-12-15-cloudflare-signs-a-seven-year-8-6b-compute-deal-with-an-unna]] · [[2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage]] · [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic]] · [[2026-12-14-cloudflare-signs-an-8-6b-seven-year-compute-deal-with-an-unn]]
+**Related:** [[2026-10-15-cloudflare-and-openai-partner-to-improve-ai-discovery]] · [[2026-12-15-cloudflare-signs-a-seven-year-8-6b-compute-deal-with-an-unna]] · [[2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage]] · [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic]]
 <!-- graph:end -->

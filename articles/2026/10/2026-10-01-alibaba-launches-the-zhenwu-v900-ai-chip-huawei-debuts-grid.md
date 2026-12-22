@@ -28,9 +28,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-01-alibaba-launches-zhenwu-v900-ai-chip-to-push-chinese-chip-in
 - 2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen
 - 2026-05-19-alibaba-unveils-zhenwu-ai-chip-and-qwen-3-7-max-model
-- 2026-09-23-alibaba-s-zhenwu-v900-accelerator-supports-500-000-chip-clus
 embedding_id: 2026-10-01-alibaba-launches-the-zhenwu-v900-ai-chip-huawei-debuts-grid
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Three concurrent capacity moves: Alibaba formally launched the Zhenwu V900 — i
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen]] · [[2026-05-19-alibaba-unveils-zhenwu-ai-chip-and-qwen-3-7-max-model]] · [[2026-09-23-alibaba-s-zhenwu-v900-accelerator-supports-500-000-chip-clus]]
+**Related:** [[2026-10-01-alibaba-launches-zhenwu-v900-ai-chip-to-push-chinese-chip-in]] · [[2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen]] · [[2026-05-19-alibaba-unveils-zhenwu-ai-chip-and-qwen-3-7-max-model]]
 <!-- graph:end -->

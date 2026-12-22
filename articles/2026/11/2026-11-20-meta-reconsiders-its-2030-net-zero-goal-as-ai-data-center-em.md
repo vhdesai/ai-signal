@@ -24,6 +24,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met
 - 2026-07-10-microsoft-s-carbon-emissions-rose-25-as-the-ai-data-center-b
 - 2026-05-16-wired-published-a-feature-documenting-meta-s-current-state-r
 - 2026-04-23-meta-signs-multi-billion-dollar-chip-agreement-with-aws-on-g
@@ -41,5 +42,5 @@ Meta's 2026 sustainability report, published Nov. 19, says the company is "re-ev
 
 **Entities:** [[Amazon]] · [[Google]] · [[Meta]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-10-microsoft-s-carbon-emissions-rose-25-as-the-ai-data-center-b]] · [[2026-05-16-wired-published-a-feature-documenting-meta-s-current-state-r]] · [[2026-04-23-meta-signs-multi-billion-dollar-chip-agreement-with-aws-on-g]] · [[2026-09-10-amazon-meta-and-google-risk-losing-multibillion-dollar-data]]
+**Related:** [[2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met]] · [[2026-07-10-microsoft-s-carbon-emissions-rose-25-as-the-ai-data-center-b]] · [[2026-05-16-wired-published-a-feature-documenting-meta-s-current-state-r]] · [[2026-04-23-meta-signs-multi-billion-dollar-chip-agreement-with-aws-on-g]] · [[2026-09-10-amazon-meta-and-google-risk-losing-multibillion-dollar-data]]
 <!-- graph:end -->

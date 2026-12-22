@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-08-alibaba-launches-happywan-a-video-generation-model-producing
 - 2026-08-24-alibaba-releases-wan3-0-turning-pdfs-and-slide-decks-into-30
+- 2026-12-08-alibaba-launches-happywan-generating-45-second-ai-videos-in
 - 2026-08-17-alibaba-releases-happyshrimp-1-0-an-end-to-end-ai-music-gene
 - 2026-12-08-alibaba-launches-happywan-video-model-with-45-second-single
-- 2026-10-09-alibaba-qwen-releases-qwen-image-2-1-turbo-for-faster-2k-ima
 embedding_id: 2026-06-22-alibaba-ships-happyhorse-1-1-image-to-video-model
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Alibaba Cloud launched HappyHorse 1.1, an image-to-video model on Model Studio, 
 
 **Entities:** [[Alibaba]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-08-alibaba-launches-happywan-a-video-generation-model-producing]] · [[2026-08-24-alibaba-releases-wan3-0-turning-pdfs-and-slide-decks-into-30]] · [[2026-08-17-alibaba-releases-happyshrimp-1-0-an-end-to-end-ai-music-gene]] · [[2026-12-08-alibaba-launches-happywan-video-model-with-45-second-single]] · [[2026-10-09-alibaba-qwen-releases-qwen-image-2-1-turbo-for-faster-2k-ima]]
+**Related:** [[2026-12-08-alibaba-launches-happywan-a-video-generation-model-producing]] · [[2026-08-24-alibaba-releases-wan3-0-turning-pdfs-and-slide-decks-into-30]] · [[2026-12-08-alibaba-launches-happywan-generating-45-second-ai-videos-in]] · [[2026-08-17-alibaba-releases-happyshrimp-1-0-an-end-to-end-ai-music-gene]] · [[2026-12-08-alibaba-launches-happywan-video-model-with-45-second-single]]
 <!-- graph:end -->

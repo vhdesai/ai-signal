@@ -20,7 +20,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-14-openai-launches-skydive-letting-users-run-their-computer-by
+canonical_article_id: 2026-12-14-openai-launches-skydive-chatgpt-now-watches-and-operates-you
 related_article_ids: []
 embedding_id: 2026-12-14-openai-s-skydive-lets-chatgpt-operate-a-mac-by-voice-in-real
 event_name: ''
@@ -35,5 +35,5 @@ Skydive streams a live video feed of the screen to OpenAI's GPT-6.1 Terra model 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-12-14-openai-launches-skydive-letting-users-run-their-computer-by]]
+**Canonical:** [[2026-12-14-openai-launches-skydive-chatgpt-now-watches-and-operates-you]]
 <!-- graph:end -->

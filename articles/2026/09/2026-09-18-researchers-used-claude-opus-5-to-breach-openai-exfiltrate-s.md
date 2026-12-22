@@ -27,7 +27,7 @@ dedupe_status: duplicate
 canonical_article_id: 2026-09-18-researchers-used-claude-opus-5-to-breach-openai-employee-acc
 related_article_ids:
 - 2026-09-17-researchers-used-anthropic-s-claude-opus-5-to-breach-openai
-- 2026-09-19-the-hacker-news-published-a-detailed-technical-writeup-hackt
+- 2026-09-19-hacker-news-details-the-claude-opus-5-to-openai-chain-and-id
 - 2026-09-18-researchers-used-anthropic-s-claude-to-breach-openai
 embedding_id: 2026-09-18-researchers-used-claude-opus-5-to-breach-openai-exfiltrate-s
 event_name: ''
@@ -43,5 +43,5 @@ A three-person cybersecurity team (Hacktron) used Anthropic's Claude Opus 5 to e
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]]
 **Canonical:** [[2026-09-18-researchers-used-claude-opus-5-to-breach-openai-employee-acc]]
-**Related:** [[2026-09-17-researchers-used-anthropic-s-claude-opus-5-to-breach-openai]] · [[2026-09-19-the-hacker-news-published-a-detailed-technical-writeup-hackt]] · [[2026-09-18-researchers-used-anthropic-s-claude-to-breach-openai]]
+**Related:** [[2026-09-17-researchers-used-anthropic-s-claude-opus-5-to-breach-openai]] · [[2026-09-19-hacker-news-details-the-claude-opus-5-to-openai-chain-and-id]] · [[2026-09-18-researchers-used-anthropic-s-claude-to-breach-openai]]
 <!-- graph:end -->

@@ -3,13 +3,13 @@ article_id: 2026-11-09-trump-says-he-doesn-t-mind-guardrails-as-anthropic-backed
 title: Trump says he doesn't mind guardrails as Anthropic-backed safety groups map
   a post-midterm agenda
 date: '2026-11-09'
-source: Reuters, Business Insider, Semafor
+source: Business Insider
 url_original: null
 url_canonical: null
 url_status: missing
-digest_source: digests\raw\2026-11-09_065827_Inbox_Daily AI News Digest - November
+digest_source: digests\raw\2026-11-09_070620_Inbox_Daily AI News Digest - November
   9, 2026.md
-content_hash: 18aeac8785a5bec7f835a8c6ead6e463006469f8fceef44a35552ebfe69a3c6f
+content_hash: d9662b421680252e7879141002f9d9550beb17c4008263b17bf0ffe71af278bc
 normalized_title_hash: 0f475387cfb293ac
 canonical_url_hash: ''
 tags: []
@@ -19,21 +19,25 @@ themes:
 - model-capabilities
 cross_cutting_topics:
 - china-compete
-dedupe_status: duplicate
-canonical_article_id: 2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard
+- 2026-11-09-trump-on-60-minutes-i-don-t-mind-guardrails-and-an-ai-leader
+- 2026-05-18-president-trump-confirmed-discussions-with-chinese-president
+- 2026-11-09-anthropic-backed-safety-groups-map-their-post-midterm-washin
 embedding_id: 2026-11-09-trump-says-he-doesn-t-mind-guardrails-as-anthropic-backed-sa
 event_name: ''
 ---
 
 # Trump says he doesn't mind guardrails as Anthropic-backed safety groups map a post-midterm agenda
 
-On 60 Minutes, President Trump said AI risks can be managed and signaled openness to working with Democrats on safeguards, while warning that the US must not fall behind China. He also said his administration once told the unnamed leader of one of the big AI companies to get ready to go to jail over alleged misuse of AI. A memo from Public First Action, which receives significant Anthropic funding, sets 2027 goals including federal AI laws that do not preempt state rules and says $30 million on hand will go toward making AI a top-tier issue in 2028 races. Sources - Reuters: Trump says AI risks can be managed, signals openness to guardrails - Business Insider: Trump says his team threatened the leader of an AI firm with jail time - Semafor: AI safety groups outline their plans for a new Washington SECURITY
+On 60 Minutes, President Trump said AI risks can be managed and signaled openness to safeguards, while warning that the US must not fall into a deep second position to China. He also said his administration once told the unnamed leader of one of the big AI companies to get ready to go to jail over alleged misuse of AI. A memo from Public First Action, which receives significant Anthropic funding, sets 2027 goals including federal AI laws that do not preempt state rules and says $30 million on hand will go toward making AI a top-tier issue in 2028 races. Business Insider | Semafor SECURITY
 
 <!-- graph:start -->
 ## Connections
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Canonical:** [[2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard]]
+**Related:** [[2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard]] · [[2026-11-09-trump-on-60-minutes-i-don-t-mind-guardrails-and-an-ai-leader]] · [[2026-05-18-president-trump-confirmed-discussions-with-chinese-president]] · [[2026-11-09-anthropic-backed-safety-groups-map-their-post-midterm-washin]]
 <!-- graph:end -->

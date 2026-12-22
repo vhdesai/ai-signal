@@ -22,10 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-01-december-1-2026-cerebras
+- 2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a
 - 2026-07-08-nvidia-denies-reports-that-kyber-rubin-ultra-systems-have-sl
 - 2026-10-28-nvidia-and-oracle-announce-multi-gigawatt-vera-rubin-expansi
 - event-computex-2026-nvidia-vera-rubin-photonic-networking-and-edge-computex-2026-nvidia-vera-rubin-photonic-networking-and-edge
+- 2026-05-16-nvidia-vera-rubin-platform-launches-with-seven-new-chips-for
 embedding_id: 2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Nvidia announced Kyber Galaxy, a space-qualified Vera Rubin NVL72 platform devel
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-01-december-1-2026-cerebras]] · [[2026-07-08-nvidia-denies-reports-that-kyber-rubin-ultra-systems-have-sl]] · [[2026-10-28-nvidia-and-oracle-announce-multi-gigawatt-vera-rubin-expansi]] · [[event-computex-2026-nvidia-vera-rubin-photonic-networking-and-edge-computex-2026-nvidia-vera-rubin-photonic-networking-and-edge]]
+**Related:** [[2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a]] · [[2026-07-08-nvidia-denies-reports-that-kyber-rubin-ultra-systems-have-sl]] · [[2026-10-28-nvidia-and-oracle-announce-multi-gigawatt-vera-rubin-expansi]] · [[event-computex-2026-nvidia-vera-rubin-photonic-networking-and-edge-computex-2026-nvidia-vera-rubin-photonic-networking-and-edge]] · [[2026-05-16-nvidia-vera-rubin-platform-launches-with-seven-new-chips-for]]
 <!-- graph:end -->

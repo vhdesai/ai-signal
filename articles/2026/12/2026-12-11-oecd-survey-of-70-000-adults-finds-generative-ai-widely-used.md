@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-10-microsoft-global-ai-diffusion-report-17-8-of-working-age-pop
 - 2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc
+- 2026-12-15-usage-data-google-s-atlas-2-0-60m-interactions-and-anthropic
 - 2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of
-- 2026-05-18-microsoft-s-2026-global-ai-diffusion-report-documented-that
 embedding_id: 2026-12-11-oecd-survey-of-70-000-adults-finds-generative-ai-widely-used
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A new OECD Global Economic Survey on AI, conducted with Google and Ipsos across 
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-10-microsoft-global-ai-diffusion-report-17-8-of-working-age-pop]] · [[2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc]] · [[2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of]] · [[2026-05-18-microsoft-s-2026-global-ai-diffusion-report-documented-that]]
+**Related:** [[2026-05-10-microsoft-global-ai-diffusion-report-17-8-of-working-age-pop]] · [[2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc]] · [[2026-12-15-usage-data-google-s-atlas-2-0-60m-interactions-and-anthropic]] · [[2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of]]
 <!-- graph:end -->

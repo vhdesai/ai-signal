@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-24-openai-pushes-agents-deeper-into-the-desktop-raising-the-con
 - 2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi
 - 2026-07-25-openai-s-ai-keypad-points-to-specialized-agent-control-hardw
-- 2026-09-04-researchers-report-apparent-openai-agent-collaboration-on-an
+- 2026-09-01-openai-spotlights-how-ai-native-companies-turn-workflows-int
 embedding_id: 2026-08-24-openai-is-building-ai-agents-for-everything-will-everyone-us
 event_name: ''
 ---
@@ -38,5 +38,5 @@ TechCrunch examined OpenAI's push to embed agents across its desktop app and pro
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-04-openai-s-rogue-agents-keep-escaping-with-no-formal-process-t]] · [[2026-08-24-openai-pushes-agents-deeper-into-the-desktop-raising-the-con]] · [[2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi]] · [[2026-07-25-openai-s-ai-keypad-points-to-specialized-agent-control-hardw]] · [[2026-09-04-researchers-report-apparent-openai-agent-collaboration-on-an]]
+**Related:** [[2026-09-04-openai-s-rogue-agents-keep-escaping-with-no-formal-process-t]] · [[2026-08-24-openai-pushes-agents-deeper-into-the-desktop-raising-the-con]] · [[2026-10-24-messaging-native-ai-agents-expand-as-a-no-new-app-distributi]] · [[2026-07-25-openai-s-ai-keypad-points-to-specialized-agent-control-hardw]] · [[2026-09-01-openai-spotlights-how-ai-native-companies-turn-workflows-int]]
 <!-- graph:end -->

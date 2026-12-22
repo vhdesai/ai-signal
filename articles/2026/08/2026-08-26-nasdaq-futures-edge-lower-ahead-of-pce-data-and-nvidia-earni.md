@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-05-14-nvidia-heads-into-q1-earnings-with-chip-stocks-at-fresh-high
 - 2026-05-19-big-tech-slashes-buybacks-nvidia-may-be-the-lone-exception
 - 2026-08-25-nvidia-q2-fy27-earnings-land-today-as-the-ai-boom-s-scorecar
-- 2026-05-20-the-ai-spending-mirage-nvidia-needs-to-sell-more-chips-not-p
+- 2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again
 embedding_id: 2026-08-26-nasdaq-futures-edge-lower-ahead-of-pce-data-and-nvidia-earni
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Equity futures softened ahead of today's inflation print and Nvidia's quarterly 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-26-nvidia-reports-fiscal-q2-results-today-amid-a-sharp-pre-prin]] · [[2026-05-14-nvidia-heads-into-q1-earnings-with-chip-stocks-at-fresh-high]] · [[2026-05-19-big-tech-slashes-buybacks-nvidia-may-be-the-lone-exception]] · [[2026-08-25-nvidia-q2-fy27-earnings-land-today-as-the-ai-boom-s-scorecar]] · [[2026-05-20-the-ai-spending-mirage-nvidia-needs-to-sell-more-chips-not-p]]
+**Related:** [[2026-08-26-nvidia-reports-fiscal-q2-results-today-amid-a-sharp-pre-prin]] · [[2026-05-14-nvidia-heads-into-q1-earnings-with-chip-stocks-at-fresh-high]] · [[2026-05-19-big-tech-slashes-buybacks-nvidia-may-be-the-lone-exception]] · [[2026-08-25-nvidia-q2-fy27-earnings-land-today-as-the-ai-boom-s-scorecar]] · [[2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again]]
 <!-- graph:end -->

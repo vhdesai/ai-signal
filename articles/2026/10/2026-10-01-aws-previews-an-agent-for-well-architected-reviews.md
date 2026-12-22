@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud
 - 2026-11-30-aws-brings-agent-collaboration-into-docs-sheets-and-slides
-- 2026-11-30-daily-ai-news-digest-november-30-2026
 - 2026-09-04-aws-details-lifecycle-policies-for-long-running-agent-memory
-- 2026-11-30-november-30-2026-cnbc
+- 2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici
+- 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
 embedding_id: 2026-10-01-aws-previews-an-agent-for-well-architected-reviews
 event_name: ''
 ---
@@ -38,5 +38,5 @@ AWS introduced Well-Architected Agent in preview to assess cloud environments an
 
 **Entities:** [[Amazon]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud]] · [[2026-11-30-aws-brings-agent-collaboration-into-docs-sheets-and-slides]] · [[2026-11-30-daily-ai-news-digest-november-30-2026]] · [[2026-09-04-aws-details-lifecycle-policies-for-long-running-agent-memory]] · [[2026-11-30-november-30-2026-cnbc]]
+**Related:** [[2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud]] · [[2026-11-30-aws-brings-agent-collaboration-into-docs-sheets-and-slides]] · [[2026-09-04-aws-details-lifecycle-policies-for-long-running-agent-memory]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]]
 <!-- graph:end -->

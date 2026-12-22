@@ -29,6 +29,7 @@ related_article_ids:
 - 2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c
 - 2026-07-20-tsmc-accelerates-arizona-buildout-to-capture-the-ai-megatren
 - 2026-07-20-tsmc-accelerates-arizona-build-out-adding-100b-and-citing-an
+- 2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as
 embedding_id: 2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil
 event_name: ''
 ---
@@ -42,5 +43,5 @@ TSMC broke ground on its fifth advanced fab in Arizona and dedicated an expanded
 
 **Entities:** [[AMD]] · [[Apple]] · [[NVIDIA]] · [[TSMC]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c]] · [[2026-07-20-tsmc-accelerates-arizona-buildout-to-capture-the-ai-megatren]] · [[2026-07-20-tsmc-accelerates-arizona-build-out-adding-100b-and-citing-an]]
+**Related:** [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c]] · [[2026-07-20-tsmc-accelerates-arizona-buildout-to-capture-the-ai-megatren]] · [[2026-07-20-tsmc-accelerates-arizona-build-out-adding-100b-and-citing-an]] · [[2026-11-21-calls-for-jensen-huang-s-return-grow-including-from-trump-as]]
 <!-- graph:end -->

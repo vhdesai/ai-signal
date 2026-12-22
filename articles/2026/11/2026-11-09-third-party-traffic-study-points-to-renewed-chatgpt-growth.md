@@ -17,10 +17,9 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-09-chatgpt-s-traffic-rebounds-as-it-holds-more-than-81-of-chatb
+canonical_article_id: 2026-11-09-chatgpt-still-holds-81-of-ai-chatbot-traffic-graphite-finds
 related_article_ids:
 - 2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth
-- 2026-07-29-chatgpt-nears-1-billion-weekly-active-users
 embedding_id: 2026-11-09-third-party-traffic-study-points-to-renewed-chatgpt-growth
 event_name: ''
 ---
@@ -33,6 +32,6 @@ Business Insider reports that a Graphite study using Similarweb data puts ChatGP
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-11-09-chatgpt-s-traffic-rebounds-as-it-holds-more-than-81-of-chatb]]
-**Related:** [[2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth]] · [[2026-07-29-chatgpt-nears-1-billion-weekly-active-users]]
+**Canonical:** [[2026-11-09-chatgpt-still-holds-81-of-ai-chatbot-traffic-graphite-finds]]
+**Related:** [[2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth]]
 <!-- graph:end -->

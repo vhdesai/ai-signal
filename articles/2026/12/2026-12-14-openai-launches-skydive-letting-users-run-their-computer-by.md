@@ -20,14 +20,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-14-openai-s-skydive-lets-chatgpt-operate-a-mac-by-voice-in-real
-- 2026-12-14-openai-launches-skydive-real-time-voice-and-screen-control-o
-- 2026-12-18-chatgpt-voice-gains-live-video-and-screen-sharing-as-skydive
-- 2026-12-18-openai-makes-video-capable-gpt-live-1-2-the-default-chatgpt
-- 2026-08-14-openai-rolls-out-computer-history-for-the-chatgpt-mac-app
+dedupe_status: duplicate
+canonical_article_id: 2026-12-14-openai-launches-skydive-chatgpt-now-watches-and-operates-you
+related_article_ids: []
 embedding_id: 2026-12-14-openai-launches-skydive-letting-users-run-their-computer-by
 event_name: ''
 ---
@@ -41,5 +36,5 @@ Skydive lets ChatGPT users control their desktop by speaking or typing; instead 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-14-openai-s-skydive-lets-chatgpt-operate-a-mac-by-voice-in-real]] · [[2026-12-14-openai-launches-skydive-real-time-voice-and-screen-control-o]] · [[2026-12-18-chatgpt-voice-gains-live-video-and-screen-sharing-as-skydive]] · [[2026-12-18-openai-makes-video-capable-gpt-live-1-2-the-default-chatgpt]] · [[2026-08-14-openai-rolls-out-computer-history-for-the-chatgpt-mac-app]]
+**Canonical:** [[2026-12-14-openai-launches-skydive-chatgpt-now-watches-and-operates-you]]
 <!-- graph:end -->

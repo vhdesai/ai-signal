@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-19-anthropic-tops-cnbc-disruptor-50-with-80-yoy-revenue-growth
 - 2026-05-19-anthropic-tops-cnbc-disruptor-50-1-over-openai-on-80-revenue
+- 2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a
 - 2026-08-15-anthropic-posts-11-5b-q2-revenue-first-profitable-quarter
-- 2026-05-28-anthropic-raises-65b-at-965b-valuation-surpassing-openai-as
 embedding_id: 2026-05-18-trending-anthropic-tops-cnbc-disruptor-50-for-2026
 event_name: ''
 ---
@@ -38,5 +38,5 @@ CNBC published its 2026 Disruptor 50 ranking with Anthropic in the No. 1 positio
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-05-19-anthropic-tops-cnbc-disruptor-50-with-80-yoy-revenue-growth]] · [[2026-05-19-anthropic-tops-cnbc-disruptor-50-1-over-openai-on-80-revenue]] · [[2026-08-15-anthropic-posts-11-5b-q2-revenue-first-profitable-quarter]] · [[2026-05-28-anthropic-raises-65b-at-965b-valuation-surpassing-openai-as]]
+**Related:** [[2026-05-19-anthropic-tops-cnbc-disruptor-50-with-80-yoy-revenue-growth]] · [[2026-05-19-anthropic-tops-cnbc-disruptor-50-1-over-openai-on-80-revenue]] · [[2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a]] · [[2026-08-15-anthropic-posts-11-5b-q2-revenue-first-profitable-quarter]]
 <!-- graph:end -->

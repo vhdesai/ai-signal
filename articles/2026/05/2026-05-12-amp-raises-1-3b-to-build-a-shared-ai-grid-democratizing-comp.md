@@ -3,14 +3,14 @@ article_id: 2026-05-12-amp-raises-1-3b-to-build-a-shared-ai-grid-democratizing-c
 title: Amp raises $1.3B to build a shared AI "Grid" democratizing compute access
 date: '2026-05-12'
 source: NYT / DNyuz  · AI Business
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://dnyuz.com/2026/05/12/start-up-raises-1-3-billion-for-an-a-i-grid/
+url_canonical: https://dnyuz.com/2026/05/12/start-up-raises-1-3-billion-for-an-a-i-grid/
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: a06b41dcf1830065c0cc7b4d5b037f90dc109c8dffdc6d6d77abfeb0a092bf69
 normalized_title_hash: dbe999a9e289155b
-canonical_url_hash: ''
+canonical_url_hash: 50ddfc2bd361b9db
 tags:
 - Hot
 entities:
@@ -26,8 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation
 - 2026-07-01-neocloud-together-ai-raises-800m-at-an-8-3b-valuation
-- 2026-12-04-december-3-2026-dcd
 - 2026-07-27-multiverse-computing-raises-570m-series-c-at-a-1-7b-valuatio
+- 2026-07-01-neocloud-together-ai-raises-800m-leaps-to-an-8-3b-valuation
+- 2026-07-01-together-ai-raises-800m-series-c-at-an-8-3b-valuation
 embedding_id: 2026-05-12-amp-raises-1-3b-to-build-a-shared-ai-grid-democratizing-comp
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Anjney Midha's public-benefit corporation Amp raised over $1.3B from a16z, Y Com
 
 **Entities:** [[Mistral]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]] · [[2026-07-01-neocloud-together-ai-raises-800m-at-an-8-3b-valuation]] · [[2026-12-04-december-3-2026-dcd]] · [[2026-07-27-multiverse-computing-raises-570m-series-c-at-a-1-7b-valuatio]]
+**Related:** [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]] · [[2026-07-01-neocloud-together-ai-raises-800m-at-an-8-3b-valuation]] · [[2026-07-27-multiverse-computing-raises-570m-series-c-at-a-1-7b-valuatio]] · [[2026-07-01-neocloud-together-ai-raises-800m-leaps-to-an-8-3b-valuation]] · [[2026-07-01-together-ai-raises-800m-series-c-at-an-8-3b-valuation]]
 <!-- graph:end -->

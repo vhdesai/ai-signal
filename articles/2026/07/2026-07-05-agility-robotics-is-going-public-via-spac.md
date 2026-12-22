@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-08-agility-robotics-is-the-first-us-humanoid-robot-company-to-g
+- 2026-11-08-agility-robotics-faces-the-profitability-test-after-the-firs
 - 2026-11-08-humanoid-robots-face-their-first-public-market-test-as-amazo
 - 2026-11-08-humanoid-robots-get-their-first-public-market-test-as-amazon
 - 2026-08-25-robotics-startup-generalist-reaches-3b-valuation-on-200m-ext
-- 2026-08-25-robotics-startup-generalist-hits-3b-valuation-with-200m-exte
 embedding_id: 2026-07-05-agility-robotics-is-going-public-via-spac
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Agility Robotics, maker of the Digit humanoid robot, is merging with Churchill C
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-11-08-agility-robotics-is-the-first-us-humanoid-robot-company-to-g]] · [[2026-11-08-humanoid-robots-face-their-first-public-market-test-as-amazo]] · [[2026-11-08-humanoid-robots-get-their-first-public-market-test-as-amazon]] · [[2026-08-25-robotics-startup-generalist-reaches-3b-valuation-on-200m-ext]] · [[2026-08-25-robotics-startup-generalist-hits-3b-valuation-with-200m-exte]]
+**Related:** [[2026-11-08-agility-robotics-is-the-first-us-humanoid-robot-company-to-g]] · [[2026-11-08-agility-robotics-faces-the-profitability-test-after-the-firs]] · [[2026-11-08-humanoid-robots-face-their-first-public-market-test-as-amazo]] · [[2026-11-08-humanoid-robots-get-their-first-public-market-test-as-amazon]] · [[2026-08-25-robotics-startup-generalist-reaches-3b-valuation-on-200m-ext]]
 <!-- graph:end -->

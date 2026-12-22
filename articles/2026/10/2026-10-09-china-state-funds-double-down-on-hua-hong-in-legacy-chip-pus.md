@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-13-huawei-s-ai-chip-trajectory-tightens-china-s-domestic-stack
 - 2026-05-13-huawei-ai-chip-trajectory-accelerates-amid-china-s-compute-p
+- 2026-12-18-reuters-huawei-targets-more-than-2m-ai-chips-in-2027-but-mem
 - 2026-05-09-deepseek-closing-45-50b-first-external-funding-round
-- 2026-08-31-china-s-cxmt-makes-a-breakthrough-in-advanced-high-bandwidth
 embedding_id: 2026-10-09-china-state-funds-double-down-on-hua-hong-in-legacy-chip-pus
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Chinese state funds are pouring billions of yuan into Hua Hong's parent and a ne
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-13-huawei-s-ai-chip-trajectory-tightens-china-s-domestic-stack]] · [[2026-05-13-huawei-ai-chip-trajectory-accelerates-amid-china-s-compute-p]] · [[2026-05-09-deepseek-closing-45-50b-first-external-funding-round]] · [[2026-08-31-china-s-cxmt-makes-a-breakthrough-in-advanced-high-bandwidth]]
+**Related:** [[2026-05-13-huawei-s-ai-chip-trajectory-tightens-china-s-domestic-stack]] · [[2026-05-13-huawei-ai-chip-trajectory-accelerates-amid-china-s-compute-p]] · [[2026-12-18-reuters-huawei-targets-more-than-2m-ai-chips-in-2027-but-mem]] · [[2026-05-09-deepseek-closing-45-50b-first-external-funding-round]]
 <!-- graph:end -->

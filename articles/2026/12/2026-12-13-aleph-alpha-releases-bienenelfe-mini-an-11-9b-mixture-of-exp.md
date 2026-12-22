@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear
 - 2026-04-11-minimax-officially-open-sourced-minimax-m2-7-on-hugging-face
 - 2026-04-23-cohere-and-aleph-alpha-explore-20b-european-ai-combination
-- 2026-05-07-sakana-ai-trains-7b-model-to-orchestrate-gpt-5-claude-and-ge
 embedding_id: 2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-mixture-of-exp
 event_name: ''
 ---
@@ -38,5 +37,5 @@ The German lab's research-oriented English–German model runs on a single GPU a
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-open-moe-with]] · [[2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear]] · [[2026-04-11-minimax-officially-open-sourced-minimax-m2-7-on-hugging-face]] · [[2026-04-23-cohere-and-aleph-alpha-explore-20b-european-ai-combination]] · [[2026-05-07-sakana-ai-trains-7b-model-to-orchestrate-gpt-5-claude-and-ge]]
+**Related:** [[2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-open-moe-with]] · [[2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear]] · [[2026-04-11-minimax-officially-open-sourced-minimax-m2-7-on-hugging-face]] · [[2026-04-23-cohere-and-aleph-alpha-explore-20b-european-ai-combination]]
 <!-- graph:end -->

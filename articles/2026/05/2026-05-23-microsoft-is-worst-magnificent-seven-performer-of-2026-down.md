@@ -28,8 +28,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel
 - 2026-05-28-microsoft-outperforms-in-holiday-shortened-magnificent-7-wee
-- 2026-10-29-october-28-2026-wall-street-journal
 - 2026-08-06-microsoft-s-ai-revenue-70-flows-through-openai-raising-conce
+- 2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec
 - 2026-06-25-microsoft-slides-as-stifel-cuts-target-on-ai-spend-margin-co
 embedding_id: 2026-05-23-microsoft-is-worst-magnificent-seven-performer-of-2026-down
 event_name: ''
@@ -44,5 +44,5 @@ Microsoft has lagged the rest of the Magnificent Seven this year even as its AI 
 
 **Entities:** [[IBM]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel]] · [[2026-05-28-microsoft-outperforms-in-holiday-shortened-magnificent-7-wee]] · [[2026-10-29-october-28-2026-wall-street-journal]] · [[2026-08-06-microsoft-s-ai-revenue-70-flows-through-openai-raising-conce]] · [[2026-06-25-microsoft-slides-as-stifel-cuts-target-on-ai-spend-margin-co]]
+**Related:** [[2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel]] · [[2026-05-28-microsoft-outperforms-in-holiday-shortened-magnificent-7-wee]] · [[2026-08-06-microsoft-s-ai-revenue-70-flows-through-openai-raising-conce]] · [[2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec]] · [[2026-06-25-microsoft-slides-as-stifel-cuts-target-on-ai-spend-margin-co]]
 <!-- graph:end -->

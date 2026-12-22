@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-07-25-28-9m-parameter-llm-runs-locally-on-an-8-esp32-microcontroll
 - 2026-10-29-university-of-washington-researchers-presented-micro-languag
 - 2026-10-19-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at-0-15
+- 2026-10-19-hot-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at
 - 2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier
-- 2026-08-03-2-deepseek-v4-flash-rated-the-cheapest-well-known-model-to-r
 embedding_id: 2026-07-25-28-9m-parameter-llm-now-runs-locally-on-an-8-esp32-microcont
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A developer ran a 28.9M-parameter TinyStories model entirely on an ESP32-S3 (~$8
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-25-28-9m-parameter-llm-runs-locally-on-an-8-esp32-microcontroll]] · [[2026-10-29-university-of-washington-researchers-presented-micro-languag]] · [[2026-10-19-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at-0-15]] · [[2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier]] · [[2026-08-03-2-deepseek-v4-flash-rated-the-cheapest-well-known-model-to-r]]
+**Related:** [[2026-07-25-28-9m-parameter-llm-runs-locally-on-an-8-esp32-microcontroll]] · [[2026-10-29-university-of-washington-researchers-presented-micro-languag]] · [[2026-10-19-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at-0-15]] · [[2026-10-19-hot-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at]] · [[2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier]]
 <!-- graph:end -->

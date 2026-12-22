@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie
+- 2026-12-13-albanese-to-tell-altman-amodei-and-pichai-be-a-solution-not
 - 2026-09-27-australia-summons-openai-and-anthropic-ceos-to-a-senate-ai-i
 - 2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb
 embedding_id: 2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m
@@ -39,5 +40,5 @@ Australia's prime minister met the three CEOs in Miami and pushed for Australian
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie]] · [[2026-09-27-australia-summons-openai-and-anthropic-ceos-to-a-senate-ai-i]] · [[2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb]]
+**Related:** [[2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie]] · [[2026-12-13-albanese-to-tell-altman-amodei-and-pichai-be-a-solution-not]] · [[2026-09-27-australia-summons-openai-and-anthropic-ceos-to-a-senate-ai-i]] · [[2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb]]
 <!-- graph:end -->

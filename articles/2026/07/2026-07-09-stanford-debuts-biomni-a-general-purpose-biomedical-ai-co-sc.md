@@ -8,7 +8,7 @@ url_canonical: https://news.stanford.edu/stories/2026/07/biomni-ai-powered-biome
 url_status: broken
 digest_source: digests\raw\2026-07-10_082135_Inbox_Fw Daily AI News Digest - July
   10, 2026.md
-content_hash: 6e0271be4c021fedb0c16eb6698da70567d470bea06d3057301fd31b1307061e
+content_hash: 1fe30fee0fb10bc34ad3b3db33ac42a106a08a4a6a3b297cc854d1fe506eaf54
 normalized_title_hash: d8e2e7766bb5d8d5
 canonical_url_hash: da96ed2d33a5a5c1
 tags: []
@@ -30,7 +30,7 @@ event_name: ''
 
 # Stanford debuts Biomni, a general-purpose biomedical AI co-scientist
 
-Stanford unveiled Biomni, an AI agent that autonomously executes biomedical research workflows: reading literature, forming hypotheses, selecting tools, writing code, and interpreting results. It integrates 150 tools, 105 software packages, and 59 databases across 25 subdomains. In one case, it analyzed more than 450 files in roughly 40 minutes. NEW ROBOTICS
+Stanford unveiled Biomni, an AI agent that autonomously executes biomedical research workflows: reading literature, forming hypotheses, selecting tools, writing code, and interpreting results. It integrates 150 tools, 105 software packages, and 59 databases across 25 subdomains. In one case, it analyzed more than 450 files in roughly 40 minutes. ROBOTICS
 
 <!-- graph:start -->
 ## Connections

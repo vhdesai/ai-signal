@@ -4,14 +4,14 @@ title: 'Analytics Vidhya: Top 10 LLM Research Papers of 2026 — DeepMind, Huggi
   and More'
 date: '2026-05-11'
 source: 🔗 Analytics Vidhya  · 🏛 Multiple institutions
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.analyticsvidhya.com/blog/2026/05/top-llm-research-papers-2026/
+url_canonical: https://www.analyticsvidhya.com/blog/2026/05/top-llm-research-papers-2026/
+url_status: found
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: cc316a330acf93e6efd352ef55dd2551b9fa3a868a08d6cab60999e2a5751f54
 normalized_title_hash: e9223f0f61890963
-canonical_url_hash: ''
+canonical_url_hash: 8042483ad0751a7c
 tags:
 - New
 entities:
@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-07-05-icml-2026-awards-highlight-diffusion-sampling-diffusion-lang
 - 2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving
 - 2026-05-03-research-academic-arxiv-cs-ai-arxiv-cs-lg-arxiv-cs-cl-arxiv
-- 2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17
+- 2026-09-21-google-study-procedural-graphs-meaningfully-improve-llm-agen
 embedding_id: 2026-05-11-analytics-vidhya-top-10-llm-research-papers-of-2026-deepmind
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Analytics Vidhya published a curated roundup of the ten most impactful LLM resea
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl]] · [[2026-07-05-icml-2026-awards-highlight-diffusion-sampling-diffusion-lang]] · [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving]] · [[2026-05-03-research-academic-arxiv-cs-ai-arxiv-cs-lg-arxiv-cs-cl-arxiv]] · [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17]]
+**Related:** [[2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl]] · [[2026-07-05-icml-2026-awards-highlight-diffusion-sampling-diffusion-lang]] · [[2026-12-10-mit-s-algopilot-helps-llms-choose-the-right-problem-solving]] · [[2026-05-03-research-academic-arxiv-cs-ai-arxiv-cs-lg-arxiv-cs-cl-arxiv]] · [[2026-09-21-google-study-procedural-graphs-meaningfully-improve-llm-agen]]
 <!-- graph:end -->

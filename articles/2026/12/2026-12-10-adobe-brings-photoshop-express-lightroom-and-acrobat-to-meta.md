@@ -27,7 +27,6 @@ related_article_ids:
 - 2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c
 - 2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a
 - 2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v
-- 2026-06-19-adobe-embeds-firefly-creative-agent-into-chatgpt-claude-and
 embedding_id: 2026-12-10-adobe-brings-photoshop-express-lightroom-and-acrobat-to-meta
 event_name: ''
 ---
@@ -41,5 +40,5 @@ Adobe launched Adobe for Muse, letting US users of Meta’s personal AI agent ca
 
 **Entities:** [[Adobe]] · [[Anthropic]] · [[Meta]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c]] · [[2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a]] · [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-06-19-adobe-embeds-firefly-creative-agent-into-chatgpt-claude-and]]
+**Related:** [[2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c]] · [[2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a]] · [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]]
 <!-- graph:end -->

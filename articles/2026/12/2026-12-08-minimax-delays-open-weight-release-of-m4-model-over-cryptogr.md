@@ -21,6 +21,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-06-minimax-safety-chief-says-restricted-closed-source-ai-may-be
 - 2026-07-07-minimax-releases-2-7t-parameter-open-weight-model
 - 2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m
 - 2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to
@@ -36,5 +37,5 @@ Chinese AI lab MiniMax confirmed it is delaying the open-weight release of its M
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-07-07-minimax-releases-2-7t-parameter-open-weight-model]] · [[2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m]] · [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to]]
+**Related:** [[2026-12-06-minimax-safety-chief-says-restricted-closed-source-ai-may-be]] · [[2026-07-07-minimax-releases-2-7t-parameter-open-weight-model]] · [[2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m]] · [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to]]
 <!-- graph:end -->

@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-09-01-indian-ai-chip-startup-agrani-labs-raising-50m-at-up-to-200m
 - 2026-04-01-south-korean-ai-inference-chip-startup-rebellions-raised-400
 - 2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b
-- 2026-08-10-half-of-ai-s-record-407b-in-h1-2026-funding-went-to-openai-a
+- 2026-12-13-samsung-invests-200-million-in-korean-ai-chipmaker-rebellion
 embedding_id: 2026-11-15-bharat-semi-raises-24-million-for-programmable-ai-sensor-chi
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Bharat Semi raised a $24 million all-equity seed round led by Info Edge Group, S
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-01-indian-ai-chip-startup-agrani-labs-raising-50m-at-up-to-200m]] · [[2026-04-01-south-korean-ai-inference-chip-startup-rebellions-raised-400]] · [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b]] · [[2026-08-10-half-of-ai-s-record-407b-in-h1-2026-funding-went-to-openai-a]]
+**Related:** [[2026-09-01-indian-ai-chip-startup-agrani-labs-raising-50m-at-up-to-200m]] · [[2026-04-01-south-korean-ai-inference-chip-startup-rebellions-raised-400]] · [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b]] · [[2026-12-13-samsung-invests-200-million-in-korean-ai-chipmaker-rebellion]]
 <!-- graph:end -->

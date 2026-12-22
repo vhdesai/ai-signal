@@ -21,8 +21,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-28-mit-uses-a-small-data-ml-algorithm-to-make-rna-vaccines-stab
 - 2026-09-28-mit-uses-small-data-machine-learning-to-make-rna-vaccines-su
+- 2026-10-19-ai-helps-create-ultra-stable-freezer-free-mrna-vaccines
 - 2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe
-- 2026-09-21-mit-an-ai-powered-barcode-identifies-senescent-cells-without
 embedding_id: 2026-09-28-mit-ml-designed-formulation-lets-rna-vaccines-survive-withou
 event_name: ''
 ---
@@ -35,5 +35,5 @@ MIT’s Koch Institute, working with CSAIL, used a small-data machine learning a
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-28-mit-uses-a-small-data-ml-algorithm-to-make-rna-vaccines-stab]] · [[2026-09-28-mit-uses-small-data-machine-learning-to-make-rna-vaccines-su]] · [[2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe]] · [[2026-09-21-mit-an-ai-powered-barcode-identifies-senescent-cells-without]]
+**Related:** [[2026-09-28-mit-uses-a-small-data-ml-algorithm-to-make-rna-vaccines-stab]] · [[2026-09-28-mit-uses-small-data-machine-learning-to-make-rna-vaccines-su]] · [[2026-10-19-ai-helps-create-ultra-stable-freezer-free-mrna-vaccines]] · [[2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe]]
 <!-- graph:end -->

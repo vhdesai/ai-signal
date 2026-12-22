@@ -8,7 +8,7 @@ url_canonical: https://www.theinformation.com/articles/google-nears-release-of-f
 url_status: broken
 digest_source: digests\raw\2026-09-24_083752_Inbox_Fw Daily AI News Digest - September
   24, 2026.md
-content_hash: 87408763c962debd347f74e13a4c995b17634d6bd4952e3a224017e3cf0d84f1
+content_hash: 675e388c7d62ae969cf5b68865e0d9a6fa449d59c158a28acd580655eb02b129
 normalized_title_hash: b0af772878b436d5
 canonical_url_hash: cb132b8476870379
 tags:
@@ -35,7 +35,7 @@ event_name: ''
 
 # Google nears Gemini 4 release; DeepMind chief says "much earlier" than year-end
 
-At The Information's AI Agenda Live Summit — in his first media appearance as the new DeepMind chief — Koray Kavukcuoglu said Google is nearing release of Gemini 4, which is now in post-training and is hoped to ship "much earlier" than year-end. Google engineers already use it internally on the Antigravity coding tool. Gemini 3.5 Pro reportedly missed three deadlines and never shipped, prompting Google to "take a step back" to maximize learning speed. Kavukcuoglu also signaled DeepMind is shifting away from an AGI-centric identity toward "trustworthy intelligent agents" — as Anthropic Mythos/Fable and OpenAI's GPT-6 line have opened a lead in the frontier. Research Breakthroughs BREAKING RESEARCH
+At The Information's AI Agenda Live Summit — in his first media appearance as the new DeepMind chief — Koray Kavukcuoglu said Google is nearing release of Gemini 4, which is now in post-training and is hoped to ship "much earlier" than year-end. Google engineers already use it internally on the Antigravity coding tool. Gemini 3.5 Pro reportedly missed three deadlines and never shipped, prompting Google to "take a step back" to maximize learning speed. Kavukcuoglu also signaled DeepMind is shifting away from an AGI-centric identity toward "trustworthy intelligent agents" — as Anthropic Mythos/Fable and OpenAI's GPT-6 line have opened a lead in the frontier. Research Breakthroughs RESEARCH
 
 <!-- graph:start -->
 ## Connections

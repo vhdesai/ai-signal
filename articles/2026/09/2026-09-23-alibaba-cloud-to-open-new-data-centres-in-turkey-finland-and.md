@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-28-alibaba-cloud-opens-first-brazil-cloud-region-with-agentic-a
+- 2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f
 embedding_id: 2026-09-23-alibaba-cloud-to-open-new-data-centres-in-turkey-finland-and
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Alibaba Cloud will bring three new European regions online over the next 12 mont
 
 **Entities:** [[Alibaba]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-28-alibaba-cloud-opens-first-brazil-cloud-region-with-agentic-a]]
+**Related:** [[2026-08-28-alibaba-cloud-opens-first-brazil-cloud-region-with-agentic-a]] · [[2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f]]
 <!-- graph:end -->

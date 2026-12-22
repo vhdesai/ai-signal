@@ -20,9 +20,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-19-gartner-survey-finds-only-13-of-cios-say-their-enterprise-ha
+- 2026-10-19-ai-spending-outpaces-value-and-workforce-preparation-gartner
 - 2026-10-19-surveyenterpriseai-spending-outpaces-value-and-workforce-pre
 - 2026-06-23-gartner-two-thirds-of-ai-led-legacy-migrations-will-fail
-- 2026-10-20-october-19-2026-cio-dive
 - 2026-04-13-source-mit-csail-uc-berkeley-national-day-today
 embedding_id: 2026-10-19-adoption-roigartner-survey-finds-only-13-of-cios-report-sign
 event_name: ''
@@ -35,5 +35,5 @@ Gartner reports that 13% of surveyed CIOs say their enterprise has realized sign
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-10-19-gartner-survey-finds-only-13-of-cios-say-their-enterprise-ha]] · [[2026-10-19-surveyenterpriseai-spending-outpaces-value-and-workforce-pre]] · [[2026-06-23-gartner-two-thirds-of-ai-led-legacy-migrations-will-fail]] · [[2026-10-20-october-19-2026-cio-dive]] · [[2026-04-13-source-mit-csail-uc-berkeley-national-day-today]]
+**Related:** [[2026-10-19-gartner-survey-finds-only-13-of-cios-say-their-enterprise-ha]] · [[2026-10-19-ai-spending-outpaces-value-and-workforce-preparation-gartner]] · [[2026-10-19-surveyenterpriseai-spending-outpaces-value-and-workforce-pre]] · [[2026-06-23-gartner-two-thirds-of-ai-led-legacy-migrations-will-fail]] · [[2026-04-13-source-mit-csail-uc-berkeley-national-day-today]]
 <!-- graph:end -->

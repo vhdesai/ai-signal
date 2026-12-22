@@ -4,14 +4,14 @@ title: Alibaba & Tencent Signal AI Spending Surge Despite Earnings Pressure as H
   Chips Ramp
 date: '2026-05-14'
 source: South China Morning Post
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.scmp.com/tech/big-tech/article/3353573/alibaba-tencent-signal-ai-spending-surge-despite-earnings-pressure-china-chips-ramp
+url_canonical: https://www.scmp.com/tech/big-tech/article/3353573/alibaba-tencent-signal-ai-spending-surge-despite-earnings-pressure-china-chips-ramp
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: cbfe17ef5cc6a88eb981ba2bb463edfa2e4e44516a724f64c6b17b808a53b707
 normalized_title_hash: 668c507d1a2dc8aa
-canonical_url_hash: ''
+canonical_url_hash: 660300debee3a253
 tags: []
 entities:
 - Alibaba

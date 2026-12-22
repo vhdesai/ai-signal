@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-28-elevenlabs-releases-eleven-v4-and-v4-turbo
+- 2026-11-13-elevenlabs-previews-elevenai-a-team-app-for-meeting-notes-di
 - 2026-08-09-nvidia-releases-nemotronlabs-voicechat-11b-an-open-full-dupl
 - 2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop
 - 2026-07-20-alibaba-s-tongyi-lab-releases-qwen-audio-3-0-tts-across-16-l
-- 2026-09-28-elevenlabs-releases-eleven-v4-and-v4-turbo-adding-90-languag
 embedding_id: 2026-05-27-omnivoice-studio-debuts-as-an-open-source-elevenlabs-alterna
 event_name: ''
 ---
@@ -37,5 +37,5 @@ An independent research team released OmniVoice Studio, an open-source text-to-s
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-09-28-elevenlabs-releases-eleven-v4-and-v4-turbo]] · [[2026-08-09-nvidia-releases-nemotronlabs-voicechat-11b-an-open-full-dupl]] · [[2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop]] · [[2026-07-20-alibaba-s-tongyi-lab-releases-qwen-audio-3-0-tts-across-16-l]] · [[2026-09-28-elevenlabs-releases-eleven-v4-and-v4-turbo-adding-90-languag]]
+**Related:** [[2026-09-28-elevenlabs-releases-eleven-v4-and-v4-turbo]] · [[2026-11-13-elevenlabs-previews-elevenai-a-team-app-for-meeting-notes-di]] · [[2026-08-09-nvidia-releases-nemotronlabs-voicechat-11b-an-open-full-dupl]] · [[2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop]] · [[2026-07-20-alibaba-s-tongyi-lab-releases-qwen-audio-3-0-tts-across-16-l]]
 <!-- graph:end -->

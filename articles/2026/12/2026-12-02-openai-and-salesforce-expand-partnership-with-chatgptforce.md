@@ -19,9 +19,10 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-02-december-3-2026-the-wall-street-journal-2
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but
 embedding_id: 2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce
 event_name: ''
 ---
@@ -35,5 +36,5 @@ An enhanced Salesforce plugin (beta) brings Sales, Marketing and Revenue Cloud s
 
 **Entities:** [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-12-02-december-3-2026-the-wall-street-journal-2]]
+**Related:** [[2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but]]
 <!-- graph:end -->

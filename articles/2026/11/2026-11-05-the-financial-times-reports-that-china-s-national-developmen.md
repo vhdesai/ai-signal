@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-05-china-tightens-the-hardware-chokehold-h200s-stall-in-hong-ko
 - 2026-08-27-softbank-explores-buying-majority-stake-in-1x-humanoid-maker
+- 2026-11-12-softbank-leads-500m-round-in-agile-robots-at-8-5b-valuation
 - 2026-11-20-softbank-s-masayoshi-son-explored-a-1-trillion-buyout-of-mem
-- 2026-05-25-softbank-insiders-question-masayoshi-son-s-60b-openai-bet
 embedding_id: 2026-11-05-the-financial-times-reports-that-china-s-national-developmen
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Financial Times reports that China's National Development and Reform Commiss
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Global AI Race]]
-**Related:** [[2026-11-05-china-tightens-the-hardware-chokehold-h200s-stall-in-hong-ko]] · [[2026-08-27-softbank-explores-buying-majority-stake-in-1x-humanoid-maker]] · [[2026-11-20-softbank-s-masayoshi-son-explored-a-1-trillion-buyout-of-mem]] · [[2026-05-25-softbank-insiders-question-masayoshi-son-s-60b-openai-bet]]
+**Related:** [[2026-11-05-china-tightens-the-hardware-chokehold-h200s-stall-in-hong-ko]] · [[2026-08-27-softbank-explores-buying-majority-stake-in-1x-humanoid-maker]] · [[2026-11-12-softbank-leads-500m-round-in-agile-robots-at-8-5b-valuation]] · [[2026-11-20-softbank-s-masayoshi-son-explored-a-1-trillion-buyout-of-mem]]
 <!-- graph:end -->

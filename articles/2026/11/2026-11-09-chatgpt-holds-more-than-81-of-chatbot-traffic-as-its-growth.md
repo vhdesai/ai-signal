@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-chatgpt-still-holds-81-of-ai-chatbot-traffic-graphite-finds
 - 2026-11-09-chatgpt-s-growth-rebounds-as-it-holds-more-than-81-of-chatbo
 - 2026-11-09-chatgpt-s-traffic-rebounds-as-it-holds-more-than-81-of-chatb
 - 2026-11-09-third-party-traffic-study-points-to-renewed-chatgpt-growth
 - 2026-07-29-chatgpt-nears-1-billion-weekly-active-users
-- 2026-07-29-openai-offers-advanced-chatgpt-access-to-100-000-academic-re
 embedding_id: 2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth
 event_name: ''
 ---
@@ -40,5 +40,5 @@ A study by research firm Graphite, using Similarweb data, finds that ChatGPT acc
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-chatgpt-s-growth-rebounds-as-it-holds-more-than-81-of-chatbo]] · [[2026-11-09-chatgpt-s-traffic-rebounds-as-it-holds-more-than-81-of-chatb]] · [[2026-11-09-third-party-traffic-study-points-to-renewed-chatgpt-growth]] · [[2026-07-29-chatgpt-nears-1-billion-weekly-active-users]] · [[2026-07-29-openai-offers-advanced-chatgpt-access-to-100-000-academic-re]]
+**Related:** [[2026-11-09-chatgpt-still-holds-81-of-ai-chatbot-traffic-graphite-finds]] · [[2026-11-09-chatgpt-s-growth-rebounds-as-it-holds-more-than-81-of-chatbo]] · [[2026-11-09-chatgpt-s-traffic-rebounds-as-it-holds-more-than-81-of-chatb]] · [[2026-11-09-third-party-traffic-study-points-to-renewed-chatgpt-growth]] · [[2026-07-29-chatgpt-nears-1-billion-weekly-active-users]]
 <!-- graph:end -->

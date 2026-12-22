@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-uc-berkeley-led-aisle-study-ai-scientists-ace-simulations-bu
 - 2026-12-08-caltech-s-dynatokens-keeps-generated-worlds-moving-when-the
 - 2026-08-25-caltech-researchers-launch-a-physics-ai-built-on-neural-oper
 - 2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan
@@ -36,5 +37,5 @@ Two projects from Georgia Gkioxari’s lab at Caltech help AI-generated 3D world
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-caltech-s-dynatokens-keeps-generated-worlds-moving-when-the]] · [[2026-08-25-caltech-researchers-launch-a-physics-ai-built-on-neural-oper]] · [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]] · [[2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins]]
+**Related:** [[2026-12-12-uc-berkeley-led-aisle-study-ai-scientists-ace-simulations-bu]] · [[2026-12-08-caltech-s-dynatokens-keeps-generated-worlds-moving-when-the]] · [[2026-08-25-caltech-researchers-launch-a-physics-ai-built-on-neural-oper]] · [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]] · [[2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins]]
 <!-- graph:end -->

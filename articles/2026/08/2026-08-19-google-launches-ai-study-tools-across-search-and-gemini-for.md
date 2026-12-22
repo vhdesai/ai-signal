@@ -23,7 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-20-november-19-2026-9to5mac
+- 2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own
 - 2026-07-10-openai-blog-gpt-5-6-launch-gpt-live-genebench-pro-ai-chemist
 - 2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r
 embedding_id: 2026-08-19-google-launches-ai-study-tools-across-search-and-gemini-for
@@ -39,5 +39,5 @@ Google released new study features across Search and Gemini aimed at students, m
 
 **Entities:** [[Apple]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-20-november-19-2026-9to5mac]] · [[2026-07-10-openai-blog-gpt-5-6-launch-gpt-live-genebench-pro-ai-chemist]] · [[2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r]]
+**Related:** [[2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own]] · [[2026-07-10-openai-blog-gpt-5-6-launch-gpt-live-genebench-pro-ai-chemist]] · [[2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r]]
 <!-- graph:end -->

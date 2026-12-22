@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-05-27-stanford-health-care-patient-panels-surface-fault-lines-in-h
 - 2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy
 - 2026-05-13-a-landmark-policy-shift-reported-today-medicare-has-introduc
-- 2026-05-04-nature-medicine-a-call-for-an-independent-international-scie
 embedding_id: 2026-12-08-state-medical-boards-group-says-autonomous-clinical-ai-shoul
 event_name: ''
 ---
@@ -37,5 +36,5 @@ The Federation of State Medical Boards issued a report arguing that AI systems p
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-05-27-stanford-health-care-patient-panels-surface-fault-lines-in-h]] · [[2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy]] · [[2026-05-13-a-landmark-policy-shift-reported-today-medicare-has-introduc]] · [[2026-05-04-nature-medicine-a-call-for-an-independent-international-scie]]
+**Related:** [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-05-27-stanford-health-care-patient-panels-surface-fault-lines-in-h]] · [[2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy]] · [[2026-05-13-a-landmark-policy-shift-reported-today-medicare-has-introduc]]
 <!-- graph:end -->

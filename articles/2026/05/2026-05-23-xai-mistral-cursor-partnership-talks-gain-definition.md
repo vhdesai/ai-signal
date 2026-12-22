@@ -2,7 +2,7 @@
 article_id: 2026-05-23-xai-mistral-cursor-partnership-talks-gain-definition
 title: xAI–Mistral–Cursor partnership talks gain definition
 date: '2026-05-23'
-source: 'Source: Sifted / Tech Express'
+source: Sifted / Tech Express
 url_original: null
 url_canonical: null
 url_status: missing

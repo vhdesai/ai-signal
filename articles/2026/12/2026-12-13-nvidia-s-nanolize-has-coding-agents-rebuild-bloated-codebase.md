@@ -18,11 +18,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-26-nvidia-s-sol-pi-cuts-coding-agent-token-usage-by-49-via-harn
-- 2026-09-04-building-a-memory-driven-agent-with-nvidia-nemoclaw
+dedupe_status: duplicate
+canonical_article_id: 2026-12-13-nvidia-research-open-sources-nanolize-which-has-agents-rebui
+related_article_ids: []
 embedding_id: 2026-12-13-nvidia-s-nanolize-has-coding-agents-rebuild-bloated-codebase
 event_name: ''
 ---
@@ -36,5 +34,5 @@ Nvidia Research released nanolize, a harness in which coding agents rewrite an e
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-26-nvidia-s-sol-pi-cuts-coding-agent-token-usage-by-49-via-harn]] · [[2026-09-04-building-a-memory-driven-agent-with-nvidia-nemoclaw]]
+**Canonical:** [[2026-12-13-nvidia-research-open-sources-nanolize-which-has-agents-rebui]]
 <!-- graph:end -->

@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-04-02-trending-openai-closes-122b-funding-round-mar-31-openai-secu
 - 2026-08-06-softbank-uses-openai-stake-to-borrow-10-billion
 - 2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead
+- 2026-11-12-openai-raises-15b-at-a-1-25-trillion-valuation
 - 2026-07-27-softbank-s-40b-bridge-loan-for-openai-stake-adds-21-new-lend
-- 2026-08-31-the-5-5-billion-perk-softbank-s-data-center-venture-offered
 embedding_id: 2026-04-01-openai-has-officially-closed-the-largest-private-financing-d
 event_name: ''
 ---
@@ -43,5 +43,5 @@ OpenAI has officially closed the largest private financing deal in Silicon Valle
 
 **Entities:** [[Amazon]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-04-02-trending-openai-closes-122b-funding-round-mar-31-openai-secu]] · [[2026-08-06-softbank-uses-openai-stake-to-borrow-10-billion]] · [[2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead]] · [[2026-07-27-softbank-s-40b-bridge-loan-for-openai-stake-adds-21-new-lend]] · [[2026-08-31-the-5-5-billion-perk-softbank-s-data-center-venture-offered]]
+**Related:** [[2026-04-02-trending-openai-closes-122b-funding-round-mar-31-openai-secu]] · [[2026-08-06-softbank-uses-openai-stake-to-borrow-10-billion]] · [[2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead]] · [[2026-11-12-openai-raises-15b-at-a-1-25-trillion-valuation]] · [[2026-07-27-softbank-s-40b-bridge-loan-for-openai-stake-adds-21-new-lend]]
 <!-- graph:end -->

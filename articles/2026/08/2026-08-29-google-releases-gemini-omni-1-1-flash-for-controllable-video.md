@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-19-breaking-google-gemini-3-5-flash-gemini-omni-launch-at-googl
+- 2026-11-05-google-makes-gemini-omni-1-2-flash-generally-available-as-th
 - 2026-05-20-google-launches-gemini-omni-gemini-3-5-flash-spark-agent-at
-- 2026-05-19-google-deepmind-unveils-gemini-omni-a-natively-multimodal-an
 embedding_id: 2026-08-29-google-releases-gemini-omni-1-1-flash-for-controllable-video
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Google released Gemini Omni 1.1 Flash, a production update to its native multimo
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-19-breaking-google-gemini-3-5-flash-gemini-omni-launch-at-googl]] · [[2026-05-20-google-launches-gemini-omni-gemini-3-5-flash-spark-agent-at]] · [[2026-05-19-google-deepmind-unveils-gemini-omni-a-natively-multimodal-an]]
+**Related:** [[2026-05-19-breaking-google-gemini-3-5-flash-gemini-omni-launch-at-googl]] · [[2026-11-05-google-makes-gemini-omni-1-2-flash-generally-available-as-th]] · [[2026-05-20-google-launches-gemini-omni-gemini-3-5-flash-spark-agent-at]]
 <!-- graph:end -->

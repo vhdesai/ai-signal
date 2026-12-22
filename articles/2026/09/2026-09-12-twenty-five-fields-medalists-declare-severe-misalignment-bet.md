@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-12-25-fields-medalists-sign-joint-statement-ai-industry-s-goals
 - 2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai
 - 2026-09-13-princeton-and-ucla-mathematicians-press-for-norms-on-ai-assi
-- 2026-08-01-fields-medal-mathematician-joins-openai-citing-ai-existentia
+- 2026-12-13-terence-tao-ai-is-driving-a-copernican-revolution-in-cogniti
 embedding_id: 2026-09-12-twenty-five-fields-medalists-declare-severe-misalignment-bet
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Terence Tao and 24 other Fields Medal recipients signed a joint declaration, "A 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-12-25-fields-medalists-declare-a-severe-misalignment-between-ai]] · [[2026-09-12-25-fields-medalists-sign-joint-statement-ai-industry-s-goals]] · [[2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai]] · [[2026-09-13-princeton-and-ucla-mathematicians-press-for-norms-on-ai-assi]] · [[2026-08-01-fields-medal-mathematician-joins-openai-citing-ai-existentia]]
+**Related:** [[2026-09-12-25-fields-medalists-declare-a-severe-misalignment-between-ai]] · [[2026-09-12-25-fields-medalists-sign-joint-statement-ai-industry-s-goals]] · [[2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai]] · [[2026-09-13-princeton-and-ucla-mathematicians-press-for-norms-on-ai-assi]] · [[2026-12-13-terence-tao-ai-is-driving-a-copernican-revolution-in-cogniti]]
 <!-- graph:end -->

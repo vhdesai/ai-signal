@@ -21,12 +21,9 @@ themes:
 - model-capabilities
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-19-minimax-m3-1-flash-sharpens-china-s-low-cost-model-competiti
-- 2026-10-19-minimax-launch-vendor-claims-minimax-positions-m3-1-flash-ar
-- 2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-card
+dedupe_status: duplicate
+canonical_article_id: 2026-10-19-hot-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at
+related_article_ids: []
 embedding_id: 2026-10-19-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at-0-15
 event_name: ''
 ---
@@ -40,5 +37,5 @@ MiniMax launched M3.1 Flash, a 428B mixture-of-experts agentic model priced at $
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-10-19-minimax-m3-1-flash-sharpens-china-s-low-cost-model-competiti]] · [[2026-10-19-minimax-launch-vendor-claims-minimax-positions-m3-1-flash-ar]] · [[2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-card]]
+**Canonical:** [[2026-10-19-hot-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at]]
 <!-- graph:end -->

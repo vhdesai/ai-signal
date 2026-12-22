@@ -24,8 +24,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-09-cerebras-accelerates-european-expansion-with-200mw-of-ai-com
-- 2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da
 - 2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center
+- 2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in
 embedding_id: 2026-09-06-cerebras-announces-200mw-european-ai-compute-expansion
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Cerebras Systems said it will accelerate its European expansion with 200MW of AI
 
 **Entities:** [[Cerebras]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-09-cerebras-accelerates-european-expansion-with-200mw-of-ai-com]] · [[2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da]] · [[2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center]]
+**Related:** [[2026-07-09-cerebras-accelerates-european-expansion-with-200mw-of-ai-com]] · [[2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center]] · [[2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in]]
 <!-- graph:end -->

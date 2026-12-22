@@ -17,12 +17,9 @@ entities: []
 themes:
 - datacenter-infrastructure
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de
-- 2026-07-16-mit-develops-gift-to-improve-ai-generated-cad-models-from-2d
-- 2026-10-22-mit-introduces-design-software-for-embedding-sensing-into-ev
+dedupe_status: duplicate
+canonical_article_id: 2026-11-13-mit-copilot-lets-engineers-steer-ai-structural-design-as-it
+related_article_ids: []
 embedding_id: 2026-11-13-mit-s-ai-copilot-for-structural-design-asks-engineers-for-fe
 event_name: ''
 ---
@@ -35,5 +32,5 @@ MIT researchers made topology optimization, an algorithmic method for generating
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de]] · [[2026-07-16-mit-develops-gift-to-improve-ai-generated-cad-models-from-2d]] · [[2026-10-22-mit-introduces-design-software-for-embedding-sensing-into-ev]]
+**Canonical:** [[2026-11-13-mit-copilot-lets-engineers-steer-ai-structural-design-as-it]]
 <!-- graph:end -->

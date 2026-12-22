@@ -22,8 +22,8 @@ related_article_ids:
 - 2026-08-02-california-s-ai-transparency-act-sb-942-becomes-operative
 - 2026-08-03-24-california-sb-942-ai-transparency-act-becomes-operative
 - 2026-08-04-california-s-ai-transparency-law-enters-its-first-phase-targ
+- 2026-12-07-california-s-assure-act-would-embed-safety-auditors-inside-f
 - 2026-08-03-eu-ai-act-transparency-obligations-take-effect-across-europe
-- 2026-05-18-connecticut-this-week-adopted-both-a-comprehensive-ai-act-an
 embedding_id: 2026-08-02-california-ai-transparency-act-sb-942-becomes-operative
 event_name: ''
 ---
@@ -36,5 +36,5 @@ California's AI Transparency Act, as broadened by AB 853, took effect August 2. 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-02-california-s-ai-transparency-act-sb-942-becomes-operative]] · [[2026-08-03-24-california-sb-942-ai-transparency-act-becomes-operative]] · [[2026-08-04-california-s-ai-transparency-law-enters-its-first-phase-targ]] · [[2026-08-03-eu-ai-act-transparency-obligations-take-effect-across-europe]] · [[2026-05-18-connecticut-this-week-adopted-both-a-comprehensive-ai-act-an]]
+**Related:** [[2026-08-02-california-s-ai-transparency-act-sb-942-becomes-operative]] · [[2026-08-03-24-california-sb-942-ai-transparency-act-becomes-operative]] · [[2026-08-04-california-s-ai-transparency-law-enters-its-first-phase-targ]] · [[2026-12-07-california-s-assure-act-would-embed-safety-auditors-inside-f]] · [[2026-08-03-eu-ai-act-transparency-obligations-take-effect-across-europe]]
 <!-- graph:end -->

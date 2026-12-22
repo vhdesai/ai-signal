@@ -23,6 +23,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces
 - 2026-11-09-the-first-shareholder-lawsuit-against-nvidia-over-jensen-hua
 - 2026-11-09-trump-says-fbi-is-looking-into-huang-matter-as-nvidia-shares
 - 2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an
@@ -40,5 +41,5 @@ President Trump said the FBI is looking into Jensen Huang's relationship with Al
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-09-the-first-shareholder-lawsuit-against-nvidia-over-jensen-hua]] · [[2026-11-09-trump-says-fbi-is-looking-into-huang-matter-as-nvidia-shares]] · [[2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv]]
+**Related:** [[2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces]] · [[2026-11-09-the-first-shareholder-lawsuit-against-nvidia-over-jensen-hua]] · [[2026-11-09-trump-says-fbi-is-looking-into-huang-matter-as-nvidia-shares]] · [[2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv]]
 <!-- graph:end -->

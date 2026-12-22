@@ -28,7 +28,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-19-frontier-labs-finra-style-safety-body-draws-cartel-charge-fr
 - 2026-09-19-three-frontier-labs-are-building-a-finra-style-safety-body-c
-- 2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode
 - 2026-07-14-hassabis-calls-for-a-u-s-led-global-ai-watchdog-able-to-paus
 embedding_id: 2026-09-19-frontier-labs-finra-style-safety-body-draws-a-cartel-charge
 event_name: ''
@@ -43,5 +42,5 @@ OpenAI chief global affairs officer Chris Lehane confirmed on September 15 that 
 
 **Entities:** [[Anthropic]] · [[Cohere]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-19-frontier-labs-finra-style-safety-body-draws-cartel-charge-fr]] · [[2026-09-19-three-frontier-labs-are-building-a-finra-style-safety-body-c]] · [[2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode]] · [[2026-07-14-hassabis-calls-for-a-u-s-led-global-ai-watchdog-able-to-paus]]
+**Related:** [[2026-09-19-frontier-labs-finra-style-safety-body-draws-cartel-charge-fr]] · [[2026-09-19-three-frontier-labs-are-building-a-finra-style-safety-body-c]] · [[2026-07-14-hassabis-calls-for-a-u-s-led-global-ai-watchdog-able-to-paus]]
 <!-- graph:end -->

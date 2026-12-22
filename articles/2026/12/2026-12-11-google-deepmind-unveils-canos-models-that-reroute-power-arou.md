@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-google-deepmind-s-canos-models-cut-simulated-power-grid-over
 - 2026-12-11-deepmind-eases-power-grid-congestion-in-simulation-as-meta-a
 - 2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian
 - 2026-07-28-data-centers-may-face-temporary-power-cuts-on-the-largest-us
@@ -38,5 +39,5 @@ Google DeepMind presented CANOS-PST and CANOS-Switch, research models that sugge
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-11-deepmind-eases-power-grid-congestion-in-simulation-as-meta-a]] · [[2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian]] · [[2026-07-28-data-centers-may-face-temporary-power-cuts-on-the-largest-us]]
+**Related:** [[2026-12-14-google-deepmind-s-canos-models-cut-simulated-power-grid-over]] · [[2026-12-11-deepmind-eases-power-grid-congestion-in-simulation-as-meta-a]] · [[2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian]] · [[2026-07-28-data-centers-may-face-temporary-power-cuts-on-the-largest-us]]
 <!-- graph:end -->

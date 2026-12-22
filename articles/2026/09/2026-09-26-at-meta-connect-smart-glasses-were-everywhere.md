@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-26-meta-connect-ai-glasses-everywhere-and-muse-charm-keychain-g
 - 2026-09-24-prismml-brings-tiny-llms-to-qualcomm-powered-smart-glasses
 - 2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain
 - 2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa
 - 2026-09-15-meta-to-ship-camera-free-luna-smart-glasses-this-fall
-- 2026-05-18-new-meta-launches-hands-free-ai-glasses-features-for-accessi
 embedding_id: 2026-09-26-at-meta-connect-smart-glasses-were-everywhere
 event_name: ''
 ---
@@ -38,5 +38,5 @@ TechCrunch's Connect wrap concludes Meta's strategic center of gravity has shift
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-24-prismml-brings-tiny-llms-to-qualcomm-powered-smart-glasses]] · [[2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain]] · [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa]] · [[2026-09-15-meta-to-ship-camera-free-luna-smart-glasses-this-fall]] · [[2026-05-18-new-meta-launches-hands-free-ai-glasses-features-for-accessi]]
+**Related:** [[2026-09-26-meta-connect-ai-glasses-everywhere-and-muse-charm-keychain-g]] · [[2026-09-24-prismml-brings-tiny-llms-to-qualcomm-powered-smart-glasses]] · [[2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain]] · [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa]] · [[2026-09-15-meta-to-ship-camera-free-luna-smart-glasses-this-fall]]
 <!-- graph:end -->

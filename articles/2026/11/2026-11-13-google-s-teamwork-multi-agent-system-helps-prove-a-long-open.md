@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-11-13-google-s-teamwork-multi-agent-system-helps-settle-long-open
 - 2026-11-14-google-research-says-teams-using-gemini-4-models-and-antigra
 - 2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use
-- 2026-11-08-november-8-2026-marktechpost
+- 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
 embedding_id: 2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google says Antigravity's /teamwork harness runs many solution attempts in paral
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-the-courtad]] · [[2026-11-13-google-s-teamwork-multi-agent-system-helps-settle-long-open]] · [[2026-11-14-google-research-says-teams-using-gemini-4-models-and-antigra]] · [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use]] · [[2026-11-08-november-8-2026-marktechpost]]
+**Related:** [[2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-the-courtad]] · [[2026-11-13-google-s-teamwork-multi-agent-system-helps-settle-long-open]] · [[2026-11-14-google-research-says-teams-using-gemini-4-models-and-antigra]] · [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use]] · [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]]
 <!-- graph:end -->

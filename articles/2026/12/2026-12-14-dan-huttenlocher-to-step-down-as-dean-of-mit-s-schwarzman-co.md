@@ -21,8 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc
-- 2026-08-15-jeff-dean-leaving-google-after-27-years-to-co-found-discover
+- 2026-12-14-mit-s-dan-huttenlocher-to-step-down-as-dean-of-the-schwarzma
 - 2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows
+- 2026-08-15-jeff-dean-leaving-google-after-27-years-to-co-found-discover
 embedding_id: 2026-12-14-dan-huttenlocher-to-step-down-as-dean-of-mit-s-schwarzman-co
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Huttenlocher, founding dean since 2019, will step down at the end of June. Under
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc]] · [[2026-08-15-jeff-dean-leaving-google-after-27-years-to-co-found-discover]] · [[2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows]]
+**Related:** [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc]] · [[2026-12-14-mit-s-dan-huttenlocher-to-step-down-as-dean-of-the-schwarzma]] · [[2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows]] · [[2026-08-15-jeff-dean-leaving-google-after-27-years-to-co-found-discover]]
 <!-- graph:end -->

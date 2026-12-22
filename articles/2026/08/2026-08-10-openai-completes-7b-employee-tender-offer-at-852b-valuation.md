@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-08-10-openai-completes-7b-employee-tender-offer-at-an-852b-valuati
 - 2026-08-11-openai-employees-sell-7-billion-in-tender-offer
 - 2026-08-10-openai-reportedly-completes-7-billion-employee-tender-offer
+- 2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original
 - 2026-04-01-despite-its-record-primary-fundraise-openai-shares-have-effe
-- 2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead
 embedding_id: 2026-08-10-openai-completes-7b-employee-tender-offer-at-852b-valuation
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI completed a secondary sale allowing employees to sell roughly $7 billion 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-10-openai-completes-7b-employee-tender-offer-at-an-852b-valuati]] · [[2026-08-11-openai-employees-sell-7-billion-in-tender-offer]] · [[2026-08-10-openai-reportedly-completes-7-billion-employee-tender-offer]] · [[2026-04-01-despite-its-record-primary-fundraise-openai-shares-have-effe]] · [[2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead]]
+**Related:** [[2026-08-10-openai-completes-7b-employee-tender-offer-at-an-852b-valuati]] · [[2026-08-11-openai-employees-sell-7-billion-in-tender-offer]] · [[2026-08-10-openai-reportedly-completes-7-billion-employee-tender-offer]] · [[2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original]] · [[2026-04-01-despite-its-record-primary-fundraise-openai-shares-have-effe]]
 <!-- graph:end -->

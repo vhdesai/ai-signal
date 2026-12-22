@@ -26,8 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-30-microsoft-is-openly-competing-with-openai-and-anthropic
 - 2026-06-20-nadella-there-is-no-societal-permission-for-ai-concentration
-- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
 - 2026-08-13-openai-and-anthropic-data-demand-turns-startups-slack-thread
+- 2026-05-11-openai-anthropic-bet-14-billion-on-enterprise-ai-the-product
 embedding_id: 2026-08-09-king-s-cross-solidifies-position-as-global-ai-hub-alongside
 event_name: ''
 ---
@@ -41,5 +41,5 @@ London's King's Cross neighborhood has solidified as one of three top global AI 
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-07-30-microsoft-is-openly-competing-with-openai-and-anthropic]] · [[2026-06-20-nadella-there-is-no-societal-permission-for-ai-concentration]] · [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]] · [[2026-08-13-openai-and-anthropic-data-demand-turns-startups-slack-thread]]
+**Related:** [[2026-07-30-microsoft-is-openly-competing-with-openai-and-anthropic]] · [[2026-06-20-nadella-there-is-no-societal-permission-for-ai-concentration]] · [[2026-08-13-openai-and-anthropic-data-demand-turns-startups-slack-thread]] · [[2026-05-11-openai-anthropic-bet-14-billion-on-enterprise-ai-the-product]]
 <!-- graph:end -->

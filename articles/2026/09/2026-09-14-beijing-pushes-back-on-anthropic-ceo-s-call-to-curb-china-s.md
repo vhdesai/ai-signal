@@ -21,11 +21,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-china-says-it-backs-a-global-ai-safety-framework
 - 2026-09-14-beijing-formally-rebukes-amodei-s-call-to-curb-china-s-ai-de
 - 2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but
+- 2026-12-07-amodei-backs-a-global-ai-pause-only-if-it-is-verifiable-and
 - 2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a
-- 2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export
-- 2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha
 embedding_id: 2026-09-14-beijing-pushes-back-on-anthropic-ceo-s-call-to-curb-china-s
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AP reported that China's Foreign Ministry rejected Anthropic CEO Dario Amodei's 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-14-beijing-formally-rebukes-amodei-s-call-to-curb-china-s-ai-de]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a]] · [[2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export]] · [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]]
+**Related:** [[2026-12-08-china-says-it-backs-a-global-ai-safety-framework]] · [[2026-09-14-beijing-formally-rebukes-amodei-s-call-to-curb-china-s-ai-de]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-12-07-amodei-backs-a-global-ai-pause-only-if-it-is-verifiable-and]] · [[2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a]]
 <!-- graph:end -->

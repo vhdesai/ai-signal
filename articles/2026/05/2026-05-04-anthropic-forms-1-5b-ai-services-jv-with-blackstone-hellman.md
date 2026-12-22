@@ -3,13 +3,13 @@ article_id: 2026-05-04-anthropic-forms-1-5b-ai-services-jv-with-blackstone-hellm
 title: Anthropic forms $1.5B AI services JV with Blackstone, Hellman & Friedman, Goldman
 date: '2026-05-04'
 source: TechCrunch
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/2026/05/04/anthropic-and-openai-are-both-launching-joint-ventures-for-enterprise-ai-services/
+url_canonical: https://techcrunch.com/2026/05/04/anthropic-and-openai-are-both-launching-joint-ventures-for-enterprise-ai-services/
+url_status: found
 digest_source: digests\raw\2026-05-05_080124_Inbox_Daily AI News Digest – May 5, 2026.md
 content_hash: 63107bee823dc07ccf84530db4457748513a841182da8fa33dd29245e8ab9fa8
 normalized_title_hash: cb48d8720782cd8a
-canonical_url_hash: ''
+canonical_url_hash: ebcd967acf0b19bf
 tags: []
 entities:
 - Anthropic

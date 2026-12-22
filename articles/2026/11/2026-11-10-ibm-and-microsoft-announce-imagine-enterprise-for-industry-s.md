@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-10-november-10-2026-openai
+- 2026-11-10-ibm-and-microsoft-unveil-imagine-enterprise-for-industry-spe
+- 2026-11-10-enterprise-agents-ride-existing-channels-ibm-microsoft-imagi
 - 2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft
 - 2026-05-22-ey-and-microsoft-announce-1-billion-enterprise-ai-initiative
 - 2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform
-- 2026-05-06-newibm-consulting-expands-enterprise-advantage-ai-platform-a
 embedding_id: 2026-11-10-ibm-and-microsoft-announce-imagine-enterprise-for-industry-s
 event_name: ''
 ---
@@ -39,5 +39,5 @@ IBM and Microsoft announced Imagine Enterprise, a platform for building, running
 
 **Entities:** [[IBM]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-10-november-10-2026-openai]] · [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]] · [[2026-05-22-ey-and-microsoft-announce-1-billion-enterprise-ai-initiative]] · [[2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform]] · [[2026-05-06-newibm-consulting-expands-enterprise-advantage-ai-platform-a]]
+**Related:** [[2026-11-10-ibm-and-microsoft-unveil-imagine-enterprise-for-industry-spe]] · [[2026-11-10-enterprise-agents-ride-existing-channels-ibm-microsoft-imagi]] · [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]] · [[2026-05-22-ey-and-microsoft-announce-1-billion-enterprise-ai-initiative]] · [[2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform]]
 <!-- graph:end -->

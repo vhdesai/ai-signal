@@ -25,6 +25,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-24-study-reports-stark-partisan-divergence-between-grok-and-gpt
 - 2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod
 - 2026-10-25-techcrunch-reports-on-a-convovo-study-led-by-a-cornell-affil
 - 2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m
@@ -41,5 +42,5 @@ TechCrunch reports an API-based forced-choice study finding divergent partisan r
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod]] · [[2026-10-25-techcrunch-reports-on-a-convovo-study-led-by-a-cornell-affil]] · [[2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m]]
+**Related:** [[2026-10-24-study-reports-stark-partisan-divergence-between-grok-and-gpt]] · [[2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod]] · [[2026-10-25-techcrunch-reports-on-a-convovo-study-led-by-a-cornell-affil]] · [[2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m]]
 <!-- graph:end -->

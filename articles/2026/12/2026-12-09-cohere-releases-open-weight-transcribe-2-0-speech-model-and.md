@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s
 - 2026-08-27-cohere-releases-parse-5-a-2-3b-vision-language-model-for-ent
 - 2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model
-- 2026-12-10-tether-ai-research-releases-transcribepsy2-open-speech-recog
 embedding_id: 2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Cohere released Transcribe 2.0, a 2B-parameter open-weight speech recognition mo
 
 **Entities:** [[Cohere]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p]] · [[2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s]] · [[2026-08-27-cohere-releases-parse-5-a-2-3b-vision-language-model-for-ent]] · [[2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model]] · [[2026-12-10-tether-ai-research-releases-transcribepsy2-open-speech-recog]]
+**Related:** [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p]] · [[2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s]] · [[2026-08-27-cohere-releases-parse-5-a-2-3b-vision-language-model-for-ent]] · [[2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model]]
 <!-- graph:end -->

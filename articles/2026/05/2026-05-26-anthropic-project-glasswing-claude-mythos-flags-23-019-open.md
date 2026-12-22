@@ -9,7 +9,7 @@ url_canonical: https://www.eweek.com/news/claude-mythos-vulnerabilities-may-2026
 url_status: broken
 digest_source: digests\raw\2026-05-26_071831_Inbox_Daily AI News Digest – May 26,
   2026.md
-content_hash: 60a8a18ffe6cd055eae97c866f9e7031a09ceb73395b4d17387e7db390eb80eb
+content_hash: c03564e162ec424d5da02cea50a1b165478db3c3fc65400ba785a1286cd0c009
 normalized_title_hash: baa828eb8fb159b5
 canonical_url_hash: 870faa99320888e3
 tags:
@@ -32,7 +32,7 @@ event_name: ''
 
 # Anthropic Project Glasswing: Claude Mythos flags 23,019 open-source vulnerabilities — patching is the new bottleneck
 
-Claude Mythos Preview flagged 23,019 potential open-source vulnerabilities, with 6,202 estimated as high/critical severity. Of 1,752 findings reviewed by outside security firms, 90.6% were judged valid true positives. Anthropic has disclosed 530 high/critical bugs to maintainers but only 75 have been patched — "the volume of AI-found flaws is turning verification, disclosure, and patching into the new bottleneck." One example: a wolfSSL flaw allowing certificate forgery on a library used in billions of devices. HOT W M X
+Claude Mythos Preview flagged 23,019 potential open-source vulnerabilities, with 6,202 estimated as high/critical severity. Of 1,752 findings reviewed by outside security firms, 90.6% were judged valid true positives. Anthropic has disclosed 530 high/critical bugs to maintainers but only 75 have been patched — "the volume of AI-found flaws is turning verification, disclosure, and patching into the new bottleneck." One example: a wolfSSL flaw allowing certificate forgery on a library used in billions of devices. W M X
 
 <!-- graph:start -->
 ## Connections

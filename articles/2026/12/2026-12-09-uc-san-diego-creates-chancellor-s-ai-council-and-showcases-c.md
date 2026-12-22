@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council
 - 2026-05-26-university-of-california-establishes-systemwide-ai-steering
 - 2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care
-- 2026-05-19-trending-uc-san-diego-admits-first-cohort-for-new-undergradu
+- 2026-10-15-uc-san-diego-joins-doe-funded-ai-driven-geothermal-energy-pr
 embedding_id: 2026-12-09-uc-san-diego-creates-chancellor-s-ai-council-and-showcases-c
 event_name: ''
 ---
@@ -36,5 +36,5 @@ UC San Diego published a recap of its November 12 campus AI Town Hall, where Cha
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council]] · [[2026-05-26-university-of-california-establishes-systemwide-ai-steering]] · [[2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care]] · [[2026-05-19-trending-uc-san-diego-admits-first-cohort-for-new-undergradu]]
+**Related:** [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council]] · [[2026-05-26-university-of-california-establishes-systemwide-ai-steering]] · [[2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care]] · [[2026-10-15-uc-san-diego-joins-doe-funded-ai-driven-geothermal-energy-pr]]
 <!-- graph:end -->

@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-13-ut-austin-uses-ai-in-new-hospital-buildout
 - 2026-08-17-ut-austin-renames-two-mccombs-graduate-programs-to-include-a
 - 2026-12-09-ut-austin-s-kristen-grauman-wins-nsf-and-nih-grants-to-build
 - 2026-12-09-ut-austin-s-georgios-pavlakos-wins-nsf-career-award-to-teach
 - 2026-08-27-ut-austin-to-lead-30m-nsf-center-on-human-robot-co-adaptatio
-- 2026-07-09-ut-austin-keeping-humanity-at-the-center-of-ai-in-education
 embedding_id: 2026-05-19-ut-austin-dell-medical-school-names-first-chief-translationa
 event_name: ''
 ---
@@ -38,5 +38,5 @@ UT Austin's Dell Medical School announced Hongfang Liu is joining to lead a new 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-17-ut-austin-renames-two-mccombs-graduate-programs-to-include-a]] · [[2026-12-09-ut-austin-s-kristen-grauman-wins-nsf-and-nih-grants-to-build]] · [[2026-12-09-ut-austin-s-georgios-pavlakos-wins-nsf-career-award-to-teach]] · [[2026-08-27-ut-austin-to-lead-30m-nsf-center-on-human-robot-co-adaptatio]] · [[2026-07-09-ut-austin-keeping-humanity-at-the-center-of-ai-in-education]]
+**Related:** [[2026-10-13-ut-austin-uses-ai-in-new-hospital-buildout]] · [[2026-08-17-ut-austin-renames-two-mccombs-graduate-programs-to-include-a]] · [[2026-12-09-ut-austin-s-kristen-grauman-wins-nsf-and-nih-grants-to-build]] · [[2026-12-09-ut-austin-s-georgios-pavlakos-wins-nsf-career-award-to-teach]] · [[2026-08-27-ut-austin-to-lead-30m-nsf-center-on-human-robot-co-adaptatio]]
 <!-- graph:end -->

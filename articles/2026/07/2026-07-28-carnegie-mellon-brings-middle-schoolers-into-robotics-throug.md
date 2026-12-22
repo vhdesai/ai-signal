@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking
 - 2026-04-20-carnegie-mellon-university-april-18-2026-cmu-opened-its-forg
 - 2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur
-- 2026-08-27-ut-austin-to-lead-30m-nsf-center-on-human-robot-co-adaptatio
+- 2026-10-05-carnegie-mellon-receives-record-3b-gift-to-build-a-future-in
 embedding_id: 2026-07-28-carnegie-mellon-brings-middle-schoolers-into-robotics-throug
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Carnegie Mellon’s Robotics Institute hosted a week-long STEM camp bringing 20 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-10-the-national-science-foundation-has-funded-a-new-ai-research]] · [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]] · [[2026-04-20-carnegie-mellon-university-april-18-2026-cmu-opened-its-forg]] · [[2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur]] · [[2026-08-27-ut-austin-to-lead-30m-nsf-center-on-human-robot-co-adaptatio]]
+**Related:** [[2026-04-10-the-national-science-foundation-has-funded-a-new-ai-research]] · [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]] · [[2026-04-20-carnegie-mellon-university-april-18-2026-cmu-opened-its-forg]] · [[2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur]] · [[2026-10-05-carnegie-mellon-receives-record-3b-gift-to-build-a-future-in]]
 <!-- graph:end -->

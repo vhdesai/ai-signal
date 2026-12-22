@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-deci
 - 2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions
 - 2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds
-- 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
 - 2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy
+- 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
 embedding_id: 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Date-only timing exception: the original explicitly states November 30, 2026 and
 
 **Entities:** [[Tencent]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-deci]] · [[2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions]] · [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy]]
+**Related:** [[2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-deci]] · [[2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions]] · [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]]
 <!-- graph:end -->

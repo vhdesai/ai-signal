@@ -3,14 +3,14 @@ article_id: 2026-07-10-meta-opens-muse-spark-1-1-its-first-paid-ai-api-at-cut-ra
 title: Meta opens Muse Spark 1.1 — its first paid AI API — at cut-rate pricing
 date: '2026-07-10'
 source: 'Source: Android Authority / Bloomberg'
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.androidauthority.com/meta-launches-muse-spark-1-1-3686333/
+url_canonical: https://www.androidauthority.com/meta-launches-muse-spark-1-1-3686333/
+url_status: found
 digest_source: digests\raw\2026-07-10_060949_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: 74ae844b8f62019491af7248335ac237ccb4eba606dcb57dc0afab8531604b79
 normalized_title_hash: 1bb2261f1c93450a
-canonical_url_hash: ''
+canonical_url_hash: c8ca3c9eb8bf6f21
 tags:
 - New
 entities:

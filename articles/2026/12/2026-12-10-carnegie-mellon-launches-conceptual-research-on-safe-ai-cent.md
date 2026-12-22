@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking
 - 2026-04-10-the-national-science-foundation-has-funded-a-new-ai-research
 - 2026-08-29-cmu-and-university-of-washington-appear-in-early-model-hardw
-- 2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur
+- 2026-04-11-academic-research
 embedding_id: 2026-12-10-carnegie-mellon-launches-conceptual-research-on-safe-ai-cent
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Carnegie Mellon’s Kenneth C. Griffin School of Computer Science launched Conce
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]] · [[2026-04-10-the-national-science-foundation-has-funded-a-new-ai-research]] · [[2026-08-29-cmu-and-university-of-washington-appear-in-early-model-hardw]] · [[2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur]]
+**Related:** [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]] · [[2026-04-10-the-national-science-foundation-has-funded-a-new-ai-research]] · [[2026-08-29-cmu-and-university-of-washington-appear-in-early-model-hardw]] · [[2026-04-11-academic-research]]
 <!-- graph:end -->

@@ -23,7 +23,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-27-nvidia-agrees-to-acquire-hugging-face-for-12-9b
-- 2026-09-03-hot-breaking-nvidia-confirms-12-93b-acquisition-of-hugging-f
 embedding_id: 2026-09-04-nvidia-to-acquire-hugging-face-for-roughly-13-billion
 event_name: ''
 ---
@@ -37,5 +36,5 @@ Nvidia confirmed a deal to buy the open-model platform Hugging Face for approxim
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-08-27-nvidia-agrees-to-acquire-hugging-face-for-12-9b]] · [[2026-09-03-hot-breaking-nvidia-confirms-12-93b-acquisition-of-hugging-f]]
+**Related:** [[2026-08-27-nvidia-agrees-to-acquire-hugging-face-for-12-9b]]
 <!-- graph:end -->

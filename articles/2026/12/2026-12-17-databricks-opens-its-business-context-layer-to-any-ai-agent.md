@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-11-13-openai-and-databricks-put-governed-company-data-into-chatgpt
 - 2026-12-10-databricks-launches-genie-for-financial-services-with-five-c
 - 2026-09-25-databricks-makes-the-genie-one-mcp-server-generally-availabl
-- 2026-11-13-openai-and-databricks-bring-governed-enterprise-data-into-ch
 embedding_id: 2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Agents on other platforms, such as ChatGPT or Claude, can now pull business cont
 
 **Entities:** [[Databricks]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-11-13-openai-and-databricks-put-governed-company-data-into-chatgpt]] · [[2026-12-10-databricks-launches-genie-for-financial-services-with-five-c]] · [[2026-09-25-databricks-makes-the-genie-one-mcp-server-generally-availabl]] · [[2026-11-13-openai-and-databricks-bring-governed-enterprise-data-into-ch]]
+**Related:** [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-11-13-openai-and-databricks-put-governed-company-data-into-chatgpt]] · [[2026-12-10-databricks-launches-genie-for-financial-services-with-five-c]] · [[2026-09-25-databricks-makes-the-genie-one-mcp-server-generally-availabl]]
 <!-- graph:end -->

@@ -18,7 +18,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-03-hiding-benchmark-tests-widens-the-gap-between-open-weight-an
+canonical_article_id: 2026-11-03-chinese-open-models-fall-in-rankings-after-artificial-analys
 related_article_ids: []
 embedding_id: 2026-11-03-private-benchmarks-widen-the-open-weight-gap-from-3-points-t
 event_name: ''
@@ -32,5 +32,5 @@ Artificial Analysis overhauled its Intelligence Index to keep many test sets pri
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-11-03-hiding-benchmark-tests-widens-the-gap-between-open-weight-an]]
+**Canonical:** [[2026-11-03-chinese-open-models-fall-in-rankings-after-artificial-analys]]
 <!-- graph:end -->

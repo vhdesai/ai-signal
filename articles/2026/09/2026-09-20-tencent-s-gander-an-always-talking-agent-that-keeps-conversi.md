@@ -24,7 +24,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-11-
 - 2026-08-07-tencent-open-sources-team-memory-for-shared-ai-agent-context
-- 2026-08-07-tencent-open-sources-tencentdb-agent-memory-v2-0-team-level
 embedding_id: 2026-09-20-tencent-s-gander-an-always-talking-agent-that-keeps-conversi
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Tencent Research released Gander, an architecturally novel agent that separates 
 
 **Entities:** [[Tencent]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-05-11-]] · [[2026-08-07-tencent-open-sources-team-memory-for-shared-ai-agent-context]] · [[2026-08-07-tencent-open-sources-tencentdb-agent-memory-v2-0-team-level]]
+**Related:** [[2026-05-11-]] · [[2026-08-07-tencent-open-sources-team-memory-for-shared-ai-agent-context]]
 <!-- graph:end -->

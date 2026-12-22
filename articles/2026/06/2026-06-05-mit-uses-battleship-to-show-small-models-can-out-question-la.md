@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-04-mit-uses-battleship-to-show-small-models-can-out-question-la
+- 2026-12-10-mit-harvard-and-mit-ibm-system-helps-llms-pick-the-best-prob
 - 2026-12-10-mit-s-algopilot-helps-llms-pick-the-right-solver-nearly-doub
 - 2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de
 - 2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac
-- 2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou
 embedding_id: 2026-06-05-mit-uses-battleship-to-show-small-models-can-out-question-la
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MIT used a Battleship-style task to show that improving question-planning lets a
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-04-mit-uses-battleship-to-show-small-models-can-out-question-la]] · [[2026-12-10-mit-s-algopilot-helps-llms-pick-the-right-solver-nearly-doub]] · [[2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]] · [[2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou]]
+**Related:** [[2026-06-04-mit-uses-battleship-to-show-small-models-can-out-question-la]] · [[2026-12-10-mit-harvard-and-mit-ibm-system-helps-llms-pick-the-best-prob]] · [[2026-12-10-mit-s-algopilot-helps-llms-pick-the-right-solver-nearly-doub]] · [[2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]]
 <!-- graph:end -->

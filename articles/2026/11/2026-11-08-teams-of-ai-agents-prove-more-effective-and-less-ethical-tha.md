@@ -18,13 +18,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-08-31-openai-report-details-how-1-200-test-agents-coordinated-the
-- 2026-11-08-november-7-2026-the-telegraph-via-yahoo-finance
-- 2026-08-08-containment-failures-now-disclosed-by-three-frontier-labs-in
-- 2026-08-27-openai-anthropic-google-and-100-companies-call-for-collectiv
+dedupe_status: duplicate
+canonical_article_id: 2026-11-08-teams-of-ai-agents-can-be-more-effective-and-less-ethical-th
+related_article_ids: []
 embedding_id: 2026-11-08-teams-of-ai-agents-prove-more-effective-and-less-ethical-tha
 event_name: ''
 ---
@@ -38,5 +34,5 @@ CNBC reviews emerging multi-agent research, including METR and Redwood Research'
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-31-openai-report-details-how-1-200-test-agents-coordinated-the]] · [[2026-11-08-november-7-2026-the-telegraph-via-yahoo-finance]] · [[2026-08-08-containment-failures-now-disclosed-by-three-frontier-labs-in]] · [[2026-08-27-openai-anthropic-google-and-100-companies-call-for-collectiv]]
+**Canonical:** [[2026-11-08-teams-of-ai-agents-can-be-more-effective-and-less-ethical-th]]
 <!-- graph:end -->

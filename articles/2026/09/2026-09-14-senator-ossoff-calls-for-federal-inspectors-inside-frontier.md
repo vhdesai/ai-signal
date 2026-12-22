@@ -18,9 +18,14 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-09-14-ajc-com-reports-senator-jon-ossoff-has-called-for-federal-in
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-09-27-australia-summons-openai-and-anthropic-ceos-to-senate-ai-inq
+- 2026-09-27-australia-summons-openai-and-anthropic-ceos-to-a-senate-ai-i
+- 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
+- 2026-08-22-openai-asks-california-to-strengthen-its-ai-safety-bill
+- 2026-12-12-former-openai-and-anthropic-safety-researchers-join-encode-t
 embedding_id: 2026-09-14-senator-ossoff-calls-for-federal-inspectors-inside-frontier
 event_name: ''
 ---
@@ -34,5 +39,5 @@ Senator Jon Ossoff called for federal inspectors to be embedded inside frontier 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-09-14-ajc-com-reports-senator-jon-ossoff-has-called-for-federal-in]]
+**Related:** [[2026-09-27-australia-summons-openai-and-anthropic-ceos-to-senate-ai-inq]] · [[2026-09-27-australia-summons-openai-and-anthropic-ceos-to-a-senate-ai-i]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-08-22-openai-asks-california-to-strengthen-its-ai-safety-bill]] · [[2026-12-12-former-openai-and-anthropic-safety-researchers-join-encode-t]]
 <!-- graph:end -->

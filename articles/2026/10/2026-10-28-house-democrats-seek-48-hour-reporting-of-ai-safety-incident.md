@@ -20,9 +20,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections
-- 2026-10-28-october-28-2026-house-science-committee-democrats
 - 2026-08-10-house-democrats-call-on-ai-companies-to-testify-before-congr
 - 2026-10-24-washington-s-message-to-ai-execs-please-shut-up
+- 2026-08-10-house-democrats-seek-testimony-from-openai-and-anthropic-ceo
 embedding_id: 2026-10-28-house-democrats-seek-48-hour-reporting-of-ai-safety-incident
 event_name: ''
 ---
@@ -35,5 +35,5 @@ House Democratic leaders asked five labs to disclose new safety incidents within
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections]] · [[2026-10-28-october-28-2026-house-science-committee-democrats]] · [[2026-08-10-house-democrats-call-on-ai-companies-to-testify-before-congr]] · [[2026-10-24-washington-s-message-to-ai-execs-please-shut-up]]
+**Related:** [[2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections]] · [[2026-08-10-house-democrats-call-on-ai-companies-to-testify-before-congr]] · [[2026-10-24-washington-s-message-to-ai-execs-please-shut-up]] · [[2026-08-10-house-democrats-seek-testimony-from-openai-and-anthropic-ceo]]
 <!-- graph:end -->

@@ -40,11 +40,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-10-stanford-s-ai100-report-scaling-drove-a-watershed-five-years
+- 2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling
 - 2026-11-10-stanford-s-ai100-introduction-highlights-a-deployment-govern
 - 2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos
 - 2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at
-- 2026-05-02-stanford-hai-2026-ai-index-capability-is-accelerating-not-pl
-- 2026-11-10-november-9-2026-education-week
 embedding_id: 2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris
 event_name: ''
 ---
@@ -58,5 +58,5 @@ Stanford's third AI100 report assesses how generative AI has moved into mainstre
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-10-stanford-s-ai100-introduction-highlights-a-deployment-govern]] · [[2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos]] · [[2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at]] · [[2026-05-02-stanford-hai-2026-ai-index-capability-is-accelerating-not-pl]] · [[2026-11-10-november-9-2026-education-week]]
+**Related:** [[2026-11-10-stanford-s-ai100-report-scaling-drove-a-watershed-five-years]] · [[2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling]] · [[2026-11-10-stanford-s-ai100-introduction-highlights-a-deployment-govern]] · [[2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos]] · [[2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at]]
 <!-- graph:end -->

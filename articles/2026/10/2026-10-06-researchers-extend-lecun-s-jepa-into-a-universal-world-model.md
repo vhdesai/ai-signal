@@ -9,7 +9,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-10-06_081006_Inbox_Fw Daily AI News Digest - October
   6, 2026.md
-content_hash: 303dc76bbc10051fd8263baa7ad0a59635f1e2a9ae58dc95858d1c0a6f46e047
+content_hash: 4bf07bff63e3b7b9ad037e582038ea1f7148eb3b3a78da27ad3516c0c33ff551
 normalized_title_hash: c7c8a433663dc139
 canonical_url_hash: ''
 tags: []
@@ -26,7 +26,7 @@ event_name: ''
 
 # Researchers extend LeCun’s JEPA into a universal world model across physics, biology and more
 
-Researchers from PhAI Labs with Stanford, Oxford and Princeton collaborators introduced JEPA-Anything, extending Yann LeCun’s Joint-Embedding Predictive Architecture across seven domains from physics to biology. The system splits predictions into multiple orthogonal components rather than a single latent state, improving dynamics tests and surfacing a liver-cancer treatment candidate tested in lab settings. It is one of the strongest recent attempts to make world models general-purpose scientific tools rather than domain-specific simulators. Academic Research TRENDING TALENT
+Researchers from PhAI Labs with Stanford, Oxford and Princeton collaborators introduced JEPA-Anything, extending Yann LeCun’s Joint-Embedding Predictive Architecture across seven domains from physics to biology. The system splits predictions into multiple orthogonal components rather than a single latent state, improving dynamics tests and surfacing a liver-cancer treatment candidate tested in lab settings. It is one of the strongest recent attempts to make world models general-purpose scientific tools rather than domain-specific simulators. Academic Research TALENT
 
 <!-- graph:start -->
 ## Connections

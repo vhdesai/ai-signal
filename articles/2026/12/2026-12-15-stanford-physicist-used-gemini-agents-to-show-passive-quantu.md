@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-15-stanford-s-patrick-hayden-uses-gemini-to-show-that-passive-3
 - 2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev
 - 2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984
 - 2026-12-18-google-s-gemini-based-multi-agent-system-reports-new-proofs
 - 2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a
-- 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
 embedding_id: 2026-12-15-stanford-physicist-used-gemini-agents-to-show-passive-quantu
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Physicists proved in the 1990s that passive quantum memory, which would protect 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984]] · [[2026-12-18-google-s-gemini-based-multi-agent-system-reports-new-proofs]] · [[2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a]] · [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]]
+**Related:** [[2026-12-15-stanford-s-patrick-hayden-uses-gemini-to-show-that-passive-3]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-12-03-google-deepmind-s-gemini-4-agents-claim-a-proof-of-the-1984]] · [[2026-12-18-google-s-gemini-based-multi-agent-system-reports-new-proofs]] · [[2026-12-03-ai-keeps-cracking-math-deepmind-claims-a-gemini-4-proof-of-a]]
 <!-- graph:end -->

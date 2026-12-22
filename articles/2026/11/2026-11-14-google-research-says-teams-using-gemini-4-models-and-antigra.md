@@ -25,7 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open
 - 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
-- 2026-12-05-december-5-2026-9to5google
+- 2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use
 embedding_id: 2026-11-14-google-research-says-teams-using-gemini-4-models-and-antigra
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google Research says teams using Gemini 4 models and Antigravity's /teamwork har
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open]] · [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]] · [[2026-12-05-december-5-2026-9to5google]]
+**Related:** [[2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open]] · [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]] · [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use]]
 <!-- graph:end -->

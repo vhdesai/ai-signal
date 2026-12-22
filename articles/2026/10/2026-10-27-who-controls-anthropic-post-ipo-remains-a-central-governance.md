@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-28-anthropic-ipo-economics-spotlight-strategic-hyperscaler-upsi
 - 2026-10-25-anthropic-s-expected-ipo-filing-could-reset-transparency-exp
 - 2026-08-27-anthropic-considers-letting-shareholders-sell-in-ipo
 - 2026-10-27-amazon-s-economics-in-anthropic-s-ipo-appear-larger-than-mos
-- 2026-09-25-anthropic-s-founders-move-to-lock-in-50-1-voting-control-ahe
 embedding_id: 2026-10-27-who-controls-anthropic-post-ipo-remains-a-central-governance
 event_name: ''
 ---
@@ -39,5 +39,5 @@ TechCrunch details Anthropic’s post-IPO control structure and highlights how f
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-10-25-anthropic-s-expected-ipo-filing-could-reset-transparency-exp]] · [[2026-08-27-anthropic-considers-letting-shareholders-sell-in-ipo]] · [[2026-10-27-amazon-s-economics-in-anthropic-s-ipo-appear-larger-than-mos]] · [[2026-09-25-anthropic-s-founders-move-to-lock-in-50-1-voting-control-ahe]]
+**Related:** [[2026-10-28-anthropic-ipo-economics-spotlight-strategic-hyperscaler-upsi]] · [[2026-10-25-anthropic-s-expected-ipo-filing-could-reset-transparency-exp]] · [[2026-08-27-anthropic-considers-letting-shareholders-sell-in-ipo]] · [[2026-10-27-amazon-s-economics-in-anthropic-s-ipo-appear-larger-than-mos]]
 <!-- graph:end -->

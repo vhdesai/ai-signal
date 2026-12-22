@@ -25,7 +25,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-06-breakinganthropic-commits-200-billion-to-google-cloud-over-f
-- 2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen
+- 2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia
 embedding_id: 2026-10-27-anthropic-s-commitments-underscore-the-scale-of-google-s-eme
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic’s filing discloses exceptionally large projected infrastructure comm
 
 **Entities:** [[Anthropic]] · [[Google]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-06-breakinganthropic-commits-200-billion-to-google-cloud-over-f]] · [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen]]
+**Related:** [[2026-05-06-breakinganthropic-commits-200-billion-to-google-cloud-over-f]] · [[2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia]]
 <!-- graph:end -->

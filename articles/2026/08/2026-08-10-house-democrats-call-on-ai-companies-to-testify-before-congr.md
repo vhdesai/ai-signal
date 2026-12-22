@@ -22,8 +22,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-08-10-house-democrats-press-speaker-johnson-to-compel-ai-ceo-testi
 - 2026-08-10-house-democrats-press-for-openai-and-anthropic-ceos-to-testi
+- 2026-08-10-house-democrats-press-speaker-johnson-to-compel-ai-ceo-testi
 - 2026-08-11-house-democrats-press-openai-and-anthropic-over-rogue-ai-age
 - 2026-08-10-house-democrats-seek-testimony-from-openai-and-anthropic-ceo
 - 2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections
@@ -40,5 +40,5 @@ A group of House Democrats is asking leaders of Anthropic, OpenAI and other AI c
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-10-house-democrats-press-speaker-johnson-to-compel-ai-ceo-testi]] · [[2026-08-10-house-democrats-press-for-openai-and-anthropic-ceos-to-testi]] · [[2026-08-11-house-democrats-press-openai-and-anthropic-over-rogue-ai-age]] · [[2026-08-10-house-democrats-seek-testimony-from-openai-and-anthropic-ceo]] · [[2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections]]
+**Related:** [[2026-08-10-house-democrats-press-for-openai-and-anthropic-ceos-to-testi]] · [[2026-08-10-house-democrats-press-speaker-johnson-to-compel-ai-ceo-testi]] · [[2026-08-11-house-democrats-press-openai-and-anthropic-over-rogue-ai-age]] · [[2026-08-10-house-democrats-seek-testimony-from-openai-and-anthropic-ceo]] · [[2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections]]
 <!-- graph:end -->

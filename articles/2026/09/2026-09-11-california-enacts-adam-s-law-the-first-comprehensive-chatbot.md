@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un
 - 2026-09-11-california-enacts-the-first-state-ai-auditing-framework-and
 - 2026-04-03-tennessee-governor-bill-lee-signed-sb-1580-passed-both-chamb
-- 2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections
+- 2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors
 embedding_id: 2026-09-11-california-enacts-adam-s-law-the-first-comprehensive-chatbot
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Governor Gavin Newsom signed SB 1119 ("Adam's Law") along with AB 1709 and a bro
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un]] · [[2026-09-11-california-enacts-the-first-state-ai-auditing-framework-and]] · [[2026-04-03-tennessee-governor-bill-lee-signed-sb-1580-passed-both-chamb]] · [[2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections]]
+**Related:** [[2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un]] · [[2026-09-11-california-enacts-the-first-state-ai-auditing-framework-and]] · [[2026-04-03-tennessee-governor-bill-lee-signed-sb-1580-passed-both-chamb]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]]
 <!-- graph:end -->

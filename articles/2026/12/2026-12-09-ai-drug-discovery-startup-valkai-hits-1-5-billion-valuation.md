@@ -21,11 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-19-vals-raises-40m-to-become-the-independent-standard-for-ai-be
+- 2026-09-19-vals-raises-40m-series-a-led-by-a16z-to-build-independent-ai
 - 2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion
 - 2026-08-12-kevin-weil-seeks-750m-valuation-for-ai-science-startup
 - 2026-05-24-virgin-unicorns-12-ai-labs-sit-at-130b-valuation-with-zero-r
-- 2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records
 embedding_id: 2026-12-09-ai-drug-discovery-startup-valkai-hits-1-5-billion-valuation
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Valkai, a nearly two-year-old New York AI life-sciences startup run by 29-year-o
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-19-vals-raises-40m-to-become-the-independent-standard-for-ai-be]] · [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion]] · [[2026-08-12-kevin-weil-seeks-750m-valuation-for-ai-science-startup]] · [[2026-05-24-virgin-unicorns-12-ai-labs-sit-at-130b-valuation-with-zero-r]] · [[2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records]]
+**Related:** [[2026-09-19-vals-raises-40m-series-a-led-by-a16z-to-build-independent-ai]] · [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion]] · [[2026-08-12-kevin-weil-seeks-750m-valuation-for-ai-science-startup]] · [[2026-05-24-virgin-unicorns-12-ai-labs-sit-at-130b-valuation-with-zero-r]]
 <!-- graph:end -->

@@ -3,14 +3,14 @@ article_id: 2026-05-28-new-directions-in-synthetic-data-as-an-algorithmic-object
 title: New Directions in Synthetic Data as an Algorithmic Object
 date: '2026-05-28'
 source: Tatsunori Hashimoto (Stanford) at Cornell Tech Frontiers of AI Symposium
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://ct-fais.github.io/
+url_canonical: https://ct-fais.github.io/
+url_status: found
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: 31056cf4ea212b8d5945260d835d5815267818eff5c46ce84f17fec5f904cf04
 normalized_title_hash: d7f03b469b20f8b6
-canonical_url_hash: ''
+canonical_url_hash: 851d67b00efbb19c
 tags: []
 entities: []
 themes:

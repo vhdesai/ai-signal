@@ -3,14 +3,14 @@ article_id: 2026-08-04-microsoft-teams-adds-an-in-meeting-report-button-to-count
 title: Microsoft Teams adds an in-meeting Report button to counter AI deepfake participants
 date: '2026-08-04'
 source: Windows Latest · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.windowslatest.com/2026/08/04/microsoft-teams-is-fighting-ai-deepfake-meetings-with-a-new-report-button-rolling-out-august-2026/
+url_canonical: https://www.windowslatest.com/2026/08/04/microsoft-teams-is-fighting-ai-deepfake-meetings-with-a-new-report-button-rolling-out-august-2026/
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: fe4e4e7cbc96e750940c4f6dede260b1ba9891d38dcc101014c99c1098faef8e
 normalized_title_hash: 42f17144ff4de401
-canonical_url_hash: ''
+canonical_url_hash: 7725f8a882707e05
 tags: []
 entities:
 - Microsoft

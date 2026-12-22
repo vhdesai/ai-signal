@@ -23,8 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-13-c4ads-says-megaspeed-is-just-the-tip-of-the-iceberg-in-ai-ch
-- 2026-05-08-deepseek-eyes-50b-valuation-in-first-external-round-as-huawe
-- 2026-12-08-doj-names-megaspeed-in-a-chip-diversion-indictment-as-nvidia
+- 2026-10-02-u-s-arrests-man-for-smuggling-nvidia-chips-to-china-bloomber
 embedding_id: 2026-12-09-indicted-megaspeed-figure-holds-a-stake-worth-over-170-milli
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Shao Shuwei, whom federal prosecutors accuse of helping Megaspeed funnel Nvidia 
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-13-c4ads-says-megaspeed-is-just-the-tip-of-the-iceberg-in-ai-ch]] · [[2026-05-08-deepseek-eyes-50b-valuation-in-first-external-round-as-huawe]] · [[2026-12-08-doj-names-megaspeed-in-a-chip-diversion-indictment-as-nvidia]]
+**Related:** [[2026-12-13-c4ads-says-megaspeed-is-just-the-tip-of-the-iceberg-in-ai-ch]] · [[2026-10-02-u-s-arrests-man-for-smuggling-nvidia-chips-to-china-bloomber]]
 <!-- graph:end -->

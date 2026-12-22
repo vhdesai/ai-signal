@@ -23,8 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-14-nvidia-expands-cuda-q-to-support-fault-tolerant-quantum-proc
 - 2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-codesi
-- 2026-09-23-ionq-to-install-the-first-qpu-at-nvidia-s-accelerated-quantu
+- 2026-11-16-ibm-fermilab-and-nvidia-plan-a-hybrid-quantum-co-design-plat
 embedding_id: 2026-09-14-nvidia-expands-cuda-q-to-fault-tolerant-quantum-processors
 event_name: ''
 ---
@@ -38,5 +39,5 @@ NVIDIA has expanded its CUDA-Q hybrid classical–quantum platform to support fa
 
 **Entities:** [[Amazon]] · [[IBM]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-codesi]] · [[2026-09-23-ionq-to-install-the-first-qpu-at-nvidia-s-accelerated-quantu]]
+**Related:** [[2026-09-14-nvidia-expands-cuda-q-to-support-fault-tolerant-quantum-proc]] · [[2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-codesi]] · [[2026-11-16-ibm-fermilab-and-nvidia-plan-a-hybrid-quantum-co-design-plat]]
 <!-- graph:end -->

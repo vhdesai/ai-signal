@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-13-wall-street-develops-new-financing-structures-for-the-ai-bui
 - 2026-07-26-google-uses-wall-street-financing-techniques-to-expand-ai-ch
+- 2026-10-09-business-insider-wall-street-is-inventing-a-new-financial-sy
 - 2026-10-25-ai-venture-financing-is-becoming-faster-and-structurally-mor
 - 2026-08-01-wall-street-focuses-on-how-tech-giants-will-make-ai-pay
-- 2026-05-04-ai-data-center-buildouts-becoming-a-credit-risk-stress-test
 embedding_id: 2026-07-13-wall-street-develops-new-financing-structures-for-ai-buildou
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Information reports that Wall Street is finding more ways to fund AI, includ
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-13-wall-street-develops-new-financing-structures-for-the-ai-bui]] · [[2026-07-26-google-uses-wall-street-financing-techniques-to-expand-ai-ch]] · [[2026-10-25-ai-venture-financing-is-becoming-faster-and-structurally-mor]] · [[2026-08-01-wall-street-focuses-on-how-tech-giants-will-make-ai-pay]] · [[2026-05-04-ai-data-center-buildouts-becoming-a-credit-risk-stress-test]]
+**Related:** [[2026-07-13-wall-street-develops-new-financing-structures-for-the-ai-bui]] · [[2026-07-26-google-uses-wall-street-financing-techniques-to-expand-ai-ch]] · [[2026-10-09-business-insider-wall-street-is-inventing-a-new-financial-sy]] · [[2026-10-25-ai-venture-financing-is-becoming-faster-and-structurally-mor]] · [[2026-08-01-wall-street-focuses-on-how-tech-giants-will-make-ai-pay]]
 <!-- graph:end -->

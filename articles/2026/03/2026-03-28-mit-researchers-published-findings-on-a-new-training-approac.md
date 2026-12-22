@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy
 - 2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-deci
 - 2026-11-12-new-mit-explores-more-data-efficient-training-for-climate-em
+- 2026-10-11-mit-research-simulates-real-humans-through-interview-driven
 - 2026-04-06-collaborative-work-from-carnegie-mellon-and-cornell-introduc
-- 2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social
 embedding_id: 2026-03-28-mit-researchers-published-findings-on-a-new-training-approac
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT researchers published findings on a new training approach they call "Humble 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy]] · [[2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-deci]] · [[2026-11-12-new-mit-explores-more-data-efficient-training-for-climate-em]] · [[2026-04-06-collaborative-work-from-carnegie-mellon-and-cornell-introduc]] · [[2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social]]
+**Related:** [[2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy]] · [[2026-11-30-mit-model-shows-when-ai-assistance-helps-or-hurts-human-deci]] · [[2026-11-12-new-mit-explores-more-data-efficient-training-for-climate-em]] · [[2026-10-11-mit-research-simulates-real-humans-through-interview-driven]] · [[2026-04-06-collaborative-work-from-carnegie-mellon-and-cornell-introduc]]
 <!-- graph:end -->

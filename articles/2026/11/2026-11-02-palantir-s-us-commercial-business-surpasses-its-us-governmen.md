@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-02-palantir-s-us-commercial-revenue-overtakes-government-sales
+- 2026-11-03-palantir-revenue-jumps-96-as-us-commercial-sales-overtake-go
 - 2026-05-04-palantir-q1-2026-revenue-85-yoy-u-s-commercial-133
 - 2026-08-05-palantir-posts-a-q2-2026-blowout-revenue-up-93-stock-surges
 - 2026-08-04-palantir-q2-revenue-grows-93-as-ai-sovereignty-demand-drives
-- 2026-05-04-palantir-posts-blowout-q1-with-85-revenue-growth-892m-free-c
 embedding_id: 2026-11-02-palantir-s-us-commercial-business-surpasses-its-us-governmen
 event_name: ''
 ---
@@ -39,5 +39,5 @@ event_name: ''
 
 **Entities:** [[Palantir]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-02-palantir-s-us-commercial-revenue-overtakes-government-sales]] · [[2026-05-04-palantir-q1-2026-revenue-85-yoy-u-s-commercial-133]] · [[2026-08-05-palantir-posts-a-q2-2026-blowout-revenue-up-93-stock-surges]] · [[2026-08-04-palantir-q2-revenue-grows-93-as-ai-sovereignty-demand-drives]] · [[2026-05-04-palantir-posts-blowout-q1-with-85-revenue-growth-892m-free-c]]
+**Related:** [[2026-11-02-palantir-s-us-commercial-revenue-overtakes-government-sales]] · [[2026-11-03-palantir-revenue-jumps-96-as-us-commercial-sales-overtake-go]] · [[2026-05-04-palantir-q1-2026-revenue-85-yoy-u-s-commercial-133]] · [[2026-08-05-palantir-posts-a-q2-2026-blowout-revenue-up-93-stock-surges]] · [[2026-08-04-palantir-q2-revenue-grows-93-as-ai-sovereignty-demand-drives]]
 <!-- graph:end -->

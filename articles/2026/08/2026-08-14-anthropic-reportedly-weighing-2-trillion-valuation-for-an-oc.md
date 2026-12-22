@@ -25,7 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-14-anthropic-targets-2t-valuation-with-an-ipo-reportedly-eyed-f
 - 2026-08-13-anthropic-2t-ipo-6b-decart-acquisition-secondary-market-fren
-- 2026-08-24-investor-speculation-builds-around-a-potential-2-trillion-an
+- 2026-11-08-anthropic-weighs-its-ipo-timing-after-the-ai-sell-off
 embedding_id: 2026-08-14-anthropic-reportedly-weighing-2-trillion-valuation-for-an-oc
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Citing Financial Times reporting, Anthropic may seek a valuation above $2T in an
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-14-anthropic-targets-2t-valuation-with-an-ipo-reportedly-eyed-f]] · [[2026-08-13-anthropic-2t-ipo-6b-decart-acquisition-secondary-market-fren]] · [[2026-08-24-investor-speculation-builds-around-a-potential-2-trillion-an]]
+**Related:** [[2026-08-14-anthropic-targets-2t-valuation-with-an-ipo-reportedly-eyed-f]] · [[2026-08-13-anthropic-2t-ipo-6b-decart-acquisition-secondary-market-fren]] · [[2026-11-08-anthropic-weighs-its-ipo-timing-after-the-ai-sell-off]]
 <!-- graph:end -->

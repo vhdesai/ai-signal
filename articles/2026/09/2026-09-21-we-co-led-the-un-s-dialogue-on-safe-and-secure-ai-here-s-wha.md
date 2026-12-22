@@ -21,8 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-ahead-of-the-miami-g20-vance-tells-ceos-to-share-ai-gains-an
+- 2026-09-21-un-issues-first-thematic-brief-warning-governments-to-rein-i
 - 2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an
-- 2026-09-21-un-publishes-first-thematic-brief-warning-governments-to-rei
 embedding_id: 2026-09-21-we-co-led-the-un-s-dialogue-on-safe-and-secure-ai-here-s-wha
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Costa Rica’s science and technology minister Paula Bogantes Zamora and Partner
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an]] · [[2026-09-21-un-publishes-first-thematic-brief-warning-governments-to-rei]]
+**Related:** [[2026-12-12-ahead-of-the-miami-g20-vance-tells-ceos-to-share-ai-gains-an]] · [[2026-09-21-un-issues-first-thematic-brief-warning-governments-to-rein-i]] · [[2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an]]
 <!-- graph:end -->

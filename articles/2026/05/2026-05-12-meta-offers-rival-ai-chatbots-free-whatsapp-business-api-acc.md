@@ -4,14 +4,14 @@ title: Meta offers rival AI chatbots free WhatsApp Business API access to defuse
   antitrust action
 date: '2026-05-12'
 source: WSJ  · Reuters
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.wsj.com/tech/meta-offers-rival-ai-chatbots-free-access-to-whatsapp-during-eu-competition-probe-f3c11e5c
+url_canonical: https://www.wsj.com/tech/meta-offers-rival-ai-chatbots-free-access-to-whatsapp-during-eu-competition-probe-f3c11e5c
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 77bd1887a6476ec1f783e33a39614a8daafee223f08c8bd5c03b94ab365a91f6
 normalized_title_hash: 4fc78564164d0518
-canonical_url_hash: ''
+canonical_url_hash: 53dc1f5df28d434a
 tags:
 - Hot
 entities:
@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-05-14-meta-opens-whatsapp-api-to-ai-chatbot-rivals-siliconrepublic
 - 2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai
 - 2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle
-- 2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over
+- 2026-12-14-uk-cma-orders-meta-to-let-rival-ai-agents-onto-whatsapp-fran
 embedding_id: 2026-05-12-meta-offers-rival-ai-chatbots-free-whatsapp-business-api-acc
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Meta agreed to give general-purpose AI chatbots free WhatsApp Business API acces
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-06-09-eu-orders-meta-to-reopen-whatsapp-to-rival-ai-chatbots-for-f]] · [[2026-05-14-meta-opens-whatsapp-api-to-ai-chatbot-rivals-siliconrepublic]] · [[2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai]] · [[2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle]] · [[2026-12-09-uk-competition-regulator-opens-investigation-into-meta-over]]
+**Related:** [[2026-06-09-eu-orders-meta-to-reopen-whatsapp-to-rival-ai-chatbots-for-f]] · [[2026-05-14-meta-opens-whatsapp-api-to-ai-chatbot-rivals-siliconrepublic]] · [[2026-12-11-meta-closes-the-whatsapp-business-api-to-general-purpose-ai]] · [[2026-04-16-the-european-union-said-meta-s-ai-policies-for-whatsapp-alle]] · [[2026-12-14-uk-cma-orders-meta-to-let-rival-ai-agents-onto-whatsapp-fran]]
 <!-- graph:end -->

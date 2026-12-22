@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-26-senior-figures-inside-softbank-are-reportedly-questioning-wh
+- 2026-09-21-softbank-raises-over-11b-in-junk-bonds-to-fund-openai-bet
 - 2026-08-06-softbank-uses-openai-stake-to-borrow-10-billion
 - 2026-08-28-softbank-seeks-another-10b-loan-backed-by-its-openai-stake
 - 2026-08-06-softbank-secures-a-10b-margin-loan-backed-by-its-openai-stak
-- 2026-04-16-the-financial-times-reports-that-some-of-openai-s-own-invest
 embedding_id: 2026-05-25-softbank-insiders-question-masayoshi-son-s-60b-openai-bet
 event_name: ''
 ---
@@ -40,5 +40,5 @@ SoftBank insiders are reportedly raising concerns about whether Son's $60B OpenA
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-26-senior-figures-inside-softbank-are-reportedly-questioning-wh]] · [[2026-08-06-softbank-uses-openai-stake-to-borrow-10-billion]] · [[2026-08-28-softbank-seeks-another-10b-loan-backed-by-its-openai-stake]] · [[2026-08-06-softbank-secures-a-10b-margin-loan-backed-by-its-openai-stak]] · [[2026-04-16-the-financial-times-reports-that-some-of-openai-s-own-invest]]
+**Related:** [[2026-05-26-senior-figures-inside-softbank-are-reportedly-questioning-wh]] · [[2026-09-21-softbank-raises-over-11b-in-junk-bonds-to-fund-openai-bet]] · [[2026-08-06-softbank-uses-openai-stake-to-borrow-10-billion]] · [[2026-08-28-softbank-seeks-another-10b-loan-backed-by-its-openai-stake]] · [[2026-08-06-softbank-secures-a-10b-margin-loan-backed-by-its-openai-stak]]
 <!-- graph:end -->

@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-13_101657_Inbox_Fw Daily AI News Digest - August
   13, 2026.md
-content_hash: 6e3227b4c67f2f2115d0a77af94205c8c720240d2f43577e93f2f73c1cd76e61
+content_hash: acd0e6c4269c6a0746975bb2efec061221a57f1c9e1539323f0968200f60c2a0
 normalized_title_hash: 56f389ed3994fe80
 canonical_url_hash: ''
 tags: []
@@ -29,7 +29,7 @@ event_name: ''
 
 # Anthropic Brings Claude Cowork to a Chrome Sidebar
 
-Claude Cowork now runs inside the Claude for Chrome extension side panel, persisting conversation history and keeping Skills, connectors, and multi-step tasks synced across Chrome and Claude’s native apps. The integration puts agentic task execution directly alongside the browser tabs where most knowledge work happens, rather than requiring context-switching to a separate application. This continues the industry pattern of embedding agents into existing workflows. For enterprise teams already using Claude, the Chrome sidebar reduces adoption friction by making agent capabilities available during research, writing, and analysis. Anthropic is betting that persistent, context-aware agent presence in the browser drives higher engagement than periodic visits to a chat interface. AOL TRENDING CONTENT LICENSING
+Claude Cowork now runs inside the Claude for Chrome extension side panel, persisting conversation history and keeping Skills, connectors, and multi-step tasks synced across Chrome and Claude’s native apps. The integration puts agentic task execution directly alongside the browser tabs where most knowledge work happens, rather than requiring context-switching to a separate application. This continues the industry pattern of embedding agents into existing workflows. For enterprise teams already using Claude, the Chrome sidebar reduces adoption friction by making agent capabilities available during research, writing, and analysis. Anthropic is betting that persistent, context-aware agent presence in the browser drives higher engagement than periodic visits to a chat interface. AOL CONTENT LICENSING
 
 <!-- graph:start -->
 ## Connections

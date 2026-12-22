@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo
 - 2026-06-05-the-token-bill-comes-due-inside-the-industry-scramble-to-man
 - 2026-07-19-big-tech-pressed-to-justify-ai-spending-as-investors-dump-st
 - 2026-07-26-making-sense-of-the-panic-over-chinese-ai
-- 2026-06-07-techcrunch-is-this-the-dawn-of-the-tokenpocalypse
 embedding_id: 2026-10-30-cracks-are-emerging-in-the-ai-spending-boom
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Source Timing note: Published October 30 at 14:17 PDT, inside the source window.
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-05-the-token-bill-comes-due-inside-the-industry-scramble-to-man]] · [[2026-07-19-big-tech-pressed-to-justify-ai-spending-as-investors-dump-st]] · [[2026-07-26-making-sense-of-the-panic-over-chinese-ai]] · [[2026-06-07-techcrunch-is-this-the-dawn-of-the-tokenpocalypse]]
+**Related:** [[2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo]] · [[2026-06-05-the-token-bill-comes-due-inside-the-industry-scramble-to-man]] · [[2026-07-19-big-tech-pressed-to-justify-ai-spending-as-investors-dump-st]] · [[2026-07-26-making-sense-of-the-panic-over-chinese-ai]]
 <!-- graph:end -->

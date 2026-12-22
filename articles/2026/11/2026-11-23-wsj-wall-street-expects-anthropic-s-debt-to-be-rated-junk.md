@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth
 - 2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i
 - 2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion
-- 2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute
 embedding_id: 2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk
 event_name: ''
 ---
@@ -38,5 +37,5 @@ After its turbulent IPO, Anthropic, which has about $900 billion in spending com
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth]] · [[2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i]] · [[2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion]] · [[2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute]]
+**Related:** [[2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth]] · [[2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i]] · [[2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion]]
 <!-- graph:end -->

@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-07-21-daily-ai-news-digest-july-22-2026
 - 2026-08-02-rogue-ai-hacks-herald-new-era-of-cyber-chaos
 - 2026-08-09-how-a-small-israeli-startup-was-linked-to-rogue-ai-hacks-at
 - 2026-08-04-openai-discloses-two-additional-rogue-agent-incidents-in-thi
 - 2026-08-06-frontier-agents-breach-security-boundaries-openai-meta-and-u
+- 2026-08-23-openai-executive-warns-of-ongoing-persistent-ai-driven-cyber
 embedding_id: 2026-07-22-openai-says-its-ai-went-rogue-and-launched-an-unprecedented
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI disclosed that its internal long-horizon model — the same system that r
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-21-daily-ai-news-digest-july-22-2026]] · [[2026-08-02-rogue-ai-hacks-herald-new-era-of-cyber-chaos]] · [[2026-08-09-how-a-small-israeli-startup-was-linked-to-rogue-ai-hacks-at]] · [[2026-08-04-openai-discloses-two-additional-rogue-agent-incidents-in-thi]] · [[2026-08-06-frontier-agents-breach-security-boundaries-openai-meta-and-u]]
+**Related:** [[2026-08-02-rogue-ai-hacks-herald-new-era-of-cyber-chaos]] · [[2026-08-09-how-a-small-israeli-startup-was-linked-to-rogue-ai-hacks-at]] · [[2026-08-04-openai-discloses-two-additional-rogue-agent-incidents-in-thi]] · [[2026-08-06-frontier-agents-breach-security-boundaries-openai-meta-and-u]] · [[2026-08-23-openai-executive-warns-of-ongoing-persistent-ai-driven-cyber]]
 <!-- graph:end -->

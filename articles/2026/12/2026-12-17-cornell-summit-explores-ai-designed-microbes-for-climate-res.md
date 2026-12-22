@@ -23,7 +23,6 @@ related_article_ids:
 - 2026-07-16-google-deepmind-and-isomorphic-labs-outline-bioresilience-ap
 - 2026-05-18-new-cornell-ai-initiative-opens-community-centered-ai-three
 - 2026-08-06-stanford-and-arc-institute-use-ai-to-design-viable-bacteriop
-- 2026-12-09-cornell-led-pnas-study-finds-human-ai-teams-best-balance-cre
 - 2026-05-22-cornell-ai-initiative-hosts-civic-leaders-summit-on-ai-gover
 embedding_id: 2026-12-17-cornell-summit-explores-ai-designed-microbes-for-climate-res
 event_name: ''
@@ -38,5 +37,5 @@ Researchers from universities, national laboratories, government and industry me
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-16-google-deepmind-and-isomorphic-labs-outline-bioresilience-ap]] · [[2026-05-18-new-cornell-ai-initiative-opens-community-centered-ai-three]] · [[2026-08-06-stanford-and-arc-institute-use-ai-to-design-viable-bacteriop]] · [[2026-12-09-cornell-led-pnas-study-finds-human-ai-teams-best-balance-cre]] · [[2026-05-22-cornell-ai-initiative-hosts-civic-leaders-summit-on-ai-gover]]
+**Related:** [[2026-07-16-google-deepmind-and-isomorphic-labs-outline-bioresilience-ap]] · [[2026-05-18-new-cornell-ai-initiative-opens-community-centered-ai-three]] · [[2026-08-06-stanford-and-arc-institute-use-ai-to-design-viable-bacteriop]] · [[2026-05-22-cornell-ai-initiative-hosts-civic-leaders-summit-on-ai-gover]]
 <!-- graph:end -->

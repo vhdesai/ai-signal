@@ -24,8 +24,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c
 - 2026-07-09-meta-enters-agentic-coding-with-muse-spark-1-1
-- 2026-07-10-meta-s-muse-spark-1-1-resets-enterprise-price-expectations-f
 embedding_id: 2026-07-10-meta-enters-the-coding-model-race-with-muse-spark-1-1
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Meta unveiled Muse Spark 1.1, a multimodal reasoning model built for agentic tas
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-09-meta-enters-agentic-coding-with-muse-spark-1-1]] · [[2026-07-10-meta-s-muse-spark-1-1-resets-enterprise-price-expectations-f]]
+**Related:** [[2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c]] · [[2026-07-09-meta-enters-agentic-coding-with-muse-spark-1-1]]
 <!-- graph:end -->

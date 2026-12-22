@@ -3,14 +3,14 @@ article_id: 2026-05-26-bytedance-offers-core-ai-team-special-equity-to-fend-off-
 title: ByteDance offers core AI team special equity to fend off poaching
 date: '2026-05-26'
 source: Financial Times
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.ft.com/
+url_canonical: https://www.ft.com/
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: c06af5f3ecf224dd468b7519da73ee0ac728a7b1f5505218fb886d246a8a5ad6
 normalized_title_hash: 694515e04af3037a
-canonical_url_hash: ''
+canonical_url_hash: 54ccb74b8312479b
 tags: []
 entities:
 - Alibaba

@@ -19,10 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-03-nsf-launches-nairr-operations-center-led-by-uc-san-diego-and
 - 2026-05-20-purdue-s-anvil-supercomputer-upgraded-with-nsf-nairr-ai-data
 - 2026-08-27-ut-austin-to-lead-30m-nsf-center-on-human-robot-co-adaptatio
+- 2026-12-15-house-passes-the-create-ai-act-to-make-the-national-ai-resea
 - 2026-12-09-ut-austin-s-kristen-grauman-wins-nsf-and-nih-grants-to-build
-- 2026-08-04-nsf-commits-100m-to-regional-ai-infrastructure-hubs-with-nvi
 embedding_id: 2026-09-04-nsf-launches-nairr-operations-center-led-by-uc-san-diego-and
 event_name: ''
 ---
@@ -35,5 +36,5 @@ MeriTalk reported that NSF is creating a National Artificial Intelligence Resear
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-20-purdue-s-anvil-supercomputer-upgraded-with-nsf-nairr-ai-data]] · [[2026-08-27-ut-austin-to-lead-30m-nsf-center-on-human-robot-co-adaptatio]] · [[2026-12-09-ut-austin-s-kristen-grauman-wins-nsf-and-nih-grants-to-build]] · [[2026-08-04-nsf-commits-100m-to-regional-ai-infrastructure-hubs-with-nvi]]
+**Related:** [[2026-09-03-nsf-launches-nairr-operations-center-led-by-uc-san-diego-and]] · [[2026-05-20-purdue-s-anvil-supercomputer-upgraded-with-nsf-nairr-ai-data]] · [[2026-08-27-ut-austin-to-lead-30m-nsf-center-on-human-robot-co-adaptatio]] · [[2026-12-15-house-passes-the-create-ai-act-to-make-the-national-ai-resea]] · [[2026-12-09-ut-austin-s-kristen-grauman-wins-nsf-and-nih-grants-to-build]]
 <!-- graph:end -->

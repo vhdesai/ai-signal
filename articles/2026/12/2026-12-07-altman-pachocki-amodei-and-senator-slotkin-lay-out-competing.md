@@ -25,11 +25,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-openai-s-altman-and-chief-scientist-pachocki-call-for-an-ind
 - 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
 - 2026-09-12-dario-amodei-calls-for-an-industry-speed-limit-and-altman-mu
-- 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
-- 2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6
 - 2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center
+- 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
 embedding_id: 2026-12-07-altman-pachocki-amodei-and-senator-slotkin-lay-out-competing
 event_name: ''
 ---
@@ -43,5 +43,5 @@ On The a16z Show, Sam Altman said "we are on the eve of the singularity" and tha
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-09-12-dario-amodei-calls-for-an-industry-speed-limit-and-altman-mu]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6]] · [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center]]
+**Related:** [[2026-12-07-openai-s-altman-and-chief-scientist-pachocki-call-for-an-ind]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-09-12-dario-amodei-calls-for-an-industry-speed-limit-and-altman-mu]] · [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]]
 <!-- graph:end -->

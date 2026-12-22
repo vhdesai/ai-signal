@@ -3,14 +3,14 @@ article_id: 2026-08-04-open-weight-models-close-the-frontier-gap-while-the-safet
 title: Open-weight models close the frontier gap while the safety gap persists
 date: '2026-08-04'
 source: TechCrunch · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/2026/08/04/open-weight-ai-models-are-catching-up-to-the-frontier-the-safety-gap-remains/
+url_canonical: https://techcrunch.com/2026/08/04/open-weight-ai-models-are-catching-up-to-the-frontier-the-safety-gap-remains/
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 8a8a1c1eea449c6d161b03048cd66230f324f78a08fdf08b5560700a0175425a
 normalized_title_hash: dca55d1a812e9bf9
-canonical_url_hash: ''
+canonical_url_hash: d5514a287675aea2
 tags: []
 entities:
 - Alibaba

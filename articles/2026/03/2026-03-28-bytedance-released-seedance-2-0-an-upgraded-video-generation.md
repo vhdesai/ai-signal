@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-07-31-bytedance-launches-seedance-2-5-video-generation-model
 - 2026-07-31-bytedance-launches-seedance-2-5-as-chinese-labs-press-a-gene
 - 2026-05-16-worldreasonbench-ai-video-generators-look-stunning-but-still
-- 2026-08-09-bytedance-introduces-seedrealtime-native-audio-visual-full-d
+- 2026-12-14-bytedance-s-seed3d-3-0-generates-3d-assets-with-4k-geometry
 embedding_id: 2026-03-28-bytedance-released-seedance-2-0-an-upgraded-video-generation
 event_name: ''
 ---
@@ -40,5 +40,5 @@ ByteDance released Seedance 2.0, an upgraded video generation model with signifi
 
 **Entities:** [[ByteDance]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-23-bytedance-unveils-seedance-2-5-video-generation-model]] · [[2026-07-31-bytedance-launches-seedance-2-5-video-generation-model]] · [[2026-07-31-bytedance-launches-seedance-2-5-as-chinese-labs-press-a-gene]] · [[2026-05-16-worldreasonbench-ai-video-generators-look-stunning-but-still]] · [[2026-08-09-bytedance-introduces-seedrealtime-native-audio-visual-full-d]]
+**Related:** [[2026-06-23-bytedance-unveils-seedance-2-5-video-generation-model]] · [[2026-07-31-bytedance-launches-seedance-2-5-video-generation-model]] · [[2026-07-31-bytedance-launches-seedance-2-5-as-chinese-labs-press-a-gene]] · [[2026-05-16-worldreasonbench-ai-video-generators-look-stunning-but-still]] · [[2026-12-14-bytedance-s-seed3d-3-0-generates-3d-assets-with-4k-geometry]]
 <!-- graph:end -->

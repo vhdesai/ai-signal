@@ -22,11 +22,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-30-tencent-s-workbuddy-tops-10m-mau-as-china-s-office-ai-race-c
 - 2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max
 - 2026-05-28-workday-and-google-cloud-expand-ai-agent-partnership-for-hr
 - 2026-08-12-tencent-reports-q2-2026-results-touting-an-ai-empowered-pivo
-- 2026-08-20-tencent-cloud-announces-first-malaysian-cloud-region-in-joho
-- 2026-05-28-alibaba-and-tencent-pivot-from-chatbots-to-embodied-ai-and-r
+- 2026-12-08-alibaba-consolidates-workplace-ai-into-a-new-enterprise-ai-u
 embedding_id: 2026-05-28-tencent-expands-workbuddy-and-enterprise-ai-solutions-global
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Tencent announced new AI tools and enterprise solutions for global markets at Te
 
 **Entities:** [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max]] · [[2026-05-28-workday-and-google-cloud-expand-ai-agent-partnership-for-hr]] · [[2026-08-12-tencent-reports-q2-2026-results-touting-an-ai-empowered-pivo]] · [[2026-08-20-tencent-cloud-announces-first-malaysian-cloud-region-in-joho]] · [[2026-05-28-alibaba-and-tencent-pivot-from-chatbots-to-embodied-ai-and-r]]
+**Related:** [[2026-09-30-tencent-s-workbuddy-tops-10m-mau-as-china-s-office-ai-race-c]] · [[2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max]] · [[2026-05-28-workday-and-google-cloud-expand-ai-agent-partnership-for-hr]] · [[2026-08-12-tencent-reports-q2-2026-results-touting-an-ai-empowered-pivo]] · [[2026-12-08-alibaba-consolidates-workplace-ai-into-a-new-enterprise-ai-u]]
 <!-- graph:end -->

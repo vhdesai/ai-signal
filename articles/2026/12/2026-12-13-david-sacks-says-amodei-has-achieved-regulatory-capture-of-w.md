@@ -40,11 +40,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-14-monday-september-14-2026
 - 2026-08-03-25-industry-splits-over-superintelligence-rules-head-to-wash
 - 2026-09-13-anthropic-openai-and-google-quietly-discussed-an-ai-standard
 - 2026-07-25-nyt-openai-and-anthropic-quietly-lobby-washington-to-curb-op
-- 2026-12-14-daily-ai-news-digest-december-14-2026
+- 2026-07-22-anthropic-doubles-midterm-spending-to-push-ai-regulation
+- 2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr
 embedding_id: 2026-12-13-david-sacks-says-amodei-has-achieved-regulatory-capture-of-w
 event_name: ''
 ---
@@ -58,5 +58,5 @@ On the All-In podcast, Sacks argued that Anthropic's proposed AI rules would sad
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-14-monday-september-14-2026]] · [[2026-08-03-25-industry-splits-over-superintelligence-rules-head-to-wash]] · [[2026-09-13-anthropic-openai-and-google-quietly-discussed-an-ai-standard]] · [[2026-07-25-nyt-openai-and-anthropic-quietly-lobby-washington-to-curb-op]] · [[2026-12-14-daily-ai-news-digest-december-14-2026]]
+**Related:** [[2026-08-03-25-industry-splits-over-superintelligence-rules-head-to-wash]] · [[2026-09-13-anthropic-openai-and-google-quietly-discussed-an-ai-standard]] · [[2026-07-25-nyt-openai-and-anthropic-quietly-lobby-washington-to-curb-op]] · [[2026-07-22-anthropic-doubles-midterm-spending-to-push-ai-regulation]] · [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr]]
 <!-- graph:end -->

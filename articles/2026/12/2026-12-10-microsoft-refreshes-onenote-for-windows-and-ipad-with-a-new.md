@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-05-27-microsoft-consolidates-excel-copilot-entry-points-with-new-d
 - 2026-12-08-windows-11-december-patch-tuesday-update-lets-users-remap-th
 - 2026-05-22-microsoft-rolled-out-its-may-2026-copilot-update-for-microso
-- 2026-07-28-microsoft-ships-a-july-2026-excel-copilot-feature-wave
 embedding_id: 2026-12-10-microsoft-refreshes-onenote-for-windows-and-ipad-with-a-new
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Microsoft announced a refreshed OneNote for Windows and iPad with a cleaner inte
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365]] · [[2026-05-27-microsoft-consolidates-excel-copilot-entry-points-with-new-d]] · [[2026-12-08-windows-11-december-patch-tuesday-update-lets-users-remap-th]] · [[2026-05-22-microsoft-rolled-out-its-may-2026-copilot-update-for-microso]] · [[2026-07-28-microsoft-ships-a-july-2026-excel-copilot-feature-wave]]
+**Related:** [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365]] · [[2026-05-27-microsoft-consolidates-excel-copilot-entry-points-with-new-d]] · [[2026-12-08-windows-11-december-patch-tuesday-update-lets-users-remap-th]] · [[2026-05-22-microsoft-rolled-out-its-may-2026-copilot-update-for-microso]]
 <!-- graph:end -->

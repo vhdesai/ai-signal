@@ -22,8 +22,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-31-meta-s-ai-agent-push-puts-focus-on-new-consumer-business
 - 2026-08-12-openai-begins-testing-ads-in-chatgpt
+- 2026-12-18-google-will-bar-ai-agents-from-its-ad-platforms-without-perm
 - 2026-07-29-meta-says-enterprise-ai-opportunity-extends-beyond-agents
-- 2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa
 embedding_id: 2026-10-29-publishers-begin-serving-ads-that-only-ai-agents-can-see
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Time began running agent-targeted ads in August with ad-tech startup Mobian, fee
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-31-meta-s-ai-agent-push-puts-focus-on-new-consumer-business]] · [[2026-08-12-openai-begins-testing-ads-in-chatgpt]] · [[2026-07-29-meta-says-enterprise-ai-opportunity-extends-beyond-agents]] · [[2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa]]
+**Related:** [[2026-08-31-meta-s-ai-agent-push-puts-focus-on-new-consumer-business]] · [[2026-08-12-openai-begins-testing-ads-in-chatgpt]] · [[2026-12-18-google-will-bar-ai-agents-from-its-ad-platforms-without-perm]] · [[2026-07-29-meta-says-enterprise-ai-opportunity-extends-beyond-agents]]
 <!-- graph:end -->

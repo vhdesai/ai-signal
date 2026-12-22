@@ -25,8 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-nvidia-rebellions-and-sk-telecom-partner-on-sovereign-ai-inf
 - 2026-11-09-nvidia-lets-korean-chips-plug-into-its-rack-systems-and-plan
-- 2026-08-21-nvidia-in-talks-with-korean-inference-chip-designer-rebellio
 - 2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu
+- 2026-08-21-nvidia-in-talks-with-korean-inference-chip-designer-rebellio
+- 2026-04-01-south-korean-ai-inference-chip-startup-rebellions-raised-400
 embedding_id: 2026-11-08-nvidia-rebellions-and-sk-telecom-announce-collaboration-to-a
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Rebellions plans to integrate its R200 inference processors with NVIDIA NVLink F
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-09-nvidia-rebellions-and-sk-telecom-partner-on-sovereign-ai-inf]] · [[2026-11-09-nvidia-lets-korean-chips-plug-into-its-rack-systems-and-plan]] · [[2026-08-21-nvidia-in-talks-with-korean-inference-chip-designer-rebellio]] · [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu]]
+**Related:** [[2026-11-09-nvidia-rebellions-and-sk-telecom-partner-on-sovereign-ai-inf]] · [[2026-11-09-nvidia-lets-korean-chips-plug-into-its-rack-systems-and-plan]] · [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu]] · [[2026-08-21-nvidia-in-talks-with-korean-inference-chip-designer-rebellio]] · [[2026-04-01-south-korean-ai-inference-chip-startup-rebellions-raised-400]]
 <!-- graph:end -->

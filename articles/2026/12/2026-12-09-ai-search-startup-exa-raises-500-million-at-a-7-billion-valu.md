@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-ai-search-startup-exa-raises-500m-at-a-7b-valuation-3x-in-se
+- 2026-12-09-funding-roundup-exa-hits-7b-valuation-overland-ai-becomes-a
 - 2026-05-20-ai-search-startups-surge-exa-labs-at-2-2b-parallel-web-at-2b
 - 2026-09-23-ema-raises-77m-as-ai-agents-start-eating-into-enterprise-sof
 - 2026-09-18-manus-seeks-500m-at-a-4b-valuation-as-it-resumes-independent
@@ -36,5 +37,5 @@ Exa Labs, which builds search for AI agents, raised a $500 million Series D led 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-09-ai-search-startup-exa-raises-500m-at-a-7b-valuation-3x-in-se]] · [[2026-05-20-ai-search-startups-surge-exa-labs-at-2-2b-parallel-web-at-2b]] · [[2026-09-23-ema-raises-77m-as-ai-agents-start-eating-into-enterprise-sof]] · [[2026-09-18-manus-seeks-500m-at-a-4b-valuation-as-it-resumes-independent]]
+**Related:** [[2026-12-09-ai-search-startup-exa-raises-500m-at-a-7b-valuation-3x-in-se]] · [[2026-12-09-funding-roundup-exa-hits-7b-valuation-overland-ai-becomes-a]] · [[2026-05-20-ai-search-startups-surge-exa-labs-at-2-2b-parallel-web-at-2b]] · [[2026-09-23-ema-raises-77m-as-ai-agents-start-eating-into-enterprise-sof]] · [[2026-09-18-manus-seeks-500m-at-a-4b-valuation-as-it-resumes-independent]]
 <!-- graph:end -->

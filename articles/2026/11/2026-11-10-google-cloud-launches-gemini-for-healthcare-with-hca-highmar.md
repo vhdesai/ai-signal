@@ -17,14 +17,13 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-11-10-google-cloud-launches-gemini-for-healthcare
 related_article_ids:
 - 2026-11-10-google-cloud-previews-gemini-for-healthcare-an-agent-that-co
 - 2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent
 - 2026-05-28-weave-launches-ai-receptionist-on-google-gemini-enterprise-a
 - 2026-08-25-google-launches-gemini-enterprise-for-financial-services-wit
-- 2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft
 embedding_id: 2026-11-10-google-cloud-launches-gemini-for-healthcare-with-hca-highmar
 event_name: ''
 ---
@@ -38,5 +37,6 @@ Gemini for healthcare connects EHR, billing, clinical-guideline and Medicare dat
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-10-google-cloud-previews-gemini-for-healthcare-an-agent-that-co]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]] · [[2026-05-28-weave-launches-ai-receptionist-on-google-gemini-enterprise-a]] · [[2026-08-25-google-launches-gemini-enterprise-for-financial-services-wit]] · [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]]
+**Canonical:** [[2026-11-10-google-cloud-launches-gemini-for-healthcare]]
+**Related:** [[2026-11-10-google-cloud-previews-gemini-for-healthcare-an-agent-that-co]] · [[2026-10-08-welcome-to-gemini-at-work-2026-introducing-the-gemini-agent]] · [[2026-05-28-weave-launches-ai-receptionist-on-google-gemini-enterprise-a]] · [[2026-08-25-google-launches-gemini-enterprise-for-financial-services-wit]]
 <!-- graph:end -->

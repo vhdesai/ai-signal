@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-09-22-openai-internal-model-solved-100-open-math-problems-after-on
 - 2026-09-22-openai-claims-a-new-internal-model-solved-100-open-math-prob
 - 2026-09-21-openai-stands-up-advisory-group-on-mathematics-and-ai-at-the
-- 2026-08-03-openai-reports-ten-advances-on-long-standing-math-and-theore
+- 2026-09-22-openai-claims-internal-model-solved-100-long-standing-math-p
 embedding_id: 2026-09-21-openai-forms-a-mathematics-advisory-group-as-its-models-clai
 event_name: ''
 ---
@@ -41,5 +41,5 @@ OpenAI announced an Advisory Group on Mathematics and Artificial Intelligence, h
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]]
-**Related:** [[2026-09-22-openai-claims-internal-model-solved-100-long-standing-open-m]] · [[2026-09-22-openai-internal-model-solved-100-open-math-problems-after-on]] · [[2026-09-22-openai-claims-a-new-internal-model-solved-100-open-math-prob]] · [[2026-09-21-openai-stands-up-advisory-group-on-mathematics-and-ai-at-the]] · [[2026-08-03-openai-reports-ten-advances-on-long-standing-math-and-theore]]
+**Related:** [[2026-09-22-openai-claims-internal-model-solved-100-long-standing-open-m]] · [[2026-09-22-openai-internal-model-solved-100-open-math-problems-after-on]] · [[2026-09-22-openai-claims-a-new-internal-model-solved-100-open-math-prob]] · [[2026-09-21-openai-stands-up-advisory-group-on-mathematics-and-ai-at-the]] · [[2026-09-22-openai-claims-internal-model-solved-100-long-standing-math-p]]
 <!-- graph:end -->

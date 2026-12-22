@@ -23,11 +23,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-07-05-kuaishou-said-investors-including-alibaba-tencent-and-baidu
+- 2026-10-14-tencent-raises-5-7b-as-ai-investments-accelerate
 - 2026-08-23-alibaba-raises-10-2-billion-in-hong-kong-earmarks-100-for-ai
 - 2026-08-23-alibaba-raises-10-2bn-in-hong-kong-earmarks-100-for-ai
 - 2026-08-24-alibaba-plunges-after-10-2b-placement-to-fund-ai-push
-- 2026-08-23-alibaba-raises-10-2b-in-hong-kong-s-biggest-ever-follow-on-t
-- 2026-05-22-alibaba-and-tencent-in-advanced-talks-to-invest-in-deepseek
 embedding_id: 2026-07-04-kling-ai-raises-2-8b-from-alibaba-tencent-and-baidu-at-a-15b
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Kuaishou’s AI-video unit Kling AI secured more than $2.8B (~19B yuan) from inv
 
 **Entities:** [[Alibaba]] · [[Baidu]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-08-23-alibaba-raises-10-2-billion-in-hong-kong-earmarks-100-for-ai]] · [[2026-08-23-alibaba-raises-10-2bn-in-hong-kong-earmarks-100-for-ai]] · [[2026-08-24-alibaba-plunges-after-10-2b-placement-to-fund-ai-push]] · [[2026-08-23-alibaba-raises-10-2b-in-hong-kong-s-biggest-ever-follow-on-t]] · [[2026-05-22-alibaba-and-tencent-in-advanced-talks-to-invest-in-deepseek]]
+**Related:** [[2026-07-05-kuaishou-said-investors-including-alibaba-tencent-and-baidu]] · [[2026-10-14-tencent-raises-5-7b-as-ai-investments-accelerate]] · [[2026-08-23-alibaba-raises-10-2-billion-in-hong-kong-earmarks-100-for-ai]] · [[2026-08-23-alibaba-raises-10-2bn-in-hong-kong-earmarks-100-for-ai]] · [[2026-08-24-alibaba-plunges-after-10-2b-placement-to-fund-ai-push]]
 <!-- graph:end -->

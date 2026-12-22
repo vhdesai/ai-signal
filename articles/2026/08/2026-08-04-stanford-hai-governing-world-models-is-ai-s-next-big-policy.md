@@ -3,14 +3,14 @@ article_id: 2026-08-04-stanford-hai-governing-world-models-is-ai-s-next-big-poli
 title: 'Stanford HAI: governing world models is AI''s next big policy challenge'
 date: '2026-08-04'
 source: Stanford HAI · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://hai.stanford.edu/news/why-governing-world-models-is-ais-next-big-policy-challenge
+url_canonical: https://hai.stanford.edu/news/why-governing-world-models-is-ais-next-big-policy-challenge
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 514402321c7ca3394145390334911037e0962d713b042bf9b5f14bb7f8f254f3
 normalized_title_hash: c63dafa3eed179db
-canonical_url_hash: ''
+canonical_url_hash: ea241a3609d92c3d
 tags: []
 entities: []
 themes:

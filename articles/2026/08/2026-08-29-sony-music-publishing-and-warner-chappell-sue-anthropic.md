@@ -22,7 +22,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-in-m
 - 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co
 embedding_id: 2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic
 event_name: ''
@@ -37,5 +36,5 @@ Two of three major publishers filed a joint multi-billion-dollar copyright suit 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-in-m]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]]
+**Related:** [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]]
 <!-- graph:end -->

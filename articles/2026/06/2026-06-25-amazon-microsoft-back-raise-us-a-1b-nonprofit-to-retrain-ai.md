@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-06-29-openai-anthropic-microsoft-and-amazon-anchored-raise-us-a-bi
+- 2026-09-23-amazon-rehiring-laid-off-workers-for-ai-and-cloud-roles
 - 2026-08-12-anthropic-worker-retraining-programs-may-not-scale-to-ai-dis
 - 2026-09-23-amazon-rehires-laid-off-workers-for-ai-and-cloud-roles-as-bi
 - 2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale
-- 2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house
-- 2026-08-20-twin1-ai-raises-20m-for-per-employee-ai-twins
 embedding_id: 2026-06-25-amazon-microsoft-back-raise-us-a-1b-nonprofit-to-retrain-ai
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Amazon, Microsoft and other tech firms joined RAISE US, a new bipartisan workfor
 
 **Entities:** [[Amazon]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-12-anthropic-worker-retraining-programs-may-not-scale-to-ai-dis]] · [[2026-09-23-amazon-rehires-laid-off-workers-for-ai-and-cloud-roles-as-bi]] · [[2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale]] · [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house]] · [[2026-08-20-twin1-ai-raises-20m-for-per-employee-ai-twins]]
+**Related:** [[2026-06-29-openai-anthropic-microsoft-and-amazon-anchored-raise-us-a-bi]] · [[2026-09-23-amazon-rehiring-laid-off-workers-for-ai-and-cloud-roles]] · [[2026-08-12-anthropic-worker-retraining-programs-may-not-scale-to-ai-dis]] · [[2026-09-23-amazon-rehires-laid-off-workers-for-ai-and-cloud-roles-as-bi]] · [[2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale]]
 <!-- graph:end -->

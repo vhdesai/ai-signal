@@ -3,14 +3,14 @@ article_id: 2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstru
 title: 'TriSplat: simulation-ready feed-forward 3D scene reconstruction'
 date: '2026-05-26'
 source: arXiv
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://arxiv.org/abs/2605.26115
+url_canonical: https://arxiv.org/abs/2605.26115
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 102ea98764ecdbe84441ae59734b0852db5a117775b2e03eccb798aa19ec2d5f
 normalized_title_hash: b4629f458020a0c7
-canonical_url_hash: ''
+canonical_url_hash: 9bb8abf61ae0be09
 tags: []
 entities: []
 themes:

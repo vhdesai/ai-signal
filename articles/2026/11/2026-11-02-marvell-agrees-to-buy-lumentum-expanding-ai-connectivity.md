@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-02-marvell-to-buy-lumentum-in-a-115-billion-bet-on-ai-data-cent
 - 2026-11-02-marvell-agrees-to-buy-lumentum-in-a-115-billion-all-stock-de
 - 2026-10-29-marvell-explores-a-lumentum-deal-as-optical-interconnect-bec
 - 2026-11-02-marvell-agrees-to-buy-lumentum-in-an-all-stock-bet-on-optica
@@ -37,5 +38,5 @@ Marvell agreed to acquire Lumentum in an all-stock deal. Reuters values the comb
 
 **Entities:** [[OpenAI]]
 **Topics:** [[M&A Activity]]
-**Related:** [[2026-11-02-marvell-agrees-to-buy-lumentum-in-a-115-billion-all-stock-de]] · [[2026-10-29-marvell-explores-a-lumentum-deal-as-optical-interconnect-bec]] · [[2026-11-02-marvell-agrees-to-buy-lumentum-in-an-all-stock-bet-on-optica]] · [[2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu]]
+**Related:** [[2026-11-02-marvell-to-buy-lumentum-in-a-115-billion-bet-on-ai-data-cent]] · [[2026-11-02-marvell-agrees-to-buy-lumentum-in-a-115-billion-all-stock-de]] · [[2026-10-29-marvell-explores-a-lumentum-deal-as-optical-interconnect-bec]] · [[2026-11-02-marvell-agrees-to-buy-lumentum-in-an-all-stock-bet-on-optica]] · [[2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu]]
 <!-- graph:end -->

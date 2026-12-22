@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-06-23-bytedance-unveils-seedance-2-5-video-generation-model
 - 2026-05-27-bytedance-weighs-up-to-70b-in-2026-ai-capex-100b-planned-for
 - 2026-05-18-cerebras-runs-trillion-parameter-model-at-1-000-tokens-secon
-- 2026-05-26-openrouter-doubles-to-1-3b-valuation-in-capitalg-led-series
+- 2026-07-31-bytedance-launches-seedance-2-5-video-generation-model
 embedding_id: 2026-08-07-bytedance-reportedly-pre-training-a-10-trillion-parameter-mo
 event_name: ''
 ---
@@ -40,5 +40,5 @@ ByteDance is pre-training a model with as many as 10 trillion parameters — rou
 
 **Entities:** [[Anthropic]] · [[ByteDance]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-08-07-bytedance-reportedly-pre-training-a-model-of-up-to-10-trilli]] · [[2026-06-23-bytedance-unveils-seedance-2-5-video-generation-model]] · [[2026-05-27-bytedance-weighs-up-to-70b-in-2026-ai-capex-100b-planned-for]] · [[2026-05-18-cerebras-runs-trillion-parameter-model-at-1-000-tokens-secon]] · [[2026-05-26-openrouter-doubles-to-1-3b-valuation-in-capitalg-led-series]]
+**Related:** [[2026-08-07-bytedance-reportedly-pre-training-a-model-of-up-to-10-trilli]] · [[2026-06-23-bytedance-unveils-seedance-2-5-video-generation-model]] · [[2026-05-27-bytedance-weighs-up-to-70b-in-2026-ai-capex-100b-planned-for]] · [[2026-05-18-cerebras-runs-trillion-parameter-model-at-1-000-tokens-secon]] · [[2026-07-31-bytedance-launches-seedance-2-5-video-generation-model]]
 <!-- graph:end -->

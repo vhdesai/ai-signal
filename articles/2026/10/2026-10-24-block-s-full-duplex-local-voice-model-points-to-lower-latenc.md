@@ -21,6 +21,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-24-block-s-local-full-duplex-voice-model-points-toward-lower-la
 - 2026-10-24-block-unveils-a-full-duplex-voice-model-designed-to-run-loca
+- 2026-10-24-block-unveils-local-full-duplex-voice-model-dessa-with-human
 - 2026-10-24-block-unveils-a-local-full-duplex-voice-model-for-real-time
 - 2026-10-24-new-block-s-dessa-brings-full-duplex-voice-ai-onto-local-har
 - 2026-10-24-block-s-new-voice-model-sounds-eerily-human
@@ -36,5 +37,5 @@ TechCrunch reports Block introduced Dessa, a voice model designed to speak and l
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-24-block-s-local-full-duplex-voice-model-points-toward-lower-la]] · [[2026-10-24-block-unveils-a-full-duplex-voice-model-designed-to-run-loca]] · [[2026-10-24-block-unveils-a-local-full-duplex-voice-model-for-real-time]] · [[2026-10-24-new-block-s-dessa-brings-full-duplex-voice-ai-onto-local-har]] · [[2026-10-24-block-s-new-voice-model-sounds-eerily-human]]
+**Related:** [[2026-10-24-block-s-local-full-duplex-voice-model-points-toward-lower-la]] · [[2026-10-24-block-unveils-a-full-duplex-voice-model-designed-to-run-loca]] · [[2026-10-24-block-unveils-local-full-duplex-voice-model-dessa-with-human]] · [[2026-10-24-block-unveils-a-local-full-duplex-voice-model-for-real-time]] · [[2026-10-24-new-block-s-dessa-brings-full-duplex-voice-ai-onto-local-har]] · [[2026-10-24-block-s-new-voice-model-sounds-eerily-human]]
 <!-- graph:end -->

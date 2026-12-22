@@ -29,7 +29,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
-- 2026-12-07-subject-daily-ai-news-digest-december-7-2026
+- 2026-12-14-bipartisan-banks-kim-bill-would-let-commerce-examine-and-tem
 - 2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat
 - 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 - 2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p
@@ -46,5 +46,5 @@ A bipartisan bill from Senators Jim Banks and Andy Kim would let the Commerce De
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-12-07-subject-daily-ai-news-digest-december-7-2026]] · [[2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p]]
+**Related:** [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-12-14-bipartisan-banks-kim-bill-would-let-commerce-examine-and-tem]] · [[2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p]]
 <!-- graph:end -->

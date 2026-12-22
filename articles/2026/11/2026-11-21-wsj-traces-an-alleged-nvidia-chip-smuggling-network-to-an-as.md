@@ -24,10 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
+- 2026-10-02-u-s-arrests-man-for-smuggling-nvidia-chips-to-china-bloomber
 - 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
-- 2026-10-02-us-arrests-man-for-smuggling-nvidia-chips-to-china-bloomberg
 - 2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i
-- 2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as
 embedding_id: 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
 event_name: ''
 ---
@@ -41,5 +40,5 @@ A Wall Street Journal investigation identifies Li Ming, a Chinese national in Si
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-10-02-us-arrests-man-for-smuggling-nvidia-chips-to-china-bloomberg]] · [[2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]]
+**Related:** [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-10-02-u-s-arrests-man-for-smuggling-nvidia-chips-to-china-bloomber]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i]]
 <!-- graph:end -->

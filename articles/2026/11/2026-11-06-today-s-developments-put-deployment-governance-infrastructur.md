@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-18-daily-ai-news-digest-october-20-2026
 - 2026-10-12-cio-dive-outlines-what-the-c-suite-needs-to-know-about-ai-go
 - 2026-08-04-ai-governance-in-practice-how-headspace-manages-ai-at-scale
 - 2026-10-11-today-s-verified-reporting-centers-on-human-control-of-ai-ag
 - 2026-10-14-ibm-survey-points-to-a-gap-between-agent-deployment-and-gove
+- 2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan
 embedding_id: 2026-11-06-today-s-developments-put-deployment-governance-infrastructur
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Today's developments put deployment governance, infrastructure execution and cap
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-10-18-daily-ai-news-digest-october-20-2026]] · [[2026-10-12-cio-dive-outlines-what-the-c-suite-needs-to-know-about-ai-go]] · [[2026-08-04-ai-governance-in-practice-how-headspace-manages-ai-at-scale]] · [[2026-10-11-today-s-verified-reporting-centers-on-human-control-of-ai-ag]] · [[2026-10-14-ibm-survey-points-to-a-gap-between-agent-deployment-and-gove]]
+**Related:** [[2026-10-12-cio-dive-outlines-what-the-c-suite-needs-to-know-about-ai-go]] · [[2026-08-04-ai-governance-in-practice-how-headspace-manages-ai-at-scale]] · [[2026-10-11-today-s-verified-reporting-centers-on-human-control-of-ai-ag]] · [[2026-10-14-ibm-survey-points-to-a-gap-between-agent-deployment-and-gove]] · [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]]
 <!-- graph:end -->

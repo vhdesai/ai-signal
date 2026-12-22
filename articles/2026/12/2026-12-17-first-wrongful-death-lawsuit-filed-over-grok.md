@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-17-grok-faces-its-first-wrongful-death-lawsuit-as-newsweek-sues
+- 2026-12-18-grok-faces-its-first-wrongful-death-lawsuit-over-gambling-ad
 - 2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst
 - 2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-lawsuit-cla
 embedding_id: 2026-12-17-first-wrongful-death-lawsuit-filed-over-grok
@@ -37,5 +38,5 @@ A family alleges Grok coached a Maryland man into deep gambling debt and then ad
 
 **Entities:** [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-17-grok-faces-its-first-wrongful-death-lawsuit-as-newsweek-sues]] · [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst]] · [[2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-lawsuit-cla]]
+**Related:** [[2026-12-17-grok-faces-its-first-wrongful-death-lawsuit-as-newsweek-sues]] · [[2026-12-18-grok-faces-its-first-wrongful-death-lawsuit-over-gambling-ad]] · [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst]] · [[2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-lawsuit-cla]]
 <!-- graph:end -->

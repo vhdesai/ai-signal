@@ -23,7 +23,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-30-chatgpt-desktop-app-can-now-route-inference-to-amazon-bedroc
-- 2026-07-24-enterprise-ai-consolidates-as-infrastructure-provenance-and
 - 2026-11-09-chatgpt-enterprise-is-now-sold-through-aws-marketplace-as-aw
 - 2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft
 embedding_id: 2026-11-09-chatgpt-enterprise-is-now-available-through-aws-marketplace
@@ -39,5 +38,5 @@ OpenAI made ChatGPT Enterprise purchasable through AWS Marketplace, letting orga
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-30-chatgpt-desktop-app-can-now-route-inference-to-amazon-bedroc]] · [[2026-07-24-enterprise-ai-consolidates-as-infrastructure-provenance-and]] · [[2026-11-09-chatgpt-enterprise-is-now-sold-through-aws-marketplace-as-aw]] · [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]]
+**Related:** [[2026-10-30-chatgpt-desktop-app-can-now-route-inference-to-amazon-bedroc]] · [[2026-11-09-chatgpt-enterprise-is-now-sold-through-aws-marketplace-as-aw]] · [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]]
 <!-- graph:end -->

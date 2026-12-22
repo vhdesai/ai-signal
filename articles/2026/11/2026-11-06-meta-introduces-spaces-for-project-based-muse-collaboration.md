@@ -22,10 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-06-meta-launches-spaces-letting-muse-build-trackers-and-planner
+- 2026-11-06-meta-introduces-spaces-for-muse-agents
 - 2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the
 - 2026-06-04-meta-keeps-delaying-the-muse-spark-developer-api
-- 2026-11-23-meta-expands-muse-s-personal-agent-rollout-to-the-uk
 embedding_id: 2026-11-06-meta-introduces-spaces-for-project-based-muse-collaboration
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Meta's Spaces organize Muse work into dedicated projects and app-like experience
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-06-meta-launches-spaces-letting-muse-build-trackers-and-planner]] · [[2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the]] · [[2026-06-04-meta-keeps-delaying-the-muse-spark-developer-api]] · [[2026-11-23-meta-expands-muse-s-personal-agent-rollout-to-the-uk]]
+**Related:** [[2026-11-06-meta-introduces-spaces-for-muse-agents]] · [[2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the]] · [[2026-06-04-meta-keeps-delaying-the-muse-spark-developer-api]]
 <!-- graph:end -->

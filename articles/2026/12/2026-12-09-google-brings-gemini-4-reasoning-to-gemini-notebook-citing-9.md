@@ -21,11 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-google-moves-gemini-notebook-to-gemini-4-claiming-93-fewer-h
 - 2026-12-10-google-launches-gemini-transcribe-speech-models-and-thinking
 - 2026-04-10-google-has-fully-integrated-notebooklm-its-ai-powered-resear
 - 2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for
-- 2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for
-- 2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp
 embedding_id: 2026-12-09-google-brings-gemini-4-reasoning-to-gemini-notebook-citing-9
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Google upgraded chat in Gemini Notebook with Gemini 4 reasoning models, saying o
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-10-google-launches-gemini-transcribe-speech-models-and-thinking]] · [[2026-04-10-google-has-fully-integrated-notebooklm-its-ai-powered-resear]] · [[2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for]] · [[2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for]] · [[2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-sp]]
+**Related:** [[2026-12-12-google-moves-gemini-notebook-to-gemini-4-claiming-93-fewer-h]] · [[2026-12-10-google-launches-gemini-transcribe-speech-models-and-thinking]] · [[2026-04-10-google-has-fully-integrated-notebooklm-its-ai-powered-resear]] · [[2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for]]
 <!-- graph:end -->

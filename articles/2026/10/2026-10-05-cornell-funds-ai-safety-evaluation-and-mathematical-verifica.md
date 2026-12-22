@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-05-cornell-mathematicians-win-grants-for-ai-safety-and-research
 - 2026-11-11-cornell-names-leadership-for-independent-new-york-ai-safety
 - 2026-12-03-cornell-funds-ai-society-seed-grants
 - 2026-11-25-coverage-note-no-additional-items-cleared-the-publication-ti
 - 2026-10-06-openai-publishes-ai-generated-mathematics-with-proof-artifac
-- 2026-08-02-academic-ai-sources-were-quiet-in-the-date-window
 embedding_id: 2026-10-05-cornell-funds-ai-safety-evaluation-and-mathematical-verifica
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Cornell announced grants for evaluating model values and improving AI-assisted m
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-11-cornell-names-leadership-for-independent-new-york-ai-safety]] · [[2026-12-03-cornell-funds-ai-society-seed-grants]] · [[2026-11-25-coverage-note-no-additional-items-cleared-the-publication-ti]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-with-proof-artifac]] · [[2026-08-02-academic-ai-sources-were-quiet-in-the-date-window]]
+**Related:** [[2026-10-05-cornell-mathematicians-win-grants-for-ai-safety-and-research]] · [[2026-11-11-cornell-names-leadership-for-independent-new-york-ai-safety]] · [[2026-12-03-cornell-funds-ai-society-seed-grants]] · [[2026-11-25-coverage-note-no-additional-items-cleared-the-publication-ti]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-with-proof-artifac]]
 <!-- graph:end -->

@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-05-amazon-will-stop-accepting-new-customers-for-mechanical-turk
 - 2026-08-26-amazon-to-shut-mechanical-turk-on-september-30-after-21-year
-- 2026-07-06-nvidia-s-next-gen-rack-slips-to-2028-amazon-winds-down-mecha
 - 2026-09-18-google-reframes-cc-as-an-ai-agent-for-household-coordination
+- 2026-11-06-amazon-lets-shoppers-text-alexa-to-search-compare-and-buy
 embedding_id: 2026-07-06-products-amazon-winds-down-mechanical-turk-closing-it-to-new
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Products Amazon winds down Mechanical Turk, closing it to new customers July 5, 
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-05-amazon-will-stop-accepting-new-customers-for-mechanical-turk]] · [[2026-08-26-amazon-to-shut-mechanical-turk-on-september-30-after-21-year]] · [[2026-07-06-nvidia-s-next-gen-rack-slips-to-2028-amazon-winds-down-mecha]] · [[2026-09-18-google-reframes-cc-as-an-ai-agent-for-household-coordination]]
+**Related:** [[2026-07-05-amazon-will-stop-accepting-new-customers-for-mechanical-turk]] · [[2026-08-26-amazon-to-shut-mechanical-turk-on-september-30-after-21-year]] · [[2026-09-18-google-reframes-cc-as-an-ai-agent-for-household-coordination]] · [[2026-11-06-amazon-lets-shoppers-text-alexa-to-search-compare-and-buy]]
 <!-- graph:end -->

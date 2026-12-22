@@ -23,11 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-power-and-politics-squeeze-data-centers-used-turbines-a-norw
 - 2026-11-09-ai-power-rush-sends-data-centres-hunting-for-used-turbines-a
-- 2026-11-09-november-9-2026-the-straits-times-reuters
-- 2026-11-08-november-8-2026-financial-times-via-yahoo-finance
-- 2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da
 - 2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de
+- 2026-11-09-norway-pauses-new-data-center-grid-connections-pending-a-lic
 embedding_id: 2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian
 event_name: ''
 ---
@@ -41,5 +40,5 @@ Utilities and data-center developers are buying used turbines and adapting jet e
 
 **Entities:** [[TSMC]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-09-ai-power-rush-sends-data-centres-hunting-for-used-turbines-a]] · [[2026-11-09-november-9-2026-the-straits-times-reuters]] · [[2026-11-08-november-8-2026-financial-times-via-yahoo-finance]] · [[2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da]] · [[2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de]]
+**Related:** [[2026-11-09-power-and-politics-squeeze-data-centers-used-turbines-a-norw]] · [[2026-11-09-ai-power-rush-sends-data-centres-hunting-for-used-turbines-a]] · [[2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de]] · [[2026-11-09-norway-pauses-new-data-center-grid-connections-pending-a-lic]]
 <!-- graph:end -->

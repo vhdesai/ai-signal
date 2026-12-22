@@ -25,7 +25,8 @@ related_article_ids:
 - 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 - 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
 - 2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr
-- 2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a
+- 2026-09-04-reports-warn-hackers-are-turning-claude-qwen-and-deepseek-in
+- 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 embedding_id: 2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Documents reviewed by *The Wall Street Journal* show Chinese cyber-mercenaries a
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr]] · [[2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a]]
+**Related:** [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr]] · [[2026-09-04-reports-warn-hackers-are-turning-claude-qwen-and-deepseek-in]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]]
 <!-- graph:end -->

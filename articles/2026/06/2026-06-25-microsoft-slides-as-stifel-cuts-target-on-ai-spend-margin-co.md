@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-30-microsoft-books-3-2b-gain-on-anthropic-stake-writes-down-ope
 - 2026-05-14-microsoft-s-625b-remaining-performance-obligation-reframes-i
-- 2026-10-29-october-28-2026-wall-street-journal
 - 2026-06-10-microsoft-s-xbox-unit-plans-staff-cuts-as-margins-deteriorat
+- 2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec
 - 2026-06-04-broadcom-slides-12-as-ai-guidance-disappoints-lofty-expectat
 embedding_id: 2026-06-25-microsoft-slides-as-stifel-cuts-target-on-ai-spend-margin-co
 event_name: ''
@@ -40,5 +40,5 @@ Microsoft fell ~3.5% after Stifel lowered its price target to $400 from $415 and
 
 **Entities:** [[Microsoft]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-30-microsoft-books-3-2b-gain-on-anthropic-stake-writes-down-ope]] · [[2026-05-14-microsoft-s-625b-remaining-performance-obligation-reframes-i]] · [[2026-10-29-october-28-2026-wall-street-journal]] · [[2026-06-10-microsoft-s-xbox-unit-plans-staff-cuts-as-margins-deteriorat]] · [[2026-06-04-broadcom-slides-12-as-ai-guidance-disappoints-lofty-expectat]]
+**Related:** [[2026-07-30-microsoft-books-3-2b-gain-on-anthropic-stake-writes-down-ope]] · [[2026-05-14-microsoft-s-625b-remaining-performance-obligation-reframes-i]] · [[2026-06-10-microsoft-s-xbox-unit-plans-staff-cuts-as-margins-deteriorat]] · [[2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec]] · [[2026-06-04-broadcom-slides-12-as-ai-guidance-disappoints-lofty-expectat]]
 <!-- graph:end -->

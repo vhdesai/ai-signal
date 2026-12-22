@@ -3,14 +3,14 @@ article_id: 2026-05-27-openai-unveils-five-part-2026-election-integrity-and-cybe
 title: OpenAI Unveils Five-Part 2026 Election Integrity and Cyber-Defense Plan Breaking
 date: '2026-05-27'
 source: OpenAI  / Axios
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://openai.com/index/election-safeguards-2026/
+url_canonical: https://openai.com/index/election-safeguards-2026/
+url_status: found
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: c43de54e2fecbcbdaca82eebde9025252ff3dd574c75ad1aaf83544a2a7ec987
 normalized_title_hash: 66f44fd080db88a4
-canonical_url_hash: ''
+canonical_url_hash: 033b528967a7565a
 tags: []
 entities:
 - OpenAI

@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi
+- 2026-12-09-microsoft-ships-a-record-patch-tuesday-as-two-exchange-and-a
 - 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 - 2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne
 - 2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw
-- 2026-07-16-microsoft-reportedly-prepares-mythos-like-ai-bug-finder
-- 2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw-enabling-u
 embedding_id: 2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Microsoft issued patches for 570 security flaws across Windows, Office, SharePoi
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw]] · [[2026-07-16-microsoft-reportedly-prepares-mythos-like-ai-bug-finder]] · [[2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw-enabling-u]]
+**Related:** [[2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi]] · [[2026-12-09-microsoft-ships-a-record-patch-tuesday-as-two-exchange-and-a]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw]]
 <!-- graph:end -->

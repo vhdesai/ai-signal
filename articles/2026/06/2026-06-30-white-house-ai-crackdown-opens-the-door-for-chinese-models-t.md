@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-08-white-house-disputes-clearing-gpt-5-6-as-us-frontier-model-r
-- 2026-06-28-washington-capital-compute-now-set-the-ceiling-on-ai
+- 2026-10-14-china-s-open-ai-models-now-trail-the-u-s-frontier-by-just-se
 - 2026-07-08-us-china-ai-split-hardens-as-openai-clears-gpt-5-6-for-publi
-- 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
 - 2026-06-29-after-the-white-house-staggered-openai-s-gpt-5-6-rollout-and
+- 2026-06-29-the-us-government-has-cleared-anthropic-to-redeploy-claude-m
 embedding_id: 2026-06-30-white-house-ai-crackdown-opens-the-door-for-chinese-models-t
 event_name: ''
 ---
@@ -41,5 +41,5 @@ CNBC reported that Washington's clampdown on U.S. frontier models is functioning
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-07-08-white-house-disputes-clearing-gpt-5-6-as-us-frontier-model-r]] · [[2026-06-28-washington-capital-compute-now-set-the-ceiling-on-ai]] · [[2026-07-08-us-china-ai-split-hardens-as-openai-clears-gpt-5-6-for-publi]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-06-29-after-the-white-house-staggered-openai-s-gpt-5-6-rollout-and]]
+**Related:** [[2026-07-08-white-house-disputes-clearing-gpt-5-6-as-us-frontier-model-r]] · [[2026-10-14-china-s-open-ai-models-now-trail-the-u-s-frontier-by-just-se]] · [[2026-07-08-us-china-ai-split-hardens-as-openai-clears-gpt-5-6-for-publi]] · [[2026-06-29-after-the-white-house-staggered-openai-s-gpt-5-6-rollout-and]] · [[2026-06-29-the-us-government-has-cleared-anthropic-to-redeploy-claude-m]]
 <!-- graph:end -->

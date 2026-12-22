@@ -20,13 +20,9 @@ themes:
 - company-storylines
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-06-03-alibaba-opens-qwen-to-third-party-apps-as-china-s-ai-agent-r
-- 2026-05-10-alibaba-integrates-qwen-ai-into-taobao-and-tmall-access-to-4
-- 2026-05-20-alibaba-unveils-new-ai-chip-and-qwen-model-as-china-pushes-d
-- 2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a
+dedupe_status: duplicate
+canonical_article_id: 2026-12-08-alibaba-consolidates-workplace-ai-into-a-new-enterprise-ai-u
+related_article_ids: []
 embedding_id: 2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt
 event_name: ''
 ---
@@ -40,5 +36,5 @@ Alibaba established an Enterprise AI business unit within its ATH group that con
 
 **Entities:** [[Alibaba]] · [[ByteDance]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-06-03-alibaba-opens-qwen-to-third-party-apps-as-china-s-ai-agent-r]] · [[2026-05-10-alibaba-integrates-qwen-ai-into-taobao-and-tmall-access-to-4]] · [[2026-05-20-alibaba-unveils-new-ai-chip-and-qwen-model-as-china-pushes-d]] · [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a]]
+**Canonical:** [[2026-12-08-alibaba-consolidates-workplace-ai-into-a-new-enterprise-ai-u]]
 <!-- graph:end -->

@@ -22,8 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-meta-s-brain-perception-decoder-reconstructs-movie-video-sou
+- 2026-12-12-meta-s-brain-perception-decoder-reconstructs-video-sound-and
+- 2026-12-10-meta-fair-releases-a-universal-brain-model-for-five-types-of
 - 2026-12-09-meta-fair-open-sources-universal-brain-model-spanning-five-n
-- 2026-06-29-meta-s-brain2qwerty-v2-decodes-typed-sentences-from-brain-si
 embedding_id: 2026-12-10-meta-fair-s-brain-perception-decoder-rebuilds-film-clips-fro
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Working with ENS, Inserm, Inria and CEA, Meta FAIR showed a decoder that regener
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-meta-s-brain-perception-decoder-reconstructs-movie-video-sou]] · [[2026-12-09-meta-fair-open-sources-universal-brain-model-spanning-five-n]] · [[2026-06-29-meta-s-brain2qwerty-v2-decodes-typed-sentences-from-brain-si]]
+**Related:** [[2026-12-10-meta-s-brain-perception-decoder-reconstructs-movie-video-sou]] · [[2026-12-12-meta-s-brain-perception-decoder-reconstructs-video-sound-and]] · [[2026-12-10-meta-fair-releases-a-universal-brain-model-for-five-types-of]] · [[2026-12-09-meta-fair-open-sources-universal-brain-model-spanning-five-n]]
 <!-- graph:end -->

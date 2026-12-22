@@ -3,14 +3,14 @@ article_id: 2026-05-18-openai-codex-enterprise-partnership-with-dell-chatgpt-pro
 title: OpenAI Codex enterprise partnership with Dell; ChatGPT product updates accelerate
 date: '2026-05-18'
 source: Forbes · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.forbes.com/sites/janakirammsv/2026/05/18/dell-becomes-openais-on-prem-channel-for-frontier-models/
+url_canonical: https://www.forbes.com/sites/janakirammsv/2026/05/18/dell-becomes-openais-on-prem-channel-for-frontier-models/
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: dea9053d826b263359358d629062d9d21fea202cacf5dc9406e093bb3c08a54c
 normalized_title_hash: ab0eedf6f4df3b44
-canonical_url_hash: ''
+canonical_url_hash: 71694c8e2b5368f6
 tags:
 - New
 entities:

@@ -21,9 +21,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-bipartisan-trace-act-would-require-id-checks-for-open-weight
 - 2026-12-09-bipartisan-trace-act-would-require-id-checks-to-download-ope
+- 2026-10-14-openai-cfo-warns-firms-using-chinese-ai-models-may-be-riskin
 - 2026-07-27-china-vows-response-to-us-sanctions-threat-against-its-ai-fi
-- 2026-07-28-china-rejects-u-s-claims-that-chinese-ai-firms-are-stealing
 embedding_id: 2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Chinese AI industry figures criticized a US proposal requiring platforms that ho
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-09-bipartisan-trace-act-would-require-id-checks-to-download-ope]] · [[2026-07-27-china-vows-response-to-us-sanctions-threat-against-its-ai-fi]] · [[2026-07-28-china-rejects-u-s-claims-that-chinese-ai-firms-are-stealing]]
+**Related:** [[2026-12-10-bipartisan-trace-act-would-require-id-checks-for-open-weight]] · [[2026-12-09-bipartisan-trace-act-would-require-id-checks-to-download-ope]] · [[2026-10-14-openai-cfo-warns-firms-using-chinese-ai-models-may-be-riskin]] · [[2026-07-27-china-vows-response-to-us-sanctions-threat-against-its-ai-fi]]
 <!-- graph:end -->

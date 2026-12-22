@@ -26,10 +26,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-14-kog-aims-to-squeeze-more-inference-throughput-from-conventio
+- 2026-09-19-nvidia-launches-aiperf-for-reliable-llm-speed-benchmarking-a
+- 2026-09-01-nvidia-publishes-gpu-sizing-framework-for-inference-tco
 - 2026-08-24-nvidia-puts-the-groq-3-lpx-inference-rack-into-full-producti
 - 2026-07-08-hot-french-startup-zml-releases-free-product-to-speed-infere
-- 2026-08-07-counterpoint-92-of-sovereign-llms-trained-on-nvidia-silicon
-- 2026-08-25-openai-s-jalape-o-chip-posts-inference-benchmarks-beating-nv
 embedding_id: 2026-08-14-french-startup-kog-bets-on-software-optimization-to-achieve
 event_name: ''
 ---
@@ -43,5 +43,5 @@ French startup Kog is building a GPU inference optimization engine that demonstr
 
 **Entities:** [[AMD]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-14-kog-aims-to-squeeze-more-inference-throughput-from-conventio]] · [[2026-08-24-nvidia-puts-the-groq-3-lpx-inference-rack-into-full-producti]] · [[2026-07-08-hot-french-startup-zml-releases-free-product-to-speed-infere]] · [[2026-08-07-counterpoint-92-of-sovereign-llms-trained-on-nvidia-silicon]] · [[2026-08-25-openai-s-jalape-o-chip-posts-inference-benchmarks-beating-nv]]
+**Related:** [[2026-08-14-kog-aims-to-squeeze-more-inference-throughput-from-conventio]] · [[2026-09-19-nvidia-launches-aiperf-for-reliable-llm-speed-benchmarking-a]] · [[2026-09-01-nvidia-publishes-gpu-sizing-framework-for-inference-tco]] · [[2026-08-24-nvidia-puts-the-groq-3-lpx-inference-rack-into-full-producti]] · [[2026-07-08-hot-french-startup-zml-releases-free-product-to-speed-infere]]
 <!-- graph:end -->

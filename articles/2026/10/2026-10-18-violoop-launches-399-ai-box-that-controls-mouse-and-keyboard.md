@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-18-violoop-launches-399-ai-box-that-uses-your-mouse-and-keyboar
 - 2026-08-11-xai-with-cursor-launches-grok-bot-always-on-ai-teammates-wit
 - 2026-07-02-xai-launches-grok-voice-ai-agent-builder
 - 2026-05-18-hot-xai-launches-grok-build-coding-agent-for-developers-at-3
@@ -36,5 +37,5 @@ Violoop launched a $399 AI box that uses a person's mouse and keyboard to automa
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-11-xai-with-cursor-launches-grok-bot-always-on-ai-teammates-wit]] · [[2026-07-02-xai-launches-grok-voice-ai-agent-builder]] · [[2026-05-18-hot-xai-launches-grok-build-coding-agent-for-developers-at-3]]
+**Related:** [[2026-10-18-violoop-launches-399-ai-box-that-uses-your-mouse-and-keyboar]] · [[2026-08-11-xai-with-cursor-launches-grok-bot-always-on-ai-teammates-wit]] · [[2026-07-02-xai-launches-grok-voice-ai-agent-builder]] · [[2026-05-18-hot-xai-launches-grok-build-coding-agent-for-developers-at-3]]
 <!-- graph:end -->

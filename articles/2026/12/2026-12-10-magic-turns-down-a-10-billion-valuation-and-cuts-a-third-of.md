@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-magic-turns-down-a-10-billion-valuation-cuts-a-third-of-staf
 - 2026-12-09-magic-lays-off-a-third-of-staff-rejects-10-billion-valuation
 - 2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai
 - 2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c
 - 2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg
-- 2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie
 embedding_id: 2026-12-10-magic-turns-down-a-10-billion-valuation-and-cuts-a-third-of
 event_name: ''
 ---
@@ -37,5 +37,5 @@ AI startup Magic rejected a venture offer at a $10 billion headline valuation an
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-magic-lays-off-a-third-of-staff-rejects-10-billion-valuation]] · [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai]] · [[2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c]] · [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg]] · [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie]]
+**Related:** [[2026-12-10-magic-turns-down-a-10-billion-valuation-cuts-a-third-of-staf]] · [[2026-12-09-magic-lays-off-a-third-of-staff-rejects-10-billion-valuation]] · [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai]] · [[2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c]] · [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg]]
 <!-- graph:end -->

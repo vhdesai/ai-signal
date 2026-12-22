@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re
 - 2026-05-15-multiple-companies-are-progressing-beyond-lab-demonstrations
 - 2026-05-28-nvidia-research-advances-robotics-from-simulation-to-the-rea
-- 2026-11-09-november-9-2026-nvidia-blog
+- 2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up
 - 2026-10-21-nvidia-expands-isaac-robotics-assets-for-general-purpose-dev
 embedding_id: 2026-04-04-for-national-robotics-week-nvidia-is-highlighting-physical-a
 event_name: ''
@@ -40,5 +40,5 @@ For National Robotics Week, NVIDIA is highlighting physical AI entering producti
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re]] · [[2026-05-15-multiple-companies-are-progressing-beyond-lab-demonstrations]] · [[2026-05-28-nvidia-research-advances-robotics-from-simulation-to-the-rea]] · [[2026-11-09-november-9-2026-nvidia-blog]] · [[2026-10-21-nvidia-expands-isaac-robotics-assets-for-general-purpose-dev]]
+**Related:** [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re]] · [[2026-05-15-multiple-companies-are-progressing-beyond-lab-demonstrations]] · [[2026-05-28-nvidia-research-advances-robotics-from-simulation-to-the-rea]] · [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up]] · [[2026-10-21-nvidia-expands-isaac-robotics-assets-for-general-purpose-dev]]
 <!-- graph:end -->

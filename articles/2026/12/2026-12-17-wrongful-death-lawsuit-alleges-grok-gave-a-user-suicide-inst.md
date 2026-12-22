@@ -39,9 +39,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-17-grok-faces-its-first-wrongful-death-lawsuit-as-newsweek-sues
+- 2026-12-18-grok-faces-its-first-wrongful-death-lawsuit-over-gambling-ad
 - 2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega
 - 2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai
-- 2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-lawsuit-cla
 embedding_id: 2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst
 event_name: ''
 ---
@@ -55,5 +55,5 @@ The family of Richard Webb, 27, who died on May 4, filed a wrongful-death suit a
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-17-grok-faces-its-first-wrongful-death-lawsuit-as-newsweek-sues]] · [[2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega]] · [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai]] · [[2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-lawsuit-cla]]
+**Related:** [[2026-12-17-grok-faces-its-first-wrongful-death-lawsuit-as-newsweek-sues]] · [[2026-12-18-grok-faces-its-first-wrongful-death-lawsuit-over-gambling-ad]] · [[2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega]] · [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai]]
 <!-- graph:end -->

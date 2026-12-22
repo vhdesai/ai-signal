@@ -23,11 +23,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-congress-moves-new-china-ai-chip-export-curbs-into-the-2027
 - 2026-12-10-house-vote-failure-imperils-ai-chip-export-curbs-in-defense
+- 2026-12-20-senate-passes-tougher-ai-chip-export-controls-the-house-vote
+- 2026-11-15-congress-moves-to-pass-tighter-ai-chip-export-rules-after-th
 - 2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe
-- 2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p
-- 2026-12-20-house-votes-today-on-ai-chip-export-bills-after-unanimous-se
-- 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
 embedding_id: 2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen
 event_name: ''
 ---
@@ -41,5 +41,5 @@ House and Senate negotiators included provisions from three measures tightening 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-10-house-vote-failure-imperils-ai-chip-export-curbs-in-defense]] · [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe]] · [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p]] · [[2026-12-20-house-votes-today-on-ai-chip-export-bills-after-unanimous-se]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]]
+**Related:** [[2026-12-09-congress-moves-new-china-ai-chip-export-curbs-into-the-2027]] · [[2026-12-10-house-vote-failure-imperils-ai-chip-export-curbs-in-defense]] · [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-the-house-vote]] · [[2026-11-15-congress-moves-to-pass-tighter-ai-chip-export-rules-after-th]] · [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe]]
 <!-- graph:end -->

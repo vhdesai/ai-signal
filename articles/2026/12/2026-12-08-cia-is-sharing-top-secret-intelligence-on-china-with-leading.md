@@ -28,6 +28,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-cia-reportedly-sharing-secret-intelligence-on-china-s-ai-wit
+- 2026-12-09-cia-reportedly-shares-classified-china-ai-intelligence-with
 - 2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil
 - 2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th
 - 2026-07-07-beijing-weighs-export-controls-on-its-own-best-ai-models
@@ -44,5 +45,5 @@ The CIA is sharing top-secret intelligence gathered overseas with leading US AI 
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-08-cia-reportedly-sharing-secret-intelligence-on-china-s-ai-wit]] · [[2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil]] · [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]] · [[2026-07-07-beijing-weighs-export-controls-on-its-own-best-ai-models]]
+**Related:** [[2026-12-08-cia-reportedly-sharing-secret-intelligence-on-china-s-ai-wit]] · [[2026-12-09-cia-reportedly-shares-classified-china-ai-intelligence-with]] · [[2026-12-09-spies-and-ai-the-cia-reportedly-briefs-us-labs-on-china-whil]] · [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]] · [[2026-07-07-beijing-weighs-export-controls-on-its-own-best-ai-models]]
 <!-- graph:end -->

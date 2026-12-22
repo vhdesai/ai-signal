@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t
 - 2026-08-29-nvidia-wants-to-run-the-world-s-robots-and-china-is-an-eager
 - 2026-08-31-the-u-s-is-building-barriers-around-drones-and-robots-but-ch
-- 2026-09-23-scmp-us-china-race-dynamics-still-overwhelm-the-pacing-call
+- 2026-10-01-china-s-maxwell-embodied-model-tops-a-global-physical-task-r
 embedding_id: 2026-12-09-us-lawmakers-and-experts-warn-china-leads-the-physical-ai-ro
 event_name: ''
 ---
@@ -37,5 +37,5 @@ At a hearing titled “The Rise of Robotics: The Next Front in the AI Arms Race,
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-10-21-robotics-and-physical-ai-funding-accelerates-sharply]] · [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t]] · [[2026-08-29-nvidia-wants-to-run-the-world-s-robots-and-china-is-an-eager]] · [[2026-08-31-the-u-s-is-building-barriers-around-drones-and-robots-but-ch]] · [[2026-09-23-scmp-us-china-race-dynamics-still-overwhelm-the-pacing-call]]
+**Related:** [[2026-10-21-robotics-and-physical-ai-funding-accelerates-sharply]] · [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t]] · [[2026-08-29-nvidia-wants-to-run-the-world-s-robots-and-china-is-an-eager]] · [[2026-08-31-the-u-s-is-building-barriers-around-drones-and-robots-but-ch]] · [[2026-10-01-china-s-maxwell-embodied-model-tops-a-global-physical-task-r]]
 <!-- graph:end -->

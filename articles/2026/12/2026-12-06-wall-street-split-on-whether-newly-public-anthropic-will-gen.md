@@ -18,8 +18,8 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-06-december-6-2026-the-information
+dedupe_status: canonical
+canonical_article_id: null
 related_article_ids:
 - 2026-06-21-both-openai-and-anthropic-are-approaching-public-markets-at
 - 2026-12-06-anthropic-has-generated-5-65-billion-in-cash-this-year-as-op
@@ -37,6 +37,5 @@ Analyst forecasts for Anthropic (Nasdaq: ANT) diverge sharply, depending largely
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-12-06-december-6-2026-the-information]]
 **Related:** [[2026-06-21-both-openai-and-anthropic-are-approaching-public-markets-at]] · [[2026-12-06-anthropic-has-generated-5-65-billion-in-cash-this-year-as-op]] · [[2026-09-18-ft-openai-forecasts-280b-in-cumulative-cash-burn-through-203]]
 <!-- graph:end -->

@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-09-16-two-more-google-deepmind-researchers-resign-over-ai-safety
 - 2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a
 - 2026-12-19-google-deepmind-interpretability-lead-neel-nanda-resigns-urg
-- 2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl
 embedding_id: 2026-09-25-another-deepmind-researcher-quits-calls-near-term-superintel
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Google DeepMind researcher Robert O'Callahan resigned publicly, saying AI's "cur
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-16-two-more-google-deepmind-researchers-resign-over-ai-safety]] · [[2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a]] · [[2026-12-19-google-deepmind-interpretability-lead-neel-nanda-resigns-urg]] · [[2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl]]
+**Related:** [[2026-09-16-two-more-google-deepmind-researchers-resign-over-ai-safety]] · [[2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a]] · [[2026-12-19-google-deepmind-interpretability-lead-neel-nanda-resigns-urg]]
 <!-- graph:end -->

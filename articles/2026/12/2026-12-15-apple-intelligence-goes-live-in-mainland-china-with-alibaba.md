@@ -25,9 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-31-apple-schedules-a-staged-apple-intelligence-rollout-in-china
+- 2026-10-15-apple-intelligence-reportedly-coming-to-china-with-alibaba-b
 - 2026-08-10-apple-briefly-posts-then-pulls-a-guide-for-connecting-siri-t
+- 2026-12-16-apple-caps-siri-ai-use-and-pushes-icloud-upgrades-apple-inte
 - 2026-07-15-apple-intelligence-is-approved-for-china-with-alibaba-s-qwen
-- 2026-07-16-apple-intelligence-cleared-for-china-with-alibaba-s-qwen-and
 embedding_id: 2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Apple's iOS 27.3, released December 14, turns on Apple Intelligence in mainland 
 
 **Entities:** [[Alibaba]] · [[Apple]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-31-apple-schedules-a-staged-apple-intelligence-rollout-in-china]] · [[2026-08-10-apple-briefly-posts-then-pulls-a-guide-for-connecting-siri-t]] · [[2026-07-15-apple-intelligence-is-approved-for-china-with-alibaba-s-qwen]] · [[2026-07-16-apple-intelligence-cleared-for-china-with-alibaba-s-qwen-and]]
+**Related:** [[2026-10-31-apple-schedules-a-staged-apple-intelligence-rollout-in-china]] · [[2026-10-15-apple-intelligence-reportedly-coming-to-china-with-alibaba-b]] · [[2026-08-10-apple-briefly-posts-then-pulls-a-guide-for-connecting-siri-t]] · [[2026-12-16-apple-caps-siri-ai-use-and-pushes-icloud-upgrades-apple-inte]] · [[2026-07-15-apple-intelligence-is-approved-for-china-with-alibaba-s-qwen]]
 <!-- graph:end -->

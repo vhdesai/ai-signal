@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-09-12-gemini-desktop-app-launches-on-windows-10-and-11
 - 2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan
 - 2026-07-14-google-expands-gemini-in-chrome-to-the-uk-and-more-desktop-u
+- 2026-12-15-gemini-s-computer-use-is-now-free-on-mac-a-day-after-openai
 - 2026-12-15-gemini-computer-use-goes-free-on-mac-as-the-desktop-agent-ra
-- 2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent
 embedding_id: 2026-09-12-gemini-desktop-app-arrives-on-windows-10-and-11
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google's Gemini desktop app is now available on Windows 10 and 11, giving Window
 
 **Entities:** [[Google]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-12-gemini-desktop-app-launches-on-windows-10-and-11]] · [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]] · [[2026-07-14-google-expands-gemini-in-chrome-to-the-uk-and-more-desktop-u]] · [[2026-12-15-gemini-computer-use-goes-free-on-mac-as-the-desktop-agent-ra]] · [[2026-07-13-google-pushes-gemini-deeper-into-chrome-waze-and-india-s-ent]]
+**Related:** [[2026-09-12-gemini-desktop-app-launches-on-windows-10-and-11]] · [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]] · [[2026-07-14-google-expands-gemini-in-chrome-to-the-uk-and-more-desktop-u]] · [[2026-12-15-gemini-s-computer-use-is-now-free-on-mac-a-day-after-openai]] · [[2026-12-15-gemini-computer-use-goes-free-on-mac-as-the-desktop-agent-ra]]
 <!-- graph:end -->

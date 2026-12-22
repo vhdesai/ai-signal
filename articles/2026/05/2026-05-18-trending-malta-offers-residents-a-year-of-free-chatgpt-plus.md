@@ -22,7 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-18-november-17-2026-microsoft-ai
+- 2026-12-18-chatgpt-s-skydive-computer-control-comes-to-windows-with-tem
 - 2026-05-25-microsoft-copilot-multi-model-story-and-agent-365-take-shape
 - 2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app
 - 2026-07-07-microsoft-begins-swapping-openai-and-anthropic-out-for-its-o
@@ -39,5 +39,5 @@ Malta's Ministry of Economy announced "AI for All" — a program giving any Malt
 
 **Entities:** [[Microsoft]] · [[OpenAI]] · [[Scale AI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-18-november-17-2026-microsoft-ai]] · [[2026-05-25-microsoft-copilot-multi-model-story-and-agent-365-take-shape]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]] · [[2026-07-07-microsoft-begins-swapping-openai-and-anthropic-out-for-its-o]]
+**Related:** [[2026-12-18-chatgpt-s-skydive-computer-control-comes-to-windows-with-tem]] · [[2026-05-25-microsoft-copilot-multi-model-story-and-agent-365-take-shape]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]] · [[2026-07-07-microsoft-begins-swapping-openai-and-anthropic-out-for-its-o]]
 <!-- graph:end -->

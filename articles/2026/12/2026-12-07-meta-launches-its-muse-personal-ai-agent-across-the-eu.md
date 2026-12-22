@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-08-meta-s-muse-personal-ai-agent-rolls-out-to-adults-in-the-eur
 - 2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an
+- 2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union
 - 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
-- 2026-12-11-meta-s-muse-ai-agent-tops-app-charts-in-five-major-european
 embedding_id: 2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Muse is now available to EU users aged 18 and over on iOS, Android, the web and 
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-08-meta-s-muse-personal-ai-agent-rolls-out-to-adults-in-the-eur]] · [[2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-12-11-meta-s-muse-ai-agent-tops-app-charts-in-five-major-european]]
+**Related:** [[2026-12-08-meta-s-muse-personal-ai-agent-rolls-out-to-adults-in-the-eur]] · [[2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an]] · [[2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]]
 <!-- graph:end -->

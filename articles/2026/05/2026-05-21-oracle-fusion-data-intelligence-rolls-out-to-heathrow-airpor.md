@@ -4,14 +4,14 @@ title: Oracle Fusion Data Intelligence rolls out to Heathrow Airport, Kent Count
   Council, MTN
 date: '2026-05-21'
 source: Oracle News  · Oracle
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.oracle.com/news/
+url_canonical: https://www.oracle.com/news/
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 6ca50a0289c6240875457324bf16472575e65f48ffd6779f022c3e369a4bd163
 normalized_title_hash: fcb05e4e1a866d90
-canonical_url_hash: ''
+canonical_url_hash: a3a01f7ee396d9cf
 tags:
 - New
 entities:
@@ -25,9 +25,9 @@ dedupe_status: duplicate
 canonical_article_id: 2026-05-21-oracle-fusion-data-intelligence-goes-live-at-heathrow-mtn-an
 related_article_ids:
 - 2026-05-21-oracle-fusion-data-intelligence-deployed-at-heathrow-mtn-clo
+- 2026-10-13-oracle-launches-fusion-claw-for-autonomous-business-tasks
 - 2026-05-14-oracle-ai-gains-traction-in-utilities-air-selangor-el-paso-e
 - 2026-08-26-oracle-brings-sovereign-ai-and-cloud-offerings-to-leap-2026
-- 2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai
 embedding_id: 2026-05-21-oracle-fusion-data-intelligence-rolls-out-to-heathrow-airpor
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Oracle announced that Heathrow Airport, Kent (UK county council), and MTN are li
 **Entities:** [[Databricks]] · [[Microsoft]] · [[Oracle]]
 **Topics:** [[Corporate Moves]]
 **Canonical:** [[2026-05-21-oracle-fusion-data-intelligence-goes-live-at-heathrow-mtn-an]]
-**Related:** [[2026-05-21-oracle-fusion-data-intelligence-deployed-at-heathrow-mtn-clo]] · [[2026-05-14-oracle-ai-gains-traction-in-utilities-air-selangor-el-paso-e]] · [[2026-08-26-oracle-brings-sovereign-ai-and-cloud-offerings-to-leap-2026]] · [[2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai]]
+**Related:** [[2026-05-21-oracle-fusion-data-intelligence-deployed-at-heathrow-mtn-clo]] · [[2026-10-13-oracle-launches-fusion-claw-for-autonomous-business-tasks]] · [[2026-05-14-oracle-ai-gains-traction-in-utilities-air-selangor-el-paso-e]] · [[2026-08-26-oracle-brings-sovereign-ai-and-cloud-offerings-to-leap-2026]]
 <!-- graph:end -->

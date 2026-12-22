@@ -20,7 +20,7 @@ themes:
 - company-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up
+canonical_article_id: 2026-11-09-nvidia-opens-gr00t-2-a-world-action-model-for-dexterous-robo
 related_article_ids: []
 embedding_id: 2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re
 event_name: ''
@@ -35,5 +35,5 @@ At the Conference on Robot Learning, NVIDIA released GR00T 2, an open world-acti
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]]
-**Canonical:** [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up]]
+**Canonical:** [[2026-11-09-nvidia-opens-gr00t-2-a-world-action-model-for-dexterous-robo]]
 <!-- graph:end -->

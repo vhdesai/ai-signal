@@ -25,10 +25,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-nvidia-s-confidential-2020-pact-with-beijing-comes-to-light
 - 2026-05-19-nvidia-s-200b-vera-chip-bet-and-the-h200-china-deal
+- 2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor
 - 2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit
-- 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
-- 2026-12-01-december-1-2026-the-information
+- 2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu
 embedding_id: 2026-12-07-cbs-nvidia-s-secret-2020-pact-with-beijing-helped-chinese-fi
 event_name: ''
 ---
@@ -42,5 +43,5 @@ CBS News reports that the agreement Nvidia struck to win Chinese approval for it
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Global AI Race]]
-**Related:** [[2026-05-19-nvidia-s-200b-vera-chip-bet-and-the-h200-china-deal]] · [[2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-01-december-1-2026-the-information]]
+**Related:** [[2026-12-07-nvidia-s-confidential-2020-pact-with-beijing-comes-to-light]] · [[2026-05-19-nvidia-s-200b-vera-chip-bet-and-the-h200-china-deal]] · [[2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor]] · [[2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit]] · [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu]]
 <!-- graph:end -->

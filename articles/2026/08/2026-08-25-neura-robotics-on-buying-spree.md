@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-15-neura-robotics-plans-to-raise-1-2b-for-humanoid-robot-produc
+- 2026-11-12-softbank-leads-500m-round-in-agile-robots-at-8-5b-valuation
 - 2026-08-20-unitree-raises-904m-in-shanghai-ipo-physical-ai-factory-auto
 - 2026-06-01-unitree-s-h2-plus-gives-academic-robotics-a-nvidia-isaac-gr0
-- 2026-08-27-softbank-explores-buying-majority-stake-in-1x-humanoid-maker
 embedding_id: 2026-08-25-neura-robotics-on-buying-spree
 event_name: ''
 ---
@@ -39,5 +39,5 @@ PitchBook reports that Neura Robotics is on an acquisition spree, consolidating 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-06-15-neura-robotics-plans-to-raise-1-2b-for-humanoid-robot-produc]] · [[2026-08-20-unitree-raises-904m-in-shanghai-ipo-physical-ai-factory-auto]] · [[2026-06-01-unitree-s-h2-plus-gives-academic-robotics-a-nvidia-isaac-gr0]] · [[2026-08-27-softbank-explores-buying-majority-stake-in-1x-humanoid-maker]]
+**Related:** [[2026-06-15-neura-robotics-plans-to-raise-1-2b-for-humanoid-robot-produc]] · [[2026-11-12-softbank-leads-500m-round-in-agile-robots-at-8-5b-valuation]] · [[2026-08-20-unitree-raises-904m-in-shanghai-ipo-physical-ai-factory-auto]] · [[2026-06-01-unitree-s-h2-plus-gives-academic-robotics-a-nvidia-isaac-gr0]]
 <!-- graph:end -->

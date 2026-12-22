@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-10-oracle-books-664b-ai-backlog-and-negative-free-cash-flow
 - 2026-09-11-oracle-posts-664b-ai-cloud-backlog-and-negative-free-cash-fl
 - 2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe
-- 2026-10-08-alibaba-s-ai-cloud-revenue-set-to-surge-more-than-50
+- 2026-12-15-oracle-s-cloud-revenue-jumps-80-and-revives-the-ai-trade-tho
 embedding_id: 2026-06-10-oracle-s-ai-cloud-surge-is-offset-by-software-weakness
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Oracle reported May-quarter revenue growth of 21%, one percentage point slower t
 
 **Entities:** [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-11-oracle-books-664b-ai-cloud-backlog-then-gives-back-most-of-a]] · [[2026-09-10-oracle-books-664b-ai-backlog-and-negative-free-cash-flow]] · [[2026-09-11-oracle-posts-664b-ai-cloud-backlog-and-negative-free-cash-fl]] · [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe]] · [[2026-10-08-alibaba-s-ai-cloud-revenue-set-to-surge-more-than-50]]
+**Related:** [[2026-09-11-oracle-books-664b-ai-cloud-backlog-then-gives-back-most-of-a]] · [[2026-09-10-oracle-books-664b-ai-backlog-and-negative-free-cash-flow]] · [[2026-09-11-oracle-posts-664b-ai-cloud-backlog-and-negative-free-cash-fl]] · [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe]] · [[2026-12-15-oracle-s-cloud-revenue-jumps-80-and-revives-the-ai-trade-tho]]
 <!-- graph:end -->

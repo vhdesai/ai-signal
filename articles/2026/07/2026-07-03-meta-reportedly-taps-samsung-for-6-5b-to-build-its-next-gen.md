@@ -24,9 +24,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-samsung-invests-200-million-in-korean-ai-chipmaker-rebellion
 - 2026-04-21-hot-meta-announces-600b-ai-investment-commitment
 - 2026-09-28-meta-pushes-to-monetize-ai-spending-through-business-custome
-- 2026-12-04-december-3-2026-dcd
 - 2026-07-26-samsung-and-sk-anchor-a-950b-korean-ai-build-out-under-a-san
 embedding_id: 2026-07-03-meta-reportedly-taps-samsung-for-6-5b-to-build-its-next-gen
 event_name: ''
@@ -41,5 +41,5 @@ Meta is reportedly in talks with Samsung Foundry on a deal worth over 10 trillio
 
 **Entities:** [[Meta]] · [[NVIDIA]] · [[Samsung]] · [[Tesla]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-04-21-hot-meta-announces-600b-ai-investment-commitment]] · [[2026-09-28-meta-pushes-to-monetize-ai-spending-through-business-custome]] · [[2026-12-04-december-3-2026-dcd]] · [[2026-07-26-samsung-and-sk-anchor-a-950b-korean-ai-build-out-under-a-san]]
+**Related:** [[2026-12-13-samsung-invests-200-million-in-korean-ai-chipmaker-rebellion]] · [[2026-04-21-hot-meta-announces-600b-ai-investment-commitment]] · [[2026-09-28-meta-pushes-to-monetize-ai-spending-through-business-custome]] · [[2026-07-26-samsung-and-sk-anchor-a-950b-korean-ai-build-out-under-a-san]]
 <!-- graph:end -->

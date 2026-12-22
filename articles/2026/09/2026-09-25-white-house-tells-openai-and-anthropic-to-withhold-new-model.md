@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned
 - 2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi
 - 2026-09-15-trump-s-ai-team-confirms-weeks-of-openai-anthropic-google-de
-- 2026-10-12-uk-regains-pre-release-access-to-openai-and-anthropic-models
+- 2026-07-05-the-us-is-negotiating-voluntary-standards-with-openai-google
 embedding_id: 2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The White House has instructed OpenAI and Anthropic to hold new frontier models 
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-24-white-house-asks-openai-and-anthropic-to-withhold-new-models]] · [[2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned]] · [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]] · [[2026-09-15-trump-s-ai-team-confirms-weeks-of-openai-anthropic-google-de]] · [[2026-10-12-uk-regains-pre-release-access-to-openai-and-anthropic-models]]
+**Related:** [[2026-09-24-white-house-asks-openai-and-anthropic-to-withhold-new-models]] · [[2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned]] · [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]] · [[2026-09-15-trump-s-ai-team-confirms-weeks-of-openai-anthropic-google-de]] · [[2026-07-05-the-us-is-negotiating-voluntary-standards-with-openai-google]]
 <!-- graph:end -->

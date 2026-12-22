@@ -3,14 +3,14 @@ article_id: 2026-07-09-ut-austin-keeping-humanity-at-the-center-of-ai-in-educati
 title: 'UT Austin: keeping humanity at the center of AI in education'
 date: '2026-07-09'
 source: 'Source: UT Austin College of Education'
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://education.utexas.edu/news/2026/07/09/keeping-humanity-in-artificial-intelligence/
+url_canonical: https://education.utexas.edu/news/2026/07/09/keeping-humanity-in-artificial-intelligence/
+url_status: found
 digest_source: digests\raw\2026-07-10_060949_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: 69b33c8b9c3bafcd39d6500d18e3cdbb4bd0345f7016e4bfae8c401051e044ab
 normalized_title_hash: 638fd6ff8a69d80f
-canonical_url_hash: ''
+canonical_url_hash: 83c2f2b4576e0a05
 tags: []
 entities: []
 themes:

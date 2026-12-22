@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr
+- 2026-11-03-chinese-open-models-fall-in-rankings-after-artificial-analys
 - 2026-07-29-moonshot-ai-opens-kimi-k3-weights-the-largest-open-weight-mo
-- 2026-08-02-the-race-to-build-an-american-alternative-to-cheap-ai-from-c
 embedding_id: 2026-08-04-18-hai-open-weight-models-aren-t-enough-we-need-truly-open-s
 event_name: ''
 ---
@@ -37,5 +37,5 @@ As Chinese open-weight models such as Moonshot’s Kimi K3 and Alibaba’s Qwen3
 
 **Entities:** [[Alibaba]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr]] · [[2026-07-29-moonshot-ai-opens-kimi-k3-weights-the-largest-open-weight-mo]] · [[2026-08-02-the-race-to-build-an-american-alternative-to-cheap-ai-from-c]]
+**Related:** [[2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr]] · [[2026-11-03-chinese-open-models-fall-in-rankings-after-artificial-analys]] · [[2026-07-29-moonshot-ai-opens-kimi-k3-weights-the-largest-open-weight-mo]]
 <!-- graph:end -->

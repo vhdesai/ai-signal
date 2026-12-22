@@ -8,7 +8,7 @@ url_canonical: https://finance.yahoo.com/news/ai-startup-reflection-signs-over-1
 url_status: ok
 digest_source: digests\raw\2026-07-14_082213_Inbox_Fw Daily AI News Digest - July
   14, 2026.md
-content_hash: 8491795bc0429070262fb0e54374b7f43d4f2556ca89f4a7f25b3fd961b22373
+content_hash: e6a6a5a01c87918695a1429bacba24edf84ddf1e92b8423b72a72bbbf97f2d40
 normalized_title_hash: ea54129edb17a6d9
 canonical_url_hash: bde914e60dec7267
 tags: []
@@ -27,7 +27,7 @@ event_name: ''
 
 # Reflection signs $1B-plus Nebius compute deal as open-model labs lock up GPUs
 
-Open-model startup Reflection signed a more-than-$1 billion agreement to secure computing capacity from Nebius, including Nvidia's latest GPUs through 2029. The deal follows Reflection's June compute pact with SpaceX, reportedly worth roughly $150M per month. HOT DATA CENTERS
+Open-model startup Reflection signed a more-than-$1 billion agreement to secure computing capacity from Nebius, including Nvidia's latest GPUs through 2029. The deal follows Reflection's June compute pact with SpaceX, reportedly worth roughly $150M per month. DATA CENTERS
 
 <!-- graph:start -->
 ## Connections

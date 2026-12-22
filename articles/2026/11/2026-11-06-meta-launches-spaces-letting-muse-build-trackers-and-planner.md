@@ -19,13 +19,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the
-- 2026-11-06-meta-introduces-spaces-for-project-based-muse-collaboration
-- 2026-09-25-meta-muse-gives-every-user-a-full-ubuntu-linux-cloud-compute
-- 2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and
+dedupe_status: duplicate
+canonical_article_id: 2026-11-06-meta-introduces-spaces-for-muse-agents
+related_article_ids: []
 embedding_id: 2026-11-06-meta-launches-spaces-letting-muse-build-trackers-and-planner
 event_name: ''
 ---
@@ -39,5 +35,5 @@ Spaces are project workspaces inside Muse: users describe an idea, and the agent
 
 **Entities:** [[Amazon]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the]] · [[2026-11-06-meta-introduces-spaces-for-project-based-muse-collaboration]] · [[2026-09-25-meta-muse-gives-every-user-a-full-ubuntu-linux-cloud-compute]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]]
+**Canonical:** [[2026-11-06-meta-introduces-spaces-for-muse-agents]]
 <!-- graph:end -->

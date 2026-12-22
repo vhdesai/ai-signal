@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-27-google-deepmind-previews-genie-4-with-native-audio
+- 2026-10-27-google-deepmind-s-genie-4-adds-richer-world-simulation-with
 - 2026-10-27-google-deepmind-s-genie-4-adds-native-audio-and-longer-real
 - 2026-05-19-google-s-genie-world-model-can-now-simulate-real-streets-usi
 - 2026-05-20-hot-google-genie-3-street-view-walkable-ai-generated-worlds
-- 2026-05-04-continual-learning-world-models-among-2026-s-enterprise-rese
 embedding_id: 2026-10-27-genie-4-a-new-generation-of-world-simulation
 event_name: ''
 ---
@@ -37,5 +37,5 @@ DeepMind introduced Genie 4, an interactive world model with native audio and di
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-27-google-deepmind-previews-genie-4-with-native-audio]] · [[2026-10-27-google-deepmind-s-genie-4-adds-native-audio-and-longer-real]] · [[2026-05-19-google-s-genie-world-model-can-now-simulate-real-streets-usi]] · [[2026-05-20-hot-google-genie-3-street-view-walkable-ai-generated-worlds]] · [[2026-05-04-continual-learning-world-models-among-2026-s-enterprise-rese]]
+**Related:** [[2026-10-27-google-deepmind-previews-genie-4-with-native-audio]] · [[2026-10-27-google-deepmind-s-genie-4-adds-richer-world-simulation-with]] · [[2026-10-27-google-deepmind-s-genie-4-adds-native-audio-and-longer-real]] · [[2026-05-19-google-s-genie-world-model-can-now-simulate-real-streets-usi]] · [[2026-05-20-hot-google-genie-3-street-view-walkable-ai-generated-worlds]]
 <!-- graph:end -->

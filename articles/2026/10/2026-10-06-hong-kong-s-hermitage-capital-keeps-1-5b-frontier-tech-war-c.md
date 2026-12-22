@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t
-- 2026-07-07-daily-ai-news-digest-july-8-2026
+- 2026-08-28-chinese-embodied-ai-startup-psibot-raises-over-100-million
 - 2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh
 - 2026-09-06-report-china-s-ai-giants-stretch-each-compute-dollar-further
-- 2026-08-28-chinese-embodied-ai-startup-psibot-raises-over-100-million
+- 2026-07-09-anthropic-openai-and-spacex-are-bigger-than-the-last-25-year
 embedding_id: 2026-10-06-hong-kong-s-hermitage-capital-keeps-1-5b-frontier-tech-war-c
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Hermitage Capital says it will keep backing top-tier technology companies across
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t]] · [[2026-07-07-daily-ai-news-digest-july-8-2026]] · [[2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh]] · [[2026-09-06-report-china-s-ai-giants-stretch-each-compute-dollar-further]] · [[2026-08-28-chinese-embodied-ai-startup-psibot-raises-over-100-million]]
+**Related:** [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t]] · [[2026-08-28-chinese-embodied-ai-startup-psibot-raises-over-100-million]] · [[2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh]] · [[2026-09-06-report-china-s-ai-giants-stretch-each-compute-dollar-further]] · [[2026-07-09-anthropic-openai-and-spacex-are-bigger-than-the-last-25-year]]
 <!-- graph:end -->

@@ -20,7 +20,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-virginia-governor-spanberger-proposes-ai-package-including-e
-- 2026-12-12-virginia-gov-abigail-spanberger-proposed-a-six-bill-2027-ai
+- 2026-12-12-virginia-s-governor-seeks-power-to-cut-compute-to-dangerous
 - 2026-05-27-white-house-delays-ai-cybersecurity-executive-order-hhs-embe
 - 2026-08-12-white-house-authorizes-vetted-private-firms-for-offensive-cy
 - 2026-06-22-trump-administration-plans-pre-release-ai-model-testing-unde
@@ -36,5 +36,5 @@ Virginia’s Executive Directive 6 requires statewide cyberattack prevention and
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-virginia-governor-spanberger-proposes-ai-package-including-e]] · [[2026-12-12-virginia-gov-abigail-spanberger-proposed-a-six-bill-2027-ai]] · [[2026-05-27-white-house-delays-ai-cybersecurity-executive-order-hhs-embe]] · [[2026-08-12-white-house-authorizes-vetted-private-firms-for-offensive-cy]] · [[2026-06-22-trump-administration-plans-pre-release-ai-model-testing-unde]]
+**Related:** [[2026-12-10-virginia-governor-spanberger-proposes-ai-package-including-e]] · [[2026-12-12-virginia-s-governor-seeks-power-to-cut-compute-to-dangerous]] · [[2026-05-27-white-house-delays-ai-cybersecurity-executive-order-hhs-embe]] · [[2026-08-12-white-house-authorizes-vetted-private-firms-for-offensive-cy]] · [[2026-06-22-trump-administration-plans-pre-release-ai-model-testing-unde]]
 <!-- graph:end -->

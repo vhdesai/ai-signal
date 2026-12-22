@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-14-deepmind-s-demis-hassabis-calls-for-a-us-led-global-ai-watch
 - 2026-07-14-demis-hassabis-calls-for-a-u-s-led-global-ai-watchdog
-- 2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode
+- 2026-07-14-deepmind-ceo-proposes-independent-standards-body-for-frontie
 embedding_id: 2026-07-14-hassabis-calls-for-a-u-s-led-global-ai-watchdog-able-to-paus
 event_name: ''
 ---
@@ -37,5 +37,5 @@ In a manifesto (“A Framework for Frontier AI and the Dawning of a New Age”) 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-14-deepmind-s-demis-hassabis-calls-for-a-us-led-global-ai-watch]] · [[2026-07-14-demis-hassabis-calls-for-a-u-s-led-global-ai-watchdog]] · [[2026-07-14-governance-and-distribution-move-to-center-stage-as-the-mode]]
+**Related:** [[2026-07-14-deepmind-s-demis-hassabis-calls-for-a-us-led-global-ai-watch]] · [[2026-07-14-demis-hassabis-calls-for-a-u-s-led-global-ai-watchdog]] · [[2026-07-14-deepmind-ceo-proposes-independent-standards-body-for-frontie]]
 <!-- graph:end -->

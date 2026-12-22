@@ -4,14 +4,14 @@ title: 'MIT launches Universal AI: AI-powered education program "accessible to a
   anywhere"'
 date: '2026-05-12'
 source: MIT News
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://news.mit.edu/topic/artificial-intelligence2
+url_canonical: https://news.mit.edu/topic/artificial-intelligence2
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 66311d35d9f37ca21092f789c55a4d2dbabb91e4ea7d76980a761859d04101a0
 normalized_title_hash: bad1253ef622af21
-canonical_url_hash: ''
+canonical_url_hash: 737f1c628e6ed6a4
 tags:
 - New
 entities: []

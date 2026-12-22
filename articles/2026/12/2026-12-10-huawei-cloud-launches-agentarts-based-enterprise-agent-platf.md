@@ -23,11 +23,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-08-31-huawei-cloud-launches-codearts-agent-in-singapore-with-16-sp
 - 2026-09-20-huawei-opens-10-000-npu-access-for-ai-developers-at-cloud-co
 - 2026-06-03-alibaba-opens-qwen-to-third-party-apps-as-china-s-ai-agent-r
-- 2026-05-28-tencent-expands-workbuddy-and-enterprise-ai-solutions-global
 - 2026-10-06-google-amazon-and-oracle-push-deeper-into-enterprise-agent-t
-- 2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one
 embedding_id: 2026-12-10-huawei-cloud-launches-agentarts-based-enterprise-agent-platf
 event_name: ''
 ---
@@ -41,5 +40,5 @@ At Huawei Cloud INSPIRE APAC 2026 in Singapore, Huawei Cloud launched a suite of
 
 **Entities:** [[Huawei]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-20-huawei-opens-10-000-npu-access-for-ai-developers-at-cloud-co]] · [[2026-06-03-alibaba-opens-qwen-to-third-party-apps-as-china-s-ai-agent-r]] · [[2026-05-28-tencent-expands-workbuddy-and-enterprise-ai-solutions-global]] · [[2026-10-06-google-amazon-and-oracle-push-deeper-into-enterprise-agent-t]] · [[2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one]]
+**Related:** [[2026-08-31-huawei-cloud-launches-codearts-agent-in-singapore-with-16-sp]] · [[2026-09-20-huawei-opens-10-000-npu-access-for-ai-developers-at-cloud-co]] · [[2026-06-03-alibaba-opens-qwen-to-third-party-apps-as-china-s-ai-agent-r]] · [[2026-10-06-google-amazon-and-oracle-push-deeper-into-enterprise-agent-t]]
 <!-- graph:end -->

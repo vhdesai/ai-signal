@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-25-corporate-capital-is-concentrating-the-u-s-ai-startup-market
 - 2026-05-10-nebius-acquires-ai-consultancy-eigen-for-643m-nvidia-commits
-- 2026-07-28-nvidia-anchors-a-750b-compute-frenzy-as-opus-5-and-kimi-k3-r
 - 2026-05-08-a-may-8-analysis-flags-mounting-structural-evidence-that-nvi
 - 2026-11-16-reported-u-s-ai-export-initiative-would-back-selected-nation
+- 2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r
 embedding_id: 2026-07-06-ceva-wins-landmark-ai-licensing-deal-with-major-u-s-software
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Ceva disclosed a strategic licensing deal for its NeuPro-M neural processing uni
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-07-25-corporate-capital-is-concentrating-the-u-s-ai-startup-market]] · [[2026-05-10-nebius-acquires-ai-consultancy-eigen-for-643m-nvidia-commits]] · [[2026-07-28-nvidia-anchors-a-750b-compute-frenzy-as-opus-5-and-kimi-k3-r]] · [[2026-05-08-a-may-8-analysis-flags-mounting-structural-evidence-that-nvi]] · [[2026-11-16-reported-u-s-ai-export-initiative-would-back-selected-nation]]
+**Related:** [[2026-07-25-corporate-capital-is-concentrating-the-u-s-ai-startup-market]] · [[2026-05-10-nebius-acquires-ai-consultancy-eigen-for-643m-nvidia-commits]] · [[2026-05-08-a-may-8-analysis-flags-mounting-structural-evidence-that-nvi]] · [[2026-11-16-reported-u-s-ai-export-initiative-would-back-selected-nation]] · [[2026-11-20-oracle-says-its-openai-buildout-is-fully-funded-as-capital-r]]
 <!-- graph:end -->

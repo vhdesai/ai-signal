@@ -21,7 +21,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-03-hiding-benchmark-tests-widens-the-gap-between-open-weight-an
 - 2026-09-05-artificial-analysis-overhauls-its-intelligence-index-after-a
 - 2026-10-24-once-difficult-math-questions-show-why-ai-benchmarks-need-re
 - 2026-08-15-evaluation-harness-finds-ai-models-can-be-most-confident-whe
@@ -38,5 +37,5 @@ Artificial Analysis revised its decision-making benchmark to reward confidence c
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-03-hiding-benchmark-tests-widens-the-gap-between-open-weight-an]] · [[2026-09-05-artificial-analysis-overhauls-its-intelligence-index-after-a]] · [[2026-10-24-once-difficult-math-questions-show-why-ai-benchmarks-need-re]] · [[2026-08-15-evaluation-harness-finds-ai-models-can-be-most-confident-whe]] · [[2026-09-01-ai2-publishes-benchmirt-auditing-what-llm-benchmarks-actuall]]
+**Related:** [[2026-09-05-artificial-analysis-overhauls-its-intelligence-index-after-a]] · [[2026-10-24-once-difficult-math-questions-show-why-ai-benchmarks-need-re]] · [[2026-08-15-evaluation-harness-finds-ai-models-can-be-most-confident-whe]] · [[2026-09-01-ai2-publishes-benchmirt-auditing-what-llm-benchmarks-actuall]]
 <!-- graph:end -->

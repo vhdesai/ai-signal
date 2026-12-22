@@ -19,14 +19,9 @@ themes:
 - policy-regulation
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-10-oracle-health-brings-ai-agent-clinical-note-capabilities-to
-- 2026-07-28-icon-to-deploy-anthropic-s-claude-across-the-clinical-trial
-- 2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai
-- 2026-05-14-novo-nordisk-signs-company-wide-ai-partnership-with-openai
-- 2026-09-16-novo-nordisk-partners-with-anthropic-to-accelerate-drug-disc
+dedupe_status: duplicate
+canonical_article_id: 2026-10-20-astrazeneca-and-oracle-team-up-on-ai-enabled-clinical-resear
+related_article_ids: []
 embedding_id: 2026-10-20-partnership-healthcareastrazeneca-and-oracle-partner-on-ai-e
 event_name: ''
 ---
@@ -40,5 +35,5 @@ AstraZeneca and Oracle announced a collaboration spanning clinical-trial matchin
 
 **Entities:** [[Oracle]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-10-oracle-health-brings-ai-agent-clinical-note-capabilities-to]] · [[2026-07-28-icon-to-deploy-anthropic-s-claude-across-the-clinical-trial]] · [[2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai]] · [[2026-05-14-novo-nordisk-signs-company-wide-ai-partnership-with-openai]] · [[2026-09-16-novo-nordisk-partners-with-anthropic-to-accelerate-drug-disc]]
+**Canonical:** [[2026-10-20-astrazeneca-and-oracle-team-up-on-ai-enabled-clinical-resear]]
 <!-- graph:end -->

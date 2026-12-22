@@ -20,13 +20,9 @@ themes:
 - company-storylines
 - company-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-01-barclays-expands-claude-across-banking-operations
-- 2026-09-14-anthropic-preparing-claude-money-for-personal-finance
-- 2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag
-- 2026-10-31-anthropic-s-s-1-makes-life-sciences-central-to-its-ipo-pitch
+dedupe_status: duplicate
+canonical_article_id: 2026-10-01-barclays-expands-enterprise-deployment-of-anthropic-s-claude
+related_article_ids: []
 embedding_id: 2026-10-01-barclays-materially-expands-enterprise-claude-deployment-sta
 event_name: ''
 ---
@@ -40,5 +36,5 @@ Bloomberg reports Barclays is materially expanding its enterprise use of Claude 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-10-01-barclays-expands-claude-across-banking-operations]] · [[2026-09-14-anthropic-preparing-claude-money-for-personal-finance]] · [[2026-05-14-anthropic-debuts-claude-for-small-business-with-pre-built-ag]] · [[2026-10-31-anthropic-s-s-1-makes-life-sciences-central-to-its-ipo-pitch]]
+**Canonical:** [[2026-10-01-barclays-expands-enterprise-deployment-of-anthropic-s-claude]]
 <!-- graph:end -->

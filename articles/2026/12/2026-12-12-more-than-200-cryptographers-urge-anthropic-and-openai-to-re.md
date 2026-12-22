@@ -20,13 +20,12 @@ themes:
 - policy-regulation
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-12-12-more-than-200-cryptographers-blast-anthropic-s-and-openai-s
 related_article_ids:
 - 2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac
 - 2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a
 - 2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai
-- 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 embedding_id: 2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re
 event_name: ''
 ---
@@ -40,5 +39,6 @@ More than 200 cryptographers, with signatories including Hellman, Schneier, Bone
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac]] · [[2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a]] · [[2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]]
+**Canonical:** [[2026-12-12-more-than-200-cryptographers-blast-anthropic-s-and-openai-s]]
+**Related:** [[2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac]] · [[2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a]] · [[2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai]]
 <!-- graph:end -->

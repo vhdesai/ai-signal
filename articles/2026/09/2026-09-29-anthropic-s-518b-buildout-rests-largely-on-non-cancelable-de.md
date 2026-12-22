@@ -31,10 +31,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-10-november-10-2026-dealbook
 - 2026-09-14-anthropic-s-517b-compute-book-undercuts-its-own-slowdown-mes
 - 2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov
 - 2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-founder-controls
+- 2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-a-dual-class-stru
 embedding_id: 2026-09-29-anthropic-s-518b-buildout-rests-largely-on-non-cancelable-de
 event_name: ''
 ---
@@ -48,5 +48,5 @@ Anthropic’s confidential IPO prospectus discloses at least $518 billion of dec
 
 **Entities:** [[Amazon]] · [[AMD]] · [[Anthropic]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[xAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-10-november-10-2026-dealbook]] · [[2026-09-14-anthropic-s-517b-compute-book-undercuts-its-own-slowdown-mes]] · [[2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov]] · [[2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-founder-controls]]
+**Related:** [[2026-09-14-anthropic-s-517b-compute-book-undercuts-its-own-slowdown-mes]] · [[2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov]] · [[2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-founder-controls]] · [[2026-11-20-anthropic-closes-its-93-5-billion-ipo-with-a-dual-class-stru]]
 <!-- graph:end -->

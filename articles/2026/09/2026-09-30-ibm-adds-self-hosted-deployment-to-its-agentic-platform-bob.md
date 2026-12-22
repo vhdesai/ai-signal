@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-01-ibm-bob-coding-agent-gets-self-hosted-deployment-z-expansion
+- 2026-10-05-ibm-s-bob-ai-assistant-can-now-live-in-your-datacenter
 - 2026-05-20-ibm-expands-ai-security-portfolio-partners-with-anthropic-on
 - 2026-08-27-the-enterprise-agent-risk-is-inter-agent-complexity-not-auto
 - 2026-05-25-ibm-launches-bob-an-ai-platform-to-govern-sdlc-costs
-- 2026-08-17-cloudways-launches-managed-ai-agents-with-openclaw-and-herme
-- 2026-12-10-ibm-launches-sterling-oms-agentic-toolkit-to-run-order-manag
 embedding_id: 2026-09-30-ibm-adds-self-hosted-deployment-to-its-agentic-platform-bob
 event_name: ''
 ---
@@ -41,5 +41,5 @@ IBM added a self-hosted deployment option to Bob, its agentic AI-software-develo
 
 **Entities:** [[Anthropic]] · [[IBM]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-20-ibm-expands-ai-security-portfolio-partners-with-anthropic-on]] · [[2026-08-27-the-enterprise-agent-risk-is-inter-agent-complexity-not-auto]] · [[2026-05-25-ibm-launches-bob-an-ai-platform-to-govern-sdlc-costs]] · [[2026-08-17-cloudways-launches-managed-ai-agents-with-openclaw-and-herme]] · [[2026-12-10-ibm-launches-sterling-oms-agentic-toolkit-to-run-order-manag]]
+**Related:** [[2026-10-01-ibm-bob-coding-agent-gets-self-hosted-deployment-z-expansion]] · [[2026-10-05-ibm-s-bob-ai-assistant-can-now-live-in-your-datacenter]] · [[2026-05-20-ibm-expands-ai-security-portfolio-partners-with-anthropic-on]] · [[2026-08-27-the-enterprise-agent-risk-is-inter-agent-complexity-not-auto]] · [[2026-05-25-ibm-launches-bob-an-ai-platform-to-govern-sdlc-costs]]
 <!-- graph:end -->

@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-05-24-ai-capex-is-showing-up-in-the-ig-bond-market-barclays-flags
 - 2026-06-10-amazon-borrows-17-5b-from-banks-as-ai-infrastructure-spendin
 - 2026-08-03-big-tech-turns-to-long-duration-bonds-for-ai-infrastructure
-- 2026-07-31-capex-vs-cash-flow-big-tech-doubles-down-on-ai
+- 2026-08-07-softbank-s-ai-splurge-validates-hyperscaler-capex
 embedding_id: 2026-07-24-moody-s-warns-ai-capex-is-straining-big-tech-credit-quality
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Moody's warned that the AI infrastructure race is pushing even cash-rich technol
 
 **Entities:** [[Amazon]] · [[Meta]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom]] · [[2026-05-24-ai-capex-is-showing-up-in-the-ig-bond-market-barclays-flags]] · [[2026-06-10-amazon-borrows-17-5b-from-banks-as-ai-infrastructure-spendin]] · [[2026-08-03-big-tech-turns-to-long-duration-bonds-for-ai-infrastructure]] · [[2026-07-31-capex-vs-cash-flow-big-tech-doubles-down-on-ai]]
+**Related:** [[2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom]] · [[2026-05-24-ai-capex-is-showing-up-in-the-ig-bond-market-barclays-flags]] · [[2026-06-10-amazon-borrows-17-5b-from-banks-as-ai-infrastructure-spendin]] · [[2026-08-03-big-tech-turns-to-long-duration-bonds-for-ai-infrastructure]] · [[2026-08-07-softbank-s-ai-splurge-validates-hyperscaler-capex]]
 <!-- graph:end -->

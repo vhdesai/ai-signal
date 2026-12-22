@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-22-openai-launches-gpt-6-sol-and-luna-at-roughly-half-the-token
+- 2026-11-17-openai-ships-gpt-6-2-astra-and-sol-cutting-astra-s-api-price
 - 2026-11-17-openai-introduces-gpt-6-2-astra-and-sol-with-lower-stated-pr
 embedding_id: 2026-09-29-openai-launches-gpt-6-1-sol-at-one-fifth-of-astra-s-api-pric
 event_name: ''
@@ -36,5 +37,5 @@ OpenAI's GPT-6.1 Sol lands with "near-Astra intelligence for coding, computer us
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-22-openai-launches-gpt-6-sol-and-luna-at-roughly-half-the-token]] · [[2026-11-17-openai-introduces-gpt-6-2-astra-and-sol-with-lower-stated-pr]]
+**Related:** [[2026-09-22-openai-launches-gpt-6-sol-and-luna-at-roughly-half-the-token]] · [[2026-11-17-openai-ships-gpt-6-2-astra-and-sol-cutting-astra-s-api-price]] · [[2026-11-17-openai-introduces-gpt-6-2-astra-and-sol-with-lower-stated-pr]]
 <!-- graph:end -->

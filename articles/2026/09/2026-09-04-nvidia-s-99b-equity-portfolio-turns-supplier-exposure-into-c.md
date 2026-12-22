@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-04-nvidia-s-disclosed-equity-portfolio-reaches-99-billion
 - 2026-09-04-nvidia-s-equity-portfolio-reaches-99-billion-as-it-becomes-a
 - 2026-09-04-nvidia-s-equity-portfolio-reaches-99b-as-it-becomes-a-system
-- 2026-09-04-nvidia-s-investments-grow-to-99-billion-as-chip-giant-become
+- 2026-09-04-nvidia-s-ai-equity-investments-reportedly-reach-99b-in-one-y
 embedding_id: 2026-09-04-nvidia-s-99b-equity-portfolio-turns-supplier-exposure-into-c
 event_name: ''
 ---
@@ -40,5 +40,5 @@ CNBC reported Nvidia's equity portfolio has risen to $99B as the company backs A
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-04-nvidia-s-disclosed-equity-portfolio-reaches-99b]] · [[2026-09-04-nvidia-s-disclosed-equity-portfolio-reaches-99-billion]] · [[2026-09-04-nvidia-s-equity-portfolio-reaches-99-billion-as-it-becomes-a]] · [[2026-09-04-nvidia-s-equity-portfolio-reaches-99b-as-it-becomes-a-system]] · [[2026-09-04-nvidia-s-investments-grow-to-99-billion-as-chip-giant-become]]
+**Related:** [[2026-09-04-nvidia-s-disclosed-equity-portfolio-reaches-99b]] · [[2026-09-04-nvidia-s-disclosed-equity-portfolio-reaches-99-billion]] · [[2026-09-04-nvidia-s-equity-portfolio-reaches-99-billion-as-it-becomes-a]] · [[2026-09-04-nvidia-s-equity-portfolio-reaches-99b-as-it-becomes-a-system]] · [[2026-09-04-nvidia-s-ai-equity-investments-reportedly-reach-99b-in-one-y]]
 <!-- graph:end -->

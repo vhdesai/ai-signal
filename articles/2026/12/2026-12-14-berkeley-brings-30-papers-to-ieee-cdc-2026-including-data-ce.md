@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-05-03-stoc-2026-accepted-papers-list-heavy-showing-from-cmu-mit-uc
 - 2026-12-04-bair-heads-to-neurips-2026-with-224-papers
 - 2026-08-24-uc-san-diego-to-test-novel-power-technology-for-ai-data-cent
-- 2026-04-22-academic-research
+- 2026-09-30-uc-berkeley-researchers-formally-call-for-stronger-ai-regula
 embedding_id: 2026-12-14-berkeley-brings-30-papers-to-ieee-cdc-2026-including-data-ce
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The IEEE Conference on Decision and Control runs December 15–18 in Honolulu, a
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-09-berkeley-s-graph-as-policy-connects-reusable-robot-skills]] · [[2026-05-03-stoc-2026-accepted-papers-list-heavy-showing-from-cmu-mit-uc]] · [[2026-12-04-bair-heads-to-neurips-2026-with-224-papers]] · [[2026-08-24-uc-san-diego-to-test-novel-power-technology-for-ai-data-cent]] · [[2026-04-22-academic-research]]
+**Related:** [[2026-11-09-berkeley-s-graph-as-policy-connects-reusable-robot-skills]] · [[2026-05-03-stoc-2026-accepted-papers-list-heavy-showing-from-cmu-mit-uc]] · [[2026-12-04-bair-heads-to-neurips-2026-with-224-papers]] · [[2026-08-24-uc-san-diego-to-test-novel-power-technology-for-ai-data-cent]] · [[2026-09-30-uc-berkeley-researchers-formally-call-for-stronger-ai-regula]]
 <!-- graph:end -->

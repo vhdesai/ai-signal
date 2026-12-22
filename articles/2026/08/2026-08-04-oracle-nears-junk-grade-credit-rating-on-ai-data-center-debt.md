@@ -3,14 +3,14 @@ article_id: 2026-08-04-oracle-nears-junk-grade-credit-rating-on-ai-data-center-d
 title: Oracle nears junk-grade credit rating on AI data-center debt
 date: '2026-08-04'
 source: Reuters (via AOL) · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.aol.com/articles/analysis-oracle-corp-goes-high-171918000.html
+url_canonical: https://www.aol.com/articles/analysis-oracle-corp-goes-high-171918000.html
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: a791efafb051f3a344c4864c666b8e18d81634906e2ecc1d49cd2ab6c51a2103
 normalized_title_hash: eaa32d958160f53a
-canonical_url_hash: ''
+canonical_url_hash: 2e82539a2655840d
 tags: []
 entities:
 - Oracle

@@ -20,12 +20,9 @@ themes:
 - company-investments
 - infrastructure-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-08-11-nvidia-and-wall-street-firms-assemble-a-500b-ai-infrastructu
-- 2026-08-10-nvidia-lines-up-over-500b-to-make-ai-compute-an-investable-a
-- 2026-08-10-nvidia-and-six-wall-street-firms-launch-platforms-to-mobiliz
+dedupe_status: duplicate
+canonical_article_id: 2026-10-09-business-insider-wall-street-is-inventing-a-new-financial-sy
+related_article_ids: []
 embedding_id: 2026-10-09-wall-street-builds-a-new-financial-system-around-nvidia-chip
 event_name: ''
 ---
@@ -39,5 +36,5 @@ Business Insider reports Wall Street is building new financing structures around
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-11-nvidia-and-wall-street-firms-assemble-a-500b-ai-infrastructu]] · [[2026-08-10-nvidia-lines-up-over-500b-to-make-ai-compute-an-investable-a]] · [[2026-08-10-nvidia-and-six-wall-street-firms-launch-platforms-to-mobiliz]]
+**Canonical:** [[2026-10-09-business-insider-wall-street-is-inventing-a-new-financial-sy]]
 <!-- graph:end -->

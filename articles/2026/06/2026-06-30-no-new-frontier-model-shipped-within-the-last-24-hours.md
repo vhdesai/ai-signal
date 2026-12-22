@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-07-10-frontier-model-launches-cluster-in-a-48-hour-window-as-opena
 - 2026-07-04-no-new-model-or-frontier-capability-release-was-confirmed-in
 - 2026-05-28-grok-v9-medium-completes-training-1-5t-parameter-model-targe
-- 2026-07-05-demand-signals-hold-as-china-presses-on-science-and-washingt
 - 2026-07-05-no-confirmed-items-in-the-last-24-hours-frontier-model-track
+- 2026-06-22-gpt-5-6-launch-timing-uncertain-prediction-markets-collapse
+- 2026-10-14-china-s-open-ai-models-now-trail-the-u-s-frontier-by-just-se
 embedding_id: 2026-06-30-no-new-frontier-model-shipped-within-the-last-24-hours
 event_name: ''
 ---
@@ -39,5 +39,5 @@ No new frontier model shipped within the last 24 hours. For context, the window'
 
 **Entities:** [[OpenAI]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-10-frontier-model-launches-cluster-in-a-48-hour-window-as-opena]] · [[2026-07-04-no-new-model-or-frontier-capability-release-was-confirmed-in]] · [[2026-05-28-grok-v9-medium-completes-training-1-5t-parameter-model-targe]] · [[2026-07-05-demand-signals-hold-as-china-presses-on-science-and-washingt]] · [[2026-07-05-no-confirmed-items-in-the-last-24-hours-frontier-model-track]]
+**Related:** [[2026-07-04-no-new-model-or-frontier-capability-release-was-confirmed-in]] · [[2026-05-28-grok-v9-medium-completes-training-1-5t-parameter-model-targe]] · [[2026-07-05-no-confirmed-items-in-the-last-24-hours-frontier-model-track]] · [[2026-06-22-gpt-5-6-launch-timing-uncertain-prediction-markets-collapse]] · [[2026-10-14-china-s-open-ai-models-now-trail-the-u-s-frontier-by-just-se]]
 <!-- graph:end -->

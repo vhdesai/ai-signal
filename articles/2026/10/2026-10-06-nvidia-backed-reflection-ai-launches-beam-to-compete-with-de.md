@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-10-06_081006_Inbox_Fw Daily AI News Digest - October
   6, 2026.md
-content_hash: a970cc37f1c58ef9df23df7a1accc9b5635d6ff08b40f06c8cad54da7d006e58
+content_hash: 7b8c728b8760fd507b94d3bddd71f2904d4f251ebd95d6f9f3f3ef0d0fa5d573
 normalized_title_hash: fbb4a5c373efd531
 canonical_url_hash: ''
 tags:
@@ -36,7 +36,7 @@ event_name: ''
 
 # Nvidia-backed Reflection AI launches Beam to compete with DeepSeek and Kimi
 
-Reflection AI launched Beam, its first major open-weight model, with coverage calling it the “DeepSeek of the West.” The model is backed by Nvidia-linked capital and positioned as a low-cost, high-performance alternative to Chinese leaders like DeepSeek and Kimi. Together with Mistral Large 4, Beam makes the day feel like an open-weight counteroffensive rather than another closed-frontier-lab cycle. NEW PROVENANCE
+Reflection AI launched Beam, its first major open-weight model, with coverage calling it the “DeepSeek of the West.” The model is backed by Nvidia-linked capital and positioned as a low-cost, high-performance alternative to Chinese leaders like DeepSeek and Kimi. Together with Mistral Large 4, Beam makes the day feel like an open-weight counteroffensive rather than another closed-frontier-lab cycle. PROVENANCE
 
 <!-- graph:start -->
 ## Connections

@@ -22,13 +22,9 @@ themes:
 - model-capabilities
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i
-- 2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para
-- 2026-09-21-deepseek-confirms-huawei-ascend-chip-deployment-for-q4-as-fi
-- 2026-05-01-deepseek-v4-reshapes-chinese-ai-compute-demand-on-huawei-asc
+dedupe_status: duplicate
+canonical_article_id: 2026-12-14-deepseek-releases-v4-1-flash-1214-trained-on-both-nvidia-and
+related_article_ids: []
 embedding_id: 2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei
 event_name: ''
 ---
@@ -42,5 +38,5 @@ DeepSeek pushed its V4.1-Flash-1214 checkpoint to its website, app and API, sayi
 
 **Entities:** [[DeepSeek]] · [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-02-china-s-ai-stack-moves-off-nvidia-as-deepseek-open-sources-i]] · [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para]] · [[2026-09-21-deepseek-confirms-huawei-ascend-chip-deployment-for-q4-as-fi]] · [[2026-05-01-deepseek-v4-reshapes-chinese-ai-compute-demand-on-huawei-asc]]
+**Canonical:** [[2026-12-14-deepseek-releases-v4-1-flash-1214-trained-on-both-nvidia-and]]
 <!-- graph:end -->

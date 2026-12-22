@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-19-gemini-spark-google-s-24-7-personal-ai-agent-launches-next-w
-- 2026-08-13-daily-ai-news-digest-august-14-2026
 - 2026-12-08-inco-ai-emerges-from-stealth-with-45m-seed-to-use-ai-agents
+- 2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f
 embedding_id: 2026-12-10-sunflower-opens-its-ai-email-app-to-the-public-after-raising
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Sunflower, an AI email startup co-founded by former Facebook designer and angel 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-19-gemini-spark-google-s-24-7-personal-ai-agent-launches-next-w]] · [[2026-08-13-daily-ai-news-digest-august-14-2026]] · [[2026-12-08-inco-ai-emerges-from-stealth-with-45m-seed-to-use-ai-agents]]
+**Related:** [[2026-05-19-gemini-spark-google-s-24-7-personal-ai-agent-launches-next-w]] · [[2026-12-08-inco-ai-emerges-from-stealth-with-45m-seed-to-use-ai-agents]] · [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f]]
 <!-- graph:end -->

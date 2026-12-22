@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-25-yahoo-finance-highlights-surging-ai-agent-demand-tied-to-tok
 - 2026-09-04-for-all-their-talk-about-ai-few-companies-are-quantifying-ga
 - 2026-08-03-big-tech-earnings-are-sending-valuations-in-wildly-different
 - 2026-09-03-for-all-their-talk-about-ai-few-companies-are-quantifying-ga
 - 2026-08-03-this-earnings-cycle-reinforces-that-markets-are-no-longer-re
-- 2026-09-05-wall-street-raises-the-bar-for-ai-stocks
 embedding_id: 2026-09-06-ai-investment-figures-reach-a-new-order-of-magnitude
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Yahoo Finance argues that the past two weeks of capital commitments have effecti
 
 **Entities:** [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-04-for-all-their-talk-about-ai-few-companies-are-quantifying-ga]] · [[2026-08-03-big-tech-earnings-are-sending-valuations-in-wildly-different]] · [[2026-09-03-for-all-their-talk-about-ai-few-companies-are-quantifying-ga]] · [[2026-08-03-this-earnings-cycle-reinforces-that-markets-are-no-longer-re]] · [[2026-09-05-wall-street-raises-the-bar-for-ai-stocks]]
+**Related:** [[2026-10-25-yahoo-finance-highlights-surging-ai-agent-demand-tied-to-tok]] · [[2026-09-04-for-all-their-talk-about-ai-few-companies-are-quantifying-ga]] · [[2026-08-03-big-tech-earnings-are-sending-valuations-in-wildly-different]] · [[2026-09-03-for-all-their-talk-about-ai-few-companies-are-quantifying-ga]] · [[2026-08-03-this-earnings-cycle-reinforces-that-markets-are-no-longer-re]]
 <!-- graph:end -->

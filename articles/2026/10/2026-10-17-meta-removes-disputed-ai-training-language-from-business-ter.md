@@ -22,7 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-17-meta-removes-commercial-terms-language-that-raised-scraping
 - 2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai
-- 2026-09-05-sunday-september-6-2026
+- 2026-11-21-together-ai-discloses-exposure-of-stored-prompt-samples
 embedding_id: 2026-10-17-meta-removes-disputed-ai-training-language-from-business-ter
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Meta removed disputed AI-training language from its commercial terms after criti
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-17-meta-removes-commercial-terms-language-that-raised-scraping]] · [[2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai]] · [[2026-09-05-sunday-september-6-2026]]
+**Related:** [[2026-10-17-meta-removes-commercial-terms-language-that-raised-scraping]] · [[2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai]] · [[2026-11-21-together-ai-discloses-exposure-of-stored-prompt-samples]]
 <!-- graph:end -->

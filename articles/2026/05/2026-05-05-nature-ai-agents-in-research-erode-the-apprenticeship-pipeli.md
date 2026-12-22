@@ -3,13 +3,13 @@ article_id: 2026-05-05-nature-ai-agents-in-research-erode-the-apprenticeship-pip
 title: 'Nature: AI agents in research erode the apprenticeship pipeline'
 date: '2026-05-05'
 source: Nature
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.nature.com/articles/d41586-026-01428-3
+url_canonical: https://www.nature.com/articles/d41586-026-01428-3
+url_status: found
 digest_source: digests\raw\2026-05-05_080124_Inbox_Daily AI News Digest – May 5, 2026.md
 content_hash: 4667d14d5771bcb9a9ac730675e951ba8b6d50f85f1e8a04781e013d96c427bc
 normalized_title_hash: 1500f46aa6f9587a
-canonical_url_hash: ''
+canonical_url_hash: df3254c41bc4b491
 tags: []
 entities: []
 themes:

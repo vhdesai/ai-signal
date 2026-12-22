@@ -2,7 +2,7 @@
 article_id: 2026-05-22-ntsb-to-review-docket-access-after-ai-reconstructs-deceased
 title: NTSB to review docket access after AI reconstructs deceased pilots' voices
 date: '2026-05-22'
-source: 'Source: TechCrunch via Creati.ai'
+source: TechCrunch via Creati.ai
 url_original: null
 url_canonical: null
 url_status: missing

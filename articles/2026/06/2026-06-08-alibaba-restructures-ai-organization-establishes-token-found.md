@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-08-alibaba-restructures-ai-organization-token-foundry-unit-and
+- 2026-12-08-alibaba-consolidates-workplace-ai-into-a-new-enterprise-ai-u
 - 2026-06-07-baidu-restructures-core-business-unit-in-ai-driven-reorganiz
 - 2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt
 - 2026-05-24-enterprise-ai-restructuring-signals-broaden-standard-charter
-- 2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a
 embedding_id: 2026-06-08-alibaba-restructures-ai-organization-establishes-token-found
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Alibaba announced a major organizational restructuring of its AI business, estab
 
 **Entities:** [[Alibaba]] · [[Baidu]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-06-08-alibaba-restructures-ai-organization-token-foundry-unit-and]] · [[2026-06-07-baidu-restructures-core-business-unit-in-ai-driven-reorganiz]] · [[2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt]] · [[2026-05-24-enterprise-ai-restructuring-signals-broaden-standard-charter]] · [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a]]
+**Related:** [[2026-06-08-alibaba-restructures-ai-organization-token-foundry-unit-and]] · [[2026-12-08-alibaba-consolidates-workplace-ai-into-a-new-enterprise-ai-u]] · [[2026-06-07-baidu-restructures-core-business-unit-in-ai-driven-reorganiz]] · [[2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt]] · [[2026-05-24-enterprise-ai-restructuring-signals-broaden-standard-charter]]
 <!-- graph:end -->

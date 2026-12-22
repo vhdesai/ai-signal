@@ -21,7 +21,8 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-12-07-anthropic-mit-sloan-randomized-trial-claude-code-raised-proj
-related_article_ids: []
+related_article_ids:
+- 2026-12-07-randomized-trial-claude-code-led-social-scientists-to-start
 embedding_id: 2026-12-07-anthropic-randomized-trial-free-claude-code-access-led-socia
 event_name: ''
 ---
@@ -36,4 +37,5 @@ In a randomized trial, 400 of 960 social scientists received two months of free 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-12-07-anthropic-mit-sloan-randomized-trial-claude-code-raised-proj]]
+**Related:** [[2026-12-07-randomized-trial-claude-code-led-social-scientists-to-start]]
 <!-- graph:end -->

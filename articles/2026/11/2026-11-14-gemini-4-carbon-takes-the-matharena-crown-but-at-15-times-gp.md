@@ -18,13 +18,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-10-gemini-4-carbon-reportedly-matches-claude-opus-5-5-coding-pe
-- 2026-07-08-openai-takes-gpt-5-6-sol-terra-luna-to-general-availability
-- 2026-07-09-gpt-5-6-sol-terra-luna-reaches-general-availability
-- 2026-07-31-openai-crosses-1-billion-users-after-cutting-gpt-5-6-prices
+dedupe_status: duplicate
+canonical_article_id: 2026-11-14-gemini-4-carbon-takes-the-matharena-crown-at-15-times-gpt-6
+related_article_ids: []
 embedding_id: 2026-11-14-gemini-4-carbon-takes-the-matharena-crown-but-at-15-times-gp
 event_name: ''
 ---
@@ -38,5 +34,5 @@ Google's Gemini 4 Carbon (high) topped the MathArena benchmark with an expected 
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-10-gemini-4-carbon-reportedly-matches-claude-opus-5-5-coding-pe]] · [[2026-07-08-openai-takes-gpt-5-6-sol-terra-luna-to-general-availability]] · [[2026-07-09-gpt-5-6-sol-terra-luna-reaches-general-availability]] · [[2026-07-31-openai-crosses-1-billion-users-after-cutting-gpt-5-6-prices]]
+**Canonical:** [[2026-11-14-gemini-4-carbon-takes-the-matharena-crown-at-15-times-gpt-6]]
 <!-- graph:end -->

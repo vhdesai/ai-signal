@@ -7,14 +7,14 @@ title: The U.S. Commerce Department added Megaspeed and Alibaba subsidiary Apex 
   exposure to the due-diligence questions facing buyers of regional AI computing capacity.
 date: '2026-11-24'
 source: Read source → | Reuters follow-up
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.reuters.com/business/us-blacklist-megaspeed-chip-firm-linked-nvidia-scandal-source-says-2026-11-23/
+url_canonical: https://www.reuters.com/business/us-blacklist-megaspeed-chip-firm-linked-nvidia-scandal-source-says-2026-11-23/
+url_status: found
 digest_source: digests\raw\2026-11-24_060057_Inbox_Daily AI News Digest - November
   24, 2026.md
 content_hash: e3aa1a45b94de4e8b780d7277b06c16cb29c792c017cacac9cde5128b5a61028
 normalized_title_hash: 520de0dc720d2282
-canonical_url_hash: ''
+canonical_url_hash: ba323eef8c4c5e87
 tags: []
 entities:
 - Alibaba
@@ -49,9 +49,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-13-treasury-points-to-commerce-over-proposed-megaspeed-restrict
 - 2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th
-- 2026-08-28-subject-daily-ai-news-digest-august-28-2026
 - 2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a
 - 2026-10-31-company-watchlist-searched-nvidia-google-alphabet-deepmind-o
+- 2026-11-16-reported-u-s-ai-export-initiative-would-back-selected-nation
 embedding_id: 2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs
 event_name: ''
 ---
@@ -65,5 +65,5 @@ Reuters access was limited; publication timing was corroborated by The Informati
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-13-treasury-points-to-commerce-over-proposed-megaspeed-restrict]] · [[2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]] · [[2026-10-31-company-watchlist-searched-nvidia-google-alphabet-deepmind-o]]
+**Related:** [[2026-11-13-treasury-points-to-commerce-over-proposed-megaspeed-restrict]] · [[2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th]] · [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]] · [[2026-10-31-company-watchlist-searched-nvidia-google-alphabet-deepmind-o]] · [[2026-11-16-reported-u-s-ai-export-initiative-would-back-selected-nation]]
 <!-- graph:end -->

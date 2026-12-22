@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu
+- 2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union
 - 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
 - 2026-11-23-meta-expands-muse-s-personal-agent-rollout-to-the-uk
 - 2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and
-- 2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an
 embedding_id: 2026-12-08-meta-s-muse-personal-ai-agent-rolls-out-to-adults-in-the-eur
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Meta’s Muse personal AI agent is now available to adults aged 18 and over in t
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-11-23-meta-expands-muse-s-personal-agent-rollout-to-the-uk]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]] · [[2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an]]
+**Related:** [[2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu]] · [[2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-11-23-meta-expands-muse-s-personal-agent-rollout-to-the-uk]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]]
 <!-- graph:end -->

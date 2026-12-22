@@ -2,7 +2,7 @@
 article_id: 2026-05-26-nvidia-oracle-and-palantir-trade-higher-on-ai-backlog-commen
 title: Nvidia, Oracle, and Palantir Trade Higher on AI Backlog Commentary
 date: '2026-05-26'
-source: 'Source: WSJ / Axios markets'
+source: WSJ / Axios markets
 url_original: null
 url_canonical: null
 url_status: missing
@@ -27,11 +27,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-10-palantir-hits-record-high-as-wall-street-bets-on-sovereign-a
 - 2026-08-04-palantir-stock-surges-as-u-s-enterprise-ai-sales-jump
 - 2026-08-04-palantir-stock-jumps-16-after-q2-blowout-as-aip-deployments
-- 2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade
-- 2026-08-28-axios-nvidia-almighty-chip-profits-recycled-across-the-ai-ec
 - 2026-05-03-palantir-s-ai-pricing-power-becomes-the-next-software-stock
+- 2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade
 embedding_id: 2026-05-26-nvidia-oracle-and-palantir-trade-higher-on-ai-backlog-commen
 event_name: ''
 ---
@@ -45,5 +45,5 @@ US AI-exposed equities — Nvidia, Oracle, Palantir, and IBM — traded higher o
 
 **Entities:** [[IBM]] · [[NVIDIA]] · [[Oracle]] · [[Palantir]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-04-palantir-stock-surges-as-u-s-enterprise-ai-sales-jump]] · [[2026-08-04-palantir-stock-jumps-16-after-q2-blowout-as-aip-deployments]] · [[2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade]] · [[2026-08-28-axios-nvidia-almighty-chip-profits-recycled-across-the-ai-ec]] · [[2026-05-03-palantir-s-ai-pricing-power-becomes-the-next-software-stock]]
+**Related:** [[2026-10-10-palantir-hits-record-high-as-wall-street-bets-on-sovereign-a]] · [[2026-08-04-palantir-stock-surges-as-u-s-enterprise-ai-sales-jump]] · [[2026-08-04-palantir-stock-jumps-16-after-q2-blowout-as-aip-deployments]] · [[2026-05-03-palantir-s-ai-pricing-power-becomes-the-next-software-stock]] · [[2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade]]
 <!-- graph:end -->

@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-08-30-anthropic-faces-renewed-music-copyright-allegations-over-cla
 - 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-lyrics-in
 - 2026-08-31-sony-music-publishing-and-warner-chappell-sue-anthropic-over
 - 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-song-lyric
@@ -39,5 +40,5 @@ Sony Music Publishing and Warner Chappell Music filed suit against Anthropic all
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-lyrics-in]] · [[2026-08-31-sony-music-publishing-and-warner-chappell-sue-anthropic-over]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-song-lyric]] · [[2026-08-29-sony-music-and-warner-sue-anthropic-alleging-brazen-campaign]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-ip]]
+**Related:** [[2026-08-30-anthropic-faces-renewed-music-copyright-allegations-over-cla]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-lyrics-in]] · [[2026-08-31-sony-music-publishing-and-warner-chappell-sue-anthropic-over]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-song-lyric]] · [[2026-08-29-sony-music-and-warner-sue-anthropic-alleging-brazen-campaign]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-ip]]
 <!-- graph:end -->

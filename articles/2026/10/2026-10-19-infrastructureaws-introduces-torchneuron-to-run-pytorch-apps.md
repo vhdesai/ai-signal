@@ -19,7 +19,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-19-aws-releases-torchneuron-to-lower-the-barrier-to-trainium
+canonical_article_id: 2026-10-19-amazon-introduces-torchneuron-to-make-pytorch-apps-run-on-tr
 related_article_ids: []
 embedding_id: 2026-10-19-infrastructureaws-introduces-torchneuron-to-run-pytorch-apps
 event_name: ''
@@ -34,5 +34,5 @@ AWS released TorchNeuron, a tool for running PyTorch applications on Trainium wi
 
 **Entities:** [[Amazon]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Canonical:** [[2026-10-19-aws-releases-torchneuron-to-lower-the-barrier-to-trainium]]
+**Canonical:** [[2026-10-19-amazon-introduces-torchneuron-to-make-pytorch-apps-run-on-tr]]
 <!-- graph:end -->

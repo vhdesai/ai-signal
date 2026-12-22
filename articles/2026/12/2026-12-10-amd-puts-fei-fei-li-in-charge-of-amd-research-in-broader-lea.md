@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-28-amd-to-acquire-fei-fei-li-s-world-labs-for-8-2-billion
-- 2026-11-29-in-a-clip-from-walter-isaacson-s-podcast-fei-fei-li-who-in-2
 - 2026-11-17-amd-and-google-chip-away-at-nvidia-as-huang-s-exit-shakes-cu
 - 2026-10-05-amd-s-8-2b-world-labs-deal-puts-a-price-on-world-model-talen
+- 2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud
 embedding_id: 2026-12-10-amd-puts-fei-fei-li-in-charge-of-amd-research-in-broader-lea
 event_name: ''
 ---
@@ -37,5 +37,5 @@ AMD has placed Fei-Fei Li, already its chief scientist, in charge of AMD Researc
 
 **Entities:** [[AMD]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-28-amd-to-acquire-fei-fei-li-s-world-labs-for-8-2-billion]] · [[2026-11-29-in-a-clip-from-walter-isaacson-s-podcast-fei-fei-li-who-in-2]] · [[2026-11-17-amd-and-google-chip-away-at-nvidia-as-huang-s-exit-shakes-cu]] · [[2026-10-05-amd-s-8-2b-world-labs-deal-puts-a-price-on-world-model-talen]]
+**Related:** [[2026-09-28-amd-to-acquire-fei-fei-li-s-world-labs-for-8-2-billion]] · [[2026-11-17-amd-and-google-chip-away-at-nvidia-as-huang-s-exit-shakes-cu]] · [[2026-10-05-amd-s-8-2b-world-labs-deal-puts-a-price-on-world-model-talen]] · [[2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud]]
 <!-- graph:end -->

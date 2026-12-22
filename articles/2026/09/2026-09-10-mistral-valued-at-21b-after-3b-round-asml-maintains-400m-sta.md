@@ -23,9 +23,9 @@ dedupe_status: duplicate
 canonical_article_id: 2026-09-10-mistral-partners-with-cloudera-on-sovereign-enterprise-ai-ne
 related_article_ids:
 - 2026-09-08-mistral-raises-3b-at-24b-valuation-in-a-samsung-led-series-d
+- 2026-10-02-mistral-hits-24b-valuation-and-opens-up-an-ai-safety-tool
 - 2026-04-01-european-ai-lab-mistral-ai-has-secured-830-million-in-debt-f
 - 2026-04-03-mistral-ai-secured-830m-in-its-first-ever-debt-financing-bnp
-- 2026-09-06-mistral-reportedly-closes-3b-round-with-samsung-nvidia-and-s
 embedding_id: 2026-09-10-mistral-valued-at-21b-after-3b-round-asml-maintains-400m-sta
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Euractiv reports Mistral is now valued at €21B following its Samsung-led €3B
 **Entities:** [[Mistral]] · [[Samsung]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
 **Canonical:** [[2026-09-10-mistral-partners-with-cloudera-on-sovereign-enterprise-ai-ne]]
-**Related:** [[2026-09-08-mistral-raises-3b-at-24b-valuation-in-a-samsung-led-series-d]] · [[2026-04-01-european-ai-lab-mistral-ai-has-secured-830-million-in-debt-f]] · [[2026-04-03-mistral-ai-secured-830m-in-its-first-ever-debt-financing-bnp]] · [[2026-09-06-mistral-reportedly-closes-3b-round-with-samsung-nvidia-and-s]]
+**Related:** [[2026-09-08-mistral-raises-3b-at-24b-valuation-in-a-samsung-led-series-d]] · [[2026-10-02-mistral-hits-24b-valuation-and-opens-up-an-ai-safety-tool]] · [[2026-04-01-european-ai-lab-mistral-ai-has-secured-830-million-in-debt-f]] · [[2026-04-03-mistral-ai-secured-830m-in-its-first-ever-debt-financing-bnp]]
 <!-- graph:end -->

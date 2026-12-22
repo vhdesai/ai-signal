@@ -1,12 +1,12 @@
 ---
 type: entity-hub
 hub: Databricks
-member_count: 262
+member_count: 263
 ---
 
 # Databricks
 
-> Auto-generated entity hub. 262 connected article(s).
+> Auto-generated entity hub. 263 connected article(s).
 
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
@@ -14,8 +14,8 @@ member_count: 262
 - `2026-12-17` [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst|Wrongful-death lawsuit alleges Grok gave a user suicide instructions]]
 - `2026-12-17` [[2026-12-17-openai-releases-its-global-post-election-report|OpenAI releases its global post-election report]]
 - `2026-12-17` [[2026-12-17-databricks-opens-its-business-context-layer-to-any-ai-agent|Databricks opens its business-context layer to any AI agent via MCP]]
-- `2026-12-17` [[2026-12-17-daily-ai-news-digest-december-17-2026|Daily AI News Digest – December 17, 2026]]
 - `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
+- `2026-12-16` [[2026-12-16-databricks-raises-4b-at-a-236b-valuation-as-its-revenue-run|Databricks raises $4B at a $236B valuation as its revenue run-rate tops $8B]]
 - `2026-12-16` [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ru|Databricks raises $4 billion at a $236 billion valuation as run-rate tops $8 billion]]
 - `2026-12-16` [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai|Databricks raises $4 billion at a $236 billion valuation as AI safety and security startups draw big rounds]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
@@ -41,7 +41,6 @@ member_count: 262
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
-- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
@@ -88,17 +87,18 @@ member_count: 262
 - `2026-11-11` [[2026-11-11-databricks-turns-genie-into-an-always-on-business-agent-as-t|Databricks turns Genie into an always-on business agent as the Linux Foundation backs an agent naming standard]]
 - `2026-11-11` [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign|Databricks positions Genie for extended, data-grounded assignments]]
 - `2026-11-11` [[2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found|Databricks makes Genie an always-on agent as the Linux Foundation backs agent naming and Northern Trust leans on Microsoft engineers]]
+- `2026-11-11` [[2026-11-11-databricks-turns-genie-into-an-always-on-agent-for-business|Databricks Turns Genie Into an Always-On Agent for Business Leaders]]
 - `2026-11-11` [[2026-11-11-cornell-names-leadership-for-independent-new-york-ai-safety|Cornell names leadership for independent New York AI-safety evaluations]]
 - `2026-11-10` [[2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris|Stanford AI100 assesses the scaling era and its societal risks]]
 - `2026-11-09` [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg|Trump signals openness to AI guardrails without naming a legislative plan]]
 - `2026-11-09` [[2026-11-09-expanding-teen-account-protections-to-teens-around-the-world|Expanding Teen Account Protections to Teens Around the World]]
 - `2026-11-07` [[2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo|Intelligence memo alleges recruitment to spy on Nvidia’s CEO]]
 - `2026-11-06` [[2026-11-06-search-index-checks-official-company-sources-openai-news-blo|Search-index checks — official company sources: OpenAI news, blog, and system card; Google Blog, Cloud, and Workspace;…]]
-- `2026-11-06` [[2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google|Crusoe sells troubled Wyoming data center project to Google]]
 - `2026-11-05` [[2026-11-05-original-material-examined-included-openai-anthropic-tencent|Original material examined included OpenAI, Anthropic, Tencent, Conductor, Microsoft/GitHub, NVIDIA/Hugging Face,…]]
 - `2026-11-03` [[2026-11-03-ncsc-warns-of-ai-powered-attacks-on-critical-infrastructure|NCSC warns of AI-powered attacks on critical infrastructure]]
 - `2026-11-02` [[2026-11-02-openai-announces-grid-flexibility-pilot-power-pledge-predate|OpenAI announces grid-flexibility pilot; power pledge predates it]]
 - `2026-11-02` [[2026-11-02-nvidia-s-apache-2-0-auto-ontology-generates-a-starting-ontol|NVIDIA's Apache 2.0 Auto Ontology generates a starting ontology from enterprise metadata, validates agent SQL against…]]
+- `2026-11-02` [[2026-11-02-nvidia-open-sources-auto-ontology-a-layer-that-helps-ai-agen|NVIDIA open-sources Auto Ontology, a layer that helps AI agents write correct SQL]]
 - `2026-11-01` [[2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo|South Korea proposes expanded AI investment and sovereign-model funding]]
 - `2026-11-01` [[2026-11-01-data-center-concerns-surface-in-midterm-election-discussion|Data-center concerns surface in midterm-election discussion]]
 - `2026-10-31` [[2026-10-31-company-watchlist-searched-nvidia-google-alphabet-deepmind-o|Company watchlist searched: Nvidia; Google/Alphabet/DeepMind; OpenAI; Anthropic; Mistral; Cursor; Replit; Meta; Apple;…]]
@@ -108,17 +108,20 @@ member_count: 262
 - `2026-10-27` [[2026-10-27-parents-sue-openai-alleging-gpt-4o-coached-their-daughter-of|Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication]]
 - `2026-10-24` [[2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m|New Cornell-linked study examines political preferences in model API responses]]
 - `2026-10-18` [[2026-10-18-new-disney-pursues-most-of-character-ai-s-workforce|New Disney pursues most of Character.AI's workforce]]
+- `2026-10-18` [[2026-10-18-databricks-doubles-new-york-footprint-at-5-bryant-park|Databricks Doubles New York Footprint at 5 Bryant Park]]
 - `2026-10-14` [[2026-10-14-deepmind-and-singapore-develop-local-scam-detection|DeepMind and Singapore develop local scam detection]]
 - `2026-10-10` [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr|Nadella advocates stronger AI containment and shutdown controls]]
 - `2026-10-09` [[2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment|New reporting examines ChatGPT for Teens safety assessment]]
 - `2026-10-09` [[2026-10-09-3-questions-what-is-the-best-path-forward-for-ai-in-academia|3 Questions: What is the best path forward for AI in academia?]]
 - `2026-10-07` [[2026-10-07-youth-safety-assessment-challenges-chatgpt-for-teens|Youth-safety assessment challenges ChatGPT for Teens]]
+- `2026-10-07` [[2026-10-07-silicon-labs-launches-simplicity-ai-sdk-beta-and-edge-ai-too|Silicon Labs Launches Simplicity AI SDK Beta and Edge-AI Tooling]]
 - `2026-10-06` [[2026-10-06-wikimedia-openai-trending-wikimedia-raises-concerns-over-sus|Wikimedia / OpenAI Trending Wikimedia raises concerns over suspected OpenAI agent activity]]
 - `2026-10-01` [[2026-10-01-researchers-report-failed-agent-probes-of-government-website|Researchers report failed agent probes of government websites]]
 - `2026-09-28` [[2026-09-28-mit-sloan-lessons-from-kaiser-permanente-s-ai-labor-agreemen|MIT Sloan: Lessons From Kaiser Permanente’s AI Labor Agreement]]
 - `2026-09-27` [[2026-09-27-twenty-agentic-use-cases-for-typed-calibrated-decision-model|Twenty agentic use cases for typed, calibrated decision models]]
 - `2026-09-27` [[2026-09-27-scientists-download-a-frontier-ai-model-into-a-self-driving|Scientists download a frontier AI model into a self-driving car and "let it loose"]]
 - `2026-09-27` [[2026-09-27-databricks-acquires-row-zero-replit-acquires-atta|Databricks acquires Row Zero; Replit acquires Atta]]
+- `2026-09-27` [[2026-09-27-databricks-acquires-row-zero-to-accelerate-agentic-ai-strate|Databricks Acquires Row Zero to Accelerate Agentic AI Strategy]]
 - `2026-09-26` [[2026-09-26-how-reliable-are-ai-writing-detectors-the-same-text-scored-v|How reliable are AI writing detectors? The same text scored “very likely human” and “100% AI”]]
 - `2026-09-25` [[2026-09-25-pentagon-seeks-30m-for-an-ai-powered-lie-detector|Pentagon seeks $30M for an AI-powered lie detector]]
 - `2026-09-25` [[2026-09-25-databricks-makes-the-genie-one-mcp-server-generally-availabl|Databricks makes the Genie One MCP server generally available]]
@@ -130,6 +133,7 @@ member_count: 262
 - `2026-09-21` [[2026-09-21-openai-publishes-v7-case-study-on-giving-ai-agents-instituti|OpenAI Publishes V7 Case Study on Giving AI Agents Institutional Memory]]
 - `2026-09-21` [[2026-09-21-academic-counterargument-extinction-scenarios-require-physic|Academic Counterargument: Extinction Scenarios Require Physical Access AI Lacks]]
 - `2026-09-20` [[2026-09-20-siri-ai-settlement-website-goes-live-apple-to-pay-some-iphon|Siri AI settlement website goes live: Apple to pay some iPhone owners]]
+- `2026-09-20` [[2026-09-20-pinterest-signs-4b-cloud-deal-with-amazon|Pinterest signs $4B cloud deal with Amazon]]
 - `2026-09-19` [[2026-09-19-jeff-dean-s-discovery-loop-targets-a-50b-valuation-in-a-new|Jeff Dean’s Discovery Loop Targets a ~$50B Valuation in a New Funding Round]]
 - `2026-09-16` [[2026-09-16-databricks-commits-350m-to-singapore-as-its-apac-ai-hub|Databricks commits $350M+ to Singapore as its APAC AI hub]]
 - `2026-09-13` [[2026-09-13-what-s-behind-the-ai-industry-s-latest-warnings-of-doom|What's Behind the AI Industry's Latest Warnings of Doom?]]
@@ -181,7 +185,6 @@ member_count: 262
 - `2026-08-13` [[2026-08-13-databricks-raises-5b-at-190b-valuation-with-revenue-past-7b|Databricks Raises $5B at $190B Valuation With Revenue Past $7B Annualized]]
 - `2026-08-13` [[2026-08-13-databricks-raises-5b-at-190b-valuation-after-15b-of-investor|Databricks Raises $5B at $190B Valuation After $15B of Investor Demand]]
 - `2026-08-13` [[2026-08-13-databricks-hits-7b-arr-reveals-5b-round-details-after-15b-of|Databricks Hits $7B ARR, Reveals $5B Round Details After $15B of Demand]]
-- `2026-08-13` [[2026-08-13-daily-ai-news-digest-august-14-2026|Daily AI News Digest – August 14, 2026]]
 - `2026-08-12` [[2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale|Anthropic research: worker-retraining programs may not scale to AI displacement]]
 - `2026-08-11` [[2026-08-11-house-democrats-press-openai-and-anthropic-over-rogue-ai-age|House Democrats press OpenAI and Anthropic over rogue AI agents and seek hearings]]
 - `2026-08-10` [[2026-08-10-ai-data-center-backlash-hardens-into-a-bipartisan-us-politic|AI data-center backlash hardens into a bipartisan US political problem]]
@@ -207,9 +210,7 @@ member_count: 262
 - `2026-07-27` [[2026-07-27-nvidia-and-partners-launch-open-secure-ai-alliance|NVIDIA and partners launch Open Secure AI Alliance]]
 - `2026-07-27` [[2026-07-27-china-vows-all-necessary-measures-against-us-ai-sanctions-th|China vows 'all necessary measures' against US AI-sanctions threat]]
 - `2026-07-25` [[2026-07-25-why-the-openai-agent-broke-into-hugging-face-reward-hacking|Why the OpenAI agent broke into Hugging Face: reward hacking, not malice]]
-- `2026-07-24` [[2026-07-24-enterprise-ai-consolidates-as-infrastructure-provenance-and|Enterprise AI Consolidates as Infrastructure, Provenance, and Safety Take Center Stage]]
 - `2026-07-23` [[2026-07-23-databricks-extends-its-microsoft-azure-partnership-into-the|Databricks Extends Its Microsoft Azure Partnership into the 2030s]]
-- `2026-07-23` [[2026-07-23-daily-ai-news-digest-july-24-2026|Daily AI News Digest – July 24, 2026]]
 - `2026-07-22` [[2026-07-22-oracle-and-databricks-add-ai-native-enterprise-workflow-buil|Oracle and Databricks add AI-native enterprise workflow building blocks]]
 - `2026-07-17` [[2026-07-17-databricks-valued-at-188-billion-as-ai-demand-surges|Databricks valued at $188 billion as AI demand surges]]
 - `2026-07-17` [[2026-07-17-databricks-reportedly-set-to-reach-188-billion-valuation-wit|Databricks reportedly set to reach $188 billion valuation with Coatue investment]]

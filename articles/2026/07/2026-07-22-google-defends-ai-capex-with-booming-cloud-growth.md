@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-07-30-amazon-s-cloud-growth-helps-justify-another-step-up-in-ai-in
 - 2026-07-22-google-justifies-massive-ai-spending-with-booming-cloud-grow
 - 2026-07-30-investors-continue-to-reward-ai-spend-when-it-is-paired-with
-- 2026-10-29-october-28-2026-wall-street-journal
+- 2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec
 embedding_id: 2026-07-22-google-defends-ai-capex-with-booming-cloud-growth
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Alphabet's cloud unit is thriving as enterprises adopt AI and AI-infrastructure 
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-22-alphabet-s-earnings-show-ai-capex-is-now-a-governance-questi]] · [[2026-07-30-amazon-s-cloud-growth-helps-justify-another-step-up-in-ai-in]] · [[2026-07-22-google-justifies-massive-ai-spending-with-booming-cloud-grow]] · [[2026-07-30-investors-continue-to-reward-ai-spend-when-it-is-paired-with]] · [[2026-10-29-october-28-2026-wall-street-journal]]
+**Related:** [[2026-07-22-alphabet-s-earnings-show-ai-capex-is-now-a-governance-questi]] · [[2026-07-30-amazon-s-cloud-growth-helps-justify-another-step-up-in-ai-in]] · [[2026-07-22-google-justifies-massive-ai-spending-with-booming-cloud-grow]] · [[2026-07-30-investors-continue-to-reward-ai-spend-when-it-is-paired-with]] · [[2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-05-26-deepseek-said-to-be-closing-on-45-50b-funding-round
 title: DeepSeek Said to Be Closing on $45–50B Funding Round
 date: '2026-05-26'
-source: 'Source: Reuters / WSJ aggregation'
+source: Reuters / WSJ aggregation
 url_original: null
 url_canonical: null
 url_status: missing
@@ -29,8 +29,8 @@ related_article_ids:
 - 2026-05-09-deepseek-closing-45-50b-first-external-funding-round
 - 2026-05-18-deepseek-closes-4b-round-intensifying-the-open-weights-compe
 - 2026-05-15-deepseek-is-closing-in-on-a-4-billion-funding-round-at-a-45
-- 2026-05-16-deepseek-finalizing-4b-raise-at-50b-valuation-backed-by-chin
 - 2026-05-10-deepseek-nears-45b-valuation-china-s-big-fund-tencent-alibab
+- 2026-04-22-trendingtencent-and-alibaba-close-in-on-deepseek-round-at-20
 embedding_id: 2026-05-26-deepseek-said-to-be-closing-on-45-50b-funding-round
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Reports surfaced that DeepSeek is in advanced talks for a funding round at a $45
 
 **Entities:** [[Alibaba]] · [[DeepSeek]] · [[Tencent]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-09-deepseek-closing-45-50b-first-external-funding-round]] · [[2026-05-18-deepseek-closes-4b-round-intensifying-the-open-weights-compe]] · [[2026-05-15-deepseek-is-closing-in-on-a-4-billion-funding-round-at-a-45]] · [[2026-05-16-deepseek-finalizing-4b-raise-at-50b-valuation-backed-by-chin]] · [[2026-05-10-deepseek-nears-45b-valuation-china-s-big-fund-tencent-alibab]]
+**Related:** [[2026-05-09-deepseek-closing-45-50b-first-external-funding-round]] · [[2026-05-18-deepseek-closes-4b-round-intensifying-the-open-weights-compe]] · [[2026-05-15-deepseek-is-closing-in-on-a-4-billion-funding-round-at-a-45]] · [[2026-05-10-deepseek-nears-45b-valuation-china-s-big-fund-tencent-alibab]] · [[2026-04-22-trendingtencent-and-alibaba-close-in-on-deepseek-round-at-20]]
 <!-- graph:end -->

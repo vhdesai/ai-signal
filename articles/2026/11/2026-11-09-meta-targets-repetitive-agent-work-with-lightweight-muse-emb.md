@@ -19,8 +19,10 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-09-meta-introduces-muse-ember-for-lower-cost-agent-execution
-related_article_ids: []
+canonical_article_id: 2026-11-09-meta-s-muse-ember-pushes-agent-execution-pricing-to-0-10-per
+related_article_ids:
+- 2026-12-08-meta-releases-muse-ember-1-1-cutting-token-prices-30-for-its
+- 2026-12-09-meta-releases-muse-ember-1-1-a-cheaper-small-model-for-agent
 embedding_id: 2026-11-09-meta-targets-repetitive-agent-work-with-lightweight-muse-emb
 event_name: ''
 ---
@@ -34,5 +36,6 @@ Meta introduced Muse Ember, its smallest model, for high-volume repetitive tool 
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Canonical:** [[2026-11-09-meta-introduces-muse-ember-for-lower-cost-agent-execution]]
+**Canonical:** [[2026-11-09-meta-s-muse-ember-pushes-agent-execution-pricing-to-0-10-per]]
+**Related:** [[2026-12-08-meta-releases-muse-ember-1-1-cutting-token-prices-30-for-its]] · [[2026-12-09-meta-releases-muse-ember-1-1-a-cheaper-small-model-for-agent]]
 <!-- graph:end -->

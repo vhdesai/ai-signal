@@ -45,10 +45,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-13-claude-users-top-request-to-anthropic-build-ai-more-safely
+- 2026-12-14-anthropic-survey-of-490-000-claude-users-safety-is-the-top-r
 - 2026-12-10-anthropic-publishes-what-nearly-500-000-people-in-180-countr
 - 2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data
 - 2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe
-- 2026-05-16-for-the-first-time-anthropic-s-claude-has-surpassed-openai-s
 embedding_id: 2026-12-13-anthropic-survey-of-490-074-claude-users-safer-ai-is-the-top
 event_name: ''
 ---
@@ -62,5 +62,5 @@ Asked what they want from Anthropic, 32% of respondents said develop AI more saf
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-13-claude-users-top-request-to-anthropic-build-ai-more-safely]] · [[2026-12-10-anthropic-publishes-what-nearly-500-000-people-in-180-countr]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]] · [[2026-05-16-for-the-first-time-anthropic-s-claude-has-surpassed-openai-s]]
+**Related:** [[2026-12-13-claude-users-top-request-to-anthropic-build-ai-more-safely]] · [[2026-12-14-anthropic-survey-of-490-000-claude-users-safety-is-the-top-r]] · [[2026-12-10-anthropic-publishes-what-nearly-500-000-people-in-180-countr]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]]
 <!-- graph:end -->

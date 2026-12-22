@@ -26,8 +26,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
-- 2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov
-- 2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr
+- 2026-12-09-uk-ai-security-institute-downloadable-chinese-model-now-hack
 embedding_id: 2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an
 event_name: ''
 ---
@@ -41,5 +40,5 @@ Anthropic updated its Usage Policy to prohibit using Claude to develop new or im
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]]
+**Related:** [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]] · [[2026-12-09-uk-ai-security-institute-downloadable-chinese-model-now-hack]]
 <!-- graph:end -->

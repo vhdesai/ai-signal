@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-08-11-openai-ships-gpt-5-6-cyber-and-splits-daybreak-into-blue-and
 - 2026-09-04-openai-releases-gpt-6-astra-and-hints-the-agi-line-may-be-ne
 - 2026-08-09-openai-pauses-astra-after-first-ever-critical-cyber-classifi
-- 2026-07-10-frontier-model-launches-cluster-in-a-48-hour-window-as-opena
 embedding_id: 2026-09-24-openai-expected-to-preview-a-cybersecurity-specific-model-gp
 event_name: ''
 ---
@@ -39,5 +38,5 @@ OpenAI is expected to preview GPT-6 Cyber, a security-focused model, as soon as 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-11-openai-ships-gpt-5-6-cyber-and-splits-daybreak-into-blue-and]] · [[2026-09-04-openai-releases-gpt-6-astra-and-hints-the-agi-line-may-be-ne]] · [[2026-08-09-openai-pauses-astra-after-first-ever-critical-cyber-classifi]] · [[2026-07-10-frontier-model-launches-cluster-in-a-48-hour-window-as-opena]]
+**Related:** [[2026-08-11-openai-ships-gpt-5-6-cyber-and-splits-daybreak-into-blue-and]] · [[2026-09-04-openai-releases-gpt-6-astra-and-hints-the-agi-line-may-be-ne]] · [[2026-08-09-openai-pauses-astra-after-first-ever-critical-cyber-classifi]]
 <!-- graph:end -->

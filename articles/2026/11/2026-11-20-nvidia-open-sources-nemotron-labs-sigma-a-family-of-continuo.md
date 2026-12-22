@@ -21,7 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-20-november-19-2026-the-information-3
+- 2026-11-19-nvidia-doubles-down-on-diffusion-llms-with-inception-deal-ta
 - 2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus
 - 2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language
 - 2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42
@@ -39,5 +39,5 @@ Nvidia released 14 open checkpoints at 3B and 8B parameters. Unlike LLaDA or Dre
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-november-19-2026-the-information-3]] · [[2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus]] · [[2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins]]
+**Related:** [[2026-11-19-nvidia-doubles-down-on-diffusion-llms-with-inception-deal-ta]] · [[2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus]] · [[2026-05-20-nvidia-releases-nemotron-labs-diffusion-a-tri-mode-language]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-12-07-nvidia-releases-open-models-at-neurips-nemotron-cascade-wins]]
 <!-- graph:end -->

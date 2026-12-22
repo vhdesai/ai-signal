@@ -20,9 +20,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-samsung-signs-14-5-billion-deal-for-ai-data-center-cooling-f
 - 2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de
 - 2026-05-29-sk-hynix-joins-the-1-trillion-market-cap-club-as-ai-memory-d
-- 2026-06-08-intel-s-full-stack-ai-pivot-drives-8-5-rally
 embedding_id: 2026-09-03-liteon-invests-176m-for-25-of-liquid-cooling-specialist-dcx
 event_name: ''
 ---
@@ -35,5 +35,5 @@ LITEON Technology announced a strategic investment of $176 million for a 25% sta
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]]
-**Related:** [[2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de]] · [[2026-05-29-sk-hynix-joins-the-1-trillion-market-cap-club-as-ai-memory-d]] · [[2026-06-08-intel-s-full-stack-ai-pivot-drives-8-5-rally]]
+**Related:** [[2026-12-09-samsung-signs-14-5-billion-deal-for-ai-data-center-cooling-f]] · [[2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de]] · [[2026-05-29-sk-hynix-joins-the-1-trillion-market-cap-club-as-ai-memory-d]]
 <!-- graph:end -->

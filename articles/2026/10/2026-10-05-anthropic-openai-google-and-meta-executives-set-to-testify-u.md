@@ -26,6 +26,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-05-anthropic-openai-google-and-meta-testify-under-oath-at-new-y
+- 2026-10-05-openai-anthropic-google-and-meta-executives-set-to-testify-a
 - 2026-10-05-coverage-new-york-city-prepares-to-question-frontier-ai-comp
 - 2026-10-05-nyc-council-puts-anthropic-openai-google-and-meta-under-oath
 embedding_id: 2026-10-05-anthropic-openai-google-and-meta-executives-set-to-testify-u
@@ -41,5 +42,5 @@ Senior policy and safety leaders from Anthropic, OpenAI, Google and Meta are sla
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-05-anthropic-openai-google-and-meta-testify-under-oath-at-new-y]] · [[2026-10-05-coverage-new-york-city-prepares-to-question-frontier-ai-comp]] · [[2026-10-05-nyc-council-puts-anthropic-openai-google-and-meta-under-oath]]
+**Related:** [[2026-10-05-anthropic-openai-google-and-meta-testify-under-oath-at-new-y]] · [[2026-10-05-openai-anthropic-google-and-meta-executives-set-to-testify-a]] · [[2026-10-05-coverage-new-york-city-prepares-to-question-frontier-ai-comp]] · [[2026-10-05-nyc-council-puts-anthropic-openai-google-and-meta-under-oath]]
 <!-- graph:end -->

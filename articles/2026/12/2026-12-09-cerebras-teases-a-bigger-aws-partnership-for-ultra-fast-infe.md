@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-12-09-cerebras-expands-commercial-agreement-with-aws-for-cerebras
 - 2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia
 - 2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst
-- 2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a
 embedding_id: 2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Cerebras says it is expanding its commercial agreement with Amazon Web Services 
 
 **Entities:** [[Amazon]] · [[Cerebras]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-03-24-amazon-web-services-and-cerebras-systems-announced-a-collabo]] · [[2026-12-09-cerebras-expands-commercial-agreement-with-aws-for-cerebras]] · [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia]] · [[2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst]] · [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a]]
+**Related:** [[2026-03-24-amazon-web-services-and-cerebras-systems-announced-a-collabo]] · [[2026-12-09-cerebras-expands-commercial-agreement-with-aws-for-cerebras]] · [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia]] · [[2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst]]
 <!-- graph:end -->

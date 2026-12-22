@@ -31,11 +31,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-07-13-daily-ai-news-digest-monday-july-13-2026-12-items-source-win
 - 2026-07-13-meta-expands-louisiana-hyperion-supercluster-to-50b-and-5-gi
 - 2026-07-13-meta-s-louisiana-data-center-investment-reportedly-rises-to
 - 2026-07-13-infrastructure-meta-capex
 - 2026-07-13-meta-expands-louisiana-hyperion-supercluster-to-5-gw-and-mor
+- 2026-05-19-google-announces-25b-ai-cloud-infrastructure-partnership-wit
 embedding_id: 2026-07-13-capital-and-governance-outran-the-model-race-four-multi-bill
 event_name: ''
 ---
@@ -49,5 +49,5 @@ Meta will scale Hyperion to 5 GW at >$50B — up from initial ~$10B/2 GW. Partne
 
 **Entities:** [[Intel]] · [[Meta]] · [[Samsung]] · [[TSMC]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-13-daily-ai-news-digest-monday-july-13-2026-12-items-source-win]] · [[2026-07-13-meta-expands-louisiana-hyperion-supercluster-to-50b-and-5-gi]] · [[2026-07-13-meta-s-louisiana-data-center-investment-reportedly-rises-to]] · [[2026-07-13-infrastructure-meta-capex]] · [[2026-07-13-meta-expands-louisiana-hyperion-supercluster-to-5-gw-and-mor]]
+**Related:** [[2026-07-13-meta-expands-louisiana-hyperion-supercluster-to-50b-and-5-gi]] · [[2026-07-13-meta-s-louisiana-data-center-investment-reportedly-rises-to]] · [[2026-07-13-infrastructure-meta-capex]] · [[2026-07-13-meta-expands-louisiana-hyperion-supercluster-to-5-gw-and-mor]] · [[2026-05-19-google-announces-25b-ai-cloud-infrastructure-partnership-wit]]
 <!-- graph:end -->

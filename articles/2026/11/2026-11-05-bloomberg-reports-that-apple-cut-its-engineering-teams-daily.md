@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-04-token-rationing-arrives-apple-trims-internal-ai-budgets-as-e
 - 2026-06-02-uber-caps-employee-ai-spending-after-blowing-through-annual
+- 2026-11-17-enterprises-leash-ai-spending-as-salesforce-caps-employee-to
 - 2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str
 embedding_id: 2026-11-05-bloomberg-reports-that-apple-cut-its-engineering-teams-daily
 event_name: ''
@@ -37,5 +38,5 @@ Bloomberg reports that Apple cut its engineering teams' daily AI spending cap fr
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-04-token-rationing-arrives-apple-trims-internal-ai-budgets-as-e]] · [[2026-06-02-uber-caps-employee-ai-spending-after-blowing-through-annual]] · [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str]]
+**Related:** [[2026-11-04-token-rationing-arrives-apple-trims-internal-ai-budgets-as-e]] · [[2026-06-02-uber-caps-employee-ai-spending-after-blowing-through-annual]] · [[2026-11-17-enterprises-leash-ai-spending-as-salesforce-caps-employee-to]] · [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str]]
 <!-- graph:end -->

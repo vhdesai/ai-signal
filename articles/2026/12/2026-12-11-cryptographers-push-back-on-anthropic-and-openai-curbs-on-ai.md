@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac
+- 2026-12-12-more-than-200-cryptographers-blast-anthropic-s-and-openai-s
 - 2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re
 - 2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette
 - 2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a
-- 2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res
 embedding_id: 2026-12-11-cryptographers-push-back-on-anthropic-and-openai-curbs-on-ai
 event_name: ''
 ---
@@ -41,5 +41,5 @@ In a letter dated December 11, cryptography researchers from universities around
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac]] · [[2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re]] · [[2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette]] · [[2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a]] · [[2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res]]
+**Related:** [[2026-12-11-cryptographers-urge-openai-and-anthropic-to-restore-model-ac]] · [[2026-12-12-more-than-200-cryptographers-blast-anthropic-s-and-openai-s]] · [[2026-12-12-more-than-200-cryptographers-urge-anthropic-and-openai-to-re]] · [[2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette]] · [[2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a]]
 <!-- graph:end -->

@@ -20,8 +20,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-18-research-policy-agent-refund-experiment-shows-risk-of-agenti
+- 2026-10-11-ai-agents-are-coming-for-refunds-and-customer-service
 - 2026-09-07-insurance-claims-lose-the-paper-chase-as-ai-gets-to-work
-- 2026-11-07-november-9-2026-business-insider
 - 2026-04-27-ai-coding-agent-deletes-entire-production-database-in-9-seco
 embedding_id: 2026-10-18-agent-refund-experiment-shows-agentic-flooding-risk-in-every
 event_name: ''
@@ -35,5 +35,5 @@ Six AI agents tasked with recovering a GBP350 train-ticket refund invented excus
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-10-18-research-policy-agent-refund-experiment-shows-risk-of-agenti]] · [[2026-09-07-insurance-claims-lose-the-paper-chase-as-ai-gets-to-work]] · [[2026-11-07-november-9-2026-business-insider]] · [[2026-04-27-ai-coding-agent-deletes-entire-production-database-in-9-seco]]
+**Related:** [[2026-10-18-research-policy-agent-refund-experiment-shows-risk-of-agenti]] · [[2026-10-11-ai-agents-are-coming-for-refunds-and-customer-service]] · [[2026-09-07-insurance-claims-lose-the-paper-chase-as-ai-gets-to-work]] · [[2026-04-27-ai-coding-agent-deletes-entire-production-database-in-9-seco]]
 <!-- graph:end -->

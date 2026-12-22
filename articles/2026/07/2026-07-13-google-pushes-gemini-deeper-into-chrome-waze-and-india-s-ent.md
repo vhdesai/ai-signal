@@ -8,7 +8,7 @@ url_canonical: https://blog.google/products-and-platforms/products/chrome/were-e
 url_status: ok
 digest_source: digests\raw\2026-07-14_082213_Inbox_Fw Daily AI News Digest - July
   14, 2026.md
-content_hash: ec060b41a30bca1ece2b552a7f77fff2c26d5560c879936bfc5efa32928e6289
+content_hash: 98318690399d68c80c9b7321fc39456fbbe20fd43d094a4d64acd747f0d6ae07
 normalized_title_hash: 58fe3aa8586d3034
 canonical_url_hash: 623321c26bf44d76
 tags: []
@@ -31,7 +31,7 @@ event_name: ''
 
 # Google pushes Gemini deeper into Chrome, Waze, and India's enterprise ecosystem
 
-Google expanded Gemini in Chrome to U.K. desktop users, added Gemini-powered Waze search and route updates, and emphasized data-localized enterprise AI in India. The thread is distribution: Google is embedding Gemini into high-frequency workflows where defaults and context matter more than standalone benchmarks. HOT DATA CONTROL
+Google expanded Gemini in Chrome to U.K. desktop users, added Gemini-powered Waze search and route updates, and emphasized data-localized enterprise AI in India. The thread is distribution: Google is embedding Gemini into high-frequency workflows where defaults and context matter more than standalone benchmarks. DATA CONTROL
 
 <!-- graph:start -->
 ## Connections

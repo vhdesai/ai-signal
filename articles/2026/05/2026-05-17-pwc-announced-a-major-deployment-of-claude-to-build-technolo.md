@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-25-ibm-launches-bob-an-ai-platform-to-govern-sdlc-costs
+- 2026-10-01-ibm-bob-coding-agent-gets-self-hosted-deployment-z-expansion
+- 2026-10-05-ibm-s-bob-ai-assistant-can-now-live-in-your-datacenter
 - 2026-05-14-anthropic-launches-claude-for-small-business-and-expanded-pw
 - 2026-09-30-ibm-adds-self-hosted-deployment-to-its-agentic-platform-bob
-- 2026-05-13-sap-launches-single-enterprise-ai-platform-deepens-ties-with
-- 2026-05-18-anthropic-and-pwc-announced-an-expanded-strategic-alliance-i
 embedding_id: 2026-05-17-pwc-announced-a-major-deployment-of-claude-to-build-technolo
 event_name: ''
 ---
@@ -37,5 +37,5 @@ PwC announced a major deployment of Claude to build technology, execute deals, a
 ## Connections
 
 **Entities:** [[IBM]]
-**Related:** [[2026-05-25-ibm-launches-bob-an-ai-platform-to-govern-sdlc-costs]] · [[2026-05-14-anthropic-launches-claude-for-small-business-and-expanded-pw]] · [[2026-09-30-ibm-adds-self-hosted-deployment-to-its-agentic-platform-bob]] · [[2026-05-13-sap-launches-single-enterprise-ai-platform-deepens-ties-with]] · [[2026-05-18-anthropic-and-pwc-announced-an-expanded-strategic-alliance-i]]
+**Related:** [[2026-05-25-ibm-launches-bob-an-ai-platform-to-govern-sdlc-costs]] · [[2026-10-01-ibm-bob-coding-agent-gets-self-hosted-deployment-z-expansion]] · [[2026-10-05-ibm-s-bob-ai-assistant-can-now-live-in-your-datacenter]] · [[2026-05-14-anthropic-launches-claude-for-small-business-and-expanded-pw]] · [[2026-09-30-ibm-adds-self-hosted-deployment-to-its-agentic-platform-bob]]
 <!-- graph:end -->

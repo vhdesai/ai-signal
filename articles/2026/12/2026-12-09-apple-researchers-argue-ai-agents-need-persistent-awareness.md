@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-21-enterprise-ai-agents-keep-failing-because-they-forget-new-me
 - 2026-09-21-openai-publishes-v7-case-study-on-giving-ai-agents-instituti
+- 2026-10-15-scientists-find-ai-may-make-us-remember-things-that-never-ha
+- 2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys
 - 2026-05-21-0-12-parameter-add-on-gives-ai-agents-the-working-memory-rag
-- 2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta
-- 2026-07-24-apple-proposes-lead-to-address-long-horizon-reasoning-failur
 embedding_id: 2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness
 event_name: ''
 ---
@@ -39,5 +39,5 @@ In a position paper, Apple researchers argue that context windows and retrieval 
 
 **Entities:** [[Apple]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-21-enterprise-ai-agents-keep-failing-because-they-forget-new-me]] · [[2026-09-21-openai-publishes-v7-case-study-on-giving-ai-agents-instituti]] · [[2026-05-21-0-12-parameter-add-on-gives-ai-agents-the-working-memory-rag]] · [[2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta]] · [[2026-07-24-apple-proposes-lead-to-address-long-horizon-reasoning-failur]]
+**Related:** [[2026-05-21-enterprise-ai-agents-keep-failing-because-they-forget-new-me]] · [[2026-09-21-openai-publishes-v7-case-study-on-giving-ai-agents-instituti]] · [[2026-10-15-scientists-find-ai-may-make-us-remember-things-that-never-ha]] · [[2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys]] · [[2026-05-21-0-12-parameter-add-on-gives-ai-agents-the-working-memory-rag]]
 <!-- graph:end -->

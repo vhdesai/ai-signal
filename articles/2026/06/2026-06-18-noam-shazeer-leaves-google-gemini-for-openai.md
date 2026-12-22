@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-06-17-noam-shazeer-transformer-co-inventor-and-gemini-co-lead-leav
 - 2026-06-19-noam-shazeer-co-author-of-the-foundational-2017-attention-is
 - 2026-05-19-google-i-o-2026-900m-gemini-mau-agi-a-few-years-away-ai-ultr
-- 2026-06-17-daily-ai-news-digest-june-18-2026
+- 2026-12-17-ft-sergey-brin-now-decides-which-google-ai-projects-get-chip
 embedding_id: 2026-06-18-noam-shazeer-leaves-google-gemini-for-openai
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Transformer co-author and Gemini VP departs 22 months after Google paid $2.7B to
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-06-18-transformer-co-inventor-noam-shazeer-leaves-google-gemini-fo]] · [[2026-06-17-noam-shazeer-transformer-co-inventor-and-gemini-co-lead-leav]] · [[2026-06-19-noam-shazeer-co-author-of-the-foundational-2017-attention-is]] · [[2026-05-19-google-i-o-2026-900m-gemini-mau-agi-a-few-years-away-ai-ultr]] · [[2026-06-17-daily-ai-news-digest-june-18-2026]]
+**Related:** [[2026-06-18-transformer-co-inventor-noam-shazeer-leaves-google-gemini-fo]] · [[2026-06-17-noam-shazeer-transformer-co-inventor-and-gemini-co-lead-leav]] · [[2026-06-19-noam-shazeer-co-author-of-the-foundational-2017-attention-is]] · [[2026-05-19-google-i-o-2026-900m-gemini-mau-agi-a-few-years-away-ai-ultr]] · [[2026-12-17-ft-sergey-brin-now-decides-which-google-ai-projects-get-chip]]
 <!-- graph:end -->

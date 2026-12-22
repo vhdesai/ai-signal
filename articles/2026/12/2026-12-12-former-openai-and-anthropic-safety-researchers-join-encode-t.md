@@ -20,7 +20,7 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back
+canonical_article_id: 2026-12-12-former-anthropic-and-openai-safety-researchers-join-encode-t
 related_article_ids: []
 embedding_id: 2026-12-12-former-openai-and-anthropic-safety-researchers-join-encode-t
 event_name: ''
@@ -35,5 +35,5 @@ Gavin Weinberg, until recently a safety researcher at Anthropic, and Jasmine Wan
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back]]
+**Canonical:** [[2026-12-12-former-anthropic-and-openai-safety-researchers-join-encode-t]]
 <!-- graph:end -->

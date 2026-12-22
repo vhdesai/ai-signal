@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-06-google-releases-embeddinggemma-2-a-lightweight-multimodal-em
+- 2026-10-07-google-deepmind-launches-embeddinggemma-2-for-multimodal-on
 - 2026-10-06-google-deepmind-releases-embeddinggemma-2-a-740m-multimodal
 - 2026-10-06-google-expands-gemma-into-multimodal-on-device-retrieval
-- 2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine
-- 2026-06-19-liquid-ai-releases-lfm2-5-embedding-and-colbert-retrieval-mo
+- 2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine
 embedding_id: 2026-10-06-embeddinggemma-2-brings-multimodal-retrieval-to-devices
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google released a 740-million-parameter embedding model spanning text, code, ima
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-06-google-releases-embeddinggemma-2-a-lightweight-multimodal-em]] · [[2026-10-06-google-deepmind-releases-embeddinggemma-2-a-740m-multimodal]] · [[2026-10-06-google-expands-gemma-into-multimodal-on-device-retrieval]] · [[2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine]] · [[2026-06-19-liquid-ai-releases-lfm2-5-embedding-and-colbert-retrieval-mo]]
+**Related:** [[2026-10-06-google-releases-embeddinggemma-2-a-lightweight-multimodal-em]] · [[2026-10-07-google-deepmind-launches-embeddinggemma-2-for-multimodal-on]] · [[2026-10-06-google-deepmind-releases-embeddinggemma-2-a-740m-multimodal]] · [[2026-10-06-google-expands-gemma-into-multimodal-on-device-retrieval]] · [[2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine]]
 <!-- graph:end -->

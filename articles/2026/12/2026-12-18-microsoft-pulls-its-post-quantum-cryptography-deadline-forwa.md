@@ -18,14 +18,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research
-- 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
-- 2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat
-- 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
-- event-microsoft-build-2026-microsoft-build-2026-science-and-quantum
+dedupe_status: duplicate
+canonical_article_id: 2026-12-18-microsoft-moves-its-post-quantum-encryption-deadline-for-cri
+related_article_ids: []
 embedding_id: 2026-12-18-microsoft-pulls-its-post-quantum-cryptography-deadline-forwa
 event_name: ''
 ---
@@ -39,5 +34,5 @@ Microsoft moved its target for moving critical products and services to quantum-
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]] · [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[event-microsoft-build-2026-microsoft-build-2026-science-and-quantum]]
+**Canonical:** [[2026-12-18-microsoft-moves-its-post-quantum-encryption-deadline-for-cri]]
 <!-- graph:end -->

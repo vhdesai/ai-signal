@@ -20,11 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for
+- 2026-11-11-google-launches-gemini-decisions-api-with-gemini-decision-1
 - 2026-11-18-gemini-4-neon-sharpens-the-model-price-performance-contest
 - 2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl
-- 2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha
-- 2026-11-18-gemini-4-neon-adds-a-new-option-for-demanding-agent-workload
+- 2026-12-15-google-releases-gemini-decision-2-which-ties-for-first-on-th
 embedding_id: 2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Gemini Decision 1 brings a specialized model to Google’s Gemini Decisions API,
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for]] · [[2026-11-18-gemini-4-neon-sharpens-the-model-price-performance-contest]] · [[2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl]] · [[2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha]] · [[2026-11-18-gemini-4-neon-adds-a-new-option-for-demanding-agent-workload]]
+**Related:** [[2026-11-11-google-launches-gemini-decisions-api-with-gemini-decision-1]] · [[2026-11-18-gemini-4-neon-sharpens-the-model-price-performance-contest]] · [[2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl]] · [[2026-12-15-google-releases-gemini-decision-2-which-ties-for-first-on-th]]
 <!-- graph:end -->

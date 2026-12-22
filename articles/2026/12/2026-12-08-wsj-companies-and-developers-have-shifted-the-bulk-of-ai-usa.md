@@ -25,7 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-07-chinese-ai-models-gain-ground-with-u-s-companies-as-openai-a
 - 2026-08-16-wsj-examines-how-ai-models-from-openai-and-anthropic-went-ro
-- 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
+- 2026-08-17-business-insider-the-hottest-ai-models-aren-t-the-ones-devel
 embedding_id: 2026-12-08-wsj-companies-and-developers-have-shifted-the-bulk-of-ai-usa
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Key usage measures indicate that companies and developers have swung the bulk of
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-07-chinese-ai-models-gain-ground-with-u-s-companies-as-openai-a]] · [[2026-08-16-wsj-examines-how-ai-models-from-openai-and-anthropic-went-ro]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]]
+**Related:** [[2026-07-07-chinese-ai-models-gain-ground-with-u-s-companies-as-openai-a]] · [[2026-08-16-wsj-examines-how-ai-models-from-openai-and-anthropic-went-ro]] · [[2026-08-17-business-insider-the-hottest-ai-models-aren-t-the-ones-devel]]
 <!-- graph:end -->

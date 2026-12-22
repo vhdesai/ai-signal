@@ -25,7 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia
 - 2026-09-11-nvidia-in-talks-to-anchor-anthropic-ipo-at-2-trillion-valuat
-- 2026-10-02-amazon-seeks-to-offload-8b-of-nvidia-chips-broadcom-amasses
+- 2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par
 embedding_id: 2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Bloomberg reported that Anthropic is arranging financing to buy $17 billion of N
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]] · [[2026-09-11-nvidia-in-talks-to-anchor-anthropic-ipo-at-2-trillion-valuat]] · [[2026-10-02-amazon-seeks-to-offload-8b-of-nvidia-chips-broadcom-amasses]]
+**Related:** [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]] · [[2026-09-11-nvidia-in-talks-to-anchor-anthropic-ipo-at-2-trillion-valuat]] · [[2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par]]
 <!-- graph:end -->

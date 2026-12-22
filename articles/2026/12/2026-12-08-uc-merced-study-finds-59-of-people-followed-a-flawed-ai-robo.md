@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-uc-berkeley-led-aisle-study-ai-scientists-ace-simulations-bu
 - 2026-08-18-survey-85-of-companies-burned-by-an-ai-mistake-are-cutting-h
 - 2026-04-12-purdue-university-announced-that-all-undergraduate-students
+- 2026-11-01-mit-survey-76-of-young-mathematicians-are-less-likely-to-sta
 - 2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p
-- 2026-11-09-recent-advances-in-ai-are-creating-a-paradigm-shift-for-robo
-- 2026-05-12-stanford-hai-2026-ai-index-swe-bench-near-100-enterprise-ado
 embedding_id: 2026-12-08-uc-merced-study-finds-59-of-people-followed-a-flawed-ai-robo
 event_name: ''
 ---
@@ -37,5 +37,5 @@ In a UC Merced-led virtual reality study with Penn State and the University of S
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-18-survey-85-of-companies-burned-by-an-ai-mistake-are-cutting-h]] · [[2026-04-12-purdue-university-announced-that-all-undergraduate-students]] · [[2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p]] · [[2026-11-09-recent-advances-in-ai-are-creating-a-paradigm-shift-for-robo]] · [[2026-05-12-stanford-hai-2026-ai-index-swe-bench-near-100-enterprise-ado]]
+**Related:** [[2026-12-12-uc-berkeley-led-aisle-study-ai-scientists-ace-simulations-bu]] · [[2026-08-18-survey-85-of-companies-burned-by-an-ai-mistake-are-cutting-h]] · [[2026-04-12-purdue-university-announced-that-all-undergraduate-students]] · [[2026-11-01-mit-survey-76-of-young-mathematicians-are-less-likely-to-sta]] · [[2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p]]
 <!-- graph:end -->

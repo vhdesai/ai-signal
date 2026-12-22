@@ -24,7 +24,6 @@ canonical_article_id: 2026-08-12-made-by-google-26-pixel-11-line-arrives-with-ge
 related_article_ids:
 - 2026-08-12-google-launches-pixel-11-with-broader-gemini-and-proactive-a
 - 2026-08-12-made-by-google-2026-pixel-11-lineup-and-pixel-watch-5-with-p
-- 2026-08-12-made-by-google-2026-pixel-11-with-proactive-gemini-sl2t-sign
 embedding_id: 2026-08-12-made-by-google-26-pixel-11-line-pixel-watch-5-pixel-tag-and
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Google used its annual hardware event to launch the Pixel 11 lineup, Pixel Watch
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-08-12-made-by-google-26-pixel-11-line-arrives-with-gemini-pushed-i]]
-**Related:** [[2026-08-12-google-launches-pixel-11-with-broader-gemini-and-proactive-a]] · [[2026-08-12-made-by-google-2026-pixel-11-lineup-and-pixel-watch-5-with-p]] · [[2026-08-12-made-by-google-2026-pixel-11-with-proactive-gemini-sl2t-sign]]
+**Related:** [[2026-08-12-google-launches-pixel-11-with-broader-gemini-and-proactive-a]] · [[2026-08-12-made-by-google-2026-pixel-11-lineup-and-pixel-watch-5-with-p]]
 <!-- graph:end -->

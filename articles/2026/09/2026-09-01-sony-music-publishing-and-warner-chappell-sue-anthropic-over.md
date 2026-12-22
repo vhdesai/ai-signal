@@ -23,8 +23,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co
+- 2026-08-30-anthropic-faces-renewed-music-copyright-allegations-over-cla
 - 2026-08-31-sony-music-publishing-and-warner-chappell-sue-anthropic-over
-- 2026-08-30-business-insider-reported-that-sony-and-warner-chappell-accu
 embedding_id: 2026-09-01-sony-music-publishing-and-warner-chappell-sue-anthropic-over
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The two music publishers filed a federal copyright suit alleging Anthropic used 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]] · [[2026-08-31-sony-music-publishing-and-warner-chappell-sue-anthropic-over]] · [[2026-08-30-business-insider-reported-that-sony-and-warner-chappell-accu]]
+**Related:** [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]] · [[2026-08-30-anthropic-faces-renewed-music-copyright-allegations-over-cla]] · [[2026-08-31-sony-music-publishing-and-warner-chappell-sue-anthropic-over]]
 <!-- graph:end -->

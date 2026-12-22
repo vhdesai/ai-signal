@@ -22,6 +22,7 @@ cross_cutting_topics:
 dedupe_status: duplicate
 canonical_article_id: 2026-09-27-anthropic-s-amodei-takes-a-one-on-one-white-house-dinner-wit
 related_article_ids:
+- 2026-09-28-trump-dined-with-anthropic-s-amodei-after-a-smear-memo-about
 - 2026-09-27-amodei-meets-trump-one-on-one-at-the-white-house
 - 2026-09-28-amodei-dines-with-trump-as-both-labs-decline-australia-s-sen
 - 2026-06-20-president-trump-told-axios-in-a-pre-taped-interview-that-he
@@ -39,5 +40,5 @@ Dario Amodei dined privately with President Trump on Sunday evening, the first d
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Global AI Race]]
 **Canonical:** [[2026-09-27-anthropic-s-amodei-takes-a-one-on-one-white-house-dinner-wit]]
-**Related:** [[2026-09-27-amodei-meets-trump-one-on-one-at-the-white-house]] · [[2026-09-28-amodei-dines-with-trump-as-both-labs-decline-australia-s-sen]] · [[2026-06-20-president-trump-told-axios-in-a-pre-taped-interview-that-he]]
+**Related:** [[2026-09-28-trump-dined-with-anthropic-s-amodei-after-a-smear-memo-about]] · [[2026-09-27-amodei-meets-trump-one-on-one-at-the-white-house]] · [[2026-09-28-amodei-dines-with-trump-as-both-labs-decline-australia-s-sen]] · [[2026-06-20-president-trump-told-axios-in-a-pre-taped-interview-that-he]]
 <!-- graph:end -->

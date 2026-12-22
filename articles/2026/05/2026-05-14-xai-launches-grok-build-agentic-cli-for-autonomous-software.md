@@ -3,14 +3,14 @@ article_id: 2026-05-14-xai-launches-grok-build-agentic-cli-for-autonomous-softwa
 title: 'xAI Launches Grok Build: Agentic CLI for Autonomous Software Development'
 date: '2026-05-14'
 source: xAI News
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://x.ai/news
+url_canonical: https://x.ai/news
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: e2dd71666e239aa592f8c5ac9660ece720ab2c003109de6e87837830ab590768
 normalized_title_hash: 7de3c96fa644c8be
-canonical_url_hash: ''
+canonical_url_hash: 101d8ce4b4457303
 tags: []
 entities:
 - Anthropic

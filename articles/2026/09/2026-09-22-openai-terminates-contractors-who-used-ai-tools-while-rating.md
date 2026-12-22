@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-31-openai-disrupts-cambodia-based-scam-operation-using-chatgpt
+- 2026-10-05-openai-is-building-ads-for-chatgpt
 - 2026-09-09-openai-cuts-off-adobe-and-others-from-advertising-competing
 - 2026-10-12-openai-makes-progress-reducing-chatgpt-delusions
 - 2026-08-06-openai-publishes-from-asking-to-doing-on-how-the-world-uses
-- 2026-10-07-youth-safety-assessment-challenges-chatgpt-for-teens
 embedding_id: 2026-09-22-openai-terminates-contractors-who-used-ai-tools-while-rating
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Following 404 Media reporting, OpenAI terminated multiple contractors who used A
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-31-openai-disrupts-cambodia-based-scam-operation-using-chatgpt]] · [[2026-09-09-openai-cuts-off-adobe-and-others-from-advertising-competing]] · [[2026-10-12-openai-makes-progress-reducing-chatgpt-delusions]] · [[2026-08-06-openai-publishes-from-asking-to-doing-on-how-the-world-uses]] · [[2026-10-07-youth-safety-assessment-challenges-chatgpt-for-teens]]
+**Related:** [[2026-07-31-openai-disrupts-cambodia-based-scam-operation-using-chatgpt]] · [[2026-10-05-openai-is-building-ads-for-chatgpt]] · [[2026-09-09-openai-cuts-off-adobe-and-others-from-advertising-competing]] · [[2026-10-12-openai-makes-progress-reducing-chatgpt-delusions]] · [[2026-08-06-openai-publishes-from-asking-to-doing-on-how-the-world-uses]]
 <!-- graph:end -->

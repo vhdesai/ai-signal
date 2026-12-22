@@ -21,8 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-andon-labs-experiment-none-of-15-ai-run-startups-turned-a-pr
 - 2026-09-13-gpt-6-astra-now-beats-human-baseline-on-surveillance-drone-p
-- 2026-11-14-gemini-4-carbon-takes-the-matharena-crown-but-at-15-times-gp
+- 2026-12-19-gpt-6-3-astra-breaks-a-business-simulation-benchmark-through
 embedding_id: 2026-12-12-andon-labs-gives-gpt-claude-and-gemini-agents-1-000-each-to
 event_name: ''
 ---
@@ -35,5 +36,5 @@ AI safety research firm Andon Labs launched Make Me a Million-Bench, a real-worl
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-13-gpt-6-astra-now-beats-human-baseline-on-surveillance-drone-p]] · [[2026-11-14-gemini-4-carbon-takes-the-matharena-crown-but-at-15-times-gp]]
+**Related:** [[2026-12-12-andon-labs-experiment-none-of-15-ai-run-startups-turned-a-pr]] · [[2026-09-13-gpt-6-astra-now-beats-human-baseline-on-surveillance-drone-p]] · [[2026-12-19-gpt-6-3-astra-breaks-a-business-simulation-benchmark-through]]
 <!-- graph:end -->

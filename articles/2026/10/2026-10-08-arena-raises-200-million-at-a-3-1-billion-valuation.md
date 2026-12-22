@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-08-ai-leaderboard-arena-nearly-doubles-to-3-1b-valuation
+- 2026-10-10-arena-raises-200m-series-b-at-a-3-1b-valuation
 - 2026-08-03-horizon3-raises-250-million-at-2-billion-valuation-as-autono
 - 2026-07-01-neocloud-together-ai-raises-800m-at-an-8-3b-valuation
 embedding_id: 2026-10-08-arena-raises-200-million-at-a-3-1-billion-valuation
@@ -35,5 +36,5 @@ Arena raised a $200 million Series B at a $3.1 billion valuation. It also launch
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-10-08-ai-leaderboard-arena-nearly-doubles-to-3-1b-valuation]] · [[2026-08-03-horizon3-raises-250-million-at-2-billion-valuation-as-autono]] · [[2026-07-01-neocloud-together-ai-raises-800m-at-an-8-3b-valuation]]
+**Related:** [[2026-10-08-ai-leaderboard-arena-nearly-doubles-to-3-1b-valuation]] · [[2026-10-10-arena-raises-200m-series-b-at-a-3-1b-valuation]] · [[2026-08-03-horizon3-raises-250-million-at-2-billion-valuation-as-autono]] · [[2026-07-01-neocloud-together-ai-raises-800m-at-an-8-3b-valuation]]
 <!-- graph:end -->

@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-06-anonymous-4-5-million-line-lean-proof-claims-to-settle-a-60
 - 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank
 - 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
-- 2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh
 embedding_id: 2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Princeton and IAS mathematicians Bhargav Bhatt and János Kollár posted Lean co
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]]
+**Related:** [[2026-12-06-anonymous-4-5-million-line-lean-proof-claims-to-settle-a-60]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]]
 <!-- graph:end -->

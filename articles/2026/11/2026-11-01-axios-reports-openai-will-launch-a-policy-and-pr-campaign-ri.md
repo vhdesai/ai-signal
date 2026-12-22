@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-01-openai-plans-a-post-midterm-policy-push-including-speed-limi
+- 2026-11-01-openai-plans-a-post-midterm-policy-push-including-calling-da
 - 2026-11-01-openai-plans-post-midterm-policy-push-including-rebranding-d
 - 2026-07-17-ai-policy-groups-and-researchers-converge-on-regulation-effo
 - 2026-07-17-pro-ai-and-ai-safety-groups-prepare-for-midterm-policy-fight
@@ -38,5 +39,5 @@ Axios reports OpenAI will launch a policy and PR campaign right after Tuesday's 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-01-openai-plans-a-post-midterm-policy-push-including-speed-limi]] · [[2026-11-01-openai-plans-post-midterm-policy-push-including-rebranding-d]] · [[2026-07-17-ai-policy-groups-and-researchers-converge-on-regulation-effo]] · [[2026-07-17-pro-ai-and-ai-safety-groups-prepare-for-midterm-policy-fight]]
+**Related:** [[2026-11-01-openai-plans-a-post-midterm-policy-push-including-speed-limi]] · [[2026-11-01-openai-plans-a-post-midterm-policy-push-including-calling-da]] · [[2026-11-01-openai-plans-post-midterm-policy-push-including-rebranding-d]] · [[2026-07-17-ai-policy-groups-and-researchers-converge-on-regulation-effo]] · [[2026-07-17-pro-ai-and-ai-safety-groups-prepare-for-midterm-policy-fight]]
 <!-- graph:end -->

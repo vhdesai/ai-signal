@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-recent-advances-in-ai-are-creating-a-paradigm-shift-for-robo
+- 2026-11-09-uc-berkeley-and-nvidia-pitch-agentic-robotics-at-corl
 - 2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha
 - 2026-12-14-berkeley-brings-30-papers-to-ieee-cdc-2026-including-data-ce
 - 2026-11-09-nvidia-reports-few-demonstration-robotics-results-with-gr00t
-- 2026-06-30-nvidia-and-university-partners-introduce-aspire-a-self-impro
 embedding_id: 2026-11-09-berkeley-s-graph-as-policy-connects-reusable-robot-skills
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Berkeley describes Ken Goldberg’s team’s CoRL work on Graph-as-Policy, which
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-11-09-recent-advances-in-ai-are-creating-a-paradigm-shift-for-robo]] · [[2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha]] · [[2026-12-14-berkeley-brings-30-papers-to-ieee-cdc-2026-including-data-ce]] · [[2026-11-09-nvidia-reports-few-demonstration-robotics-results-with-gr00t]] · [[2026-06-30-nvidia-and-university-partners-introduce-aspire-a-self-impro]]
+**Related:** [[2026-11-09-recent-advances-in-ai-are-creating-a-paradigm-shift-for-robo]] · [[2026-11-09-uc-berkeley-and-nvidia-pitch-agentic-robotics-at-corl]] · [[2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha]] · [[2026-12-14-berkeley-brings-30-papers-to-ieee-cdc-2026-including-data-ce]] · [[2026-11-09-nvidia-reports-few-demonstration-robotics-results-with-gr00t]]
 <!-- graph:end -->

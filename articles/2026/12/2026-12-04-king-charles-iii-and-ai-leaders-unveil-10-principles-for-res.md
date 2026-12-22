@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon
 - 2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce
 - 2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft
-- 2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g
-- 2026-08-12-ai-pioneers-argue-for-keeping-ai-open-as-safety-concerns-mou
+- 2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move
+- 2026-12-12-ahead-of-the-miami-g20-vance-tells-ceos-to-share-ai-gains-an
 embedding_id: 2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res
 event_name: ''
 ---
@@ -42,5 +42,5 @@ With representatives from Google DeepMind, Nvidia, OpenAI and Anthropic present,
 
 **Entities:** [[Anthropic]] · [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon]] · [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce]] · [[2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft]] · [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]] · [[2026-08-12-ai-pioneers-argue-for-keeping-ai-open-as-safety-concerns-mou]]
+**Related:** [[2026-12-04-king-charles-and-ai-leaders-publish-10-principles-for-respon]] · [[2026-12-04-king-charles-marks-10-dumfries-house-principles-for-human-ce]] · [[2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft]] · [[2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move]] · [[2026-12-12-ahead-of-the-miami-g20-vance-tells-ceos-to-share-ai-gains-an]]
 <!-- graph:end -->

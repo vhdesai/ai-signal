@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-05-openai-is-building-ads-for-chatgpt
 - 2026-06-10-openai-moves-toward-product-specific-ads-on-chatgpt
 - 2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini
 - 2026-09-16-openai-launches-chatgpt-advertising-surface-with-creator-rev
 - 2026-10-05-openai-introduces-visual-chatgpt-ads-and-expanded-measuremen
-- 2026-09-09-openai-cuts-off-adobe-and-others-from-advertising-competing
 embedding_id: 2026-05-26-openai-expands-chatgpt-advertising-toward-smaller-marketers
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Information reports that OpenAI is moving beyond large-brand launch partners
 
 **Entities:** [[Meta]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-10-openai-moves-toward-product-specific-ads-on-chatgpt]] · [[2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini]] · [[2026-09-16-openai-launches-chatgpt-advertising-surface-with-creator-rev]] · [[2026-10-05-openai-introduces-visual-chatgpt-ads-and-expanded-measuremen]] · [[2026-09-09-openai-cuts-off-adobe-and-others-from-advertising-competing]]
+**Related:** [[2026-10-05-openai-is-building-ads-for-chatgpt]] · [[2026-06-10-openai-moves-toward-product-specific-ads-on-chatgpt]] · [[2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini]] · [[2026-09-16-openai-launches-chatgpt-advertising-surface-with-creator-rev]] · [[2026-10-05-openai-introduces-visual-chatgpt-ads-and-expanded-measuremen]]
 <!-- graph:end -->

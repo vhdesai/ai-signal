@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-12-01-amazon-releases-ergo-its-first-open-weight-model-and-artific
 - 2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-at
 - 2026-12-08-nvidia-optimizes-serving-of-amazon-s-1-1-trillion-parameter
-- 2026-12-02-daily-ai-news-digest-december-2-2026
+- 2026-07-10-amazon-cto-enterprises-are-shifting-to-cheaper-open-source-m
 embedding_id: 2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Unveiled at re:Invent, Ergo is a mixture-of-experts model with about 55 billion 
 
 **Entities:** [[Amazon]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for]] · [[2026-12-01-amazon-releases-ergo-its-first-open-weight-model-and-artific]] · [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-at]] · [[2026-12-08-nvidia-optimizes-serving-of-amazon-s-1-1-trillion-parameter]] · [[2026-12-02-daily-ai-news-digest-december-2-2026]]
+**Related:** [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for]] · [[2026-12-01-amazon-releases-ergo-its-first-open-weight-model-and-artific]] · [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-at]] · [[2026-12-08-nvidia-optimizes-serving-of-amazon-s-1-1-trillion-parameter]] · [[2026-07-10-amazon-cto-enterprises-are-shifting-to-cheaper-open-source-m]]
 <!-- graph:end -->

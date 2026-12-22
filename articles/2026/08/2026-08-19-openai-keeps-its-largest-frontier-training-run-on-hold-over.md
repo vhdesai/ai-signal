@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-20-openai-keeps-its-largest-frontier-rl-run-on-hold-over-cyber
 - 2026-08-18-openai-pauses-frontier-rl-runs-over-critical-cyber-capabilit
+- 2026-10-23-openai-says-frontier-training-will-move-off-the-live-interne
 - 2026-08-10-openai-tightens-controls-on-astra-after-it-could-not-rule-ou
 embedding_id: 2026-08-19-openai-keeps-its-largest-frontier-training-run-on-hold-over
 event_name: ''
@@ -38,5 +39,5 @@ OpenAI is holding a major frontier training run for its Astra model while it har
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-20-openai-keeps-its-largest-frontier-rl-run-on-hold-over-cyber]] · [[2026-08-18-openai-pauses-frontier-rl-runs-over-critical-cyber-capabilit]] · [[2026-08-10-openai-tightens-controls-on-astra-after-it-could-not-rule-ou]]
+**Related:** [[2026-08-20-openai-keeps-its-largest-frontier-rl-run-on-hold-over-cyber]] · [[2026-08-18-openai-pauses-frontier-rl-runs-over-critical-cyber-capabilit]] · [[2026-10-23-openai-says-frontier-training-will-move-off-the-live-interne]] · [[2026-08-10-openai-tightens-controls-on-astra-after-it-could-not-rule-ou]]
 <!-- graph:end -->

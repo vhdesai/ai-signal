@@ -19,13 +19,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-18-ai-wearables-run-into-wiretap-law-limits-as-personal-agents
-- 2026-04-16-in-us-v-heppner-judge-jed-rakoff-of-the-southern-district-of
-- 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
-- 2026-08-28-meta-closes-smart-glasses-recording-loophole-launches-privac
+dedupe_status: duplicate
+canonical_article_id: 2026-10-18-ai-wearables-hit-wiretap-law-limits-in-12-states
+related_article_ids: []
 embedding_id: 2026-10-18-ai-wearables-run-into-wiretap-law-limits-anthropic-asks-outs
 event_name: ''
 ---
@@ -39,5 +35,5 @@ Tech-Insider reports AI wearables may run into wiretap-law limits in more than a
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-18-ai-wearables-run-into-wiretap-law-limits-as-personal-agents]] · [[2026-04-16-in-us-v-heppner-judge-jed-rakoff-of-the-southern-district-of]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-08-28-meta-closes-smart-glasses-recording-loophole-launches-privac]]
+**Canonical:** [[2026-10-18-ai-wearables-hit-wiretap-law-limits-in-12-states]]
 <!-- graph:end -->

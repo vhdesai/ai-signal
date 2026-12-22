@@ -27,10 +27,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-malaysia-to-build-separate-us-and-china-based-sovereign-ai-s
-- 2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de
+- 2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro
 - 2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us
-- 2026-09-10-nvidia-commits-to-australia-2gw-ai-buildout-with-8-local-par
-- 2026-06-07-nvidia-reports-doubling-of-uk-sovereign-ai-deployments-at-lo
+- 2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f
 embedding_id: 2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an
 event_name: ''
 ---
@@ -44,5 +43,5 @@ After U.S. pressure to give American firms a role in its government AI project, 
 
 **Entities:** [[Amazon]] · [[Huawei]] · [[IBM]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-08-malaysia-to-build-separate-us-and-china-based-sovereign-ai-s]] · [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de]] · [[2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us]] · [[2026-09-10-nvidia-commits-to-australia-2gw-ai-buildout-with-8-local-par]] · [[2026-06-07-nvidia-reports-doubling-of-uk-sovereign-ai-deployments-at-lo]]
+**Related:** [[2026-12-08-malaysia-to-build-separate-us-and-china-based-sovereign-ai-s]] · [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro]] · [[2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us]] · [[2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f]]
 <!-- graph:end -->

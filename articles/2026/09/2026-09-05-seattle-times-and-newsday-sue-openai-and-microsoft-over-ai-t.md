@@ -20,7 +20,8 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-09-05-seattle-times-and-newsday-are-the-latest-publications-to-sue
-related_article_ids: []
+related_article_ids:
+- 2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-alle
 embedding_id: 2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-ai-t
 event_name: ''
 ---
@@ -35,4 +36,5 @@ Two more U.S. newspapers, the Seattle Times and Newsday, have filed suit against
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
 **Canonical:** [[2026-09-05-seattle-times-and-newsday-are-the-latest-publications-to-sue]]
+**Related:** [[2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-alle]]
 <!-- graph:end -->

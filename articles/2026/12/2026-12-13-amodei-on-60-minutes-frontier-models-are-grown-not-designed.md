@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-12-13-amodei-on-60-minutes-the-industry-still-does-not-know-how-it
 - 2026-12-13-amodei-tells-60-minutes-no-anthropic-model-is-too-dangerous
 - 2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased
+- 2026-12-14-amodei-on-60-minutes-no-anthropic-model-is-too-dangerous-to
 - 2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at
-- 2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an
 embedding_id: 2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Anthropic's CEO told correspondent Ross Douthat that developers do not know how 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-13-amodei-on-60-minutes-the-industry-still-does-not-know-how-it]] · [[2026-12-13-amodei-tells-60-minutes-no-anthropic-model-is-too-dangerous]] · [[2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased]] · [[2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]]
+**Related:** [[2026-12-13-amodei-on-60-minutes-the-industry-still-does-not-know-how-it]] · [[2026-12-13-amodei-tells-60-minutes-no-anthropic-model-is-too-dangerous]] · [[2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased]] · [[2026-12-14-amodei-on-60-minutes-no-anthropic-model-is-too-dangerous-to]] · [[2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at]]
 <!-- graph:end -->

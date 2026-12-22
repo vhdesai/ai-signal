@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-20-prime-intellect-s-intellect-4-a-284b-open-weight-agent-model
 - 2026-12-20-prime-intellect-releases-intellect-4-a-284b-open-weight-agen
+- 2026-12-20-prime-intellect-releases-intellect-4-an-mit-licensed-284b-mo
 - 2026-08-05-prime-intellect-s-open-source-prime-agent-scores-95-5-on-arc
 embedding_id: 2026-12-20-prime-intellect-releases-intellect-4-a-284-billion-parameter
 event_name: ''
@@ -36,5 +37,5 @@ Prime Intellect released INTELLECT-4, a mixture-of-experts model with 284 billio
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-20-prime-intellect-s-intellect-4-a-284b-open-weight-agent-model]] · [[2026-12-20-prime-intellect-releases-intellect-4-a-284b-open-weight-agen]] · [[2026-08-05-prime-intellect-s-open-source-prime-agent-scores-95-5-on-arc]]
+**Related:** [[2026-12-20-prime-intellect-s-intellect-4-a-284b-open-weight-agent-model]] · [[2026-12-20-prime-intellect-releases-intellect-4-a-284b-open-weight-agen]] · [[2026-12-20-prime-intellect-releases-intellect-4-an-mit-licensed-284b-mo]] · [[2026-08-05-prime-intellect-s-open-source-prime-agent-scores-95-5-on-arc]]
 <!-- graph:end -->

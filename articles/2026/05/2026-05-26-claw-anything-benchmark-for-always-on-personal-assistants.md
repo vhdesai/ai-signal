@@ -3,14 +3,14 @@ article_id: 2026-05-26-claw-anything-benchmark-for-always-on-personal-assistants
 title: 'Claw-Anything: benchmark for always-on personal assistants'
 date: '2026-05-26'
 source: arXiv
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://arxiv.org/abs/2605.26086
+url_canonical: https://arxiv.org/abs/2605.26086
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 2340f9abdaef4516a34fd39a6a913686a6fab9c880cbc6a802cf8ec62a9040b9
 normalized_title_hash: ba81b56f32b402c2
-canonical_url_hash: ''
+canonical_url_hash: dcb8eba2da75a808
 tags: []
 entities:
 - Apple

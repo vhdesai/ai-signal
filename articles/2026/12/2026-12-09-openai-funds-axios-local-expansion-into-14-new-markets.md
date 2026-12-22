@@ -20,10 +20,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-22-axios-with-7-trillion-on-the-line-ai-safety-may-always-take
 - 2026-07-27-softbank-s-40b-bridge-loan-for-its-openai-stake-draws-21-new
 - 2026-07-27-softbank-s-40b-bridge-loan-for-openai-stake-adds-21-new-lend
-- 2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead
-- 2026-10-06-openai-seeks-30b-as-deepseek-and-moonshot-chase-massive-new
 embedding_id: 2026-12-09-openai-funds-axios-local-expansion-into-14-new-markets
 event_name: ''
 ---
@@ -37,5 +36,5 @@ OpenAI is funding the expansion of Axios Local into 14 new markets, according to
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-27-softbank-s-40b-bridge-loan-for-its-openai-stake-draws-21-new]] · [[2026-07-27-softbank-s-40b-bridge-loan-for-openai-stake-adds-21-new-lend]] · [[2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead]] · [[2026-10-06-openai-seeks-30b-as-deepseek-and-moonshot-chase-massive-new]]
+**Related:** [[2026-09-22-axios-with-7-trillion-on-the-line-ai-safety-may-always-take]] · [[2026-07-27-softbank-s-40b-bridge-loan-for-its-openai-stake-draws-21-new]] · [[2026-07-27-softbank-s-40b-bridge-loan-for-openai-stake-adds-21-new-lend]]
 <!-- graph:end -->

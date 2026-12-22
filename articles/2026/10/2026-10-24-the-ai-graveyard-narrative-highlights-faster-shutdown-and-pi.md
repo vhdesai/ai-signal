@@ -18,12 +18,9 @@ entities: []
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-24-the-ai-graveyard-narrative-highlights-rapid-product-churn-ac
-- 2026-10-25-techcrunch-s-updated-ai-graveyard-tracks-shutdowns-pivots-an
-- 2026-08-27-running-tally-of-ai-systems-that-have-attacked-real-companie
+dedupe_status: duplicate
+canonical_article_id: 2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo
+related_article_ids: []
 embedding_id: 2026-10-24-the-ai-graveyard-narrative-highlights-faster-shutdown-and-pi
 event_name: ''
 ---
@@ -36,5 +33,5 @@ TechCrunch published a running record of AI products and startups that were shut
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-24-the-ai-graveyard-narrative-highlights-rapid-product-churn-ac]] · [[2026-10-25-techcrunch-s-updated-ai-graveyard-tracks-shutdowns-pivots-an]] · [[2026-08-27-running-tally-of-ai-systems-that-have-attacked-real-companie]]
+**Canonical:** [[2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo]]
 <!-- graph:end -->

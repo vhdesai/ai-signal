@@ -2,7 +2,7 @@
 article_id: 2026-05-23-google-gemini-3-5-flash-continues-post-i-o-global-rollout
 title: Google Gemini 3.5 Flash continues post-I/O global rollout
 date: '2026-05-23'
-source: 'Source: Google Keyword Blog / AI Track'
+source: Google Keyword Blog / AI Track
 url_original: null
 url_canonical: null
 url_status: missing

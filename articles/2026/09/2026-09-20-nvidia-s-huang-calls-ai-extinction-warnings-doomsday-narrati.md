@@ -18,7 +18,7 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-20-jensen-huang-puts-the-odds-of-ai-catastrophe-by-2030-at-0-an
+canonical_article_id: 2026-09-20-jensen-huang-rejects-ai-extinction-warnings-as-doomsday-narr
 related_article_ids: []
 embedding_id: 2026-09-20-nvidia-s-huang-calls-ai-extinction-warnings-doomsday-narrati
 event_name: ''
@@ -33,5 +33,5 @@ Jensen Huang told CBS News there is “0% chance” AI ends the world by 2030, c
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-09-20-jensen-huang-puts-the-odds-of-ai-catastrophe-by-2030-at-0-an]]
+**Canonical:** [[2026-09-20-jensen-huang-rejects-ai-extinction-warnings-as-doomsday-narr]]
 <!-- graph:end -->

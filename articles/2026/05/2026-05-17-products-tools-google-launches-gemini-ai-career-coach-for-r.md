@@ -34,8 +34,8 @@ related_article_ids:
 - 2026-05-06-
 - 2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m
 - 2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it
+- 2026-12-09-google-rolls-out-gemini-agent-and-minis-globally-with-claude
 - 2026-12-09-google-opens-its-gemini-work-agent-to-businesses-worldwide-a
-- 2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide
 embedding_id: 2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r
 event_name: ''
 ---
@@ -49,5 +49,5 @@ event_name: ''
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Databricks]] · [[Google]] · [[Microsoft]] · [[OpenAI]] · [[Perplexity]] · [[Snowflake]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-06-]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it]] · [[2026-12-09-google-opens-its-gemini-work-agent-to-businesses-worldwide-a]] · [[2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide]]
+**Related:** [[2026-05-06-]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it]] · [[2026-12-09-google-rolls-out-gemini-agent-and-minis-globally-with-claude]] · [[2026-12-09-google-opens-its-gemini-work-agent-to-businesses-worldwide-a]]
 <!-- graph:end -->

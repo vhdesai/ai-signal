@@ -20,9 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf
+- 2026-10-10-ai-meets-living-cells-in-28-6m-bid-to-predict-protein-misfol
 - 2026-08-27-from-in-silico-to-wet-lab-evaluating-ai-protein-design-perfo
+- 2026-10-07-nih-pioneer-award-funds-ai-scientist-engine-for-cancer-disco
 - 2026-04-01-carnegie-mellon-university-s-center-for-ai-driven-biomedical
-- 2026-08-06-stanford-and-arc-institute-use-ai-to-design-viable-bacteriop
 embedding_id: 2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Bioengineer.org covered a $28.6 million research effort that combines AI and liv
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf]] · [[2026-08-27-from-in-silico-to-wet-lab-evaluating-ai-protein-design-perfo]] · [[2026-04-01-carnegie-mellon-university-s-center-for-ai-driven-biomedical]] · [[2026-08-06-stanford-and-arc-institute-use-ai-to-design-viable-bacteriop]]
+**Related:** [[2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf]] · [[2026-10-10-ai-meets-living-cells-in-28-6m-bid-to-predict-protein-misfol]] · [[2026-08-27-from-in-silico-to-wet-lab-evaluating-ai-protein-design-perfo]] · [[2026-10-07-nih-pioneer-award-funds-ai-scientist-engine-for-cancer-disco]] · [[2026-04-01-carnegie-mellon-university-s-center-for-ai-driven-biomedical]]
 <!-- graph:end -->

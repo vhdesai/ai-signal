@@ -3,14 +3,14 @@ article_id: 2026-05-12-stanford-hai-200-global-teams-submit-to-ai-for-organizati
 title: 'Stanford HAI: 200+ global teams submit to AI for Organizations Grand Challenge'
 date: '2026-05-12'
 source: Stanford HAI News
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://hai.stanford.edu/news
+url_canonical: https://hai.stanford.edu/news
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: b11c77d9419bba29bd5259d9da4a235031fc8d607783e80619bb5418fa6291be
 normalized_title_hash: 66450bb8edc538a0
-canonical_url_hash: ''
+canonical_url_hash: 1647adede221cf8d
 tags:
 - New
 entities: []
@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-21-stanford-hai-2026-ai-index-capability-accelerating-adoption
+- 2026-10-13-stanford-hai-humans-and-ai-engage-in-meaningful-collaboratio
 - 2026-05-02-stanford-hai-2026-ai-index-capability-is-accelerating-not-pl
 - 2026-05-12-stanford-hai-2026-ai-index-industry-produced-90-of-frontier
 - 2026-05-12-stanford-hai-2026-ai-index-swe-bench-near-100-enterprise-ado
-- 2026-05-24-stanford-hai-publishes-the-2026-ai-index-capability-is-not-p
 embedding_id: 2026-05-12-stanford-hai-200-global-teams-submit-to-ai-for-organizations
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Stanford HAI's AI for Organizations Grand Challenge received over 200 academic t
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-21-stanford-hai-2026-ai-index-capability-accelerating-adoption]] · [[2026-05-02-stanford-hai-2026-ai-index-capability-is-accelerating-not-pl]] · [[2026-05-12-stanford-hai-2026-ai-index-industry-produced-90-of-frontier]] · [[2026-05-12-stanford-hai-2026-ai-index-swe-bench-near-100-enterprise-ado]] · [[2026-05-24-stanford-hai-publishes-the-2026-ai-index-capability-is-not-p]]
+**Related:** [[2026-05-21-stanford-hai-2026-ai-index-capability-accelerating-adoption]] · [[2026-10-13-stanford-hai-humans-and-ai-engage-in-meaningful-collaboratio]] · [[2026-05-02-stanford-hai-2026-ai-index-capability-is-accelerating-not-pl]] · [[2026-05-12-stanford-hai-2026-ai-index-industry-produced-90-of-frontier]] · [[2026-05-12-stanford-hai-2026-ai-index-swe-bench-near-100-enterprise-ado]]
 <!-- graph:end -->

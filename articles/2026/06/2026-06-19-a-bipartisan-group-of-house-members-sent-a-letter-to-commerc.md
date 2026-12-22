@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-06-15-breaking-anthropic-to-meet-trump-officials-over-us-governmen
 - 2026-07-03-anthropic-moves-to-close-chinese-firms-backdoor-access-to-cl
 - 2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha
-- 2026-09-27-amodei-meets-trump-one-on-one-at-the-white-house
+- 2026-12-12-lutnick-points-at-bessent-over-chips-to-china-us-adds-worldw
 embedding_id: 2026-06-19-a-bipartisan-group-of-house-members-sent-a-letter-to-commerc
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A bipartisan group of House members sent a letter to Commerce Secretary Howard L
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-06-19-anthropic-executives-pledged-to-work-more-closely-with-the-w]] · [[2026-06-15-breaking-anthropic-to-meet-trump-officials-over-us-governmen]] · [[2026-07-03-anthropic-moves-to-close-chinese-firms-backdoor-access-to-cl]] · [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]] · [[2026-09-27-amodei-meets-trump-one-on-one-at-the-white-house]]
+**Related:** [[2026-06-19-anthropic-executives-pledged-to-work-more-closely-with-the-w]] · [[2026-06-15-breaking-anthropic-to-meet-trump-officials-over-us-governmen]] · [[2026-07-03-anthropic-moves-to-close-chinese-firms-backdoor-access-to-cl]] · [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]] · [[2026-12-12-lutnick-points-at-bessent-over-chips-to-china-us-adds-worldw]]
 <!-- graph:end -->

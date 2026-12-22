@@ -1,12 +1,12 @@
 ---
 type: entity-hub
 hub: Adobe
-member_count: 40
+member_count: 41
 ---
 
 # Adobe
 
-> Auto-generated entity hub. 40 connected article(s).
+> Auto-generated entity hub. 41 connected article(s).
 
 - `2026-12-20` [[2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c|The Information expects the AI-driven software sell-off to continue into 2027]]
 - `2026-12-10` [[2026-12-10-adobe-brings-photoshop-express-lightroom-and-acrobat-to-meta|Adobe Brings Photoshop, Express, Lightroom and Acrobat to Meta’s Muse Agent]]
@@ -19,6 +19,7 @@ member_count: 40
 - `2026-11-10` [[2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete|Adobe opens Creative Cloud to chatbots via MCP as Apple meters AI with usage packs]]
 - `2026-11-10` [[2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini-ca|Adobe launches an MCP server so ChatGPT, Claude, and Gemini can use Creative Cloud features]]
 - `2026-11-10` [[2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c|Adobe goes agentic at MAX and ships a local MCP server for Creative Cloud]]
+- `2026-11-10` [[2026-11-10-adobe-goes-all-in-on-agents-at-max-and-opens-creative-cloud|Adobe Goes All-In on Agents at MAX and Opens Creative Cloud to Chatbots via MCP]]
 - `2026-11-09` [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v|App vendors adapt to assistants: Adobe opens Creative Cloud via MCP as Apple meters AI with usage packs]]
 - `2026-11-09` [[2026-11-09-ai-infrastructure-becomes-a-target-fireworks-breach-exposes|AI infrastructure becomes a target: Fireworks breach exposes model weights as insider and open-platform risks rise]]
 - `2026-10-19` [[2026-10-19-nvidia-advances-agentic-security-for-media-from-european-pub|NVIDIA Advances Agentic Security for Media, From European Public Service Broadcasting to Global Content Production]]

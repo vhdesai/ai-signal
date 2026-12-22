@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-03-alexander-rakhlin-named-director-of-mit-statistics-and-data
 - 2026-10-08-3-questions-what-is-the-best-path-forward-for-ai-in-academia
+- 2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows
 - 2026-08-01-mit-news-reports-that-csail-director-daniela-rus-received-th
 - 2026-07-07-mit-names-ai-for-science-leader-jesse-thaler-director-of-the
-- 2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc
 embedding_id: 2026-08-03-16-alexander-rakhlin-named-director-of-mit-s-statistics-and
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT appointed machine-learning and statistics expert Alexander “Sasha” Rakhl
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-03-alexander-rakhlin-named-director-of-mit-statistics-and-data]] · [[2026-10-08-3-questions-what-is-the-best-path-forward-for-ai-in-academia]] · [[2026-08-01-mit-news-reports-that-csail-director-daniela-rus-received-th]] · [[2026-07-07-mit-names-ai-for-science-leader-jesse-thaler-director-of-the]] · [[2026-12-14-dan-huttenlocher-to-step-down-as-founding-dean-of-the-mit-sc]]
+**Related:** [[2026-08-03-alexander-rakhlin-named-director-of-mit-statistics-and-data]] · [[2026-10-08-3-questions-what-is-the-best-path-forward-for-ai-in-academia]] · [[2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows]] · [[2026-08-01-mit-news-reports-that-csail-director-daniela-rus-received-th]] · [[2026-07-07-mit-names-ai-for-science-leader-jesse-thaler-director-of-the]]
 <!-- graph:end -->

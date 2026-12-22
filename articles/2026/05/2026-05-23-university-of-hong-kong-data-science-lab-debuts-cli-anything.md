@@ -2,7 +2,7 @@
 article_id: 2026-05-23-university-of-hong-kong-data-science-lab-debuts-cli-anything
 title: University of Hong Kong Data Science Lab debuts CLI-Anything
 date: '2026-05-23'
-source: 'Source: AIToolly / GitHub Trending'
+source: AIToolly / GitHub Trending
 url_original: null
 url_canonical: null
 url_status: missing

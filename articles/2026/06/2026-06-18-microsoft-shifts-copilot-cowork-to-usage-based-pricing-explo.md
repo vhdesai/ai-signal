@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-06-19-microsoft-confirmed-two-significant-copilot-cowork-changes-i
 - 2026-06-01-github-copilot-shifts-to-token-based-billing-drawing-develop
 - 2026-07-13-visual-studio-adds-real-time-copilot-usage-tracking-to-curb
-- 2026-08-14-deepseek-v4-pro-api-prices-rise-today-peak-off-peak-billing
+- 2026-12-18-the-information-paid-microsoft-365-copilot-seat-growth-slowe
 embedding_id: 2026-06-18-microsoft-shifts-copilot-cowork-to-usage-based-pricing-explo
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft confirmed two significant changes: usage-based billing (citing unsusta
 
 **Entities:** [[DeepSeek]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-06-19-microsoft-confirmed-two-significant-copilot-cowork-changes-i]] · [[2026-06-01-github-copilot-shifts-to-token-based-billing-drawing-develop]] · [[2026-07-13-visual-studio-adds-real-time-copilot-usage-tracking-to-curb]] · [[2026-08-14-deepseek-v4-pro-api-prices-rise-today-peak-off-peak-billing]]
+**Related:** [[2026-06-19-microsoft-confirmed-two-significant-copilot-cowork-changes-i]] · [[2026-06-01-github-copilot-shifts-to-token-based-billing-drawing-develop]] · [[2026-07-13-visual-studio-adds-real-time-copilot-usage-tracking-to-curb]] · [[2026-12-18-the-information-paid-microsoft-365-copilot-seat-growth-slowe]]
 <!-- graph:end -->

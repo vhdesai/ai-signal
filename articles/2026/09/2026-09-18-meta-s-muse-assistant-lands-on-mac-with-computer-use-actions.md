@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-19-meta-launches-muse-for-mac-with-cross-app-file-mail-and-cale
 - 2026-09-19-meta-launches-muse-for-mac-with-cross-app-files-mail-and-cal
 - 2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c
 - 2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions
 - 2026-09-19-meta-launches-muse-for-mac-with-a-separate-agent-gating-all
-- 2026-08-19-meta-ai-launches-native-mac-app-with-screen-sharing-and-busi
 embedding_id: 2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Meta released a macOS app for Muse, its personal AI agent, following the US debu
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-19-meta-launches-muse-for-mac-with-cross-app-files-mail-and-cal]] · [[2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c]] · [[2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions]] · [[2026-09-19-meta-launches-muse-for-mac-with-a-separate-agent-gating-all]] · [[2026-08-19-meta-ai-launches-native-mac-app-with-screen-sharing-and-busi]]
+**Related:** [[2026-09-19-meta-launches-muse-for-mac-with-cross-app-file-mail-and-cale]] · [[2026-09-19-meta-launches-muse-for-mac-with-cross-app-files-mail-and-cal]] · [[2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c]] · [[2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions]] · [[2026-09-19-meta-launches-muse-for-mac-with-a-separate-agent-gating-all]]
 <!-- graph:end -->

@@ -22,10 +22,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-14-tencent-raises-5-7b-as-ai-investments-accelerate
 - 2026-09-07-tencent-restructures-bilibili-stake-into-debt-as-it-funds-ai
+- 2026-10-01-tencent-leases-100-000-ai-chips-from-oracle-in-7b-deal
 - 2026-08-16-bond-traders-flag-70b-of-off-balance-sheet-backstops-behind
-- 2026-10-01-tencent-leases-100-000-ai-chips-from-oracle-in-a-7b-deal-reo
-- 2026-08-12-tencent-posts-ai-capex-surge-65-while-defending-returns
 embedding_id: 2026-10-12-tencent-reportedly-steers-bond-proceeds-toward-ai-chips-and
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Bloomberg reported that Tencent told investors proceeds from a roughly $5 billio
 
 **Entities:** [[Tencent]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-09-07-tencent-restructures-bilibili-stake-into-debt-as-it-funds-ai]] · [[2026-08-16-bond-traders-flag-70b-of-off-balance-sheet-backstops-behind]] · [[2026-10-01-tencent-leases-100-000-ai-chips-from-oracle-in-a-7b-deal-reo]] · [[2026-08-12-tencent-posts-ai-capex-surge-65-while-defending-returns]]
+**Related:** [[2026-10-14-tencent-raises-5-7b-as-ai-investments-accelerate]] · [[2026-09-07-tencent-restructures-bilibili-stake-into-debt-as-it-funds-ai]] · [[2026-10-01-tencent-leases-100-000-ai-chips-from-oracle-in-7b-deal]] · [[2026-08-16-bond-traders-flag-70b-of-off-balance-sheet-backstops-behind]]
 <!-- graph:end -->

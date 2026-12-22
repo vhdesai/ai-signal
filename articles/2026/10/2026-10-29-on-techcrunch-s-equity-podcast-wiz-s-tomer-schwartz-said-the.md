@@ -22,8 +22,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-22-ai-assisted-discovery-of-critical-php-flaws-triggers-broad-p
-- 2026-10-21-october-22-2026-wsj-pro-cybersecurity
 - 2026-10-22-ai-assisted-analysis-surfaced-a-critical-php-vulnerability-w
 - 2026-10-23-security-leaders-warn-of-faster-flaw-discovery
 - 2026-05-25-everyone-is-navigating-ai-security-in-real-time-even-google
@@ -40,5 +38,5 @@ On TechCrunch's Equity podcast, Wiz's Tomer Schwartz said the team could not hav
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-10-22-ai-assisted-discovery-of-critical-php-flaws-triggers-broad-p]] · [[2026-10-21-october-22-2026-wsj-pro-cybersecurity]] · [[2026-10-22-ai-assisted-analysis-surfaced-a-critical-php-vulnerability-w]] · [[2026-10-23-security-leaders-warn-of-faster-flaw-discovery]] · [[2026-05-25-everyone-is-navigating-ai-security-in-real-time-even-google]]
+**Related:** [[2026-10-22-ai-assisted-analysis-surfaced-a-critical-php-vulnerability-w]] · [[2026-10-23-security-leaders-warn-of-faster-flaw-discovery]] · [[2026-05-25-everyone-is-navigating-ai-security-in-real-time-even-google]]
 <!-- graph:end -->

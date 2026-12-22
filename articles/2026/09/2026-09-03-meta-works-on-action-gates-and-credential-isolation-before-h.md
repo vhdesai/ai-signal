@@ -32,8 +32,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-03-meta-tests-safeguards-to-keep-its-upcoming-hatch-ai-agent-fr
 - 2026-08-24-meta-plans-ai-agent-platform-hatch-launch-in-coming-weeks-ne
+- 2026-10-29-content-owners-close-the-open-web-to-ai-as-reddit-gates-acce
 - 2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand
-- 2026-11-25-november-25-2026-the-decoder
 embedding_id: 2026-09-03-meta-works-on-action-gates-and-credential-isolation-before-h
 event_name: ''
 ---
@@ -47,5 +47,5 @@ The Information reports that internal testing exposed undesirable behavior in Me
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[DeepSeek]] · [[Huawei]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]] · [[Snowflake]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-03-meta-tests-safeguards-to-keep-its-upcoming-hatch-ai-agent-fr]] · [[2026-08-24-meta-plans-ai-agent-platform-hatch-launch-in-coming-weeks-ne]] · [[2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand]] · [[2026-11-25-november-25-2026-the-decoder]]
+**Related:** [[2026-09-03-meta-tests-safeguards-to-keep-its-upcoming-hatch-ai-agent-fr]] · [[2026-08-24-meta-plans-ai-agent-platform-hatch-launch-in-coming-weeks-ne]] · [[2026-10-29-content-owners-close-the-open-web-to-ai-as-reddit-gates-acce]] · [[2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand]]
 <!-- graph:end -->

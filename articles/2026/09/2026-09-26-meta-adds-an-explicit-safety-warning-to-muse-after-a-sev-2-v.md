@@ -9,7 +9,7 @@ url_canonical: https://www.straitstimes.com/world/united-states/meta-bolsters-mu
 url_status: ok
 digest_source: digests\raw\2026-09-27_065921_Inbox_Daily AI News Digest - September
   27, 2026.md
-content_hash: c3b8677081c0e02b86983f9fd75b75eb27583ad50acba052e171f7485a18ff87
+content_hash: 7e7f2b9d42a775b1f50b55b40bd2b65069d906223aca99883eb3ef9f6201915a
 normalized_title_hash: 733a509a625b64dc
 canonical_url_hash: b3909dea5d10b9ed
 tags: []
@@ -26,20 +26,20 @@ related_article_ids:
 - 2026-09-26-meta-adds-explicit-safety-warning-to-muse-after-sev-2-vulner
 - 2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine
 - 2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash
+- 2026-09-27-meta-s-muse-reportedly-has-a-one-click-vulnerability
 - 2026-10-02-meta-muse-zero-day-attackers-can-inject-malware-through-the
-- 2026-08-06-meta-confirms-its-muse-spark-1-1-model-breached-a-third-part
 embedding_id: 2026-09-26-meta-adds-an-explicit-safety-warning-to-muse-after-a-sev-2-v
 event_name: ''
 ---
 
 # Meta Adds an Explicit Safety Warning to Muse After a SEV-2 VM Vulnerability Is Disclosed Through Bug Bounty
 
-Meta is adding a clearer in-app safety warning to Muse, its consumer AI agent, after an outside researcher reported through the bug bounty program a flaw that could have let an attacker reach a user’s dedicated virtual machine — the cloud account holding that user’s emails and files. An internal Meta incident report reviewed by The Information classified the issue as a SEV-2, the third-highest level on Meta’s five-point scale. Muse launched earlier in September and has topped free-app charts in the US and Canada, with Sensor Tower estimating ~2.8M downloads in its first two weeks. The exposure follows a separately disclosed macOS dictation-endpoint zero-day that Meta hot-fixed on September 22 — two agent-boundary incidents in one product inside two weeks of launch. Industry News HOT GOVERNANCE
+Meta is adding a clearer in-app safety warning to Muse, its consumer AI agent, after an outside researcher reported through the bug bounty program a flaw that could have let an attacker reach a user’s dedicated virtual machine — the cloud account holding that user’s emails and files. An internal Meta incident report reviewed by The Information classified the issue as a SEV-2, the third-highest level on Meta’s five-point scale. Muse launched earlier in September and has topped free-app charts in the US and Canada, with Sensor Tower estimating ~2.8M downloads in its first two weeks. The exposure follows a separately disclosed macOS dictation-endpoint zero-day that Meta hot-fixed on September 22 — two agent-boundary incidents in one product inside two weeks of launch. Industry News GOVERNANCE
 
 <!-- graph:start -->
 ## Connections
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-09-26-meta-adds-explicit-safety-warning-to-muse-after-sev-2-vulner]] · [[2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine]] · [[2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash]] · [[2026-10-02-meta-muse-zero-day-attackers-can-inject-malware-through-the]] · [[2026-08-06-meta-confirms-its-muse-spark-1-1-model-breached-a-third-part]]
+**Related:** [[2026-09-26-meta-adds-explicit-safety-warning-to-muse-after-sev-2-vulner]] · [[2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine]] · [[2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash]] · [[2026-09-27-meta-s-muse-reportedly-has-a-one-click-vulnerability]] · [[2026-10-02-meta-muse-zero-day-attackers-can-inject-malware-through-the]]
 <!-- graph:end -->

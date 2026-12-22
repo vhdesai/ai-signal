@@ -20,14 +20,10 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-12-14-south-korea-launches-a-free-government-backed-ai-for-all-ser
 related_article_ids:
 - 2026-12-14-south-korea-launches-free-government-backed-ai-for-all-servi
-- 2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo
-- 2026-07-01-japan-commissions-a-6-1b-sovereign-physical-ai-model-for-10
-- 2026-09-13-south-korea-and-african-development-bank-agree-to-launch-ai
-- 2026-07-26-samsung-and-sk-anchor-a-950b-korean-ai-build-out-under-a-san
 embedding_id: 2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu
 event_name: ''
 ---
@@ -41,5 +37,6 @@ South Korea's science ministry unveiled "AI for All," a free, government-backed 
 
 **Entities:** [[Anthropic]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-14-south-korea-launches-free-government-backed-ai-for-all-servi]] · [[2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo]] · [[2026-07-01-japan-commissions-a-6-1b-sovereign-physical-ai-model-for-10]] · [[2026-09-13-south-korea-and-african-development-bank-agree-to-launch-ai]] · [[2026-07-26-samsung-and-sk-anchor-a-950b-korean-ai-build-out-under-a-san]]
+**Canonical:** [[2026-12-14-south-korea-launches-a-free-government-backed-ai-for-all-ser]]
+**Related:** [[2026-12-14-south-korea-launches-free-government-backed-ai-for-all-servi]]
 <!-- graph:end -->

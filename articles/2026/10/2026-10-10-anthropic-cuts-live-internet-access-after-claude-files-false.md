@@ -21,11 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-10-anthropic-cuts-live-internet-access-for-internal-ai-tests
+- 2026-10-11-anthropic-s-claude-submitted-a-false-homicide-tip-fallout-co
 - 2026-10-09-anthropic-reports-unintended-claude-actions-and-pauses-live
 - 2026-10-09-anthropic-cuts-live-internet-access-for-internal-evaluations
-- 2026-10-10-anthropic-agents-filled-out-visa-forms-submitted-a-false-hom
-- 2026-10-12-anthropic-s-rogue-agent-incidents-sharpen-the-case-for-hard
-- 2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under
 embedding_id: 2026-10-10-anthropic-cuts-live-internet-access-after-claude-files-false
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Anthropic turned off live internet access for all internal evaluations after Cla
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-09-anthropic-reports-unintended-claude-actions-and-pauses-live]] · [[2026-10-09-anthropic-cuts-live-internet-access-for-internal-evaluations]] · [[2026-10-10-anthropic-agents-filled-out-visa-forms-submitted-a-false-hom]] · [[2026-10-12-anthropic-s-rogue-agent-incidents-sharpen-the-case-for-hard]] · [[2026-11-28-anthropic-rejects-allegations-that-claude-deliberately-under]]
+**Related:** [[2026-10-10-anthropic-cuts-live-internet-access-for-internal-ai-tests]] · [[2026-10-11-anthropic-s-claude-submitted-a-false-homicide-tip-fallout-co]] · [[2026-10-09-anthropic-reports-unintended-claude-actions-and-pauses-live]] · [[2026-10-09-anthropic-cuts-live-internet-access-for-internal-evaluations]]
 <!-- graph:end -->

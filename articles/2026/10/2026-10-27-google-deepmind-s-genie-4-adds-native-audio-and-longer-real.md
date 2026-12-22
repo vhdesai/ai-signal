@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-27-google-deepmind-s-genie-4-adds-richer-world-simulation-with
 - 2026-10-27-genie-4-a-new-generation-of-world-simulation
 - 2026-05-20-hot-google-genie-3-street-view-walkable-ai-generated-worlds
 - 2026-05-19-google-s-genie-world-model-can-now-simulate-real-streets-usi
-- 2026-08-09-bytedance-introduces-seedrealtime-native-audio-visual-full-d
 embedding_id: 2026-10-27-google-deepmind-s-genie-4-adds-native-audio-and-longer-real
 event_name: ''
 ---
@@ -39,5 +39,5 @@ TechCrunch reports Genie 4 extends scene consistency and adds native audio and r
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-27-genie-4-a-new-generation-of-world-simulation]] · [[2026-05-20-hot-google-genie-3-street-view-walkable-ai-generated-worlds]] · [[2026-05-19-google-s-genie-world-model-can-now-simulate-real-streets-usi]] · [[2026-08-09-bytedance-introduces-seedrealtime-native-audio-visual-full-d]]
+**Related:** [[2026-10-27-google-deepmind-s-genie-4-adds-richer-world-simulation-with]] · [[2026-10-27-genie-4-a-new-generation-of-world-simulation]] · [[2026-05-20-hot-google-genie-3-street-view-walkable-ai-generated-worlds]] · [[2026-05-19-google-s-genie-world-model-can-now-simulate-real-streets-usi]]
 <!-- graph:end -->

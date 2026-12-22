@@ -24,8 +24,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original
 - 2026-11-01-citing-the-financial-times-and-the-wall-street-journal-techc
-- 2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat
 embedding_id: 2026-11-06-openai-raises-11-billion-at-a-1-25-trillion-valuation-well-b
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Citing Bloomberg, TechCrunch reports that OpenAI has closed the first $11 billio
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-01-citing-the-financial-times-and-the-wall-street-journal-techc]] · [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]]
+**Related:** [[2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original]] · [[2026-11-01-citing-the-financial-times-and-the-wall-street-journal-techc]]
 <!-- graph:end -->

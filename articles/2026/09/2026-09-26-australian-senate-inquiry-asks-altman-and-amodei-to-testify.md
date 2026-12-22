@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-27-australia-summons-openai-and-anthropic-ceos-to-senate-ai-inq
 - 2026-09-28-anthropic-declines-australian-senate-inquiry-appearance-altm
 - 2026-09-27-australia-summons-openai-and-anthropic-ceos-to-a-senate-ai-i
+- 2026-09-27-australia-summons-openai-and-anthropic-ceos-to-senate-ai-inq
 - 2026-09-27-australian-senate-calls-altman-and-amodei-to-testify-after-m
 embedding_id: 2026-09-26-australian-senate-inquiry-asks-altman-and-amodei-to-testify
 event_name: ''
@@ -39,5 +39,5 @@ The heads of OpenAI and Anthropic have reportedly been asked to appear before an
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-27-australia-summons-openai-and-anthropic-ceos-to-senate-ai-inq]] · [[2026-09-28-anthropic-declines-australian-senate-inquiry-appearance-altm]] · [[2026-09-27-australia-summons-openai-and-anthropic-ceos-to-a-senate-ai-i]] · [[2026-09-27-australian-senate-calls-altman-and-amodei-to-testify-after-m]]
+**Related:** [[2026-09-28-anthropic-declines-australian-senate-inquiry-appearance-altm]] · [[2026-09-27-australia-summons-openai-and-anthropic-ceos-to-a-senate-ai-i]] · [[2026-09-27-australia-summons-openai-and-anthropic-ceos-to-senate-ai-inq]] · [[2026-09-27-australian-senate-calls-altman-and-amodei-to-testify-after-m]]
 <!-- graph:end -->

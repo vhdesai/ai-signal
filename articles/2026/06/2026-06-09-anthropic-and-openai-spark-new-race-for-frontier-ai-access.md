@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-09-axios-anthropic-and-openai-spark-new-race-for-frontier-ai-ac
+- 2026-09-28-anthropic-investor-ai-firms-are-inflating-risks-to-influence
 - 2026-05-29-anthropic-s-valuation-leap-intensifies-the-frontier-ai-ipo-r
-- 2026-06-28-washington-capital-compute-now-set-the-ceiling-on-ai
 - 2026-05-26-tech-titans-prepare-for-blockbuster-ipos-in-a-new-front-of-t
-- 2026-07-25-openai-and-anthropic-wealth-could-reshape-philanthropy-after
+- 2026-09-19-reuters-exclusive-anthropic-considers-releasing-new-ai-model
 embedding_id: 2026-06-09-anthropic-and-openai-spark-new-race-for-frontier-ai-access
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Axios framed simultaneous IPO filings and model releases as igniting a new race 
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-06-09-axios-anthropic-and-openai-spark-new-race-for-frontier-ai-ac]] · [[2026-05-29-anthropic-s-valuation-leap-intensifies-the-frontier-ai-ipo-r]] · [[2026-06-28-washington-capital-compute-now-set-the-ceiling-on-ai]] · [[2026-05-26-tech-titans-prepare-for-blockbuster-ipos-in-a-new-front-of-t]] · [[2026-07-25-openai-and-anthropic-wealth-could-reshape-philanthropy-after]]
+**Related:** [[2026-06-09-axios-anthropic-and-openai-spark-new-race-for-frontier-ai-ac]] · [[2026-09-28-anthropic-investor-ai-firms-are-inflating-risks-to-influence]] · [[2026-05-29-anthropic-s-valuation-leap-intensifies-the-frontier-ai-ipo-r]] · [[2026-05-26-tech-titans-prepare-for-blockbuster-ipos-in-a-new-front-of-t]] · [[2026-09-19-reuters-exclusive-anthropic-considers-releasing-new-ai-model]]
 <!-- graph:end -->

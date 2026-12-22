@@ -22,8 +22,8 @@ related_article_ids:
 - 2026-07-17-pro-ai-and-ai-safety-groups-prepare-for-midterm-policy-fight
 - 2026-07-22-anthropic-doubles-midterm-spending-to-push-ai-regulation
 - 2026-07-17-pro-ai-and-ai-safety-groups-prepare-major-midterm-spending
+- 2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli
 - 2026-05-12-openai-s-50b-infrastructure-commitment-triggers-u-s-senate-s
-- 2026-08-17-wsj-says-big-tech-s-ai-spending-is-3-trillion-higher-than-it
 embedding_id: 2026-05-01-ai-regulation-proxy-war-crypto-investor-spends-3-5m-backing
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Ripple Labs investor and executive Chris Larsen plans to spend $3.5 million to s
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-17-pro-ai-and-ai-safety-groups-prepare-for-midterm-policy-fight]] · [[2026-07-22-anthropic-doubles-midterm-spending-to-push-ai-regulation]] · [[2026-07-17-pro-ai-and-ai-safety-groups-prepare-major-midterm-spending]] · [[2026-05-12-openai-s-50b-infrastructure-commitment-triggers-u-s-senate-s]] · [[2026-08-17-wsj-says-big-tech-s-ai-spending-is-3-trillion-higher-than-it]]
+**Related:** [[2026-07-17-pro-ai-and-ai-safety-groups-prepare-for-midterm-policy-fight]] · [[2026-07-22-anthropic-doubles-midterm-spending-to-push-ai-regulation]] · [[2026-07-17-pro-ai-and-ai-safety-groups-prepare-major-midterm-spending]] · [[2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli]] · [[2026-05-12-openai-s-50b-infrastructure-commitment-triggers-u-s-senate-s]]
 <!-- graph:end -->

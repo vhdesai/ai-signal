@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-14-georgia-tech-and-emory-invest-1b-in-ai-research-and-workforc
 - 2026-08-03-19-georgia-tech-to-lead-national-cloud-lab-for-advanced-manu
 - 2026-08-23-google-and-microsoft-race-to-wire-us-schools-with-ai
-- 2026-08-24-georgia-tech-ai-governance-through-a-visiting-scholar-s-lens
 embedding_id: 2026-10-08-georgia-tech-and-emory-invest-more-than-1b-in-ai-to-drive-st
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Georgia Tech and Emory report AI commitments exceeding $1 billion combined. The 
 
 **Entities:** [[Oracle]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-03-19-georgia-tech-to-lead-national-cloud-lab-for-advanced-manu]] · [[2026-08-23-google-and-microsoft-race-to-wire-us-schools-with-ai]] · [[2026-08-24-georgia-tech-ai-governance-through-a-visiting-scholar-s-lens]]
+**Related:** [[2026-10-14-georgia-tech-and-emory-invest-1b-in-ai-research-and-workforc]] · [[2026-08-03-19-georgia-tech-to-lead-national-cloud-lab-for-advanced-manu]] · [[2026-08-23-google-and-microsoft-race-to-wire-us-schools-with-ai]]
 <!-- graph:end -->

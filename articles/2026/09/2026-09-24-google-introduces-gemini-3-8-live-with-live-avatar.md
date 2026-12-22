@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-28-google-ships-gemini-3-8-live-with-a-face-on-camera-live-avat
 - 2026-09-25-google-makes-gemini-3-8-live-generally-available-with-live-a
 - 2026-09-15-google-deepmind-releases-gemini-3-8-live-and-3-8-live-extend
 - 2026-04-01-google-deepmind-unveiled-gemini-3-1-featuring-simultaneous-v
-- 2026-04-02-google-deepmind-released-gemini-3-1-flash-live-in-march-desc
 embedding_id: 2026-09-24-google-introduces-gemini-3-8-live-with-live-avatar
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Gemini 3.8 Live adds a real-time on-screen avatar that speaks with the user in s
 
 **Entities:** [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-25-google-makes-gemini-3-8-live-generally-available-with-live-a]] · [[2026-09-15-google-deepmind-releases-gemini-3-8-live-and-3-8-live-extend]] · [[2026-04-01-google-deepmind-unveiled-gemini-3-1-featuring-simultaneous-v]] · [[2026-04-02-google-deepmind-released-gemini-3-1-flash-live-in-march-desc]]
+**Related:** [[2026-09-28-google-ships-gemini-3-8-live-with-a-face-on-camera-live-avat]] · [[2026-09-25-google-makes-gemini-3-8-live-generally-available-with-live-a]] · [[2026-09-15-google-deepmind-releases-gemini-3-8-live-and-3-8-live-extend]] · [[2026-04-01-google-deepmind-unveiled-gemini-3-1-featuring-simultaneous-v]]
 <!-- graph:end -->

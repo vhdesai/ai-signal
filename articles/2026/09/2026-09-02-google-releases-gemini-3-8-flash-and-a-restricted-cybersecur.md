@@ -19,11 +19,10 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe
 related_article_ids:
 - 2026-09-02-google-ships-gemini-3-8-flash-to-general-availability-plus-a
-- 2026-09-02-hot-google-deepmind-launches-gemini-3-8-flash-and-gemini-3-8
 - 2026-05-26-google-makes-gemini-3-5-flash-generally-available-at-1-50-9
 embedding_id: 2026-09-02-google-releases-gemini-3-8-flash-and-a-restricted-cybersecur
 event_name: ''
@@ -38,5 +37,6 @@ Google introduced Gemini 3.8 Flash, its third Flash release in six weeks, alongs
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-02-google-ships-gemini-3-8-flash-to-general-availability-plus-a]] · [[2026-09-02-hot-google-deepmind-launches-gemini-3-8-flash-and-gemini-3-8]] · [[2026-05-26-google-makes-gemini-3-5-flash-generally-available-at-1-50-9]]
+**Canonical:** [[2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe]]
+**Related:** [[2026-09-02-google-ships-gemini-3-8-flash-to-general-availability-plus-a]] · [[2026-05-26-google-makes-gemini-3-5-flash-generally-available-at-1-50-9]]
 <!-- graph:end -->

@@ -31,7 +31,7 @@ related_article_ids:
 - 2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac
 - 2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl
 - 2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-models
-- 2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des
+- 2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-ai-mode
 embedding_id: 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
 event_name: ''
 ---
@@ -45,5 +45,5 @@ Researchers at MIT CSAIL and Carnegie Mellon's Machine Learning Department use l
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[DeepSeek]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]] · [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]] · [[2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-models]] · [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des]]
+**Related:** [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]] · [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]] · [[2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-models]] · [[2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-ai-mode]]
 <!-- graph:end -->

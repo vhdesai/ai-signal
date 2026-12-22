@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-07-09_083415_Inbox_Fw Daily AI News Digest - July
   9, 2026.md
-content_hash: ded93613f14be805a397983c7b0e754644b9e537d0bb5cd80fc1e8633f7c8a30
+content_hash: 78ceae46f6e154b42220e8292073810573c4648e2e11f7a0905c6e4fdf5d5350
 normalized_title_hash: 5ca6941c2f6da1a6
 canonical_url_hash: ''
 tags: []
@@ -29,7 +29,7 @@ event_name: ''
 
 # Microsoft Quietly Replaces OpenAI/Anthropic with MAI Models in Excel and Outlook
 
-Tens of thousands of AI prompts per week in Excel and Outlook are now handled by Microsoft's in-house MAI models. AI chief Mustafa Suleyman's stated goal is to "reduce and ultimately eliminate" spend on Anthropic; MAI models are also available in GitHub Copilot. The shift signals widening strategic distance between Microsoft and its AI partners. Read at Bloomberg (via TNW) → <https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-mai-models-replace-openai-apps&data=05%7C02%7Cvdesai%40microsoft.com%7C4b3f51cd27a24692180708deddcf8673%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C639192080555803082%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=HuTFsUbdoRBiSnkWNeVUOhaioo42BiI1S1QhxhRFwrE%3D&reserved=0> Infrastructure BREAKING FUNDING
+Tens of thousands of AI prompts per week in Excel and Outlook are now handled by Microsoft's in-house MAI models. AI chief Mustafa Suleyman's stated goal is to "reduce and ultimately eliminate" spend on Anthropic; MAI models are also available in GitHub Copilot. The shift signals widening strategic distance between Microsoft and its AI partners. Read at Bloomberg (via TNW) → <https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-mai-models-replace-openai-apps&data=05%7C02%7Cvdesai%40microsoft.com%7C4b3f51cd27a24692180708deddcf8673%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C639192080555803082%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=HuTFsUbdoRBiSnkWNeVUOhaioo42BiI1S1QhxhRFwrE%3D&reserved=0> Infrastructure FUNDING
 
 <!-- graph:start -->
 ## Connections

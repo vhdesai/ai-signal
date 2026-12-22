@@ -21,7 +21,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-31-google-search-referrals-to-publishers-fell-34-as-ai-answers
 - 2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth
-- 2026-05-22-google-announces-biggest-search-overhaul-in-25-years-ai-driv
 embedding_id: 2026-12-10-french-wikipedia-traffic-falls-26-in-2026-as-users-turn-to-a
 event_name: ''
 ---
@@ -34,5 +33,5 @@ Human visits to French-language Wikipedia pages fell more than 26% between Janua
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-31-google-search-referrals-to-publishers-fell-34-as-ai-answers]] · [[2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth]] · [[2026-05-22-google-announces-biggest-search-overhaul-in-25-years-ai-driv]]
+**Related:** [[2026-07-31-google-search-referrals-to-publishers-fell-34-as-ai-answers]] · [[2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth]]
 <!-- graph:end -->

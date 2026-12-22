@@ -3,14 +3,14 @@ article_id: 2026-08-04-mit-benefits-of-medical-ai-assistance-vary-sharply-by-use
 title: 'MIT: benefits of medical AI assistance vary sharply by user expertise'
 date: '2026-08-04'
 source: MIT News · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://news.mit.edu/2026/medical-ai-assistance-benefits-vary-based-on-user-expertise-0804
+url_canonical: https://news.mit.edu/2026/medical-ai-assistance-benefits-vary-based-on-user-expertise-0804
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 8abf8b99e5094bf94a3b791da0e7342ee872712f7b54fe464374f6ddb4c056b7
 normalized_title_hash: dcc14f012d74be4c
-canonical_url_hash: ''
+canonical_url_hash: 5926ba0167f60987
 tags:
 - Hot
 entities: []

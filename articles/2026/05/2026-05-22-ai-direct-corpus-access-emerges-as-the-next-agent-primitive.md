@@ -2,7 +2,7 @@
 article_id: 2026-05-22-ai-direct-corpus-access-emerges-as-the-next-agent-primitive
 title: AI direct-corpus access emerges as the next agent primitive
 date: '2026-05-22'
-source: 'Source: VentureBeat'
+source: VentureBeat
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-05-22-direct-code-interpreters-outperform-vector-search-for-comple
 - 2026-05-22-direct-corpus-interaction-dci-agents-outperform-vector-rag-b
 - 2026-09-25-venturebeat-ai-agents-route-around-blocks-but-few-organizati
-- 2026-09-10-openai-opens-the-codex-harness-to-developers-via-the-agents
+- 2026-08-28-venturebeat-outlines-a-three-layer-security-model-for-autono
 embedding_id: 2026-05-22-ai-direct-corpus-access-emerges-as-the-next-agent-primitive
 event_name: ''
 ---
@@ -38,5 +38,5 @@ VentureBeat published an analysis arguing AI agents need terminal-level corpus a
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-26-venturebeat-ai-agents-expose-a-gap-between-data-access-and-s]] · [[2026-05-22-direct-code-interpreters-outperform-vector-search-for-comple]] · [[2026-05-22-direct-corpus-interaction-dci-agents-outperform-vector-rag-b]] · [[2026-09-25-venturebeat-ai-agents-route-around-blocks-but-few-organizati]] · [[2026-09-10-openai-opens-the-codex-harness-to-developers-via-the-agents]]
+**Related:** [[2026-09-26-venturebeat-ai-agents-expose-a-gap-between-data-access-and-s]] · [[2026-05-22-direct-code-interpreters-outperform-vector-search-for-comple]] · [[2026-05-22-direct-corpus-interaction-dci-agents-outperform-vector-rag-b]] · [[2026-09-25-venturebeat-ai-agents-route-around-blocks-but-few-organizati]] · [[2026-08-28-venturebeat-outlines-a-three-layer-security-model-for-autono]]
 <!-- graph:end -->

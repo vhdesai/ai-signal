@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-claude-adds-quick-write-dictation-for-almost-any-desktop-app
 - 2026-07-23-anthropic-updates-claude-voice-mode-with-more-capable-models
 - 2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c
 - 2026-04-20-new-claude-for-word-add-in-launches-for-microsoft-365
-- 2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and
 embedding_id: 2026-12-17-claude-adds-system-wide-dictation-live-translation-and-broad
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic's new "quick write" tool lets desktop users dictate text into almost a
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-23-anthropic-updates-claude-voice-mode-with-more-capable-models]] · [[2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c]] · [[2026-04-20-new-claude-for-word-add-in-launches-for-microsoft-365]] · [[2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and]]
+**Related:** [[2026-12-17-claude-adds-quick-write-dictation-for-almost-any-desktop-app]] · [[2026-07-23-anthropic-updates-claude-voice-mode-with-more-capable-models]] · [[2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c]] · [[2026-04-20-new-claude-for-word-add-in-launches-for-microsoft-365]]
 <!-- graph:end -->

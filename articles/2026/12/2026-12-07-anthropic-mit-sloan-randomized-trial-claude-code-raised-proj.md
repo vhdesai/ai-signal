@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-07-anthropic-randomized-trial-free-claude-code-access-led-socia
+- 2026-12-07-randomized-trial-claude-code-led-social-scientists-to-start
+- 2026-12-14-anthropic-survey-of-490-000-claude-users-safety-is-the-top-r
 - 2026-05-15-in-an-unusual-moment-of-transparency-anthropic-publicly-ackn
-- 2026-12-17-anthropic-publishes-claude-conjectures-and-offers-up-to-100
-- 2026-08-28-anthropic-reports-automated-researchers-can-mitigate-alignme
 embedding_id: 2026-12-07-anthropic-mit-sloan-randomized-trial-claude-code-raised-proj
 event_name: ''
 ---
@@ -38,5 +38,5 @@ In a randomized trial, 400 social-science researchers got Claude Code access and
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-07-anthropic-randomized-trial-free-claude-code-access-led-socia]] · [[2026-05-15-in-an-unusual-moment-of-transparency-anthropic-publicly-ackn]] · [[2026-12-17-anthropic-publishes-claude-conjectures-and-offers-up-to-100]] · [[2026-08-28-anthropic-reports-automated-researchers-can-mitigate-alignme]]
+**Related:** [[2026-12-07-anthropic-randomized-trial-free-claude-code-access-led-socia]] · [[2026-12-07-randomized-trial-claude-code-led-social-scientists-to-start]] · [[2026-12-14-anthropic-survey-of-490-000-claude-users-safety-is-the-top-r]] · [[2026-05-15-in-an-unusual-moment-of-transparency-anthropic-publicly-ackn]]
 <!-- graph:end -->

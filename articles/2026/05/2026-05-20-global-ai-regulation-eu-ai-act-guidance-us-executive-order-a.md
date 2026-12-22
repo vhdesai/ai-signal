@@ -4,14 +4,14 @@ title: 'Global AI regulation: EU AI Act guidance, US Executive Order, and China'
   new standards'
 date: '2026-05-20'
 source: CIO Dive · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.ciodive.com/topic/ai-regulation/
+url_canonical: https://www.ciodive.com/topic/ai-regulation/
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 537bbf3e27e8dc284acb2881d24645351b9a144f4d39a8c869131ab64541b8d4
 normalized_title_hash: f2cdfd60e2ce6b40
-canonical_url_hash: ''
+canonical_url_hash: b686e5ec127f89f8
 tags:
 - New
 entities:

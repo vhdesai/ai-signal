@@ -21,8 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-11-applied-intuition-in-talks-to-raise-1-5b-at-about-30b-valuat
 - 2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for
-- 2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing
 embedding_id: 2026-12-01-aries-secures-500-million-for-ai-led-software-acquisitions
 event_name: ''
 ---
@@ -35,5 +35,5 @@ event_name: ''
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for]] · [[2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing]]
+**Related:** [[2026-11-11-applied-intuition-in-talks-to-raise-1-5b-at-about-30b-valuat]] · [[2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for]]
 <!-- graph:end -->

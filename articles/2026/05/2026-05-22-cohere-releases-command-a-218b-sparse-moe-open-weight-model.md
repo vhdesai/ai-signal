@@ -29,8 +29,8 @@ related_article_ids:
 - 2026-05-23-cohere-s-command-a-is-a-218-billion-parameter-sparse-mixture
 - 2026-05-21-cohere-ships-command-a-218b-sparse-moe-for-agentic-workloads
 - 2026-05-20-cohere-ships-command-a-first-apache-2-0-open-model-with-loss
+- 2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-laptop-sized
 - 2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and
-- 2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p
 embedding_id: 2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Cohere released Command A+, a 218 billion parameter sparse mixture-of-experts mo
 
 **Entities:** [[Anthropic]] · [[Cohere]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-23-cohere-s-command-a-is-a-218-billion-parameter-sparse-mixture]] · [[2026-05-21-cohere-ships-command-a-218b-sparse-moe-for-agentic-workloads]] · [[2026-05-20-cohere-ships-command-a-first-apache-2-0-open-model-with-loss]] · [[2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and]] · [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p]]
+**Related:** [[2026-05-23-cohere-s-command-a-is-a-218-billion-parameter-sparse-mixture]] · [[2026-05-21-cohere-ships-command-a-218b-sparse-moe-for-agentic-workloads]] · [[2026-05-20-cohere-ships-command-a-first-apache-2-0-open-model-with-loss]] · [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-laptop-sized]] · [[2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and]]
 <!-- graph:end -->

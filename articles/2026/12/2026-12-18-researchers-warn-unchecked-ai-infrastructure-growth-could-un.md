@@ -44,8 +44,8 @@ related_article_ids:
 - 2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl
 - 2026-05-02-companies-nvidia-google-deepmind-openai-anthropic-mistral-cu
 - 2026-09-07-ai-data-center-water-consumption-returns-as-an-infrastructur
-- 2026-08-11-daily-ai-news-digest-august-11-2026
 - 2026-08-10-ai-data-center-backlash-hardens-into-a-bipartisan-us-politic
+- 2026-07-11-nvidia-remains-central-to-ai-infrastructure-demand-for-gpus
 embedding_id: 2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un
 event_name: ''
 ---
@@ -59,5 +59,5 @@ An IIASA-led commentary in Nature Climate Change calls for managing AI data-cent
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl]] · [[2026-05-02-companies-nvidia-google-deepmind-openai-anthropic-mistral-cu]] · [[2026-09-07-ai-data-center-water-consumption-returns-as-an-infrastructur]] · [[2026-08-11-daily-ai-news-digest-august-11-2026]] · [[2026-08-10-ai-data-center-backlash-hardens-into-a-bipartisan-us-politic]]
+**Related:** [[2026-11-29-new-rocket-reporting-reinforces-the-need-for-ai-tool-exit-pl]] · [[2026-05-02-companies-nvidia-google-deepmind-openai-anthropic-mistral-cu]] · [[2026-09-07-ai-data-center-water-consumption-returns-as-an-infrastructur]] · [[2026-08-10-ai-data-center-backlash-hardens-into-a-bipartisan-us-politic]] · [[2026-07-11-nvidia-remains-central-to-ai-infrastructure-demand-for-gpus]]
 <!-- graph:end -->

@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-22-stanford-hai-s-2026-ai-index-the-most-comprehensive-annual-a
-- 2026-05-24-stanford-hai-publishes-the-2026-ai-index-capability-is-not-p
 - 2026-05-26-stanford-2026-ai-index-u-s-china-performance-gap-narrows-to
+- 2026-05-24-stanford-hai-publishes-the-2026-ai-index-capability-is-not-p
 - 2026-05-22-stanford-hai-releases-2026-ai-index-u-s-china-performance-ga
 embedding_id: 2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at
 event_name: ''
@@ -37,5 +37,5 @@ Stanford HAI's 400-page 2026 AI Index documented a field at a critical inflectio
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-05-22-stanford-hai-s-2026-ai-index-the-most-comprehensive-annual-a]] · [[2026-05-24-stanford-hai-publishes-the-2026-ai-index-capability-is-not-p]] · [[2026-05-26-stanford-2026-ai-index-u-s-china-performance-gap-narrows-to]] · [[2026-05-22-stanford-hai-releases-2026-ai-index-u-s-china-performance-ga]]
+**Related:** [[2026-05-22-stanford-hai-s-2026-ai-index-the-most-comprehensive-annual-a]] · [[2026-05-26-stanford-2026-ai-index-u-s-china-performance-gap-narrows-to]] · [[2026-05-24-stanford-hai-publishes-the-2026-ai-index-capability-is-not-p]] · [[2026-05-22-stanford-hai-releases-2026-ai-index-u-s-china-performance-ga]]
 <!-- graph:end -->

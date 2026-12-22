@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365
+- 2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365-in-mul
 - 2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot
-- 2026-09-12-microsoft-adds-xai-s-grok-models-to-the-copilot-lineup
 embedding_id: 2026-09-12-microsoft-begins-rolling-grok-models-into-copilot-for-fronti
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Microsoft started making SpaceXAI's Grok models available inside Copilot for Wor
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365]] · [[2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot]] · [[2026-09-12-microsoft-adds-xai-s-grok-models-to-the-copilot-lineup]]
+**Related:** [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365]] · [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365-in-mul]] · [[2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot]]
 <!-- graph:end -->

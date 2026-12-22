@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-15-gemini-s-computer-use-is-now-free-on-mac-a-day-after-openai
 - 2026-12-15-gemini-s-computer-use-goes-free-on-mac-as-meta-brings-muse-t
 - 2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own
 - 2026-04-16-google-released-a-fully-native-swift-app-for-macos-that-lets
-- 2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan
 embedding_id: 2026-12-15-gemini-computer-use-goes-free-on-mac-as-the-desktop-agent-ra
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google made Gemini's computer-use capability in its Mac app free for personal ac
 
 **Entities:** [[Apple]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-15-gemini-s-computer-use-goes-free-on-mac-as-meta-brings-muse-t]] · [[2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own]] · [[2026-04-16-google-released-a-fully-native-swift-app-for-macos-that-lets]] · [[2026-07-14-google-expands-gemini-in-chrome-to-uk-desktop-users-adds-nan]]
+**Related:** [[2026-12-15-gemini-s-computer-use-is-now-free-on-mac-a-day-after-openai]] · [[2026-12-15-gemini-s-computer-use-goes-free-on-mac-as-meta-brings-muse-t]] · [[2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own]] · [[2026-04-16-google-released-a-fully-native-swift-app-for-macos-that-lets]]
 <!-- graph:end -->

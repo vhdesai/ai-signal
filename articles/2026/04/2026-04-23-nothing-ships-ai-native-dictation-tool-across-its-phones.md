@@ -22,8 +22,8 @@ related_article_ids:
 - 2026-12-08-nothing-launches-199-ai-note-taking-earbuds-its-first-ai-pro
 - 2026-07-02-xai-launches-no-code-grok-voice-agent-builder
 - 2026-10-24-new-block-s-dessa-brings-full-duplex-voice-ai-onto-local-har
-- 2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p
-- 2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and
+- 2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-laptop-sized
+- 2026-12-17-claude-adds-quick-write-dictation-for-almost-any-desktop-app
 embedding_id: 2026-04-23-nothing-ships-ai-native-dictation-tool-across-its-phones
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Nothing launched an on-device dictation feature powered by a small speech-to-tex
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-08-nothing-launches-199-ai-note-taking-earbuds-its-first-ai-pro]] · [[2026-07-02-xai-launches-no-code-grok-voice-agent-builder]] · [[2026-10-24-new-block-s-dessa-brings-full-duplex-voice-ai-onto-local-har]] · [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p]] · [[2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and]]
+**Related:** [[2026-12-08-nothing-launches-199-ai-note-taking-earbuds-its-first-ai-pro]] · [[2026-07-02-xai-launches-no-code-grok-voice-agent-builder]] · [[2026-10-24-new-block-s-dessa-brings-full-duplex-voice-ai-onto-local-har]] · [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-laptop-sized]] · [[2026-12-17-claude-adds-quick-write-dictation-for-almost-any-desktop-app]]
 <!-- graph:end -->

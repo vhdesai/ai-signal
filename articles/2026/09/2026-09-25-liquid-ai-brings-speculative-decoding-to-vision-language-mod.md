@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13x-faster-dec
 - 2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13-faster-deco
 - 2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-for-faster-vision-lan
 - 2026-08-20-liquid-ai-releases-lfm2-5-dspark-draft-models-delivering-up
-- 2026-08-12-liquid-ai-releases-lfm2-5-vl-3b-for-on-device-vision-languag
 embedding_id: 2026-09-25-liquid-ai-brings-speculative-decoding-to-vision-language-mod
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Liquid AI released a 279.5M-parameter draft model that brings speculative decodi
 
 **Entities:** [[Apple]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13-faster-deco]] · [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-for-faster-vision-lan]] · [[2026-08-20-liquid-ai-releases-lfm2-5-dspark-draft-models-delivering-up]] · [[2026-08-12-liquid-ai-releases-lfm2-5-vl-3b-for-on-device-vision-languag]]
+**Related:** [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13x-faster-dec]] · [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13-faster-deco]] · [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-for-faster-vision-lan]] · [[2026-08-20-liquid-ai-releases-lfm2-5-dspark-draft-models-delivering-up]]
 <!-- graph:end -->

@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-25-meta-opens-early-access-program-for-new-muse-features
 - 2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain
 - 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
-- 2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions
+- 2026-09-26-meta-connect-ai-glasses-everywhere-and-muse-charm-keychain-g
 embedding_id: 2026-09-24-meta-connect-muse-gets-video-avatars-email-addresses-mac-con
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Mark Zuckerberg used Connect 2026 to reposition Meta squarely around Muse. Updat
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-meta-opens-early-access-program-for-new-muse-features]] · [[2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]]
+**Related:** [[2026-09-25-meta-opens-early-access-program-for-new-muse-features]] · [[2026-09-26-meta-connect-wrap-ai-glasses-everywhere-muse-charm-keychain]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-09-26-meta-connect-ai-glasses-everywhere-and-muse-charm-keychain-g]]
 <!-- graph:end -->

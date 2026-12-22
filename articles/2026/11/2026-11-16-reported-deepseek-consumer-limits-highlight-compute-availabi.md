@@ -24,6 +24,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-deepseek-reportedly-plans-pay-as-you-go-charges-for-heavy-us
 - 2026-07-12-openai-temporarily-lifts-gpt-5-6-sol-usage-limits-after-a-de
 - 2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a
 embedding_id: 2026-11-16-reported-deepseek-consumer-limits-highlight-compute-availabi
@@ -39,5 +40,5 @@ Source: BigGo Finance, reporting user accounts BigGo reports that DeepSeek’s f
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-07-12-openai-temporarily-lifts-gpt-5-6-sol-usage-limits-after-a-de]] · [[2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a]]
+**Related:** [[2026-12-21-deepseek-reportedly-plans-pay-as-you-go-charges-for-heavy-us]] · [[2026-07-12-openai-temporarily-lifts-gpt-5-6-sol-usage-limits-after-a-de]] · [[2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a]]
 <!-- graph:end -->

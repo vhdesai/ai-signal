@@ -18,13 +18,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-03-mistral-unveils-crashtral-a-physics-foundation-model-that-si
-- 2026-05-28-mistral-launches-mistral-for-industrial-engineering-with-air
-- 2026-12-09-mazda-and-openai-apply-astra-to-crash-safety-and-aerodynamic
-- 2026-05-22-mistral-ai-acquires-austrian-physics-ai-startup-emmi-ai-to-e
+dedupe_status: duplicate
+canonical_article_id: 2026-12-08-tcs-becomes-first-systems-integrator-for-mistral-s-crash-dyn
+related_article_ids: []
 embedding_id: 2026-12-08-tcs-becomes-first-systems-integrator-to-build-solutions-with
 event_name: ''
 ---
@@ -38,5 +34,5 @@ Tata Consultancy Services became the first systems integrator to build custom so
 
 **Entities:** [[Mistral]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-03-mistral-unveils-crashtral-a-physics-foundation-model-that-si]] · [[2026-05-28-mistral-launches-mistral-for-industrial-engineering-with-air]] · [[2026-12-09-mazda-and-openai-apply-astra-to-crash-safety-and-aerodynamic]] · [[2026-05-22-mistral-ai-acquires-austrian-physics-ai-startup-emmi-ai-to-e]]
+**Canonical:** [[2026-12-08-tcs-becomes-first-systems-integrator-for-mistral-s-crash-dyn]]
 <!-- graph:end -->

@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-22-gartner-ai-capabilities-outpacing-cost-savings-enterprise-sp
+- 2026-10-19-ai-spending-outpaces-value-and-workforce-preparation-gartner
 - 2026-07-31-gartner-agentic-ai-to-disrupt-234b-in-saas-spending
 - 2026-07-31-as-token-costs-mount-enterprise-leaders-revise-ai-plans
-- 2026-05-31-an-ai-affordability-reckoning-hits-enterprise-adopters
 embedding_id: 2026-08-22-gartner-ai-capabilities-will-outpace-cost-savings-enterprise
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Gartner predicts enterprise dependence on AI will keep costs rising exponentiall
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-22-gartner-ai-capabilities-outpacing-cost-savings-enterprise-sp]] · [[2026-07-31-gartner-agentic-ai-to-disrupt-234b-in-saas-spending]] · [[2026-07-31-as-token-costs-mount-enterprise-leaders-revise-ai-plans]] · [[2026-05-31-an-ai-affordability-reckoning-hits-enterprise-adopters]]
+**Related:** [[2026-08-22-gartner-ai-capabilities-outpacing-cost-savings-enterprise-sp]] · [[2026-10-19-ai-spending-outpaces-value-and-workforce-preparation-gartner]] · [[2026-07-31-gartner-agentic-ai-to-disrupt-234b-in-saas-spending]] · [[2026-07-31-as-token-costs-mount-enterprise-leaders-revise-ai-plans]]
 <!-- graph:end -->

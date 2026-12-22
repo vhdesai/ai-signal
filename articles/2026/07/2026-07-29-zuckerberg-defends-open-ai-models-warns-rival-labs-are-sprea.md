@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-08-10-zuckerberg-s-6-500-word-manifesto-argues-concentration-not-c
 - 2026-07-29-mark-zuckerberg-says-the-u-s-should-accelerate-ai-developmen
 - 2026-09-03-mark-zuckerberg-opposed-a-national-ai-regulator-in-a-private
+- 2026-10-10-meta-launched-muse-despite-disturbing-safety-concerns-futuri
 - 2026-12-11-open-weight-ai-safety-lags-its-adoption-as-ai-doom-prep-spre
-- 2026-08-10-zuckerberg-s-6-500-word-essay-argues-concentrated-control-is
 embedding_id: 2026-07-29-zuckerberg-defends-open-ai-models-warns-rival-labs-are-sprea
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Meta CEO Mark Zuckerberg used a pair of interviews ahead of the company's earnin
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-08-10-zuckerberg-s-6-500-word-manifesto-argues-concentration-not-c]] · [[2026-07-29-mark-zuckerberg-says-the-u-s-should-accelerate-ai-developmen]] · [[2026-09-03-mark-zuckerberg-opposed-a-national-ai-regulator-in-a-private]] · [[2026-12-11-open-weight-ai-safety-lags-its-adoption-as-ai-doom-prep-spre]] · [[2026-08-10-zuckerberg-s-6-500-word-essay-argues-concentrated-control-is]]
+**Related:** [[2026-08-10-zuckerberg-s-6-500-word-manifesto-argues-concentration-not-c]] · [[2026-07-29-mark-zuckerberg-says-the-u-s-should-accelerate-ai-developmen]] · [[2026-09-03-mark-zuckerberg-opposed-a-national-ai-regulator-in-a-private]] · [[2026-10-10-meta-launched-muse-despite-disturbing-safety-concerns-futuri]] · [[2026-12-11-open-weight-ai-safety-lags-its-adoption-as-ai-doom-prep-spre]]
 <!-- graph:end -->

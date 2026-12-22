@@ -22,10 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-funding-roundup-zainar-at-3-5b-ex-palantir-team-s-conduct-at
 - 2026-05-10-palantir-q1-2026-revenue-85-yoy-fy-guidance-raised-to-7-65b
 - 2026-08-05-palantir-posts-a-q2-2026-blowout-revenue-up-93-stock-surges
+- 2026-11-03-palantir-revenue-jumps-96-as-us-commercial-sales-overtake-go
 - 2026-10-08-ai-leaderboard-arena-nearly-doubles-to-3-1b-valuation
-- 2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation
 embedding_id: 2026-12-10-palantir-alumni-s-conduct-raises-100-million-at-1-35-billion
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Conduct, founded by three former Palantir executives to help large enterprises u
 
 **Entities:** [[Palantir]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-10-palantir-q1-2026-revenue-85-yoy-fy-guidance-raised-to-7-65b]] · [[2026-08-05-palantir-posts-a-q2-2026-blowout-revenue-up-93-stock-surges]] · [[2026-10-08-ai-leaderboard-arena-nearly-doubles-to-3-1b-valuation]] · [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]]
+**Related:** [[2026-12-10-funding-roundup-zainar-at-3-5b-ex-palantir-team-s-conduct-at]] · [[2026-05-10-palantir-q1-2026-revenue-85-yoy-fy-guidance-raised-to-7-65b]] · [[2026-08-05-palantir-posts-a-q2-2026-blowout-revenue-up-93-stock-surges]] · [[2026-11-03-palantir-revenue-jumps-96-as-us-commercial-sales-overtake-go]] · [[2026-10-08-ai-leaderboard-arena-nearly-doubles-to-3-1b-valuation]]
 <!-- graph:end -->

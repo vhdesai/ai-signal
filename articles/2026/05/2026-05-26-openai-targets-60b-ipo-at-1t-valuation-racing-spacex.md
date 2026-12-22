@@ -3,14 +3,14 @@ article_id: 2026-05-26-openai-targets-60b-ipo-at-1t-valuation-racing-spacex
 title: OpenAI targets ~$60B IPO at $1T+ valuation, racing SpaceX
 date: '2026-05-26'
 source: The Corner
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.thecorner.eu/
+url_canonical: https://www.thecorner.eu/
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: ea5ff3e7281a1445e2b4b8e63b93b0381b3806bde3acc48b3c87192efe049e6f
 normalized_title_hash: b4d090471703bba5
-canonical_url_hash: ''
+canonical_url_hash: bc353afa1d6c72e2
 tags: []
 entities:
 - OpenAI
@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-03-spacex-prices-record-ipo-at-135-share-targeting-1-77t-valuat
+- 2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original
 - 2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead
-- 2026-05-21-openai-files-confidential-ipo-targeting-1-trillion-valuation
 embedding_id: 2026-05-26-openai-targets-60b-ipo-at-1t-valuation-racing-spacex
 event_name: ''
 ---
@@ -37,5 +37,5 @@ OpenAI is reportedly targeting a public listing as early as September 2026, aimi
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-06-03-spacex-prices-record-ipo-at-135-share-targeting-1-77t-valuat]] · [[2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead]] · [[2026-05-21-openai-files-confidential-ipo-targeting-1-trillion-valuation]]
+**Related:** [[2026-06-03-spacex-prices-record-ipo-at-135-share-targeting-1-77t-valuat]] · [[2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original]] · [[2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead]]
 <!-- graph:end -->

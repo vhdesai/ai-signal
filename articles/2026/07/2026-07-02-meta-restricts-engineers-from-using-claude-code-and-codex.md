@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-06-meta-and-microsoft-reportedly-cut-employee-use-of-claude
 - 2026-08-05-meta-releases-coding-agent-to-compete-with-openai-and-anthro
 - 2026-08-07-meta-launches-muse-code-an-ai-coding-agent-to-rival-openai-a
 - 2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear
-- 2026-09-19-unity-ships-official-plugins-for-claude-code-and-openai-code
-- 2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap
+- 2026-12-19-anthropic-will-block-claude-users-from-ai-pretraining-resear
 embedding_id: 2026-07-02-meta-restricts-engineers-from-using-claude-code-and-codex
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Internal documents reported by The Information indicate Meta has placed strict l
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-05-meta-releases-coding-agent-to-compete-with-openai-and-anthro]] · [[2026-08-07-meta-launches-muse-code-an-ai-coding-agent-to-rival-openai-a]] · [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-09-19-unity-ships-official-plugins-for-claude-code-and-openai-code]] · [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap]]
+**Related:** [[2026-10-06-meta-and-microsoft-reportedly-cut-employee-use-of-claude]] · [[2026-08-05-meta-releases-coding-agent-to-compete-with-openai-and-anthro]] · [[2026-08-07-meta-launches-muse-code-an-ai-coding-agent-to-rival-openai-a]] · [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-12-19-anthropic-will-block-claude-users-from-ai-pretraining-resear]]
 <!-- graph:end -->

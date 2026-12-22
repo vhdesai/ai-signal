@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-04-01-openai-has-officially-closed-the-largest-private-financing-d
 - 2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead
+- 2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original
 - 2026-04-04-openai-completed-a-122-billion-fundraise-the-largest-single
-- 2026-05-27-openai-foundation-commits-initial-250m-to-ai-workforce-disru
-- 2026-10-31-openai-reportedly-lowers-its-funding-target-to-20-billion-af
+- 2026-11-12-openai-raises-15b-at-a-1-25-trillion-valuation
 embedding_id: 2026-04-02-trending-openai-closes-122b-funding-round-mar-31-openai-secu
 event_name: ''
 ---
@@ -41,5 +41,5 @@ event_name: ''
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-04-01-openai-has-officially-closed-the-largest-private-financing-d]] · [[2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead]] · [[2026-04-04-openai-completed-a-122-billion-fundraise-the-largest-single]] · [[2026-05-27-openai-foundation-commits-initial-250m-to-ai-workforce-disru]] · [[2026-10-31-openai-reportedly-lowers-its-funding-target-to-20-billion-af]]
+**Related:** [[2026-04-01-openai-has-officially-closed-the-largest-private-financing-d]] · [[2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead]] · [[2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original]] · [[2026-04-04-openai-completed-a-122-billion-fundraise-the-largest-single]] · [[2026-11-12-openai-raises-15b-at-a-1-25-trillion-valuation]]
 <!-- graph:end -->

@@ -27,6 +27,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-ftc-and-doj-say-ai-reverse-acquihires-must-go-through-antitr
 - 2026-12-17-ftc-and-doj-say-reverse-acquihires-can-trigger-merger-review
 - 2026-09-10-doj-investigating-nvidia-s-20b-groq-license-and-hire-deal-fo
 - 2026-09-06-nvidia-s-12-9b-hugging-face-deal-shows-why-ipos-are-now-opti
@@ -44,5 +45,5 @@ The FTC and the Justice Department issued a joint policy statement saying deals 
 
 **Entities:** [[Apple]] · [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-12-17-ftc-and-doj-say-reverse-acquihires-can-trigger-merger-review]] · [[2026-09-10-doj-investigating-nvidia-s-20b-groq-license-and-hire-deal-fo]] · [[2026-09-06-nvidia-s-12-9b-hugging-face-deal-shows-why-ipos-are-now-opti]] · [[2026-09-29-anthropic-s-518b-buildout-rests-largely-on-non-cancelable-de]]
+**Related:** [[2026-12-18-ftc-and-doj-say-ai-reverse-acquihires-must-go-through-antitr]] · [[2026-12-17-ftc-and-doj-say-reverse-acquihires-can-trigger-merger-review]] · [[2026-09-10-doj-investigating-nvidia-s-20b-groq-license-and-hire-deal-fo]] · [[2026-09-06-nvidia-s-12-9b-hugging-face-deal-shows-why-ipos-are-now-opti]] · [[2026-09-29-anthropic-s-518b-buildout-rests-largely-on-non-cancelable-de]]
 <!-- graph:end -->

@@ -22,8 +22,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-02-amazon-pledges-1b-to-data-center-communities-warns-local-opp
 - 2026-11-22-data-center-opposition-highlights-local-execution-risk-for-a
-- 2026-11-16-november-17-2026-the-information
 - 2026-08-16-farmers-become-symbol-of-resistance-to-ai-data-center-land-d
 - 2026-10-11-data-center-nda-retreat-may-not-be-enough-to-defuse-local-op
 - 2026-09-07-wsj-data-center-backlash-gets-a-partisan-reframe
@@ -40,5 +40,5 @@ The WSJ reports on Amazon's stealth construction of a data center facility in a 
 
 **Entities:** [[Amazon]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-22-data-center-opposition-highlights-local-execution-risk-for-a]] · [[2026-11-16-november-17-2026-the-information]] · [[2026-08-16-farmers-become-symbol-of-resistance-to-ai-data-center-land-d]] · [[2026-10-11-data-center-nda-retreat-may-not-be-enough-to-defuse-local-op]] · [[2026-09-07-wsj-data-center-backlash-gets-a-partisan-reframe]]
+**Related:** [[2026-10-02-amazon-pledges-1b-to-data-center-communities-warns-local-opp]] · [[2026-11-22-data-center-opposition-highlights-local-execution-risk-for-a]] · [[2026-08-16-farmers-become-symbol-of-resistance-to-ai-data-center-land-d]] · [[2026-10-11-data-center-nda-retreat-may-not-be-enough-to-defuse-local-op]] · [[2026-09-07-wsj-data-center-backlash-gets-a-partisan-reframe]]
 <!-- graph:end -->

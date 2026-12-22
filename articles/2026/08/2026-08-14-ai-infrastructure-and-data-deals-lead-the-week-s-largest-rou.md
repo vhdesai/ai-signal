@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-08-14-weekly-funding-concentrates-in-data-ai-infrastructure-defens
 - 2026-08-14-weekly-capital-flows-to-physical-substrate-not-applications
 - 2026-08-28-ai-assistants-dominate-a-thinner-week-of-megadeals
+- 2026-10-05-crunchbase-q3-2026-set-a-record-for-billion-dollar-rounds-as
 - 2026-08-28-ai-assistants-lead-a-thinner-week-of-megadeals
-- 2026-07-17-databricks-reaches-188-billion-valuation-as-ai-infrastructur
 embedding_id: 2026-08-14-ai-infrastructure-and-data-deals-lead-the-week-s-largest-rou
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Crunchbase's weekly tally put data platforms, AI infrastructure, energy storage,
 
 **Entities:** [[Databricks]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-14-weekly-funding-concentrates-in-data-ai-infrastructure-defens]] · [[2026-08-14-weekly-capital-flows-to-physical-substrate-not-applications]] · [[2026-08-28-ai-assistants-dominate-a-thinner-week-of-megadeals]] · [[2026-08-28-ai-assistants-lead-a-thinner-week-of-megadeals]] · [[2026-07-17-databricks-reaches-188-billion-valuation-as-ai-infrastructur]]
+**Related:** [[2026-08-14-weekly-funding-concentrates-in-data-ai-infrastructure-defens]] · [[2026-08-14-weekly-capital-flows-to-physical-substrate-not-applications]] · [[2026-08-28-ai-assistants-dominate-a-thinner-week-of-megadeals]] · [[2026-10-05-crunchbase-q3-2026-set-a-record-for-billion-dollar-rounds-as]] · [[2026-08-28-ai-assistants-lead-a-thinner-week-of-megadeals]]
 <!-- graph:end -->

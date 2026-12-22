@@ -23,8 +23,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu
+- 2026-12-15-usage-data-google-s-atlas-2-0-60m-interactions-and-anthropic
 - 2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale
-- 2026-10-17-anthropic-report-says-ai-heavy-workflows-are-changing-hiring
 embedding_id: 2026-12-15-anthropic-economic-index-undercurrents-productivity-gains-in
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic finds that annual labor productivity growth in the quarter of industri
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu]] · [[2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale]] · [[2026-10-17-anthropic-report-says-ai-heavy-workflows-are-changing-hiring]]
+**Related:** [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu]] · [[2026-12-15-usage-data-google-s-atlas-2-0-60m-interactions-and-anthropic]] · [[2026-08-12-anthropic-research-worker-retraining-programs-may-not-scale]]
 <!-- graph:end -->

@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-06-26-chevron-signals-more-ai-data-center-power-deals-after-micros
 - 2026-06-22-microsoft-signs-20-year-power-deal-with-chevron-for-west-tex
 - 2026-06-22-chevron-strikes-power-deal-with-microsoft-for-west-texas-ai
+- 2026-10-11-microsoft-and-chevron-sign-20-year-power-deal-for-texas-data
 - 2026-08-01-techcrunch-reports-that-spacex-is-building-dedicated-power-i
-- 2026-10-09-oracle-trucks-natural-gas-to-ai-data-centers-as-pipeline-del
 embedding_id: 2026-05-10-microsoft-ai-data-center-build-out-straining-clean-energy-co
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Microsoft is having internal discussions about whether to delay or scale back it
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-26-chevron-signals-more-ai-data-center-power-deals-after-micros]] · [[2026-06-22-microsoft-signs-20-year-power-deal-with-chevron-for-west-tex]] · [[2026-06-22-chevron-strikes-power-deal-with-microsoft-for-west-texas-ai]] · [[2026-08-01-techcrunch-reports-that-spacex-is-building-dedicated-power-i]] · [[2026-10-09-oracle-trucks-natural-gas-to-ai-data-centers-as-pipeline-del]]
+**Related:** [[2026-06-26-chevron-signals-more-ai-data-center-power-deals-after-micros]] · [[2026-06-22-microsoft-signs-20-year-power-deal-with-chevron-for-west-tex]] · [[2026-06-22-chevron-strikes-power-deal-with-microsoft-for-west-texas-ai]] · [[2026-10-11-microsoft-and-chevron-sign-20-year-power-deal-for-texas-data]] · [[2026-08-01-techcrunch-reports-that-spacex-is-building-dedicated-power-i]]
 <!-- graph:end -->

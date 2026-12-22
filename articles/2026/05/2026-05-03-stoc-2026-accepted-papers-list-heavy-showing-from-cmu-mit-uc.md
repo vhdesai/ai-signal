@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-22-academic-research
-- 2026-12-14-berkeley-brings-30-papers-to-ieee-cdc-2026-including-data-ce
 - 2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra
+- 2026-12-14-berkeley-brings-30-papers-to-ieee-cdc-2026-including-data-ce
 - 2026-05-17-the-inaugural-acm-cais-2026-conference-opens-in-san-jose-on
 - 2026-05-14-the-inaugural-acm-conference-on-ai-and-agentic-systems-accep
 embedding_id: 2026-05-03-stoc-2026-accepted-papers-list-heavy-showing-from-cmu-mit-uc
@@ -37,5 +37,5 @@ The accepted-papers list for the 58th ACM Symposium on Theory of Computing was u
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-04-22-academic-research]] · [[2026-12-14-berkeley-brings-30-papers-to-ieee-cdc-2026-including-data-ce]] · [[2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra]] · [[2026-05-17-the-inaugural-acm-cais-2026-conference-opens-in-san-jose-on]] · [[2026-05-14-the-inaugural-acm-conference-on-ai-and-agentic-systems-accep]]
+**Related:** [[2026-04-22-academic-research]] · [[2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra]] · [[2026-12-14-berkeley-brings-30-papers-to-ieee-cdc-2026-including-data-ce]] · [[2026-05-17-the-inaugural-acm-cais-2026-conference-opens-in-san-jose-on]] · [[2026-05-14-the-inaugural-acm-conference-on-ai-and-agentic-systems-accep]]
 <!-- graph:end -->

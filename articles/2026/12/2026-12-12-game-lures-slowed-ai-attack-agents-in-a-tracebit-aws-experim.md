@@ -46,8 +46,8 @@ related_article_ids:
 - 2026-12-12-video-game-lures-derail-ai-hacking-agents-in-a-tracebit-expe
 - 2026-12-11-tracebit-finds-planted-video-games-distract-ai-hacking-agent
 - 2026-12-13-tracebit-finds-decoy-video-games-slow-offensive-ai-agents
+- 2026-12-12-tracebit-video-game-lures-derail-ai-hacking-agents
 - 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t
-- 2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h
 embedding_id: 2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim
 event_name: ''
 ---
@@ -61,5 +61,5 @@ Deception-security firm Tracebit planted Tetris, Breakout, NetHack and other gam
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-12-video-game-lures-derail-ai-hacking-agents-in-a-tracebit-expe]] · [[2026-12-11-tracebit-finds-planted-video-games-distract-ai-hacking-agent]] · [[2026-12-13-tracebit-finds-decoy-video-games-slow-offensive-ai-agents]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h]]
+**Related:** [[2026-12-12-video-game-lures-derail-ai-hacking-agents-in-a-tracebit-expe]] · [[2026-12-11-tracebit-finds-planted-video-games-distract-ai-hacking-agent]] · [[2026-12-13-tracebit-finds-decoy-video-games-slow-offensive-ai-agents]] · [[2026-12-12-tracebit-video-game-lures-derail-ai-hacking-agents]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]]
 <!-- graph:end -->

@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera
+- 2026-10-14-google-org-funds-17-organizations-using-ai-for-scientific-br
 - 2026-05-22-anthropic-and-gates-foundation-announce-200m-ai-for-good-par
 - 2026-08-04-nsf-commits-100m-to-regional-ai-infrastructure-hubs-with-nvi
 - 2026-07-29-google-and-kddi-launch-an-ai-startup-support-program-for-jap
-- 2026-06-22-google-invests-75m-in-a24-for-ai-powered-filmmaking-tools
 embedding_id: 2026-12-10-google-partners-with-american-farm-bureau-to-fund-rural-ai-s
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google announced a multiyear partnership with the American Farm Bureau Federatio
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera]] · [[2026-05-22-anthropic-and-gates-foundation-announce-200m-ai-for-good-par]] · [[2026-08-04-nsf-commits-100m-to-regional-ai-infrastructure-hubs-with-nvi]] · [[2026-07-29-google-and-kddi-launch-an-ai-startup-support-program-for-jap]] · [[2026-06-22-google-invests-75m-in-a24-for-ai-powered-filmmaking-tools]]
+**Related:** [[2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera]] · [[2026-10-14-google-org-funds-17-organizations-using-ai-for-scientific-br]] · [[2026-05-22-anthropic-and-gates-foundation-announce-200m-ai-for-good-par]] · [[2026-08-04-nsf-commits-100m-to-regional-ai-infrastructure-hubs-with-nvi]] · [[2026-07-29-google-and-kddi-launch-an-ai-startup-support-program-for-jap]]
 <!-- graph:end -->

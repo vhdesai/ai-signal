@@ -8,7 +8,7 @@ url_canonical: https://aitoolsrecap.com/Blog/ai-news-september-26-2026
 url_status: ok
 digest_source: digests\raw\2026-09-26_065801_Inbox_Daily AI News Digest - September
   26, 2026.md
-content_hash: 521431bee6119a36bc6316eb5610aced1ba52d6840a928b9d418547ee4c19b61
+content_hash: 91d5ac59ff4322e1595e749445ddb5cd4ffaf74cf337d06db04e3512b313e452
 normalized_title_hash: 39e1ae4d53a9c700
 canonical_url_hash: 7b9a8235490c6cc8
 tags: []
@@ -27,7 +27,7 @@ event_name: ''
 
 # Alibaba Ships Qwen-Audio 3.1 With Voice API Price Cuts of Up to 95%
 
-Alibaba released five Qwen-Audio 3.1 models — upgraded ASR, TTS, and Realtime, plus new ASR-Next for audio understanding and TTS-Next for audio creation. Reported reductions run up to 95% on ASR, ~70% on TTS, and ~85% on Realtime, with TTS covering 16 languages and 20 Chinese dialect regions and Realtime Plus carrying a 262K context window. Alibaba published percentage reductions rather than per-unit prices and gave no effective date, so the headline discount should be treated as a ceiling rather than a quoted rate. The release fits the same pattern driving Chinese models toward majority token share on OpenRouter and Vercel — price-led displacement in a workload category (voice) where enterprise budgets have been rising fast. Research Breakthroughs HOT SCIENCE
+Alibaba released five Qwen-Audio 3.1 models — upgraded ASR, TTS, and Realtime, plus new ASR-Next for audio understanding and TTS-Next for audio creation. Reported reductions run up to 95% on ASR, ~70% on TTS, and ~85% on Realtime, with TTS covering 16 languages and 20 Chinese dialect regions and Realtime Plus carrying a 262K context window. Alibaba published percentage reductions rather than per-unit prices and gave no effective date, so the headline discount should be treated as a ceiling rather than a quoted rate. The release fits the same pattern driving Chinese models toward majority token share on OpenRouter and Vercel — price-led displacement in a workload category (voice) where enterprise budgets have been rising fast. Research Breakthroughs SCIENCE
 
 <!-- graph:start -->
 ## Connections

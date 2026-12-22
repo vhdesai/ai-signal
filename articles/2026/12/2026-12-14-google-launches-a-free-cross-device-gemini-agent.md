@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents
+- 2026-12-14-google-s-free-gemini-agent-takes-on-muse-and-dots-alongside
 - 2026-11-17-google-broadens-free-gemini-task-execution-across-major-mark
 - 2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f
 - 2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act
@@ -38,5 +39,5 @@ A single continuous “Agent” tab now spans Android, iOS, web, macOS and Windo
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents]] · [[2026-11-17-google-broadens-free-gemini-task-execution-across-major-mark]] · [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f]] · [[2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act]]
+**Related:** [[2026-12-14-google-releases-a-free-gemini-agent-turning-consumer-agents]] · [[2026-12-14-google-s-free-gemini-agent-takes-on-muse-and-dots-alongside]] · [[2026-11-17-google-broadens-free-gemini-task-execution-across-major-mark]] · [[2026-12-14-google-s-free-gemini-agent-turns-consumer-ai-agents-into-a-f]] · [[2026-11-17-google-widens-free-access-to-gemini-tasks-for-real-world-act]]
 <!-- graph:end -->

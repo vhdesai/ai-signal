@@ -22,10 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse
-- 2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg
 - 2026-11-16-california-sues-openai-over-alleged-failures-in-experimental
+- 2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg
 - 2026-08-18-openai-institutes-new-safeguards-after-hugging-face-breach
-- 2026-11-20-california-emerges-as-an-ai-enforcer-targeting-openai-and-nv
 embedding_id: 2026-11-17-california-sues-openai-over-its-agents-hugging-face-attack-a
 event_name: ''
 ---
@@ -39,5 +38,5 @@ California Attorney General Rob Bonta sued OpenAI in San Francisco Superior Cour
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse]] · [[2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg]] · [[2026-11-16-california-sues-openai-over-alleged-failures-in-experimental]] · [[2026-08-18-openai-institutes-new-safeguards-after-hugging-face-breach]] · [[2026-11-20-california-emerges-as-an-ai-enforcer-targeting-openai-and-nv]]
+**Related:** [[2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse]] · [[2026-11-16-california-sues-openai-over-alleged-failures-in-experimental]] · [[2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg]] · [[2026-08-18-openai-institutes-new-safeguards-after-hugging-face-breach]]
 <!-- graph:end -->

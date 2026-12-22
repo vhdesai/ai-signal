@@ -3,14 +3,14 @@ article_id: 2026-05-26-google-ai-ultra-vs-gemini-ai-ultra-a-confusing-rebrand-dr
 title: 'Google AI Ultra vs. Gemini AI Ultra: a confusing rebrand draws backlash'
 date: '2026-05-26'
 source: Android Authority
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.androidauthority.com/
+url_canonical: https://www.androidauthority.com/
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 85f18ba4756f1c8468635aebbc3bc52b71298560b13f80c4e359c9e98543951e
 normalized_title_hash: 4b8cd14669070130
-canonical_url_hash: ''
+canonical_url_hash: 295608ef6a07aa8d
 tags: []
 entities:
 - Google

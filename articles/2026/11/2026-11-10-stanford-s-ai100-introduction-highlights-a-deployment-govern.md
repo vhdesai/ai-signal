@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris
+- 2026-11-10-stanford-s-ai100-report-scaling-drove-a-watershed-five-years
 - 2026-10-14-ibm-survey-points-to-a-gap-between-agent-deployment-and-gove
+- 2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t
 - 2026-08-04-17-stanford-hai-governing-world-models-is-ai-s-next-big-poli
-- 2026-05-21-stanford-hai-2026-ai-index-capability-accelerating-adoption
-- 2026-05-24-stanford-hai-tracks-233-global-ai-regulatory-actions-in-2024
 embedding_id: 2026-11-10-stanford-s-ai100-introduction-highlights-a-deployment-govern
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Stanford HAI's introduction to the third AI100 report presents the study panel's
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris]] · [[2026-10-14-ibm-survey-points-to-a-gap-between-agent-deployment-and-gove]] · [[2026-08-04-17-stanford-hai-governing-world-models-is-ai-s-next-big-poli]] · [[2026-05-21-stanford-hai-2026-ai-index-capability-accelerating-adoption]] · [[2026-05-24-stanford-hai-tracks-233-global-ai-regulatory-actions-in-2024]]
+**Related:** [[2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris]] · [[2026-11-10-stanford-s-ai100-report-scaling-drove-a-watershed-five-years]] · [[2026-10-14-ibm-survey-points-to-a-gap-between-agent-deployment-and-gove]] · [[2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t]] · [[2026-08-04-17-stanford-hai-governing-world-models-is-ai-s-next-big-poli]]
 <!-- graph:end -->

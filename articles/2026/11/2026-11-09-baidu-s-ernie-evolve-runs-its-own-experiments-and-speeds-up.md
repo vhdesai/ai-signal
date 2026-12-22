@@ -24,7 +24,6 @@ canonical_article_id: 2026-11-09-baidu-s-ernie-evolve-automates-ml-research-and-
 related_article_ids:
 - 2026-11-09-baidu-s-ernie-evolve-agents-beat-public-benchmark-records-an
 - 2026-11-09-baidu-introduces-ernie-evolve-for-automated-research
-- 2026-11-05-baidu-released-downloadable-weights-for-ernie-5-5-flash-base
 embedding_id: 2026-11-09-baidu-s-ernie-evolve-runs-its-own-experiments-and-speeds-up
 event_name: ''
 ---
@@ -39,5 +38,5 @@ ERNIE Evolve gives agents a code repository, a goal and success criteria, then k
 **Entities:** [[Baidu]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
 **Canonical:** [[2026-11-09-baidu-s-ernie-evolve-automates-ml-research-and-lifts-product]]
-**Related:** [[2026-11-09-baidu-s-ernie-evolve-agents-beat-public-benchmark-records-an]] · [[2026-11-09-baidu-introduces-ernie-evolve-for-automated-research]] · [[2026-11-05-baidu-released-downloadable-weights-for-ernie-5-5-flash-base]]
+**Related:** [[2026-11-09-baidu-s-ernie-evolve-agents-beat-public-benchmark-records-an]] · [[2026-11-09-baidu-introduces-ernie-evolve-for-automated-research]]
 <!-- graph:end -->

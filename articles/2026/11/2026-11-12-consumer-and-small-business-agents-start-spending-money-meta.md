@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans
+- 2026-11-12-meta-s-muse-agent-can-now-phone-us-businesses-for-paying-use
 - 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
 - 2026-11-12-new-meta-expands-muse-s-business-calling-capability-to-paid
-- 2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a
 embedding_id: 2026-11-12-consumer-and-small-business-agents-start-spending-money-meta
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Meta's Muse agent, which has over 10 million users, can now call US businesses o
 
 **Entities:** [[Google]] · [[IBM]] · [[Meta]]
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]]
-**Related:** [[2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-11-12-new-meta-expands-muse-s-business-calling-capability-to-paid]] · [[2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a]]
+**Related:** [[2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans]] · [[2026-11-12-meta-s-muse-agent-can-now-phone-us-businesses-for-paying-use]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-11-12-new-meta-expands-muse-s-business-calling-capability-to-paid]]
 <!-- graph:end -->

@@ -20,11 +20,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a
-- 2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl
+dedupe_status: duplicate
+canonical_article_id: 2026-12-19-deepmind-interpretability-lead-neel-nanda-resigns-warning-of
+related_article_ids: []
 embedding_id: 2026-12-19-google-deepmind-interpretability-lead-neel-nanda-resigns-urg
 event_name: ''
 ---
@@ -38,5 +36,5 @@ Neel Nanda, the longtime head of Google DeepMind's mechanistic interpretability 
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a]] · [[2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl]]
+**Canonical:** [[2026-12-19-deepmind-interpretability-lead-neel-nanda-resigns-warning-of]]
 <!-- graph:end -->

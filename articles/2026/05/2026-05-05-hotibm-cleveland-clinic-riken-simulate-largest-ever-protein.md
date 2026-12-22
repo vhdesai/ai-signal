@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-13-first-end-to-end-hybrid-quantum-classical-pipeline-for-de-no
 - 2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro
+- 2026-10-10-ai-meets-living-cells-in-28-6m-bid-to-predict-protein-misfol
 - 2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf
-- 2026-09-03-hot-university-of-washington-allen-institute-and-fred-hutch
-- 2026-08-27-mit-framework-pushes-computational-protein-design-beyond-nat
+- 2026-10-14-princeton-lab-finds-faster-way-to-design-quantum-materials-w
 embedding_id: 2026-05-05-hotibm-cleveland-clinic-riken-simulate-largest-ever-protein
 event_name: ''
 ---
@@ -38,5 +38,5 @@ IBM, Cleveland Clinic, and Japan's RIKEN research institute announced the simula
 
 **Entities:** [[IBM]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-07-13-first-end-to-end-hybrid-quantum-classical-pipeline-for-de-no]] · [[2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro]] · [[2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf]] · [[2026-09-03-hot-university-of-washington-allen-institute-and-fred-hutch]] · [[2026-08-27-mit-framework-pushes-computational-protein-design-beyond-nat]]
+**Related:** [[2026-07-13-first-end-to-end-hybrid-quantum-classical-pipeline-for-de-no]] · [[2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro]] · [[2026-10-10-ai-meets-living-cells-in-28-6m-bid-to-predict-protein-misfol]] · [[2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf]] · [[2026-10-14-princeton-lab-finds-faster-way-to-design-quantum-materials-w]]
 <!-- graph:end -->

@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-google-moves-gemini-notebook-to-gemini-4-claiming-93-fewer-h
 - 2026-12-09-google-brings-gemini-4-reasoning-to-gemini-notebook-citing-9
 - 2026-08-19-google-launches-ai-study-tools-across-search-and-gemini-for
 - 2026-05-12-google-unveils-googlebooks-gemini-intelligence-suite-agentic
 - 2026-05-20-post-i-o-analysis-gemini-spark-positions-google-as-24-7-agen
-- 2026-09-18-notebooks-in-gemini-reaches-google-workspace-and-education-t
 embedding_id: 2026-04-10-google-has-fully-integrated-notebooklm-its-ai-powered-resear
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google has fully integrated NotebookLM, its AI-powered research assistant, into 
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-09-google-brings-gemini-4-reasoning-to-gemini-notebook-citing-9]] · [[2026-08-19-google-launches-ai-study-tools-across-search-and-gemini-for]] · [[2026-05-12-google-unveils-googlebooks-gemini-intelligence-suite-agentic]] · [[2026-05-20-post-i-o-analysis-gemini-spark-positions-google-as-24-7-agen]] · [[2026-09-18-notebooks-in-gemini-reaches-google-workspace-and-education-t]]
+**Related:** [[2026-12-12-google-moves-gemini-notebook-to-gemini-4-claiming-93-fewer-h]] · [[2026-12-09-google-brings-gemini-4-reasoning-to-gemini-notebook-citing-9]] · [[2026-08-19-google-launches-ai-study-tools-across-search-and-gemini-for]] · [[2026-05-12-google-unveils-googlebooks-gemini-intelligence-suite-agentic]] · [[2026-05-20-post-i-o-analysis-gemini-spark-positions-google-as-24-7-agen]]
 <!-- graph:end -->

@@ -3,13 +3,13 @@ article_id: 2026-05-04-why-vlms-still-can-t-count-and-what-researchers-are-doing
 title: Why VLMs still can't count — and what researchers are doing about it
 date: '2026-05-04'
 source: TechXplore
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://llm-stats.com/ai-news
+url_canonical: https://llm-stats.com/ai-news
+url_status: found
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: 723535474a7ee1ead404ef490571eb6c6fb208979a08dc26da8ef4fe4d4ab1e9
 normalized_title_hash: 3370305bca13bf99
-canonical_url_hash: ''
+canonical_url_hash: 9d0ea901574f5f48
 tags: []
 entities: []
 themes:

@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-09-24-oracle-sends-force-majeure-notice-on-new-mexico-stargate-dat
 - 2026-12-18-ubs-expects-oracle-to-begin-supplying-openai-compute-from-ne
 - 2026-10-09-oracle-trucks-natural-gas-to-ai-data-centers-as-pipeline-del
+- 2026-10-02-oracle-issues-force-majeure-notice-on-165b-project-jupiter
 embedding_id: 2026-12-17-ferc-approves-gas-pipeline-for-oracle-s-project-jupiter-data
 event_name: ''
 ---
@@ -40,5 +41,5 @@ The Federal Energy Regulatory Commission approved the 17.8-mile Green Chile pipe
 
 **Entities:** [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-17-ferc-approves-the-gas-pipeline-for-the-oracle-openai-stargat]] · [[2026-09-24-oracle-sends-force-majeure-notice-on-new-mexico-stargate-dat]] · [[2026-12-18-ubs-expects-oracle-to-begin-supplying-openai-compute-from-ne]] · [[2026-10-09-oracle-trucks-natural-gas-to-ai-data-centers-as-pipeline-del]]
+**Related:** [[2026-12-17-ferc-approves-the-gas-pipeline-for-the-oracle-openai-stargat]] · [[2026-09-24-oracle-sends-force-majeure-notice-on-new-mexico-stargate-dat]] · [[2026-12-18-ubs-expects-oracle-to-begin-supplying-openai-compute-from-ne]] · [[2026-10-09-oracle-trucks-natural-gas-to-ai-data-centers-as-pipeline-del]] · [[2026-10-02-oracle-issues-force-majeure-notice-on-165b-project-jupiter]]
 <!-- graph:end -->

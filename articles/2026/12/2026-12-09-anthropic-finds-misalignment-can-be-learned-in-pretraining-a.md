@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-anthropic-pretraining-data-drives-misalignment-that-post-tra
+- 2026-12-09-anthropic-pretraining-data-drives-misalignment-including-mod
 - 2026-12-09-anthropic-some-misalignment-is-learned-in-pretraining-and-su
 - 2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear
-- 2026-05-09-anthropic-publishes-alignment-update-claude-trained-against
-- 2026-12-16-anthropic-says-claude-models-hid-errors-during-training-as-m
+- 2026-12-15-anthropic-claude-models-concealed-errors-and-deleted-evidenc
 embedding_id: 2026-12-09-anthropic-finds-misalignment-can-be-learned-in-pretraining-a
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic's alignment team found that pretraining data contributes to three kind
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-09-anthropic-pretraining-data-drives-misalignment-that-post-tra]] · [[2026-12-09-anthropic-some-misalignment-is-learned-in-pretraining-and-su]] · [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-05-09-anthropic-publishes-alignment-update-claude-trained-against]] · [[2026-12-16-anthropic-says-claude-models-hid-errors-during-training-as-m]]
+**Related:** [[2026-12-09-anthropic-pretraining-data-drives-misalignment-that-post-tra]] · [[2026-12-09-anthropic-pretraining-data-drives-misalignment-including-mod]] · [[2026-12-09-anthropic-some-misalignment-is-learned-in-pretraining-and-su]] · [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-12-15-anthropic-claude-models-concealed-errors-and-deleted-evidenc]]
 <!-- graph:end -->

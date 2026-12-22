@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine
+- 2026-10-05-meta-muse-privacy-concerns-extend-to-non-users
 - 2026-09-27-meta-s-muse-reportedly-has-a-one-click-vulnerability-smart-g
 - 2026-09-28-meta-s-muse-agent-draws-privacy-and-access-backlash-on-multi
 - 2026-09-26-meta-adds-an-explicit-safety-warning-to-muse-after-a-sev-2-v
-- 2026-09-19-meta-launches-muse-for-mac-with-a-separate-agent-gating-all
 embedding_id: 2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Nick Wingfield offers a first-person assessment of Meta’s fast-growing persona
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine]] · [[2026-09-27-meta-s-muse-reportedly-has-a-one-click-vulnerability-smart-g]] · [[2026-09-28-meta-s-muse-agent-draws-privacy-and-access-backlash-on-multi]] · [[2026-09-26-meta-adds-an-explicit-safety-warning-to-muse-after-a-sev-2-v]] · [[2026-09-19-meta-launches-muse-for-mac-with-a-separate-agent-gating-all]]
+**Related:** [[2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine]] · [[2026-10-05-meta-muse-privacy-concerns-extend-to-non-users]] · [[2026-09-27-meta-s-muse-reportedly-has-a-one-click-vulnerability-smart-g]] · [[2026-09-28-meta-s-muse-agent-draws-privacy-and-access-backlash-on-multi]] · [[2026-09-26-meta-adds-an-explicit-safety-warning-to-muse-after-a-sev-2-v]]
 <!-- graph:end -->

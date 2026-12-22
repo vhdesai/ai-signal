@@ -22,9 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-18-anthropic-prices-its-ipo-ahead-of-nasdaq-debut
+- 2026-12-12-anthropic-joins-the-nasdaq-100-as-coreweave-is-dropped
 - 2026-12-11-anthropic-to-join-the-nasdaq-100-on-december-21-in-annual-re
+- 2026-12-21-anthropic-joins-the-nasdaq-100-today-replacing-coreweave-and
 - 2026-12-18-anthropic-closes-above-2-trillion-and-is-set-to-join-the-nas
-- 2026-11-19-anthropic-s-record-nasdaq-debut-collides-with-a-deepening-ai
 embedding_id: 2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Anthropic shares rose 8% on Thursday to close at $121.04, above their $111.50 op
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-18-anthropic-prices-its-ipo-ahead-of-nasdaq-debut]] · [[2026-12-11-anthropic-to-join-the-nasdaq-100-on-december-21-in-annual-re]] · [[2026-12-18-anthropic-closes-above-2-trillion-and-is-set-to-join-the-nas]] · [[2026-11-19-anthropic-s-record-nasdaq-debut-collides-with-a-deepening-ai]]
+**Related:** [[2026-11-18-anthropic-prices-its-ipo-ahead-of-nasdaq-debut]] · [[2026-12-12-anthropic-joins-the-nasdaq-100-as-coreweave-is-dropped]] · [[2026-12-11-anthropic-to-join-the-nasdaq-100-on-december-21-in-annual-re]] · [[2026-12-21-anthropic-joins-the-nasdaq-100-today-replacing-coreweave-and]] · [[2026-12-18-anthropic-closes-above-2-trillion-and-is-set-to-join-the-nas]]
 <!-- graph:end -->

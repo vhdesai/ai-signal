@@ -21,7 +21,7 @@ themes:
 - ma-activity
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-08-agility-robotics-is-the-first-us-humanoid-robot-company-to-g
+canonical_article_id: 2026-11-08-agility-robotics-faces-the-profitability-test-after-the-firs
 related_article_ids: []
 embedding_id: 2026-11-08-humanoid-robots-get-their-first-public-market-test-as-amazon
 event_name: ''
@@ -36,5 +36,5 @@ Agility Robotics listed on Thursday through a SPAC merger that raised about $465
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Canonical:** [[2026-11-08-agility-robotics-is-the-first-us-humanoid-robot-company-to-g]]
+**Canonical:** [[2026-11-08-agility-robotics-faces-the-profitability-test-after-the-firs]]
 <!-- graph:end -->

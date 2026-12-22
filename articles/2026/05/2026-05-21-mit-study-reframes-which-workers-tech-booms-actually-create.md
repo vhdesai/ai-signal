@@ -2,7 +2,7 @@
 article_id: 2026-05-21-mit-study-reframes-which-workers-tech-booms-actually-create
 title: MIT study reframes which workers tech booms actually create jobs for
 date: '2026-05-21'
-source: 'Source: MIT News'
+source: MIT News
 url_original: null
 url_canonical: null
 url_status: missing

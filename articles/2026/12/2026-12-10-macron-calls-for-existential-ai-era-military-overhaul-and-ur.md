@@ -23,10 +23,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-macron-calls-mistral-a-european-public-good-urges-homegrown
 - 2026-09-03-french-finance-minister-warns-europe-cannot-rely-on-mistral
 - 2026-05-28-mistral-signs-airbus-and-bmw-defends-military-ai-use-expands
 - 2026-05-28-france-s-mistral-warns-of-the-dangers-of-u-s-ai-tech-dominan
-- 2026-05-22-eu-anthropic-talks-on-mythos-offensive-security-model-stall
 embedding_id: 2026-12-10-macron-calls-for-existential-ai-era-military-overhaul-and-ur
 event_name: ''
 ---
@@ -40,5 +40,5 @@ In a Thursday address marking the 150th anniversary of France’s Ecole de Guerr
 
 **Entities:** [[Mistral]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-03-french-finance-minister-warns-europe-cannot-rely-on-mistral]] · [[2026-05-28-mistral-signs-airbus-and-bmw-defends-military-ai-use-expands]] · [[2026-05-28-france-s-mistral-warns-of-the-dangers-of-u-s-ai-tech-dominan]] · [[2026-05-22-eu-anthropic-talks-on-mythos-offensive-security-model-stall]]
+**Related:** [[2026-12-10-macron-calls-mistral-a-european-public-good-urges-homegrown]] · [[2026-09-03-french-finance-minister-warns-europe-cannot-rely-on-mistral]] · [[2026-05-28-mistral-signs-airbus-and-bmw-defends-military-ai-use-expands]] · [[2026-05-28-france-s-mistral-warns-of-the-dangers-of-u-s-ai-tech-dominan]]
 <!-- graph:end -->

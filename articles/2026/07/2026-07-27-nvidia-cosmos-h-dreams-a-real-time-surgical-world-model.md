@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-nvidia-opens-gr00t-2-a-world-action-model-for-dexterous-robo
 - 2026-06-01-nvidia-launches-cosmos-3-open-world-model-for-physical-ai
 - 2026-07-20-nvidia-releases-cosmos-3-edge-for-on-device-physical-ai
 - 2026-07-06-nvidia-and-hugging-face-bring-isaac-gr00t-and-teleop-to-lero
-- 2026-11-09-november-9-2026-nvidia-blog
 embedding_id: 2026-07-27-nvidia-cosmos-h-dreams-a-real-time-surgical-world-model
 event_name: ''
 ---
@@ -38,5 +38,5 @@ NVIDIA published Cosmos-H-Dreams, described as a real-time, action-conditioned g
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-06-01-nvidia-launches-cosmos-3-open-world-model-for-physical-ai]] · [[2026-07-20-nvidia-releases-cosmos-3-edge-for-on-device-physical-ai]] · [[2026-07-06-nvidia-and-hugging-face-bring-isaac-gr00t-and-teleop-to-lero]] · [[2026-11-09-november-9-2026-nvidia-blog]]
+**Related:** [[2026-11-09-nvidia-opens-gr00t-2-a-world-action-model-for-dexterous-robo]] · [[2026-06-01-nvidia-launches-cosmos-3-open-world-model-for-physical-ai]] · [[2026-07-20-nvidia-releases-cosmos-3-edge-for-on-device-physical-ai]] · [[2026-07-06-nvidia-and-hugging-face-bring-isaac-gr00t-and-teleop-to-lero]]
 <!-- graph:end -->

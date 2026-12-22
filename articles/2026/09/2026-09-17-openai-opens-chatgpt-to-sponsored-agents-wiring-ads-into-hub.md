@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-16-openai-launches-chatgpt-advertising-surface-with-creator-rev
+- 2026-10-05-openai-is-building-ads-for-chatgpt
 - 2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini
 embedding_id: 2026-09-17-openai-opens-chatgpt-to-sponsored-agents-wiring-ads-into-hub
 event_name: ''
@@ -36,5 +37,5 @@ OpenAI began testing Sponsored Agents, a format in which clicking an ad in ChatG
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-16-openai-launches-chatgpt-advertising-surface-with-creator-rev]] · [[2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini]]
+**Related:** [[2026-09-16-openai-launches-chatgpt-advertising-surface-with-creator-rev]] · [[2026-10-05-openai-is-building-ads-for-chatgpt]] · [[2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini]]
 <!-- graph:end -->

@@ -21,11 +21,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-bipartisan-trace-act-would-require-id-checks-for-open-weight
 - 2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar
 - 2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus
 - 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
-- 2026-08-03-15-attorneys-general-order-openai-to-preserve-records-after
-- 2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections
+- 2026-12-14-bipartisan-banks-kim-bill-would-let-commerce-examine-and-tem
 embedding_id: 2026-12-09-bipartisan-trace-act-would-require-id-checks-to-download-ope
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Representatives Josh Gottheimer and John Moolenaar introduced the TRACE Act on W
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar]] · [[2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-08-03-15-attorneys-general-order-openai-to-preserve-records-after]] · [[2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections]]
+**Related:** [[2026-12-10-bipartisan-trace-act-would-require-id-checks-for-open-weight]] · [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar]] · [[2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-12-14-bipartisan-banks-kim-bill-would-let-commerce-examine-and-tem]]
 <!-- graph:end -->

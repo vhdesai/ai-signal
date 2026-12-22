@@ -4,14 +4,14 @@ title: Mistral AI acquires Austrian "Physics AI" startup Emmi AI to lead industr
   simulation market
 date: '2026-05-20'
 source: Yahoo Finance  / Leaders League  · Mistral AI
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://finance.yahoo.com/sectors/technology/articles/mistral-ai-acquires-emmi-ai-093232637.html
+url_canonical: https://finance.yahoo.com/sectors/technology/articles/mistral-ai-acquires-emmi-ai-093232637.html
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 0c38b2c82be32578c4c19e21ad8fe48f9daa29ec34ef3ec8d35cfbe010ed2527
 normalized_title_hash: fb5451394f159999
-canonical_url_hash: ''
+canonical_url_hash: 430c1d5634c3dd10
 tags:
 - New
 entities:

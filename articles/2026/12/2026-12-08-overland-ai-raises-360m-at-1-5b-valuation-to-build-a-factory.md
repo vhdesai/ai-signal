@@ -21,8 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-funding-roundup-exa-hits-7b-valuation-overland-ai-becomes-a
 - 2026-08-18-vcs-poured-47-4b-into-physical-ai-in-the-first-half-of-2026
-- 2026-03-28-defense-ai-startup-shield-ai-closed-a-2-billion-funding-roun
 embedding_id: 2026-12-08-overland-ai-raises-360m-at-1-5b-valuation-to-build-a-factory
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Seattle-based Overland AI raised a $360 million Series B led by Benchmark at a $
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-18-vcs-poured-47-4b-into-physical-ai-in-the-first-half-of-2026]] · [[2026-03-28-defense-ai-startup-shield-ai-closed-a-2-billion-funding-roun]]
+**Related:** [[2026-12-09-funding-roundup-exa-hits-7b-valuation-overland-ai-becomes-a]] · [[2026-08-18-vcs-poured-47-4b-into-physical-ai-in-the-first-half-of-2026]]
 <!-- graph:end -->

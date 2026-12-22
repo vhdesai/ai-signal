@@ -19,13 +19,9 @@ themes:
 - datacenter-infrastructure
 - infrastructure-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-19-october-20-2026-the-information
-- 2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge
-- 2026-07-20-coreweave-s-gpu-expansion-highlights-infrastructure-arms-rac
-- 2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for
+dedupe_status: duplicate
+canonical_article_id: 2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru
+related_article_ids: []
 embedding_id: 2026-10-20-financingcredit-riskcoreweave-s-debt-puts-ai-infrastructure
 event_name: ''
 ---
@@ -39,5 +35,5 @@ The Information's new report traces how CoreWeave's expansion depended on debt b
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-19-october-20-2026-the-information]] · [[2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge]] · [[2026-07-20-coreweave-s-gpu-expansion-highlights-infrastructure-arms-rac]] · [[2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for]]
+**Canonical:** [[2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru]]
 <!-- graph:end -->

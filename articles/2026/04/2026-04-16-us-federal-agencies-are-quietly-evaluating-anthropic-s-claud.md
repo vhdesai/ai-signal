@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-05-14-anthropic-announced-claude-mythos-preview-in-late-april-a-mo
 - 2026-06-27-u-s-government-partially-restores-anthropic-s-claude-mythos
 - 2026-05-26-anthropic-s-mythos-moves-toward-staged-enterprise-release
+- 2026-06-29-the-us-government-has-cleared-anthropic-to-redeploy-claude-m
 - 2026-04-07-source-the-hacker-news-reuters-the-star
-- 2026-05-22-spain-s-economy-minister-carlos-cuerpo-confirmed-at-a-meetin
 embedding_id: 2026-04-16-us-federal-agencies-are-quietly-evaluating-anthropic-s-claud
 event_name: ''
 ---
@@ -39,5 +39,5 @@ US federal agencies are quietly evaluating Anthropic's Claude Mythos model despi
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-14-anthropic-announced-claude-mythos-preview-in-late-april-a-mo]] · [[2026-06-27-u-s-government-partially-restores-anthropic-s-claude-mythos]] · [[2026-05-26-anthropic-s-mythos-moves-toward-staged-enterprise-release]] · [[2026-04-07-source-the-hacker-news-reuters-the-star]] · [[2026-05-22-spain-s-economy-minister-carlos-cuerpo-confirmed-at-a-meetin]]
+**Related:** [[2026-05-14-anthropic-announced-claude-mythos-preview-in-late-april-a-mo]] · [[2026-06-27-u-s-government-partially-restores-anthropic-s-claude-mythos]] · [[2026-05-26-anthropic-s-mythos-moves-toward-staged-enterprise-release]] · [[2026-06-29-the-us-government-has-cleared-anthropic-to-redeploy-claude-m]] · [[2026-04-07-source-the-hacker-news-reuters-the-star]]
 <!-- graph:end -->

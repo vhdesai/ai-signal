@@ -22,7 +22,8 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi
-related_article_ids: []
+related_article_ids:
+- 2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-the-cell-s-s
 embedding_id: 2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases
 event_name: ''
 ---
@@ -37,4 +38,5 @@ Google DeepMind introduced AlphaFold Kinome, a molecular biology model built on 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi]]
+**Related:** [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-the-cell-s-s]]
 <!-- graph:end -->

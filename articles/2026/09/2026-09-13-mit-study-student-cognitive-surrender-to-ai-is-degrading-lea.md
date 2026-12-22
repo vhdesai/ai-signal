@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-05-16-mit-disclosed-a-20-decline-in-incoming-graduate-students-a-s
 - 2026-07-11-the-real-danger-of-ai-isn-t-that-it-s-wrong-it-s-that-it-cou
 - 2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr
+- 2026-10-05-ai-is-eroding-office-hours-study-groups-and-faculty-student
 - 2026-04-04-mit-s-computer-science-and-ai-laboratory-published-findings
-- 2026-08-25-mit-argues-ai-is-forcing-a-structural-rethink-of-higher-educ
 embedding_id: 2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A new MIT study warns of "cognitive surrender" — a measurable erosion in stude
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-16-mit-disclosed-a-20-decline-in-incoming-graduate-students-a-s]] · [[2026-07-11-the-real-danger-of-ai-isn-t-that-it-s-wrong-it-s-that-it-cou]] · [[2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr]] · [[2026-04-04-mit-s-computer-science-and-ai-laboratory-published-findings]] · [[2026-08-25-mit-argues-ai-is-forcing-a-structural-rethink-of-higher-educ]]
+**Related:** [[2026-05-16-mit-disclosed-a-20-decline-in-incoming-graduate-students-a-s]] · [[2026-07-11-the-real-danger-of-ai-isn-t-that-it-s-wrong-it-s-that-it-cou]] · [[2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr]] · [[2026-10-05-ai-is-eroding-office-hours-study-groups-and-faculty-student]] · [[2026-04-04-mit-s-computer-science-and-ai-laboratory-published-findings]]
 <!-- graph:end -->

@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-19-meta-launches-muse-for-mac-with-cross-app-file-mail-and-cale
 - 2026-09-19-meta-launches-muse-for-mac-with-cross-app-files-mail-and-cal
 - 2026-09-27-can-muse-overcome-meta-s-trust-issues
 - 2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions
@@ -38,5 +39,5 @@ Meta launched its Muse personal AI agent on iPhone and Mac, and both Muse and ri
 
 **Entities:** [[Anthropic]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-19-meta-launches-muse-for-mac-with-cross-app-files-mail-and-cal]] · [[2026-09-27-can-muse-overcome-meta-s-trust-issues]] · [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions]]
+**Related:** [[2026-09-19-meta-launches-muse-for-mac-with-cross-app-file-mail-and-cale]] · [[2026-09-19-meta-launches-muse-for-mac-with-cross-app-files-mail-and-cal]] · [[2026-09-27-can-muse-overcome-meta-s-trust-issues]] · [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions]]
 <!-- graph:end -->

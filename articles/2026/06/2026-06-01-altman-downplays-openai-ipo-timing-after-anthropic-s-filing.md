@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety
 - 2026-06-10-sam-altman-tells-staff-openai-could-go-public-within-the-nex
 - 2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk
+- 2026-09-13-sam-altman-confirms-openai-will-not-go-public-in-2026
 - 2026-09-12-altman-confirms-openai-ipo-pushed-to-2027-nvidia-in-talks-to
-- 2026-09-13-sam-altman-confirms-openai-will-not-ipo-in-2026
 embedding_id: 2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI CEO Sam Altman said he is not focused on the timing of a potential IPO, a
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]] · [[2026-06-10-sam-altman-tells-staff-openai-could-go-public-within-the-nex]] · [[2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk]] · [[2026-09-12-altman-confirms-openai-ipo-pushed-to-2027-nvidia-in-talks-to]] · [[2026-09-13-sam-altman-confirms-openai-will-not-ipo-in-2026]]
+**Related:** [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]] · [[2026-06-10-sam-altman-tells-staff-openai-could-go-public-within-the-nex]] · [[2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk]] · [[2026-09-13-sam-altman-confirms-openai-will-not-go-public-in-2026]] · [[2026-09-12-altman-confirms-openai-ipo-pushed-to-2027-nvidia-in-talks-to]]
 <!-- graph:end -->

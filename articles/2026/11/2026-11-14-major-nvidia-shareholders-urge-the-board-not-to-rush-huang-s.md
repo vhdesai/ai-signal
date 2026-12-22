@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-11-15-a-petition-asking-nvidia-s-board-to-bring-back-jensen-huang
 - 2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke
 - 2026-11-15-bessent-demands-an-outside-nvidia-ceo-as-huang-s-allies-push
-- 2026-11-15-november-14-2026-the-information
+- 2026-11-14-musk-warns-nvidia-will-lose-handshake-supply-deals-without-h
 - 2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an
 embedding_id: 2026-11-14-major-nvidia-shareholders-urge-the-board-not-to-rush-huang-s
 event_name: ''
@@ -39,5 +39,5 @@ Altimeter Capital's Brad Gerstner and Atreides Management's Gavin Baker publishe
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-15-a-petition-asking-nvidia-s-board-to-bring-back-jensen-huang]] · [[2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke]] · [[2026-11-15-bessent-demands-an-outside-nvidia-ceo-as-huang-s-allies-push]] · [[2026-11-15-november-14-2026-the-information]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]]
+**Related:** [[2026-11-15-a-petition-asking-nvidia-s-board-to-bring-back-jensen-huang]] · [[2026-11-14-investors-and-115-000-petitioners-press-nvidia-s-board-to-ke]] · [[2026-11-15-bessent-demands-an-outside-nvidia-ceo-as-huang-s-allies-push]] · [[2026-11-14-musk-warns-nvidia-will-lose-handshake-supply-deals-without-h]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]]
 <!-- graph:end -->

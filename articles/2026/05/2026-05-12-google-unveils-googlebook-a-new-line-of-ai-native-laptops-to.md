@@ -3,14 +3,14 @@ article_id: 2026-05-12-google-unveils-googlebook-a-new-line-of-ai-native-laptops
 title: Google unveils Googlebook — a new line of AI-native laptops to succeed Chromebook
 date: '2026-05-12'
 source: TechCrunch
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/2026/05/12/google-unveils-googlebooks-a-new-line-of-ai-native-laptops/
+url_canonical: https://techcrunch.com/2026/05/12/google-unveils-googlebooks-a-new-line-of-ai-native-laptops/
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: d50e0c9c2352f96559ffec4e9a35b7b081720c375fab1533572c36a64674be0d
 normalized_title_hash: 68f9aa280b3e2c8b
-canonical_url_hash: ''
+canonical_url_hash: afe50d941ca5e68e
 tags:
 - Breaking
 entities:

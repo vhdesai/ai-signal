@@ -22,7 +22,8 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-10-05-cohere-launches-north-2-with-agent-memory-orchestration-and
-related_article_ids: []
+related_article_ids:
+- 2026-10-05-cohere-s-north-2-gives-budget-constrained-agents-memory
 embedding_id: 2026-10-05-cohere-launches-north-2-with-memory-orchestration-and-cost-c
 event_name: ''
 ---
@@ -37,4 +38,5 @@ Cohere launched North 2, adding cross-session memory, reusable skills, shared li
 **Entities:** [[Cohere]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-10-05-cohere-launches-north-2-with-agent-memory-orchestration-and]]
+**Related:** [[2026-10-05-cohere-s-north-2-gives-budget-constrained-agents-memory]]
 <!-- graph:end -->

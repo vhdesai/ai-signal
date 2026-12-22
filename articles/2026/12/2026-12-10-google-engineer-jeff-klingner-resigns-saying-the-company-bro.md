@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-veteran-google-engineer-quits-over-ai-weapons-and-reckless-d
 - 2026-08-16-jeff-dean-s-last-day-at-google-an-hour-by-hour-breakdown
+- 2026-09-13-google-deepmind-safety-researcher-quits-warns-of-terrifying
 - 2026-09-12-another-anthropic-researcher-resigns-citing-ai-extinction-ri
-- 2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl
-- 2026-12-19-google-deepmind-interpretability-lead-neel-nanda-resigns-urg
 embedding_id: 2026-12-10-google-engineer-jeff-klingner-resigns-saying-the-company-bro
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday, sa
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-16-jeff-dean-s-last-day-at-google-an-hour-by-hour-breakdown]] · [[2026-09-12-another-anthropic-researcher-resigns-citing-ai-extinction-ri]] · [[2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl]] · [[2026-12-19-google-deepmind-interpretability-lead-neel-nanda-resigns-urg]]
+**Related:** [[2026-12-12-veteran-google-engineer-quits-over-ai-weapons-and-reckless-d]] · [[2026-08-16-jeff-dean-s-last-day-at-google-an-hour-by-hour-breakdown]] · [[2026-09-13-google-deepmind-safety-researcher-quits-warns-of-terrifying]] · [[2026-09-12-another-anthropic-researcher-resigns-citing-ai-extinction-ri]]
 <!-- graph:end -->

@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology
+- 2026-12-21-harvard-biologist-says-anthropic-s-claude-conjectures-contai
+- 2026-12-18-anthropic-publishes-270-claude-generated-biology-hypotheses
 - 2026-12-17-anthropic-publishes-claude-conjectures-and-offers-up-to-100
-- 2026-06-30-anthropic-launches-claude-science-a-flagship-product-for-res
-- 2026-09-18-anthropic-quietly-stands-up-a-physical-biology-lab
 embedding_id: 2026-12-17-anthropic-launches-claude-conjectures-an-open-biology-catalo
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic published an open catalog of several hundred AI-identified biology res
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology]] · [[2026-12-17-anthropic-publishes-claude-conjectures-and-offers-up-to-100]] · [[2026-06-30-anthropic-launches-claude-science-a-flagship-product-for-res]] · [[2026-09-18-anthropic-quietly-stands-up-a-physical-biology-lab]]
+**Related:** [[2026-12-17-anthropic-publishes-claude-conjectures-ai-generated-biology]] · [[2026-12-21-harvard-biologist-says-anthropic-s-claude-conjectures-contai]] · [[2026-12-18-anthropic-publishes-270-claude-generated-biology-hypotheses]] · [[2026-12-17-anthropic-publishes-claude-conjectures-and-offers-up-to-100]]
 <!-- graph:end -->

@@ -21,8 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-california-s-assure-act-would-embed-safety-auditors-inside-f
 - 2026-08-22-openai-asks-california-to-strengthen-its-ai-safety-bill
-- 2026-12-12-virginia-gov-abigail-spanberger-proposed-a-six-bill-2027-ai
 - 2026-07-07-illinois-enacts-first-in-nation-law-requiring-independent-sa
 - 2026-08-03-24-california-sb-942-ai-transparency-act-becomes-operative
 embedding_id: 2026-12-07-california-introduces-two-frontier-ai-bills-including-ab-1-w
@@ -37,5 +37,5 @@ Assemblymember Bauer-Kahan, with Attorney General Rob Bonta, introduced AB 1 (th
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-22-openai-asks-california-to-strengthen-its-ai-safety-bill]] · [[2026-12-12-virginia-gov-abigail-spanberger-proposed-a-six-bill-2027-ai]] · [[2026-07-07-illinois-enacts-first-in-nation-law-requiring-independent-sa]] · [[2026-08-03-24-california-sb-942-ai-transparency-act-becomes-operative]]
+**Related:** [[2026-12-07-california-s-assure-act-would-embed-safety-auditors-inside-f]] · [[2026-08-22-openai-asks-california-to-strengthen-its-ai-safety-bill]] · [[2026-07-07-illinois-enacts-first-in-nation-law-requiring-independent-sa]] · [[2026-08-03-24-california-sb-942-ai-transparency-act-becomes-operative]]
 <!-- graph:end -->

@@ -3,14 +3,14 @@ article_id: 2026-05-26-mobilegym-verifiable-parallel-simulator-for-mobile-gui-ag
 title: 'MobileGym: verifiable, parallel simulator for mobile GUI agents'
 date: '2026-05-26'
 source: arXiv
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://arxiv.org/abs/2605.26114
+url_canonical: https://arxiv.org/abs/2605.26114
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: b4d6fc35a392d28af00aa6197ae8b569feac2806b1a47976715ea93e437fae36
 normalized_title_hash: 9aa28ee71b955680
-canonical_url_hash: ''
+canonical_url_hash: 21f788c8ab51dad0
 tags: []
 entities:
 - Anthropic
@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-05-26-veritrace-evolving-mental-models-for-deep-research-agents
 - 2026-06-25-agent-reliability-and-verification-dominate-this-week-s-arxi
 - 2026-05-20-llm-agents-for-science-multi-agent-systems-automate-experime
-- 2026-05-23-arxiv-cs-ai-publishes-new-agentic-rl-and-world-model-work
+- 2026-05-28-arxiv-sees-new-wave-of-agentic-rl-and-tool-use-papers
 embedding_id: 2026-05-26-mobilegym-verifiable-parallel-simulator-for-mobile-gui-agent
 event_name: ''
 ---
@@ -40,5 +40,5 @@ A reproducible, massively parallel simulator for training and evaluating agents 
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar]] · [[2026-05-26-veritrace-evolving-mental-models-for-deep-research-agents]] · [[2026-06-25-agent-reliability-and-verification-dominate-this-week-s-arxi]] · [[2026-05-20-llm-agents-for-science-multi-agent-systems-automate-experime]] · [[2026-05-23-arxiv-cs-ai-publishes-new-agentic-rl-and-world-model-work]]
+**Related:** [[2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar]] · [[2026-05-26-veritrace-evolving-mental-models-for-deep-research-agents]] · [[2026-06-25-agent-reliability-and-verification-dominate-this-week-s-arxi]] · [[2026-05-20-llm-agents-for-science-multi-agent-systems-automate-experime]] · [[2026-05-28-arxiv-sees-new-wave-of-agentic-rl-and-tool-use-papers]]
 <!-- graph:end -->

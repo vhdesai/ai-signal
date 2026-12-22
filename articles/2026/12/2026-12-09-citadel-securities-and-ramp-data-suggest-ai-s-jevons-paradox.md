@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-11-06-ai-s-unit-economics-tighten-token-use-climbs-while-spend-sta
 - 2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu
 - 2026-10-02-ramp-ai-index-us-businesses-are-using-more-ai-and-paying-les
-- 2026-08-23-ramp-data-anthropic-s-fable-5-plateaus-at-11-of-customer-spe
 embedding_id: 2026-12-09-citadel-securities-and-ramp-data-suggest-ai-s-jevons-paradox
 event_name: ''
 ---
@@ -39,5 +38,5 @@ research from Citadel Securities and spending platform Ramp suggests the Jevons 
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-06-ai-s-unit-economics-tighten-token-use-climbs-while-spend-sta]] · [[2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu]] · [[2026-10-02-ramp-ai-index-us-businesses-are-using-more-ai-and-paying-les]] · [[2026-08-23-ramp-data-anthropic-s-fable-5-plateaus-at-11-of-customer-spe]]
+**Related:** [[2026-11-06-ai-s-unit-economics-tighten-token-use-climbs-while-spend-sta]] · [[2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu]] · [[2026-10-02-ramp-ai-index-us-businesses-are-using-more-ai-and-paying-les]]
 <!-- graph:end -->

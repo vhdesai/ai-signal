@@ -4,14 +4,14 @@ title: 'Hugging Face Daily Papers: ~30 New Submissions Including Google DeepMind
   Tencent Hunyuan, Georgia Tech'
 date: '2026-05-11'
 source: 🔗 Hugging Face Daily Papers  · 🏛 Multiple institutions
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://huggingface.co/papers
+url_canonical: https://huggingface.co/papers
+url_status: found
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: d1b6d1adf0e3c39a6111a513124148a6984043b4dd03f32c7831f50abe6f5c3c
 normalized_title_hash: c03d0b390817ef80
-canonical_url_hash: ''
+canonical_url_hash: ad5732584a030ad6
 tags:
 - New
 entities:

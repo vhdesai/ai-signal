@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-australia-plans-stronger-ai-oversight-and-mandatory-incident
 - 2026-11-09-australia-creates-an-ai-regulator-after-an-openai-agent-brea
-- 2026-11-10-november-9-2026-prime-minister-of-canada
+- 2026-11-09-australia-to-create-an-ai-safety-regulator-after-openai-agen
+- 2026-11-10-australia-creates-an-ai-regulator-after-an-openai-agent-brea
 - 2026-07-19-australia-to-curb-government-use-of-automated-ai-decision-ma
-- 2026-05-05-trendingeu-ai-act-full-enforcement-approaches-august-2026-hi
 embedding_id: 2026-11-10-australia-plans-an-ai-safety-regulator-and-mandatory-protect
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The Australian Government has announced plans for a targeted AI safety regulator
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-09-australia-plans-stronger-ai-oversight-and-mandatory-incident]] · [[2026-11-09-australia-creates-an-ai-regulator-after-an-openai-agent-brea]] · [[2026-11-10-november-9-2026-prime-minister-of-canada]] · [[2026-07-19-australia-to-curb-government-use-of-automated-ai-decision-ma]] · [[2026-05-05-trendingeu-ai-act-full-enforcement-approaches-august-2026-hi]]
+**Related:** [[2026-11-09-australia-plans-stronger-ai-oversight-and-mandatory-incident]] · [[2026-11-09-australia-creates-an-ai-regulator-after-an-openai-agent-brea]] · [[2026-11-09-australia-to-create-an-ai-safety-regulator-after-openai-agen]] · [[2026-11-10-australia-creates-an-ai-regulator-after-an-openai-agent-brea]] · [[2026-07-19-australia-to-curb-government-use-of-automated-ai-decision-ma]]
 <!-- graph:end -->

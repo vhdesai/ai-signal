@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-09-14-anthropic-picks-nasdaq-for-potential-ipo
 - 2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda
 - 2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re
+- 2026-11-13-amodei-calls-compute-anthropic-s-deepest-business-dilemma-ah
 - 2026-09-12-anthropic-s-prisoner-s-dilemma-the-skeptical-read-of-the-slo
-- 2026-12-18-anthropic-closes-above-2-trillion-and-is-set-to-join-the-nas
 embedding_id: 2026-09-14-anthropic-walks-a-tightrope-to-nasdaq-preaching-restraint-wh
 event_name: ''
 ---
@@ -41,5 +41,5 @@ event_name: ''
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-14-anthropic-picks-nasdaq-for-potential-ipo]] · [[2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda]] · [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re]] · [[2026-09-12-anthropic-s-prisoner-s-dilemma-the-skeptical-read-of-the-slo]] · [[2026-12-18-anthropic-closes-above-2-trillion-and-is-set-to-join-the-nas]]
+**Related:** [[2026-09-14-anthropic-picks-nasdaq-for-potential-ipo]] · [[2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda]] · [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re]] · [[2026-11-13-amodei-calls-compute-anthropic-s-deepest-business-dilemma-ah]] · [[2026-09-12-anthropic-s-prisoner-s-dilemma-the-skeptical-read-of-the-slo]]
 <!-- graph:end -->

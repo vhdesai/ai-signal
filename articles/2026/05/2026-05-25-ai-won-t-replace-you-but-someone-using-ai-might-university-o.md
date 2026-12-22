@@ -3,14 +3,14 @@ article_id: 2026-05-25-ai-won-t-replace-you-but-someone-using-ai-might-universit
 title: '"AI won''t replace you, but someone using AI might" – University of Vaasa'
 date: '2026-05-25'
 source: ScienceDaily
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.sciencedaily.com/releases/2026/05/260525000448.htm
+url_canonical: https://www.sciencedaily.com/releases/2026/05/260525000448.htm
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 12b7aa06ac83a069d2e3856e0de9768cc3a004b737610bf5e5a0dbd7e29c3fd3
 normalized_title_hash: c776593ec1691d97
-canonical_url_hash: ''
+canonical_url_hash: c49f3ca5c144121a
 tags: []
 entities: []
 themes:

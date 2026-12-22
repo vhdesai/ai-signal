@@ -3,13 +3,13 @@ article_id: 2026-04-25-google-plans-up-to-40b-anthropic-investment
 title: Google plans up to $40B Anthropic investment
 date: '2026-04-25'
 source: The AI Track
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://theaitrack.com/ai-news-may-2026-in-depth-and-concise/
+url_canonical: https://theaitrack.com/ai-news-may-2026-in-depth-and-concise/
+url_status: found
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: e88ddf2a9f1be59298f44a18ada9147a510c7925daff0416be1c489c993a25bb
 normalized_title_hash: b9b4b2bc3bf9a7a4
-canonical_url_hash: ''
+canonical_url_hash: ab7d7bf3fb0cca77
 tags: []
 entities:
 - Anthropic

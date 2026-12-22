@@ -2,7 +2,7 @@
 article_id: 2026-05-26-uc-berkeley-bair-posts-work-on-verifier-models-for-agentic-c
 title: UC Berkeley BAIR Posts Work on Verifier Models for Agentic Coding
 date: '2026-05-26'
-source: 'Source: Berkeley AI Research (BAIR) Blog'
+source: Berkeley AI Research (BAIR) Blog
 url_original: null
 url_canonical: null
 url_status: missing

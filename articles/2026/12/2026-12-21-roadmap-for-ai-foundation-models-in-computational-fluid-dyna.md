@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-05-pitchbook-factory-robotics-still-needs-more-than-smarter-fou
+- 2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i
 - 2026-09-13-china-s-data-regulator-plans-standards-for-embodied-ai-train
 - 2026-09-08-openai-publishes-agent-generated-proof-of-finite-time-singul
 - 2026-05-20-scaling-laws-for-embodied-ai
-- 2026-05-13-an-open-access-review-article-published-today-in-discover-ar
 embedding_id: 2026-12-21-roadmap-for-ai-foundation-models-in-computational-fluid-dyna
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Neil Ashton, Johannes Brandstetter and Siddhartha Mishra propose what they call 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-09-05-pitchbook-factory-robotics-still-needs-more-than-smarter-fou]] · [[2026-09-13-china-s-data-regulator-plans-standards-for-embodied-ai-train]] · [[2026-09-08-openai-publishes-agent-generated-proof-of-finite-time-singul]] · [[2026-05-20-scaling-laws-for-embodied-ai]] · [[2026-05-13-an-open-access-review-article-published-today-in-discover-ar]]
+**Related:** [[2026-09-05-pitchbook-factory-robotics-still-needs-more-than-smarter-fou]] · [[2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i]] · [[2026-09-13-china-s-data-regulator-plans-standards-for-embodied-ai-train]] · [[2026-09-08-openai-publishes-agent-generated-proof-of-finite-time-singul]] · [[2026-05-20-scaling-laws-for-embodied-ai]]
 <!-- graph:end -->

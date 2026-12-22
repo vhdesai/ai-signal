@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-11-18-bytedance-nears-a-500-million-azure-deal-for-openai-models-i
 - 2026-07-07-beijing-reportedly-weighs-restricting-overseas-access-to-adv
 - 2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a
+- 2026-11-06-house-committees-ask-jensen-huang-for-a-closed-door-briefing
 - 2026-05-23-the-us-house-of-representatives-has-opened-an-inquiry-into-a
-- 2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym
 embedding_id: 2026-11-18-house-panel-questions-reported-microsoft-bytedance-ai-discus
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Reuters reports that the House Select Committee on China requested a Microsoft b
 
 **Entities:** [[ByteDance]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-18-bytedance-nears-a-500-million-azure-deal-for-openai-models-i]] · [[2026-07-07-beijing-reportedly-weighs-restricting-overseas-access-to-adv]] · [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]] · [[2026-05-23-the-us-house-of-representatives-has-opened-an-inquiry-into-a]] · [[2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym]]
+**Related:** [[2026-11-18-bytedance-nears-a-500-million-azure-deal-for-openai-models-i]] · [[2026-07-07-beijing-reportedly-weighs-restricting-overseas-access-to-adv]] · [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]] · [[2026-11-06-house-committees-ask-jensen-huang-for-a-closed-door-briefing]] · [[2026-05-23-the-us-house-of-representatives-has-opened-an-inquiry-into-a]]
 <!-- graph:end -->

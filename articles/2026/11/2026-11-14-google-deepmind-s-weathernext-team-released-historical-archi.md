@@ -8,7 +8,7 @@ title: Google DeepMind’s WeatherNext team released historical archives and liv
   for weather, flood, drought and climate modeling, including in regions with limited
   radar coverage.
 date: '2026-11-14'
-source: 'Source: Google DeepMind'
+source: Google DeepMind
 url_original: null
 url_canonical: null
 url_status: missing
@@ -38,8 +38,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-03-google-deepmind-releases-weathernext-3-with-higher-resolutio
-- 2026-08-06-google-deepmind-s-weathernext-2-achieves-breakthrough-cyclon
+- 2026-09-03-google-deepmind-introduces-weathernext-3-for-hourly-5-km-glo
 embedding_id: 2026-11-14-google-deepmind-s-weathernext-team-released-historical-archi
 event_name: ''
 ---
@@ -53,5 +52,5 @@ https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/ 
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[DeepSeek]] · [[Google]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Perplexity]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-03-google-deepmind-releases-weathernext-3-with-higher-resolutio]] · [[2026-08-06-google-deepmind-s-weathernext-2-achieves-breakthrough-cyclon]]
+**Related:** [[2026-09-03-google-deepmind-introduces-weathernext-3-for-hourly-5-km-glo]]
 <!-- graph:end -->

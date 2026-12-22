@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-13-stanford-ai-index-world-ai-compute-grows-3-3-per-year-traini
+- 2026-11-12-softbank-leads-500m-round-in-agile-robots-at-8-5b-valuation
 - 2026-07-30-eu-commits-10b-to-build-up-to-seven-ai-gigafactories
 - 2026-05-14-the-stanford-human-centered-ai-institute-released-its-2026-a
 - 2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a
-- 2026-09-03-hot-university-of-washington-allen-institute-and-fred-hutch
 embedding_id: 2026-09-24-max-planck-institute-for-informatics-and-stanford-engineerin
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The Max Planck Center for Visual and Multimodal Artificial Intelligence (MPC-VMI
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-04-13-stanford-ai-index-world-ai-compute-grows-3-3-per-year-traini]] · [[2026-07-30-eu-commits-10b-to-build-up-to-seven-ai-gigafactories]] · [[2026-05-14-the-stanford-human-centered-ai-institute-released-its-2026-a]] · [[2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a]] · [[2026-09-03-hot-university-of-washington-allen-institute-and-fred-hutch]]
+**Related:** [[2026-04-13-stanford-ai-index-world-ai-compute-grows-3-3-per-year-traini]] · [[2026-11-12-softbank-leads-500m-round-in-agile-robots-at-8-5b-valuation]] · [[2026-07-30-eu-commits-10b-to-build-up-to-seven-ai-gigafactories]] · [[2026-05-14-the-stanford-human-centered-ai-institute-released-its-2026-a]] · [[2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a]]
 <!-- graph:end -->

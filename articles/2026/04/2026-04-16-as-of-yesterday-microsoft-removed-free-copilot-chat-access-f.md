@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off
 - 2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot
 - 2026-09-25-microsoft-packages-business-ai-into-a-single-usage-priced-co
-- 2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter
+- 2026-12-18-the-information-paid-microsoft-365-copilot-seat-growth-slowe
 embedding_id: 2026-04-16-as-of-yesterday-microsoft-removed-free-copilot-chat-access-f
 event_name: ''
 ---
@@ -40,5 +40,5 @@ As of yesterday, Microsoft removed free Copilot Chat access from Word, Excel, Po
 
 **Entities:** [[Apple]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps]] · [[2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off]] · [[2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-usage-priced-co]] · [[2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter]]
+**Related:** [[2026-05-10-microsoft-removing-free-copilot-chat-from-office-apps]] · [[2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off]] · [[2026-12-17-microsoft-adds-openai-s-gpt-6-3-astra-to-microsoft-copilot]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-usage-priced-co]] · [[2026-12-18-the-information-paid-microsoft-365-copilot-seat-growth-slowe]]
 <!-- graph:end -->

@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-13-china-s-leaders-warn-of-a-us-ai-bust-as-domestic-internet-gi
+- 2026-12-13-an-ai-spending-bust-gets-xi-s-attention
 - 2026-09-25-brookings-paper-projects-a-10-3t-us-ai-buildout-through-2032
 - 2026-07-22-dealbook-highlights-u-s-warning-on-chinese-ai-risks
 embedding_id: 2026-12-12-china-s-leadership-flags-ai-bust-risk-citing-exposure-to-a-u
@@ -37,5 +38,5 @@ Bloomberg reports that Xi Jinping warned of "disorderly development" in frontier
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-13-china-s-leaders-warn-of-a-us-ai-bust-as-domestic-internet-gi]] · [[2026-09-25-brookings-paper-projects-a-10-3t-us-ai-buildout-through-2032]] · [[2026-07-22-dealbook-highlights-u-s-warning-on-chinese-ai-risks]]
+**Related:** [[2026-12-13-china-s-leaders-warn-of-a-us-ai-bust-as-domestic-internet-gi]] · [[2026-12-13-an-ai-spending-bust-gets-xi-s-attention]] · [[2026-09-25-brookings-paper-projects-a-10-3t-us-ai-buildout-through-2032]] · [[2026-07-22-dealbook-highlights-u-s-warning-on-chinese-ai-risks]]
 <!-- graph:end -->

@@ -20,7 +20,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-03-google-deepmind-releases-weathernext-3-with-higher-resolutio
+canonical_article_id: 2026-09-03-google-deepmind-introduces-weathernext-3-for-hourly-5-km-glo
 related_article_ids: []
 embedding_id: 2026-09-03-new-trending-google-deepmind-introduces-weathernext-3-with-h
 event_name: ''
@@ -35,5 +35,5 @@ Google DeepMind and Google Research introduced WeatherNext 3, described as their
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Canonical:** [[2026-09-03-google-deepmind-releases-weathernext-3-with-higher-resolutio]]
+**Canonical:** [[2026-09-03-google-deepmind-introduces-weathernext-3-for-hourly-5-km-glo]]
 <!-- graph:end -->

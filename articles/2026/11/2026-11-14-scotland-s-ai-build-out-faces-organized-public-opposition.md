@@ -38,11 +38,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-15-november-14-2026-wall-street-journal
+- 2026-11-14-thousands-march-in-edinburgh-against-large-scale-ai-data-cen
 - 2026-11-14-data-center-backlash-spreads-as-thousands-march-in-edinburgh
 - 2026-10-12-britain-steps-up-national-defences-against-growing-ai-risks
 - 2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm
-- 2026-11-06-november-6-2026-wall-street-journal
+- 2026-08-16-farmers-become-symbol-of-resistance-to-ai-data-center-land-d
 embedding_id: 2026-11-14-scotland-s-ai-build-out-faces-organized-public-opposition
 event_name: ''
 ---
@@ -56,5 +56,5 @@ Public acceptance is emerging as a practical constraint on AI capacity expansion
 
 **Entities:** [[Alibaba]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Palantir]] · [[Tencent]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-15-november-14-2026-wall-street-journal]] · [[2026-11-14-data-center-backlash-spreads-as-thousands-march-in-edinburgh]] · [[2026-10-12-britain-steps-up-national-defences-against-growing-ai-risks]] · [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]] · [[2026-11-06-november-6-2026-wall-street-journal]]
+**Related:** [[2026-11-14-thousands-march-in-edinburgh-against-large-scale-ai-data-cen]] · [[2026-11-14-data-center-backlash-spreads-as-thousands-march-in-edinburgh]] · [[2026-10-12-britain-steps-up-national-defences-against-growing-ai-risks]] · [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]] · [[2026-08-16-farmers-become-symbol-of-resistance-to-ai-data-center-land-d]]
 <!-- graph:end -->

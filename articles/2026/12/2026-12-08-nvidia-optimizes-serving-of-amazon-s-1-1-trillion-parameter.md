@@ -24,7 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo
-- 2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill
+- 2026-08-12-nvidia-details-serving-alibaba-s-2-4t-parameter-qwen3-8-mode
 embedding_id: 2026-12-08-nvidia-optimizes-serving-of-amazon-s-1-1-trillion-parameter
 event_name: ''
 ---
@@ -38,5 +38,5 @@ NVIDIA detailed work with RadixArk and the SGLang team to serve Amazon Ergo, Ama
 
 **Entities:** [[Amazon]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo]] · [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill]]
+**Related:** [[2026-12-01-amazon-releases-ergo-a-1-1-trillion-parameter-open-weight-mo]] · [[2026-08-12-nvidia-details-serving-alibaba-s-2-4t-parameter-qwen3-8-mode]]
 <!-- graph:end -->

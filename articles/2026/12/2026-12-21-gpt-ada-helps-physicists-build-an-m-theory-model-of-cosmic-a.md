@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-gpt-ada-helps-stanford-physicists-build-an-explicit-m-theory
 - 2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol
 - 2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op
-- 2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh
 embedding_id: 2026-12-21-gpt-ada-helps-physicists-build-an-m-theory-model-of-cosmic-a
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI says GPT-Ada helped physicists produce two preprints, including an explic
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol]] · [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]]
+**Related:** [[2026-12-21-gpt-ada-helps-stanford-physicists-build-an-explicit-m-theory]] · [[2026-12-06-an-anonymous-4-5-million-line-lean-proof-claims-a-60-year-ol]] · [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op]]
 <!-- graph:end -->

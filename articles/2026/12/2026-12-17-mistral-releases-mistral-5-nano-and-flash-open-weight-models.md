@@ -24,9 +24,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-mistral-5-nano-and-flash-built-with-nvidia-are-now-the-top-o
 - 2026-12-17-mistral-5-flash-and-nano-built-with-nvidia-become-the-top-op
 - 2026-10-06-mistral-debuts-large-4-le-chonk-a-1t-parameter-open-weight-f
-- 2026-10-06-mistral-previews-large-4-adding-pressure-to-the-open-weight
 embedding_id: 2026-12-17-mistral-releases-mistral-5-nano-and-flash-open-weight-models
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Mistral released two open-weight models pre-trained from scratch with Nvidia. Na
 
 **Entities:** [[DeepSeek]] · [[Mistral]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-17-mistral-5-flash-and-nano-built-with-nvidia-become-the-top-op]] · [[2026-10-06-mistral-debuts-large-4-le-chonk-a-1t-parameter-open-weight-f]] · [[2026-10-06-mistral-previews-large-4-adding-pressure-to-the-open-weight]]
+**Related:** [[2026-12-18-mistral-5-nano-and-flash-built-with-nvidia-are-now-the-top-o]] · [[2026-12-17-mistral-5-flash-and-nano-built-with-nvidia-become-the-top-op]] · [[2026-10-06-mistral-debuts-large-4-le-chonk-a-1t-parameter-open-weight-f]]
 <!-- graph:end -->

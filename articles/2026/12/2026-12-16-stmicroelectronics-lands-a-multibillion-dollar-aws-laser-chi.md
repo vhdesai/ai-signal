@@ -26,6 +26,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-stmicroelectronics-wins-a-multibillion-dollar-aws-deal-for-a
 - 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it
 - 2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia
 - 2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst
@@ -43,5 +44,5 @@ STMicroelectronics will supply AWS with laser chips for the optical interconnect
 
 **Entities:** [[Amazon]] · [[Cerebras]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it]] · [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia]] · [[2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst]] · [[2026-11-13-cerebras-signs-microsoft-as-its-third-hyperscaler-customer-a]]
+**Related:** [[2026-12-16-stmicroelectronics-wins-a-multibillion-dollar-aws-deal-for-a]] · [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it]] · [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia]] · [[2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst]] · [[2026-11-13-cerebras-signs-microsoft-as-its-third-hyperscaler-customer-a]]
 <!-- graph:end -->

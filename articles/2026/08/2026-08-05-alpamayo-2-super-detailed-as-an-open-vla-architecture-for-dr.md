@@ -3,14 +3,14 @@ article_id: 2026-08-05-alpamayo-2-super-detailed-as-an-open-vla-architecture-for
 title: Alpamayo 2 Super detailed as an open VLA architecture for driving
 date: '2026-08-05'
 source: MarkTechPost · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.marktechpost.com/2026/08/05/nvidia-alpamayo-2-super-open-vla-model-autonomous-driving/
+url_canonical: https://www.marktechpost.com/2026/08/05/nvidia-alpamayo-2-super-open-vla-model-autonomous-driving/
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 33ad1d17ecd0efed67dc785d225be2e0ebf547a5a6e899a1fd0eb668ab4dd3ff
 normalized_title_hash: 421a2676c9288b42
-canonical_url_hash: ''
+canonical_url_hash: 81d4590c9503a4a4
 tags: []
 entities:
 - Amazon

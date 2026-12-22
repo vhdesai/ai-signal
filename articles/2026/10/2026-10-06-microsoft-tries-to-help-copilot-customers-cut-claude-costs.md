@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-06-microsoft-s-claude-optimization-illustrates-the-next-phase-o
+- 2026-11-16-microsoft-data-shows-claude-for-microsoft-365-at-under-a-ten
 - 2026-10-05-microsoft-trims-internal-claude-spending-meta-also-pulls-bac
 embedding_id: 2026-10-06-microsoft-tries-to-help-copilot-customers-cut-claude-costs
 event_name: ''
@@ -36,5 +37,5 @@ The Information reports Microsoft cut internal Claude spending by more than 33% 
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-10-06-microsoft-s-claude-optimization-illustrates-the-next-phase-o]] · [[2026-10-05-microsoft-trims-internal-claude-spending-meta-also-pulls-bac]]
+**Related:** [[2026-10-06-microsoft-s-claude-optimization-illustrates-the-next-phase-o]] · [[2026-11-16-microsoft-data-shows-claude-for-microsoft-365-at-under-a-ten]] · [[2026-10-05-microsoft-trims-internal-claude-spending-meta-also-pulls-bac]]
 <!-- graph:end -->

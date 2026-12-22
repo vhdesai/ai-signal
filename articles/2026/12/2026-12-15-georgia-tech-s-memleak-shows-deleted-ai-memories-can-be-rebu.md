@@ -31,9 +31,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-15-georgia-tech-s-memleak-shows-deleted-facts-can-be-rebuilt-fr
+- 2026-12-16-chatgpt-and-claude-often-reuse-personal-details-after-agreei
 - 2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b
 - 2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months
-- 2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred
 embedding_id: 2026-12-15-georgia-tech-s-memleak-shows-deleted-ai-memories-can-be-rebu
 event_name: ''
 ---
@@ -47,5 +47,5 @@ Georgia Tech researchers built MemLeak, a NeurIPS 2026 benchmark that tests whet
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Cerebras]] · [[Databricks]] · [[NVIDIA]] · [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-15-georgia-tech-s-memleak-shows-deleted-facts-can-be-rebuilt-fr]] · [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b]] · [[2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months]] · [[2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred]]
+**Related:** [[2026-12-15-georgia-tech-s-memleak-shows-deleted-facts-can-be-rebuilt-fr]] · [[2026-12-16-chatgpt-and-claude-often-reuse-personal-details-after-agreei]] · [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b]] · [[2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months]]
 <!-- graph:end -->

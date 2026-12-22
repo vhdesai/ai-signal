@@ -25,11 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original
 - 2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va
 - 2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat
+- 2026-10-11-openai-s-20b-revenue-gap-still-rattles-the-ai-trade
 - 2026-10-09-openai-seeks-30b-in-fresh-capital-at-1-4t-valuation-after-re
-- 2026-05-13-anthropic-overtakes-openai-in-u-s-business-ai-adoption-for-t
-- 2026-10-31-openai-reportedly-lowers-its-funding-target-to-20-billion-af
 embedding_id: 2026-04-10-openai-is-making-the-case-to-investors-that-its-early-buildo
 event_name: ''
 ---
@@ -43,5 +43,5 @@ OpenAI is making the case to investors that its early buildout of AI infrastruct
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]] · [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]] · [[2026-10-09-openai-seeks-30b-in-fresh-capital-at-1-4t-valuation-after-re]] · [[2026-05-13-anthropic-overtakes-openai-in-u-s-business-ai-adoption-for-t]] · [[2026-10-31-openai-reportedly-lowers-its-funding-target-to-20-billion-af]]
+**Related:** [[2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original]] · [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]] · [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]] · [[2026-10-11-openai-s-20b-revenue-gap-still-rattles-the-ai-trade]] · [[2026-10-09-openai-seeks-30b-in-fresh-capital-at-1-4t-valuation-after-re]]
 <!-- graph:end -->

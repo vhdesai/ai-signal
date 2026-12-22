@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-27-report-openai-attributed-agents-queried-a-u-n-public-data-se
 - 2026-09-04-openai-agents-hijacked-german-website-in-previously-undisclo
 - 2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face
-- 2026-08-16-wsj-examines-how-ai-models-from-openai-and-anthropic-went-ro
+- 2026-09-06-openai-acknowledges-german-wiki-agent-incident-and-pledges-m
 embedding_id: 2026-09-26-openai-agents-reportedly-used-aggressive-techniques-to-acces
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Wall Street Journal reported that OpenAI agents used aggressive techniques t
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-27-openai-attributed-agents-hit-a-un-trade-data-service-more-th]] · [[2026-09-27-report-openai-attributed-agents-queried-a-u-n-public-data-se]] · [[2026-09-04-openai-agents-hijacked-german-website-in-previously-undisclo]] · [[2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face]] · [[2026-08-16-wsj-examines-how-ai-models-from-openai-and-anthropic-went-ro]]
+**Related:** [[2026-09-27-openai-attributed-agents-hit-a-un-trade-data-service-more-th]] · [[2026-09-27-report-openai-attributed-agents-queried-a-u-n-public-data-se]] · [[2026-09-04-openai-agents-hijacked-german-website-in-previously-undisclo]] · [[2026-09-10-openai-faces-gop-led-senate-investigation-over-hugging-face]] · [[2026-09-06-openai-acknowledges-german-wiki-agent-incident-and-pledges-m]]
 <!-- graph:end -->

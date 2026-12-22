@@ -27,7 +27,6 @@ related_article_ids:
 - 2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov
 - 2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen
 - 2026-10-01-pitchbook-anthropic-revenue-jumped-from-4-73b-q1-2026-to-11
-- 2026-11-02-anthropic-discloses-rapid-growth-and-substantial-compute-com
 embedding_id: 2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract
 event_name: ''
 ---
@@ -41,5 +40,5 @@ The Information reports that CFO Krishna Rao spent October reassuring investors 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-14-anthropic-s-517b-compute-book-undercuts-its-own-slowdown-mes]] · [[2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov]] · [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen]] · [[2026-10-01-pitchbook-anthropic-revenue-jumped-from-4-73b-q1-2026-to-11]] · [[2026-11-02-anthropic-discloses-rapid-growth-and-substantial-compute-com]]
+**Related:** [[2026-09-14-anthropic-s-517b-compute-book-undercuts-its-own-slowdown-mes]] · [[2026-09-06-anthropic-has-signed-roughly-517-billion-in-compute-deals-ov]] · [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen]] · [[2026-10-01-pitchbook-anthropic-revenue-jumped-from-4-73b-q1-2026-to-11]]
 <!-- graph:end -->

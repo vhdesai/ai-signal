@@ -22,11 +22,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-06-nyt-china-s-top-spy-agency-recruited-woman-who-targeted-jens
+- 2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi
+- 2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces
 - 2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an
 - 2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo
-- 2026-11-08-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an
-- 2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite
-- 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 embedding_id: 2026-11-07-us-intelligence-memo-reportedly-says-china-recruited-a-tech
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Citing The New York Times and the Financial Times, TechCrunch reports that a mem
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo]] · [[2026-11-08-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]]
+**Related:** [[2026-11-06-nyt-china-s-top-spy-agency-recruited-woman-who-targeted-jens]] · [[2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi]] · [[2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces]] · [[2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo]]
 <!-- graph:end -->

@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-japan-targets-20-gw-of-new-ai-data-centers-meta-drops-local
 - 2026-07-21-data-centers-expected-to-use-four-times-more-u-s-electricity
 - 2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion
 - 2026-09-15-us-ai-data-centers-on-track-to-consume-more-natural-gas-than
-- 2026-10-02-china-sets-a-2030-target-to-grow-intelligent-computing-capac
 embedding_id: 2026-12-08-japan-targets-more-than-20-gw-of-new-ai-data-center-capacity
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Japan aims to secure more than 20 gigawatts of additional AI-driven data center 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-21-data-centers-expected-to-use-four-times-more-u-s-electricity]] · [[2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion]] · [[2026-09-15-us-ai-data-centers-on-track-to-consume-more-natural-gas-than]] · [[2026-10-02-china-sets-a-2030-target-to-grow-intelligent-computing-capac]]
+**Related:** [[2026-12-08-japan-targets-20-gw-of-new-ai-data-centers-meta-drops-local]] · [[2026-07-21-data-centers-expected-to-use-four-times-more-u-s-electricity]] · [[2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion]] · [[2026-09-15-us-ai-data-centers-on-track-to-consume-more-natural-gas-than]]
 <!-- graph:end -->

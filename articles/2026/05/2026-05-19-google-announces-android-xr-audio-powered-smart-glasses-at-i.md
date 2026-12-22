@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - event-google-i-o-2026-google-i-o-2026-android-xr-and-hardware
 - 2026-05-19-breaking-google-i-o-2026-gemini-4-0-android-xr-glasses-alumi
+- 2026-11-12-google-returns-to-smart-glasses-with-395-intelligent-eyewear
 - 2026-05-18-google-i-o-eve-gemini-intelligence-android-xr-smart-glasses
-- 2026-05-25-xreal-google-s-smartglasses-partner-says-it-has-finally-crac
 embedding_id: 2026-05-19-google-announces-android-xr-audio-powered-smart-glasses-at-i
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google announced Android XR smart glasses at I/O 2026, taking a direct page from
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[event-google-i-o-2026-google-i-o-2026-android-xr-and-hardware]] · [[2026-05-19-breaking-google-i-o-2026-gemini-4-0-android-xr-glasses-alumi]] · [[2026-05-18-google-i-o-eve-gemini-intelligence-android-xr-smart-glasses]] · [[2026-05-25-xreal-google-s-smartglasses-partner-says-it-has-finally-crac]]
+**Related:** [[event-google-i-o-2026-google-i-o-2026-android-xr-and-hardware]] · [[2026-05-19-breaking-google-i-o-2026-gemini-4-0-android-xr-glasses-alumi]] · [[2026-11-12-google-returns-to-smart-glasses-with-395-intelligent-eyewear]] · [[2026-05-18-google-i-o-eve-gemini-intelligence-android-xr-smart-glasses]]
 <!-- graph:end -->

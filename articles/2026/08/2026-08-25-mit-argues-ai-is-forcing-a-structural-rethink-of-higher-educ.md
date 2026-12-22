@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-08-31-mit-linked-coverage-says-colleges-may-need-to-rethink-assess
 - 2026-07-06-new-study-argues-universities-must-rethink-teaching-and-asse
 - 2026-08-28-mit-committee-report-calls-for-alternative-grading-and-more
 - 2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea
 - 2026-04-04-mit-s-computer-science-and-ai-laboratory-published-findings
-- 2026-07-11-ai-enabled-cheating-is-forcing-some-schools-to-go-analog
 embedding_id: 2026-08-25-mit-argues-ai-is-forcing-a-structural-rethink-of-higher-educ
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MIT leadership made the case that AI is forcing universities to reconsider what 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-06-new-study-argues-universities-must-rethink-teaching-and-asse]] · [[2026-08-28-mit-committee-report-calls-for-alternative-grading-and-more]] · [[2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea]] · [[2026-04-04-mit-s-computer-science-and-ai-laboratory-published-findings]] · [[2026-07-11-ai-enabled-cheating-is-forcing-some-schools-to-go-analog]]
+**Related:** [[2026-08-31-mit-linked-coverage-says-colleges-may-need-to-rethink-assess]] · [[2026-07-06-new-study-argues-universities-must-rethink-teaching-and-asse]] · [[2026-08-28-mit-committee-report-calls-for-alternative-grading-and-more]] · [[2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea]] · [[2026-04-04-mit-s-computer-science-and-ai-laboratory-published-findings]]
 <!-- graph:end -->

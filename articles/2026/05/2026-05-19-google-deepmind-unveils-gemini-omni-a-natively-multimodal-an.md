@@ -3,14 +3,14 @@ article_id: 2026-05-19-google-deepmind-unveils-gemini-omni-a-natively-multimodal
 title: Google DeepMind unveils Gemini Omni — a natively multimodal "any-to-any" model
 date: '2026-05-19'
 source: TechCrunch · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/2026/05/19/google-updates-its-gemini-app-to-take-on-chatgpt-and-claude-at-io-2026/
+url_canonical: https://techcrunch.com/2026/05/19/google-updates-its-gemini-app-to-take-on-chatgpt-and-claude-at-io-2026/
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: c36f16650b15aa68dbc3a31869c55b763ed2faa101c4a4d88dd0ba6e217310eb
 normalized_title_hash: b36446d567298f0b
-canonical_url_hash: ''
+canonical_url_hash: 6e66548913224e39
 tags:
 - Breaking
 - New

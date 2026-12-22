@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-05-26-anthropic-s-claude-mythos-moves-toward-public-release-via-cl
 - 2026-04-10-anthropic-formally-confirmed-claude-mythos-preview-first-sur
 - 2026-05-26-anthropic-s-mythos-moves-toward-staged-enterprise-release
-- 2026-05-26-anthropic-prepares-mythos-1-for-staged-release-inside-claude
+- 2026-05-15-why-anthropic-is-withholding-its-mythos-model-capability-con
 embedding_id: 2026-04-10-anthropic-s-decision-to-develop-but-withhold-claude-mythos-f
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Anthropic's decision to develop but withhold Claude Mythos from public release i
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-01-anthropic-s-mythos-cybersecurity-ai-model-deemed-too-dangero]] · [[2026-05-26-anthropic-s-claude-mythos-moves-toward-public-release-via-cl]] · [[2026-04-10-anthropic-formally-confirmed-claude-mythos-preview-first-sur]] · [[2026-05-26-anthropic-s-mythos-moves-toward-staged-enterprise-release]] · [[2026-05-26-anthropic-prepares-mythos-1-for-staged-release-inside-claude]]
+**Related:** [[2026-05-01-anthropic-s-mythos-cybersecurity-ai-model-deemed-too-dangero]] · [[2026-05-26-anthropic-s-claude-mythos-moves-toward-public-release-via-cl]] · [[2026-04-10-anthropic-formally-confirmed-claude-mythos-preview-first-sur]] · [[2026-05-26-anthropic-s-mythos-moves-toward-staged-enterprise-release]] · [[2026-05-15-why-anthropic-is-withholding-its-mythos-model-capability-con]]
 <!-- graph:end -->

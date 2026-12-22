@@ -18,14 +18,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an
-- 2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at
-- 2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but
-- 2026-10-18-anthropic-proposes-federal-ai-safety-bill-with-u-s-power-to
-- 2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an
+dedupe_status: duplicate
+canonical_article_id: 2026-12-08-amodei-backs-california-bills-that-could-let-regulators-bloc
+related_article_ids: []
 embedding_id: 2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha
 event_name: ''
 ---
@@ -39,5 +34,5 @@ Anthropic CEO Dario Amodei said in a December 8 statement on X that several prov
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an]] · [[2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-10-18-anthropic-proposes-federal-ai-safety-bill-with-u-s-power-to]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]]
+**Canonical:** [[2026-12-08-amodei-backs-california-bills-that-could-let-regulators-bloc]]
 <!-- graph:end -->

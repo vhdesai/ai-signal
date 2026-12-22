@@ -23,8 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us
 - 2026-08-26-huawei-pitches-egypt-on-ascend-powered-ai-data-centers-for-m
-- 2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de
-- 2026-05-26-huawei-s-ai-chip-progress-sharpens-the-geopolitics-of-comput
+- 2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro
 embedding_id: 2026-12-11-pakistan-signs-three-ai-and-cybersecurity-agreements-with-hu
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Pakistan’s IT minister Shaza Fatima Khawaja met a Huawei delegation led by Jef
 
 **Entities:** [[Huawei]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us]] · [[2026-08-26-huawei-pitches-egypt-on-ascend-powered-ai-data-centers-for-m]] · [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de]] · [[2026-05-26-huawei-s-ai-chip-progress-sharpens-the-geopolitics-of-comput]]
+**Related:** [[2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us]] · [[2026-08-26-huawei-pitches-egypt-on-ascend-powered-ai-data-centers-for-m]] · [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro]]
 <!-- graph:end -->

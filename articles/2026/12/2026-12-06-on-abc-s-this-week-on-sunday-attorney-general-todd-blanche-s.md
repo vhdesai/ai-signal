@@ -7,15 +7,15 @@ title: On ABC's "This Week" on Sunday, Attorney General Todd Blanche said the Ju
   into Nvidia chips reaching China are still under way. The statement does not change
   Nvidia's obligation to file its delayed 10-Q under the SEC extension.
 date: '2026-12-06'
-source: 'Source: ABC News'
-url_original: null
-url_canonical: null
-url_status: missing
+source: ABC News
+url_original: https://www.msn.com/en-us/news/other/blanche-justice-dept-has-absolutely-no-evidence-huang-nvidia-committed-crime/ar-AA2iYbIY
+url_canonical: https://www.msn.com/en-us/news/other/blanche-justice-dept-has-absolutely-no-evidence-huang-nvidia-committed-crime/ar-AA2iYbIY
+url_status: found
 digest_source: digests\raw\2026-12-06_065425_Inbox_ClawPilot - Daily AI News Digest
   - December 6, 2026.md
 content_hash: 99a1811ba91bd3f65c05caeae8aab1ee6146aab5ede8be1f719d550c9167c78f
 normalized_title_hash: d887d579e7886b4f
-canonical_url_hash: ''
+canonical_url_hash: 2e40e494c74ce23d
 tags: []
 entities:
 - Microsoft
@@ -31,8 +31,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h
 - 2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn
-- 2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan-jo
 - 2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi
+- 2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan-jo
 - 2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do
 embedding_id: 2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s
 event_name: ''
@@ -47,5 +47,5 @@ Microsoft posts its worst week since March 2020, losing about $320 billion in va
 
 **Entities:** [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h]] · [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]] · [[2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan-jo]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do]]
+**Related:** [[2026-12-06-attorney-general-says-doj-has-no-evidence-nvidia-or-jensen-h]] · [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-12-06-pressure-on-nvidia-widens-doj-examines-alice-huang-taiwan-jo]] · [[2026-12-10-nvidia-shares-fall-5-5-after-a-delayed-10-q-discloses-sec-do]]
 <!-- graph:end -->

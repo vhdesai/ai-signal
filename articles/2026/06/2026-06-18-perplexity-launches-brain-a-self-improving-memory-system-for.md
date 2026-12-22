@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-25-perplexity-trains-its-computer-agent-on-real-mistakes-with-h
+- 2026-12-17-perplexity-open-sources-hydra-1-flash-a-321b-multi-agent-res
 - 2026-09-02-perplexity-introduces-hybrid-compute-splitting-agent-tasks-b
 - 2026-05-23-tencent-open-sources-tencentdb-agent-memory-4-tier-local-mem
-- 2026-09-02-perplexity-adds-hybrid-compute-so-agents-can-keep-sensitive
 embedding_id: 2026-06-18-perplexity-launches-brain-a-self-improving-memory-system-for
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Perplexity launched Brain, described as a memory system that builds a context gr
 
 **Entities:** [[Perplexity]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-perplexity-trains-its-computer-agent-on-real-mistakes-with-h]] · [[2026-09-02-perplexity-introduces-hybrid-compute-splitting-agent-tasks-b]] · [[2026-05-23-tencent-open-sources-tencentdb-agent-memory-4-tier-local-mem]] · [[2026-09-02-perplexity-adds-hybrid-compute-so-agents-can-keep-sensitive]]
+**Related:** [[2026-09-25-perplexity-trains-its-computer-agent-on-real-mistakes-with-h]] · [[2026-12-17-perplexity-open-sources-hydra-1-flash-a-321b-multi-agent-res]] · [[2026-09-02-perplexity-introduces-hybrid-compute-splitting-agent-tasks-b]] · [[2026-05-23-tencent-open-sources-tencentdb-agent-memory-4-tier-local-mem]]
 <!-- graph:end -->

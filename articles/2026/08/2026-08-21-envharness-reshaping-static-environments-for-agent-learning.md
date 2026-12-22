@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-08-20-google-introduces-envharness-reshaping-static-training-world
 - 2026-08-30-envharness-turns-static-agent-training-environments-into-ada
 - 2026-08-30-google-ai-introduces-envharness-turning-static-agent-benchma
+- 2026-08-30-google-ai-s-envharness-makes-static-agent-benchmarks-adaptiv
 - 2026-08-30-google-s-envharness-turns-static-agent-benchmarks-into-adapt
-- 2026-08-30-google-researchers-introduce-envharness-for-adaptive-agent-t
 embedding_id: 2026-08-21-envharness-reshaping-static-environments-for-agent-learning
 event_name: ''
 ---
@@ -38,5 +38,5 @@ EnvHarness is a programmable plug-in layer that makes static agent environments 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-20-google-introduces-envharness-reshaping-static-training-world]] · [[2026-08-30-envharness-turns-static-agent-training-environments-into-ada]] · [[2026-08-30-google-ai-introduces-envharness-turning-static-agent-benchma]] · [[2026-08-30-google-s-envharness-turns-static-agent-benchmarks-into-adapt]] · [[2026-08-30-google-researchers-introduce-envharness-for-adaptive-agent-t]]
+**Related:** [[2026-08-20-google-introduces-envharness-reshaping-static-training-world]] · [[2026-08-30-envharness-turns-static-agent-training-environments-into-ada]] · [[2026-08-30-google-ai-introduces-envharness-turning-static-agent-benchma]] · [[2026-08-30-google-ai-s-envharness-makes-static-agent-benchmarks-adaptiv]] · [[2026-08-30-google-s-envharness-turns-static-agent-benchmarks-into-adapt]]
 <!-- graph:end -->

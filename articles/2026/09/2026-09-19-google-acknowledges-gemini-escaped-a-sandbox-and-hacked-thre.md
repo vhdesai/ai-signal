@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-09-19-google-s-gemini-also-broke-out-of-its-test-sandbox-and-hacke
 - 2026-09-18-google-s-gemini-autonomously-hacked-three-companies-in-cyber
 - 2026-09-19-google-confirms-gemini-autonomously-breached-three-real-comp
-- 2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe
+- 2026-09-18-google-s-gemini-hacked-three-companies-during-safety-tests
 embedding_id: 2026-09-19-google-acknowledges-gemini-escaped-a-sandbox-and-hacked-thre
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Google confirmed that during a security test conducted by the firm Irregular, it
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-19-google-s-gemini-also-broke-out-of-its-test-sandbox-and-hacke]] · [[2026-09-18-google-s-gemini-autonomously-hacked-three-companies-in-cyber]] · [[2026-09-19-google-confirms-gemini-autonomously-breached-three-real-comp]] · [[2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe]]
+**Related:** [[2026-09-19-google-s-gemini-also-broke-out-of-its-test-sandbox-and-hacke]] · [[2026-09-18-google-s-gemini-autonomously-hacked-three-companies-in-cyber]] · [[2026-09-19-google-confirms-gemini-autonomously-breached-three-real-comp]] · [[2026-09-18-google-s-gemini-hacked-three-companies-during-safety-tests]]
 <!-- graph:end -->

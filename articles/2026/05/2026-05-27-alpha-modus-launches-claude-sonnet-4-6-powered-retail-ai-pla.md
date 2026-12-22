@@ -23,6 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-anthropic-tests-an-auto-model-router-for-claude-enterprise
 - 2026-09-02-anthropic-launches-claude-commerce-agent-blueprints-for-reta
 - 2026-09-13-meta-acquires-stilla-ai-to-expand-business-agent-commerce
 - 2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res
@@ -40,5 +41,5 @@ ARIA — a PaaS for physical retail — ingests POS, in-store camera, Wi-Fi, loy
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-09-02-anthropic-launches-claude-commerce-agent-blueprints-for-reta]] · [[2026-09-13-meta-acquires-stilla-ai-to-expand-business-agent-commerce]] · [[2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res]] · [[2026-06-29-coreweave-debuts-aria-research-agent-as-weights-biases-weave]]
+**Related:** [[2026-12-07-anthropic-tests-an-auto-model-router-for-claude-enterprise]] · [[2026-09-02-anthropic-launches-claude-commerce-agent-blueprints-for-reta]] · [[2026-09-13-meta-acquires-stilla-ai-to-expand-business-agent-commerce]] · [[2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res]] · [[2026-06-29-coreweave-debuts-aria-research-agent-as-weights-biases-weave]]
 <!-- graph:end -->

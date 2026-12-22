@@ -21,9 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie
-- 2026-09-12-ai-builders-own-warnings-intensify-after-rogue-agent-inciden
-- 2026-10-14-it-leaders-brace-for-ai-agent-incidents-as-disclosure-incent
+- 2026-10-15-nadella-ai-agents-should-be-treated-as-insider-risk
+- 2026-10-19-microsoft-unveils-tools-to-monitor-and-corral-rogue-ai-agent
 embedding_id: 2026-10-19-microsoft-warns-enterprises-to-treat-ai-agents-like-insider
 event_name: ''
 ---
@@ -37,5 +36,5 @@ Microsoft argues that organizations should closely monitor agents employees use,
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie]] · [[2026-09-12-ai-builders-own-warnings-intensify-after-rogue-agent-inciden]] · [[2026-10-14-it-leaders-brace-for-ai-agent-incidents-as-disclosure-incent]]
+**Related:** [[2026-10-15-nadella-ai-agents-should-be-treated-as-insider-risk]] · [[2026-10-19-microsoft-unveils-tools-to-monitor-and-corral-rogue-ai-agent]]
 <!-- graph:end -->

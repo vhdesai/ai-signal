@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop
 - 2026-09-23-chatgpt-s-mobile-app-gains-voice-driven-agentic-workflows
-- 2026-11-02-openai-told-users-it-will-combine-the-chat-and-work-tabs-in
+- 2026-12-18-chatgpt-s-skydive-computer-control-comes-to-windows-with-tem
 embedding_id: 2026-07-24-chatgpt-desktop-voice-mode-now-works-with-chatgpt-work-and-c
 event_name: ''
 ---
@@ -38,5 +38,5 @@ TechCrunch reports that OpenAI's updated voice mode is now available in the Chat
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop]] · [[2026-09-23-chatgpt-s-mobile-app-gains-voice-driven-agentic-workflows]] · [[2026-11-02-openai-told-users-it-will-combine-the-chat-and-work-tabs-in]]
+**Related:** [[2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop]] · [[2026-09-23-chatgpt-s-mobile-app-gains-voice-driven-agentic-workflows]] · [[2026-12-18-chatgpt-s-skydive-computer-control-comes-to-windows-with-tem]]
 <!-- graph:end -->

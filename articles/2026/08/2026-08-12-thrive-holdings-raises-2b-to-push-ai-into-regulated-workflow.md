@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-13_101657_Inbox_Fw Daily AI News Digest - August
   13, 2026.md
-content_hash: b3fedb128207e153e6830dd8de371d2c84c6f615633262b079ddb9122a50f276
+content_hash: 18f2824280f00164b5334c7e3e5c5825e6dd3ba5e326054a21ac133e4d3c8448
 normalized_title_hash: cbd5446f58dda50e
 canonical_url_hash: ''
 tags: []
@@ -30,7 +30,7 @@ event_name: ''
 
 # Thrive Holdings Raises $2B to Push AI Into Regulated Workflows
 
-OpenAI-backed Thrive raised $2B at $12B from SoftBank, D1, and Altimeter. The thesis: embed AI directly into accounting, IT, and regulated back-office ops rather than selling horizontal tooling. This roll-up model — acquire the workflow first, then automate it — is the clearest current template for capturing AI margin in services-heavy industries. The round is an early test of whether AI-native roll-ups can convert technical capability into durable operating margin at scale. CIOs should evaluate whether their current back-office vendors are acquisition targets — and plan accordingly for potential technology-stack transitions. TechCrunch BREAKING LEADERSHIP
+OpenAI-backed Thrive raised $2B at $12B from SoftBank, D1, and Altimeter. The thesis: embed AI directly into accounting, IT, and regulated back-office ops rather than selling horizontal tooling. This roll-up model — acquire the workflow first, then automate it — is the clearest current template for capturing AI margin in services-heavy industries. The round is an early test of whether AI-native roll-ups can convert technical capability into durable operating margin at scale. CIOs should evaluate whether their current back-office vendors are acquisition targets — and plan accordingly for potential technology-stack transitions. TechCrunch LEADERSHIP
 
 <!-- graph:start -->
 ## Connections

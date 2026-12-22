@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-20-meta-s-ai-positioning-lags-alphabet-microsoft-and-amazon-as
 - 2026-05-15-analysis-out-this-morning-highlights-that-alphabet-s-180-190
-- 2026-07-30-capex-reckoning-hyperscalers-split-on-ai-payoff
 - 2026-07-31-big-tech-earnings-diverge-on-ai-amazon-rallies-11-apple-fall
 - 2026-07-29-meta-s-free-cash-flow-craters-as-it-doubles-down-on-ai-capex
+- 2026-08-03-9-amazon-tops-3t-as-ai-hyperscalers-ride-an-earnings-surge
 embedding_id: 2026-09-02-meta-and-google-s-ai-returns-slide-piper-sandler-says-amazon
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Yahoo Finance reports that Piper Sandler is drawing a sharper contrast between M
 ## Connections
 
 **Entities:** [[Amazon]] · [[Google]] · [[Meta]]
-**Related:** [[2026-08-20-meta-s-ai-positioning-lags-alphabet-microsoft-and-amazon-as]] · [[2026-05-15-analysis-out-this-morning-highlights-that-alphabet-s-180-190]] · [[2026-07-30-capex-reckoning-hyperscalers-split-on-ai-payoff]] · [[2026-07-31-big-tech-earnings-diverge-on-ai-amazon-rallies-11-apple-fall]] · [[2026-07-29-meta-s-free-cash-flow-craters-as-it-doubles-down-on-ai-capex]]
+**Related:** [[2026-08-20-meta-s-ai-positioning-lags-alphabet-microsoft-and-amazon-as]] · [[2026-05-15-analysis-out-this-morning-highlights-that-alphabet-s-180-190]] · [[2026-07-31-big-tech-earnings-diverge-on-ai-amazon-rallies-11-apple-fall]] · [[2026-07-29-meta-s-free-cash-flow-craters-as-it-doubles-down-on-ai-capex]] · [[2026-08-03-9-amazon-tops-3t-as-ai-hyperscalers-ride-an-earnings-surge]]
 <!-- graph:end -->

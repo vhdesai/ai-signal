@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-11-13-google-open-sources-tpu-sync-to-move-kv-caches-and-weights-b
 - 2026-12-04-minimax-details-forge-v2-0-the-rl-system-that-scaled-agentic
 - 2026-08-23-freetoken-an-edge-native-moe-serving-engine-running-a-753b-m
+- 2026-12-07-minimax-says-its-2-74-trillion-parameter-m4-on-huawei-ascend
 - 2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to
-- 2026-08-06-nvidia-s-radical-idea-reducing-memory-in-upcoming-rubin-ultr
 embedding_id: 2026-12-09-minimax-open-sources-mflashkv-an-ssd-based-kv-cache-engine-t
 event_name: ''
 ---
@@ -38,5 +38,5 @@ MiniMax open-sourced MFlashKV, the SSD key-value cache engine behind its MiniMax
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-13-google-open-sources-tpu-sync-to-move-kv-caches-and-weights-b]] · [[2026-12-04-minimax-details-forge-v2-0-the-rl-system-that-scaled-agentic]] · [[2026-08-23-freetoken-an-edge-native-moe-serving-engine-running-a-753b-m]] · [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to]] · [[2026-08-06-nvidia-s-radical-idea-reducing-memory-in-upcoming-rubin-ultr]]
+**Related:** [[2026-11-13-google-open-sources-tpu-sync-to-move-kv-caches-and-weights-b]] · [[2026-12-04-minimax-details-forge-v2-0-the-rl-system-that-scaled-agentic]] · [[2026-08-23-freetoken-an-edge-native-moe-serving-engine-running-a-753b-m]] · [[2026-12-07-minimax-says-its-2-74-trillion-parameter-m4-on-huawei-ascend]] · [[2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-built-to]]
 <!-- graph:end -->

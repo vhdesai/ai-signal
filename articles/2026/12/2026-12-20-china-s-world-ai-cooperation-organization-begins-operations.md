@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-19-china-led-world-ai-cooperation-organization-waico-begins-ful
-- 2026-12-20-about-300-delegates-from-the-founding-countries-attended-the
 - 2026-07-13-xi-jinping-to-personally-keynote-shanghai-s-world-ai-confere
 - 2026-09-14-xi-at-brics-china-will-lead-ai-cooperation-for-the-global-so
+- 2026-07-13-read-at-reuters-via-u-s-news
 embedding_id: 2026-12-20-china-s-world-ai-cooperation-organization-begins-operations
 event_name: ''
 ---
@@ -37,5 +37,5 @@ China's World AI Cooperation Organization formally began operations with its fir
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-19-china-led-world-ai-cooperation-organization-waico-begins-ful]] · [[2026-12-20-about-300-delegates-from-the-founding-countries-attended-the]] · [[2026-07-13-xi-jinping-to-personally-keynote-shanghai-s-world-ai-confere]] · [[2026-09-14-xi-at-brics-china-will-lead-ai-cooperation-for-the-global-so]]
+**Related:** [[2026-12-19-china-led-world-ai-cooperation-organization-waico-begins-ful]] · [[2026-07-13-xi-jinping-to-personally-keynote-shanghai-s-world-ai-confere]] · [[2026-09-14-xi-at-brics-china-will-lead-ai-cooperation-for-the-global-so]] · [[2026-07-13-read-at-reuters-via-u-s-news]]
 <!-- graph:end -->

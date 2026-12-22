@@ -23,7 +23,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface
-- 2026-12-03-december-3-2026-reuters
 - 2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with
 - 2026-07-07-spacexai-grok-4-5-launch-and-cursor-partnership
 embedding_id: 2026-12-03-openai-and-spacex-reach-deal-to-keep-openai-models-in-grok-b
@@ -39,5 +38,5 @@ The agreement reverses a planned wind-down of OpenAI model access first proposed
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface]] · [[2026-12-03-december-3-2026-reuters]] · [[2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with]] · [[2026-07-07-spacexai-grok-4-5-launch-and-cursor-partnership]]
+**Related:** [[2026-11-30-cursor-becomes-grok-build-with-a-redesigned-agent-interface]] · [[2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with]] · [[2026-07-07-spacexai-grok-4-5-launch-and-cursor-partnership]]
 <!-- graph:end -->

@@ -19,11 +19,9 @@ themes:
 - model-capabilities
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-08-24-xpeng-robotics-raises-900m-at-a-6-3b-valuation-in-record-chi
-- 2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen
+dedupe_status: duplicate
+canonical_article_id: 2026-10-01-xpeng-banma-run-a-30b-cockpit-ai-model-entirely-on-device-on
+related_article_ids: []
 embedding_id: 2026-10-01-xpeng-banma-run-a-30b-parameter-cockpit-ai-model-entirely-on
 event_name: ''
 ---
@@ -36,5 +34,5 @@ XPeng and Banma demonstrated a 30-billion-parameter cockpit AI model running ful
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-08-24-xpeng-robotics-raises-900m-at-a-6-3b-valuation-in-record-chi]] · [[2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen]]
+**Canonical:** [[2026-10-01-xpeng-banma-run-a-30b-cockpit-ai-model-entirely-on-device-on]]
 <!-- graph:end -->

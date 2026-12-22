@@ -21,11 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-03-december-4-2026-the-verge
 - 2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso
 - 2026-07-29-amazon-heads-into-q2-earnings-with-aws-growth-and-record-200
 - 2026-08-04-amazon-joins-the-3-trillion-club-as-aws-posts-its-fastest-re
-- 2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker
+- 2026-08-03-amazon-tops-3-trillion-as-aws-growth-eases-ai-spending-fears
 embedding_id: 2026-12-03-aws-madpot-ai-systems-are-attackers-fastest-growing-target
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Attempts to exploit known vulnerabilities in AI software grew from about 680,000
 
 **Entities:** [[Amazon]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-03-december-4-2026-the-verge]] · [[2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso]] · [[2026-07-29-amazon-heads-into-q2-earnings-with-aws-growth-and-record-200]] · [[2026-08-04-amazon-joins-the-3-trillion-club-as-aws-posts-its-fastest-re]] · [[2026-12-02-perplexity-details-how-it-repelled-an-autonomous-ai-attacker]]
+**Related:** [[2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso]] · [[2026-07-29-amazon-heads-into-q2-earnings-with-aws-growth-and-record-200]] · [[2026-08-04-amazon-joins-the-3-trillion-club-as-aws-posts-its-fastest-re]] · [[2026-08-03-amazon-tops-3-trillion-as-aws-growth-eases-ai-spending-fears]]
 <!-- graph:end -->

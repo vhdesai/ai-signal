@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america
+- 2026-12-16-huang-admitted-to-more-affairs-with-foreign-women-in-classif
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 - 2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we
 - 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
-- 2026-11-06-house-committees-ask-jensen-huang-for-a-closed-door-briefing
 embedding_id: 2026-12-10-jensen-huang-returns-to-capitol-hill-for-a-classified-house
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Huang is scheduled to appear before the House Intelligence Committee today in a 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-11-06-house-committees-ask-jensen-huang-for-a-closed-door-briefing]]
+**Related:** [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]] · [[2026-12-16-huang-admitted-to-more-affairs-with-foreign-women-in-classif]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]]
 <!-- graph:end -->

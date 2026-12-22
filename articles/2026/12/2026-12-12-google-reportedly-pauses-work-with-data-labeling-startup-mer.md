@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-12-11-google-pauses-work-with-20-billion-data-labeler-mercor-after
 - 2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar
 - 2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre
-- 2026-10-04-google-pauses-bounty-intake-amid-automated-report-noise
 embedding_id: 2026-12-12-google-reportedly-pauses-work-with-data-labeling-startup-mer
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Google has reportedly suspended its work with Mercor. Sources said the decision 
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-11-google-pauses-work-with-20-billion-data-labeler-mercor-after]] · [[2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar]] · [[2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre]] · [[2026-10-04-google-pauses-bounty-intake-amid-automated-report-noise]]
+**Related:** [[2026-12-11-google-pauses-work-with-20-billion-data-labeler-mercor-after]] · [[2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar]] · [[2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre]]
 <!-- graph:end -->

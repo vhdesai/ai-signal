@@ -32,7 +32,7 @@ canonical_article_id: 2026-09-27-stanford-and-caltech-put-a-frontier-vlm-directl
 related_article_ids:
 - 2026-09-27-stanford-and-caltech-drive-a-humanoid-robot-directly-with-gp
 - 2026-09-27-stanford-caltech-s-homebody-plugs-gpt-6-astra-directly-into
-- 2026-09-04-daily-ai-news-digest-september-5-2026
+- 2026-09-20-new-robotics-safety-benchmark-gpt-6-astra-and-claude-fable-b
 embedding_id: 2026-09-27-stanford-and-caltech-put-a-frontier-vlm-gpt-6-astra-directly
 event_name: ''
 ---
@@ -47,5 +47,5 @@ Researchers at Stanford and Caltech published HomeBody, a system in which a Unit
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
 **Canonical:** [[2026-09-27-stanford-and-caltech-put-a-frontier-vlm-directly-in-control]]
-**Related:** [[2026-09-27-stanford-and-caltech-drive-a-humanoid-robot-directly-with-gp]] · [[2026-09-27-stanford-caltech-s-homebody-plugs-gpt-6-astra-directly-into]] · [[2026-09-04-daily-ai-news-digest-september-5-2026]]
+**Related:** [[2026-09-27-stanford-and-caltech-drive-a-humanoid-robot-directly-with-gp]] · [[2026-09-27-stanford-caltech-s-homebody-plugs-gpt-6-astra-directly-into]] · [[2026-09-20-new-robotics-safety-benchmark-gpt-6-astra-and-claude-fable-b]]
 <!-- graph:end -->

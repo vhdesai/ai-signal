@@ -22,13 +22,9 @@ themes:
 - company-investments
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili
-- 2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh
-- 2026-08-26-deepseek-nears-74b-pre-ipo-round-eyes-2027-star-market-debut
-- 2026-07-13-deepseek-in-talks-to-raise-fresh-funds-at-a-71b-valuation
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-deepseek-weighs-a-250-billion-valuation-for-its-shanghai-ipo
+related_article_ids: []
 embedding_id: 2026-12-10-deepseek-weighs-a-250-billion-valuation-for-shanghai-ipo-aim
 event_name: ''
 ---
@@ -42,5 +38,5 @@ Chinese AI startup DeepSeek is seeking a valuation of around $250 billion in a p
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-10-deepseek-weighs-an-ipo-at-about-a-250b-valuation-with-a-fili]] · [[2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh]] · [[2026-08-26-deepseek-nears-74b-pre-ipo-round-eyes-2027-star-market-debut]] · [[2026-07-13-deepseek-in-talks-to-raise-fresh-funds-at-a-71b-valuation]]
+**Canonical:** [[2026-12-10-deepseek-weighs-a-250-billion-valuation-for-its-shanghai-ipo]]
 <!-- graph:end -->

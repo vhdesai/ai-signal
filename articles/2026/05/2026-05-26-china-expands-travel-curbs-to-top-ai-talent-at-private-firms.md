@@ -3,14 +3,14 @@ article_id: 2026-05-26-china-expands-travel-curbs-to-top-ai-talent-at-private-fi
 title: China expands travel curbs to top AI talent at private firms
 date: '2026-05-26'
 source: Bloomberg
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.bloomberg.com/
+url_canonical: https://www.bloomberg.com/
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 18cc67a1a11a7767552e3f6ec6fd10b51682b62569ee360d524ab51d6ff4c187
 normalized_title_hash: e499c54174d98c70
-canonical_url_hash: ''
+canonical_url_hash: d1bff2d5077e813f
 tags: []
 entities:
 - Alibaba

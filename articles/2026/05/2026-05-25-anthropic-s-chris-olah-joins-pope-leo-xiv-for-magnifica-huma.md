@@ -3,14 +3,14 @@ article_id: 2026-05-25-anthropic-s-chris-olah-joins-pope-leo-xiv-for-magnifica-h
 title: Anthropic's Chris Olah joins Pope Leo XIV for "Magnifica humanitas" launch
 date: '2026-05-25'
 source: Anthropic
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.anthropic.com/news
+url_canonical: https://www.anthropic.com/news
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: ea5a40e53dc2b9f581bfeba8312cb37cd648398caa5dbef204d70f1ee084dea1
 normalized_title_hash: b006231ebc15d269
-canonical_url_hash: ''
+canonical_url_hash: f6aa679babd7a46a
 tags: []
 entities:
 - Anthropic

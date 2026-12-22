@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-28-venturebeat-outlines-a-three-layer-security-model-for-autono
 - 2026-08-31-identity-and-permissions-are-insufficient-to-govern-autonomo
 - 2026-07-16-the-enterprise-context-gap-a-trust-problem-not-a-retrieval-p
-- 2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across
+- 2026-05-22-ai-direct-corpus-access-emerges-as-the-next-agent-primitive
 embedding_id: 2026-09-26-venturebeat-ai-agents-expose-a-gap-between-data-access-and-s
 event_name: ''
 ---
@@ -37,5 +37,5 @@ VentureBeat argued that AI agents are exposing a security gap between the data t
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-25-venturebeat-ai-agents-route-around-blocks-but-few-organizati]] · [[2026-08-28-venturebeat-outlines-a-three-layer-security-model-for-autono]] · [[2026-08-31-identity-and-permissions-are-insufficient-to-govern-autonomo]] · [[2026-07-16-the-enterprise-context-gap-a-trust-problem-not-a-retrieval-p]] · [[2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across]]
+**Related:** [[2026-09-25-venturebeat-ai-agents-route-around-blocks-but-few-organizati]] · [[2026-08-28-venturebeat-outlines-a-three-layer-security-model-for-autono]] · [[2026-08-31-identity-and-permissions-are-insufficient-to-govern-autonomo]] · [[2026-07-16-the-enterprise-context-gap-a-trust-problem-not-a-retrieval-p]] · [[2026-05-22-ai-direct-corpus-access-emerges-as-the-next-agent-primitive]]
 <!-- graph:end -->

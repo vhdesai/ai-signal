@@ -30,6 +30,7 @@ related_article_ids:
 - 2026-12-15-cloudflare-signs-a-seven-year-8-6b-compute-deal-with-an-unna
 - 2026-05-11-anthropic-signs-1-8b-seven-year-cloud-deal-with-akamai
 - 2026-08-04-anthropic-signs-10-billion-compute-deal-with-ai-cloud-startu
+- 2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia
 - 2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen
 embedding_id: 2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic
 event_name: ''
@@ -44,5 +45,5 @@ Cloudflare signed a seven-year agreement worth more than $8.6 billion with an un
 
 **Entities:** [[Anthropic]] · [[Mistral]]
 **Topics:** [[Infrastructure & Compute]] · [[M&A Activity]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-15-cloudflare-signs-a-seven-year-8-6b-compute-deal-with-an-unna]] · [[2026-05-11-anthropic-signs-1-8b-seven-year-cloud-deal-with-akamai]] · [[2026-08-04-anthropic-signs-10-billion-compute-deal-with-ai-cloud-startu]] · [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen]]
+**Related:** [[2026-12-15-cloudflare-signs-a-seven-year-8-6b-compute-deal-with-an-unna]] · [[2026-05-11-anthropic-signs-1-8b-seven-year-cloud-deal-with-akamai]] · [[2026-08-04-anthropic-signs-10-billion-compute-deal-with-ai-cloud-startu]] · [[2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia]] · [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen]]
 <!-- graph:end -->

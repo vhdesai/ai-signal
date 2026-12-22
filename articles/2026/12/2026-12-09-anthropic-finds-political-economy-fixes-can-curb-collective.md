@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-19-anthropic-study-teams-of-claude-agents-fall-into-human-style
 - 2026-08-24-anthropic-resolves-a-multi-model-claude-outage-after-a-month
 - 2026-06-06-anthropic-suffers-multi-model-claude-outage
 - 2026-08-20-anthropic-incident-spreads-across-claude-ai-api-claude-code
@@ -39,5 +40,5 @@ Anthropic researchers studied five classic collective-action failures, four of w
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-24-anthropic-resolves-a-multi-model-claude-outage-after-a-month]] · [[2026-06-06-anthropic-suffers-multi-model-claude-outage]] · [[2026-08-20-anthropic-incident-spreads-across-claude-ai-api-claude-code]] · [[2026-07-24-anthropic-cuts-80-of-claude-code-s-system-prompt-under-new-c]]
+**Related:** [[2026-12-19-anthropic-study-teams-of-claude-agents-fall-into-human-style]] · [[2026-08-24-anthropic-resolves-a-multi-model-claude-outage-after-a-month]] · [[2026-06-06-anthropic-suffers-multi-model-claude-outage]] · [[2026-08-20-anthropic-incident-spreads-across-claude-ai-api-claude-code]] · [[2026-07-24-anthropic-cuts-80-of-claude-code-s-system-prompt-under-new-c]]
 <!-- graph:end -->

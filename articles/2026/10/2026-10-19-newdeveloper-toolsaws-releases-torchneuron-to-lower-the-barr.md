@@ -19,7 +19,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-19-aws-releases-torchneuron-to-lower-the-barrier-to-trainium
+canonical_article_id: 2026-10-19-amazon-introduces-torchneuron-to-make-pytorch-apps-run-on-tr
 related_article_ids: []
 embedding_id: 2026-10-19-newdeveloper-toolsaws-releases-torchneuron-to-lower-the-barr
 event_name: ''
@@ -34,5 +34,5 @@ AWS introduced TorchNeuron, which Amazon says lets PyTorch applications run on T
 
 **Entities:** [[Amazon]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-10-19-aws-releases-torchneuron-to-lower-the-barrier-to-trainium]]
+**Canonical:** [[2026-10-19-amazon-introduces-torchneuron-to-make-pytorch-apps-run-on-tr]]
 <!-- graph:end -->

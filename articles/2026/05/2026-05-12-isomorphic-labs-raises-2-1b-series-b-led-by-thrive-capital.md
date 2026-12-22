@@ -3,14 +3,14 @@ article_id: 2026-05-12-isomorphic-labs-raises-2-1b-series-b-led-by-thrive-capita
 title: Isomorphic Labs raises $2.1B Series B led by Thrive Capital
 date: '2026-05-12'
 source: TMCnet / CNW
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.tmcnet.com/usubmit/2026/05/12/10381357.htm
+url_canonical: https://www.tmcnet.com/usubmit/2026/05/12/10381357.htm
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: d26abf5c8e5c64ca1a5079dfed87e38d74a600f68347c7eb17201b61a1c53090
 normalized_title_hash: 7b8dff2e39f38ae4
-canonical_url_hash: ''
+canonical_url_hash: 2a7ebccb241c9468
 tags:
 - Breaking
 entities: []
@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-05-13-isomorphic-labs-closes-2-1b-series-b-to-accelerate-ai-drug-d
 - 2026-11-05-bloomberg-reports-that-isomorphic-labs-the-ai-drug-discovery
 - 2026-10-09-isomorphic-labs-reportedly-seeks-funding-at-a-40b-valuation
-- 2026-11-17-isomorphic-labs-raises-5-billion-to-expand-ai-driven-drug-de
+- 2026-10-09-isomorphic-labs-eyes-40b-valuation
 embedding_id: 2026-05-12-isomorphic-labs-raises-2-1b-series-b-led-by-thrive-capital
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Alphabet-backed AI drug-design company Isomorphic Labs (led by DeepMind founder 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-13-isomorphic-labs-deepmind-spinout-raises-2-1b-series-b-for-ai]] · [[2026-05-13-isomorphic-labs-closes-2-1b-series-b-to-accelerate-ai-drug-d]] · [[2026-11-05-bloomberg-reports-that-isomorphic-labs-the-ai-drug-discovery]] · [[2026-10-09-isomorphic-labs-reportedly-seeks-funding-at-a-40b-valuation]] · [[2026-11-17-isomorphic-labs-raises-5-billion-to-expand-ai-driven-drug-de]]
+**Related:** [[2026-05-13-isomorphic-labs-deepmind-spinout-raises-2-1b-series-b-for-ai]] · [[2026-05-13-isomorphic-labs-closes-2-1b-series-b-to-accelerate-ai-drug-d]] · [[2026-11-05-bloomberg-reports-that-isomorphic-labs-the-ai-drug-discovery]] · [[2026-10-09-isomorphic-labs-reportedly-seeks-funding-at-a-40b-valuation]] · [[2026-10-09-isomorphic-labs-eyes-40b-valuation]]
 <!-- graph:end -->

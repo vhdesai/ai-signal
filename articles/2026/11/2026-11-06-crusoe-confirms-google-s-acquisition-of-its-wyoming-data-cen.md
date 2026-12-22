@@ -23,10 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-10-gigawatt
+- 2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google
 - 2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-wyoming-dat
 - 2026-11-06-crusoe-sells-its-delayed-wyoming-data-center-project-to-goog
-- 2026-11-06-november-6-2026-crusoe
-- 2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google
 embedding_id: 2026-11-06-crusoe-confirms-google-s-acquisition-of-its-wyoming-data-cen
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Crusoe confirms Google acquired its southeast Wyoming site after pre-development
 
 **Entities:** [[Google]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-10-gigawatt]] · [[2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-wyoming-dat]] · [[2026-11-06-crusoe-sells-its-delayed-wyoming-data-center-project-to-goog]] · [[2026-11-06-november-6-2026-crusoe]] · [[2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google]]
+**Related:** [[2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-10-gigawatt]] · [[2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google]] · [[2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-wyoming-dat]] · [[2026-11-06-crusoe-sells-its-delayed-wyoming-data-center-project-to-goog]]
 <!-- graph:end -->

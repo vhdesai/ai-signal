@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-laptop-sized
 - 2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and
 - 2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s
 - 2026-12-10-tether-ai-research-releases-transcribepsy2-open-speech-recog
@@ -39,5 +40,5 @@ Cohere launched Transcribe 2, an updated 2-billion-parameter open-source speech-
 
 **Entities:** [[Cohere]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and]] · [[2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s]] · [[2026-12-10-tether-ai-research-releases-transcribepsy2-open-speech-recog]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]]
+**Related:** [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-laptop-sized]] · [[2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and]] · [[2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s]] · [[2026-12-10-tether-ai-research-releases-transcribepsy2-open-speech-recog]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]]
 <!-- graph:end -->

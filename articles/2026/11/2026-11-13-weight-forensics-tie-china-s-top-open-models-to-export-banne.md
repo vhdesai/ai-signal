@@ -26,13 +26,12 @@ themes:
 - infrastructure-investments
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-11-13-researcher-finds-export-banned-nvidia-blackwell-fingerprints
 related_article_ids:
 - 2026-11-13-forensic-analysis-of-model-weights-suggests-deepseek-v4-and
-- 2026-11-13-november-14-2026-dealbook
+- 2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu
 - 2026-11-14-former-openai-researcher-will-depue-analyzed-open-weights-fr
-- 2026-11-13-model-weight-analysis-raises-questions-about-nvidia-export-c
 embedding_id: 2026-11-13-weight-forensics-tie-china-s-top-open-models-to-export-banne
 event_name: ''
 ---
@@ -46,5 +45,6 @@ Former OpenAI researcher Will DePue found hardware fingerprints consistent with 
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Tencent]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-13-forensic-analysis-of-model-weights-suggests-deepseek-v4-and]] · [[2026-11-13-november-14-2026-dealbook]] · [[2026-11-14-former-openai-researcher-will-depue-analyzed-open-weights-fr]] · [[2026-11-13-model-weight-analysis-raises-questions-about-nvidia-export-c]]
+**Canonical:** [[2026-11-13-researcher-finds-export-banned-nvidia-blackwell-fingerprints]]
+**Related:** [[2026-11-13-forensic-analysis-of-model-weights-suggests-deepseek-v4-and]] · [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu]] · [[2026-11-14-former-openai-researcher-will-depue-analyzed-open-weights-fr]]
 <!-- graph:end -->

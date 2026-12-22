@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe
 - 2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i
+- 2026-09-28-cerebras-signs-gimlet-labs-to-power-its-ultrafast-inference
 - 2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a
 - 2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia
-- 2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst
 embedding_id: 2026-03-24-amazon-web-services-and-cerebras-systems-announced-a-collabo
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Amazon Web Services and Cerebras Systems announced a collaboration to deliver th
 ## Connections
 
 **Entities:** [[Amazon]] · [[Cerebras]]
-**Related:** [[2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe]] · [[2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i]] · [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a]] · [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia]] · [[2026-12-01-aws-unveils-trainium3sr-inference-system-and-vera-rubin-inst]]
+**Related:** [[2026-12-09-cerebras-teases-a-bigger-aws-partnership-for-ultra-fast-infe]] · [[2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i]] · [[2026-09-28-cerebras-signs-gimlet-labs-to-power-its-ultrafast-inference]] · [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a]] · [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia]]
 <!-- graph:end -->

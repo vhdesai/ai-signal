@@ -25,9 +25,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back
+- 2026-12-12-former-anthropic-and-openai-safety-researchers-join-encode-t
 - 2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l
-- 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
 embedding_id: 2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p
 event_name: ''
 ---
@@ -41,5 +40,5 @@ Former Anthropic safety researcher Gavin Weinberg and former OpenAI safety emplo
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]]
-**Related:** [[2026-12-12-former-anthropic-and-openai-safety-staff-join-encode-to-back]] · [[2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]]
+**Related:** [[2026-12-12-former-anthropic-and-openai-safety-researchers-join-encode-t]] · [[2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l]]
 <!-- graph:end -->

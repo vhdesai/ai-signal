@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-04-29-ibm-granite-4-1-series-released-open-source-enterprise-model
 - 2026-07-10-openai-launched-gpt-5-6-sol-terra-luna-models-gpt-live-voice
 - 2026-08-19-white-house-ai-model-testing-framework-leaves-companies-with
-- 2026-07-10-nature-frames-multimessenger-astronomy-as-a-proving-ground-f
+- 2026-10-15-cern-and-mistral-announce-flare-an-ai-foundation-model-for-p
 embedding_id: 2026-09-10-ibm-and-nasa-release-an-open-source-ai-foundation-model-for
 event_name: ''
 ---
@@ -39,5 +39,5 @@ IBM and NASA released an open-source foundation model targeting lunar science an
 
 **Entities:** [[IBM]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-10-ibm-and-nasa-release-open-source-ai-foundation-model-for-lun]] · [[2026-04-29-ibm-granite-4-1-series-released-open-source-enterprise-model]] · [[2026-07-10-openai-launched-gpt-5-6-sol-terra-luna-models-gpt-live-voice]] · [[2026-08-19-white-house-ai-model-testing-framework-leaves-companies-with]] · [[2026-07-10-nature-frames-multimessenger-astronomy-as-a-proving-ground-f]]
+**Related:** [[2026-09-10-ibm-and-nasa-release-open-source-ai-foundation-model-for-lun]] · [[2026-04-29-ibm-granite-4-1-series-released-open-source-enterprise-model]] · [[2026-07-10-openai-launched-gpt-5-6-sol-terra-luna-models-gpt-live-voice]] · [[2026-08-19-white-house-ai-model-testing-framework-leaves-companies-with]] · [[2026-10-15-cern-and-mistral-announce-flare-an-ai-foundation-model-for-p]]
 <!-- graph:end -->

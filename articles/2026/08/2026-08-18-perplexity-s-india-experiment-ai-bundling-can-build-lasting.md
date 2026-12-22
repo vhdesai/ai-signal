@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-18-perplexity-s-free-ai-offer-left-it-with-millions-more-users
 - 2026-08-31-openai-s-chatgpt-advertising-business-reaches-1b-annualized
 - 2026-08-31-openai-s-chatgpt-ads-business-reaches-1b-annualized-run-rate
-- 2026-08-31-openai-s-chatgpt-advertising-business-reaches-a-1b-annualize
+- 2026-10-11-openai-s-20b-revenue-gap-still-rattles-the-ai-trade
 embedding_id: 2026-08-18-perplexity-s-india-experiment-ai-bundling-can-build-lasting
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Perplexity's 12-month free offer via Indian telecom Airtel (360M eligible) gener
 
 **Entities:** [[Apple]] · [[Perplexity]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-18-perplexity-s-free-ai-offer-left-it-with-millions-more-users]] · [[2026-08-31-openai-s-chatgpt-advertising-business-reaches-1b-annualized]] · [[2026-08-31-openai-s-chatgpt-ads-business-reaches-1b-annualized-run-rate]] · [[2026-08-31-openai-s-chatgpt-advertising-business-reaches-a-1b-annualize]]
+**Related:** [[2026-08-18-perplexity-s-free-ai-offer-left-it-with-millions-more-users]] · [[2026-08-31-openai-s-chatgpt-advertising-business-reaches-1b-annualized]] · [[2026-08-31-openai-s-chatgpt-ads-business-reaches-1b-annualized-run-rate]] · [[2026-10-11-openai-s-20b-revenue-gap-still-rattles-the-ai-trade]]
 <!-- graph:end -->

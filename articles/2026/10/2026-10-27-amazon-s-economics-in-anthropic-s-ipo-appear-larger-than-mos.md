@@ -23,6 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-28-anthropic-ipo-economics-spotlight-strategic-hyperscaler-upsi
 - 2026-10-27-anthropic-s-ipo-filing-exposes-frontier-ai-economics-and-com
 - 2026-05-29-anthropic-s-valuation-leap-intensifies-the-frontier-ai-ipo-r
 - 2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data
@@ -40,5 +41,5 @@ TechCrunch reports that conversion mechanics in Anthropic financing documents ma
 
 **Entities:** [[Amazon]] · [[Anthropic]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-10-27-anthropic-s-ipo-filing-exposes-frontier-ai-economics-and-com]] · [[2026-05-29-anthropic-s-valuation-leap-intensifies-the-frontier-ai-ipo-r]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-07-25-openai-and-anthropic-wealth-could-reshape-philanthropy-after]]
+**Related:** [[2026-10-28-anthropic-ipo-economics-spotlight-strategic-hyperscaler-upsi]] · [[2026-10-27-anthropic-s-ipo-filing-exposes-frontier-ai-economics-and-com]] · [[2026-05-29-anthropic-s-valuation-leap-intensifies-the-frontier-ai-ipo-r]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-07-25-openai-and-anthropic-wealth-could-reshape-philanthropy-after]]
 <!-- graph:end -->

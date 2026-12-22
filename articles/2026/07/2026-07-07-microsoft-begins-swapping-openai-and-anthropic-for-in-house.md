@@ -25,8 +25,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-07-microsoft-begins-swapping-openai-and-anthropic-out-for-its-o
-- 2026-11-18-november-17-2026-microsoft-ai
 - 2026-06-02-microsoft-set-to-debut-in-house-mai-model-family-at-build-20
+- 2026-11-17-microsoft-launches-mai-code-2-and-licenses-model-weights-at
 - 2026-04-20-microsoft-ai-april-18-2026-microsoft-detailed-additional-mai
 - 2026-05-30-microsoft-lines-up-an-expanded-mai-model-family-for-build-20
 embedding_id: 2026-07-07-microsoft-begins-swapping-openai-and-anthropic-for-in-house
@@ -42,5 +42,5 @@ Microsoft has begun routing selected Copilot and app features to its own MAI mod
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-07-07-microsoft-begins-swapping-openai-and-anthropic-out-for-its-o]] · [[2026-11-18-november-17-2026-microsoft-ai]] · [[2026-06-02-microsoft-set-to-debut-in-house-mai-model-family-at-build-20]] · [[2026-04-20-microsoft-ai-april-18-2026-microsoft-detailed-additional-mai]] · [[2026-05-30-microsoft-lines-up-an-expanded-mai-model-family-for-build-20]]
+**Related:** [[2026-07-07-microsoft-begins-swapping-openai-and-anthropic-out-for-its-o]] · [[2026-06-02-microsoft-set-to-debut-in-house-mai-model-family-at-build-20]] · [[2026-11-17-microsoft-launches-mai-code-2-and-licenses-model-weights-at]] · [[2026-04-20-microsoft-ai-april-18-2026-microsoft-detailed-additional-mai]] · [[2026-05-30-microsoft-lines-up-an-expanded-mai-model-family-for-build-20]]
 <!-- graph:end -->

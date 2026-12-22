@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-more-th
+- 2026-12-16-china-s-military-has-repeatedly-sought-restricted-nvidia-chi
 - 2026-12-15-china-s-military-chased-restricted-nvidia-chips-as-beijing-s
 - 2026-10-20-exclusive-bytedance-alibaba-tencent-place-over-35-billion-wo
-- 2026-05-15-nvidia-h200-china-sales-approved-but-no-chips-shipped-as-sta
 embedding_id: 2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-304-pro
 event_name: ''
 ---
@@ -39,5 +39,5 @@ An analysis by Strider found 304 Chinese military-linked procurement requests fo
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-more-th]] · [[2026-12-15-china-s-military-chased-restricted-nvidia-chips-as-beijing-s]] · [[2026-10-20-exclusive-bytedance-alibaba-tencent-place-over-35-billion-wo]] · [[2026-05-15-nvidia-h200-china-sales-approved-but-no-chips-shipped-as-sta]]
+**Related:** [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-more-th]] · [[2026-12-16-china-s-military-has-repeatedly-sought-restricted-nvidia-chi]] · [[2026-12-15-china-s-military-chased-restricted-nvidia-chips-as-beijing-s]] · [[2026-10-20-exclusive-bytedance-alibaba-tencent-place-over-35-billion-wo]]
 <!-- graph:end -->

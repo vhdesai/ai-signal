@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-former-openai-and-anthropic-researchers-allege-safety-rules
-- 2026-04-01-a-federal-judge-granted-anthropic-a-preliminary-injunction-b
+- 2026-12-17-former-openai-and-anthropic-safety-researchers-say-under-oat
 - 2026-05-26-anthropic-and-openai-publish-updated-frontier-safety-commitm
-- 2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek
+- 2026-04-01-a-federal-judge-granted-anthropic-a-preliminary-injunction-b
 embedding_id: 2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The declarations were filed in a lawsuit brought by the attorneys general of Ken
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-16-former-openai-and-anthropic-researchers-allege-safety-rules]] · [[2026-04-01-a-federal-judge-granted-anthropic-a-preliminary-injunction-b]] · [[2026-05-26-anthropic-and-openai-publish-updated-frontier-safety-commitm]] · [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]]
+**Related:** [[2026-12-16-former-openai-and-anthropic-researchers-allege-safety-rules]] · [[2026-12-17-former-openai-and-anthropic-safety-researchers-say-under-oat]] · [[2026-05-26-anthropic-and-openai-publish-updated-frontier-safety-commitm]] · [[2026-04-01-a-federal-judge-granted-anthropic-a-preliminary-injunction-b]]
 <!-- graph:end -->

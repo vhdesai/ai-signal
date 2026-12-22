@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed
+- 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
 - 2026-10-08-aws-patches-agentcore-flaw-that-let-one-public-agent-hijack
 - 2026-09-21-aws-debuts-strands-harness-an-open-source-agent-harness-that
-- 2026-05-04-aws-openai-codex-and-managed-agents-land-on-amazon-bedrock
-- 2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici
 embedding_id: 2026-12-08-aws-brings-strands-box-sandboxing-to-bedrock-agentcore-so-ag
 event_name: ''
 ---
@@ -38,5 +38,5 @@ AWS said Strands Box now runs on Amazon Bedrock AgentCore, letting developers ru
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-08-aws-patches-agentcore-flaw-that-let-one-public-agent-hijack]] · [[2026-09-21-aws-debuts-strands-harness-an-open-source-agent-harness-that]] · [[2026-05-04-aws-openai-codex-and-managed-agents-land-on-amazon-bedrock]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]]
+**Related:** [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-10-08-aws-patches-agentcore-flaw-that-let-one-public-agent-hijack]] · [[2026-09-21-aws-debuts-strands-harness-an-open-source-agent-harness-that]]
 <!-- graph:end -->

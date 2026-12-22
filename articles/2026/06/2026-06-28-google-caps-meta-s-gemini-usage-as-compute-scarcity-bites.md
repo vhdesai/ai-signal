@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-29-google-capped-meta-s-gemini-usage-as-the-compute-crunch-hits
+- 2026-06-29-google-was-forced-to-cap-meta-s-use-of-gemini-after-meta-exc
 - 2026-06-30-google-was-forced-to-limit-meta-s-consumption-of-gemini-afte
 - 2026-06-29-google-caps-meta-s-gemini-usage-amid-a-compute-crunch
 - 2026-06-29-per-the-ft-google-was-forced-to-cap-meta-s-gemini-usage-afte
@@ -41,5 +42,5 @@ Google has limited Meta's use of its Gemini models after Meta sought more capaci
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-29-google-capped-meta-s-gemini-usage-as-the-compute-crunch-hits]] · [[2026-06-30-google-was-forced-to-limit-meta-s-consumption-of-gemini-afte]] · [[2026-06-29-google-caps-meta-s-gemini-usage-amid-a-compute-crunch]] · [[2026-06-29-per-the-ft-google-was-forced-to-cap-meta-s-gemini-usage-afte]] · [[2026-06-28-google-rations-gemini-capacity-to-meta-amid-a-deepening-comp]]
+**Related:** [[2026-06-29-google-capped-meta-s-gemini-usage-as-the-compute-crunch-hits]] · [[2026-06-29-google-was-forced-to-cap-meta-s-use-of-gemini-after-meta-exc]] · [[2026-06-30-google-was-forced-to-limit-meta-s-consumption-of-gemini-afte]] · [[2026-06-29-google-caps-meta-s-gemini-usage-amid-a-compute-crunch]] · [[2026-06-29-per-the-ft-google-was-forced-to-cap-meta-s-gemini-usage-afte]] · [[2026-06-28-google-rations-gemini-capacity-to-meta-amid-a-deepening-comp]]
 <!-- graph:end -->

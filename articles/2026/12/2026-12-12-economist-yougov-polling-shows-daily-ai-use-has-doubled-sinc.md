@@ -22,7 +22,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of
 - 2026-12-11-oecd-survey-of-70-000-adults-finds-generative-ai-widely-used
-- 2026-12-09-pew-survey-finds-americans-views-of-ai-turned-sharply-more-n
 - 2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p
 embedding_id: 2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc
 event_name: ''
@@ -36,5 +35,5 @@ The latest Economist/YouGov polling finds 22% of Americans now use AI tools dail
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of]] · [[2026-12-11-oecd-survey-of-70-000-adults-finds-generative-ai-widely-used]] · [[2026-12-09-pew-survey-finds-americans-views-of-ai-turned-sharply-more-n]] · [[2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p]]
+**Related:** [[2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of]] · [[2026-12-11-oecd-survey-of-70-000-adults-finds-generative-ai-widely-used]] · [[2026-05-14-upenn-appc-survey-only-17-of-americans-expect-ai-to-have-a-p]]
 <!-- graph:end -->

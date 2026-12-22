@@ -24,10 +24,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-12-langchain-raises-300m-led-by-capitalg-at-a-3b-valuation
 - 2026-11-13-langchain-raises-300-million-at-a-3-billion-valuation
 - 2026-11-13-langchain-raises-300-million-at-a-3-billion-valuation-on-its
 - 2026-11-12-agent-infrastructure-draws-capital-langchain-doubles-to-3-bi
-- 2026-05-26-model-routing-platform-openrouter-has-closed-a-113m-round-le
 embedding_id: 2026-11-14-capitalg-led-the-round-with-gic-dfj-growth-ivp-and-sapphire
 event_name: ''
 ---
@@ -41,5 +41,5 @@ CapitalG led the round, with GIC, DFJ Growth, IVP and Sapphire participating; th
 
 **Entities:** [[NVIDIA]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-13-langchain-raises-300-million-at-a-3-billion-valuation]] · [[2026-11-13-langchain-raises-300-million-at-a-3-billion-valuation-on-its]] · [[2026-11-12-agent-infrastructure-draws-capital-langchain-doubles-to-3-bi]] · [[2026-05-26-model-routing-platform-openrouter-has-closed-a-113m-round-le]]
+**Related:** [[2026-11-12-langchain-raises-300m-led-by-capitalg-at-a-3b-valuation]] · [[2026-11-13-langchain-raises-300-million-at-a-3-billion-valuation]] · [[2026-11-13-langchain-raises-300-million-at-a-3-billion-valuation-on-its]] · [[2026-11-12-agent-infrastructure-draws-capital-langchain-doubles-to-3-bi]]
 <!-- graph:end -->

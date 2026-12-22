@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-01-openai-published-a-strategy-essay-describing-a-full-stack-ap
 - 2026-07-31-openai-lays-out-building-abundant-intelligence-full-stack-st
 - 2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec
-- 2026-08-10-zuckerberg-s-6-500-word-manifesto-argues-concentration-not-c
+- 2026-10-23-openai-details-how-it-scaled-storage-for-chatgpt-at-billion
 embedding_id: 2026-07-31-openai-lays-out-abundant-intelligence-full-stack-strategy
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI published a strategy note outlining a 'full-stack' approach to what it ca
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-31-openai-frames-its-roadmap-around-abundant-intelligence]] · [[2026-08-01-openai-published-a-strategy-essay-describing-a-full-stack-ap]] · [[2026-07-31-openai-lays-out-building-abundant-intelligence-full-stack-st]] · [[2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec]] · [[2026-08-10-zuckerberg-s-6-500-word-manifesto-argues-concentration-not-c]]
+**Related:** [[2026-07-31-openai-frames-its-roadmap-around-abundant-intelligence]] · [[2026-08-01-openai-published-a-strategy-essay-describing-a-full-stack-ap]] · [[2026-07-31-openai-lays-out-building-abundant-intelligence-full-stack-st]] · [[2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec]] · [[2026-10-23-openai-details-how-it-scaled-storage-for-chatgpt-at-billion]]
 <!-- graph:end -->

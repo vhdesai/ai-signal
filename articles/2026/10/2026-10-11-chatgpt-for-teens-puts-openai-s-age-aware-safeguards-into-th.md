@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-18-openai-launches-a-safer-chatgpt-for-teens
+- 2026-10-07-advocacy-group-urges-openai-to-keep-teens-off-chatgpt
 embedding_id: 2026-10-11-chatgpt-for-teens-puts-openai-s-age-aware-safeguards-into-th
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Business Insider examines OpenAI's ChatGPT for Teens through the lens of parent 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-08-18-openai-launches-a-safer-chatgpt-for-teens]]
+**Related:** [[2026-08-18-openai-launches-a-safer-chatgpt-for-teens]] · [[2026-10-07-advocacy-group-urges-openai-to-keep-teens-off-chatgpt]]
 <!-- graph:end -->

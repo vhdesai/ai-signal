@@ -18,9 +18,13 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-12-01-december-1-2026-cnbc
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-12-01-nvidia-previews-nemotron-4-open-model-family-and-launches-mo
+- 2026-12-01-nvidia-unveils-nemotron-4-open-models-at-gtc-washington-as-h
+- 2026-10-19-nvidia-expands-nemotron-with-enterprise-and-edge-models-for
+- 2026-08-11-nvidia-releases-nemotron-3-5-lightning-30b-open-moe-and-open
 embedding_id: 2026-12-01-nvidia-previews-nemotron-4-and-expands-its-enterprise-open-m
 event_name: ''
 ---
@@ -34,5 +38,5 @@ Nvidia previewed Nemotron 4 alongside models for routing, robotics and biology, 
 
 **Entities:** [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-12-01-december-1-2026-cnbc]]
+**Related:** [[2026-12-01-nvidia-previews-nemotron-4-open-model-family-and-launches-mo]] · [[2026-12-01-nvidia-unveils-nemotron-4-open-models-at-gtc-washington-as-h]] · [[2026-10-19-nvidia-expands-nemotron-with-enterprise-and-edge-models-for]] · [[2026-08-11-nvidia-releases-nemotron-3-5-lightning-30b-open-moe-and-open]]
 <!-- graph:end -->

@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-05-u-s-moves-to-ban-chinese-data-center-components
+- 2026-11-10-microsoft-lobbies-trump-to-scrap-an-expected-ban-on-chinese
 - 2026-08-04-washington-drafting-ban-on-new-chinese-data-center-component
 - 2026-08-28-trump-administration-working-on-rule-to-curb-china-s-remote
 - 2026-11-20-trump-signals-penalties-for-us-companies-building-data-cente
-- 2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports
 embedding_id: 2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The Trump administration is considering a ban on Chinese-made devices used in US
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-05-u-s-moves-to-ban-chinese-data-center-components]] · [[2026-08-04-washington-drafting-ban-on-new-chinese-data-center-component]] · [[2026-08-28-trump-administration-working-on-rule-to-curb-china-s-remote]] · [[2026-11-20-trump-signals-penalties-for-us-companies-building-data-cente]] · [[2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports]]
+**Related:** [[2026-08-05-u-s-moves-to-ban-chinese-data-center-components]] · [[2026-11-10-microsoft-lobbies-trump-to-scrap-an-expected-ban-on-chinese]] · [[2026-08-04-washington-drafting-ban-on-new-chinese-data-center-component]] · [[2026-08-28-trump-administration-working-on-rule-to-curb-china-s-remote]] · [[2026-11-20-trump-signals-penalties-for-us-companies-building-data-cente]]
 <!-- graph:end -->

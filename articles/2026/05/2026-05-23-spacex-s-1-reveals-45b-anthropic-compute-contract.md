@@ -2,7 +2,7 @@
 article_id: 2026-05-23-spacex-s-1-reveals-45b-anthropic-compute-contract
 title: SpaceX S-1 reveals $45B Anthropic compute contract
 date: '2026-05-23'
-source: 'Source: SpaceX S-1 / AIToolsRecap coverage'
+source: SpaceX S-1 / AIToolsRecap coverage
 url_original: null
 url_canonical: null
 url_status: missing

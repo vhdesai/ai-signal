@@ -19,7 +19,9 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-09-01-openai-says-astra-is-its-first-model-to-meet-the-critical-cy
-related_article_ids: []
+related_article_ids:
+- 2026-09-02-openai-says-astra-crosses-its-critical-cybersecurity-thresho
+- 2026-09-02-openai-says-forthcoming-astra-model-crosses-critical-cyberse
 embedding_id: 2026-09-01-path-to-astra-critical-capabilities-and-frontier-safeguards
 event_name: ''
 ---
@@ -34,4 +36,5 @@ OpenAI said Astra is its first model to meet the “Critical” cybersecurity ca
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-09-01-openai-says-astra-is-its-first-model-to-meet-the-critical-cy]]
+**Related:** [[2026-09-02-openai-says-astra-crosses-its-critical-cybersecurity-thresho]] · [[2026-09-02-openai-says-forthcoming-astra-model-crosses-critical-cyberse]]
 <!-- graph:end -->

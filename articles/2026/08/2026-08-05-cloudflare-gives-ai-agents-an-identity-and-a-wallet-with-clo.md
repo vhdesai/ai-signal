@@ -3,14 +3,14 @@ article_id: 2026-08-05-cloudflare-gives-ai-agents-an-identity-and-a-wallet-with-
 title: Cloudflare gives AI agents an identity and a wallet with cloudflare.pay
 date: '2026-08-05'
 source: Analytics Insight · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.analyticsinsight.net/press-release/cloudflare-gives-ai-agents-an-identity-and-a-wallet
+url_canonical: https://www.analyticsinsight.net/press-release/cloudflare-gives-ai-agents-an-identity-and-a-wallet
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 80d9d82266caf13bf9c81f6434e06c577563cfe9ad7eeb1e73d638355c54cd68
 normalized_title_hash: babfde34033ec61d
-canonical_url_hash: ''
+canonical_url_hash: 1f7114d2f1bad943
 tags: []
 entities: []
 themes:

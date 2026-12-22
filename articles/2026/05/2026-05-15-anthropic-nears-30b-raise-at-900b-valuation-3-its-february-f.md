@@ -3,14 +3,14 @@ article_id: 2026-05-15-anthropic-nears-30b-raise-at-900b-valuation-3-its-februar
 title: Anthropic Nears $30B Raise at $900B Valuation — 3× Its February Figure
 date: '2026-05-15'
 source: 📰 EconoTimes
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.econotimes.com/Anthropic-Nears-30-Billion-Funding-Round-at-900-Billion-Valuation-1741773
+url_canonical: https://www.econotimes.com/Anthropic-Nears-30-Billion-Funding-Round-at-900-Billion-Valuation-1741773
+url_status: found
 digest_source: digests\raw\2026-05-16_071157_Inbox_Daily AI News Digest – May 16,
   2026.md
 content_hash: 023dcf302a10e917809542a5ed6fedafc9fb802bfef7b116239b6b586da50844
 normalized_title_hash: efc919fab1996d51
-canonical_url_hash: ''
+canonical_url_hash: 9768a57085c5cd3e
 tags: []
 entities:
 - Amazon

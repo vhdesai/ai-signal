@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-10-26-meta-s-muse-passes-10-million-users-putting-monetization-in
 - 2026-09-20-meta-s-ai-agent-muse-hits-no-1-on-the-app-store-with-fewer-d
 - 2026-09-25-meta-shares-extend-rally-as-muse-outpaces-chatgpt-s-launch-c
-- 2026-12-11-meta-s-muse-ai-agent-tops-app-charts-in-five-major-european
+- 2026-09-22-meta-stock-hits-best-month-in-13-years-as-muse-becomes-poten
 embedding_id: 2026-10-26-meta-s-muse-reaches-10-million-downloads-shifting-focus-to-m
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The Wall Street Journal reports Muse hit 10 million downloads in just over a mon
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-20-meta-s-muse-reaches-10-million-u-s-downloads-in-40-days]] · [[2026-10-26-meta-s-muse-passes-10-million-users-putting-monetization-in]] · [[2026-09-20-meta-s-ai-agent-muse-hits-no-1-on-the-app-store-with-fewer-d]] · [[2026-09-25-meta-shares-extend-rally-as-muse-outpaces-chatgpt-s-launch-c]] · [[2026-12-11-meta-s-muse-ai-agent-tops-app-charts-in-five-major-european]]
+**Related:** [[2026-10-20-meta-s-muse-reaches-10-million-u-s-downloads-in-40-days]] · [[2026-10-26-meta-s-muse-passes-10-million-users-putting-monetization-in]] · [[2026-09-20-meta-s-ai-agent-muse-hits-no-1-on-the-app-store-with-fewer-d]] · [[2026-09-25-meta-shares-extend-rally-as-muse-outpaces-chatgpt-s-launch-c]] · [[2026-09-22-meta-stock-hits-best-month-in-13-years-as-muse-becomes-poten]]
 <!-- graph:end -->

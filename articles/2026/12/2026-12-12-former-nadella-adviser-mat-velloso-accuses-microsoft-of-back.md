@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-20-former-adviser-mat-velloso-disputes-nadella-s-claim-that-11
 - 2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt
 - 2026-06-22-microsoft-s-satya-nadella-warns-against-ai-market-concentrat
-- 2026-07-13-nadella-warns-enterprises-of-a-proprietary-model-trojan-hors
 embedding_id: 2026-12-12-former-nadella-adviser-mat-velloso-accuses-microsoft-of-back
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Mat Velloso, a 15-year Microsoft veteran and former adviser to CEO Satya Nadella
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt]] · [[2026-06-22-microsoft-s-satya-nadella-warns-against-ai-market-concentrat]] · [[2026-07-13-nadella-warns-enterprises-of-a-proprietary-model-trojan-hors]]
+**Related:** [[2026-12-20-former-adviser-mat-velloso-disputes-nadella-s-claim-that-11]] · [[2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt]] · [[2026-06-22-microsoft-s-satya-nadella-warns-against-ai-market-concentrat]]
 <!-- graph:end -->

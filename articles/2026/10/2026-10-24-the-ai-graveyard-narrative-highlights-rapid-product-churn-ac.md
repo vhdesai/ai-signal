@@ -20,7 +20,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-24-the-ai-graveyard-narrative-highlights-faster-shutdown-and-pi
+canonical_article_id: 2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo
 related_article_ids: []
 embedding_id: 2026-10-24-the-ai-graveyard-narrative-highlights-rapid-product-churn-ac
 event_name: ''
@@ -34,5 +34,5 @@ TechCrunch compiled a running record of AI products and startups that were shut 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-10-24-the-ai-graveyard-narrative-highlights-faster-shutdown-and-pi]]
+**Canonical:** [[2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo]]
 <!-- graph:end -->

@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-09-21-xai-ships-grok-4-7-at-unchanged-2-6-pricing-leading-on-engin
 - 2026-09-22-xai-ships-grok-4-7-at-same-2-6-price-with-faster-coding
 - 2026-09-21-xai-ships-grok-4-7-at-unchanged-2-6-pricing-with-a-larger-ba
-- 2026-09-21-xai-releases-grok-4-7-at-the-same-2-6-price-as-grok-4-6
 embedding_id: 2026-09-21-grok-4-7-ships-at-2-6-pricing-but-real-cost-per-task-runs-2
 event_name: ''
 ---
@@ -40,5 +39,5 @@ SpaceXAI (which now houses xAI) released Grok 4.7 on the same $2/$6 per million 
 
 **Entities:** [[xAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-21-the-counterpoint-grok-4-7-s-token-consumption-undercuts-its]] · [[2026-09-21-spacexai-releases-grok-4-7-larger-base-model-unchanged-2-6-p]] · [[2026-09-21-xai-ships-grok-4-7-at-unchanged-2-6-pricing-leading-on-engin]] · [[2026-09-22-xai-ships-grok-4-7-at-same-2-6-price-with-faster-coding]] · [[2026-09-21-xai-ships-grok-4-7-at-unchanged-2-6-pricing-with-a-larger-ba]] · [[2026-09-21-xai-releases-grok-4-7-at-the-same-2-6-price-as-grok-4-6]]
+**Related:** [[2026-09-21-the-counterpoint-grok-4-7-s-token-consumption-undercuts-its]] · [[2026-09-21-spacexai-releases-grok-4-7-larger-base-model-unchanged-2-6-p]] · [[2026-09-21-xai-ships-grok-4-7-at-unchanged-2-6-pricing-leading-on-engin]] · [[2026-09-22-xai-ships-grok-4-7-at-same-2-6-price-with-faster-coding]] · [[2026-09-21-xai-ships-grok-4-7-at-unchanged-2-6-pricing-with-a-larger-ba]]
 <!-- graph:end -->

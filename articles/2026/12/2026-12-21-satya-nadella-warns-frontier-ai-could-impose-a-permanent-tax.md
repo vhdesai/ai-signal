@@ -24,9 +24,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen
-- 2026-12-20-nadella-warns-ai-risks-a-permanent-tax-on-cyber-defense-and
+- 2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta
 - 2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star
-- 2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt
 embedding_id: 2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax
 event_name: ''
 ---
@@ -40,5 +39,5 @@ In a Sunday essay, Microsoft CEO Satya Nadella warned that each new frontier mod
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen]] · [[2026-12-20-nadella-warns-ai-risks-a-permanent-tax-on-cyber-defense-and]] · [[2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star]] · [[2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt]]
+**Related:** [[2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen]] · [[2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta]] · [[2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star]]
 <!-- graph:end -->

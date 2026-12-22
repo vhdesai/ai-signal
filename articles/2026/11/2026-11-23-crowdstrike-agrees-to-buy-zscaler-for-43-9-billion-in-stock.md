@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-11-23-crowdstrike-to-buy-zscaler-for-43-9-billion-in-all-stock-dea
 - 2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg
 - 2026-09-01-nvidia-and-crowdstrike-deepen-partnership-on-agentic-cyberse
-- 2026-08-28-subject-daily-ai-news-digest-august-28-2026
+- 2026-09-21-pitchbook-ai-has-security-chiefs-scared-stiff-anthropic-myth
 embedding_id: 2026-11-23-crowdstrike-agrees-to-buy-zscaler-for-43-9-billion-in-stock
 event_name: ''
 ---
@@ -41,5 +41,5 @@ CrowdStrike will pay 1.135 of its shares for each Zscaler share, about $260.41 a
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-11-23-crowdstrike-agrees-to-buy-zscaler-for-43-9-billion-to-build]] · [[2026-11-23-crowdstrike-to-buy-zscaler-for-43-9-billion-in-all-stock-dea]] · [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg]] · [[2026-09-01-nvidia-and-crowdstrike-deepen-partnership-on-agentic-cyberse]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]]
+**Related:** [[2026-11-23-crowdstrike-agrees-to-buy-zscaler-for-43-9-billion-to-build]] · [[2026-11-23-crowdstrike-to-buy-zscaler-for-43-9-billion-in-all-stock-dea]] · [[2026-12-14-perplexity-hits-a-35-billion-valuation-as-security-lab-irreg]] · [[2026-09-01-nvidia-and-crowdstrike-deepen-partnership-on-agentic-cyberse]] · [[2026-09-21-pitchbook-ai-has-security-chiefs-scared-stiff-anthropic-myth]]
 <!-- graph:end -->

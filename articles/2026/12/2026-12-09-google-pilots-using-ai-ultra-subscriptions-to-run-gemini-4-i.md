@@ -19,12 +19,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
-- 2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use
-- 2026-05-26-all-85-on-demand-sessions-from-google-i-o-2026-are-now-avail
+dedupe_status: duplicate
+canonical_article_id: 2026-12-09-google-opens-ai-ultra-subscriptions-to-seven-third-party-cod
+related_article_ids: []
 embedding_id: 2026-12-09-google-pilots-using-ai-ultra-subscriptions-to-run-gemini-4-i
 event_name: ''
 ---
@@ -38,5 +35,5 @@ Google announced a pilot that lets Google AI Ultra subscribers use their persona
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]] · [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use]] · [[2026-05-26-all-85-on-demand-sessions-from-google-i-o-2026-are-now-avail]]
+**Canonical:** [[2026-12-09-google-opens-ai-ultra-subscriptions-to-seven-third-party-cod]]
 <!-- graph:end -->

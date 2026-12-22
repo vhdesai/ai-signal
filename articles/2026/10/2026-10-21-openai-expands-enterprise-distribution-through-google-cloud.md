@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-10-22_100251_Inbox_Fw- Daily AI News Digest – October
   22, 2026.md
-content_hash: fcdf8706715874863f579c9ef519dc35a7d7813c1ba90a2f852f2d9051ccd818
+content_hash: d6e666522fc50549a26a9e0fba8e0d6c8e6d62cd97d8657f335000d5e824cbe1
 normalized_title_hash: 1daef8a85292f88f
 canonical_url_hash: ''
 tags: []
@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-21-openai-models-are-coming-to-google-cloud-marketplace
-- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
+- 2026-10-14-google-and-openai-push-agentic-ai-in-europe
 - 2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft
 - 2026-08-13-ibm-embeds-openai-models-across-its-consulting-delivery-plat
 embedding_id: 2026-10-21-openai-expands-enterprise-distribution-through-google-cloud
@@ -31,12 +31,12 @@ event_name: ''
 
 # OpenAI expands enterprise distribution through Google Cloud channels
 
-OpenAI announced that its models are coming to Google Cloud pathways including Model Garden and Marketplace surfaces. The move broadens procurement and deployment options for enterprises and signals stronger multi-cloud distribution behavior among frontier providers. It changes route-to-market reach more than core model capability. OpenAI announcement (https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fopenai.com%2Findex%2Fopenai-models-google-cloud%2F&data=05%7C02%7Cvdesai%40microsoft.com%7Cbbb47edc336d48a0171308df304580da%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C639282747202633232%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=5aueHhXRD530WJ81H%2B3zc2pAmISrBOh8ItQDTp7gwds%3D&reserved=0) NEW WORKFORCE
+OpenAI announced that its models are coming to Google Cloud pathways including Model Garden and Marketplace surfaces. The move broadens procurement and deployment options for enterprises and signals stronger multi-cloud distribution behavior among frontier providers. It changes route-to-market reach more than core model capability. OpenAI announcement (https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fopenai.com%2Findex%2Fopenai-models-google-cloud%2F&data=05%7C02%7Cvdesai%40microsoft.com%7Cbbb47edc336d48a0171308df304580da%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C639282747202633232%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=5aueHhXRD530WJ81H%2B3zc2pAmISrBOh8ItQDTp7gwds%3D&reserved=0) WORKFORCE
 
 <!-- graph:start -->
 ## Connections
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-21-openai-models-are-coming-to-google-cloud-marketplace]] · [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]] · [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]] · [[2026-08-13-ibm-embeds-openai-models-across-its-consulting-delivery-plat]]
+**Related:** [[2026-10-21-openai-models-are-coming-to-google-cloud-marketplace]] · [[2026-10-14-google-and-openai-push-agentic-ai-in-europe]] · [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]] · [[2026-08-13-ibm-embeds-openai-models-across-its-consulting-delivery-plat]]
 <!-- graph:end -->

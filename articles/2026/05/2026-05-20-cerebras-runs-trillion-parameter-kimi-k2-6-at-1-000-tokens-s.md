@@ -4,14 +4,14 @@ title: Cerebras runs trillion-parameter Kimi K2.6 at ~1,000 tokens/second — 6.
   than GPU clouds
 date: '2026-05-20'
 source: VentureBeat  · Cerebras Systems
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://venturebeat.com/technology/cerebras-says-its-chips-run-a-trillion-parameter-ai-model-nearly-7-times-faster-than-gpu-clouds
+url_canonical: https://venturebeat.com/technology/cerebras-says-its-chips-run-a-trillion-parameter-ai-model-nearly-7-times-faster-than-gpu-clouds
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: dacfa9405b716b4595af01e1a9bb3f3df524e765f4cdec6e7b98217ba6bb19fc
 normalized_title_hash: 03b0cfffb61d153b
-canonical_url_hash: ''
+canonical_url_hash: 3eac4d2f8cc4a0c7
 tags:
 - Hot
 entities:

@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-15-australia-s-central-bank-finds-ai-hitting-young-workers-firs
 - 2026-05-15-bls-data-ai-exposed-occupations-lost-ground-while-broader-ma
 - 2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled
 - 2026-12-19-reuters-more-evidence-backs-young-workers-fears-that-ai-is-t
 - 2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w
-- 2026-08-08-heavy-ai-adopters-grew-headcount-10-2-contradicting-the-layo
 embedding_id: 2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The August 2026 update of “Canaries in the Coal Mine?” by Brynjolfsson, Chan
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-15-bls-data-ai-exposed-occupations-lost-ground-while-broader-ma]] · [[2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled]] · [[2026-12-19-reuters-more-evidence-backs-young-workers-fears-that-ai-is-t]] · [[2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w]] · [[2026-08-08-heavy-ai-adopters-grew-headcount-10-2-contradicting-the-layo]]
+**Related:** [[2026-11-15-australia-s-central-bank-finds-ai-hitting-young-workers-firs]] · [[2026-05-15-bls-data-ai-exposed-occupations-lost-ground-while-broader-ma]] · [[2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled]] · [[2026-12-19-reuters-more-evidence-backs-young-workers-fears-that-ai-is-t]] · [[2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w]]
 <!-- graph:end -->

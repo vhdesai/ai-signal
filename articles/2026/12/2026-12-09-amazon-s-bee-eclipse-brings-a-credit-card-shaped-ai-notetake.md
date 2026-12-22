@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-amazon-s-100-bee-eclipse-always-on-ai-notetaker-draws-privac
 - 2026-05-24-amazon-s-bee-ai-wearable-an-always-listening-personal-assist
+- 2026-10-15-amazon-s-bee-launches-two-personal-ai-devices-starting-at-75
 - 2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar
-- 2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa
-- 2026-09-20-vocci-ships-an-ai-meeting-notes-ring-at-249-new-form-factor
 embedding_id: 2026-12-09-amazon-s-bee-eclipse-brings-a-credit-card-shaped-ai-notetake
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Reviews of Amazon's Bee Eclipse, a pocketable, credit-card-shaped AI notetaker, 
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-24-amazon-s-bee-ai-wearable-an-always-listening-personal-assist]] · [[2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar]] · [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa]] · [[2026-09-20-vocci-ships-an-ai-meeting-notes-ring-at-249-new-form-factor]]
+**Related:** [[2026-12-09-amazon-s-100-bee-eclipse-always-on-ai-notetaker-draws-privac]] · [[2026-05-24-amazon-s-bee-ai-wearable-an-always-listening-personal-assist]] · [[2026-10-15-amazon-s-bee-launches-two-personal-ai-devices-starting-at-75]] · [[2026-09-24-meta-unveils-muse-charm-a-keychain-sized-ai-agent-device-tar]]
 <!-- graph:end -->

@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-google-doubles-api-prices-for-gemini-4-carbon-and-argon-as-l
 - 2026-12-08-google-doubles-input-token-prices-for-gemini-4-carbon-and-ar
 - 2026-10-29-google-ships-gemini-4-carbon-weeks-after-argon-leading-with
 - 2026-11-18-gemini-4-neon-adds-a-new-option-for-demanding-agent-workload
 - 2026-11-18-gemini-4-neon-sharpens-the-model-price-performance-contest
-- 2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access
 embedding_id: 2026-10-13-gemini-4-argon-reaches-broader-paid-and-enterprise-channels
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google broadened Argon access across APIs and paid products. Introductory pricin
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-google-doubles-input-token-prices-for-gemini-4-carbon-and-ar]] · [[2026-10-29-google-ships-gemini-4-carbon-weeks-after-argon-leading-with]] · [[2026-11-18-gemini-4-neon-adds-a-new-option-for-demanding-agent-workload]] · [[2026-11-18-gemini-4-neon-sharpens-the-model-price-performance-contest]] · [[2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access]]
+**Related:** [[2026-12-07-google-doubles-api-prices-for-gemini-4-carbon-and-argon-as-l]] · [[2026-12-08-google-doubles-input-token-prices-for-gemini-4-carbon-and-ar]] · [[2026-10-29-google-ships-gemini-4-carbon-weeks-after-argon-leading-with]] · [[2026-11-18-gemini-4-neon-adds-a-new-option-for-demanding-agent-workload]] · [[2026-11-18-gemini-4-neon-sharpens-the-model-price-performance-contest]]
 <!-- graph:end -->

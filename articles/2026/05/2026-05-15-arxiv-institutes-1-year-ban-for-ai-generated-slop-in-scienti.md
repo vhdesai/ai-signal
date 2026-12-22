@@ -3,14 +3,14 @@ article_id: 2026-05-15-arxiv-institutes-1-year-ban-for-ai-generated-slop-in-scie
 title: arXiv Institutes 1-Year Ban for AI-Generated "Slop" in Scientific Papers
 date: '2026-05-15'
 source: 📰 The Decoder  · Cornell University arXiv
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://the-decoder.com/arxiv-tightens-penalties-for-ai-bungling-in-scientific-papers/
+url_canonical: https://the-decoder.com/arxiv-tightens-penalties-for-ai-bungling-in-scientific-papers/
+url_status: found
 digest_source: digests\raw\2026-05-16_071157_Inbox_Daily AI News Digest – May 16,
   2026.md
 content_hash: b6fb1851dbbe2170e07cbd36e17e8da86f498b89ae8aa11ee9befc3172f718d5
 normalized_title_hash: 0e1ce18b3e00de85
-canonical_url_hash: ''
+canonical_url_hash: 267454e7f732d819
 tags: []
 entities: []
 themes:

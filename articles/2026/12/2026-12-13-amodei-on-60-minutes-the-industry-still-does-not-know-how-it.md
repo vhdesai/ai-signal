@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased
 - 2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at
 - 2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an
-- 2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha
 embedding_id: 2026-12-13-amodei-on-60-minutes-the-industry-still-does-not-know-how-it
 event_name: ''
 ---
@@ -39,5 +38,5 @@ The Anthropic CEO likened building frontier models to growing a plant rather tha
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed]] · [[2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased]] · [[2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]] · [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]]
+**Related:** [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed]] · [[2026-12-10-anthropic-raises-catastrophic-risk-ratings-citing-unreleased]] · [[2026-09-13-anthropic-ceo-s-call-to-slow-frontier-ai-receives-renewed-at]] · [[2026-09-12-amodei-calls-for-deliberately-slowing-frontier-ai-commits-an]]
 <!-- graph:end -->

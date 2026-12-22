@@ -23,8 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-the-verge-reports-paid-ai-usage-packs-for-apple-s-logic-pro
 - 2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v
+- 2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete
 - 2026-07-31-apple-considers-paywalling-heavier-siri-ai-usage-through-icl
-- 2026-11-05-bloomberg-reports-that-apple-cut-its-engineering-teams-daily
+- 2026-12-16-apple-caps-siri-ai-use-and-pushes-icloud-upgrades-apple-inte
 embedding_id: 2026-11-09-apple-adds-prepaid-usage-packs-for-selected-intelligence-fea
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Apple has added $49.99 intelligence usage packs as a one-time purchase for selec
 
 **Entities:** [[Apple]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-09-the-verge-reports-paid-ai-usage-packs-for-apple-s-logic-pro]] · [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-07-31-apple-considers-paywalling-heavier-siri-ai-usage-through-icl]] · [[2026-11-05-bloomberg-reports-that-apple-cut-its-engineering-teams-daily]]
+**Related:** [[2026-11-09-the-verge-reports-paid-ai-usage-packs-for-apple-s-logic-pro]] · [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete]] · [[2026-07-31-apple-considers-paywalling-heavier-siri-ai-usage-through-icl]] · [[2026-12-16-apple-caps-siri-ai-use-and-pushes-icloud-upgrades-apple-inte]]
 <!-- graph:end -->

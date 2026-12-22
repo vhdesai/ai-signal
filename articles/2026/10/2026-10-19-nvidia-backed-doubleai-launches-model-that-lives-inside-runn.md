@@ -18,13 +18,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-06-nvidia-says-telecom-operators-are-building-ai-strategies-on
-- 2026-08-11-nvidia-switchyard-mid-task-model-router-cuts-agent-costs-to
-- 2026-06-01-nvidia-releases-alpamayo-2-reasoning-model-and-physical-ai-t
-- 2026-08-21-nvidia-avo-reaches-100-on-arc-agi-3-with-a-harness-centric-a
+dedupe_status: duplicate
+canonical_article_id: 2026-10-19-doubleai-launches-model-that-lives-inside-running-code
+related_article_ids: []
 embedding_id: 2026-10-19-nvidia-backed-doubleai-launches-model-that-lives-inside-runn
 event_name: ''
 ---
@@ -38,5 +34,5 @@ Nvidia-backed doubleAI unveiled an AI model designed to live inside running code
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-06-nvidia-says-telecom-operators-are-building-ai-strategies-on]] · [[2026-08-11-nvidia-switchyard-mid-task-model-router-cuts-agent-costs-to]] · [[2026-06-01-nvidia-releases-alpamayo-2-reasoning-model-and-physical-ai-t]] · [[2026-08-21-nvidia-avo-reaches-100-on-arc-agi-3-with-a-harness-centric-a]]
+**Canonical:** [[2026-10-19-doubleai-launches-model-that-lives-inside-running-code]]
 <!-- graph:end -->

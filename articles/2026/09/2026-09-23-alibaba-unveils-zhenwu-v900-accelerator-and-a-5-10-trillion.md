@@ -9,7 +9,7 @@ url_canonical: https://www.techrepublic.com/article/news-alibaba-zhenwu-v900-qwe
 url_status: broken
 digest_source: digests\raw\2026-09-24_070124_Inbox_Daily AI News Digest - September
   24, 2026.md
-content_hash: 64c71a10bd873952afeb034631b5d1e8afdc7b7a5d794a819a1a6d3c23c5c930
+content_hash: 1b6f2e0d7cd95ee5a1919c8e4d341c34e064e91b84415a1f61434bdbcafd05e0
 normalized_title_hash: e0166a78cc8ff6e0
 canonical_url_hash: 660e2c714f33e60a
 tags: []
@@ -30,7 +30,7 @@ event_name: ''
 
 # Alibaba Unveils Zhenwu V900 Accelerator and a 5–10-Trillion-Parameter Qwen Roadmap
 
-Alibaba used its Apsara Conference to introduce the Zhenwu V900, a T-Head training-and-inference processor with 216 GB of memory, 1,200 GB/s inter-chip bandwidth, and native FP8/FP4 support, claiming 3× the performance of the M890 released in May and scaling to clusters of up to 500,000 cards, with mass production targeted for Q1 2027. Alibaba confirmed Qwen 4 is in training and projected Qwen 4.5 and Qwen 5 at 5–10 trillion parameters against 2.4 trillion for the current Qwen3.8-Max flagship, plus a target of 20 GW of data-center capacity by 2032. The performance claim is measured against Alibaba’s own prior silicon, not Nvidia; pricing, software compatibility, and independent benchmarks remain undisclosed — but the announcement locks in the single largest publicly declared full-stack AI capacity commitment from any Chinese firm this cycle. Research Breakthroughs BREAKING RESEARCH
+Alibaba used its Apsara Conference to introduce the Zhenwu V900, a T-Head training-and-inference processor with 216 GB of memory, 1,200 GB/s inter-chip bandwidth, and native FP8/FP4 support, claiming 3× the performance of the M890 released in May and scaling to clusters of up to 500,000 cards, with mass production targeted for Q1 2027. Alibaba confirmed Qwen 4 is in training and projected Qwen 4.5 and Qwen 5 at 5–10 trillion parameters against 2.4 trillion for the current Qwen3.8-Max flagship, plus a target of 20 GW of data-center capacity by 2032. The performance claim is measured against Alibaba’s own prior silicon, not Nvidia; pricing, software compatibility, and independent benchmarks remain undisclosed — but the announcement locks in the single largest publicly declared full-stack AI capacity commitment from any Chinese firm this cycle. Research Breakthroughs RESEARCH
 
 <!-- graph:start -->
 ## Connections

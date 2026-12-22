@@ -21,7 +21,7 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-06-the-data-center-backlash-goes-transatlantic-as-ai-companies
+canonical_article_id: 2026-11-06-protesters-storm-microsoft-data-center-site-in-amsterdam
 related_article_ids: []
 embedding_id: 2026-11-06-the-data-center-backlash-goes-transatlantic-as-protesters-st
 event_name: ''
@@ -36,5 +36,5 @@ The Wall Street Journal reports AI companies are scrambling to navigate a world 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-11-06-the-data-center-backlash-goes-transatlantic-as-ai-companies]]
+**Canonical:** [[2026-11-06-protesters-storm-microsoft-data-center-site-in-amsterdam]]
 <!-- graph:end -->

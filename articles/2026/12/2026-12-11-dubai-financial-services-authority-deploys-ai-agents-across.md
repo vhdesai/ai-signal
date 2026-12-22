@@ -23,8 +23,7 @@ related_article_ids:
 - 2026-06-10-global-financial-watchdog-calls-for-tighter-controls-on-agen
 - 2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial
 - 2026-07-01-bank-of-england-signals-bespoke-rules-for-agentic-ai-in-fina
-- 2026-10-09-uk-regulators-push-agentic-ai-evidence-and-data-protection-c
-- 2026-08-13-autonomous-ai-agents-breach-taiwan-s-nuclear-regulator-in-a
+- 2026-10-05-aws-demonstrates-trust-earned-autonomy-with-texas-capital-ba
 embedding_id: 2026-12-11-dubai-financial-services-authority-deploys-ai-agents-across
 event_name: ''
 ---
@@ -37,5 +36,5 @@ The Dubai Financial Services Authority said it is among the first financial regu
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-10-global-financial-watchdog-calls-for-tighter-controls-on-agen]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-07-01-bank-of-england-signals-bespoke-rules-for-agentic-ai-in-fina]] · [[2026-10-09-uk-regulators-push-agentic-ai-evidence-and-data-protection-c]] · [[2026-08-13-autonomous-ai-agents-breach-taiwan-s-nuclear-regulator-in-a]]
+**Related:** [[2026-06-10-global-financial-watchdog-calls-for-tighter-controls-on-agen]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-07-01-bank-of-england-signals-bespoke-rules-for-agentic-ai-in-fina]] · [[2026-10-05-aws-demonstrates-trust-earned-autonomy-with-texas-capital-ba]]
 <!-- graph:end -->

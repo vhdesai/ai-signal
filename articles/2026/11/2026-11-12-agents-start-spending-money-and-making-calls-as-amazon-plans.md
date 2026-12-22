@@ -27,7 +27,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-12-consumer-and-small-business-agents-start-spending-money-meta
-- 2026-11-13-november-12-2026-techcrunch
+- 2026-11-12-meta-s-muse-agent-can-now-phone-us-businesses-for-paying-use
 - 2026-11-12-new-meta-expands-muse-s-business-calling-capability-to-paid
 - 2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the
 - 2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an
@@ -44,5 +44,5 @@ Meta's Muse, with more than 10 million users, can now phone US businesses for pa
 
 **Entities:** [[Amazon]] · [[Google]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-12-consumer-and-small-business-agents-start-spending-money-meta]] · [[2026-11-13-november-12-2026-techcrunch]] · [[2026-11-12-new-meta-expands-muse-s-business-calling-capability-to-paid]] · [[2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the]] · [[2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an]]
+**Related:** [[2026-11-12-consumer-and-small-business-agents-start-spending-money-meta]] · [[2026-11-12-meta-s-muse-agent-can-now-phone-us-businesses-for-paying-use]] · [[2026-11-12-new-meta-expands-muse-s-business-calling-capability-to-paid]] · [[2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the]] · [[2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an]]
 <!-- graph:end -->

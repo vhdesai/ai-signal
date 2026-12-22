@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-05-24-claude-code-autonomously-discovers-scaling-algorithms-that-c
 - 2026-08-21-ai-coding-tools-are-reinforcing-javascript-and-typescript-do
 - 2026-09-05-fermat-s-last-theorem-formalised-by-ai-agents-in-just-11-day
+- 2026-12-13-terence-tao-ai-is-driving-a-copernican-revolution-in-cogniti
 - 2026-05-10-new-arxiv-may-2026-1-200-ai-papers-agentic-reputation-system
-- 2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute
 embedding_id: 2026-07-11-terence-tao-resurrects-two-dozen-1999-math-applets-using-an
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Fields Medalist Terence Tao ported ~24 defunct Java 1.0 applets to JavaScript in
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-24-claude-code-autonomously-discovers-scaling-algorithms-that-c]] · [[2026-08-21-ai-coding-tools-are-reinforcing-javascript-and-typescript-do]] · [[2026-09-05-fermat-s-last-theorem-formalised-by-ai-agents-in-just-11-day]] · [[2026-05-10-new-arxiv-may-2026-1-200-ai-papers-agentic-reputation-system]] · [[2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute]]
+**Related:** [[2026-05-24-claude-code-autonomously-discovers-scaling-algorithms-that-c]] · [[2026-08-21-ai-coding-tools-are-reinforcing-javascript-and-typescript-do]] · [[2026-09-05-fermat-s-last-theorem-formalised-by-ai-agents-in-just-11-day]] · [[2026-12-13-terence-tao-ai-is-driving-a-copernican-revolution-in-cogniti]] · [[2026-05-10-new-arxiv-may-2026-1-200-ai-papers-agentic-reputation-system]]
 <!-- graph:end -->

@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-22-nvidia-introduces-halos-for-robotics-full-stack-safety-syste
 - 2026-06-01-nvidia-releases-alpamayo-2-reasoning-model-and-physical-ai-t
-- 2026-10-21-nvidia-expands-isaac-robotics-assets-for-general-purpose-dev
+- 2026-09-28-nvidia-launches-openshell-open-agent-safety-platform-to-stop
 embedding_id: 2026-06-22-nvidia-announces-halos-safety-system-for-robotics
 event_name: ''
 ---
@@ -37,5 +37,5 @@ NVIDIA introduced Halos for Robotics, a full-stack functional safety system for 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-22-nvidia-introduces-halos-for-robotics-full-stack-safety-syste]] · [[2026-06-01-nvidia-releases-alpamayo-2-reasoning-model-and-physical-ai-t]] · [[2026-10-21-nvidia-expands-isaac-robotics-assets-for-general-purpose-dev]]
+**Related:** [[2026-06-22-nvidia-introduces-halos-for-robotics-full-stack-safety-syste]] · [[2026-06-01-nvidia-releases-alpamayo-2-reasoning-model-and-physical-ai-t]] · [[2026-09-28-nvidia-launches-openshell-open-agent-safety-platform-to-stop]]
 <!-- graph:end -->

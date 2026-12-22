@@ -42,10 +42,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-07-demis-hassabis-at-mit-ai-s-commercial-race-is-outpacing-care
+- 2026-12-07-at-mit-demis-hassabis-says-ai-s-speed-is-his-biggest-worry
+- 2026-10-14-hassabis-calls-recent-ai-hacks-early-warning-shots
 - 2026-06-02-hassabis-companies-have-ai-backwards-on-jobs
 - 2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body
-- 2026-05-22-at-google-i-o-2026-deepmind-ceo-demis-hassabis-showcased-how
 embedding_id: 2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i
 event_name: ''
 ---
@@ -59,5 +59,5 @@ MIT News published an account of DeepMind co-founder Demis Hassabis's Dec 3 on-c
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Cohere]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-07-demis-hassabis-at-mit-ai-s-commercial-race-is-outpacing-care]] · [[2026-06-02-hassabis-companies-have-ai-backwards-on-jobs]] · [[2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body]] · [[2026-05-22-at-google-i-o-2026-deepmind-ceo-demis-hassabis-showcased-how]]
+**Related:** [[2026-12-07-at-mit-demis-hassabis-says-ai-s-speed-is-his-biggest-worry]] · [[2026-10-14-hassabis-calls-recent-ai-hacks-early-warning-shots]] · [[2026-06-02-hassabis-companies-have-ai-backwards-on-jobs]] · [[2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body]]
 <!-- graph:end -->

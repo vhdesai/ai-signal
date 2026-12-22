@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific
 - 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
-- 2026-07-08-openai-audit-finds-30-of-swe-bench-pro-coding-tasks-are-brok
 - 2026-08-21-swe-bench-science-coding-agents-still-fail-on-real-scientifi
 - 2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding
+- 2026-07-08-openai-audit-finds-30-of-swe-bench-pro-coding-tasks-are-brok
 embedding_id: 2026-08-26-what-would-have-to-be-true-for-agentic-coding-to-replace-jun
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A falsifiable-conditions analysis arguing that coding-benchmark gains are being 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-07-08-openai-audit-finds-30-of-swe-bench-pro-coding-tasks-are-brok]] · [[2026-08-21-swe-bench-science-coding-agents-still-fail-on-real-scientifi]] · [[2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding]]
+**Related:** [[2026-08-20-swe-bench-science-coding-agents-score-below-50-on-scientific]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-08-21-swe-bench-science-coding-agents-still-fail-on-real-scientifi]] · [[2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding]] · [[2026-07-08-openai-audit-finds-30-of-swe-bench-pro-coding-tasks-are-brok]]
 <!-- graph:end -->

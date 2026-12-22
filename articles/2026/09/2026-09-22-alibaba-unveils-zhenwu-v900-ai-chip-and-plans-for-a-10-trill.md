@@ -29,7 +29,7 @@ dedupe_status: duplicate
 canonical_article_id: 2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen
 related_article_ids:
 - 2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-and-a-5-10-trillion
-- 2026-05-20-alibaba-unveils-new-ai-chip-and-qwen-model-as-china-pushes-d
+- 2026-10-01-alibaba-launches-zhenwu-v900-ai-chip-to-push-chinese-chip-in
 embedding_id: 2026-09-22-alibaba-unveils-zhenwu-v900-ai-chip-and-plans-for-a-10-trill
 event_name: ''
 ---
@@ -44,5 +44,5 @@ At its Apsara conference, Alibaba unveiled the Zhenwu V900 AI chip and disclosed
 **Entities:** [[Alibaba]] · [[DeepSeek]] · [[Huawei]] · [[NVIDIA]] · [[Tencent]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
 **Canonical:** [[2026-09-22-alibaba-unveils-full-stack-ai-roadmap-zhenwu-v900-chip-qwen]]
-**Related:** [[2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-and-a-5-10-trillion]] · [[2026-05-20-alibaba-unveils-new-ai-chip-and-qwen-model-as-china-pushes-d]]
+**Related:** [[2026-09-23-alibaba-unveils-zhenwu-v900-accelerator-and-a-5-10-trillion]] · [[2026-10-01-alibaba-launches-zhenwu-v900-ai-chip-to-push-chinese-chip-in]]
 <!-- graph:end -->

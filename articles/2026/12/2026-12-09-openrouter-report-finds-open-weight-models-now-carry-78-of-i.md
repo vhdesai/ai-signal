@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-openrouter-82-of-tokens-now-go-to-models-less-than-three-mon
 - 2026-05-26-model-routing-platform-openrouter-has-closed-a-113m-round-le
 - 2026-05-27-openrouter-cements-its-position-as-the-dominant-multi-model
 - 2026-09-26-chinese-model-providers-take-majority-token-share-on-major-d
 - 2026-05-25-chinese-models-cross-60-of-all-openrouter-usage
-- 2026-09-19-open-weight-models-hit-a-record-78-4-of-token-volume-on-verc
 embedding_id: 2026-12-09-openrouter-report-finds-open-weight-models-now-carry-78-of-i
 event_name: ''
 ---
@@ -36,5 +36,5 @@ OpenRouter's State of AI 2026 report, based on 209 billion requests and 3.13 qua
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-26-model-routing-platform-openrouter-has-closed-a-113m-round-le]] · [[2026-05-27-openrouter-cements-its-position-as-the-dominant-multi-model]] · [[2026-09-26-chinese-model-providers-take-majority-token-share-on-major-d]] · [[2026-05-25-chinese-models-cross-60-of-all-openrouter-usage]] · [[2026-09-19-open-weight-models-hit-a-record-78-4-of-token-volume-on-verc]]
+**Related:** [[2026-12-13-openrouter-82-of-tokens-now-go-to-models-less-than-three-mon]] · [[2026-05-26-model-routing-platform-openrouter-has-closed-a-113m-round-le]] · [[2026-05-27-openrouter-cements-its-position-as-the-dominant-multi-model]] · [[2026-09-26-chinese-model-providers-take-majority-token-share-on-major-d]] · [[2026-05-25-chinese-models-cross-60-of-all-openrouter-usage]]
 <!-- graph:end -->

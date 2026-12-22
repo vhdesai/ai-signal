@@ -3,14 +3,14 @@ article_id: 2026-05-27-bytedance-weighs-up-to-70b-in-2026-ai-capex-100b-planned-
 title: ByteDance Weighs Up to $70B in 2026 AI Capex, ~$100B Planned for 2027 Hot Breaking
 date: '2026-05-27'
 source: Bloomberg
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.bloomberg.com/news/articles/2026-05-27/bytedance-weighs-capex-of-as-much-as-70-billion-in-ai-push
+url_canonical: https://www.bloomberg.com/news/articles/2026-05-27/bytedance-weighs-capex-of-as-much-as-70-billion-in-ai-push
+url_status: found
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: 1c42b42f5056fce831566875f5f8f2de3314ff811e3107d5992c1124dec7fca0
 normalized_title_hash: ce73564ec645dc32
-canonical_url_hash: ''
+canonical_url_hash: f34792537cec7c6d
 tags: []
 entities:
 - ByteDance

@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-06-05-microsoft-ai-chief-says-company-was-set-free-from-openai-cal
 - 2026-07-08-microsoft-quietly-replaces-openai-anthropic-with-in-house-ma
 - 2026-07-08-microsoft-quietly-replaces-openai-anthropic-with-mai-models
-- 2026-08-03-25-industry-splits-over-superintelligence-rules-head-to-wash
+- 2026-12-07-suleyman-microsoft-ai-trails-the-frontier-by-two-to-three-mo
 embedding_id: 2026-06-05-microsoft-ai-chief-company-set-free-from-openai-to-pursue-su
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Mustafa Suleyman told VentureBeat a contractual change ~6 months ago gave Micros
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-06-05-microsoft-ai-chief-says-company-was-set-free-from-openai-to]] · [[2026-06-05-microsoft-ai-chief-says-company-was-set-free-from-openai-cal]] · [[2026-07-08-microsoft-quietly-replaces-openai-anthropic-with-in-house-ma]] · [[2026-07-08-microsoft-quietly-replaces-openai-anthropic-with-mai-models]] · [[2026-08-03-25-industry-splits-over-superintelligence-rules-head-to-wash]]
+**Related:** [[2026-06-05-microsoft-ai-chief-says-company-was-set-free-from-openai-to]] · [[2026-06-05-microsoft-ai-chief-says-company-was-set-free-from-openai-cal]] · [[2026-07-08-microsoft-quietly-replaces-openai-anthropic-with-in-house-ma]] · [[2026-07-08-microsoft-quietly-replaces-openai-anthropic-with-mai-models]] · [[2026-12-07-suleyman-microsoft-ai-trails-the-frontier-by-two-to-three-mo]]
 <!-- graph:end -->

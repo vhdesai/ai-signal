@@ -27,10 +27,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-17-microsoft-copilot-ai-intelligence-briefing
-- 2026-07-12-july-13-2026
-- 2026-07-13-monday-july-13-2026
-- 2026-07-14-subject-daily-ai-news-digest-july-14-2026
-- 2026-09-25-saturday-september-26-2026
+- 2026-12-11-executive-ai-briefing
+- 2026-05-14-microsoft-corp-dev-ai-intelligence-brief
+- 2026-05-17-microsoft-corp-dev-ai-intelligence
+- 2026-05-22-curated-executive-briefing-on-the-most-significant-developme
 embedding_id: 2026-07-05-saturday-sunday-briefing-july-5-2026
 event_name: ''
 ---
@@ -44,5 +44,5 @@ The US Independence Day holiday weekend thinned Western corporate and newsroom o
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[Mistral]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-17-microsoft-copilot-ai-intelligence-briefing]] · [[2026-07-12-july-13-2026]] · [[2026-07-13-monday-july-13-2026]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]] · [[2026-09-25-saturday-september-26-2026]]
+**Related:** [[2026-05-17-microsoft-copilot-ai-intelligence-briefing]] · [[2026-12-11-executive-ai-briefing]] · [[2026-05-14-microsoft-corp-dev-ai-intelligence-brief]] · [[2026-05-17-microsoft-corp-dev-ai-intelligence]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]]
 <!-- graph:end -->

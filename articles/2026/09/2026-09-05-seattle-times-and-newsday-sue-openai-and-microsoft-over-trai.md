@@ -21,8 +21,7 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-09-05-seattle-times-and-newsday-are-the-latest-publications-to-sue
-related_article_ids:
-- 2026-09-05-techcrunch-reports-that-the-seattle-times-and-newsday-filed
+related_article_ids: []
 embedding_id: 2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-trai
 event_name: ''
 ---
@@ -37,5 +36,4 @@ Two more regional news organizations filed copyright suits against OpenAI and Mi
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
 **Canonical:** [[2026-09-05-seattle-times-and-newsday-are-the-latest-publications-to-sue]]
-**Related:** [[2026-09-05-techcrunch-reports-that-the-seattle-times-and-newsday-filed]]
 <!-- graph:end -->

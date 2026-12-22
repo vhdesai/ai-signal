@@ -26,11 +26,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over
 - 2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop
 - 2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45
 - 2026-12-10-nscale-weighs-selling-flagship-west-virginia-campus-tied-to
 - 2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for
-- 2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale
 embedding_id: 2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Nscale is temporarily halting work on its Monarch campus and expects financing t
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[M&A Activity]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop]] · [[2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45]] · [[2026-12-10-nscale-weighs-selling-flagship-west-virginia-campus-tied-to]] · [[2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for]] · [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale]]
+**Related:** [[2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over]] · [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop]] · [[2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45]] · [[2026-12-10-nscale-weighs-selling-flagship-west-virginia-campus-tied-to]] · [[2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for]]
 <!-- graph:end -->

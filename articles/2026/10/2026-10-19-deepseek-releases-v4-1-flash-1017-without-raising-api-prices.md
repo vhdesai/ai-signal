@@ -1,18 +1,17 @@
 ---
 article_id: 2026-10-19-deepseek-releases-v4-1-flash-1017-without-raising-api-prices
-title: DeepSeek releases V4.1-Flash-1017 without raising API prices
+title: DeepSeek Releases V4.1-Flash-1017 Without Raising API Prices
 date: '2026-10-19'
 source: Quartz / Dataconomy / Tech-Insider
 url_original: null
 url_canonical: null
 url_status: missing
-digest_source: digests\raw\2026-10-19_065717_Final-Daily-AI-News-Digest.md
-content_hash: 6426a4be9ff06a6c7f863df5ce91d641e6cf4ccd292703c52b25b770e5021ad0
+digest_source: digests\raw\2026-10-19_134742_Inbox_ClawPilot - Daily AI News Digest
+  – October 19, 2026.md
+content_hash: bec2321da3b35c353e1af226ce7f373d30a2ae921c87a80a730188b0a8d646ba
 normalized_title_hash: ebca97bcf78ca4f0
 canonical_url_hash: ''
-tags:
-- New
-- Pricing
+tags: []
 entities:
 - DeepSeek
 themes:
@@ -28,9 +27,9 @@ embedding_id: 2026-10-19-deepseek-releases-v4-1-flash-1017-without-raising-api-p
 event_name: ''
 ---
 
-# DeepSeek releases V4.1-Flash-1017 without raising API prices
+# DeepSeek Releases V4.1-Flash-1017 Without Raising API Prices
 
-DeepSeek released V4.1-Flash-1017 with stronger benchmark scores while keeping API prices flat. The free MIT-licensed update strengthens DeepSeek's position as the low-cost benchmark for coding, agentic retrieval and general assistant use. It also arrives as Washington escalates restrictions on DeepSeek in government systems, highlighting the split between technical adoption and policy risk.
+DeepSeek released V4.1-Flash-1017 with stronger benchmark scores while keeping API prices flat. The free MIT-licensed update strengthens DeepSeek's position as the low-cost benchmark for coding, agentic retrieval, and general assistant use. It also arrives as Washington escalates restrictions on DeepSeek in government systems, highlighting the split between technical adoption and policy risk.
 
 <!-- graph:start -->
 ## Connections

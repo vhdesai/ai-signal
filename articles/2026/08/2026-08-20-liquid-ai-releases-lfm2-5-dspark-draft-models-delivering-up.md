@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13x-faster-dec
 - 2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13-faster-deco
 - 2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-for-faster-vision-lan
 - 2026-09-25-liquid-ai-brings-speculative-decoding-to-vision-language-mod
@@ -37,5 +38,5 @@ Liquid AI released LFM2.5-DSpark, three roughly 300M-parameter draft models that
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13-faster-deco]] · [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-for-faster-vision-lan]] · [[2026-09-25-liquid-ai-brings-speculative-decoding-to-vision-language-mod]] · [[2026-07-29-liquid-ai-releases-cpu-friendly-lfm2-5-encoder-models]]
+**Related:** [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13x-faster-dec]] · [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-with-3-13-faster-deco]] · [[2026-09-25-liquid-ai-releases-lfm2-5-vl-3b-dspark-for-faster-vision-lan]] · [[2026-09-25-liquid-ai-brings-speculative-decoding-to-vision-language-mod]] · [[2026-07-29-liquid-ai-releases-cpu-friendly-lfm2-5-encoder-models]]
 <!-- graph:end -->

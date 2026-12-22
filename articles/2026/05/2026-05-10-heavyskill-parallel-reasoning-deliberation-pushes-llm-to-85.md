@@ -3,14 +3,14 @@ article_id: 2026-05-10-heavyskill-parallel-reasoning-deliberation-pushes-llm-to-
 title: 'HeavySkill: Parallel Reasoning + Deliberation Pushes LLM to 85.5% on LiveCodeBench'
 date: '2026-05-10'
 source: 🔗 DAIR.AI via LinkedIn  · 🏛 DAIR.AI Research Weekly
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.linkedin.com/pulse/top-ai-papers-week-dair-ai-z7dke/
+url_canonical: https://www.linkedin.com/pulse/top-ai-papers-week-dair-ai-z7dke/
+url_status: found
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: 3404fd7aab9f897a70c8b85ef477dcfb6ac3cf56ed744f6facb20e4195a3b504
 normalized_title_hash: b3387ed52b66d55d
-canonical_url_hash: ''
+canonical_url_hash: aced3df3e67635c8
 tags:
 - New
 entities: []

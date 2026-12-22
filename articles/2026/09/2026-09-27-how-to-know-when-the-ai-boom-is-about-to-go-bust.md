@@ -28,7 +28,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-22-ai-ipo-cluster-spacex-openai-anthropic-draws-dot-com-bubble
 - 2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces
-- 2026-06-28-washington-capital-compute-now-set-the-ceiling-on-ai
 - 2026-10-19-credit-stress-threatens-to-unwind-ai-bull-case-oracle-remain
 - 2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od
 embedding_id: 2026-09-27-how-to-know-when-the-ai-boom-is-about-to-go-bust
@@ -44,5 +43,5 @@ Jonathan Weil argues the AI boom’s core vulnerability is its dependence on a c
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-22-ai-ipo-cluster-spacex-openai-anthropic-draws-dot-com-bubble]] · [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces]] · [[2026-06-28-washington-capital-compute-now-set-the-ceiling-on-ai]] · [[2026-10-19-credit-stress-threatens-to-unwind-ai-bull-case-oracle-remain]] · [[2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od]]
+**Related:** [[2026-05-22-ai-ipo-cluster-spacex-openai-anthropic-draws-dot-com-bubble]] · [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces]] · [[2026-10-19-credit-stress-threatens-to-unwind-ai-bull-case-oracle-remain]] · [[2026-12-11-alarm-bells-ring-across-ai-financing-as-coreweave-default-od]]
 <!-- graph:end -->

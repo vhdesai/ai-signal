@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl
 - 2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv
 - 2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c
-- 2026-06-24-nvidia-s-huang-calls-smuggled-chip-data-centers-a-dead-end-s
+- 2026-12-18-nvidia-proposes-keeping-ownership-of-its-servers-outside-the
 embedding_id: 2026-12-10-nvidia-will-keep-ownership-of-systems-it-supplies-to-oversea
 event_name: ''
 ---
@@ -42,5 +42,5 @@ In a classified House Intelligence Committee hearing, Jensen Huang apologized an
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
 **Canonical:** [[2026-12-10-nvidia-will-keep-ownership-of-ai-systems-supplied-to-regiona]]
-**Related:** [[2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl]] · [[2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv]] · [[2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c]] · [[2026-06-24-nvidia-s-huang-calls-smuggled-chip-data-centers-a-dead-end-s]]
+**Related:** [[2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl]] · [[2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv]] · [[2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c]] · [[2026-12-18-nvidia-proposes-keeping-ownership-of-its-servers-outside-the]]
 <!-- graph:end -->

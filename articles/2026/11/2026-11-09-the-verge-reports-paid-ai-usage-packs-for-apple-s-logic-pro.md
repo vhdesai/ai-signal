@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v
+- 2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete
 - 2026-11-09-apple-adds-prepaid-usage-packs-for-selected-intelligence-fea
 embedding_id: 2026-11-09-the-verge-reports-paid-ai-usage-packs-for-apple-s-logic-pro
 event_name: ''
@@ -35,5 +36,5 @@ The Verge reports that Logic Pro offers one-time $49.99 “Buy More Usage” pac
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-11-09-apple-adds-prepaid-usage-packs-for-selected-intelligence-fea]]
+**Related:** [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete]] · [[2026-11-09-apple-adds-prepaid-usage-packs-for-selected-intelligence-fea]]
 <!-- graph:end -->

@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-25-openai-s-head-of-data-centers-has-left-the-company-anthropic
+- 2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027
 - 2026-10-31-anthropic-s-s-1-makes-life-sciences-central-to-its-ipo-pitch
 - 2026-08-27-anthropic-and-openai-to-share-the-ai-stage-at-techcrunch-dis
 - 2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data
-- 2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing
 embedding_id: 2026-08-25-openai-dc-head-departs-anthropic-expected-to-file-s-1
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI's head of data centers has left—continuing the company's executive exod
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-25-openai-s-head-of-data-centers-has-left-the-company-anthropic]] · [[2026-10-31-anthropic-s-s-1-makes-life-sciences-central-to-its-ipo-pitch]] · [[2026-08-27-anthropic-and-openai-to-share-the-ai-stage-at-techcrunch-dis]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing]]
+**Related:** [[2026-08-25-openai-s-head-of-data-centers-has-left-the-company-anthropic]] · [[2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027]] · [[2026-10-31-anthropic-s-s-1-makes-life-sciences-central-to-its-ipo-pitch]] · [[2026-08-27-anthropic-and-openai-to-share-the-ai-stage-at-techcrunch-dis]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]]
 <!-- graph:end -->

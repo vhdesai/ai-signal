@@ -2,7 +2,7 @@
 article_id: 2026-05-28-arxiv-sees-new-wave-of-agentic-rl-and-tool-use-papers
 title: arXiv Sees New Wave of Agentic-RL and Tool-Use Papers
 date: '2026-05-28'
-source: 'Source: arXiv cs.AI'
+source: arXiv cs.AI
 url_original: null
 url_canonical: null
 url_status: missing

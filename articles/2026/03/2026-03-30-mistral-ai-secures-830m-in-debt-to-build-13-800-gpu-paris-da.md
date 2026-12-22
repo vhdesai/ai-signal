@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-04-03-mistral-ai-secured-830m-in-its-first-ever-debt-financing-bnp
 - 2026-04-01-european-ai-lab-mistral-ai-has-secured-830-million-in-debt-f
+- 2026-12-15-mistral-secures-229m-in-state-guaranteed-debt-for-sovereign
 - 2026-06-01-ardian-and-verne-target-a-5b-500mw-ai-gigafactory-near-paris
-- 2026-09-10-mistral-partners-with-cloudera-on-sovereign-enterprise-ai-ne
-- 2026-09-06-mistral-reportedly-closes-3b-round-with-samsung-nvidia-and-s
+- 2026-09-06-mistral-reportedly-raises-3b-round-with-samsung-nvidia-and-s
 embedding_id: 2026-03-30-mistral-ai-secures-830m-in-debt-to-build-13-800-gpu-paris-da
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Mistral AI closed $830M in debt from a seven-bank European consortium (no U.S. b
 
 **Entities:** [[Mistral]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-04-03-mistral-ai-secured-830m-in-its-first-ever-debt-financing-bnp]] · [[2026-04-01-european-ai-lab-mistral-ai-has-secured-830-million-in-debt-f]] · [[2026-06-01-ardian-and-verne-target-a-5b-500mw-ai-gigafactory-near-paris]] · [[2026-09-10-mistral-partners-with-cloudera-on-sovereign-enterprise-ai-ne]] · [[2026-09-06-mistral-reportedly-closes-3b-round-with-samsung-nvidia-and-s]]
+**Related:** [[2026-04-03-mistral-ai-secured-830m-in-its-first-ever-debt-financing-bnp]] · [[2026-04-01-european-ai-lab-mistral-ai-has-secured-830-million-in-debt-f]] · [[2026-12-15-mistral-secures-229m-in-state-guaranteed-debt-for-sovereign]] · [[2026-06-01-ardian-and-verne-target-a-5b-500mw-ai-gigafactory-near-paris]] · [[2026-09-06-mistral-reportedly-raises-3b-round-with-samsung-nvidia-and-s]]
 <!-- graph:end -->

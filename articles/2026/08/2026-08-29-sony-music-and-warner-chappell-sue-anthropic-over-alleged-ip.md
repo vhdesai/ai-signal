@@ -19,7 +19,8 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co
-related_article_ids: []
+related_article_ids:
+- 2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-in-m
 embedding_id: 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-ip
 event_name: ''
 ---
@@ -34,4 +35,5 @@ Sony Music Publishing and Warner Chappell Music filed suit against Anthropic all
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
 **Canonical:** [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]]
+**Related:** [[2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-in-m]]
 <!-- graph:end -->

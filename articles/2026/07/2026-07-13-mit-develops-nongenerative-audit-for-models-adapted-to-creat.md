@@ -8,7 +8,7 @@ url_canonical: https://news.mit.edu/2026/new-method-keeps-kids-safe-from-illegal
 url_status: broken
 digest_source: digests\raw\2026-07-14_082213_Inbox_Fw Daily AI News Digest - July
   14, 2026.md
-content_hash: 3d3419963c9883ecb7fcba1088f780c00fd57b89dbc7ef1430152770d36668eb
+content_hash: c302d300d11a54d0120d1bb63b0b394fe1cb9480465cf69662a70e6595bcbc75
 normalized_title_hash: 9e211213642648cf
 canonical_url_hash: a6308f1570ad2502
 tags: []
@@ -30,7 +30,7 @@ event_name: ''
 
 # MIT develops nongenerative audit for models adapted to create illegal imagery
 
-MIT researchers introduced an auditing method that detects whether a generative model has been adapted to produce CSAM without generating illegal outputs. It analyzes LoRA adaptor behavior through hidden representations and reportedly identified specialized variants with 100% accuracy. Model Releases NEW ROBOTICS
+MIT researchers introduced an auditing method that detects whether a generative model has been adapted to produce CSAM without generating illegal outputs. It analyzes LoRA adaptor behavior through hidden representations and reportedly identified specialized variants with 100% accuracy. Model Releases ROBOTICS
 
 <!-- graph:start -->
 ## Connections

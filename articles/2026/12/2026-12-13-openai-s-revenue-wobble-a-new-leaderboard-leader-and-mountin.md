@@ -26,11 +26,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to
 - 2026-11-05-executive-ai-briefing
-- 2026-07-14-subject-daily-ai-news-digest-july-14-2026
-- 2026-08-08-daily-ai-news-digest-august-8-2026
+- 2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu
 - 2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target
+- 2026-10-11-openai-s-20b-revenue-gap-still-rattles-the-ai-trade
+- 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt
 embedding_id: 2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Executive summary OpenAI dominates the past 24 hours on both sides of the ledger
 
 **Entities:** [[Baidu]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-13-openai-s-math-proofs-and-revenue-miss-and-ai-safety-goes-to]] · [[2026-11-05-executive-ai-briefing]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]] · [[2026-08-08-daily-ai-news-digest-august-8-2026]] · [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target]]
+**Related:** [[2026-11-05-executive-ai-briefing]] · [[2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu]] · [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target]] · [[2026-10-11-openai-s-20b-revenue-gap-still-rattles-the-ai-trade]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]]
 <!-- graph:end -->

@@ -1,12 +1,12 @@
 ---
 type: entity-hub
 hub: Intel
-member_count: 136
+member_count: 133
 ---
 
 # Intel
 
-> Auto-generated entity hub. 136 connected article(s).
+> Auto-generated entity hub. 133 connected article(s).
 
 - `2026-12-18` [[2026-12-18-uc-santa-cruz-and-intel-run-a-billion-parameter-llm-on-2-5-w|UC Santa Cruz and Intel run a billion-parameter LLM on 2.5 watts using neuromorphic chips]]
 - `2026-12-18` [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17|More diverse data lifts AI diagnosis of rare diseases by 17 points as UC Santa Cruz runs an LLM on 2.5 watts]]
@@ -20,11 +20,11 @@ member_count: 136
 - `2026-11-04` [[2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu|Optics becomes the AI choke point: rival-bid talk for Lumentum and a fiber squeeze]]
 - `2026-11-01` [[2026-11-01-money-leaves-the-ai-trade-as-financing-becomes-the-build-out|Money leaves the AI trade as financing becomes the build-out's binding constraint]]
 - `2026-10-31` [[2026-10-31-intel-guided-q4-revenue-to-15-16-billion-versus-about-17-bil|Intel guided Q4 revenue to $15–16 billion versus about $17 billion expected, with gross margin falling to 37% from 43%…]]
-- `2026-10-31` [[2026-10-31-daily-ai-news-digest-october-31-2026|Daily AI News Digest – October 31, 2026]]
 - `2026-10-30` [[2026-10-30-mit-s-llm-election-observatory-tracks-how-chatbots-answer-mi|MIT's LLM Election Observatory tracks how chatbots answer midterm questions]]
 - `2026-10-30` [[2026-10-30-intel-shares-fall-as-ai-demand-for-components-pushes-up-pc-c|Intel shares fall as AI demand for components pushes up PC costs]]
 - `2026-10-30` [[2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market|Intel plunges as AI demand for memory squeezes the PC market]]
 - `2026-10-12` [[2026-10-12-intel-and-broadcom-warn-capital-costs-could-become-an-ai-bot|Intel and Broadcom warn capital costs could become an AI bottleneck]]
+- `2026-10-06` [[2026-10-06-applied-materials-and-intel-collaborate-on-ai-driven-chipmak|Applied Materials and Intel Collaborate on AI-Driven Chipmaking Innovations]]
 - `2026-09-28` [[2026-09-28-nvidia-ships-an-open-agent-safety-stack-openshell-runtime-pl|Nvidia ships an open agent-safety stack: OpenShell runtime plus in-silicon Sentry watchdog]]
 - `2026-09-28` [[2026-09-28-nvidia-launches-open-agent-safety-platform-to-contain-agents|Nvidia launches Open Agent Safety Platform to contain agents in silicon]]
 - `2026-09-28` [[2026-09-28-nvidia-ships-open-agent-safety-platform-openshell-runtime-pl|Nvidia Ships Open Agent Safety Platform: OpenShell Runtime Plus Sentry Silicon Watchdog]]
@@ -41,6 +41,7 @@ member_count: 136
 - `2026-09-14` [[2026-09-14-global-ai-stocks-sell-off-after-lab-ceos-jointly-urge-a-slow|Global AI Stocks Sell Off After Lab CEOs Jointly Urge a Slowdown]]
 - `2026-09-14` [[2026-09-14-cornelis-raises-205m-to-challenge-nvidia-s-networking-domina|Cornelis raises $205M to challenge Nvidia's networking dominance]]
 - `2026-09-14` [[2026-09-14-cornelis-raises-205m-to-attack-nvidia-s-networking-lock-in-w|Cornelis Raises $205M to Attack NVIDIA's Networking Lock-In With Active Compute Fabric]]
+- `2026-09-14` [[2026-09-14-chip-stocks-sell-off-as-amodei-altman-safety-warnings-hit-ai|Chip stocks sell off as Amodei/Altman safety warnings hit AI trade]]
 - `2026-09-14` [[2026-09-14-chip-and-memory-stocks-sell-off-as-coordinated-safety-warnin|Chip and Memory Stocks Sell Off as Coordinated Safety Warnings Hit the AI Trade — Intel −7%, AMD −6%, NVIDIA −3%]]
 - `2026-09-14` [[2026-09-14-chip-stocks-sell-off-as-amodei-altman-safety-warnings-hit-th|Chip Stocks Sell Off as Amodei/Altman Safety Warnings Hit the AI Trade]]
 - `2026-09-14` [[2026-09-14-buildots-raises-130m-at-a-near-1b-valuation-on-data-center-c|Buildots raises $130M at a near-$1B valuation on data-center construction demand]]
@@ -71,7 +72,6 @@ member_count: 136
 - `2026-08-12` [[2026-08-12-tencent-posts-revenue-beat-on-ai-driven-ads-capex-surges-65|Tencent Posts Revenue Beat on AI-Driven Ads; Capex Surges 65%]]
 - `2026-08-11` [[2026-08-11-intel-upsizes-common-stock-offering-to-20-billion-at-95-a-sh|Intel Upsizes Common-Stock Offering to $20 Billion at $95 a Share]]
 - `2026-08-11` [[2026-08-11-intel-launches-15-billion-stock-offering-to-fund-ai-foundry|Intel Launches $15 Billion Stock Offering to Fund AI Foundry Expansion]]
-- `2026-08-11` [[2026-08-11-daily-ai-news-digest-august-11-2026|Daily AI News Digest – August 11, 2026]]
 - `2026-08-10` [[2026-08-10-meta-releases-muse-glimmer-a-30b-open-weight-model-built-to|Meta releases Muse Glimmer, a 30B open-weight model built to run on one consumer GPU]]
 - `2026-08-10` [[2026-08-10-intel-raises-20b-in-upsized-common-stock-offering-to-fund-ai|Intel raises $20B in upsized common stock offering to fund AI plans]]
 - `2026-08-10` [[2026-08-10-intel-raises-15-billion-in-a-common-stock-offering-to-fund-a|Intel raises $15 billion in a common stock offering to fund AI chip growth]]
@@ -79,7 +79,6 @@ member_count: 136
 - `2026-08-10` [[2026-08-10-intel-launches-a-15b-stock-offering-to-fund-its-ai-and-found|Intel launches a $15B stock offering to fund its AI and foundry push]]
 - `2026-08-10` [[2026-08-10-intel-announces-a-15-billion-common-stock-offering-citing-ai|Intel announces a $15 billion common stock offering, citing AI demand]]
 - `2026-08-10` [[2026-08-10-intel-announces-15-billion-common-stock-offering-citing-ai-d|Intel Announces $15 Billion Common Stock Offering, Citing AI Demand]]
-- `2026-08-09` [[2026-08-09-daily-ai-news-digest-august-10-2026|Daily AI News Digest – August 10, 2026]]
 - `2026-08-07` [[2026-08-07-aws-reportedly-tells-engineers-to-conserve-cpu-capacity-as-t|AWS reportedly tells engineers to conserve CPU capacity as the compute crunch spreads]]
 - `2026-08-06` [[2026-08-06-nvidia-still-dominates-ai-chips-but-bofa-sees-amd-closing-in|Nvidia still dominates AI chips, but BofA sees AMD closing in]]
 - `2026-08-04` [[2026-08-04-zenity-raises-125m-series-c-to-secure-enterprise-ai-agents|Zenity Raises $125M Series C to Secure Enterprise AI Agents]]
@@ -91,11 +90,9 @@ member_count: 136
 - `2026-07-21` [[2026-07-21-nvidia-details-vera-cpu-for-ai-agent-workloads|Nvidia details Vera CPU for AI-agent workloads]]
 - `2026-07-21` [[2026-07-21-nvidia-details-vera-cpu-sharpening-its-data-center-challenge|Nvidia Details Vera CPU, Sharpening Its Data-Center Challenge to AMD and Intel]]
 - `2026-07-21` [[2026-07-21-nvidia-details-vera-cpu-opening-a-new-front-against-amd-and|Nvidia Details Vera CPU, Opening a New Front Against AMD and Intel]]
-- `2026-07-13` [[2026-07-13-monday-july-13-2026|Monday, July 13, 2026]]
 - `2026-07-13` [[2026-07-13-intel-commits-5b-to-expand-leixlip-ireland-fab-for-ai-chips|Intel commits €5B to expand Leixlip, Ireland fab for AI chips]]
 - `2026-07-13` [[2026-07-13-intel-commits-5b-5-7b-to-expand-its-leixlip-ireland-fab-for|Intel Commits €5B ($5.7B) to Expand Its Leixlip, Ireland Fab for AI Chips]]
 - `2026-07-13` [[2026-07-13-capital-and-governance-outran-the-model-race-four-multi-bill|Capital and governance outran the model race. Four multi-billion-dollar infrastructure commitments — Meta, Intel, Samsung, TSMC — landed in one day. 200+ economists (15 Nobel laureates) warned on AI labor disruption, Xi will keynote next week's World AI Conference, and a security teardown found xAI's Grok CLI uploads entire repos including secrets. Nine items follow.]]
-- `2026-07-12` [[2026-07-12-july-13-2026|July 13, 2026]]
 - `2026-07-08` [[2026-07-08-sambanova-raises-1b-at-an-11b-valuation-lands-jpmorgan-as-an|SambaNova raises $1B at an $11B valuation, lands JPMorgan as an inference partner]]
 - `2026-07-08` [[2026-07-08-sambanova-raises-1b-at-an-11b-valuation-as-jpmorgan-names-it|SambaNova raises $1B at an $11B valuation as JPMorgan names it an inference partner]]
 - `2026-07-08` [[2026-07-08-sambanova-raises-1b-at-an-11b-valuation-and-is-named-a-jpmor|SambaNova raises $1B at an $11B valuation and is named a JPMorgan inference partner]]

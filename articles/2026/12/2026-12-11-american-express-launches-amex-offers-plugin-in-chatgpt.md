@@ -22,7 +22,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh
 - 2026-03-31-openai-turns-chatgpt-into-a-product-discovery-engine-with-ex
-- 2026-11-13-agents-get-wallets-and-phones-chatgpt-can-buy-for-you-gemini
 embedding_id: 2026-12-11-american-express-launches-amex-offers-plugin-in-chatgpt
 event_name: ''
 ---
@@ -35,5 +34,5 @@ American Express launched an Amex Offers plugin that lets eligible US card membe
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh]] · [[2026-03-31-openai-turns-chatgpt-into-a-product-discovery-engine-with-ex]] · [[2026-11-13-agents-get-wallets-and-phones-chatgpt-can-buy-for-you-gemini]]
+**Related:** [[2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh]] · [[2026-03-31-openai-turns-chatgpt-into-a-product-discovery-engine-with-ex]]
 <!-- graph:end -->

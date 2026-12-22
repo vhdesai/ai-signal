@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-08-16-anthropic-ceo-says-ai-backlash-is-fundamentally-a-crisis-of
 - 2026-08-16-anthropic-ceo-ai-backlash-is-fundamentally-a-crisis-of-trust
 - 2026-08-16-anthropic-ceo-dario-amodei-the-ai-backlash-is-fundamentally
+- 2026-09-13-anthropic-s-dario-amodei-for-too-long-the-industry-lied-abou
 - 2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk
 embedding_id: 2026-08-16-amodei-calls-the-ai-backlash-fundamentally-a-crisis-of-trust
 event_name: ''
@@ -37,5 +38,5 @@ Anthropic CEO Dario Amodei pushed back on investor Gavin Baker's argument that h
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-16-anthropic-ceo-says-ai-backlash-is-fundamentally-a-crisis-of]] · [[2026-08-16-anthropic-ceo-ai-backlash-is-fundamentally-a-crisis-of-trust]] · [[2026-08-16-anthropic-ceo-dario-amodei-the-ai-backlash-is-fundamentally]] · [[2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk]]
+**Related:** [[2026-08-16-anthropic-ceo-says-ai-backlash-is-fundamentally-a-crisis-of]] · [[2026-08-16-anthropic-ceo-ai-backlash-is-fundamentally-a-crisis-of-trust]] · [[2026-08-16-anthropic-ceo-dario-amodei-the-ai-backlash-is-fundamentally]] · [[2026-09-13-anthropic-s-dario-amodei-for-too-long-the-industry-lied-abou]] · [[2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk]]
 <!-- graph:end -->

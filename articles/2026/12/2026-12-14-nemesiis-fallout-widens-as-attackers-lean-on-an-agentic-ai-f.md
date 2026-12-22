@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites
+- 2026-12-14-nemesiis-fallout-widens-90-gov-sites-backdoored-as-attackers
+- 2026-12-12-microsoft-attackers-used-the-artex-ai-framework-to-exploit-a
+- 2026-12-14-new-ai-hacking-wave-hits-nasa-energy-department-and-80-agenc
 - 2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic
-- 2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart
-- 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
-- 2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency
 embedding_id: 2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Attackers have used the NemesIIS flaw in Microsoft's IIS web server, rated 9.8 o
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites]] · [[2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic]] · [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]]
+**Related:** [[2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites]] · [[2026-12-14-nemesiis-fallout-widens-90-gov-sites-backdoored-as-attackers]] · [[2026-12-12-microsoft-attackers-used-the-artex-ai-framework-to-exploit-a]] · [[2026-12-14-new-ai-hacking-wave-hits-nasa-energy-department-and-80-agenc]] · [[2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic]]
 <!-- graph:end -->

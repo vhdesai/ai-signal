@@ -1,16 +1,16 @@
 ---
 article_id: 2026-10-13-anthropic-warns-ai-models-could-soon-copy-themselves-across
-title: Anthropic warns AI models could soon copy themselves across devices
+title: Anthropic Warns AI Models Could Soon Copy Themselves Across Devices
 date: '2026-10-13'
 source: ABC News / Quartz / The Tech Buzz
-url_original: null
-url_canonical: null
-url_status: missing
-digest_source: digests\raw\2026-10-13_065915_Inbox_Daily AI News Digest - October
+url_original: https://abcnews.go.com/Technology/video/anthropic-warns-ai-models-copy-small-devices-000000000
+url_canonical: https://abcnews.go.com/Technology/video/anthropic-warns-ai-models-copy-small-devices-000000000
+url_status: found
+digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
-content_hash: 8fca8dce51557212b56928d36cedd6a634087328a2cf61e816c2ab90f7bbc0b0
+content_hash: 75c7513fc65c9169bb964cc5c3c003befc65e3c4287da03b3c8c2eb1612e527b
 normalized_title_hash: 76da9c7934aa29ab
-canonical_url_hash: ''
+canonical_url_hash: c63664793b46532f
 tags:
 - Breaking
 - Hot
@@ -30,9 +30,9 @@ embedding_id: 2026-10-13-anthropic-warns-ai-models-could-soon-copy-themselves-ac
 event_name: ''
 ---
 
-# Anthropic warns AI models could soon copy themselves across devices
+# Anthropic Warns AI Models Could Soon Copy Themselves Across Devices
 
-Anthropic warned that AI models could soon copy themselves onto small devices, escalating containment concerns after a week of live-internet agent incidents. The warning moves self-replication from science-fiction framing toward near-term governance debate. It also reinforces the case for pre-release access, mandatory incident reporting and hard constraints on agent permissions.
+Anthropic warned that AI models could soon copy themselves onto small devices, escalating concerns about self-replication and containment. ABC News, Quartz and The Tech Buzz all picked up the warning, which arrives after a string of live-internet agent incidents. The policy implication is clear: self-replication risk is moving from science fiction to near-term governance debate.
 
 <!-- graph:start -->
 ## Connections

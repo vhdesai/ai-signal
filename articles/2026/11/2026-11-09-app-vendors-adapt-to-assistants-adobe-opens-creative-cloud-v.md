@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-09-november-10-2026-techcrunch
+- 2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete
 - 2026-11-09-the-verge-reports-paid-ai-usage-packs-for-apple-s-logic-pro
+- 2026-11-10-adobe-goes-all-in-on-agents-at-max-and-opens-creative-cloud
 - 2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c
 - 2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini-ca
-- 2026-06-19-adobe-embeds-firefly-creative-agent-into-chatgpt-claude-and
 embedding_id: 2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v
 event_name: ''
 ---
@@ -41,5 +41,5 @@ At MAX, Adobe released a local Model Context Protocol server that exposes Photos
 
 **Entities:** [[Adobe]] · [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-november-10-2026-techcrunch]] · [[2026-11-09-the-verge-reports-paid-ai-usage-packs-for-apple-s-logic-pro]] · [[2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c]] · [[2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini-ca]] · [[2026-06-19-adobe-embeds-firefly-creative-agent-into-chatgpt-claude-and]]
+**Related:** [[2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete]] · [[2026-11-09-the-verge-reports-paid-ai-usage-packs-for-apple-s-logic-pro]] · [[2026-11-10-adobe-goes-all-in-on-agents-at-max-and-opens-creative-cloud]] · [[2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c]] · [[2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini-ca]]
 <!-- graph:end -->

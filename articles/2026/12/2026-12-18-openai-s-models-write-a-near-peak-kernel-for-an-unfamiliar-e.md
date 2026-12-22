@@ -26,10 +26,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-openai-s-models-wrote-software-for-an-unfamiliar-chip-that-r
+- 2026-12-19-anthropic-releases-rattle-an-experimental-rust-like-language
 - 2026-12-20-anthropic-finds-simple-ai-agents-beat-complex-tools-at-catch
 - 2026-06-29-meituan-open-sources-longcat-2-0-a-1-6t-model-reportedly-tra
-- 2026-04-20-model-cadence-tightening-anthropic-openai-and-xai-all-pushed
-- 2026-11-21-columbia-and-certik-s-tensorlean-formally-verifies-the-gpu-k
 embedding_id: 2026-12-18-openai-s-models-write-a-near-peak-kernel-for-an-unfamiliar-e
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Given only documentation for Etched's inference-chip architecture, OpenAI says i
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-20-anthropic-finds-simple-ai-agents-beat-complex-tools-at-catch]] · [[2026-06-29-meituan-open-sources-longcat-2-0-a-1-6t-model-reportedly-tra]] · [[2026-04-20-model-cadence-tightening-anthropic-openai-and-xai-all-pushed]] · [[2026-11-21-columbia-and-certik-s-tensorlean-formally-verifies-the-gpu-k]]
+**Related:** [[2026-12-18-openai-s-models-wrote-software-for-an-unfamiliar-chip-that-r]] · [[2026-12-19-anthropic-releases-rattle-an-experimental-rust-like-language]] · [[2026-12-20-anthropic-finds-simple-ai-agents-beat-complex-tools-at-catch]] · [[2026-06-29-meituan-open-sources-longcat-2-0-a-1-6t-model-reportedly-tra]]
 <!-- graph:end -->

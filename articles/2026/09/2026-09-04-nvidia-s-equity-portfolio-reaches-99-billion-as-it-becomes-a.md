@@ -22,8 +22,7 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-09-04-nvidia-s-99b-equity-portfolio-turns-supplier-exposure-into-c
-related_article_ids:
-- 2026-09-04-nvidia-s-investments-grow-to-99-billion-as-chip-giant-become
+related_article_ids: []
 embedding_id: 2026-09-04-nvidia-s-equity-portfolio-reaches-99-billion-as-it-becomes-a
 event_name: ''
 ---
@@ -38,5 +37,4 @@ Nvidia disclosed equity holdings totaling roughly $99 billion across AI labs, cl
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
 **Canonical:** [[2026-09-04-nvidia-s-99b-equity-portfolio-turns-supplier-exposure-into-c]]
-**Related:** [[2026-09-04-nvidia-s-investments-grow-to-99-billion-as-chip-giant-become]]
 <!-- graph:end -->

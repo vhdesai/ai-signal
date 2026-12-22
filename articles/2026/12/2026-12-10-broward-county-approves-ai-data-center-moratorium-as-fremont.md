@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati
 - 2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai
+- 2026-12-10-warren-calls-for-jail-time-for-ai-executives-hawley-files-da
 - 2026-08-10-local-data-center-restrictions-pass-500-u-s-jurisdictions
 embedding_id: 2026-12-10-broward-county-approves-ai-data-center-moratorium-as-fremont
 event_name: ''
@@ -36,5 +37,5 @@ Broward County commissioners voted 9-0 for a temporary moratorium banning constr
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati]] · [[2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai]] · [[2026-08-10-local-data-center-restrictions-pass-500-u-s-jurisdictions]]
+**Related:** [[2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati]] · [[2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai]] · [[2026-12-10-warren-calls-for-jail-time-for-ai-executives-hawley-files-da]] · [[2026-08-10-local-data-center-restrictions-pass-500-u-s-jurisdictions]]
 <!-- graph:end -->

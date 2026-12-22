@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-01-nvidia-to-report-q2-fy2027-results-on-august-26-with-ai-chip
+- 2026-07-05-nvidia-is-up-about-5-year-to-date-versus-10-for-the-s-p-500
 - 2026-08-27-nvidia-posts-another-record-quarter-and-guides-to-multi-year
 - 2026-05-18-trending-nvidia-reports-fiscal-q1-2027-earnings-may-20-79b-r
-- 2026-09-28-nvidia-authorises-an-additional-150b-in-buybacks-raising-the
 embedding_id: 2026-08-09-nvidia-heads-into-q2-print-as-the-sector-s-next-repricing-ev
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Nvidia is up roughly 17% year-to-date in 2026 — barely ahead of the S&P 500 �
 
 **Entities:** [[AMD]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-01-nvidia-to-report-q2-fy2027-results-on-august-26-with-ai-chip]] · [[2026-08-27-nvidia-posts-another-record-quarter-and-guides-to-multi-year]] · [[2026-05-18-trending-nvidia-reports-fiscal-q1-2027-earnings-may-20-79b-r]] · [[2026-09-28-nvidia-authorises-an-additional-150b-in-buybacks-raising-the]]
+**Related:** [[2026-08-01-nvidia-to-report-q2-fy2027-results-on-august-26-with-ai-chip]] · [[2026-07-05-nvidia-is-up-about-5-year-to-date-versus-10-for-the-s-p-500]] · [[2026-08-27-nvidia-posts-another-record-quarter-and-guides-to-multi-year]] · [[2026-05-18-trending-nvidia-reports-fiscal-q1-2027-earnings-may-20-79b-r]]
 <!-- graph:end -->

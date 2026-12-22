@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-12-11-lam-research-commits-more-than-25-million-over-five-years-to
 - 2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips
 - 2026-10-13-applied-materials-and-lam-research-emerge-as-less-obvious-ai
-- 2026-08-24-uc-san-diego-to-test-novel-power-technology-for-ai-data-cent
+- 2026-10-06-uc-berkeley-places-6m-order-with-bruker-for-advanced-researc
 embedding_id: 2026-12-10-lam-research-commits-more-than-25m-to-uc-berkeley-engineerin
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Lam will contribute more than $25 million over five years for joint semiconducto
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-11-lam-research-commits-more-than-25-million-over-five-years-to]] · [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips]] · [[2026-10-13-applied-materials-and-lam-research-emerge-as-less-obvious-ai]] · [[2026-08-24-uc-san-diego-to-test-novel-power-technology-for-ai-data-cent]]
+**Related:** [[2026-12-11-lam-research-commits-more-than-25-million-over-five-years-to]] · [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips]] · [[2026-10-13-applied-materials-and-lam-research-emerge-as-less-obvious-ai]] · [[2026-10-06-uc-berkeley-places-6m-order-with-bruker-for-advanced-researc]]
 <!-- graph:end -->

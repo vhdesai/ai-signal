@@ -3,14 +3,14 @@ article_id: 2026-05-12-altman-testifies-musk-mulled-handing-openai-to-his-childr
 title: 'Altman testifies: Musk "mulled handing OpenAI to his children" in 2017'
 date: '2026-05-12'
 source: TechCrunch
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/2026/05/12/musk-mulled-handing-openai-to-his-children-altman-testifies/
+url_canonical: https://techcrunch.com/2026/05/12/musk-mulled-handing-openai-to-his-children-altman-testifies/
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: d27be31afb8145eaed2bfc48c394d5e186c50010eb7c82a6ad0c7c6c8f5ae73c
 normalized_title_hash: 5efe84de33175bdf
-canonical_url_hash: ''
+canonical_url_hash: 1bba65215a961565
 tags:
 - Breaking
 entities:

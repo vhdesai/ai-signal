@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-07-21-nvidia-discloses-9-3-stake-in-nebius-lifting-neocloud-shares
 - 2026-08-25-nvidia-s-equity-stakes-could-become-john-malone-style-conglo
 - 2026-08-25-nvidia-s-equity-stakes-in-ai-companies-could-become-john-mal
-- 2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening
+- 2026-09-04-nvidia-s-ai-equity-investments-reportedly-reach-99b-in-one-y
 embedding_id: 2026-08-18-nvidia-s-ai-moat-is-shifting-from-chips-to-capital
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Nvidia retains dominant AI accelerator share, but competition is eroding the pur
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-06-nvidia-still-dominates-ai-chips-but-bofa-sees-amd-closing-in]] · [[2026-07-21-nvidia-discloses-9-3-stake-in-nebius-lifting-neocloud-shares]] · [[2026-08-25-nvidia-s-equity-stakes-could-become-john-malone-style-conglo]] · [[2026-08-25-nvidia-s-equity-stakes-in-ai-companies-could-become-john-mal]] · [[2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening]]
+**Related:** [[2026-08-06-nvidia-still-dominates-ai-chips-but-bofa-sees-amd-closing-in]] · [[2026-07-21-nvidia-discloses-9-3-stake-in-nebius-lifting-neocloud-shares]] · [[2026-08-25-nvidia-s-equity-stakes-could-become-john-malone-style-conglo]] · [[2026-08-25-nvidia-s-equity-stakes-in-ai-companies-could-become-john-mal]] · [[2026-09-04-nvidia-s-ai-equity-investments-reportedly-reach-99b-in-one-y]]
 <!-- graph:end -->

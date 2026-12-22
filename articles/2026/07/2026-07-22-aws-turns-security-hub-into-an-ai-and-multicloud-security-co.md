@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-12-09-aws-adds-88-managed-proactive-controls-to-cloudformation-and
 - 2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud
 - 2026-07-31-tech-mahindra-and-cisco-partner-on-ai-driven-security-servic
-- 2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform
+- 2026-12-09-ibm-and-aws-form-a-joint-group-to-scale-enterprise-ai-agents
 embedding_id: 2026-07-22-aws-turns-security-hub-into-an-ai-and-multicloud-security-co
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AWS's latest Security Hub updates reposition it as an AI-aware, multicloud secur
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-22-aws-crowdstrike-and-cerebras-push-ai-native-security-control]] · [[2026-12-09-aws-adds-88-managed-proactive-controls-to-cloudformation-and]] · [[2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud]] · [[2026-07-31-tech-mahindra-and-cisco-partner-on-ai-driven-security-servic]] · [[2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform]]
+**Related:** [[2026-07-22-aws-crowdstrike-and-cerebras-push-ai-native-security-control]] · [[2026-12-09-aws-adds-88-managed-proactive-controls-to-cloudformation-and]] · [[2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud]] · [[2026-07-31-tech-mahindra-and-cisco-partner-on-ai-driven-security-servic]] · [[2026-12-09-ibm-and-aws-form-a-joint-group-to-scale-enterprise-ai-agents]]
 <!-- graph:end -->

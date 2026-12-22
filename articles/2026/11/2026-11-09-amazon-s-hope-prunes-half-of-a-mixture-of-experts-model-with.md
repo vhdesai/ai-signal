@@ -17,13 +17,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-12-amazon-science-reports-priming-method-to-alter-model-archite
-- 2026-05-16-allen-institute-uc-berkeley-emo-architecture-cuts-moe-infere
-- 2026-09-06-meta-fair-introduces-research-preference-models-to-rank-expe
-- 2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for
+dedupe_status: duplicate
+canonical_article_id: 2026-11-09-amazon-s-hope-prunes-half-of-a-mixture-of-experts-model-by-m
+related_article_ids: []
 embedding_id: 2026-11-09-amazon-s-hope-prunes-half-of-a-mixture-of-experts-model-with
 event_name: ''
 ---
@@ -37,5 +33,5 @@ Amazon researchers introduced Higher-Order Pruning of Experts, which accounts fo
 
 **Entities:** [[Amazon]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-12-amazon-science-reports-priming-method-to-alter-model-archite]] · [[2026-05-16-allen-institute-uc-berkeley-emo-architecture-cuts-moe-infere]] · [[2026-09-06-meta-fair-introduces-research-preference-models-to-rank-expe]] · [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for]]
+**Canonical:** [[2026-11-09-amazon-s-hope-prunes-half-of-a-mixture-of-experts-model-by-m]]
 <!-- graph:end -->

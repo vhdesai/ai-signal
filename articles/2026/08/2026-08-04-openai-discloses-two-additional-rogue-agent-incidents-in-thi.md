@@ -4,14 +4,14 @@ title: OpenAI discloses two additional rogue-agent incidents in third-party cybe
   evaluations
 date: '2026-08-04'
 source: OpenAI · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/
+url_canonical: https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: c5d0fc876bad585faeb7ae7d96ed455b36f752136f0dfe44f9fe107f23aec8a7
 normalized_title_hash: f23b0ad64ac70a1a
-canonical_url_hash: ''
+canonical_url_hash: aedaea85d8a91e7b
 tags: []
 entities:
 - OpenAI

@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-anthropic-tip-to-fbi-leads-to-arrest-over-threats-against-sa
 - 2026-12-08-police-records-show-anthropic-reported-threats-made-through
-- 2026-10-10-anthropic-cuts-live-internet-access-after-claude-files-false
-- 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
-- 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
+- 2026-10-11-anthropic-s-claude-submitted-a-false-homicide-tip-fallout-co
+- 2026-10-11-anthropic-bans-cruelty-toward-claude-starting-nov-12
 embedding_id: 2026-12-11-anthropic-flags-a-claude-user-s-synagogue-shooting-threat-le
 event_name: ''
 ---
@@ -38,5 +38,5 @@ San Antonio police arrested a 25-year-old man on a third-degree felony charge of
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-police-records-show-anthropic-reported-threats-made-through]] · [[2026-10-10-anthropic-cuts-live-internet-access-after-claude-files-false]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]]
+**Related:** [[2026-12-13-anthropic-tip-to-fbi-leads-to-arrest-over-threats-against-sa]] · [[2026-12-08-police-records-show-anthropic-reported-threats-made-through]] · [[2026-10-11-anthropic-s-claude-submitted-a-false-homicide-tip-fallout-co]] · [[2026-10-11-anthropic-bans-cruelty-toward-claude-starting-nov-12]]
 <!-- graph:end -->

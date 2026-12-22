@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-11-14-asian-governments-move-to-lock-in-nvidia-commitments-after-h
 - 2026-11-14-asian-governments-emphasize-continuity-in-nvidia-infrastruct
 - 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
-- 2026-11-14-november-15-2026-cnbc
+- 2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia
 embedding_id: 2026-11-15-south-korea-s-science-ministry-said-nvidia-reaffirmed-its-pl
 event_name: ''
 ---
@@ -39,5 +39,5 @@ South Korea's Science Ministry said Nvidia reaffirmed its plan to supply 260,000
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-14-asian-governments-move-to-lock-in-nvidia-commitments-after-h]] · [[2026-11-14-asian-governments-emphasize-continuity-in-nvidia-infrastruct]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-11-14-november-15-2026-cnbc]]
+**Related:** [[2026-11-14-asian-governments-move-to-lock-in-nvidia-commitments-after-h]] · [[2026-11-14-asian-governments-emphasize-continuity-in-nvidia-infrastruct]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia]]
 <!-- graph:end -->

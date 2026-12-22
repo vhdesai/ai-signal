@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-12-lengthy-microsoft-365-outage-disrupts-outlook-teams-and-copi
 - 2026-09-01-microsoft-365-outage-enters-second-day-disrupting-teams-and
-- 2026-11-13-an-18-hour-microsoft-365-outage-takes-down-outlook-teams-and
-- 2026-11-14-november-13-2026-dealbook
-- 2026-11-14-the-wall-street-journal-reports-that-microsoft-says-service
+- 2026-11-13-19-hour-microsoft-365-outage-takes-down-outlook-teams-and-co
+- 2026-11-13-microsoft-s-roughly-18-hour-outage-spreads-from-outlook-and
 embedding_id: 2026-11-13-microsoft-apologizes-after-prolonged-microsoft-365-and-copil
 event_name: ''
 ---
@@ -39,5 +39,5 @@ CNA / AFP Microsoft apologized following a disruption lasting roughly 24 hours t
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-01-microsoft-365-outage-enters-second-day-disrupting-teams-and]] · [[2026-11-13-an-18-hour-microsoft-365-outage-takes-down-outlook-teams-and]] · [[2026-11-14-november-13-2026-dealbook]] · [[2026-11-14-the-wall-street-journal-reports-that-microsoft-says-service]]
+**Related:** [[2026-11-12-lengthy-microsoft-365-outage-disrupts-outlook-teams-and-copi]] · [[2026-09-01-microsoft-365-outage-enters-second-day-disrupting-teams-and]] · [[2026-11-13-19-hour-microsoft-365-outage-takes-down-outlook-teams-and-co]] · [[2026-11-13-microsoft-s-roughly-18-hour-outage-spreads-from-outlook-and]]
 <!-- graph:end -->

@@ -27,7 +27,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-11-hot-nvidia-faces-reported-ceo-succession-uncertainty
 - 2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an
-- 2026-11-23-november-23-2026-cnbc
+- 2026-11-13-nvidia-s-startup-financing-role-faces-uncertainty-after-huan
+- 2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is
 embedding_id: 2026-11-21-nvidia-strong-business-results-meet-leadership-and-china-unc
 event_name: ''
 ---
@@ -41,5 +42,5 @@ TechCrunch’s Equity discussion examines the contrast between Nvidia’s strong
 
 **Entities:** [[Apple]] · [[Google]] · [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-11-hot-nvidia-faces-reported-ceo-succession-uncertainty]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]] · [[2026-11-23-november-23-2026-cnbc]]
+**Related:** [[2026-11-11-hot-nvidia-faces-reported-ceo-succession-uncertainty]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]] · [[2026-11-13-nvidia-s-startup-financing-role-faces-uncertainty-after-huan]] · [[2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is]]
 <!-- graph:end -->

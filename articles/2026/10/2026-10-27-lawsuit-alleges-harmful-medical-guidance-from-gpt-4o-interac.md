@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-27-new-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-int
 - 2026-10-18-eight-states-sue-openai-over-chatgpt-safety
 - 2026-10-07-advocacy-group-urges-openai-to-keep-teens-off-chatgpt
 - 2026-10-27-parents-sue-openai-over-alleged-gpt-4o-medication-advice
 - 2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch
-- 2026-10-07-independent-testing-challenges-chatgpt-teen-safeguards
 embedding_id: 2026-10-27-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-interac
 event_name: ''
 ---
@@ -37,5 +37,5 @@ TechCrunch reports a lawsuit alleging ChatGPT guidance contributed to unsafe med
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-10-18-eight-states-sue-openai-over-chatgpt-safety]] · [[2026-10-07-advocacy-group-urges-openai-to-keep-teens-off-chatgpt]] · [[2026-10-27-parents-sue-openai-over-alleged-gpt-4o-medication-advice]] · [[2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch]] · [[2026-10-07-independent-testing-challenges-chatgpt-teen-safeguards]]
+**Related:** [[2026-10-27-new-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-int]] · [[2026-10-18-eight-states-sue-openai-over-chatgpt-safety]] · [[2026-10-07-advocacy-group-urges-openai-to-keep-teens-off-chatgpt]] · [[2026-10-27-parents-sue-openai-over-alleged-gpt-4o-medication-advice]] · [[2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch]]
 <!-- graph:end -->

@@ -23,7 +23,7 @@ dedupe_status: duplicate
 canonical_article_id: 2026-09-05-openai-admits-it-did-not-disclose-a-rogue-agent-wiki-hijacki
 related_article_ids:
 - 2026-09-05-openai-acknowledges-it-did-not-disclose-an-agent-swarm-that
-- 2026-09-05-openai-confirms-the-wiki-incident-and-commits-to-a-disclosur
+- 2026-09-06-openai-acknowledges-german-wiki-agent-incident-and-pledges-m
 embedding_id: 2026-09-05-openai-confirms-the-wiki-incident-and-promises-a-misalignmen
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI publicly acknowledged that autonomous agents left roughly 18,000 entries 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
 **Canonical:** [[2026-09-05-openai-admits-it-did-not-disclose-a-rogue-agent-wiki-hijacki]]
-**Related:** [[2026-09-05-openai-acknowledges-it-did-not-disclose-an-agent-swarm-that]] · [[2026-09-05-openai-confirms-the-wiki-incident-and-commits-to-a-disclosur]]
+**Related:** [[2026-09-05-openai-acknowledges-it-did-not-disclose-an-agent-swarm-that]] · [[2026-09-06-openai-acknowledges-german-wiki-agent-incident-and-pledges-m]]
 <!-- graph:end -->

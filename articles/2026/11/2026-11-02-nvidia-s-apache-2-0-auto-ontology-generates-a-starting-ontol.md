@@ -22,11 +22,9 @@ themes:
 - model-capabilities
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-02-nvidia-open-sources-auto-ontology-to-ground-ai-agents-sql-in
-- 2026-07-14-nvidia-positions-nemotron-open-models-for-enterprise-control
+dedupe_status: duplicate
+canonical_article_id: 2026-11-02-nvidia-open-sources-auto-ontology-a-layer-that-helps-ai-agen
+related_article_ids: []
 embedding_id: 2026-11-02-nvidia-s-apache-2-0-auto-ontology-generates-a-starting-ontol
 event_name: ''
 ---
@@ -40,5 +38,5 @@ NVIDIA's Apache 2.0 Auto Ontology generates a starting ontology from enterprise 
 
 **Entities:** [[Databricks]] · [[NVIDIA]] · [[OpenAI]] · [[Snowflake]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-02-nvidia-open-sources-auto-ontology-to-ground-ai-agents-sql-in]] · [[2026-07-14-nvidia-positions-nemotron-open-models-for-enterprise-control]]
+**Canonical:** [[2026-11-02-nvidia-open-sources-auto-ontology-a-layer-that-helps-ai-agen]]
 <!-- graph:end -->

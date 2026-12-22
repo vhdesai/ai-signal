@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-11-16-fed-governor-barr-warns-about-herding-and-consent-risks-from
 - 2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris
 - 2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial
-- 2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp
 - 2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as
 embedding_id: 2026-11-16-banks-race-to-keep-up-as-ai-agents-use-credit-cards-and-the
 event_name: ''
@@ -40,5 +39,5 @@ Meta's Muse and other assistants can now buy on cardholders' behalf, and the Jou
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-16-fed-governor-barr-warns-about-herding-and-consent-risks-from]] · [[2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-11-13-the-fed-ranks-ai-as-the-top-financial-stability-risk-as-nonp]] · [[2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as]]
+**Related:** [[2026-11-16-fed-governor-barr-warns-about-herding-and-consent-risks-from]] · [[2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as]]
 <!-- graph:end -->

@@ -26,10 +26,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-12-nonprofits-sue-openai-google-anthropic-meta-and-spacex-s-ai
 - 2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin
 - 2026-11-12-pressure-on-frontier-ai-broadens-nonprofits-sue-to-halt-new
 - 2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin
-- 2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent
 embedding_id: 2026-11-12-nonprofits-sue-anthropic-google-meta-openai-and-spacex-s-ai
 event_name: ''
 ---
@@ -43,5 +43,5 @@ The Irreplaceable Education Fund, Public Citizen, Heat Initiative, and the Allia
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]]
-**Related:** [[2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin]] · [[2026-11-12-pressure-on-frontier-ai-broadens-nonprofits-sue-to-halt-new]] · [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin]] · [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent]]
+**Related:** [[2026-11-12-nonprofits-sue-openai-google-anthropic-meta-and-spacex-s-ai]] · [[2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin]] · [[2026-11-12-pressure-on-frontier-ai-broadens-nonprofits-sue-to-halt-new]] · [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin]]
 <!-- graph:end -->

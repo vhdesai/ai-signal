@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-ai-t
 - 2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-trai
 - 2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai
-- 2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-alle
+- 2026-09-05-the-seattle-times-and-newsday-sue-openai-and-microsoft-over
 embedding_id: 2026-09-05-seattle-times-and-newsday-are-the-latest-publications-to-sue
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Two more news organizations filed suit against OpenAI and Microsoft over the all
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-ai-t]] · [[2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-trai]] · [[2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai]] · [[2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-alle]]
+**Related:** [[2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-ai-t]] · [[2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-trai]] · [[2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai]] · [[2026-09-05-the-seattle-times-and-newsday-sue-openai-and-microsoft-over]]
 <!-- graph:end -->

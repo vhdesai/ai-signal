@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-cornell-s-ai-model-predicts-a-new-superconductor-s-transitio
+- 2026-12-16-cornell-led-ai-predicts-a-new-family-of-superconductors-and
+- 2026-07-05-alibaba-damo-academy-with-renmin-university-of-china-and-the
 - 2026-07-04-alibaba-s-damo-academy-agent-elements-claw-discovers-four-ne
-- 2026-07-05-alibaba-s-damo-academy-with-renmin-university-and-the-univer
-- 2026-08-07-cornell-ai-plus-chemistry-expands-the-design-space-for-batte
 embedding_id: 2026-12-16-cornell-led-ai-model-predicts-a-new-superconductor-s-transit
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A model called GP-Tc, trained on a century of experimental data, predicted that 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-16-cornell-s-ai-model-predicts-a-new-superconductor-s-transitio]] · [[2026-07-04-alibaba-s-damo-academy-agent-elements-claw-discovers-four-ne]] · [[2026-07-05-alibaba-s-damo-academy-with-renmin-university-and-the-univer]] · [[2026-08-07-cornell-ai-plus-chemistry-expands-the-design-space-for-batte]]
+**Related:** [[2026-12-16-cornell-s-ai-model-predicts-a-new-superconductor-s-transitio]] · [[2026-12-16-cornell-led-ai-predicts-a-new-family-of-superconductors-and]] · [[2026-07-05-alibaba-damo-academy-with-renmin-university-of-china-and-the]] · [[2026-07-04-alibaba-s-damo-academy-agent-elements-claw-discovers-four-ne]]
 <!-- graph:end -->

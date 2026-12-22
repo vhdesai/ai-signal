@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-13-tech-stocks-slide-as-investors-worry-about-ai-overspending
 - 2026-08-06-uber-plans-to-invest-10-billion-over-time-in-autonomous-vehi
+- 2026-10-30-cracks-emerge-in-the-ai-spending-boom-as-nasdaq-falls-2-9
 - 2026-09-06-travis-kalanick-s-atoms-is-reportedly-moving-into-robotaxis
 - 2026-10-30-investors-turn-on-ai-capex-as-big-tech-free-cash-flow-goes-n
-- 2026-08-03-big-tech-earnings-are-sending-valuations-in-wildly-different
 embedding_id: 2026-08-18-uber-s-waymo-fears-are-overblown-analysts-say-stock-discount
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Uber stock has dropped 8% this year on fears of Waymo competition, but The Infor
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-13-tech-stocks-slide-as-investors-worry-about-ai-overspending]] · [[2026-08-06-uber-plans-to-invest-10-billion-over-time-in-autonomous-vehi]] · [[2026-09-06-travis-kalanick-s-atoms-is-reportedly-moving-into-robotaxis]] · [[2026-10-30-investors-turn-on-ai-capex-as-big-tech-free-cash-flow-goes-n]] · [[2026-08-03-big-tech-earnings-are-sending-valuations-in-wildly-different]]
+**Related:** [[2026-10-13-tech-stocks-slide-as-investors-worry-about-ai-overspending]] · [[2026-08-06-uber-plans-to-invest-10-billion-over-time-in-autonomous-vehi]] · [[2026-10-30-cracks-emerge-in-the-ai-spending-boom-as-nasdaq-falls-2-9]] · [[2026-09-06-travis-kalanick-s-atoms-is-reportedly-moving-into-robotaxis]] · [[2026-10-30-investors-turn-on-ai-capex-as-big-tech-free-cash-flow-goes-n]]
 <!-- graph:end -->

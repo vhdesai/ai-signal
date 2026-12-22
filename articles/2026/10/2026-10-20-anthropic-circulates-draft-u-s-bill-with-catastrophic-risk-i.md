@@ -29,11 +29,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-18-anthropic-proposes-federal-ai-safety-bill-with-u-s-power-to
 - 2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a
+- 2026-10-18-anthropic-proposes-ai-safety-bill-with-u-s-power-to-block-hi
 - 2026-04-01-a-federal-judge-granted-anthropic-a-preliminary-injunction-b
 - 2026-08-11-anthropic-will-watermark-text-and-code-to-comply-with-eu-ai
-- 2026-04-03-more-than-30-openai-and-google-deepmind-employees-including
 embedding_id: 2026-10-20-anthropic-circulates-draft-u-s-bill-with-catastrophic-risk-i
 event_name: ''
 ---
@@ -47,5 +46,5 @@ TechCrunch reports Anthropic circulated draft federal language that could allow 
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-10-18-anthropic-proposes-federal-ai-safety-bill-with-u-s-power-to]] · [[2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a]] · [[2026-04-01-a-federal-judge-granted-anthropic-a-preliminary-injunction-b]] · [[2026-08-11-anthropic-will-watermark-text-and-code-to-comply-with-eu-ai]] · [[2026-04-03-more-than-30-openai-and-google-deepmind-employees-including]]
+**Related:** [[2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a]] · [[2026-10-18-anthropic-proposes-ai-safety-bill-with-u-s-power-to-block-hi]] · [[2026-04-01-a-federal-judge-granted-anthropic-a-preliminary-injunction-b]] · [[2026-08-11-anthropic-will-watermark-text-and-code-to-comply-with-eu-ai]]
 <!-- graph:end -->

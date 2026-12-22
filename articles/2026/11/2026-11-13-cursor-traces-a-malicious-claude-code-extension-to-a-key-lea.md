@@ -22,9 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-13-cursor-traces-its-breach-and-a-malicious-claude-code-extensi
-- 2026-10-29-october-29-2026-cursor
+- 2026-10-29-the-ai-developer-toolchain-becomes-a-primary-attack-surface
 - 2026-10-09-warden-stealer-targets-claude-codex-grok-and-cursor-data
 - 2026-10-30-inside-a-malicious-claude-code-branded-extension-and-its-per
+- 2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak
 embedding_id: 2026-11-13-cursor-traces-a-malicious-claude-code-extension-to-a-key-lea
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Cursor says an attacker used a Cursor access key exposed by its inference vendor
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-13-cursor-traces-its-breach-and-a-malicious-claude-code-extensi]] · [[2026-10-29-october-29-2026-cursor]] · [[2026-10-09-warden-stealer-targets-claude-codex-grok-and-cursor-data]] · [[2026-10-30-inside-a-malicious-claude-code-branded-extension-and-its-per]]
+**Related:** [[2026-11-13-cursor-traces-its-breach-and-a-malicious-claude-code-extensi]] · [[2026-10-29-the-ai-developer-toolchain-becomes-a-primary-attack-surface]] · [[2026-10-09-warden-stealer-targets-claude-codex-grok-and-cursor-data]] · [[2026-10-30-inside-a-malicious-claude-code-branded-extension-and-its-per]] · [[2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak]]
 <!-- graph:end -->

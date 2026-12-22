@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr
+- 2026-11-01-mit-survey-76-of-young-mathematicians-are-less-likely-to-sta
 - 2026-05-16-mit-disclosed-a-20-decline-in-incoming-graduate-students-a-s
 - 2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w
 - 2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs
-- 2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as
 embedding_id: 2026-09-12-uk-graduate-data-shows-professional-coding-placements-fallin
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Data compiled for the 2027 Guardian University Guide from the Higher Education S
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr]] · [[2026-05-16-mit-disclosed-a-20-decline-in-incoming-graduate-students-a-s]] · [[2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w]] · [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]] · [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as]]
+**Related:** [[2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr]] · [[2026-11-01-mit-survey-76-of-young-mathematicians-are-less-likely-to-sta]] · [[2026-05-16-mit-disclosed-a-20-decline-in-incoming-graduate-students-a-s]] · [[2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w]] · [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]]
 <!-- graph:end -->

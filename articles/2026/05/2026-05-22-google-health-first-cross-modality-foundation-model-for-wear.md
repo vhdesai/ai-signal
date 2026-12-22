@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-07-10-google-research-introduces-sensorfm-a-wearable-health-founda
 - 2026-08-15-ai-powered-wearables-race-to-become-health-intelligence-plat
 - 2026-08-14-samsung-health-ai-models-analyze-wearable-biosignal-data-on
+- 2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine
 - 2026-08-14-samsung-s-xmae-and-himae-show-foundation-model-approaches-fo
-- 2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine
 embedding_id: 2026-05-22-google-health-first-cross-modality-foundation-model-for-wear
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A large multi-author paper from Google Health proposes a general intelligence an
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-10-google-research-introduces-sensorfm-a-wearable-health-founda]] · [[2026-08-15-ai-powered-wearables-race-to-become-health-intelligence-plat]] · [[2026-08-14-samsung-health-ai-models-analyze-wearable-biosignal-data-on]] · [[2026-08-14-samsung-s-xmae-and-himae-show-foundation-model-approaches-fo]] · [[2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine]]
+**Related:** [[2026-07-10-google-research-introduces-sensorfm-a-wearable-health-founda]] · [[2026-08-15-ai-powered-wearables-race-to-become-health-intelligence-plat]] · [[2026-08-14-samsung-health-ai-models-analyze-wearable-biosignal-data-on]] · [[2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine]] · [[2026-08-14-samsung-s-xmae-and-himae-show-foundation-model-approaches-fo]]
 <!-- graph:end -->

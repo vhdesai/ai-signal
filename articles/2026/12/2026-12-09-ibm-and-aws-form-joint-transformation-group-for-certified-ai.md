@@ -20,14 +20,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-11-ibm-and-aws-sign-five-year-pact-to-open-an-asia-pacific-ai-c
-- 2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform
-- 2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime
-- 2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft
-- 2026-05-05-ibm-watsonx-orchestrate-unified-ai-agent-management
+dedupe_status: duplicate
+canonical_article_id: 2026-12-09-ibm-and-aws-form-a-joint-group-to-scale-enterprise-ai-agents
+related_article_ids: []
 embedding_id: 2026-12-09-ibm-and-aws-form-joint-transformation-group-for-certified-ai
 event_name: ''
 ---
@@ -41,5 +36,5 @@ IBM and Amazon Web Services launched the IBM AWS Transformation Group (IATG), pa
 
 **Entities:** [[Amazon]] · [[IBM]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-11-ibm-and-aws-sign-five-year-pact-to-open-an-asia-pacific-ai-c]] · [[2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform]] · [[2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime]] · [[2026-11-09-enterprise-agents-move-into-existing-channels-ibm-microsoft]] · [[2026-05-05-ibm-watsonx-orchestrate-unified-ai-agent-management]]
+**Canonical:** [[2026-12-09-ibm-and-aws-form-a-joint-group-to-scale-enterprise-ai-agents]]
 <!-- graph:end -->

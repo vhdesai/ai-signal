@@ -22,7 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-12-virginia-gov-abigail-spanberger-proposed-a-six-bill-2027-ai
+- 2026-12-12-virginia-s-governor-seeks-power-to-cut-compute-to-dangerous
 - 2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p
 - 2026-12-11-newsom-orders-california-agencies-to-prepare-ai-emergency-sh
 embedding_id: 2026-12-10-virginia-governor-spanberger-proposes-ai-package-including-e
@@ -37,5 +37,5 @@ Virginia Governor Abigail Spanberger unveiled a package of AI bills for the 2027
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-12-virginia-gov-abigail-spanberger-proposed-a-six-bill-2027-ai]] · [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p]] · [[2026-12-11-newsom-orders-california-agencies-to-prepare-ai-emergency-sh]]
+**Related:** [[2026-12-12-virginia-s-governor-seeks-power-to-cut-compute-to-dangerous]] · [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p]] · [[2026-12-11-newsom-orders-california-agencies-to-prepare-ai-emergency-sh]]
 <!-- graph:end -->

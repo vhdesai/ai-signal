@@ -1,18 +1,17 @@
 ---
 article_id: 2026-10-19-opencode-breach-could-affect-openai-anthropic-and-google
-title: OpenCode breach could affect OpenAI, Anthropic and Google
+title: OpenCode Breach Could Affect OpenAI, Anthropic, and Google
 date: '2026-10-19'
 source: Infosecurity Magazine / DevOps.com
 url_original: null
 url_canonical: null
 url_status: missing
-digest_source: digests\raw\2026-10-19_065717_Final-Daily-AI-News-Digest.md
-content_hash: a0bbb5df8ee36a107ce714a2aa9d9d575517fc83ec96d6ce1afbe3c3a1ac3487
+digest_source: digests\raw\2026-10-19_134742_Inbox_ClawPilot - Daily AI News Digest
+  – October 19, 2026.md
+content_hash: 3f26b4468fad113e2d33a5b200ef4f1165704c1ebff2a6e698d6b19bd6e6efd0
 normalized_title_hash: a6899da539ae459c
 canonical_url_hash: ''
-tags:
-- Hot
-- Security
+tags: []
 entities:
 - Anthropic
 - Google
@@ -32,9 +31,9 @@ embedding_id: 2026-10-19-opencode-breach-could-affect-openai-anthropic-and-googl
 event_name: ''
 ---
 
-# OpenCode breach could affect OpenAI, Anthropic and Google
+# OpenCode Breach Could Affect OpenAI, Anthropic, and Google
 
-Infosecurity Magazine and DevOps.com report an OpenCode breach may affect OpenAI, Anthropic and Google, putting renewed focus on AI distillation threats and the software supply chain around coding tools. The incident highlights how shared developer infrastructure can expose multiple frontier labs at once. It also reinforces why provenance, credential hygiene and secure coding-agent environments are now core AI security concerns.
+Infosecurity Magazine and DevOps.com report an OpenCode breach may affect OpenAI, Anthropic, and Google, putting renewed focus on AI distillation threats and the software supply chain around coding tools. The incident highlights how shared developer infrastructure can expose multiple frontier labs at once. It also reinforces why provenance, credential hygiene, and secure coding-agent environments are now core AI security concerns.
 
 <!-- graph:start -->
 ## Connections

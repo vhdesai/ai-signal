@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-19-children-could-mistake-ai-chatbots-for-humans-scientists-war
 - 2026-07-11-openai-bets-on-families-as-chatgpt-goes-deeper-into-househol
 - 2026-08-01-sam-altman-continues-pitching-chatgpt-as-a-family-and-parent
-- 2026-10-11-chatgpt-for-teens-puts-openai-s-age-aware-safeguards-into-th
 embedding_id: 2026-12-08-uk-doctors-warn-on-ai-health-advice-as-families-blame-chatgp
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The president of the Royal College of GPs warned that chatbots can give “seemi
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-11-openai-bets-on-families-as-chatgpt-goes-deeper-into-househol]] · [[2026-08-01-sam-altman-continues-pitching-chatgpt-as-a-family-and-parent]] · [[2026-10-11-chatgpt-for-teens-puts-openai-s-age-aware-safeguards-into-th]]
+**Related:** [[2026-10-19-children-could-mistake-ai-chatbots-for-humans-scientists-war]] · [[2026-07-11-openai-bets-on-families-as-chatgpt-goes-deeper-into-househol]] · [[2026-08-01-sam-altman-continues-pitching-chatgpt-as-a-family-and-parent]]
 <!-- graph:end -->

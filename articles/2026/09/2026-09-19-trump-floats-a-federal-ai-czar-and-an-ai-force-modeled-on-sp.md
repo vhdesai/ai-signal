@@ -21,8 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-20-axios-trump-reportedly-considering-an-ai-force-branch-and-ne
 - 2026-09-20-axios-trump-reportedly-weighing-an-ai-force-branch-and-new-f
-- 2026-09-20-axios-reports-the-trump-administration-is-considering-standi
 - 2026-09-21-trump-announces-ai-force-and-plans-to-appoint-new-ai-czar
 - 2026-09-19-trump-announces-an-ai-force-and-a-forthcoming-ai-czar-callin
 - 2026-09-22-trump-announces-an-ai-force-signals-new-ai-czar-to-coordinat
@@ -38,5 +38,5 @@ Axios reported that President Trump wants a new AI czar and an “AI Force” mo
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-09-20-axios-trump-reportedly-weighing-an-ai-force-branch-and-new-f]] · [[2026-09-20-axios-reports-the-trump-administration-is-considering-standi]] · [[2026-09-21-trump-announces-ai-force-and-plans-to-appoint-new-ai-czar]] · [[2026-09-19-trump-announces-an-ai-force-and-a-forthcoming-ai-czar-callin]] · [[2026-09-22-trump-announces-an-ai-force-signals-new-ai-czar-to-coordinat]]
+**Related:** [[2026-09-20-axios-trump-reportedly-considering-an-ai-force-branch-and-ne]] · [[2026-09-20-axios-trump-reportedly-weighing-an-ai-force-branch-and-new-f]] · [[2026-09-21-trump-announces-ai-force-and-plans-to-appoint-new-ai-czar]] · [[2026-09-19-trump-announces-an-ai-force-and-a-forthcoming-ai-czar-callin]] · [[2026-09-22-trump-announces-an-ai-force-signals-new-ai-czar-to-coordinat]]
 <!-- graph:end -->

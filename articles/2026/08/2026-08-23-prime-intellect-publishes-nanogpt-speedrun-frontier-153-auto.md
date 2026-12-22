@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier
 - 2026-12-20-prime-intellect-releases-intellect-4-a-284-billion-parameter
 - 2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil
-- 2026-07-10-frontier-model-launches-cluster-in-a-48-hour-window-as-opena
+- 2026-12-20-prime-intellect-s-intellect-4-a-284b-open-weight-agent-model
 embedding_id: 2026-08-23-prime-intellect-publishes-nanogpt-speedrun-frontier-153-auto
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Prime Intellect released an open experiment measuring how far frontier models ge
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-05-prime-intellect-s-open-source-prime-agent-scores-95-5-on-arc]] · [[2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier]] · [[2026-12-20-prime-intellect-releases-intellect-4-a-284-billion-parameter]] · [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil]] · [[2026-07-10-frontier-model-launches-cluster-in-a-48-hour-window-as-opena]]
+**Related:** [[2026-08-05-prime-intellect-s-open-source-prime-agent-scores-95-5-on-arc]] · [[2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier]] · [[2026-12-20-prime-intellect-releases-intellect-4-a-284-billion-parameter]] · [[2026-12-06-meta-fair-s-mini-frontier-lab-benchmark-finds-ai-agents-stil]] · [[2026-12-20-prime-intellect-s-intellect-4-a-284b-open-weight-agent-model]]
 <!-- graph:end -->

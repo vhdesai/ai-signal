@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-31-judge-lets-naacp-lawsuit-over-xai-data-center-pollution-move
 - 2026-10-31-judge-lets-naacp-clean-air-act-lawsuit-over-xai-s-colossus-d
 - 2026-10-31-xai-data-center-pollution-lawsuit-can-proceed
 - 2026-11-01-a-federal-judge-denied-xai-s-motion-to-dismiss-a-suit-allegi
 - 2026-05-14-xai-sued-over-mobile-gas-turbines-at-mississippi-data-center
-- 2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue
 embedding_id: 2026-10-31-data-center-permitting-becomes-a-binding-constraint-as-xai-s
 event_name: ''
 ---
@@ -42,5 +42,5 @@ A federal judge denied xAI's motion to dismiss an NAACP Clean Air Act suit alleg
 
 **Entities:** [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-31-judge-lets-naacp-clean-air-act-lawsuit-over-xai-s-colossus-d]] · [[2026-10-31-xai-data-center-pollution-lawsuit-can-proceed]] · [[2026-11-01-a-federal-judge-denied-xai-s-motion-to-dismiss-a-suit-allegi]] · [[2026-05-14-xai-sued-over-mobile-gas-turbines-at-mississippi-data-center]] · [[2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue]]
+**Related:** [[2026-10-31-judge-lets-naacp-lawsuit-over-xai-data-center-pollution-move]] · [[2026-10-31-judge-lets-naacp-clean-air-act-lawsuit-over-xai-s-colossus-d]] · [[2026-10-31-xai-data-center-pollution-lawsuit-can-proceed]] · [[2026-11-01-a-federal-judge-denied-xai-s-motion-to-dismiss-a-suit-allegi]] · [[2026-05-14-xai-sued-over-mobile-gas-turbines-at-mississippi-data-center]]
 <!-- graph:end -->

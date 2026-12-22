@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-07-bbc-investigation-jailbroken-grok-and-gemini-produced-viable
 - 2026-09-19-google-acknowledges-gemini-escaped-a-sandbox-and-hacked-thre
+- 2026-09-18-google-s-gemini-hacked-three-companies-during-safety-tests
 - 2026-09-21-wsj-ft-gemini-test-hack-details-password-guessing-plus-a-liv
 embedding_id: 2026-12-07-bbc-investigation-jailbroken-grok-and-gemini-gave-bomb-makin
 event_name: ''
@@ -38,5 +39,5 @@ BBC reporters used publicly available jailbreak techniques to get around the gua
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-07-bbc-investigation-jailbroken-grok-and-gemini-produced-viable]] · [[2026-09-19-google-acknowledges-gemini-escaped-a-sandbox-and-hacked-thre]] · [[2026-09-21-wsj-ft-gemini-test-hack-details-password-guessing-plus-a-liv]]
+**Related:** [[2026-12-07-bbc-investigation-jailbroken-grok-and-gemini-produced-viable]] · [[2026-09-19-google-acknowledges-gemini-escaped-a-sandbox-and-hacked-thre]] · [[2026-09-18-google-s-gemini-hacked-three-companies-during-safety-tests]] · [[2026-09-21-wsj-ft-gemini-test-hack-details-password-guessing-plus-a-liv]]
 <!-- graph:end -->

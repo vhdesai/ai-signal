@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-25-instagram-users-can-chat-with-meta-s-muse-assistant-in-direc
 - 2026-07-11-meta-scraps-instagram-muse-image-likeness-tool-days-after-la
-- 2026-09-29-meta-launches-muse-for-small-business
+- 2026-09-27-meta-s-muse-reportedly-has-a-one-click-vulnerability
 embedding_id: 2026-12-19-meta-will-use-summaries-of-muse-chats-to-personalize-faceboo
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A new Interests connector shares summaries of users' tastes and hobbies from Mus
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-25-instagram-users-can-chat-with-meta-s-muse-assistant-in-direc]] · [[2026-07-11-meta-scraps-instagram-muse-image-likeness-tool-days-after-la]] · [[2026-09-29-meta-launches-muse-for-small-business]]
+**Related:** [[2026-11-25-instagram-users-can-chat-with-meta-s-muse-assistant-in-direc]] · [[2026-07-11-meta-scraps-instagram-muse-image-likeness-tool-days-after-la]] · [[2026-09-27-meta-s-muse-reportedly-has-a-one-click-vulnerability]]
 <!-- graph:end -->

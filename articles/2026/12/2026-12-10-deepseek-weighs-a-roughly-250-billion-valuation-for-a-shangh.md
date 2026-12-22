@@ -23,7 +23,7 @@ themes:
 cross_cutting_topics:
 - china-compete
 dedupe_status: duplicate
-canonical_article_id: 2026-12-10-deepseek-weighs-a-250-billion-valuation-for-shanghai-ipo-aim
+canonical_article_id: 2026-12-10-deepseek-weighs-a-250-billion-valuation-for-its-shanghai-ipo
 related_article_ids: []
 embedding_id: 2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh
 event_name: ''
@@ -38,5 +38,5 @@ Chinese AI lab DeepSeek is seeking a valuation of around $250 billion in an init
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Canonical:** [[2026-12-10-deepseek-weighs-a-250-billion-valuation-for-shanghai-ipo-aim]]
+**Canonical:** [[2026-12-10-deepseek-weighs-a-250-billion-valuation-for-its-shanghai-ipo]]
 <!-- graph:end -->

@@ -4,14 +4,14 @@ title: 'Apple confirms WWDC 2026 (June 8) with AI-heavy agenda: Siri overhaul, C
   AI framework, iOS 27'
 date: '2026-05-20'
 source: Geeky Gadgets  · Apple
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.geeky-gadgets.com/apple-wwdc-2026-ai-plans/
+url_canonical: https://www.geeky-gadgets.com/apple-wwdc-2026-ai-plans/
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 3e9638b1edee786d2b00647042418a6197ba257daa84580d5ebdc1f6077d339d
 normalized_title_hash: 8f2fe0e3d5e81202
-canonical_url_hash: ''
+canonical_url_hash: 057f4f8e50e9b7f3
 tags:
 - New
 entities:

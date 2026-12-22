@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-10-november-9-2026-education-week
+- 2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling
+- 2026-11-10-stanford-s-ai100-report-scaling-drove-a-watershed-five-years
+- 2026-11-09-stanford-review-of-52-studies-how-students-use-ai-determines
 - 2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris
 - 2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos
-- 2026-05-26-stanford-hai-2026-ai-index-report-industry-produces-90-of-fr
-- 2026-05-02-stanford-hai-2026-ai-index-capability-is-accelerating-not-pl
 embedding_id: 2026-11-09-stanford-s-ai100-report-calls-the-last-five-years-a-scaling
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The third report of Stanford HAI's One Hundred Year Study on AI credits scaling 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-10-november-9-2026-education-week]] · [[2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris]] · [[2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos]] · [[2026-05-26-stanford-hai-2026-ai-index-report-industry-produces-90-of-fr]] · [[2026-05-02-stanford-hai-2026-ai-index-capability-is-accelerating-not-pl]]
+**Related:** [[2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling]] · [[2026-11-10-stanford-s-ai100-report-scaling-drove-a-watershed-five-years]] · [[2026-11-09-stanford-review-of-52-studies-how-students-use-ai-determines]] · [[2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris]] · [[2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos]]
 <!-- graph:end -->

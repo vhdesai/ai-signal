@@ -25,10 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-samsung-signs-14-5-billion-deal-for-ai-data-center-cooling-f
+- 2026-12-07-samsung-nears-a-roughly-15-billion-deal-for-data-center-cool
 - 2026-07-26-samsung-and-sk-anchor-a-950b-korean-ai-build-out-under-a-san
 - 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
 - 2026-06-26-samsung-group-to-unveil-648b-1-000-trillion-won-south-korea
-- 2026-06-29-south-korea-unveils-518b-samsung-sk-hynix-ai-and-chip-mega-p
 embedding_id: 2026-12-08-samsung-agrees-to-buy-data-center-cooling-maker-modexus-for
 event_name: ''
 ---
@@ -42,5 +43,5 @@ Samsung Electronics signed a definitive agreement to acquire 100% of NYSE-listed
 
 **Entities:** [[Samsung]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-26-samsung-and-sk-anchor-a-950b-korean-ai-build-out-under-a-san]] · [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]] · [[2026-06-26-samsung-group-to-unveil-648b-1-000-trillion-won-south-korea]] · [[2026-06-29-south-korea-unveils-518b-samsung-sk-hynix-ai-and-chip-mega-p]]
+**Related:** [[2026-12-09-samsung-signs-14-5-billion-deal-for-ai-data-center-cooling-f]] · [[2026-12-07-samsung-nears-a-roughly-15-billion-deal-for-data-center-cool]] · [[2026-07-26-samsung-and-sk-anchor-a-950b-korean-ai-build-out-under-a-san]] · [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]] · [[2026-06-26-samsung-group-to-unveil-648b-1-000-trillion-won-south-korea]]
 <!-- graph:end -->

@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-18-openai-s-b2b-signals-report-found-that-companies-operating-a
-- 2026-08-12-openai-enterprise-report-codex-now-drives-64-of-enterprise-t
 - 2026-05-12-stanford-hai-2026-ai-index-swe-bench-near-100-enterprise-ado
 - 2026-10-19-surveyenterpriseai-spending-outpaces-value-and-workforce-pre
+- 2026-08-12-openai-enterprise-report-codex-now-drives-64-of-enterprise-t
 - 2026-05-26-stanford-hai-2026-ai-index-report-industry-produces-90-of-fr
 embedding_id: 2026-05-20-2026-endpoint-ecosystem-study-only-29-of-employees-report-me
 event_name: ''
@@ -38,5 +38,5 @@ A global study of 2,500+ employees across the US, UK, Australia, and New Zealand
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-05-18-openai-s-b2b-signals-report-found-that-companies-operating-a]] · [[2026-08-12-openai-enterprise-report-codex-now-drives-64-of-enterprise-t]] · [[2026-05-12-stanford-hai-2026-ai-index-swe-bench-near-100-enterprise-ado]] · [[2026-10-19-surveyenterpriseai-spending-outpaces-value-and-workforce-pre]] · [[2026-05-26-stanford-hai-2026-ai-index-report-industry-produces-90-of-fr]]
+**Related:** [[2026-05-18-openai-s-b2b-signals-report-found-that-companies-operating-a]] · [[2026-05-12-stanford-hai-2026-ai-index-swe-bench-near-100-enterprise-ado]] · [[2026-10-19-surveyenterpriseai-spending-outpaces-value-and-workforce-pre]] · [[2026-08-12-openai-enterprise-report-codex-now-drives-64-of-enterprise-t]] · [[2026-05-26-stanford-hai-2026-ai-index-report-industry-produces-90-of-fr]]
 <!-- graph:end -->

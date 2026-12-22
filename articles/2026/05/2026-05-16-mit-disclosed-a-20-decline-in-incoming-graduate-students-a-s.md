@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr
 - 2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea
 - 2026-08-10-academic-ai-researchers-confront-compute-and-talent-asymmetr
+- 2026-11-01-mit-survey-76-of-young-mathematicians-are-less-likely-to-sta
 - 2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled
-- 2026-05-04-hotai-researcher-inflow-to-us-down-89-since-2017
 embedding_id: 2026-05-16-mit-disclosed-a-20-decline-in-incoming-graduate-students-a-s
 event_name: ''
 ---
@@ -39,5 +39,5 @@ MIT disclosed a 20% decline in incoming graduate students — a significant sign
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr]] · [[2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea]] · [[2026-08-10-academic-ai-researchers-confront-compute-and-talent-asymmetr]] · [[2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled]] · [[2026-05-04-hotai-researcher-inflow-to-us-down-89-since-2017]]
+**Related:** [[2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr]] · [[2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea]] · [[2026-08-10-academic-ai-researchers-confront-compute-and-talent-asymmetr]] · [[2026-11-01-mit-survey-76-of-young-mathematicians-are-less-likely-to-sta]] · [[2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled]]
 <!-- graph:end -->

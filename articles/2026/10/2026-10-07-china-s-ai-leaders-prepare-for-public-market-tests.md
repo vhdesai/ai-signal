@@ -23,7 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-19-moonshot-ai-restructures-for-hong-kong-ipo-as-chinese-ai-fun
-- 2026-10-06-openai-seeks-30b-as-deepseek-and-moonshot-chase-massive-new
+- 2026-10-06-moonshot-ai-eyes-hong-kong-ipo-at-a-reported-50b-valuation
 embedding_id: 2026-10-07-china-s-ai-leaders-prepare-for-public-market-tests
 event_name: ''
 ---
@@ -37,5 +37,5 @@ PitchBook highlighted reports that Moonshot AI and DeepSeek may pursue IPOs next
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-19-moonshot-ai-restructures-for-hong-kong-ipo-as-chinese-ai-fun]] · [[2026-10-06-openai-seeks-30b-as-deepseek-and-moonshot-chase-massive-new]]
+**Related:** [[2026-05-19-moonshot-ai-restructures-for-hong-kong-ipo-as-chinese-ai-fun]] · [[2026-10-06-moonshot-ai-eyes-hong-kong-ipo-at-a-reported-50b-valuation]]
 <!-- graph:end -->

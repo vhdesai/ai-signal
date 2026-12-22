@@ -1,24 +1,27 @@
 ---
 type: entity-hub
 hub: Arm
-member_count: 50
+member_count: 52
 ---
 
 # Arm
 
-> Auto-generated entity hub. 50 connected article(s).
+> Auto-generated entity hub. 52 connected article(s).
 
 - `2026-12-16` [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into|Replit buys Cline as Anthropic and Arm extend AI agents into physical devices]]
 - `2026-12-16` [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai|OpenAI proposes a US agency with power to pause advanced AI development]]
 - `2026-12-16` [[2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a|EU court annuls the Commission’s review of Nvidia’s Run:ai acquisition]]
 - `2026-12-16` [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a|Berkeley's CASCADE agent learns reusable scientific skills as Berkeley RDI reviews a year of agent research]]
+- `2026-12-16` [[2026-12-16-anthropic-and-arm-extend-the-model-hardware-standard-to-sens|Anthropic and Arm extend the Model Hardware Standard to sensor chips and robot fleets; Claude Code gets voice]]
 - `2026-12-16` [[2026-12-16-anthropic-and-arm-extend-the-model-hardware-standard-to-robo|Anthropic and Arm extend the Model Hardware Standard to robots and sensors]]
 - `2026-12-16` [[2026-12-16-anthropic-and-arm-expand-the-model-hardware-standard-to-devi|Anthropic and Arm expand the Model Hardware Standard to device fleets and sensors]]
 - `2026-12-08` [[2026-12-08-apple-pushes-to-launch-robotic-arm-version-of-homeview-smart|Apple Pushes to Launch Robotic-Arm Version of HomeView Smart Display by End of 2027]]
 - `2026-11-30` [[2026-11-30-ex-apple-chip-architects-nuvacore-hits-a-2-2-billion-valuati|Ex-Apple chip architects' Nuvacore hits a $2.2 billion valuation to build CPUs for the agent era]]
 - `2026-11-16` [[2026-11-16-nvidia-s-board-rules-out-a-huang-comeback-despite-an-employe|Nvidia's board rules out a Huang comeback despite an employee talent warning and Trump's nod]]
 - `2026-11-13` [[2026-11-13-nvidia-s-succession-search-turns-to-arm-s-rene-haas-as-earni|Nvidia's succession search turns to Arm's Rene Haas as earnings put Kress's financing stance to the test]]
+- `2026-11-13` [[2026-11-13-nvidia-board-approaches-arm-ceo-rene-haas-as-employees-push|Nvidia Board Approaches Arm CEO Rene Haas as Employees Push for Huang's Return]]
 - `2026-11-12` [[2026-11-12-after-huang-nvidia-s-role-as-the-ai-economy-s-financier-is-i|After Huang, Nvidia's role as the AI economy's financier is in doubt as its board approaches Arm's Rene Haas]]
+- `2026-11-09` [[2026-11-09-softbank-swings-to-a-7-billion-quarterly-loss-as-the-ai-trad|SoftBank Swings to a $7 Billion Quarterly Loss as the AI Trade Falters]]
 - `2026-09-28` [[2026-09-28-nvidia-ships-an-open-agent-safety-stack-openshell-runtime-pl|Nvidia ships an open agent-safety stack: OpenShell runtime plus in-silicon Sentry watchdog]]
 - `2026-09-28` [[2026-09-28-nvidia-launches-open-agent-safety-platform-to-contain-agents|Nvidia launches Open Agent Safety Platform to contain agents in silicon]]
 - `2026-09-28` [[2026-09-28-nvidia-ships-open-agent-safety-platform-openshell-runtime-pl|Nvidia Ships Open Agent Safety Platform: OpenShell Runtime Plus Sentry Silicon Watchdog]]
@@ -49,7 +52,6 @@ member_count: 50
 - `2026-06-01` [[2026-06-01-nvidia-enters-windows-pc-market-with-arm-based-ai-chip|Nvidia Enters Windows PC Market with Arm-Based AI Chip]]
 - `2026-05-20` [[2026-05-20-ibm-expands-ai-security-portfolio-partners-with-anthropic-on|IBM expands AI security portfolio; partners with Anthropic on Project Glasswing open-source hardening]]
 - `2026-05-14` [[2026-05-14-microsoft-corp-dev-ai-intelligence-brief|Microsoft Corp Dev · AI Intelligence Brief]]
-- `2026-05-14` [[2026-05-14-daily-ai-news-digest-may-14-2026|Daily AI News Digest — May 14, 2026]]
 - `2026-05-14` [[2026-05-14-cerebras-systems-prices-5-55b-ipo-at-185-share-largest-u-s-t|Cerebras Systems Prices $5.55B IPO at $185/Share — Largest U.S. Tech IPO Since Arm]]
 - `2026-05-14` [[2026-05-14-cerebras-prices-5-55b-ipo-at-185-share-largest-u-s-tech-ipo|Cerebras Prices $5.55B IPO at $185/Share — Largest U.S. Tech IPO Since Arm]]
 - `2026-05-10` [[2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening|Signs Nvidia's AI Chip Dominance Is Gradually Weakening]]

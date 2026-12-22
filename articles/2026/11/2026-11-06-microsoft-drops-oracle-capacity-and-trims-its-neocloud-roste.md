@@ -25,11 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-06-microsoft-winds-down-oracle-capacity-deal-and-trims-its-neoc
 - 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
 - 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea
 - 2026-07-21-nvidia-discloses-9-3-stake-in-nebius-lifting-neocloud-shares
 - 2026-07-26-alphabet-leans-on-neoclouds-as-it-struggles-to-build-fast-en
-- 2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates
 embedding_id: 2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Microsoft opted not to renew a deal to rent AI cloud capacity from Oracle and is
 
 **Entities:** [[Microsoft]] · [[NVIDIA]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea]] · [[2026-07-21-nvidia-discloses-9-3-stake-in-nebius-lifting-neocloud-shares]] · [[2026-07-26-alphabet-leans-on-neoclouds-as-it-struggles-to-build-fast-en]] · [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates]]
+**Related:** [[2026-11-06-microsoft-winds-down-oracle-capacity-deal-and-trims-its-neoc]] · [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea]] · [[2026-07-21-nvidia-discloses-9-3-stake-in-nebius-lifting-neocloud-shares]] · [[2026-07-26-alphabet-leans-on-neoclouds-as-it-struggles-to-build-fast-en]]
 <!-- graph:end -->

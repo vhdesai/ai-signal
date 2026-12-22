@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-08-12-google-s-gemini-app-hits-1-billion-monthly-users
 - 2026-05-23-at-google-i-o-ceo-sundar-pichai-declared-the-start-of-the-ag
 - 2026-05-22-at-google-i-o-2026-may-19-20-mountain-view-ceo-sundar-pichai
-- 2026-08-11-gemini-app-crosses-1-billion-monthly-active-users
+- 2026-12-09-google-opens-ai-ultra-subscriptions-to-seven-third-party-cod
 embedding_id: 2026-05-19-google-i-o-2026-900m-gemini-mau-agi-a-few-years-away-ai-ultr
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google CEO Sundar Pichai marked ten years of AI-first strategy at I/O 2026, reve
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-12-google-s-gemini-app-hits-1-billion-monthly-users]] · [[2026-05-23-at-google-i-o-ceo-sundar-pichai-declared-the-start-of-the-ag]] · [[2026-05-22-at-google-i-o-2026-may-19-20-mountain-view-ceo-sundar-pichai]] · [[2026-08-11-gemini-app-crosses-1-billion-monthly-active-users]]
+**Related:** [[2026-08-12-google-s-gemini-app-hits-1-billion-monthly-users]] · [[2026-05-23-at-google-i-o-ceo-sundar-pichai-declared-the-start-of-the-ag]] · [[2026-05-22-at-google-i-o-2026-may-19-20-mountain-view-ceo-sundar-pichai]] · [[2026-12-09-google-opens-ai-ultra-subscriptions-to-seven-third-party-cod]]
 <!-- graph:end -->

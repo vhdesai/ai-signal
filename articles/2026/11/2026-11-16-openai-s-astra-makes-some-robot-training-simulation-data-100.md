@@ -22,7 +22,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up
 - 2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling
 - 2026-04-04-for-national-robotics-week-nvidia-is-highlighting-physical-a
 - 2026-09-04-openai-releases-gpt-6-astra-and-suggests-it-could-be-agi
@@ -39,5 +38,5 @@ Nvidia robotics chief Deepu Talla told The Information's AI Deep Dive that OpenA
 
 **Entities:** [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up]] · [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]] · [[2026-04-04-for-national-robotics-week-nvidia-is-highlighting-physical-a]] · [[2026-09-04-openai-releases-gpt-6-astra-and-suggests-it-could-be-agi]]
+**Related:** [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]] · [[2026-04-04-for-national-robotics-week-nvidia-is-highlighting-physical-a]] · [[2026-09-04-openai-releases-gpt-6-astra-and-suggests-it-could-be-agi]]
 <!-- graph:end -->

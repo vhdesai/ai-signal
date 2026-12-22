@@ -24,7 +24,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-31-october-31-2026-wall-street-journal
+- 2026-10-31-openai-cuts-its-funding-target-to-20b-and-has-secured-11b-so
 embedding_id: 2026-11-01-citing-the-financial-times-and-the-wall-street-journal-techc
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Citing the Financial Times and The Wall Street Journal, TechCrunch reports OpenA
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-10-31-october-31-2026-wall-street-journal]]
+**Related:** [[2026-10-31-openai-cuts-its-funding-target-to-20b-and-has-secured-11b-so]]
 <!-- graph:end -->

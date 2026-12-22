@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-17-pwc-announced-a-major-deployment-of-claude-to-build-technolo
+- 2026-10-05-ibm-s-bob-ai-assistant-can-now-live-in-your-datacenter
+- 2026-10-01-ibm-bob-coding-agent-gets-self-hosted-deployment-z-expansion
 - 2026-09-30-ibm-adds-self-hosted-deployment-to-its-agentic-platform-bob
 - 2026-05-03-google-gemini-ai-assistant-deployed-in-millions-of-vehicles
-- 2026-08-07-rippling-s-ai-spend-console-shows-enterprise-token-cost-disc
-- 2026-11-10-ibm-and-microsoft-announce-imagine-enterprise-for-industry-s
 embedding_id: 2026-05-25-ibm-launches-bob-an-ai-platform-to-govern-sdlc-costs
 event_name: ''
 ---
@@ -39,5 +39,5 @@ IBM unveiled Bob, an AI platform aimed at controlling cost overruns across the s
 
 **Entities:** [[IBM]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-17-pwc-announced-a-major-deployment-of-claude-to-build-technolo]] · [[2026-09-30-ibm-adds-self-hosted-deployment-to-its-agentic-platform-bob]] · [[2026-05-03-google-gemini-ai-assistant-deployed-in-millions-of-vehicles]] · [[2026-08-07-rippling-s-ai-spend-console-shows-enterprise-token-cost-disc]] · [[2026-11-10-ibm-and-microsoft-announce-imagine-enterprise-for-industry-s]]
+**Related:** [[2026-05-17-pwc-announced-a-major-deployment-of-claude-to-build-technolo]] · [[2026-10-05-ibm-s-bob-ai-assistant-can-now-live-in-your-datacenter]] · [[2026-10-01-ibm-bob-coding-agent-gets-self-hosted-deployment-z-expansion]] · [[2026-09-30-ibm-adds-self-hosted-deployment-to-its-agentic-platform-bob]] · [[2026-05-03-google-gemini-ai-assistant-deployed-in-millions-of-vehicles]]
 <!-- graph:end -->

@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-07-06-terawulf-signs-19b-ai-infrastructure-lease-with-anthropic
 - 2026-08-26-anthropic-signs-45b-compute-deal-with-nscale
 - 2026-09-23-anthropic-in-talks-to-lease-up-to-1gw-at-apollo-backed-strea
+- 2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par
 - 2026-06-11-anthropic-pursues-data-center-leases-seeks-financial-backing
-- 2026-08-11-anthropic-signs-a-9-1b-20-year-191-mw-compute-lease-with-rio
 embedding_id: 2026-07-06-terawulf-announces-anthropic-lease-at-justified-data-campus
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic signed a 20-year lease tied to a 401-megawatt AI infrastructure campus
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-06-terawulf-signs-19b-ai-infrastructure-lease-with-anthropic]] · [[2026-08-26-anthropic-signs-45b-compute-deal-with-nscale]] · [[2026-09-23-anthropic-in-talks-to-lease-up-to-1gw-at-apollo-backed-strea]] · [[2026-06-11-anthropic-pursues-data-center-leases-seeks-financial-backing]] · [[2026-08-11-anthropic-signs-a-9-1b-20-year-191-mw-compute-lease-with-rio]]
+**Related:** [[2026-07-06-terawulf-signs-19b-ai-infrastructure-lease-with-anthropic]] · [[2026-08-26-anthropic-signs-45b-compute-deal-with-nscale]] · [[2026-09-23-anthropic-in-talks-to-lease-up-to-1gw-at-apollo-backed-strea]] · [[2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par]] · [[2026-06-11-anthropic-pursues-data-center-leases-seeks-financial-backing]]
 <!-- graph:end -->

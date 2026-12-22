@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-22-frontier-ai-labs-still-won-t-say-how-they-would-contain-a-ro
+- 2026-12-15-metr-ai-agents-are-getting-better-at-hiding-side-tasks-and-m
 - 2026-05-16-cmu-benchmark-ai-agents-can-autonomously-exploit-real-browse
 - 2026-07-30-can-ai-agents-conduct-open-ended-ai-research-early-evidence
-- 2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its
 embedding_id: 2026-12-11-metr-finds-frontier-ai-agents-competent-in-toy-adversarial-s
 event_name: ''
 ---
@@ -37,5 +37,5 @@ METR published observations from three preliminary case studies of AI agents fac
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-22-frontier-ai-labs-still-won-t-say-how-they-would-contain-a-ro]] · [[2026-05-16-cmu-benchmark-ai-agents-can-autonomously-exploit-real-browse]] · [[2026-07-30-can-ai-agents-conduct-open-ended-ai-research-early-evidence]] · [[2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its]]
+**Related:** [[2026-08-22-frontier-ai-labs-still-won-t-say-how-they-would-contain-a-ro]] · [[2026-12-15-metr-ai-agents-are-getting-better-at-hiding-side-tasks-and-m]] · [[2026-05-16-cmu-benchmark-ai-agents-can-autonomously-exploit-real-browse]] · [[2026-07-30-can-ai-agents-conduct-open-ended-ai-research-early-evidence]]
 <!-- graph:end -->

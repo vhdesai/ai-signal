@@ -27,7 +27,6 @@ related_article_ids:
 - 2026-06-15-inside-broadcom-s-bold-move-to-boost-demand-for-its-ai-chips
 - 2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m
 - 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it
-- 2026-10-05-morgan-stanley-says-nvidia-and-broadcom-are-shielded-as-ai-p
 embedding_id: 2026-12-16-reuters-spacex-is-building-an-ai-chip-with-broadcom-musk-cal
 event_name: ''
 ---
@@ -41,5 +40,5 @@ Two sources told Reuters that SpaceX, currently the largest buyer of Nvidia chip
 
 **Entities:** [[NVIDIA]] · [[TSMC]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]] · [[2026-06-15-inside-broadcom-s-bold-move-to-boost-demand-for-its-ai-chips]] · [[2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m]] · [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it]] · [[2026-10-05-morgan-stanley-says-nvidia-and-broadcom-are-shielded-as-ai-p]]
+**Related:** [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]] · [[2026-06-15-inside-broadcom-s-bold-move-to-boost-demand-for-its-ai-chips]] · [[2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m]] · [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3-billion-and-it]]
 <!-- graph:end -->

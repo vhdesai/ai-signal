@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-08-05-white-house-to-exempt-open-weight-models-from-voluntary-ai-s
 - 2026-07-26-openai-presses-the-white-house-to-fast-track-frontier-model
 - 2026-07-20-openai-s-concern-over-open-weight-models-highlights-the-busi
-- 2026-07-02-us-nears-voluntary-standards-for-how-frontier-models-get-rel
+- 2026-07-05-the-us-is-negotiating-voluntary-standards-with-openai-google
 embedding_id: 2026-08-05-white-house-frontier-model-review-framework-exempts-open-wei
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The administration's frontier-model security review framework exempts open-weigh
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-05-white-house-to-exempt-open-weight-models-from-voluntary-ai-s]] · [[2026-07-26-openai-presses-the-white-house-to-fast-track-frontier-model]] · [[2026-07-20-openai-s-concern-over-open-weight-models-highlights-the-busi]] · [[2026-07-02-us-nears-voluntary-standards-for-how-frontier-models-get-rel]]
+**Related:** [[2026-08-05-white-house-to-exempt-open-weight-models-from-voluntary-ai-s]] · [[2026-07-26-openai-presses-the-white-house-to-fast-track-frontier-model]] · [[2026-07-20-openai-s-concern-over-open-weight-models-highlights-the-busi]] · [[2026-07-05-the-us-is-negotiating-voluntary-standards-with-openai-google]]
 <!-- graph:end -->

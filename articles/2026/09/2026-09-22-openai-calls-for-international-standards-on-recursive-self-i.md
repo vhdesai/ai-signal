@@ -22,8 +22,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-21-openai-urges-binding-global-safety-standards-for-frontier-ai
 - 2026-09-22-openai-proposes-international-coordination-on-ai-safety-thro
+- 2026-12-15-openai-asks-washington-for-new-federal-and-global-ai-agencie
 - 2026-12-14-openai-says-it-will-not-pursue-full-recursive-self-improveme
-- 2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an
 embedding_id: 2026-09-22-openai-calls-for-international-standards-on-recursive-self-i
 event_name: ''
 ---
@@ -37,5 +37,5 @@ OpenAI published a policy piece urging coordinated global standards on evaluatio
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-21-openai-urges-binding-global-safety-standards-for-frontier-ai]] · [[2026-09-22-openai-proposes-international-coordination-on-ai-safety-thro]] · [[2026-12-14-openai-says-it-will-not-pursue-full-recursive-self-improveme]] · [[2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an]]
+**Related:** [[2026-09-21-openai-urges-binding-global-safety-standards-for-frontier-ai]] · [[2026-09-22-openai-proposes-international-coordination-on-ai-safety-thro]] · [[2026-12-15-openai-asks-washington-for-new-federal-and-global-ai-agencie]] · [[2026-12-14-openai-says-it-will-not-pursue-full-recursive-self-improveme]]
 <!-- graph:end -->

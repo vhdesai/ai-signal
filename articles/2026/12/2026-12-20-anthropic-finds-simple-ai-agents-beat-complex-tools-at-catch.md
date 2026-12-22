@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-20-anthropic-simple-ai-agents-beat-specialized-tools-at-finding
 - 2026-06-27-researchers-turn-agentic-coding-tools-into-malware-vectors-v
+- 2026-12-19-anthropic-releases-rattle-an-experimental-rust-like-language
 - 2026-07-26-anthropic-discloses-a-claude-cowork-sandbox-escape-flaw-on-m
 - 2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen
-- 2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding
-- 2026-10-09-anthropic-launches-cyber-mission-and-free-scanner-for-open-s
 embedding_id: 2026-12-20-anthropic-finds-simple-ai-agents-beat-complex-tools-at-catch
 event_name: ''
 ---
@@ -40,5 +40,5 @@ In an internal study, Anthropic security researchers found that simple AI agents
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-27-researchers-turn-agentic-coding-tools-into-malware-vectors-v]] · [[2026-07-26-anthropic-discloses-a-claude-cowork-sandbox-escape-flaw-on-m]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding]] · [[2026-10-09-anthropic-launches-cyber-mission-and-free-scanner-for-open-s]]
+**Related:** [[2026-12-20-anthropic-simple-ai-agents-beat-specialized-tools-at-finding]] · [[2026-06-27-researchers-turn-agentic-coding-tools-into-malware-vectors-v]] · [[2026-12-19-anthropic-releases-rattle-an-experimental-rust-like-language]] · [[2026-07-26-anthropic-discloses-a-claude-cowork-sandbox-escape-flaw-on-m]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]]
 <!-- graph:end -->

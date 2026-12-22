@@ -9,7 +9,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-13_101657_Inbox_Fw Daily AI News Digest - August
   13, 2026.md
-content_hash: 536c6f7d82dc7fbef7f2d583ca67b18b96c18211c162a131b8ae582ea24dc59b
+content_hash: 340fbd37358ddfddd0295e9d0a44e2812dbc34d59f411b4c8d53b8718350dfde
 normalized_title_hash: 9ee520f0164d9915
 canonical_url_hash: ''
 tags: []
@@ -38,7 +38,7 @@ event_name: ''
 
 # Anthropic Courts Fall IPO; Burry Calls Nvidia $500B Financing a “Wall Street Stunt”
 
-Anthropic is meeting prospective public-market investors ahead of a possible listing this fall, fielding questions on Chinese competition, infrastructure spend, and regulatory friction. A successful offering would set the first real public-market benchmark for frontier-lab economics, forcing investors to price extraordinary revenue growth against compute, talent, and data-center costs. Separately, investor Michael Burry criticized Nvidia’s $500B AI financing initiative as a “Wall Street stunt,” arguing the vendor is helping finance demand for its own hardware, which he says overstates genuine end-user demand. The critique reframes what was positioned as an infrastructure announcement as a credit-quality question — one boards and CFOs will increasingly need to evaluate. WSJ | Yahoo Finance (Burry) HOT FUNDING
+Anthropic is meeting prospective public-market investors ahead of a possible listing this fall, fielding questions on Chinese competition, infrastructure spend, and regulatory friction. A successful offering would set the first real public-market benchmark for frontier-lab economics, forcing investors to price extraordinary revenue growth against compute, talent, and data-center costs. Separately, investor Michael Burry criticized Nvidia’s $500B AI financing initiative as a “Wall Street stunt,” arguing the vendor is helping finance demand for its own hardware, which he says overstates genuine end-user demand. The critique reframes what was positioned as an infrastructure announcement as a credit-quality question — one boards and CFOs will increasingly need to evaluate. WSJ | Yahoo Finance (Burry) FUNDING
 
 <!-- graph:start -->
 ## Connections

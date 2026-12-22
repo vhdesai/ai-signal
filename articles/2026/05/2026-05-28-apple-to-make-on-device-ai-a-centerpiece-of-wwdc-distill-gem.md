@@ -4,14 +4,14 @@ title: Apple to make on-device AI a centerpiece of WWDC, distill Gemini into loc
   models
 date: '2026-05-28'
 source: The Information / MacRumors
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=apple-on-device-ai-distill-gemini-wwdc
+url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=apple-on-device-ai-distill-gemini-wwdc
+url_status: found
 digest_source: digests\raw\2026-05-29_075712_Inbox_Daily AI News Digest –– May 29,
   2026.md
 content_hash: f2d215fcc95c6cf54ac789bc905e24257319894bef40deb7b1140234f52d85ce
 normalized_title_hash: 67bcaaa0ec6caa19
-canonical_url_hash: ''
+canonical_url_hash: 01e3abf2448d5689
 tags:
 - Trending
 entities:

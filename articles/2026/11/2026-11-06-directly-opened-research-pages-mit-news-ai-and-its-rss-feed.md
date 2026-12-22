@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-31-directly-scanned-blogs-and-publications-openai-news-and-rss
 - 2026-06-27-sources-scanned-official-blogs-openai-google-deepmind-meta-a
-- 2026-04-20-daily-ai-news-digest-prepared-april-20-2026
 - 2026-06-28-blogs-news-openai-blog-google-deepmind-meta-ai-bair-apple-ml
 - 2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op
+- 2026-07-05-news-sites-wsj-ai-marktechpost-techcrunch-ai-venturebeat-ai
 embedding_id: 2026-11-06-directly-opened-research-pages-mit-news-ai-and-its-rss-feed
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Directly opened research pages: MIT News AI and its RSS feed; MIT’s robot-memo
 
 **Entities:** [[Apple]] · [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-31-directly-scanned-blogs-and-publications-openai-news-and-rss]] · [[2026-06-27-sources-scanned-official-blogs-openai-google-deepmind-meta-a]] · [[2026-04-20-daily-ai-news-digest-prepared-april-20-2026]] · [[2026-06-28-blogs-news-openai-blog-google-deepmind-meta-ai-bair-apple-ml]] · [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op]]
+**Related:** [[2026-10-31-directly-scanned-blogs-and-publications-openai-news-and-rss]] · [[2026-06-27-sources-scanned-official-blogs-openai-google-deepmind-meta-a]] · [[2026-06-28-blogs-news-openai-blog-google-deepmind-meta-ai-bair-apple-ml]] · [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op]] · [[2026-07-05-news-sites-wsj-ai-marktechpost-techcrunch-ai-venturebeat-ai]]
 <!-- graph:end -->

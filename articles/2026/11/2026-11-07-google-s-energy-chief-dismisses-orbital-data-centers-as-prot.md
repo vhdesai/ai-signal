@@ -23,6 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-07-google-s-energy-chief-space-data-centers-could-cost-up-to-10
 - 2026-11-01-google-energy-executive-says-data-centers-in-space-could-cos
 - 2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl
 - 2026-11-02-the-information-reports-that-google-s-energy-chief-put-the-c
@@ -40,5 +41,5 @@ Amanda Peterson Corio, Google's global head of data-center energy, said at The I
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-01-google-energy-executive-says-data-centers-in-space-could-cos]] · [[2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl]] · [[2026-11-02-the-information-reports-that-google-s-energy-chief-put-the-c]] · [[2026-05-12-google-and-spacex-in-talks-to-place-ai-data-centers-in-orbit]]
+**Related:** [[2026-11-07-google-s-energy-chief-space-data-centers-could-cost-up-to-10]] · [[2026-11-01-google-energy-executive-says-data-centers-in-space-could-cos]] · [[2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl]] · [[2026-11-02-the-information-reports-that-google-s-energy-chief-put-the-c]] · [[2026-05-12-google-and-spacex-in-talks-to-place-ai-data-centers-in-orbit]]
 <!-- graph:end -->

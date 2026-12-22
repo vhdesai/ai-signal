@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access
 - 2026-10-10-gemini-4-carbon-reportedly-matches-claude-opus-5-5-coding-pe
 - 2026-10-29-google-ships-gemini-4-carbon-weeks-after-argon-leading-with
-- 2026-10-28-october-29-2026-the-information
 embedding_id: 2026-11-10-google-broadens-paid-access-to-gemini-4-carbon
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Google is expanding Gemini 4 Carbon beyond its restricted cybersecurity preview 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-10-google-widens-gemini-4-carbon-to-paying-api-customers-at-2-p]] · [[2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access]] · [[2026-10-10-gemini-4-carbon-reportedly-matches-claude-opus-5-5-coding-pe]] · [[2026-10-29-google-ships-gemini-4-carbon-weeks-after-argon-leading-with]] · [[2026-10-28-october-29-2026-the-information]]
+**Related:** [[2026-11-10-google-widens-gemini-4-carbon-to-paying-api-customers-at-2-p]] · [[2026-11-10-google-expands-gemini-4-carbon-beyond-restricted-access]] · [[2026-10-10-gemini-4-carbon-reportedly-matches-claude-opus-5-5-coding-pe]] · [[2026-10-29-google-ships-gemini-4-carbon-weeks-after-argon-leading-with]]
 <!-- graph:end -->

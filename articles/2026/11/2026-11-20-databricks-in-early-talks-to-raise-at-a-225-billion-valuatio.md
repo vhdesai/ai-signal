@@ -22,7 +22,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-20-databricks-seeks-funding-at-a-225-billion-valuation-as-priva
 - 2026-11-20-databricks-reportedly-explores-a-funding-round-at-a-225-bill
-- 2026-11-21-november-20-2026-the-wall-street-journal
 - 2026-11-20-databricks-seeks-a-225-billion-valuation-as-private-ai-money
 embedding_id: 2026-11-20-databricks-in-early-talks-to-raise-at-a-225-billion-valuatio
 event_name: ''
@@ -37,5 +36,5 @@ The WSJ reports that Databricks is in early talks to raise new funding at a $225
 
 **Entities:** [[Databricks]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-20-databricks-seeks-funding-at-a-225-billion-valuation-as-priva]] · [[2026-11-20-databricks-reportedly-explores-a-funding-round-at-a-225-bill]] · [[2026-11-21-november-20-2026-the-wall-street-journal]] · [[2026-11-20-databricks-seeks-a-225-billion-valuation-as-private-ai-money]]
+**Related:** [[2026-11-20-databricks-seeks-funding-at-a-225-billion-valuation-as-priva]] · [[2026-11-20-databricks-reportedly-explores-a-funding-round-at-a-225-bill]] · [[2026-11-20-databricks-seeks-a-225-billion-valuation-as-private-ai-money]]
 <!-- graph:end -->

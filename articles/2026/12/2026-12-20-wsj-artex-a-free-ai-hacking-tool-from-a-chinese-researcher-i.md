@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
 - 2026-12-20-carnegie-mellon-takes-networks-offline-after-a-suspected-ai
 - 2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d
-- 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 embedding_id: 2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i
 event_name: ''
 ---
@@ -38,5 +37,5 @@ The Wall Street Journal reports that Artex, an AI-powered tool built by a resear
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-12-20-carnegie-mellon-takes-networks-offline-after-a-suspected-ai]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]]
+**Related:** [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-12-20-carnegie-mellon-takes-networks-offline-after-a-suspected-ai]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]]
 <!-- graph:end -->

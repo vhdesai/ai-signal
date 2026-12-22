@@ -4,14 +4,14 @@ title: '[arXiv] Harnessing Agentic Evolution: Self-Improving Agent Architectures
   Evolutionary Search'
 date: '2026-05-14'
 source: arXiv:2605.13821  · cs.AI
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://arxiv.org/abs/2605.13821
+url_canonical: https://arxiv.org/abs/2605.13821
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: 978dff202e97a01dab72eb1b3c0ca4315daf98346abc9cedb3403e48576456d2
 normalized_title_hash: bf5266a73abe3d34
-canonical_url_hash: ''
+canonical_url_hash: 9ccdb297261637ba
 tags: []
 entities:
 - Meta

@@ -25,11 +25,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-13-researcher-finds-export-banned-nvidia-blackwell-fingerprints
 - 2026-11-14-former-openai-researcher-will-depue-analyzed-open-weights-fr
 - 2026-11-13-weight-forensics-tie-china-s-top-open-models-to-export-banne
 - 2026-11-13-model-weight-analysis-raises-questions-about-nvidia-export-c
 - 2026-11-13-model-weight-analysis-raises-questions-about-restricted-nvid
-- 2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu
 embedding_id: 2026-11-13-forensic-analysis-of-model-weights-suggests-deepseek-v4-and
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Former OpenAI researcher Will DePue, who leads the nonprofit Unemployment Labs, 
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-14-former-openai-researcher-will-depue-analyzed-open-weights-fr]] · [[2026-11-13-weight-forensics-tie-china-s-top-open-models-to-export-banne]] · [[2026-11-13-model-weight-analysis-raises-questions-about-nvidia-export-c]] · [[2026-11-13-model-weight-analysis-raises-questions-about-restricted-nvid]] · [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu]]
+**Related:** [[2026-11-13-researcher-finds-export-banned-nvidia-blackwell-fingerprints]] · [[2026-11-14-former-openai-researcher-will-depue-analyzed-open-weights-fr]] · [[2026-11-13-weight-forensics-tie-china-s-top-open-models-to-export-banne]] · [[2026-11-13-model-weight-analysis-raises-questions-about-nvidia-export-c]] · [[2026-11-13-model-weight-analysis-raises-questions-about-restricted-nvid]]
 <!-- graph:end -->

@@ -25,8 +25,7 @@ related_article_ids:
 - 2026-10-08-fired-openai-safety-researchers-dispute-misconduct-claims-wa
 - 2026-10-09-openai-safety-crisis-deepens-after-fired-researchers-warn-of
 - 2026-10-09-openai-fires-three-safety-researchers-former-employees-press
-- 2026-10-02-openai-cuts-ties-with-three-safety-researchers-a-fourth-also
-- 2026-10-02-openai-fires-three-safety-researchers-discloses-rogue-agents
+- 2026-10-09-openai-fires-three-safety-researchers-in-dispute-over-ai-ris
 embedding_id: 2026-10-08-fired-openai-safety-researchers-dispute-misconduct-claims-an
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Three fired OpenAI safety researchers disputed allegations that they mishandled 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-08-fired-openai-safety-researchers-dispute-misconduct-claims-wa]] · [[2026-10-09-openai-safety-crisis-deepens-after-fired-researchers-warn-of]] · [[2026-10-09-openai-fires-three-safety-researchers-former-employees-press]] · [[2026-10-02-openai-cuts-ties-with-three-safety-researchers-a-fourth-also]] · [[2026-10-02-openai-fires-three-safety-researchers-discloses-rogue-agents]]
+**Related:** [[2026-10-08-fired-openai-safety-researchers-dispute-misconduct-claims-wa]] · [[2026-10-09-openai-safety-crisis-deepens-after-fired-researchers-warn-of]] · [[2026-10-09-openai-fires-three-safety-researchers-former-employees-press]] · [[2026-10-09-openai-fires-three-safety-researchers-in-dispute-over-ai-ris]]
 <!-- graph:end -->

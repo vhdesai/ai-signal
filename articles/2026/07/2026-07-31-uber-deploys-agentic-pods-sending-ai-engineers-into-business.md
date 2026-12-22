@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-07-24-enterprises-are-deploying-ai-agents-faster-than-they-can-gov
 - 2026-08-04-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we
 - 2026-08-03-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we
-- 2026-07-03-enterprises-move-in-big-tech-builds-deployment-armies-as-the
+- 2026-08-03-enterprises-seek-help-deploying-ai-as-forward-deployed-engin
 embedding_id: 2026-07-31-uber-deploys-agentic-pods-sending-ai-engineers-into-business
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Uber is embedding top AI engineers inside functions like finance, legal, HR, and
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-18-your-work-team-is-now-a-pod-and-your-co-workers-are-ai-agent]] · [[2026-07-24-enterprises-are-deploying-ai-agents-faster-than-they-can-gov]] · [[2026-08-04-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we]] · [[2026-08-03-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we]] · [[2026-07-03-enterprises-move-in-big-tech-builds-deployment-armies-as-the]]
+**Related:** [[2026-05-18-your-work-team-is-now-a-pod-and-your-co-workers-are-ai-agent]] · [[2026-07-24-enterprises-are-deploying-ai-agents-faster-than-they-can-gov]] · [[2026-08-04-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we]] · [[2026-08-03-formula-1-uses-aws-agentic-ai-to-cut-data-onboarding-from-we]] · [[2026-08-03-enterprises-seek-help-deploying-ai-as-forward-deployed-engin]]
 <!-- graph:end -->

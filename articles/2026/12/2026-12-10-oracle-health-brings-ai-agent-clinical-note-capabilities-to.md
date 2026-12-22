@@ -21,11 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-20-partnership-healthcareastrazeneca-and-oracle-partner-on-ai-e
+- 2026-10-20-astrazeneca-and-oracle-team-up-on-ai-enabled-clinical-resear
 - 2026-09-14-oracle-health-expands-clinical-ai-agent-to-nurses
 - 2026-12-11-dubai-financial-services-authority-deploys-ai-agents-across
-- 2026-12-08-state-medical-boards-group-says-autonomous-clinical-ai-shoul
-- 2026-06-10-openai-models-and-codex-now-available-through-oracle-cloud
 embedding_id: 2026-12-10-oracle-health-brings-ai-agent-clinical-note-capabilities-to
 event_name: ''
 ---
@@ -39,5 +37,5 @@ Oracle Health announced the availability of Oracle Health AI Agents clinical not
 
 **Entities:** [[Oracle]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-20-partnership-healthcareastrazeneca-and-oracle-partner-on-ai-e]] · [[2026-09-14-oracle-health-expands-clinical-ai-agent-to-nurses]] · [[2026-12-11-dubai-financial-services-authority-deploys-ai-agents-across]] · [[2026-12-08-state-medical-boards-group-says-autonomous-clinical-ai-shoul]] · [[2026-06-10-openai-models-and-codex-now-available-through-oracle-cloud]]
+**Related:** [[2026-10-20-astrazeneca-and-oracle-team-up-on-ai-enabled-clinical-resear]] · [[2026-09-14-oracle-health-expands-clinical-ai-agent-to-nurses]] · [[2026-12-11-dubai-financial-services-authority-deploys-ai-agents-across]]
 <!-- graph:end -->

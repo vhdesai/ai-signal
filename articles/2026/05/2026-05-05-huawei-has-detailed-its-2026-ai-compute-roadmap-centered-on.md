@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-17-huawei-details-full-ascend-roadmap-ascend-960dt-pulled-to-q1
 - 2026-05-27-huawei-vs-alibaba-t-head-china-s-ai-chip-race-intensifies
+- 2026-12-18-reuters-huawei-targets-more-than-2m-ai-chips-in-2027-but-mem
 - 2026-09-05-deepseek-plans-160-000-huawei-ascend-950dt-chips-for-gigawat
 - 2026-09-04-deepseek-turns-to-huawei-for-160-000-ascend-ai-chips-as-nvid
-- 2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev
 embedding_id: 2026-05-05-huawei-has-detailed-its-2026-ai-compute-roadmap-centered-on
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Huawei has detailed its 2026 AI compute roadmap, centered on the Ascend 950 chip
 
 **Entities:** [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-17-huawei-details-full-ascend-roadmap-ascend-960dt-pulled-to-q1]] · [[2026-05-27-huawei-vs-alibaba-t-head-china-s-ai-chip-race-intensifies]] · [[2026-09-05-deepseek-plans-160-000-huawei-ascend-950dt-chips-for-gigawat]] · [[2026-09-04-deepseek-turns-to-huawei-for-160-000-ascend-ai-chips-as-nvid]] · [[2026-05-02-huawei-is-projecting-approximately-12-billion-in-ai-chip-rev]]
+**Related:** [[2026-09-17-huawei-details-full-ascend-roadmap-ascend-960dt-pulled-to-q1]] · [[2026-05-27-huawei-vs-alibaba-t-head-china-s-ai-chip-race-intensifies]] · [[2026-12-18-reuters-huawei-targets-more-than-2m-ai-chips-in-2027-but-mem]] · [[2026-09-05-deepseek-plans-160-000-huawei-ascend-950dt-chips-for-gigawat]] · [[2026-09-04-deepseek-turns-to-huawei-for-160-000-ascend-ai-chips-as-nvid]]
 <!-- graph:end -->

@@ -22,7 +22,7 @@ dedupe_status: duplicate
 canonical_article_id: 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-song-lyric
 related_article_ids:
 - 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co
-- 2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-over
+- 2026-08-30-anthropic-faces-renewed-music-copyright-allegations-over-cla
 embedding_id: 2026-08-29-sony-music-and-warner-sue-anthropic-over-alleged-music-ip-th
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Sony Music Publishing, Warner Chappell, and other music publishers sued Anthropi
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
 **Canonical:** [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-song-lyric]]
-**Related:** [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]] · [[2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-over]]
+**Related:** [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]] · [[2026-08-30-anthropic-faces-renewed-music-copyright-allegations-over-cla]]
 <!-- graph:end -->

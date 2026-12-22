@@ -8,7 +8,7 @@ url_canonical: https://finance.yahoo.com/technology/ai/articles/softbanks-son-sa
 url_status: ok
 digest_source: digests\raw\2026-07-14_082213_Inbox_Fw Daily AI News Digest - July
   14, 2026.md
-content_hash: d03e324dba8670a53266e955eca7f9c56d162833b8acb3d51591939ab3e58a06
+content_hash: 5dce197b368ca6be4f26ed386647b506cf9135699307151df2887ab1a314360a
 normalized_title_hash: c47ff76a8aa8b40d
 canonical_url_hash: 8a92ad0bd7b6ef96
 tags:
@@ -24,18 +24,18 @@ related_article_ids:
 - 2026-07-14-softbank-s-son-says-ai-will-need-5-trillion-a-year-by-2040-c
 - 2026-07-14-softbank-says-ai-could-require-5t-a-year-by-2040-reflection
 - 2026-07-09-can-ai-answer-the-3-trillion-question
-- 2026-05-25-softbank-insiders-question-masayoshi-son-s-60b-openai-bet
+- 2026-07-26-ai-infrastructure-financing-gets-creative-as-projected-needs
 embedding_id: 2026-07-14-softbank-s-masayoshi-son-says-ai-will-require-5t-a-year-by-2
 event_name: ''
 ---
 
 # SoftBank's Masayoshi Son says AI will require $5T a year by 2040
 
-Masayoshi Son projected that AI buildout will require roughly $5 trillion of annual investment by 2040 and dismissed bubble concerns as “absurd.” He forecast AI data centers consuming 3 terawatts, about 1.8x today's global power draw. HOT COMPUTE
+Masayoshi Son projected that AI buildout will require roughly $5 trillion of annual investment by 2040 and dismissed bubble concerns as “absurd.” He forecast AI data centers consuming 3 terawatts, about 1.8x today's global power draw. COMPUTE
 
 <!-- graph:start -->
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-14-softbank-s-son-says-ai-will-need-5-trillion-a-year-by-2040-c]] · [[2026-07-14-softbank-says-ai-could-require-5t-a-year-by-2040-reflection]] · [[2026-07-09-can-ai-answer-the-3-trillion-question]] · [[2026-05-25-softbank-insiders-question-masayoshi-son-s-60b-openai-bet]]
+**Related:** [[2026-07-14-softbank-s-son-says-ai-will-need-5-trillion-a-year-by-2040-c]] · [[2026-07-14-softbank-says-ai-could-require-5t-a-year-by-2040-reflection]] · [[2026-07-09-can-ai-answer-the-3-trillion-question]] · [[2026-07-26-ai-infrastructure-financing-gets-creative-as-projected-needs]]
 <!-- graph:end -->

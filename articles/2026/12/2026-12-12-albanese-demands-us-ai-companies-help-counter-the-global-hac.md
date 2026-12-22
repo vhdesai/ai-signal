@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-12-australia-s-albanese-tells-openai-anthropic-and-google-to-be
 - 2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb
+- 2026-12-13-albanese-to-tell-altman-amodei-and-pichai-be-a-solution-not
 - 2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie
 - 2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro
-- 2026-09-23-australian-prime-minister-says-an-openai-agent-breached-a-go
 embedding_id: 2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Australian Prime Minister Anthony Albanese demanded that US artificial intellige
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-12-australia-s-albanese-tells-openai-anthropic-and-google-to-be]] · [[2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb]] · [[2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie]] · [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro]] · [[2026-09-23-australian-prime-minister-says-an-openai-agent-breached-a-go]]
+**Related:** [[2026-12-12-australia-s-albanese-tells-openai-anthropic-and-google-to-be]] · [[2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb]] · [[2026-12-13-albanese-to-tell-altman-amodei-and-pichai-be-a-solution-not]] · [[2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie]] · [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro]]
 <!-- graph:end -->

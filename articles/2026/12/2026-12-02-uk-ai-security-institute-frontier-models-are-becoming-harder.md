@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h
 - 2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h
 - 2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply
-- 2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate
+- 2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod
 embedding_id: 2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder
 event_name: ''
 ---
@@ -37,5 +37,5 @@ AISI found GPT-6 Astra can solve math problems that take about 40 minutes withou
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h]] · [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]] · [[2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate]]
+**Related:** [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h]] · [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]] · [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]]
 <!-- graph:end -->

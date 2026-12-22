@@ -19,13 +19,9 @@ themes:
 - model-capabilities
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-11-deepseek-v4-1-flash-resets-inference-price-performance-with
-- 2026-08-03-deepseek-s-v4-flash-update-surpasses-its-own-flagship-on-age
-- 2026-07-31-ai-inference-price-war-deepens-as-openai-s-80-cut-meets-deep
-- 2026-07-12-deepseek-cut-v4-pro-prices-75-but-agentic-token-consumption
+dedupe_status: duplicate
+canonical_article_id: 2026-10-18-deepseek-rolls-out-faster-leaner-model-and-monetizes-agent-r
+related_article_ids: []
 embedding_id: 2026-10-18-deepseek-rolls-out-faster-leaner-model-and-prices-agent-retr
 event_name: ''
 ---
@@ -39,5 +35,5 @@ DeepSeek unveiled a faster, cheaper model with improved performance while Forkas
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-09-11-deepseek-v4-1-flash-resets-inference-price-performance-with]] · [[2026-08-03-deepseek-s-v4-flash-update-surpasses-its-own-flagship-on-age]] · [[2026-07-31-ai-inference-price-war-deepens-as-openai-s-80-cut-meets-deep]] · [[2026-07-12-deepseek-cut-v4-pro-prices-75-but-agentic-token-consumption]]
+**Canonical:** [[2026-10-18-deepseek-rolls-out-faster-leaner-model-and-monetizes-agent-r]]
 <!-- graph:end -->

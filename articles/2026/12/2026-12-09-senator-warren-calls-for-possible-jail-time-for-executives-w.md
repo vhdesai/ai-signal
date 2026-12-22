@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-warren-calls-for-jail-time-for-ai-executives-hawley-files-da
 - 2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o
 - 2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the
 - 2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig
 - 2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur
-- 2026-12-20-calls-to-rein-in-ai-go-mainstream-as-chalamet-s-snl-plea-dra
 embedding_id: 2026-12-09-senator-warren-calls-for-possible-jail-time-for-executives-w
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Senator Elizabeth Warren used a Wednesday speech at the Council on Foreign Relat
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig]] · [[2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur]] · [[2026-12-20-calls-to-rein-in-ai-go-mainstream-as-chalamet-s-snl-plea-dra]]
+**Related:** [[2026-12-10-warren-calls-for-jail-time-for-ai-executives-hawley-files-da]] · [[2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-09-25-sanders-and-casar-introduce-the-ban-artificial-superintellig]] · [[2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur]]
 <!-- graph:end -->

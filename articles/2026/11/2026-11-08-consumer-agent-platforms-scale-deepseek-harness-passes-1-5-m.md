@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-11-08-deepseek-harness-passes-1-5-million-daily-users-as-apple-rea
 - 2026-11-09-consumer-agents-scale-deepseek-harness-passes-1-5-million-da
 - 2026-11-08-deepseek-reports-rising-adoption-of-its-harness-agent-platfo
-- 2026-08-13-deepseek-ships-v4-pro-and-open-source-harness-agent-framewor
+- 2026-11-08-deepseek-harness-passes-1-5m-daily-users-plugin-marketplace
 embedding_id: 2026-11-08-consumer-agent-platforms-scale-deepseek-harness-passes-1-5-m
 event_name: ''
 ---
@@ -42,5 +42,5 @@ DeepSeek said its open-source Harness agent application reached 1.54 million dai
 
 **Entities:** [[Alibaba]] · [[Apple]] · [[DeepSeek]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-08-deepseek-harness-passes-1-5-million-daily-users-as-apple-rea]] · [[2026-11-09-consumer-agents-scale-deepseek-harness-passes-1-5-million-da]] · [[2026-11-08-deepseek-reports-rising-adoption-of-its-harness-agent-platfo]] · [[2026-08-13-deepseek-ships-v4-pro-and-open-source-harness-agent-framewor]]
+**Related:** [[2026-11-08-deepseek-harness-passes-1-5-million-daily-users-as-apple-rea]] · [[2026-11-09-consumer-agents-scale-deepseek-harness-passes-1-5-million-da]] · [[2026-11-08-deepseek-reports-rising-adoption-of-its-harness-agent-platfo]] · [[2026-11-08-deepseek-harness-passes-1-5m-daily-users-plugin-marketplace]]
 <!-- graph:end -->

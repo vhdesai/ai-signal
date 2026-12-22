@@ -27,6 +27,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-11-92-000-tech-layoffs-in-first-five-months-of-2026-meta-micros
 - 2026-05-04-big-tech-725b-ai-capex-in-2026-up-77-funded-by-150-000-layof
+- 2026-07-05-at-least-153-965-tech-jobs-were-cut-in-h1-2026-as-of-july-2
 embedding_id: 2026-09-11-tech-layoffs-pass-180-000-in-2026-as-capex-reallocates-towar
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Yahoo's tracker puts 2026 job cuts above 180,000 across Uber, Apple, TikTok, Met
 
 **Entities:** [[Apple]] · [[Meta]] · [[Microsoft]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-11-92-000-tech-layoffs-in-first-five-months-of-2026-meta-micros]] · [[2026-05-04-big-tech-725b-ai-capex-in-2026-up-77-funded-by-150-000-layof]]
+**Related:** [[2026-05-11-92-000-tech-layoffs-in-first-five-months-of-2026-meta-micros]] · [[2026-05-04-big-tech-725b-ai-capex-in-2026-up-77-funded-by-150-000-layof]] · [[2026-07-05-at-least-153-965-tech-jobs-were-cut-in-h1-2026-as-of-july-2]]
 <!-- graph:end -->

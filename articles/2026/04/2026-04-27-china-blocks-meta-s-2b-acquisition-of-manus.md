@@ -3,13 +3,13 @@ article_id: 2026-04-27-china-blocks-meta-s-2b-acquisition-of-manus
 title: China blocks Meta's $2B+ acquisition of Manus
 date: '2026-04-27'
 source: The AI Track
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://theaitrack.com/ai-news-may-2026-in-depth-and-concise/
+url_canonical: https://theaitrack.com/ai-news-may-2026-in-depth-and-concise/
+url_status: found
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: 8e8b0c1cafa8189d1480394a23eaf9e3c17e6960f70edb586e1a330958063d2f
 normalized_title_hash: 8df73da56f52b8d4
-canonical_url_hash: ''
+canonical_url_hash: ab7d7bf3fb0cca77
 tags: []
 entities:
 - Meta

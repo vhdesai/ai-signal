@@ -25,10 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan
+- 2026-12-20-ft-openai-s-lenders-demand-tougher-terms-as-doubts-grow-abou
 - 2026-09-18-ft-openai-forecasts-280b-in-cumulative-cash-burn-through-203
 - 2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces
-- 2026-09-21-softbank-plans-11b-in-risky-bonds-to-fund-another-openai-sta
-- 2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead
 embedding_id: 2026-12-20-openai-faces-tougher-terms-from-lenders-amid-creditworthines
 event_name: ''
 ---
@@ -42,5 +41,5 @@ The FT reported Sunday that OpenAI's lenders are imposing stricter criteria, inc
 
 **Entities:** [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan]] · [[2026-09-18-ft-openai-forecasts-280b-in-cumulative-cash-burn-through-203]] · [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces]] · [[2026-09-21-softbank-plans-11b-in-risky-bonds-to-fund-another-openai-sta]] · [[2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead]]
+**Related:** [[2026-12-01-openai-on-track-to-burn-45b-in-2026-about-80-above-plan]] · [[2026-12-20-ft-openai-s-lenders-demand-tougher-terms-as-doubts-grow-abou]] · [[2026-09-18-ft-openai-forecasts-280b-in-cumulative-cash-burn-through-203]] · [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces]]
 <!-- graph:end -->

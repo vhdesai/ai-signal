@@ -19,9 +19,13 @@ themes:
 - datacenter-infrastructure
 - infrastructure-investments
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-11-06-november-6-2026-wall-street-journal
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-11-06-protesters-storm-microsoft-data-center-site-in-amsterdam
+- 2026-09-07-wsj-data-center-backlash-gets-a-partisan-reframe
+- 2026-05-14-the-ai-backlash-could-get-ugly-political-violence-at-data-ce
+- 2026-08-23-local-backlash-against-ai-data-centers-escalates-to-threats
 embedding_id: 2026-11-06-the-data-center-backlash-goes-transatlantic-as-ai-companies
 event_name: ''
 ---
@@ -35,5 +39,5 @@ The Wall Street Journal reports AI companies are scrambling to adapt to a world 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-11-06-november-6-2026-wall-street-journal]]
+**Related:** [[2026-11-06-protesters-storm-microsoft-data-center-site-in-amsterdam]] · [[2026-09-07-wsj-data-center-backlash-gets-a-partisan-reframe]] · [[2026-05-14-the-ai-backlash-could-get-ugly-political-violence-at-data-ce]] · [[2026-08-23-local-backlash-against-ai-data-centers-escalates-to-threats]]
 <!-- graph:end -->

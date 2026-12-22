@@ -17,7 +17,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de
+canonical_article_id: 2026-11-13-mit-copilot-lets-engineers-steer-ai-structural-design-as-it
 related_article_ids: []
 embedding_id: 2026-11-13-new-ai-copilot-helps-engineers-design-better-structures
 event_name: ''
@@ -31,5 +31,5 @@ Researchers developed a structural-design assistant that predicts where engineer
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de]]
+**Canonical:** [[2026-11-13-mit-copilot-lets-engineers-steer-ai-structural-design-as-it]]
 <!-- graph:end -->

@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-10-21-mistral-releases-voxtral-3-speech-models-and-voice-agent-sdk
 - 2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s
 - 2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open
+- 2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-laptop-sized
 - 2026-05-10-hotmicrosoft-releases-mai-transcribe-1-mai-voice-1-and-mai-i
-- 2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p
 embedding_id: 2026-03-28-mistral-released-voxtral-tts-an-open-source-text-to-speech-m
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Mistral released Voxtral TTS, an open-source text-to-speech model that the compa
 
 **Entities:** [[Cohere]] · [[Mistral]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-21-mistral-releases-voxtral-3-speech-models-and-voice-agent-sdk]] · [[2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s]] · [[2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open]] · [[2026-05-10-hotmicrosoft-releases-mai-transcribe-1-mai-voice-1-and-mai-i]] · [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p]]
+**Related:** [[2026-10-21-mistral-releases-voxtral-3-speech-models-and-voice-agent-sdk]] · [[2026-03-28-cohere-launched-cohere-transcribe-an-open-source-automatic-s]] · [[2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open]] · [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-laptop-sized]] · [[2026-05-10-hotmicrosoft-releases-mai-transcribe-1-mai-voice-1-and-mai-i]]
 <!-- graph:end -->

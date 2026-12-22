@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips
 - 2026-10-13-applied-materials-and-lam-research-emerge-as-less-obvious-ai
 - 2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling
+- 2026-10-06-uc-berkeley-places-6m-order-with-bruker-for-advanced-researc
 embedding_id: 2026-12-11-lam-research-commits-more-than-25-million-over-five-years-to
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Lam Research and UC Berkeley Engineering expanded their partnership under a five
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-10-lam-research-commits-more-than-25m-to-uc-berkeley-engineerin]] · [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips]] · [[2026-10-13-applied-materials-and-lam-research-emerge-as-less-obvious-ai]] · [[2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling]]
+**Related:** [[2026-12-10-lam-research-commits-more-than-25m-to-uc-berkeley-engineerin]] · [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips]] · [[2026-10-13-applied-materials-and-lam-research-emerge-as-less-obvious-ai]] · [[2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling]] · [[2026-10-06-uc-berkeley-places-6m-order-with-bruker-for-advanced-researc]]
 <!-- graph:end -->

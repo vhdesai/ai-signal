@@ -25,7 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-24-google-openai-and-anthropic-advance-standards-authority-for
 - 2026-09-24-google-openai-and-anthropic-move-closer-to-launching-a-front
-- 2026-09-15-openai-confirms-multi-week-safety-coordination-with-anthropi
+- 2026-09-27-google-openai-and-anthropic-plan-joint-frontier-ai-standards
 embedding_id: 2026-09-24-google-openai-and-anthropic-advance-a-self-regulatory-standa
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The Information reports Google, OpenAI, and Anthropic are pushing forward with a
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-24-google-openai-and-anthropic-advance-standards-authority-for]] · [[2026-09-24-google-openai-and-anthropic-move-closer-to-launching-a-front]] · [[2026-09-15-openai-confirms-multi-week-safety-coordination-with-anthropi]]
+**Related:** [[2026-09-24-google-openai-and-anthropic-advance-standards-authority-for]] · [[2026-09-24-google-openai-and-anthropic-move-closer-to-launching-a-front]] · [[2026-09-27-google-openai-and-anthropic-plan-joint-frontier-ai-standards]]
 <!-- graph:end -->

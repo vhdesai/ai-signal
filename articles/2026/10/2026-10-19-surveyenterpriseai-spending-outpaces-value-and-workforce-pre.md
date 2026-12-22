@@ -16,13 +16,9 @@ tags: []
 entities: []
 themes: []
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-20-october-19-2026-cio-dive
-- 2026-10-22-cios-are-being-warned-that-ai-may-never-be-cheaper-than-it-i
-- 2026-07-29-demand-outweighs-supply-for-ai-skilled-workers
-- 2026-08-22-gartner-ai-capabilities-outpacing-cost-savings-enterprise-sp
+dedupe_status: duplicate
+canonical_article_id: 2026-10-19-ai-spending-outpaces-value-and-workforce-preparation-gartner
+related_article_ids: []
 embedding_id: 2026-10-19-surveyenterpriseai-spending-outpaces-value-and-workforce-pre
 event_name: ''
 ---
@@ -34,5 +30,5 @@ CIO Dive's Gartner conference report says 86% of CIOs see AI risk growing faster
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-10-20-october-19-2026-cio-dive]] · [[2026-10-22-cios-are-being-warned-that-ai-may-never-be-cheaper-than-it-i]] · [[2026-07-29-demand-outweighs-supply-for-ai-skilled-workers]] · [[2026-08-22-gartner-ai-capabilities-outpacing-cost-savings-enterprise-sp]]
+**Canonical:** [[2026-10-19-ai-spending-outpaces-value-and-workforce-preparation-gartner]]
 <!-- graph:end -->

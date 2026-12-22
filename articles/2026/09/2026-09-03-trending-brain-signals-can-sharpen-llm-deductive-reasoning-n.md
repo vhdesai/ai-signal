@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-05-14-mit-media-lab-researchers-used-eeg-to-measure-cognitive-load
 - 2026-05-02-a-new-arxiv-preprint-demonstrates-that-the-internal-geometri
 - 2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta
-- 2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate
+- 2026-10-11-neuroscience-ai-research-maps-how-the-brain-processes-spoken
 embedding_id: 2026-09-03-trending-brain-signals-can-sharpen-llm-deductive-reasoning-n
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Researchers from Peking University and Tsinghua University report that language 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-05-14-mit-media-lab-researchers-used-eeg-to-measure-cognitive-load]] · [[2026-05-02-a-new-arxiv-preprint-demonstrates-that-the-internal-geometri]] · [[2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta]] · [[2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate]]
+**Related:** [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-05-14-mit-media-lab-researchers-used-eeg-to-measure-cognitive-load]] · [[2026-05-02-a-new-arxiv-preprint-demonstrates-that-the-internal-geometri]] · [[2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta]] · [[2026-10-11-neuroscience-ai-research-maps-how-the-brain-processes-spoken]]
 <!-- graph:end -->

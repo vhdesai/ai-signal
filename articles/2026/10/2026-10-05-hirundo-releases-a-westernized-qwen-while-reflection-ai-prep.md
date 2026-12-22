@@ -25,8 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse
+- 2026-10-05-hirundo-releases-westernized-qwen-cutting-censored-and-ccp-a
+- 2026-10-06-open-weight-models-mount-a-comeback-against-china
 - 2026-08-03-qwen3-8-max-claims-frontier-level-agentic-computer-use-perfo
-- 2026-10-04-reflection-s-open-weight-plans-remain-unconfirmed-as-a-relea
 embedding_id: 2026-10-05-hirundo-releases-a-westernized-qwen-while-reflection-ai-prep
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Hirundo released a modified Qwen variant tuned to reduce censored or CCP-aligned
 
 **Entities:** [[Alibaba]] · [[DeepSeek]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse]] · [[2026-08-03-qwen3-8-max-claims-frontier-level-agentic-computer-use-perfo]] · [[2026-10-04-reflection-s-open-weight-plans-remain-unconfirmed-as-a-relea]]
+**Related:** [[2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse]] · [[2026-10-05-hirundo-releases-westernized-qwen-cutting-censored-and-ccp-a]] · [[2026-10-06-open-weight-models-mount-a-comeback-against-china]] · [[2026-08-03-qwen3-8-max-claims-frontier-level-agentic-computer-use-perfo]]
 <!-- graph:end -->

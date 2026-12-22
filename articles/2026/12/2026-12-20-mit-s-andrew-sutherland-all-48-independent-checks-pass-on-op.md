@@ -31,8 +31,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank
+- 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje
 - 2026-12-20-openai-s-birch-and-swinnerton-dyer-result-passes-an-independ
-- 2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof
+- 2026-12-13-mit-mathematician-s-checks-back-openai-s-riemann-and-abc-pro
 embedding_id: 2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op
 event_name: ''
 ---
@@ -46,5 +47,5 @@ MIT mathematician Andrew Sutherland independently rechecked the Lean formalizati
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-20-openai-s-birch-and-swinnerton-dyer-result-passes-an-independ]] · [[2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof]]
+**Related:** [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje]] · [[2026-12-20-openai-s-birch-and-swinnerton-dyer-result-passes-an-independ]] · [[2026-12-13-mit-mathematician-s-checks-back-openai-s-riemann-and-abc-pro]]
 <!-- graph:end -->

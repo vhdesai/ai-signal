@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-09-27-globalfoundries-chinese-optical-module-demand-is-strong-amid
 - 2026-08-04-washington-drafting-ban-on-new-chinese-data-center-component
 - 2026-05-31-us-moves-to-halt-nvidia-and-amd-advanced-chip-shipments-to-c
+- 2026-11-10-microsoft-lobbies-trump-to-scrap-an-expected-ban-on-chinese
 - 2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am
-- 2026-09-11-fcc-s-finalized-transceiver-rule-lets-chinese-optical-vendor
 embedding_id: 2026-10-09-chinese-optical-chip-stocks-sell-off-on-fears-of-possible-us
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Chinese optical-chip and optical-module suppliers extended losses after renewed 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-09-27-globalfoundries-chinese-optical-module-demand-is-strong-amid]] · [[2026-08-04-washington-drafting-ban-on-new-chinese-data-center-component]] · [[2026-05-31-us-moves-to-halt-nvidia-and-amd-advanced-chip-shipments-to-c]] · [[2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am]] · [[2026-09-11-fcc-s-finalized-transceiver-rule-lets-chinese-optical-vendor]]
+**Related:** [[2026-09-27-globalfoundries-chinese-optical-module-demand-is-strong-amid]] · [[2026-08-04-washington-drafting-ban-on-new-chinese-data-center-component]] · [[2026-05-31-us-moves-to-halt-nvidia-and-amd-advanced-chip-shipments-to-c]] · [[2026-11-10-microsoft-lobbies-trump-to-scrap-an-expected-ban-on-chinese]] · [[2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am]]
 <!-- graph:end -->

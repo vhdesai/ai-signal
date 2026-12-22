@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-08-openai-launches-gpt-live-a-full-duplex-voice-upgrade-for-cha
 - 2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop
+- 2026-12-18-openai-s-gpt-live-1-2-brings-live-video-and-screen-sharing-t
 - 2026-11-21-openai-brings-gpt-live-1-1-to-its-api-with-cheaper-standby-b
-- 2026-08-06-openai-details-engineering-behind-its-real-time-voice-system
 embedding_id: 2026-08-03-openai-details-gpt-live-its-full-duplex-voice-system-for-sub
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI published an engineering deep-dive on GPT-Live, a full-duplex voice archi
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-08-openai-launches-gpt-live-a-full-duplex-voice-upgrade-for-cha]] · [[2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop]] · [[2026-11-21-openai-brings-gpt-live-1-1-to-its-api-with-cheaper-standby-b]] · [[2026-08-06-openai-details-engineering-behind-its-real-time-voice-system]]
+**Related:** [[2026-07-08-openai-launches-gpt-live-a-full-duplex-voice-upgrade-for-cha]] · [[2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop]] · [[2026-12-18-openai-s-gpt-live-1-2-brings-live-video-and-screen-sharing-t]] · [[2026-11-21-openai-brings-gpt-live-1-1-to-its-api-with-cheaper-standby-b]]
 <!-- graph:end -->

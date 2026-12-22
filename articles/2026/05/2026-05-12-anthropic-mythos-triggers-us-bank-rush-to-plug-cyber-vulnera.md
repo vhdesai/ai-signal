@@ -3,14 +3,14 @@ article_id: 2026-05-12-anthropic-mythos-triggers-us-bank-rush-to-plug-cyber-vuln
 title: Anthropic Mythos triggers US bank rush to plug cyber vulnerabilities
 date: '2026-05-12'
 source: Reuters / U.S. News
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://money.usnews.com/investing/news/articles/2026-05-12/anthropics-mythos-sends-us-banks-rushing-to-plug-cyber-holes
+url_canonical: https://money.usnews.com/investing/news/articles/2026-05-12/anthropics-mythos-sends-us-banks-rushing-to-plug-cyber-holes
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 622e3f9c31521d5fc23ed2f2b095aa2c33f0843e51a24ce3f7ab6c7e7d7c787c
 normalized_title_hash: aeb0b4310c7bed3a
-canonical_url_hash: ''
+canonical_url_hash: cc3f2d4904dd0bb2
 tags:
 - Breaking
 entities:

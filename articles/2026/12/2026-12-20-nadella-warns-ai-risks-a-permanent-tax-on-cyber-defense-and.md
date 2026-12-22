@@ -20,13 +20,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen
-- 2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax
-- 2026-08-28-subject-daily-ai-news-digest-august-28-2026
-- 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr
+dedupe_status: duplicate
+canonical_article_id: 2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta
+related_article_ids: []
 embedding_id: 2026-12-20-nadella-warns-ai-risks-a-permanent-tax-on-cyber-defense-and
 event_name: ''
 ---
@@ -40,5 +36,5 @@ Microsoft CEO Satya Nadella wrote that AI is tilting cyber dangerously toward at
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen]] · [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr]]
+**Canonical:** [[2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta]]
 <!-- graph:end -->

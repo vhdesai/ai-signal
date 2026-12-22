@@ -3,14 +3,14 @@ article_id: 2026-08-04-four-part-practitioner-series-on-transformer-inference-pe
 title: Four-part practitioner series on transformer inference performance
 date: '2026-08-04'
 source: Machine Learning Mastery · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://machinelearningmastery.com/measuring-performance-of-transformer-inference/
+url_canonical: https://machinelearningmastery.com/measuring-performance-of-transformer-inference/
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: fd68db9d1a10a9d6a60a8d1795a41f680dcd1fad8268de9a97c0f53059db67ad
 normalized_title_hash: 3a1ae547c804e70f
-canonical_url_hash: ''
+canonical_url_hash: 479a9715724cec47
 tags: []
 entities: []
 themes:

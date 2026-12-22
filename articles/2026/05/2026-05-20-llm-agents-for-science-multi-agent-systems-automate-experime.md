@@ -3,14 +3,14 @@ article_id: 2026-05-20-llm-agents-for-science-multi-agent-systems-automate-exper
 title: '"LLM Agents for Science" — multi-agent systems automate experimental loops'
 date: '2026-05-20'
 source: arXiv · View on arXiv
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://arxiv.org/list/cs.AI/recent
+url_canonical: https://arxiv.org/list/cs.AI/recent
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: bc4b9da4c3698bf025eea5900bc8d60de30bd72f44a4e8b78d2bf09d7ea3c85f
 normalized_title_hash: b5291f1d6ca14c27
-canonical_url_hash: ''
+canonical_url_hash: 35cdea9d86a0072c
 tags:
 - New
 entities: []

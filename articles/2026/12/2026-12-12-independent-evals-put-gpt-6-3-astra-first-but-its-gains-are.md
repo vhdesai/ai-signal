@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul
 - 2026-12-12-ai2-releases-open-molmo-3-vision-models-as-independent-tests
 - 2026-09-06-independent-evaluator-finds-openai-s-astra-agi-benchmark-was
-- 2026-09-23-cais-and-scale-ai-release-hle-diamond-resetting-the-frontier
-- 2026-09-13-gpt-6-astra-now-beats-human-baseline-on-surveillance-drone-p
+- 2026-12-13-first-field-tests-of-gpt-6-3-astra-runs-a-microfilm-scanner
+- 2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod
 embedding_id: 2026-12-12-independent-evals-put-gpt-6-3-astra-first-but-its-gains-are
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Vals AI ranks GPT-6.3 Astra first on its Vals Index at 71.74% at maximum reasoni
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul]] · [[2026-12-12-ai2-releases-open-molmo-3-vision-models-as-independent-tests]] · [[2026-09-06-independent-evaluator-finds-openai-s-astra-agi-benchmark-was]] · [[2026-09-23-cais-and-scale-ai-release-hle-diamond-resetting-the-frontier]] · [[2026-09-13-gpt-6-astra-now-beats-human-baseline-on-surveillance-drone-p]]
+**Related:** [[2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul]] · [[2026-12-12-ai2-releases-open-molmo-3-vision-models-as-independent-tests]] · [[2026-09-06-independent-evaluator-finds-openai-s-astra-agi-benchmark-was]] · [[2026-12-13-first-field-tests-of-gpt-6-3-astra-runs-a-microfilm-scanner]] · [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]]
 <!-- graph:end -->

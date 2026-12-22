@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-10-04-sam-altman-says-society-should-accept-some-ai-harms-to-prese
 - 2026-10-04-sam-altman-says-society-may-need-to-accept-some-ai-harms-tec
 - 2026-08-24-altman-warns-ai-could-concentrate-in-the-hands-of-a-few-powe
+- 2026-10-05-sam-altman-accept-bad-things-in-return-for-ai-benefits
 - 2026-09-14-sam-altman-says-ai-s-rapid-progress-could-go-very-badly-with
 embedding_id: 2026-10-05-sam-altman-says-society-should-accept-some-ai-harms-to-prese
 event_name: ''
@@ -40,5 +41,5 @@ Sam Altman said OpenAI differs from Anthropic by accepting that some bad outcome
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-10-04-sam-altman-says-society-should-accept-some-ai-harms-to-prese]] · [[2026-10-04-sam-altman-says-society-may-need-to-accept-some-ai-harms-tec]] · [[2026-08-24-altman-warns-ai-could-concentrate-in-the-hands-of-a-few-powe]] · [[2026-09-14-sam-altman-says-ai-s-rapid-progress-could-go-very-badly-with]]
+**Related:** [[2026-10-04-sam-altman-says-society-should-accept-some-ai-harms-to-prese]] · [[2026-10-04-sam-altman-says-society-may-need-to-accept-some-ai-harms-tec]] · [[2026-08-24-altman-warns-ai-could-concentrate-in-the-hands-of-a-few-powe]] · [[2026-10-05-sam-altman-accept-bad-things-in-return-for-ai-benefits]] · [[2026-09-14-sam-altman-says-ai-s-rapid-progress-could-go-very-badly-with]]
 <!-- graph:end -->

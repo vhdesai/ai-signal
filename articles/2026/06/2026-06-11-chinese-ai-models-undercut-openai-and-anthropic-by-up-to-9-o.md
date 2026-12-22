@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-08-13-openai-and-anthropic-in-price-war-as-chinese-ai-rivals-gain
 - 2026-08-14-u-s-labs-cut-model-prices-as-low-cost-chinese-competitors-ga
 - 2026-07-07-chinese-open-models-gain-ground-with-u-s-firms-as-frontier-c
-- 2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh
+- 2026-10-06-openai-and-anthropic-face-price-pressure-from-large-ai-custo
 embedding_id: 2026-06-11-chinese-ai-models-undercut-openai-and-anthropic-by-up-to-9-o
 event_name: ''
 ---
@@ -41,5 +41,5 @@ DeepSeek and Kimi are undercutting frontier lab pricing by up to 9×. Decrypt as
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-06-11-openai-and-anthropic-face-pricing-pressure-as-chinese-models]] · [[2026-08-13-openai-and-anthropic-in-price-war-as-chinese-ai-rivals-gain]] · [[2026-08-14-u-s-labs-cut-model-prices-as-low-cost-chinese-competitors-ga]] · [[2026-07-07-chinese-open-models-gain-ground-with-u-s-firms-as-frontier-c]] · [[2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh]]
+**Related:** [[2026-06-11-openai-and-anthropic-face-pricing-pressure-as-chinese-models]] · [[2026-08-13-openai-and-anthropic-in-price-war-as-chinese-ai-rivals-gain]] · [[2026-08-14-u-s-labs-cut-model-prices-as-low-cost-chinese-competitors-ga]] · [[2026-07-07-chinese-open-models-gain-ground-with-u-s-firms-as-frontier-c]] · [[2026-10-06-openai-and-anthropic-face-price-pressure-from-large-ai-custo]]
 <!-- graph:end -->

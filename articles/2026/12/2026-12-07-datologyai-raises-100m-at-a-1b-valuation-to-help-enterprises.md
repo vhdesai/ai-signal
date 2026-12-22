@@ -18,14 +18,9 @@ themes:
 - company-storylines
 - company-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-05-30-ai-infrastructure-week-cognition-raises-1b-at-26b-memory-mak
-- 2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion
-- 2026-07-09-ollama-raises-65m-series-b-as-local-ai-adoption-scales
-- 2026-08-11-cognition-in-early-talks-at-40b-valuation-river-ai-raises-1
-- 2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai
+dedupe_status: duplicate
+canonical_article_id: 2026-12-07-datologyai-raises-100-million-at-a-1-billion-valuation
+related_article_ids: []
 embedding_id: 2026-12-07-datologyai-raises-100m-at-a-1b-valuation-to-help-enterprises
 event_name: ''
 ---
@@ -38,5 +33,5 @@ Data-curation startup DatologyAI raised a $100M Series B co-led by Bain Capital 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-30-ai-infrastructure-week-cognition-raises-1b-at-26b-memory-mak]] · [[2026-12-03-cognition-hits-a-78-billion-valuation-and-baseten-30-billion]] · [[2026-07-09-ollama-raises-65m-series-b-as-local-ai-adoption-scales]] · [[2026-08-11-cognition-in-early-talks-at-40b-valuation-river-ai-raises-1]] · [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai]]
+**Canonical:** [[2026-12-07-datologyai-raises-100-million-at-a-1-billion-valuation]]
 <!-- graph:end -->

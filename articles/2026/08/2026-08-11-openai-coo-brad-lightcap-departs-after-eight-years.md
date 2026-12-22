@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-12_075416_Inbox_Fw Daily AI News Digest - August
   12, 2026.md
-content_hash: 6846006287d8e713a2c4d88112d0e1d70d58df4650dec9563ba2847be9bde57d
+content_hash: 852f7672b14bc477d7d51e39e36dd0c6ae7506ef3298d71903aa966451e2d405
 normalized_title_hash: 727d1a5eceea2c1e
 canonical_url_hash: ''
 tags: []
@@ -26,7 +26,7 @@ event_name: ''
 
 # OpenAI COO Brad Lightcap Departs After Eight Years
 
-Brad Lightcap, OpenAI’s COO and one of Sam Altman’s closest operating partners since 2018, announced his departure to start a new company. The exit continues sustained senior turnover at the lab. Commercial counterparties should expect near-term ambiguity in enterprise deal ownership and partnership escalation paths. CNBC HOT LEADERSHIP
+Brad Lightcap, OpenAI’s COO and one of Sam Altman’s closest operating partners since 2018, announced his departure to start a new company. The exit continues sustained senior turnover at the lab. Commercial counterparties should expect near-term ambiguity in enterprise deal ownership and partnership escalation paths. CNBC LEADERSHIP
 
 <!-- graph:start -->
 ## Connections

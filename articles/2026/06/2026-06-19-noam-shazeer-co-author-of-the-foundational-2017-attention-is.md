@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-17-noam-shazeer-transformer-co-inventor-and-gemini-co-lead-leav
 - 2026-06-18-noam-shazeer-leaves-google-gemini-for-openai
-- 2026-06-17-daily-ai-news-digest-june-18-2026
-- 2026-08-12-google-s-new-ai-boss-inherits-a-race-to-catch-openai-and-ant
+- 2026-12-14-talent-shuffle-noam-shazeer-reportedly-joins-openai-chatgpt
+- 2026-12-17-ft-sergey-brin-now-decides-which-google-ai-projects-get-chip
 embedding_id: 2026-06-19-noam-shazeer-co-author-of-the-foundational-2017-attention-is
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Noam Shazeer, co-author of the foundational 2017 "Attention Is All You Need" pap
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-06-17-noam-shazeer-transformer-co-inventor-and-gemini-co-lead-leav]] · [[2026-06-18-noam-shazeer-leaves-google-gemini-for-openai]] · [[2026-06-17-daily-ai-news-digest-june-18-2026]] · [[2026-08-12-google-s-new-ai-boss-inherits-a-race-to-catch-openai-and-ant]]
+**Related:** [[2026-06-17-noam-shazeer-transformer-co-inventor-and-gemini-co-lead-leav]] · [[2026-06-18-noam-shazeer-leaves-google-gemini-for-openai]] · [[2026-12-14-talent-shuffle-noam-shazeer-reportedly-joins-openai-chatgpt]] · [[2026-12-17-ft-sergey-brin-now-decides-which-google-ai-projects-get-chip]]
 <!-- graph:end -->

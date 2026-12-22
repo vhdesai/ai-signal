@@ -19,9 +19,8 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic
-related_article_ids:
-- 2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-over
+canonical_article_id: 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-ip
+related_article_ids: []
 embedding_id: 2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-in-m
 event_name: ''
 ---
@@ -35,6 +34,5 @@ Two of the three major publishers filed a joint copyright suit characterizing th
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic]]
-**Related:** [[2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-over]]
+**Canonical:** [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-ip]]
 <!-- graph:end -->

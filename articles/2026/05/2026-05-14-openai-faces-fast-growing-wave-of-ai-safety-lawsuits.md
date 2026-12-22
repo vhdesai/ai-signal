@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-18-eight-states-sue-openai-over-chatgpt-safety
+- 2026-10-27-new-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-int
 - 2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin
 - 2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg
 - 2026-10-14-eight-states-challenge-openai-s-safety-representations
-- 2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse
 embedding_id: 2026-05-14-openai-faces-fast-growing-wave-of-ai-safety-lawsuits
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI is now defending an accelerating set of consumer-safety and product-liabi
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-10-18-eight-states-sue-openai-over-chatgpt-safety]] · [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin]] · [[2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg]] · [[2026-10-14-eight-states-challenge-openai-s-safety-representations]] · [[2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse]]
+**Related:** [[2026-10-18-eight-states-sue-openai-over-chatgpt-safety]] · [[2026-10-27-new-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-int]] · [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin]] · [[2026-09-30-openai-hit-with-a-first-of-its-kind-lawsuit-tied-to-the-hugg]] · [[2026-10-14-eight-states-challenge-openai-s-safety-representations]]
 <!-- graph:end -->

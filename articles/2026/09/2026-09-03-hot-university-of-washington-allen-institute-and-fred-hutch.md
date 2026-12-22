@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-04-university-of-washington-allen-institute-and-fred-hutch-laun
 - 2026-09-03-new-allen-institute-university-of-washington-and-fred-hutch
 - 2026-07-22-doe-genesis-mission-launches-broad-ai-for-science-funding-pu
-- 2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro
+- 2026-10-11-zuckerberg-biohub-partners-with-doe-and-nih-on-1-8b-biologic
 embedding_id: 2026-09-03-hot-university-of-washington-allen-institute-and-fred-hutch
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The three institutions announced $95 million in funding to jointly pursue AI mod
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-03-university-of-washington-allen-institute-and-fred-hutch-laun]] · [[2026-09-04-university-of-washington-allen-institute-and-fred-hutch-laun]] · [[2026-09-03-new-allen-institute-university-of-washington-and-fred-hutch]] · [[2026-07-22-doe-genesis-mission-launches-broad-ai-for-science-funding-pu]] · [[2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro]]
+**Related:** [[2026-09-03-university-of-washington-allen-institute-and-fred-hutch-laun]] · [[2026-09-04-university-of-washington-allen-institute-and-fred-hutch-laun]] · [[2026-09-03-new-allen-institute-university-of-washington-and-fred-hutch]] · [[2026-07-22-doe-genesis-mission-launches-broad-ai-for-science-funding-pu]] · [[2026-10-11-zuckerberg-biohub-partners-with-doe-and-nih-on-1-8b-biologic]]
 <!-- graph:end -->

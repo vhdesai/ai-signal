@@ -20,12 +20,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-08-10-dyna-robotics-introduces-dyna-2-a-world-action-model-pre-tra
-- 2026-09-23-black-forest-labs-debuts-flux-3-action-an-open-weights-robot
-- 2026-06-23-bytedance-unveils-seedance-2-5-video-generation-model
+dedupe_status: duplicate
+canonical_article_id: 2026-12-15-genmo-s-mochi-2-is-a-45b-parameter-world-model-that-both-sim
+related_article_ids: []
 embedding_id: 2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as
 event_name: ''
 ---
@@ -39,5 +36,5 @@ Genmo introduced Mochi 2, a 45-billion-parameter sparse mixture-of-experts world
 
 **Entities:** [[ByteDance]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-10-dyna-robotics-introduces-dyna-2-a-world-action-model-pre-tra]] · [[2026-09-23-black-forest-labs-debuts-flux-3-action-an-open-weights-robot]] · [[2026-06-23-bytedance-unveils-seedance-2-5-video-generation-model]]
+**Canonical:** [[2026-12-15-genmo-s-mochi-2-is-a-45b-parameter-world-model-that-both-sim]]
 <!-- graph:end -->

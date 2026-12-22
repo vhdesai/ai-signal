@@ -3,14 +3,14 @@ article_id: 2026-05-19-gemini-spark-google-s-24-7-personal-ai-agent-launching-ne
 title: 'Gemini Spark: Google''s 24/7 personal AI agent, launching next week'
 date: '2026-05-19'
 source: OnMSFT · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://onmsft.com/news/google-reveals-gemini-spark-ai-agent-neural-expressive-design-and-android-halo-at-i-o-2026/
+url_canonical: https://onmsft.com/news/google-reveals-gemini-spark-ai-agent-neural-expressive-design-and-android-halo-at-i-o-2026/
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: a4c435c8354e23b49e26dd655bcfdd86c22f4a6e35580864313121ed72b3fd52
 normalized_title_hash: c01af8ec0b3dce4f
-canonical_url_hash: ''
+canonical_url_hash: 762a2a7fef8eef5d
 tags:
 - Hot
 - New

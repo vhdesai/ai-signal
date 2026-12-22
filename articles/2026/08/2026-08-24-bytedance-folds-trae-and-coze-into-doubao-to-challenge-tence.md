@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-08-24-bytedance-folds-ai-tools-into-doubao-super-app-to-fight-tenc
 - 2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending
 - 2026-05-18-china-s-ai-self-correction-bytedance-cuts-30-of-doubao-proje
-- 2026-07-05-bytedance-and-alibaba-pull-ai-companion-features-ahead-of-ch
+- 2026-09-30-tencent-s-workbuddy-tops-10m-mau-as-china-s-office-ai-race-c
 embedding_id: 2026-08-24-bytedance-folds-trae-and-coze-into-doubao-to-challenge-tence
 event_name: ''
 ---
@@ -41,5 +41,5 @@ ByteDance is consolidating its Trae coding platform and Coze agent-building tool
 
 **Entities:** [[ByteDance]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-08-25-bytedance-launches-doubao-work-a-unified-office-ai-suitenew]] · [[2026-08-24-bytedance-folds-ai-tools-into-doubao-super-app-to-fight-tenc]] · [[2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending]] · [[2026-05-18-china-s-ai-self-correction-bytedance-cuts-30-of-doubao-proje]] · [[2026-07-05-bytedance-and-alibaba-pull-ai-companion-features-ahead-of-ch]]
+**Related:** [[2026-08-25-bytedance-launches-doubao-work-a-unified-office-ai-suitenew]] · [[2026-08-24-bytedance-folds-ai-tools-into-doubao-super-app-to-fight-tenc]] · [[2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending]] · [[2026-05-18-china-s-ai-self-correction-bytedance-cuts-30-of-doubao-proje]] · [[2026-09-30-tencent-s-workbuddy-tops-10m-mau-as-china-s-office-ai-race-c]]
 <!-- graph:end -->

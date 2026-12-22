@@ -43,7 +43,7 @@ related_article_ids:
 - 2026-08-17-no-new-peer-reviewed-research-published-in-the-24-hour-windo
 - 2026-08-22-rare-book-sales-are-booming-they-re-getting-sliced-up-and-fe
 - 2026-07-12-academic-and-official-research-blogs-were-quiet-during-the-s
-- 2026-07-05-demand-signals-hold-as-china-presses-on-science-and-washingt
+- 2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris
 embedding_id: 2026-08-22-saturday-coverage-ai-content-demand-strains-the-rare-book-ma
 event_name: ''
 ---
@@ -57,5 +57,5 @@ The only source publishing dated content on Saturday, August 22 carried media co
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-08-17-no-new-peer-reviewed-research-published-in-the-24-hour-windo]] · [[2026-08-22-rare-book-sales-are-booming-they-re-getting-sliced-up-and-fe]] · [[2026-07-12-academic-and-official-research-blogs-were-quiet-during-the-s]] · [[2026-07-05-demand-signals-hold-as-china-presses-on-science-and-washingt]]
+**Related:** [[2026-08-17-no-new-peer-reviewed-research-published-in-the-24-hour-windo]] · [[2026-08-22-rare-book-sales-are-booming-they-re-getting-sliced-up-and-fe]] · [[2026-07-12-academic-and-official-research-blogs-were-quiet-during-the-s]] · [[2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris]]
 <!-- graph:end -->

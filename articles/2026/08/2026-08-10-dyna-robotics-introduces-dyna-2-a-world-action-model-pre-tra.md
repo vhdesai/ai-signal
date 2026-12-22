@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-08-10-dyna-robotics-unveils-dyna-2-claiming-the-first-scaling-law
 - 2026-08-10-dyna-robotics-trains-dyna-2-on-a-million-hours-of-human-vide
 - 2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as
-- 2026-05-12-world-action-models-wams-survey-of-embodied-ai-s-next-fronti
+- 2026-11-09-nvidia-opens-gr00t-2-a-world-action-model-for-dexterous-robo
 embedding_id: 2026-08-10-dyna-robotics-introduces-dyna-2-a-world-action-model-pre-tra
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Dyna Robotics announced Dyna-2, a world-action model trained to predict both vis
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-13-dyna-robotics-introduces-dyna-2-a-world-action-model-trained]] · [[2026-08-10-dyna-robotics-unveils-dyna-2-claiming-the-first-scaling-law]] · [[2026-08-10-dyna-robotics-trains-dyna-2-on-a-million-hours-of-human-vide]] · [[2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as]] · [[2026-05-12-world-action-models-wams-survey-of-embodied-ai-s-next-fronti]]
+**Related:** [[2026-08-13-dyna-robotics-introduces-dyna-2-a-world-action-model-trained]] · [[2026-08-10-dyna-robotics-unveils-dyna-2-claiming-the-first-scaling-law]] · [[2026-08-10-dyna-robotics-trains-dyna-2-on-a-million-hours-of-human-vide]] · [[2026-12-15-genmo-s-mochi-2-world-model-simulates-and-controls-robots-as]] · [[2026-11-09-nvidia-opens-gr00t-2-a-world-action-model-for-dexterous-robo]]
 <!-- graph:end -->

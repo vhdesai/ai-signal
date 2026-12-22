@@ -21,9 +21,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-openrouter-82-of-tokens-now-go-to-models-less-than-three-mon
 - 2026-12-09-openrouter-report-finds-open-weight-models-now-carry-78-of-i
 - 2026-05-25-chinese-models-cross-60-of-all-openrouter-usage
-- 2026-08-12-openai-enterprise-report-codex-now-drives-64-of-enterprise-t
 embedding_id: 2026-09-26-chinese-model-providers-take-majority-token-share-on-major-d
 event_name: ''
 ---
@@ -36,5 +36,5 @@ CNBC reports Chinese-origin models reached 57–67% of tokens routed through Ope
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-09-openrouter-report-finds-open-weight-models-now-carry-78-of-i]] · [[2026-05-25-chinese-models-cross-60-of-all-openrouter-usage]] · [[2026-08-12-openai-enterprise-report-codex-now-drives-64-of-enterprise-t]]
+**Related:** [[2026-12-13-openrouter-82-of-tokens-now-go-to-models-less-than-three-mon]] · [[2026-12-09-openrouter-report-finds-open-weight-models-now-carry-78-of-i]] · [[2026-05-25-chinese-models-cross-60-of-all-openrouter-usage]]
 <!-- graph:end -->

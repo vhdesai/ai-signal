@@ -4,14 +4,14 @@ title: 'Anthropic Publishes Alignment Update: Claude Trained Against Manipulativ
   Self-Preservation'
 date: '2026-05-09'
 source: Android Headlines
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.androidheadlines.com/2026/05/anthropic-claude-ai-alignment-blackmail-fix.html
+url_canonical: https://www.androidheadlines.com/2026/05/anthropic-claude-ai-alignment-blackmail-fix.html
+url_status: found
 digest_source: digests\raw\2026-05-10_071033_Inbox_Daily AI News Digest – May 10,
   2026.md
 content_hash: c84f49e3ee77618a8753ef2face2b5040cece0607ecfb8398e1c2517508a1739
 normalized_title_hash: 16812414df411124
-canonical_url_hash: ''
+canonical_url_hash: d638261bece008fd
 tags: []
 entities:
 - Anthropic

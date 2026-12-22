@@ -20,7 +20,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-03-meta-releases-muse-spark-1-3-as-agent-inference-economics-ti
+canonical_article_id: 2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c
 related_article_ids: []
 embedding_id: 2026-09-03-meta-releases-muse-spark-1-3-with-20-fewer-tool-calls-and-25
 event_name: ''
@@ -35,5 +35,5 @@ Meta rolled out Muse Spark 1.3 across Muse Code and its Model API, an agentic co
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Canonical:** [[2026-09-03-meta-releases-muse-spark-1-3-as-agent-inference-economics-ti]]
+**Canonical:** [[2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c]]
 <!-- graph:end -->

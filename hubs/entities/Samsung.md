@@ -1,29 +1,37 @@
 ---
 type: entity-hub
 hub: Samsung
-member_count: 110
+member_count: 116
 ---
 
 # Samsung
 
-> Auto-generated entity hub. 110 connected article(s).
+> Auto-generated entity hub. 116 connected article(s).
 
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an|China’s AI giants try to shrink memory deals with Samsung and SK Hynix as US chip curbs bite]]
+- `2026-12-17` [[2026-12-17-china-alibaba-bytedance-and-tencent-seek-to-cut-memory-contr|China: Alibaba, ByteDance and Tencent seek to cut memory contracts; Hygon unveils a challenger to Nvidia's GB300]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
 - `2026-12-17` [[2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c|Alibaba, Tencent and ByteDance seek to cut multiyear memory commitments with Samsung and SK hynix]]
+- `2026-12-13` [[2026-12-13-samsung-invests-200-million-in-korean-ai-chipmaker-rebellion|Samsung Invests $200 Million in Korean AI Chipmaker Rebellions]]
 - `2026-12-10` [[2026-12-10-google-s-gemini-powered-intelligent-eyewear-goes-on-sale-thr|Google’s Gemini-Powered Intelligent Eyewear Goes on Sale Through Warby Parker and Gentle Monster]]
+- `2026-12-10` [[2026-12-10-google-s-gemini-powered-intelligent-eyewear-goes-on-sale-tak|Google’s Gemini-Powered Intelligent Eyewear Goes On Sale, Taking Aim at Meta]]
 - `2026-12-10` [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa|Consumer AI goes physical: Google's Gemini eyewear goes on sale as Meta's Muse reaches 10 million users]]
 - `2026-12-09` [[2026-12-09-world-mechanics-launches-with-30-million-from-a16z-to-build|World Mechanics Launches With $30 Million From a16z to Build Interpretability for Physical-World AI]]
+- `2026-12-09` [[2026-12-09-samsung-signs-14-5-billion-deal-for-ai-data-center-cooling-f|Samsung Signs $14.5 Billion Deal for AI Data-Center Cooling Firm Modexus]]
 - `2026-12-08` [[2026-12-08-samsung-agrees-to-buy-data-center-cooling-maker-modexus-for|Samsung Agrees to Buy Data Center Cooling Maker Modexus for $14.5 Billion, Its Largest Acquisition Ever]]
 - `2026-12-08` [[2026-12-08-neocloud-funding-splits-blackstone-and-coatue-pass-on-lambda|Neocloud funding splits: Blackstone and Coatue pass on Lambda as CoreWeave locks in 2027 capital]]
 - `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
 - `2026-12-07` [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut|The AI compute market splits: neocloud spending forecast cut 40% while large GPU clusters command a premium]]
+- `2026-12-07` [[2026-12-07-samsung-nears-a-roughly-15-billion-deal-for-data-center-cool|Samsung Nears a Roughly $15 Billion Deal for Data-Center Cooling Firm Modexus]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
 - `2026-11-19` [[2026-11-19-anthropic-s-record-nasdaq-debut-collides-with-a-deepening-ai|Anthropic's record Nasdaq debut collides with a deepening AI selloff]]
 - `2026-11-16` [[2026-11-16-nvidia-s-open-checkbook-era-is-ending-as-its-slump-rattles-a|Nvidia's open-checkbook era is ending as its slump rattles Asia's chipmakers and lifts equal-weight funds]]
+- `2026-11-12` [[2026-11-12-google-returns-to-smart-glasses-with-395-intelligent-eyewear|Google Returns to Smart Glasses With $395 Intelligent Eyewear]]
+- `2026-11-11` [[2026-11-11-cornell-s-echomotion-uses-ultrasound-and-ai-to-track-full-bo|Cornell's EchoMotion Uses Ultrasound and AI to Track Full-Body Movement From a Smartwatch]]
 - `2026-10-13` [[2026-10-13-asian-memory-chip-stocks-sell-off-despite-ai-demand|Asian memory-chip stocks sell off despite AI demand]]
 - `2026-09-29` [[2026-09-29-mistral-ceo-u-s-ai-safety-debate-is-a-cover-for-the-negligen|Mistral CEO: U.S. AI Safety Debate Is “a Cover for the Negligence of Some of Our Competitors”]]
 - `2026-09-24` [[2026-09-24-micron-ends-2gb-gddr7-production-narrowing-an-already-tight|Micron ends 2GB GDDR7 production, narrowing an already tight memory market]]
+- `2026-09-23` [[2026-09-23-mistral-acquires-pimento-to-advance-conversational-ai|Mistral acquires Pimento to advance conversational AI]]
 - `2026-09-21` [[2026-09-21-kairos-power-secures-up-to-100m-from-samsung-c-t-for-its-fir|Kairos Power Secures up to $100M from Samsung C&T for Its First Reactor, with Google as Offtaker]]
 - `2026-09-20` [[2026-09-20-global-chip-market-projected-to-exceed-1-6-trillion-this-yea|Global Chip Market Projected to Exceed $1.6 Trillion This Year Despite AI Slowdown Talk]]
 - `2026-09-20` [[2026-09-20-china-s-cxmt-unveils-g5-memory-platform-claiming-quantum-lea|China's CXMT unveils G5 memory platform, claiming "quantum leap" density gains]]
@@ -33,6 +41,7 @@ member_count: 110
 - `2026-09-10` [[2026-09-10-mistral-partners-with-cloudera-on-sovereign-enterprise-ai-ne|Mistral partners with Cloudera on sovereign enterprise AI; new €21B valuation caps €3B Samsung-led round]]
 - `2026-09-09` [[2026-09-09-us-government-accuses-six-chinese-ai-firms-of-large-scale-mo|US government accuses six Chinese AI firms of large-scale model distillation]]
 - `2026-09-08` [[2026-09-08-mistral-raises-3b-at-24b-valuation-in-a-samsung-led-series-d|Mistral raises €3B at ~$24B valuation in a Samsung-led Series D]]
+- `2026-09-06` [[2026-09-06-mistral-reportedly-raises-3b-round-with-samsung-nvidia-and-s|Mistral reportedly raises €3B round with Samsung, Nvidia, and Scaleup Fund]]
 - `2026-09-06` [[2026-09-06-mistral-reportedly-closes-3b-round-with-samsung-nvidia-and-s|Mistral reportedly closes €3B round with Samsung, Nvidia, and Scaleup Fund]]
 - `2026-08-31` [[2026-08-31-china-s-cxmt-makes-a-breakthrough-in-advanced-high-bandwidth|China's CXMT makes a breakthrough in advanced high-bandwidth memory chips]]
 - `2026-08-31` [[2026-08-31-china-s-cxmt-makes-breakthrough-in-advanced-high-bandwidth-m|China's CXMT Makes Breakthrough in Advanced High-Bandwidth Memory Chips]]
@@ -46,7 +55,6 @@ member_count: 110
 - `2026-08-14` [[2026-08-14-samsung-s-xmae-and-himae-show-foundation-model-approaches-fo|Samsung's xMAE and HiMAE show foundation-model approaches for biosignal analysis]]
 - `2026-08-14` [[2026-08-14-samsung-health-ai-models-analyze-wearable-biosignal-data-on|Samsung health AI models analyze wearable biosignal data on-device]]
 - `2026-08-05` [[2026-08-05-anthropic-is-hiring-a-custom-ai-chip-design-team|Anthropic is hiring a custom AI chip design team]]
-- `2026-08-01` [[2026-08-01-infrastructure-over-hype-record-ai-capex-a-memory-crunch-and|Infrastructure Over Hype: Record AI Capex, a Memory Crunch, and a Safety Reckoning]]
 - `2026-07-31` [[2026-07-31-samsung-and-sk-hynix-post-record-profits-as-ai-memory-demand|Samsung and SK hynix post record profits as AI memory demand surges]]
 - `2026-07-30` [[2026-07-30-samsung-posts-record-profit-up-1-814-year-over-year-on-ai-me|Samsung posts record profit, up 1,814% year-over-year, on AI memory demand]]
 - `2026-07-30` [[2026-07-30-samsung-posts-record-profit-as-hbm-and-ai-memory-demand-surg|Samsung Posts Record Profit as HBM and AI Memory Demand Surges]]
@@ -70,7 +78,6 @@ member_count: 110
 - `2026-07-13` [[2026-07-13-samsung-pulls-first-yongin-fab-forward-to-2029-to-chase-ai-m|Samsung Pulls First Yongin Fab Forward to 2029 to Chase AI Memory Demand]]
 - `2026-07-13` [[2026-07-13-semiconductors-samsung-capacity|SEMICONDUCTORS SAMSUNG CAPACITY]]
 - `2026-07-13` [[2026-07-13-capital-and-governance-outran-the-model-race-four-multi-bill|Capital and governance outran the model race. Four multi-billion-dollar infrastructure commitments — Meta, Intel, Samsung, TSMC — landed in one day. 200+ economists (15 Nobel laureates) warned on AI labor disruption, Xi will keynote next week's World AI Conference, and a security teardown found xAI's Grok CLI uploads entire repos including secrets. Nine items follow.]]
-- `2026-07-12` [[2026-07-12-july-13-2026|July 13, 2026]]
 - `2026-07-10` [[2026-07-10-u-s-officials-urge-ai-memory-suppliers-to-build-domestic-fab|U.S. officials urge AI memory suppliers to build domestic fabs]]
 - `2026-07-10` [[2026-07-10-sk-hynix-raises-26-5b-in-the-largest-ever-foreign-u-s-ipo|SK Hynix raises $26.5B in the largest-ever foreign U.S. IPO]]
 - `2026-07-09` [[2026-07-09-sk-hynix-prices-u-s-listing-at-149-share-and-debuts-on-nasda|SK Hynix prices U.S. listing at $149/share and debuts on Nasdaq]]
@@ -78,7 +85,6 @@ member_count: 110
 - `2026-07-07` [[2026-07-07-samsung-guides-to-record-q2-operating-profit-on-ai-memory-de|Samsung guides to record Q2 operating profit on AI-memory demand — but shares fall]]
 - `2026-07-07` [[2026-07-07-samsung-expects-1-800-operating-profit-leap-on-ai-boom|Samsung expects 1,800% operating profit leap on AI boom]]
 - `2026-07-07` [[2026-07-07-samsung-guides-to-record-q2-profit-on-ai-memory-demand-but-s|Samsung Guides to Record Q2 Profit on AI-Memory Demand — But Shares Fall]]
-- `2026-07-07` [[2026-07-07-cost-compute-and-consolidation-set-the-tone|Cost, Compute, and Consolidation Set the Tone]]
 - `2026-07-06` [[2026-07-06-sk-hynix-s-record-29b-nasdaq-listing-is-this-week-s-test-of|SK Hynix's record ~$29B Nasdaq listing is this week's test of AI investor appetite]]
 - `2026-07-06` [[2026-07-06-sk-hynix-launches-28b-us-share-sale-on-ai-memory-demand|SK Hynix Launches ~$28B US Share Sale on AI-Memory Demand]]
 - `2026-07-05` [[2026-07-05-sk-hynix-s-record-29b-nasdaq-listing-tests-ai-investor-appet|SK Hynix's Record ~$29B Nasdaq Listing Tests AI Investor Appetite]]

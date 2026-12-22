@@ -8,7 +8,7 @@ url_canonical: https://www.foxbusiness.com/technology/openai-unveils-chatgpt-wor
 url_status: ok
 digest_source: digests\raw\2026-07-10_082135_Inbox_Fw Daily AI News Digest - July
   10, 2026.md
-content_hash: 0bf2317f4bf7920d370cb40feaca5024ad77053c4a534e422d907dc92138b66c
+content_hash: c15b831e303764ef77ae964ef842e5d6efdb5b60514b90ddb576feb3303994eb
 normalized_title_hash: 83296e588c5e6d42
 canonical_url_hash: fb24611c6a121911
 tags: []
@@ -29,7 +29,7 @@ event_name: ''
 
 # OpenAI introduces ChatGPT Work, merging Codex into an enterprise agent platform
 
-OpenAI unveiled ChatGPT Work, a GPT-5.6/Codex-powered platform for multi-hour workflows across workplace apps. It connects through a Unified Plugins Directory with Slack, Teams, Google Drive, SharePoint, and Salesforce, and bundles Chat, Work, Codex, and hosted Sites into the desktop app. The move pushes OpenAI toward an enterprise super-app spanning writing, coding, research, and automation. HOT GOVERNANCE
+OpenAI unveiled ChatGPT Work, a GPT-5.6/Codex-powered platform for multi-hour workflows across workplace apps. It connects through a Unified Plugins Directory with Slack, Teams, Google Drive, SharePoint, and Salesforce, and bundles Chat, Work, Codex, and hosted Sites into the desktop app. The move pushes OpenAI toward an enterprise super-app spanning writing, coding, research, and automation. GOVERNANCE
 
 <!-- graph:start -->
 ## Connections

@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio
 - 2026-12-08-white-house-super-intelligence-task-force-summons-bank-and-t
+- 2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa
 - 2026-05-21-palantir-targets-new-defense-analytics-contract-q1-u-s-gov-r
 embedding_id: 2026-12-11-palantir-executive-s-nomination-to-lead-top-federal-cybersec
 event_name: ''
@@ -37,5 +38,5 @@ The nomination of Palantir Technologies executive Michael LoSapio to lead the to
 
 **Entities:** [[Palantir]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio]] · [[2026-12-08-white-house-super-intelligence-task-force-summons-bank-and-t]] · [[2026-05-21-palantir-targets-new-defense-analytics-contract-q1-u-s-gov-r]]
+**Related:** [[2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio]] · [[2026-12-08-white-house-super-intelligence-task-force-summons-bank-and-t]] · [[2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa]] · [[2026-05-21-palantir-targets-new-defense-analytics-contract-q1-u-s-gov-r]]
 <!-- graph:end -->

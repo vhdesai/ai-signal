@@ -2,7 +2,7 @@
 article_id: 2026-05-22-github-supply-chain-attack-compromises-500-packages
 title: GitHub supply-chain attack compromises 500+ packages
 date: '2026-05-22'
-source: 'Source: AIToolsRecap / industry incident roundup'
+source: AIToolsRecap / industry incident roundup
 url_original: null
 url_canonical: null
 url_status: missing

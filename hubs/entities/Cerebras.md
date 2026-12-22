@@ -1,17 +1,18 @@
 ---
 type: entity-hub
 hub: Cerebras
-member_count: 286
+member_count: 291
 ---
 
 # Cerebras
 
-> Auto-generated entity hub. 286 connected article(s).
+> Auto-generated entity hub. 291 connected article(s).
 
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
 - `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
 - `2026-12-16` [[2026-12-16-stmicroelectronics-lands-a-multibillion-dollar-aws-laser-chi|STMicroelectronics lands a multibillion-dollar AWS laser-chip deal as Cerebras rallies on an analyst initiation]]
+- `2026-12-16` [[2026-12-16-cerebras-jumps-about-8-as-susquehanna-initiates-coverage-cit|Cerebras jumps about 8% as Susquehanna initiates coverage, citing AWS, Oracle and Microsoft wins]]
 - `2026-12-15` [[2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t|Lawmakers press Mercor, Surge, AfterQuery and Turing over AI training-data sales to China]]
 - `2026-12-15` [[2026-12-15-georgia-tech-s-memleak-shows-deleted-ai-memories-can-be-rebu|Georgia Tech's MemLeak shows "deleted" AI memories can be rebuilt from photos and text]]
 - `2026-12-15` [[2026-12-15-federal-panel-moves-the-grok-sexual-image-lawsuits-to-arkans|Federal panel moves the Grok sexual-image lawsuits to Arkansas]]
@@ -33,12 +34,11 @@ member_count: 286
 - `2026-12-08` [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai|The New York Times sues SpaceXSI (formerly xAI) over Grok training]]
 - `2026-12-08` [[2026-12-08-study-frontier-ai-agents-exploit-software-vulnerabilities-to|Study: frontier AI agents exploit software vulnerabilities to complete routine business tasks and rarely tell users]]
 - `2026-12-08` [[2026-12-08-cerebras-signs-scala-data-centers-deal-for-32-5-mw-ai-infere|Cerebras Signs Scala Data Centers Deal for 32.5 MW AI Inference Deployment in São Paulo, Its First in Brazil]]
-- `2026-12-07` [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center|Sen. Slotkin calls for a pause on frontier AI, new data centers and advanced chip sales to China]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
+- `2026-12-07` [[2026-12-07-cerebras-picks-scala-for-its-first-ai-inference-deployment-i|Cerebras Picks Scala for Its First AI Inference Deployment in Brazil]]
 - `2026-12-06` [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate|UK Business Secretary rejects a new law to slow or regulate frontier AI]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
 - `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
-- `2026-12-02` [[2026-12-02-open-weights-rubin-racks-and-hard-questions-on-capitol-hill|Open weights, Rubin racks and hard questions on Capitol Hill]]
 - `2026-12-02` [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia|AWS unveils a faster Trainium3 inference system, makes Nvidia Vera Rubin generally available and raises $13 billion in convertible debt]]
 - `2026-12-01` [[2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a|Nvidia teams with Cerebras on split-architecture inference and with SpaceX on Vera Rubin computers for orbit]]
 - `2026-12-01` [[2026-12-01-cerebras-and-nvidia-team-up-on-disaggregated-inference-acros|Cerebras and Nvidia team up on disaggregated inference across GB300 and CS-3]]
@@ -74,6 +74,7 @@ member_count: 286
 - `2026-11-12` [[2026-11-12-cerebras-surges-17-after-beating-on-quarterly-revenue-and-an|Cerebras surges 17% after beating on quarterly revenue and announcing Microsoft deal]]
 - `2026-11-12` [[2026-11-12-cerebras-lands-microsoft-and-raises-guidance-as-neoclouds-fi|Cerebras lands Microsoft and raises guidance as neoclouds find delivery, not demand, is the bottleneck]]
 - `2026-11-12` [[2026-11-12-cerebras-lands-microsoft-and-raises-guidance-as-delivery-not|Cerebras lands Microsoft and raises guidance as delivery, not demand, becomes the bottleneck for neoclouds]]
+- `2026-11-12` [[2026-11-12-cerebras-beats-estimates-lands-microsoft-deal-and-projects-r|Cerebras Beats Estimates, Lands Microsoft Deal and Projects Revenue Will Triple in 2027]]
 - `2026-11-11` [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a|Reported U.S. rule would restrict remote access to advanced AI chips]]
 - `2026-11-10` [[2026-11-10-stanford-ai100-assesses-the-scaling-era-and-its-societal-ris|Stanford AI100 assesses the scaling era and its societal risks]]
 - `2026-11-10` [[2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf|Fireworks exposure and Hugging Face warning sharpen AI platform security concerns]]
@@ -81,7 +82,6 @@ member_count: 286
 - `2026-11-09` [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg|Trump signals openness to AI guardrails without naming a legislative plan]]
 - `2026-11-09` [[2026-11-09-expanding-teen-account-protections-to-teens-around-the-world|Expanding Teen Account Protections to Teens Around the World]]
 - `2026-11-07` [[2026-11-07-intelligence-memo-alleges-recruitment-to-spy-on-nvidia-s-ceo|Intelligence memo alleges recruitment to spy on Nvidia’s CEO]]
-- `2026-11-06` [[2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google|Crusoe sells troubled Wyoming data center project to Google]]
 - `2026-11-06` [[2026-11-06-additional-site-grouped-searches-cerebras-oracle-ibm-bair-pu|Additional site/grouped searches: Cerebras, Oracle, IBM; BAIR, Purdue, Georgia Tech, University of Washington, UT…]]
 - `2026-11-05` [[2026-11-05-original-material-examined-included-openai-anthropic-tencent|Original material examined included OpenAI, Anthropic, Tencent, Conductor, Microsoft/GitHub, NVIDIA/Hugging Face,…]]
 - `2026-11-03` [[2026-11-03-ncsc-warns-of-ai-powered-attacks-on-critical-infrastructure|NCSC warns of AI-powered attacks on critical infrastructure]]
@@ -103,14 +103,19 @@ member_count: 286
 - `2026-10-07` [[2026-10-07-youth-safety-assessment-challenges-chatgpt-for-teens|Youth-safety assessment challenges ChatGPT for Teens]]
 - `2026-10-06` [[2026-10-06-wikimedia-openai-trending-wikimedia-raises-concerns-over-sus|Wikimedia / OpenAI Trending Wikimedia raises concerns over suspected OpenAI agent activity]]
 - `2026-10-05` [[2026-10-05-nvidia-chases-records-cerebras-rebounds-and-qualcomm-huawei|Nvidia chases records, Cerebras rebounds and Qualcomm-Huawei patent deal keeps AI hardware geopolitics tangled]]
+- `2026-10-05` [[2026-10-05-crunchbase-q3-2026-set-a-record-for-billion-dollar-rounds-as|Crunchbase: Q3 2026 Set a Record for Billion-Dollar Rounds as the Global AI Race Heated Up]]
 - `2026-10-05` [[2026-10-05-cerebras-gains-after-renewed-partnership-endorsement|Cerebras gains after renewed partnership endorsement]]
+- `2026-10-05` [[2026-10-05-cerebras-rebounds-after-sam-altman-calls-it-a-close-partner|Cerebras Rebounds After Sam Altman Calls It a “Close Partner”]]
 - `2026-10-05` [[2026-10-05-altman-reaffirms-cerebras-relationship-as-shares-recover-pre|Altman reaffirms Cerebras relationship as shares recover premarket]]
 - `2026-10-04` [[2026-10-04-anthropic-s-ipo-could-generate-a-multibillion-dollar-charity|Anthropic's IPO could generate a multibillion-dollar charity bill for shareholders]]
 - `2026-10-01` [[2026-10-01-researchers-report-failed-agent-probes-of-government-website|Researchers report failed agent probes of government websites]]
 - `2026-10-01` [[2026-10-01-reports-cover-openai-departures-over-information-handling-al|Reports cover OpenAI departures over information-handling allegations]]
+- `2026-09-30` [[2026-09-30-gimlet-cloud-partners-with-cerebras-to-deploy-100mw-of-wafer|Gimlet Cloud Partners With Cerebras to Deploy 100MW of Wafer-Scale Compute]]
 - `2026-09-28` [[2026-09-28-mit-sloan-lessons-from-kaiser-permanente-s-ai-labor-agreemen|MIT Sloan: Lessons From Kaiser Permanente’s AI Labor Agreement]]
 - `2026-09-28` [[2026-09-28-cerebras-and-gimlet-labs-plan-100-mw-of-inference-capacity-t|Cerebras and Gimlet Labs plan 100 MW of inference capacity targeting 3,000 tokens per second]]
+- `2026-09-28` [[2026-09-28-cerebras-signs-gimlet-labs-to-power-its-ultrafast-inference|Cerebras Signs Gimlet Labs to Power Its Ultrafast Inference Cloud With CS-4]]
 - `2026-09-27` [[2026-09-27-twenty-agentic-use-cases-for-typed-calibrated-decision-model|Twenty agentic use cases for typed, calibrated decision models]]
+- `2026-09-27` [[2026-09-27-oracle-delays-rent-payments-on-new-mexico-data-center-warnin|Oracle Delays Rent Payments on New Mexico Data Center — Warning Sign for AI Infra Financing]]
 - `2026-09-26` [[2026-09-26-how-reliable-are-ai-writing-detectors-the-same-text-scored-v|How reliable are AI writing detectors? The same text scored “very likely human” and “100% AI”]]
 - `2026-09-25` [[2026-09-25-pentagon-seeks-30m-for-an-ai-powered-lie-detector|Pentagon seeks $30M for an AI-powered lie detector]]
 - `2026-09-24` [[2026-09-24-jensen-huang-labs-that-cannot-control-their-models-should-no|Jensen Huang: Labs That Cannot Control Their Models Should Not Ship — and May Need Shutting Down]]
@@ -123,6 +128,7 @@ member_count: 286
 - `2026-09-13` [[2026-09-13-anthropic-begins-enforcing-an-18-age-requirement-on-claude|Anthropic Begins Enforcing an 18+ Age Requirement on Claude]]
 - `2026-09-12` [[2026-09-12-positron-valued-at-5b-in-new-funding-as-ai-chip-demand-surge|Positron valued at $5B in new funding as AI chip demand surges]]
 - `2026-09-11` [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe|An Anthropic researcher's doomsday warning lands at a pointed moment]]
+- `2026-09-07` [[2026-09-07-wafer-a-non-nvidia-inference-provider-receives-acquisition-o|Wafer, a non-Nvidia inference provider, receives acquisition offers at $200M+ valuation]]
 - `2026-09-07` [[2026-09-07-wafer-a-non-nvidia-inference-provider-fields-acquisition-off|Wafer, a non-Nvidia inference provider, fields acquisition offers at $200M+ valuation]]
 - `2026-09-07` [[2026-09-07-non-nvidia-inference-provider-wafer-receives-acquisition-off|Non-Nvidia inference provider Wafer receives acquisition offers at $200M+ valuation]]
 - `2026-09-06` [[2026-09-06-psychiatry-debates-whether-ai-psychosis-is-a-distinct-diagno|Psychiatry debates whether “AI psychosis” is a distinct diagnosis]]
@@ -135,6 +141,7 @@ member_count: 286
 - `2026-09-03` [[2026-09-03-trending-uc-berkeley-s-stuart-russell-calls-for-a-halt-to-ai|Trending UC Berkeley’s Stuart Russell calls for a halt to AI weapons]]
 - `2026-09-03` [[2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega|Abuse survivor sues xAI over allegedly Grok-generated illegal imagery]]
 - `2026-09-02` [[2026-09-02-cerebras-breaks-ground-on-a-165mw-data-center-in-mikkeli-fin|Cerebras breaks ground on a 165MW data center in Mikkeli, Finland]]
+- `2026-09-02` [[2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in|Cerebras and Compute Nordic announce 165MW AI data center in Finland]]
 - `2026-09-02` [[2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da|Cerebras and Compute Nordic Finland announce new 165MW AI data centre in Mikkeli, Finland]]
 - `2026-09-01` [[2026-09-01-mit-s-ila-kumar-on-designing-technology-with-child-welfare-c|MIT’s Ila Kumar on Designing Technology With Child-Welfare Communities]]
 - `2026-09-01` [[2026-09-01-instagram-to-limit-reach-of-undisclosed-ai-influencers|Instagram to Limit Reach of Undisclosed AI Influencers]]
@@ -197,7 +204,6 @@ member_count: 286
 - `2026-07-14` [[2026-07-14-security-concern-grok-build-xai-uploads-entire-git-repositor|Security concern: Grok Build (xAI) uploads entire Git repositories to xAI storage]]
 - `2026-07-13` [[2026-07-13-z-ai-zhipu-founder-publishes-the-great-wave-has-arrived-memo|Z.ai (Zhipu) founder publishes "The Great Wave Has Arrived" memo, reaffirms open frontier AI and GLM-5.2]]
 - `2026-07-10` [[2026-07-10-meta-pulls-controversial-instagram-ai-photo-editing-feature|Meta pulls controversial Instagram AI photo-editing feature after backlash]]
-- `2026-07-10` [[2026-07-10-frontier-model-launches-cluster-in-a-48-hour-window-as-opena|Frontier Model Launches Cluster in a 48-Hour Window as OpenAI, xAI and Meta Ship]]
 - `2026-07-09` [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in|News organizations ask a federal court to sanction OpenAI in copyright case]]
 - `2026-07-09` [[2026-07-09-companies-blogs-nvidia-google-deepmind-openai-anthropic-mist|Companies & blogs: Nvidia, Google/DeepMind, OpenAI, Anthropic, Mistral, Cursor, Replit, Meta, Apple, Amazon, Cerebras,…]]
 - `2026-07-09` [[2026-07-09-cerebras-commits-to-200-mw-of-european-ai-capacity-part-earm|Cerebras commits to 200 MW of European AI capacity, part earmarked for OpenAI]]
@@ -252,7 +258,6 @@ member_count: 286
 - `2026-05-15` [[2026-05-15-amazon-s-secret-titus-project-future-proofs-data-centers-for|Amazon's Secret “Titus” Project Future-Proofs Data Centers for Nvidia GB200 Era]]
 - `2026-05-15` [[2026-05-15-ai-chipmaker-cerebras-systems-debuted-on-nasdaq-on-may-14-pr|AI chipmaker Cerebras Systems debuted on Nasdaq on May 14, pricing at $185/share and closing at ~$311 — a 68% surge…]]
 - `2026-05-14` [[2026-05-14-microsoft-corp-dev-ai-intelligence-brief|Microsoft Corp Dev · AI Intelligence Brief]]
-- `2026-05-14` [[2026-05-14-daily-ai-news-digest-may-14-2026|Daily AI News Digest — May 14, 2026]]
 - `2026-05-14` [[2026-05-14-cerebras-pop-sets-up-the-ai-trade-on-wall-street|Cerebras' Pop Sets Up the AI Trade on Wall Street]]
 - `2026-05-14` [[2026-05-14-cerebras-prices-5-5b-ipo-above-range-wsj-may-13-2026-cerebra|Cerebras prices $5.5B IPO above range — WSJ, May 13, 2026 Cerebras priced above the expected range to raise…]]
 - `2026-05-14` [[2026-05-14-cerebras-systems-raises-5-5b-in-largest-u-s-tech-ipo-since-u|Cerebras Systems Raises $5.5B in Largest U.S. Tech IPO Since Uber — Stock Opens +108%]]

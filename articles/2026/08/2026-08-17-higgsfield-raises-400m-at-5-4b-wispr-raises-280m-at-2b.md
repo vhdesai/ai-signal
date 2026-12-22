@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-08-17-higgsfield-raises-400m-series-b-at-a-5-4b-valuation
 - 2026-08-17-wispr-raises-280m-at-a-2b-valuation-expanding-beyond-dictati
 - 2026-08-17-wispr-raises-280m-at-a-2b-valuation-expanding-beyond-ai-dict
+- 2026-12-07-ai-video-startup-higgsfield-nears-a-15-billion-valuation
 - 2026-08-17-wispr-raises-280m-at-2b-valuation-launches-new-speech-model
-- 2026-08-17-wispr-raises-280m-at-a-2b-valuation-to-expand-beyond-dictati
 embedding_id: 2026-08-17-higgsfield-raises-400m-at-5-4b-wispr-raises-280m-at-2b
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Two product-layer raises signal continued investor appetite beyond infrastructur
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-17-higgsfield-raises-400m-series-b-at-a-5-4b-valuation]] · [[2026-08-17-wispr-raises-280m-at-a-2b-valuation-expanding-beyond-dictati]] · [[2026-08-17-wispr-raises-280m-at-a-2b-valuation-expanding-beyond-ai-dict]] · [[2026-08-17-wispr-raises-280m-at-2b-valuation-launches-new-speech-model]] · [[2026-08-17-wispr-raises-280m-at-a-2b-valuation-to-expand-beyond-dictati]]
+**Related:** [[2026-08-17-higgsfield-raises-400m-series-b-at-a-5-4b-valuation]] · [[2026-08-17-wispr-raises-280m-at-a-2b-valuation-expanding-beyond-dictati]] · [[2026-08-17-wispr-raises-280m-at-a-2b-valuation-expanding-beyond-ai-dict]] · [[2026-12-07-ai-video-startup-higgsfield-nears-a-15-billion-valuation]] · [[2026-08-17-wispr-raises-280m-at-2b-valuation-launches-new-speech-model]]
 <!-- graph:end -->

@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-11-05-meta-bought-conductor-whose-platform-runs-teams-of-coding-ag
 - 2026-08-05-meta-releases-coding-agent-to-compete-with-openai-and-anthro
 - 2026-07-02-meta-restricts-engineers-from-using-claude-code-and-codex
-- 2026-09-24-thursday-september-24-2026
+- 2026-10-06-meta-and-microsoft-reportedly-cut-employee-use-of-claude
 embedding_id: 2026-11-04-coding-agent-arms-race-meta-buys-conductor-as-openai-lands-c
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Meta acquired Conductor, whose platform runs teams of coding agents in parallel 
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-05-meta-bought-conductor-whose-platform-runs-teams-of-coding-ag]] · [[2026-08-05-meta-releases-coding-agent-to-compete-with-openai-and-anthro]] · [[2026-07-02-meta-restricts-engineers-from-using-claude-code-and-codex]] · [[2026-09-24-thursday-september-24-2026]]
+**Related:** [[2026-11-05-meta-bought-conductor-whose-platform-runs-teams-of-coding-ag]] · [[2026-08-05-meta-releases-coding-agent-to-compete-with-openai-and-anthro]] · [[2026-07-02-meta-restricts-engineers-from-using-claude-code-and-codex]] · [[2026-10-06-meta-and-microsoft-reportedly-cut-employee-use-of-claude]]
 <!-- graph:end -->

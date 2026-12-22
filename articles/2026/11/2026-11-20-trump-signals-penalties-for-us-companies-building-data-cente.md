@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-11-20-trump-threatens-tax-on-u-s-companies-building-data-centers-a
 - 2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device
 - 2026-08-31-trump-condemns-communities-opposing-data-centers-ahead-of-mi
+- 2026-11-10-microsoft-lobbies-trump-to-scrap-an-expected-ban-on-chinese
 embedding_id: 2026-11-20-trump-signals-penalties-for-us-companies-building-data-cente
 event_name: ''
 ---
@@ -36,5 +37,5 @@ President Donald Trump said US companies building data centers abroad could face
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-20-trump-threatens-a-tremendous-tax-on-us-companies-that-build]] · [[2026-11-20-trump-threatens-tax-on-u-s-companies-building-data-centers-a]] · [[2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device]] · [[2026-08-31-trump-condemns-communities-opposing-data-centers-ahead-of-mi]]
+**Related:** [[2026-11-20-trump-threatens-a-tremendous-tax-on-us-companies-that-build]] · [[2026-11-20-trump-threatens-tax-on-u-s-companies-building-data-centers-a]] · [[2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device]] · [[2026-08-31-trump-condemns-communities-opposing-data-centers-ahead-of-mi]] · [[2026-11-10-microsoft-lobbies-trump-to-scrap-an-expected-ban-on-chinese]]
 <!-- graph:end -->

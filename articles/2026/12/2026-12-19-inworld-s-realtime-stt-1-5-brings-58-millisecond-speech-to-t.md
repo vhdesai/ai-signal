@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-19-inworld-s-realtime-stt-1-5-delivers-58ms-speech-to-text-for
 - 2026-05-08-openai-on-may-7-released-a-new-suite-of-real-time-audio-mode
 - 2026-05-18-openai-released-three-new-voice-api-models-designed-for-live
 - 2026-07-06-openai-releases-gpt-realtime-2-1-and-gpt-realtime-2-1-mini-v
@@ -36,5 +37,5 @@ Inworld released Realtime STT-1.5, a streaming speech-to-text model for voice ag
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-08-openai-on-may-7-released-a-new-suite-of-real-time-audio-mode]] · [[2026-05-18-openai-released-three-new-voice-api-models-designed-for-live]] · [[2026-07-06-openai-releases-gpt-realtime-2-1-and-gpt-realtime-2-1-mini-v]]
+**Related:** [[2026-12-19-inworld-s-realtime-stt-1-5-delivers-58ms-speech-to-text-for]] · [[2026-05-08-openai-on-may-7-released-a-new-suite-of-real-time-audio-mode]] · [[2026-05-18-openai-released-three-new-voice-api-models-designed-for-live]] · [[2026-07-06-openai-releases-gpt-realtime-2-1-and-gpt-realtime-2-1-mini-v]]
 <!-- graph:end -->

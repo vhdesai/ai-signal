@@ -24,6 +24,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-voice-model-race-meta-opens-muse-realtime-voice-to-developer
 - 2026-09-01-meta-releases-muse-voice-transcribe-collapsing-three-voice-c
 - 2026-09-01-meta-introduces-muse-a-voice-to-transcript-research-model
 embedding_id: 2026-12-17-meta-opens-muse-realtime-voice-to-developers-as-voice-become
@@ -39,5 +40,5 @@ Meta added Muse Realtime Voice, the speech-to-speech model behind its Muse assis
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-01-meta-releases-muse-voice-transcribe-collapsing-three-voice-c]] · [[2026-09-01-meta-introduces-muse-a-voice-to-transcript-research-model]]
+**Related:** [[2026-12-18-voice-model-race-meta-opens-muse-realtime-voice-to-developer]] · [[2026-09-01-meta-releases-muse-voice-transcribe-collapsing-three-voice-c]] · [[2026-09-01-meta-introduces-muse-a-voice-to-transcript-research-model]]
 <!-- graph:end -->

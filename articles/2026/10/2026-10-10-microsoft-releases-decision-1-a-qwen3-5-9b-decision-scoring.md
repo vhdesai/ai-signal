@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-10-microsoft-introduces-microsoft-decision-1-for-fast-structure
+- 2026-10-11-microsoft-decision-1-momentum-continues
 - 2026-10-10-nace-ai-open-sources-drex-1-5-for-option-scoring-rather-than
-- 2026-10-10-nace-ai-open-sources-drex-1-5-a-9b-decision-model-for-agents
-- 2026-10-06-openai-opens-a-decisions-api-for-structured-model-outputs
+- 2026-10-10-nace-ai-open-sources-drex-1-5-a-9b-model-that-scores-options
 embedding_id: 2026-10-10-microsoft-releases-decision-1-a-qwen3-5-9b-decision-scoring
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Microsoft released Microsoft-Decision-1, a Qwen3.5-9B decision-scoring model des
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-10-microsoft-introduces-microsoft-decision-1-for-fast-structure]] · [[2026-10-10-nace-ai-open-sources-drex-1-5-for-option-scoring-rather-than]] · [[2026-10-10-nace-ai-open-sources-drex-1-5-a-9b-decision-model-for-agents]] · [[2026-10-06-openai-opens-a-decisions-api-for-structured-model-outputs]]
+**Related:** [[2026-10-10-microsoft-introduces-microsoft-decision-1-for-fast-structure]] · [[2026-10-11-microsoft-decision-1-momentum-continues]] · [[2026-10-10-nace-ai-open-sources-drex-1-5-for-option-scoring-rather-than]] · [[2026-10-10-nace-ai-open-sources-drex-1-5-a-9b-model-that-scores-options]]
 <!-- graph:end -->

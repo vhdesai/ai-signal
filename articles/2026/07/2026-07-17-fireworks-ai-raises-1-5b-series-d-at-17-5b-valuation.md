@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-07-16-fireworks-ai-closes-1-5b-round-at-17-5b-valuation
 - 2026-10-21-fireworks-ai-reportedly-seeks-funding-at-a-30b-40b-valuation
 - 2026-09-25-fal-and-fireworks-consider-new-rounds-as-inference-demand-so
+- 2026-12-16-ai-safety-and-security-funding-goodfire-at-2-1b-doppel-at-1
 - 2026-09-25-fal-and-fireworks-ai-raising-at-15b-30b-on-soaring-inference
-- 2026-09-25-fireworks-and-fal-consider-new-rounds-as-inference-demand-so
 embedding_id: 2026-07-17-fireworks-ai-raises-1-5b-series-d-at-17-5b-valuation
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The largest U.S. venture round of the week. Fireworks, which helps enterprises t
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-07-16-fireworks-ai-closes-1-5b-round-at-17-5b-valuation]] · [[2026-10-21-fireworks-ai-reportedly-seeks-funding-at-a-30b-40b-valuation]] · [[2026-09-25-fal-and-fireworks-consider-new-rounds-as-inference-demand-so]] · [[2026-09-25-fal-and-fireworks-ai-raising-at-15b-30b-on-soaring-inference]] · [[2026-09-25-fireworks-and-fal-consider-new-rounds-as-inference-demand-so]]
+**Related:** [[2026-07-16-fireworks-ai-closes-1-5b-round-at-17-5b-valuation]] · [[2026-10-21-fireworks-ai-reportedly-seeks-funding-at-a-30b-40b-valuation]] · [[2026-09-25-fal-and-fireworks-consider-new-rounds-as-inference-demand-so]] · [[2026-12-16-ai-safety-and-security-funding-goodfire-at-2-1b-doppel-at-1]] · [[2026-09-25-fal-and-fireworks-ai-raising-at-15b-30b-on-soaring-inference]]
 <!-- graph:end -->

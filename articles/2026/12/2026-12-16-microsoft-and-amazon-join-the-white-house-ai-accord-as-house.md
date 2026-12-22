@@ -30,6 +30,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet
+- 2026-12-17-microsoft-and-amazon-join-the-white-house-accord-on-super-in
 - 2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint
 - 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 embedding_id: 2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house
@@ -45,5 +46,5 @@ Microsoft and Amazon joined the voluntary White House AI safety accord after Pre
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet]] · [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]]
+**Related:** [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet]] · [[2026-12-17-microsoft-and-amazon-join-the-white-house-accord-on-super-in]] · [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]]
 <!-- graph:end -->

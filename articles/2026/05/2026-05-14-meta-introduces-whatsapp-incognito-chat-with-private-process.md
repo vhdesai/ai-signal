@@ -3,14 +3,14 @@ article_id: 2026-05-14-meta-introduces-whatsapp-incognito-chat-with-private-proc
 title: Meta Introduces WhatsApp "Incognito Chat" with Private Processing TEE Architecture
 date: '2026-05-14'
 source: Meta AI Blog
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://ai.meta.com/blog
+url_canonical: https://ai.meta.com/blog
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: d510ed73e6945fd5a0aa8cdb166b6f84752bf9d4709f9ebae4c145123f7e1d20
 normalized_title_hash: 2164c7cf3de84af9
-canonical_url_hash: ''
+canonical_url_hash: cde363f9a897b051
 tags: []
 entities:
 - Meta

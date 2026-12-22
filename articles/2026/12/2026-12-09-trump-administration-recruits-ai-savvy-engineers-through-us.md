@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th
+- 2026-09-20-axios-trump-reportedly-considering-an-ai-force-branch-and-ne
 - 2026-09-19-trump-floats-a-federal-ai-czar-and-an-ai-force-modeled-on-sp
 - 2026-09-04-openai-launches-plan-to-protect-critical-infrastructure-from
-- 2026-12-11-trump-signs-memo-directing-federal-agencies-to-use-ai-for-cy
 embedding_id: 2026-12-09-trump-administration-recruits-ai-savvy-engineers-through-us
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The Office of Personnel Management is recruiting cybersecurity software engineer
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]] · [[2026-09-19-trump-floats-a-federal-ai-czar-and-an-ai-force-modeled-on-sp]] · [[2026-09-04-openai-launches-plan-to-protect-critical-infrastructure-from]] · [[2026-12-11-trump-signs-memo-directing-federal-agencies-to-use-ai-for-cy]]
+**Related:** [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]] · [[2026-09-20-axios-trump-reportedly-considering-an-ai-force-branch-and-ne]] · [[2026-09-19-trump-floats-a-federal-ai-czar-and-an-ai-force-modeled-on-sp]] · [[2026-09-04-openai-launches-plan-to-protect-critical-infrastructure-from]]
 <!-- graph:end -->

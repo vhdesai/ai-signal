@@ -22,9 +22,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-us-china-ai-safety-talks-stall-ahead-of-the-trump-xi-meeting
 - 2026-05-23-presidents-trump-and-xi-had-direct-discussions-about-possibl
 - 2026-05-18-president-trump-confirmed-discussions-with-chinese-president
-- 2026-09-21-bessent-us-and-china-discussed-setting-up-an-ai-safety-notif
 embedding_id: 2026-12-12-us-china-ai-safety-talks-stall-over-new-chip-export-curbs-ah
 event_name: ''
 ---
@@ -38,5 +38,5 @@ High-level US-China talks on AI safety have stalled as Washington’s newest sem
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-05-23-presidents-trump-and-xi-had-direct-discussions-about-possibl]] · [[2026-05-18-president-trump-confirmed-discussions-with-chinese-president]] · [[2026-09-21-bessent-us-and-china-discussed-setting-up-an-ai-safety-notif]]
+**Related:** [[2026-12-13-us-china-ai-safety-talks-stall-ahead-of-the-trump-xi-meeting]] · [[2026-05-23-presidents-trump-and-xi-had-direct-discussions-about-possibl]] · [[2026-05-18-president-trump-confirmed-discussions-with-chinese-president]]
 <!-- graph:end -->

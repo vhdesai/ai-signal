@@ -3,13 +3,13 @@ article_id: 2026-05-04-university-of-washington-microsoft-ai-deal-still-lacks-de
 title: 'University of Washington: Microsoft AI deal still lacks defined value'
 date: '2026-05-04'
 source: The Daily of the University of Washington
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.dailyuw.com/
+url_canonical: https://www.dailyuw.com/
+url_status: found
 digest_source: digests\raw\2026-05-05_080124_Inbox_Daily AI News Digest – May 5, 2026.md
 content_hash: 735574d547194e497be40751ed825a0cc4a0cbacc60c084d78a0b9d00cffcc94
 normalized_title_hash: e925c169281cf7c3
-canonical_url_hash: ''
+canonical_url_hash: 0538166cd697fcdb
 tags: []
 entities:
 - Amazon
@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-06-27-sources-scanned-official-blogs-openai-google-deepmind-meta-a
 - 2026-08-17-no-new-peer-reviewed-research-published-in-the-24-hour-windo
 - 2026-06-28-blogs-news-openai-blog-google-deepmind-meta-ai-bair-apple-ml
-- 2026-04-20-daily-ai-news-digest-prepared-april-20-2026
 - 2026-07-09-news-research-outlets-wsj-marktechpost-techcrunch-ai-venture
+- 2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling
 embedding_id: 2026-05-04-university-of-washington-microsoft-ai-deal-still-lacks-defin
 event_name: ''
 ---
@@ -43,5 +43,5 @@ An investigation finds UW's “many millions” Microsoft AI partnership has no 
 
 **Entities:** [[Amazon]] · [[Apple]] · [[Google]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-27-sources-scanned-official-blogs-openai-google-deepmind-meta-a]] · [[2026-08-17-no-new-peer-reviewed-research-published-in-the-24-hour-windo]] · [[2026-06-28-blogs-news-openai-blog-google-deepmind-meta-ai-bair-apple-ml]] · [[2026-04-20-daily-ai-news-digest-prepared-april-20-2026]] · [[2026-07-09-news-research-outlets-wsj-marktechpost-techcrunch-ai-venture]]
+**Related:** [[2026-06-27-sources-scanned-official-blogs-openai-google-deepmind-meta-a]] · [[2026-08-17-no-new-peer-reviewed-research-published-in-the-24-hour-windo]] · [[2026-06-28-blogs-news-openai-blog-google-deepmind-meta-ai-bair-apple-ml]] · [[2026-07-09-news-research-outlets-wsj-marktechpost-techcrunch-ai-venture]] · [[2026-08-09-business-insider-world-s-leading-ai-companies-are-struggling]]
 <!-- graph:end -->

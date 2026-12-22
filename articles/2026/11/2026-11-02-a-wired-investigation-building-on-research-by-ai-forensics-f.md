@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child
 - 2026-05-16-wired-published-a-feature-documenting-meta-s-current-state-r
+- 2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white
 - 2026-10-06-axios-ai-tools-are-flooding-underground-cybercrime-markets
 - 2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega
-- 2026-05-17-ai-safety-policy-youtube-expands-ai-deepfake-detection-tool
 embedding_id: 2026-11-02-a-wired-investigation-building-on-research-by-ai-forensics-f
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A Wired investigation, building on research by AI Forensics, found a network of 
 
 **Entities:** [[Apple]] · [[Google]] · [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child]] · [[2026-05-16-wired-published-a-feature-documenting-meta-s-current-state-r]] · [[2026-10-06-axios-ai-tools-are-flooding-underground-cybercrime-markets]] · [[2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega]] · [[2026-05-17-ai-safety-policy-youtube-expands-ai-deepfake-detection-tool]]
+**Related:** [[2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child]] · [[2026-05-16-wired-published-a-feature-documenting-meta-s-current-state-r]] · [[2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white]] · [[2026-10-06-axios-ai-tools-are-flooding-underground-cybercrime-markets]] · [[2026-09-03-abuse-survivor-sues-xai-over-allegedly-grok-generated-illega]]
 <!-- graph:end -->

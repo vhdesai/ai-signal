@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-10-19-inception-launches-mercury-3-with-million-token-context
 - 2026-10-19-vendor-claiminception-launches-mercury-3-a-high-throughput-d
 - 2026-10-19-launchvendor-benchmarksinception-launches-mercury-3-with-mil
+- 2026-11-19-nvidia-doubles-down-on-diffusion-llms-with-inception-deal-ta
 - 2026-05-10-google-gemini-3-1-ultra-2m-token-native-multimodal-context
 embedding_id: 2026-10-19-inception-launches-mercury-3-diffusion-llm-reporting-over-1
 event_name: ''
@@ -37,5 +38,5 @@ Inception released Mercury 3, a diffusion-based language model that refines outp
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-19-inception-launches-mercury-3-with-million-token-context]] · [[2026-10-19-vendor-claiminception-launches-mercury-3-a-high-throughput-d]] · [[2026-10-19-launchvendor-benchmarksinception-launches-mercury-3-with-mil]] · [[2026-05-10-google-gemini-3-1-ultra-2m-token-native-multimodal-context]]
+**Related:** [[2026-10-19-inception-launches-mercury-3-with-million-token-context]] · [[2026-10-19-vendor-claiminception-launches-mercury-3-a-high-throughput-d]] · [[2026-10-19-launchvendor-benchmarksinception-launches-mercury-3-with-mil]] · [[2026-11-19-nvidia-doubles-down-on-diffusion-llms-with-inception-deal-ta]] · [[2026-05-10-google-gemini-3-1-ultra-2m-token-native-multimodal-context]]
 <!-- graph:end -->

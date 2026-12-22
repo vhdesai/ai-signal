@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-10-openai-board-member-says-lab-is-not-on-track-to-reduce-catas
+- 2026-12-18-openai-moves-its-safety-teams-back-under-research-chief-mark
 - 2026-09-10-frontier-lab-researchers-escalate-calls-to-slow-development
 - 2026-11-18-openai-board-member-paul-christiano-puts-the-risk-of-ai-take
 - 2026-09-11-fidji-simo-joins-nscale-s-board-ahead-of-a-potential-us-list
-- 2026-09-11-former-openai-executive-fidji-simo-joins-nscale-s-board
 embedding_id: 2026-09-09-openai-appoints-paul-christiano-to-foundation-board-and-safe
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI named Paul Christiano — founder of the Alignment Research Center, an au
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-10-openai-board-member-says-lab-is-not-on-track-to-reduce-catas]] · [[2026-09-10-frontier-lab-researchers-escalate-calls-to-slow-development]] · [[2026-11-18-openai-board-member-paul-christiano-puts-the-risk-of-ai-take]] · [[2026-09-11-fidji-simo-joins-nscale-s-board-ahead-of-a-potential-us-list]] · [[2026-09-11-former-openai-executive-fidji-simo-joins-nscale-s-board]]
+**Related:** [[2026-09-10-openai-board-member-says-lab-is-not-on-track-to-reduce-catas]] · [[2026-12-18-openai-moves-its-safety-teams-back-under-research-chief-mark]] · [[2026-09-10-frontier-lab-researchers-escalate-calls-to-slow-development]] · [[2026-11-18-openai-board-member-paul-christiano-puts-the-risk-of-ai-take]] · [[2026-09-11-fidji-simo-joins-nscale-s-board-ahead-of-a-potential-us-list]]
 <!-- graph:end -->

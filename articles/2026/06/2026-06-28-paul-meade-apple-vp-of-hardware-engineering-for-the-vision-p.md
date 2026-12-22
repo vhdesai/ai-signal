@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-06-29-paul-meade-the-apple-vp-who-led-vision-pro-and-reportedly-th
 - 2026-06-26-openai-hires-apple-s-vision-pro-and-smart-glasses-chief-paul
 - 2026-09-24-nvidia-hires-openai-s-former-data-center-chief-chris-malone
 - 2026-07-12-apple-sues-openai-over-alleged-trade-secret-theft-tied-to-it
 - 2026-08-12-openai-special-projects-lead-brad-lightcap-departing
-- 2026-08-26-openai-s-data-center-chief-chris-malone-departs
 embedding_id: 2026-06-28-paul-meade-apple-vp-of-hardware-engineering-for-the-vision-p
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Paul Meade, Apple VP of hardware engineering for the Vision Products Group and l
 
 **Entities:** [[Apple]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-26-openai-hires-apple-s-vision-pro-and-smart-glasses-chief-paul]] · [[2026-09-24-nvidia-hires-openai-s-former-data-center-chief-chris-malone]] · [[2026-07-12-apple-sues-openai-over-alleged-trade-secret-theft-tied-to-it]] · [[2026-08-12-openai-special-projects-lead-brad-lightcap-departing]] · [[2026-08-26-openai-s-data-center-chief-chris-malone-departs]]
+**Related:** [[2026-06-29-paul-meade-the-apple-vp-who-led-vision-pro-and-reportedly-th]] · [[2026-06-26-openai-hires-apple-s-vision-pro-and-smart-glasses-chief-paul]] · [[2026-09-24-nvidia-hires-openai-s-former-data-center-chief-chris-malone]] · [[2026-07-12-apple-sues-openai-over-alleged-trade-secret-theft-tied-to-it]] · [[2026-08-12-openai-special-projects-lead-brad-lightcap-departing]]
 <!-- graph:end -->

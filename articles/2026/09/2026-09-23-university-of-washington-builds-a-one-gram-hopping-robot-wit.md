@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-27-university-of-washington-a-tiny-robot-that-can-precisely-con
 - 2026-07-10-uc-san-diego-team-performs-first-live-surgery-with-humanoid
 - 2026-09-27-stanford-and-caltech-put-a-frontier-vlm-directly-in-control
 - 2026-09-27-stanford-and-caltech-wire-a-frontier-model-directly-to-a-hum
@@ -37,5 +38,5 @@ UW's Autonomous Insect Robotics Lab demonstrated "DirectHop," a grasshopper-insp
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-10-uc-san-diego-team-performs-first-live-surgery-with-humanoid]] · [[2026-09-27-stanford-and-caltech-put-a-frontier-vlm-directly-in-control]] · [[2026-09-27-stanford-and-caltech-wire-a-frontier-model-directly-to-a-hum]] · [[2026-11-19-mit-microrobot-brings-sensing-and-flight-computation-onboard]]
+**Related:** [[2026-09-27-university-of-washington-a-tiny-robot-that-can-precisely-con]] · [[2026-07-10-uc-san-diego-team-performs-first-live-surgery-with-humanoid]] · [[2026-09-27-stanford-and-caltech-put-a-frontier-vlm-directly-in-control]] · [[2026-09-27-stanford-and-caltech-wire-a-frontier-model-directly-to-a-hum]] · [[2026-11-19-mit-microrobot-brings-sensing-and-flight-computation-onboard]]
 <!-- graph:end -->

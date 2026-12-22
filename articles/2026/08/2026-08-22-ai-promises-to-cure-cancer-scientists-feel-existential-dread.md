@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-08-22-the-information-questions-near-term-claims-that-ai-will-cure
 - 2026-08-23-scientists-say-ai-probably-won-t-cure-cancer-anytime-soon
 - 2026-05-28-business-insider-a-google-researcher-s-quest-to-cure-cancer
+- 2026-10-07-nih-pioneer-award-funds-ai-scientist-engine-for-cancer-disco
 - 2026-05-18-uc-berkeley-s-college-of-computing-data-science-and-society
-- 2026-05-27-how-ai-is-transforming-scientific-discovery-stanford-hai-syn
 embedding_id: 2026-08-22-ai-promises-to-cure-cancer-scientists-feel-existential-dread
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Information’s weekend Big Read examines how AI’s growing role in cancer 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-22-the-information-questions-near-term-claims-that-ai-will-cure]] · [[2026-08-23-scientists-say-ai-probably-won-t-cure-cancer-anytime-soon]] · [[2026-05-28-business-insider-a-google-researcher-s-quest-to-cure-cancer]] · [[2026-05-18-uc-berkeley-s-college-of-computing-data-science-and-society]] · [[2026-05-27-how-ai-is-transforming-scientific-discovery-stanford-hai-syn]]
+**Related:** [[2026-08-22-the-information-questions-near-term-claims-that-ai-will-cure]] · [[2026-08-23-scientists-say-ai-probably-won-t-cure-cancer-anytime-soon]] · [[2026-05-28-business-insider-a-google-researcher-s-quest-to-cure-cancer]] · [[2026-10-07-nih-pioneer-award-funds-ai-scientist-engine-for-cancer-disco]] · [[2026-05-18-uc-berkeley-s-college-of-computing-data-science-and-society]]
 <!-- graph:end -->

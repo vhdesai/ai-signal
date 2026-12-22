@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-29-openai-devday-opens-today-under-safety-scrutiny
 - 2026-09-29-openai-devday-opens-under-safety-scrutiny-with-strong-revenu
 - 2026-09-21-openai-expected-to-introduce-managed-agents-at-devday-on-sep
-- 2026-09-05-sunday-september-6-2026
+- 2026-09-24-openai-expected-to-preview-a-cybersecurity-specific-model-gp
 embedding_id: 2026-09-29-openai-devday-2026-opens-under-safety-scrutiny-rather-than-l
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI’s annual developer conference opened at Fort Mason in San Francisco wit
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
 **Canonical:** [[2026-09-29-openai-devday-2026-opens-under-safety-scrutiny]]
-**Related:** [[2026-09-29-openai-devday-opens-today-under-safety-scrutiny]] · [[2026-09-29-openai-devday-opens-under-safety-scrutiny-with-strong-revenu]] · [[2026-09-21-openai-expected-to-introduce-managed-agents-at-devday-on-sep]] · [[2026-09-05-sunday-september-6-2026]]
+**Related:** [[2026-09-29-openai-devday-opens-today-under-safety-scrutiny]] · [[2026-09-29-openai-devday-opens-under-safety-scrutiny-with-strong-revenu]] · [[2026-09-21-openai-expected-to-introduce-managed-agents-at-devday-on-sep]] · [[2026-09-24-openai-expected-to-preview-a-cybersecurity-specific-model-gp]]
 <!-- graph:end -->

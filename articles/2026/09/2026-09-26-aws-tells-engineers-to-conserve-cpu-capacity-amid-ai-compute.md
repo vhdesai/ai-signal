@@ -25,9 +25,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-27-oracle-delays-rent-payments-on-new-mexico-data-center-warnin
 - 2026-08-07-aws-reportedly-tells-engineers-to-conserve-cpu-capacity
 - 2026-08-29-aws-and-nvidia-to-deploy-two-million-additional-gpus-for-ai
-- 2026-11-06-november-6-2026-reuters
 - 2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste
 embedding_id: 2026-09-26-aws-tells-engineers-to-conserve-cpu-capacity-amid-ai-compute
 event_name: ''
@@ -42,5 +42,5 @@ Internal AWS guidance reportedly instructs engineering teams to actively conserv
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[NVIDIA]] · [[Oracle]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-07-aws-reportedly-tells-engineers-to-conserve-cpu-capacity]] · [[2026-08-29-aws-and-nvidia-to-deploy-two-million-additional-gpus-for-ai]] · [[2026-11-06-november-6-2026-reuters]] · [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]]
+**Related:** [[2026-09-27-oracle-delays-rent-payments-on-new-mexico-data-center-warnin]] · [[2026-08-07-aws-reportedly-tells-engineers-to-conserve-cpu-capacity]] · [[2026-08-29-aws-and-nvidia-to-deploy-two-million-additional-gpus-for-ai]] · [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]]
 <!-- graph:end -->

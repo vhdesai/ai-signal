@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-24-ukraine-says-a-fully-autonomous-russian-ai-drone-killed-thre
+- 2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i
 - 2026-09-23-openai-extends-cyber-access-to-ukraine-for-civilian-defense
 - 2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur
-- 2026-09-19-trump-floats-a-federal-ai-czar-and-an-ai-force-modeled-on-sp
 embedding_id: 2026-09-26-former-ukrainian-defense-minister-fedorov-pitches-a-private
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Ex-Defense Minister Mykhailo Fedorov unveiled "Army of Robots," a private combat
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-24-ukraine-says-a-fully-autonomous-russian-ai-drone-killed-thre]] · [[2026-09-23-openai-extends-cyber-access-to-ukraine-for-civilian-defense]] · [[2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur]] · [[2026-09-19-trump-floats-a-federal-ai-czar-and-an-ai-force-modeled-on-sp]]
+**Related:** [[2026-08-24-ukraine-says-a-fully-autonomous-russian-ai-drone-killed-thre]] · [[2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i]] · [[2026-09-23-openai-extends-cyber-access-to-ukraine-for-civilian-defense]] · [[2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur]]
 <!-- graph:end -->

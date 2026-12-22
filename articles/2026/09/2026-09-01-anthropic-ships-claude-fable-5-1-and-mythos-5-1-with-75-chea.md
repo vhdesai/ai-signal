@@ -22,7 +22,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-01-anthropic-ships-claude-fable-5-1-and-claude-mythos-5-1-cuts
+canonical_article_id: 2026-09-01-anthropic-releases-fable-and-mythos-5-1-with-lower-costs-and
 related_article_ids: []
 embedding_id: 2026-09-01-anthropic-ships-claude-fable-5-1-and-mythos-5-1-with-75-chea
 event_name: ''
@@ -37,5 +37,5 @@ Anthropic released twinned versions of its most advanced model: Fable 5.1, gener
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-09-01-anthropic-ships-claude-fable-5-1-and-claude-mythos-5-1-cuts]]
+**Canonical:** [[2026-09-01-anthropic-releases-fable-and-mythos-5-1-with-lower-costs-and]]
 <!-- graph:end -->

@@ -19,10 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-19-vals-raises-40m-series-a-led-by-a16z-to-build-independent-ai
 - 2026-11-03-hiding-benchmark-tests-widens-the-gap-between-open-weight-an
 - 2026-09-19-vals-raises-40m-to-become-the-independent-standard-for-ai-be
+- 2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t
 - 2026-09-03-startup-arr-is-less-secure-than-ever-as-enterprises-constant
-- 2026-11-07-dangerous-capabilities-are-diffusing-open-weights-near-a-res
 embedding_id: 2026-09-19-vals-ai-a16z-backed-targets-becoming-the-neutral-gold-standa
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Vals AI, backed by Andreessen Horowitz, is pitching itself as a neutral, trustwo
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-03-hiding-benchmark-tests-widens-the-gap-between-open-weight-an]] · [[2026-09-19-vals-raises-40m-to-become-the-independent-standard-for-ai-be]] · [[2026-09-03-startup-arr-is-less-secure-than-ever-as-enterprises-constant]] · [[2026-11-07-dangerous-capabilities-are-diffusing-open-weights-near-a-res]]
+**Related:** [[2026-09-19-vals-raises-40m-series-a-led-by-a16z-to-build-independent-ai]] · [[2026-11-03-hiding-benchmark-tests-widens-the-gap-between-open-weight-an]] · [[2026-09-19-vals-raises-40m-to-become-the-independent-standard-for-ai-be]] · [[2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t]] · [[2026-09-03-startup-arr-is-less-secure-than-ever-as-enterprises-constant]]
 <!-- graph:end -->

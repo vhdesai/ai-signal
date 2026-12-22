@@ -20,9 +20,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-11-yoshua-bengio-the-training-process-itself-makes-ai-dangerous
-- 2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve
+- 2026-10-01-yann-lecun-calls-dario-amodei-deluded-says-anthropic-ceo-doe
 - 2026-05-31-the-ai-psychosis-debate-moves-safety-from-benchmarks-to-prod
-- 2026-08-09-historian-jill-lepore-argues-silicon-valley-s-government-by
+- 2026-12-09-microsoft-s-smith-warns-of-ai-neuralese-as-white-house-conve
 embedding_id: 2026-10-13-michael-i-jordan-rejects-ai-doom-rhetoric-as-science-fiction
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Machine-learning pioneer Michael I. Jordan criticized superintelligence warnings
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-11-yoshua-bengio-the-training-process-itself-makes-ai-dangerous]] · [[2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve]] · [[2026-05-31-the-ai-psychosis-debate-moves-safety-from-benchmarks-to-prod]] · [[2026-08-09-historian-jill-lepore-argues-silicon-valley-s-government-by]]
+**Related:** [[2026-09-11-yoshua-bengio-the-training-process-itself-makes-ai-dangerous]] · [[2026-10-01-yann-lecun-calls-dario-amodei-deluded-says-anthropic-ceo-doe]] · [[2026-05-31-the-ai-psychosis-debate-moves-safety-from-benchmarks-to-prod]] · [[2026-12-09-microsoft-s-smith-warns-of-ai-neuralese-as-white-house-conve]]
 <!-- graph:end -->

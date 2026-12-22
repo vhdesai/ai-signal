@@ -24,7 +24,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a
-- 2026-11-25-november-24-2026-walmart
 - 2026-09-24-meta-connect-muse-gains-walmart-best-buy-sephora-paypal-chec
 - 2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as
 - 2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
@@ -41,5 +40,5 @@ Chief AI officer Alexandr Wang announced new retail partners for Meta's consumer
 
 **Entities:** [[Amazon]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a]] · [[2026-11-25-november-24-2026-walmart]] · [[2026-09-24-meta-connect-muse-gains-walmart-best-buy-sephora-paypal-chec]] · [[2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as]] · [[2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]]
+**Related:** [[2026-09-23-meta-expands-muse-with-retail-partnerships-mac-control-and-a]] · [[2026-09-24-meta-connect-muse-gains-walmart-best-buy-sephora-paypal-chec]] · [[2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as]] · [[2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]]
 <!-- graph:end -->

@@ -3,14 +3,14 @@ article_id: 2026-05-10-openai-opens-gpt-5-5-cyber-to-vetted-security-researchers
 title: OpenAI Opens GPT-5.5-Cyber to Vetted Security Researchers
 date: '2026-05-10'
 source: 🔗 WinBuzzer  · 🏢 OpenAI
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://winbuzzer.com/2026/05/10/openai-opens-gpt-5-5-cyber-to-vetted-security-researchers-xcxwbn/
+url_canonical: https://winbuzzer.com/2026/05/10/openai-opens-gpt-5-5-cyber-to-vetted-security-researchers-xcxwbn/
+url_status: found
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: 396e894ffe82b3daaed2db9f46102ad5859cfab5653b5bd738d29db5d5187015
 normalized_title_hash: 037bb9023f835a7f
-canonical_url_hash: ''
+canonical_url_hash: f5d84dc67ebb3fe7
 tags:
 - New
 entities:

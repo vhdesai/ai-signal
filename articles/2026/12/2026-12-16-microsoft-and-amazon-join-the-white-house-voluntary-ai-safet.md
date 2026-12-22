@@ -28,11 +28,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-microsoft-and-amazon-join-the-white-house-accord-on-super-in
 - 2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house
 - 2026-05-08-in-a-significant-reversal-the-trump-administration-signed-ag
 - 2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint
-- 2026-05-09-in-a-notable-policy-reversal-the-trump-administration-signed
-- 2026-09-30-trump-super-intelligence-lunch-six-labs-sign-a-voluntary-saf
+- 2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa
 embedding_id: 2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet
 event_name: ''
 ---
@@ -46,5 +46,5 @@ Both companies signed on after President Trump said he had approved their partic
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house]] · [[2026-05-08-in-a-significant-reversal-the-trump-administration-signed-ag]] · [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint]] · [[2026-05-09-in-a-notable-policy-reversal-the-trump-administration-signed]] · [[2026-09-30-trump-super-intelligence-lunch-six-labs-sign-a-voluntary-saf]]
+**Related:** [[2026-12-17-microsoft-and-amazon-join-the-white-house-accord-on-super-in]] · [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house]] · [[2026-05-08-in-a-significant-reversal-the-trump-administration-signed-ag]] · [[2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint]] · [[2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa]]
 <!-- graph:end -->

@@ -21,8 +21,8 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-12-08-google-launches-nano-banana-3-bringing-layer-based-editing-t
 related_article_ids:
 - 2026-12-08-google-launches-nano-banana-3-an-image-model-built-for-preci
 - 2026-05-28-google-promotes-gemini-3-1-flash-image-and-gemini-3-pro-imag
@@ -39,5 +39,6 @@ Google released Nano Banana 3, its newest image generation and editing model, in
 
 **Entities:** [[Apple]] · [[Google]]
 **Topics:** [[Model Breakthroughs]]
+**Canonical:** [[2026-12-08-google-launches-nano-banana-3-bringing-layer-based-editing-t]]
 **Related:** [[2026-12-08-google-launches-nano-banana-3-an-image-model-built-for-preci]] · [[2026-05-28-google-promotes-gemini-3-1-flash-image-and-gemini-3-pro-imag]]
 <!-- graph:end -->

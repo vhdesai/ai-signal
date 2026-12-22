@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-06-30-anthropic-launches-claude-sonnet-5-its-most-agentic-sonnet-y
 - 2026-09-28-anthropic-launches-claude-sonnet-5-5
 - 2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-up-to-30-cheaper
+- 2026-12-07-anthropic-tests-an-auto-model-router-for-claude-enterprise
 - 2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-at-unchanged-pri
-- 2026-09-28-anthropic-ships-claude-sonnet-5-5-at-unchanged-pricing
 embedding_id: 2026-07-06-anthropic-s-claude-sonnet-5-becomes-generally-available-on-a
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic's Claude Sonnet 5 is now GA on Amazon Bedrock, positioned as Anthropic
 
 **Entities:** [[Amazon]] · [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-30-anthropic-launches-claude-sonnet-5-its-most-agentic-sonnet-y]] · [[2026-09-28-anthropic-launches-claude-sonnet-5-5]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-up-to-30-cheaper]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-at-unchanged-pri]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-at-unchanged-pricing]]
+**Related:** [[2026-06-30-anthropic-launches-claude-sonnet-5-its-most-agentic-sonnet-y]] · [[2026-09-28-anthropic-launches-claude-sonnet-5-5]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-up-to-30-cheaper]] · [[2026-12-07-anthropic-tests-an-auto-model-router-for-claude-enterprise]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-at-unchanged-pri]]
 <!-- graph:end -->

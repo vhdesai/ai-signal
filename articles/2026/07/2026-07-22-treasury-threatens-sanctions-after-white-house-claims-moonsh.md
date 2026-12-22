@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-07-23-white-house-alleges-covert-distillation-of-anthropic-s-model
 - 2026-07-22-treasury-keeps-sanctions-on-table-after-white-house-claim-ab
 - 2026-07-21-u-s-threatens-sanctions-against-chinese-ai-models-over-alleg
+- 2026-09-22-china-s-internet-regulator-probes-deepseek-and-moonshot-over
 - 2026-07-23-experts-question-claim-that-kimi-k3-got-strong-primarily-by
-- 2026-07-27-china-vows-response-to-us-sanctions-threat-against-its-ai-fi
 embedding_id: 2026-07-22-treasury-threatens-sanctions-after-white-house-claims-moonsh
 event_name: ''
 ---
@@ -42,5 +42,5 @@ White House OSTP Director Michael Kratsios publicly accused China's Moonshot AI 
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-07-23-white-house-alleges-covert-distillation-of-anthropic-s-model]] · [[2026-07-22-treasury-keeps-sanctions-on-table-after-white-house-claim-ab]] · [[2026-07-21-u-s-threatens-sanctions-against-chinese-ai-models-over-alleg]] · [[2026-07-23-experts-question-claim-that-kimi-k3-got-strong-primarily-by]] · [[2026-07-27-china-vows-response-to-us-sanctions-threat-against-its-ai-fi]]
+**Related:** [[2026-07-23-white-house-alleges-covert-distillation-of-anthropic-s-model]] · [[2026-07-22-treasury-keeps-sanctions-on-table-after-white-house-claim-ab]] · [[2026-07-21-u-s-threatens-sanctions-against-chinese-ai-models-over-alleg]] · [[2026-09-22-china-s-internet-regulator-probes-deepseek-and-moonshot-over]] · [[2026-07-23-experts-question-claim-that-kimi-k3-got-strong-primarily-by]]
 <!-- graph:end -->

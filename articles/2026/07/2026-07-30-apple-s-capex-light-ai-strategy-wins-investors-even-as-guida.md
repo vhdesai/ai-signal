@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-07-30-apple-beats-on-revenue-but-guides-weak-as-memory-crunch-bite
 - 2026-07-31-apple-posts-record-june-quarter-but-warns-of-ai-driven-compo
 - 2026-11-02-apple-warns-of-unprecedented-memory-pricing-as-inventory-ris
-- 2026-08-01-infrastructure-over-hype-record-ai-capex-a-memory-crunch-and
-- 2026-07-31-capex-vs-cash-flow-big-tech-doubles-down-on-ai
+- 2026-05-01-big-tech-q1-2026-recap-capex-boom-continues-but-apple-stands
+- 2026-07-22-alphabet-s-earnings-show-ai-capex-is-now-a-governance-questi
 embedding_id: 2026-07-30-apple-s-capex-light-ai-strategy-wins-investors-even-as-guida
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Apple beat on quarterly revenue and EPS, helped by a 22% iPhone jump, but softer
 
 **Entities:** [[Apple]] · [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-30-apple-beats-on-revenue-but-guides-weak-as-memory-crunch-bite]] · [[2026-07-31-apple-posts-record-june-quarter-but-warns-of-ai-driven-compo]] · [[2026-11-02-apple-warns-of-unprecedented-memory-pricing-as-inventory-ris]] · [[2026-08-01-infrastructure-over-hype-record-ai-capex-a-memory-crunch-and]] · [[2026-07-31-capex-vs-cash-flow-big-tech-doubles-down-on-ai]]
+**Related:** [[2026-07-30-apple-beats-on-revenue-but-guides-weak-as-memory-crunch-bite]] · [[2026-07-31-apple-posts-record-june-quarter-but-warns-of-ai-driven-compo]] · [[2026-11-02-apple-warns-of-unprecedented-memory-pricing-as-inventory-ris]] · [[2026-05-01-big-tech-q1-2026-recap-capex-boom-continues-but-apple-stands]] · [[2026-07-22-alphabet-s-earnings-show-ai-capex-is-now-a-governance-questi]]
 <!-- graph:end -->

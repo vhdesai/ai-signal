@@ -17,7 +17,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de
+canonical_article_id: 2026-11-13-mit-copilot-lets-engineers-steer-ai-structural-design-as-it
 related_article_ids: []
 embedding_id: 2026-11-13-mit-s-design-copilot-lets-engineers-steer-ai-generated-struc
 event_name: ''
@@ -31,5 +31,5 @@ MIT researchers made topology optimization interactive, with a machine-learning 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de]]
+**Canonical:** [[2026-11-13-mit-copilot-lets-engineers-steer-ai-structural-design-as-it]]
 <!-- graph:end -->

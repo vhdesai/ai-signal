@@ -3,14 +3,14 @@ article_id: 2026-05-19-google-launches-gemini-3-5-flash-at-i-o-2026-claims-1b-in
 title: Google launches Gemini 3.5 Flash at I/O 2026 — claims $1B+ in enterprise savings
 date: '2026-05-19'
 source: VentureBeat · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://venturebeat.com/technology/google-says-gemini-3-5-flash-can-slash-enterprise-ai-costs-by-more-than-1-billion-a-year
+url_canonical: https://venturebeat.com/technology/google-says-gemini-3-5-flash-can-slash-enterprise-ai-costs-by-more-than-1-billion-a-year
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: c0580baeb081b76135a70ba39c49c18654b36ebc73e8c6aa82ba4b23d0fece66
 normalized_title_hash: 2f2337881046fcbf
-canonical_url_hash: ''
+canonical_url_hash: 905b1429b631bb14
 tags:
 - Breaking
 - Hot

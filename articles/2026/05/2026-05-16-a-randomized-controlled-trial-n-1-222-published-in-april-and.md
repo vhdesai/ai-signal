@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-14-uc-berkeley-researcher-finds-10-minutes-of-ai-use-impairs-pr
 - 2026-10-10-ten-minutes-with-ai-can-weaken-persistence-through-hard-prob
 - 2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness
 - 2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions
 - 2026-09-26-ai-access-nearly-eliminates-people-s-willingness-to-say-i-do
-- 2026-04-04-research-finds-that-while-ai-companion-applications-provide
 embedding_id: 2026-05-16-a-randomized-controlled-trial-n-1-222-published-in-april-and
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A randomized controlled trial (N=1,222) published in April and still generating 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-10-ten-minutes-with-ai-can-weaken-persistence-through-hard-prob]] · [[2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness]] · [[2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions]] · [[2026-09-26-ai-access-nearly-eliminates-people-s-willingness-to-say-i-do]] · [[2026-04-04-research-finds-that-while-ai-companion-applications-provide]]
+**Related:** [[2026-10-14-uc-berkeley-researcher-finds-10-minutes-of-ai-use-impairs-pr]] · [[2026-10-10-ten-minutes-with-ai-can-weaken-persistence-through-hard-prob]] · [[2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness]] · [[2026-11-30-mit-models-when-ai-assistance-helps-or-harms-human-decisions]] · [[2026-09-26-ai-access-nearly-eliminates-people-s-willingness-to-say-i-do]]
 <!-- graph:end -->

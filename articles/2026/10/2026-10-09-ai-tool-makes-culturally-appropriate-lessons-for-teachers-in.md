@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-09-cornell-study-ai-lesson-planner-saved-teachers-time-but-kann
 - 2026-08-23-google-and-microsoft-race-to-wire-us-schools-with-ai
 - 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
 - 2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social
 - 2026-09-14-oecd-pisa-2025-students-using-ai-for-specific-schoolwork-tas
-- 2026-04-06-collaborative-work-from-carnegie-mellon-and-cornell-introduc
 embedding_id: 2026-10-09-ai-tool-makes-culturally-appropriate-lessons-for-teachers-in
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Cornell and Microsoft Research India tested Shiksha Copilot with over 1,000 Karn
 
 **Entities:** [[Microsoft]] · [[Oracle]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-23-google-and-microsoft-race-to-wire-us-schools-with-ai]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social]] · [[2026-09-14-oecd-pisa-2025-students-using-ai-for-specific-schoolwork-tas]] · [[2026-04-06-collaborative-work-from-carnegie-mellon-and-cornell-introduc]]
+**Related:** [[2026-10-09-cornell-study-ai-lesson-planner-saved-teachers-time-but-kann]] · [[2026-08-23-google-and-microsoft-race-to-wire-us-schools-with-ai]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social]] · [[2026-09-14-oecd-pisa-2025-students-using-ai-for-specific-schoolwork-tas]]
 <!-- graph:end -->

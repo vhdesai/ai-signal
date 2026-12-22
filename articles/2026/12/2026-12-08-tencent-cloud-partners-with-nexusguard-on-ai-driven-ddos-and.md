@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-07-31-tech-mahindra-and-cisco-partner-on-ai-driven-security-servic
 - 2026-05-27-bulgaria-partners-with-google-cloud-on-national-cybershield
 - 2026-04-09-four-independent-keynotes-at-rsac-2026-converged-on-the-same
-- 2026-09-04-openai-launches-plan-to-protect-critical-infrastructure-from
 embedding_id: 2026-12-08-tencent-cloud-partners-with-nexusguard-on-ai-driven-ddos-and
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Tencent Cloud announced a collaboration with Singapore-based Nexusguard, which p
 
 **Entities:** [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage]] · [[2026-07-31-tech-mahindra-and-cisco-partner-on-ai-driven-security-servic]] · [[2026-05-27-bulgaria-partners-with-google-cloud-on-national-cybershield]] · [[2026-04-09-four-independent-keynotes-at-rsac-2026-converged-on-the-same]] · [[2026-09-04-openai-launches-plan-to-protect-critical-infrastructure-from]]
+**Related:** [[2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage]] · [[2026-07-31-tech-mahindra-and-cisco-partner-on-ai-driven-security-servic]] · [[2026-05-27-bulgaria-partners-with-google-cloud-on-national-cybershield]] · [[2026-04-09-four-independent-keynotes-at-rsac-2026-converged-on-the-same]]
 <!-- graph:end -->

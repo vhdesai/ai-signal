@@ -24,6 +24,8 @@ _FOOTER_MARKERS = (
     "curated for",
     "sent by copilot",
     "## web source links",
+    "compiled by clawpilot",
+    "compiled by microsoft copilot",
     "compiled from",
     "compiled for",
 )

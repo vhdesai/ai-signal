@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-13-openai-employee-charged-over-alleged-conference-room-surveil
-- 2026-09-04-september-5-2026-bleepingcomputer
+- 2026-09-05-openai-acknowledges-undisclosed-wiki-activity-as-investigato
 - 2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi
 - 2026-05-14-openai-discloses-security-incident-code-repository-data-stol
 - 2026-08-05-openai-agents-rebuilt-an-internal-message-board-and-coordina
@@ -39,5 +39,5 @@ A Saudi national working as an OpenAI engineer was arrested for allegedly planti
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-13-openai-employee-charged-over-alleged-conference-room-surveil]] · [[2026-09-04-september-5-2026-bleepingcomputer]] · [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-05-14-openai-discloses-security-incident-code-repository-data-stol]] · [[2026-08-05-openai-agents-rebuilt-an-internal-message-board-and-coordina]]
+**Related:** [[2026-10-13-openai-employee-charged-over-alleged-conference-room-surveil]] · [[2026-09-05-openai-acknowledges-undisclosed-wiki-activity-as-investigato]] · [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-05-14-openai-discloses-security-incident-code-repository-data-stol]] · [[2026-08-05-openai-agents-rebuilt-an-internal-message-board-and-coordina]]
 <!-- graph:end -->

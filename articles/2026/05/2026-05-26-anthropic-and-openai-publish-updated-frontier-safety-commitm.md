@@ -2,7 +2,7 @@
 article_id: 2026-05-26-anthropic-and-openai-publish-updated-frontier-safety-commitm
 title: Anthropic and OpenAI Publish Updated Frontier Safety Commitments
 date: '2026-05-26'
-source: 'Source: Anthropic / OpenAI policy posts'
+source: Anthropic / OpenAI policy posts
 url_original: null
 url_canonical: null
 url_status: missing
@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek
 - 2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe
 - 2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a
+- 2026-09-27-google-openai-and-anthropic-plan-joint-frontier-ai-standards
 - 2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro
-- 2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model
 embedding_id: 2026-05-26-anthropic-and-openai-publish-updated-frontier-safety-commitm
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Both Anthropic and OpenAI published updated frontier safety commitments this wee
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a]] · [[2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro]] · [[2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model]]
+**Related:** [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a]] · [[2026-09-27-google-openai-and-anthropic-plan-joint-frontier-ai-standards]] · [[2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro]]
 <!-- graph:end -->

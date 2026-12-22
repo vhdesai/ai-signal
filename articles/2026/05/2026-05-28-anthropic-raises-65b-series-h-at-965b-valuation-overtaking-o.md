@@ -3,14 +3,14 @@ article_id: 2026-05-28-anthropic-raises-65b-series-h-at-965b-valuation-overtakin
 title: Anthropic raises $65B Series H at $965B valuation, overtaking OpenAI
 date: '2026-05-28'
 source: CNBC / TechCrunch / The Information
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=anthropic-raises-65-billion-overtakes-openai
+url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=anthropic-raises-65-billion-overtakes-openai
+url_status: found
 digest_source: digests\raw\2026-05-29_075712_Inbox_Daily AI News Digest –– May 29,
   2026.md
 content_hash: 56b39c141c1429f80755b2aaa997cb397b9263965ac658b909ef8d071d280987
 normalized_title_hash: 1b989566e41be2a9
-canonical_url_hash: ''
+canonical_url_hash: 797f50265ee5900f
 tags:
 - Hot
 - Breaking

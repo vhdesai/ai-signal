@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-05-19-amazon-s-trainium-starts-winning-over-ai-developers-as-nvidi
 - 2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo
 - 2026-05-18-startup-makes-switching-ai-chips-easier-and-nvidia-just-inve
-- 2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia
 embedding_id: 2026-12-10-aws-ceo-matt-garman-says-switching-off-nvidia-is-getting-eas
 event_name: ''
 ---
@@ -40,5 +39,5 @@ AWS CEO Matt Garman said on the Big Technology Podcast that adapting AI models t
 
 **Entities:** [[Amazon]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-19-amazon-opens-trainium-ai-chips-to-pytorch-developers-with-no]] · [[2026-05-19-amazon-s-trainium-starts-winning-over-ai-developers-as-nvidi]] · [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo]] · [[2026-05-18-startup-makes-switching-ai-chips-easier-and-nvidia-just-inve]] · [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia]]
+**Related:** [[2026-10-19-amazon-opens-trainium-ai-chips-to-pytorch-developers-with-no]] · [[2026-05-19-amazon-s-trainium-starts-winning-over-ai-developers-as-nvidi]] · [[2026-11-29-amazon-prepares-to-sell-trainium-ai-systems-to-outside-custo]] · [[2026-05-18-startup-makes-switching-ai-chips-easier-and-nvidia-just-inve]]
 <!-- graph:end -->

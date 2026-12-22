@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-23-legal-tech-startups-put-ai-disruption-in-a-risky-new-wrapper
-- 2026-07-23-ai-s-capital-and-compute-race-outpaces-the-model-cycle
+- 2026-08-27-the-enterprise-agent-risk-is-inter-agent-complexity-not-auto
 embedding_id: 2026-09-17-microsoft-publishes-frontier-playbook-proprietary-process-da
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Microsoft released a playbook based on its internal AI transformation, arguing t
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-23-legal-tech-startups-put-ai-disruption-in-a-risky-new-wrapper]] · [[2026-07-23-ai-s-capital-and-compute-race-outpaces-the-model-cycle]]
+**Related:** [[2026-08-23-legal-tech-startups-put-ai-disruption-in-a-risky-new-wrapper]] · [[2026-08-27-the-enterprise-agent-risk-is-inter-agent-complexity-not-auto]]
 <!-- graph:end -->

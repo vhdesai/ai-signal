@@ -22,8 +22,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-14-oracle-health-rolls-out-clinical-ai-agent-for-nurses
 - 2026-12-10-oracle-health-brings-ai-agent-clinical-note-capabilities-to
-- 2026-09-24-openevidence-raises-250m-at-a-15b-valuation-as-clinical-ai-c
 - 2026-09-12-weill-cornell-in-nejm-ai-agents-may-expand-not-shrink-the-cl
 - 2026-12-11-oura-closes-625-million-acquisition-of-ai-primary-care-start
 - 2026-09-26-insurers-say-hospital-ai-tools-added-942m-to-healthcare-spen
@@ -40,5 +40,5 @@ Oracle expanded its Clinical AI Agent — which the company says has saved physi
 
 **Entities:** [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-10-oracle-health-brings-ai-agent-clinical-note-capabilities-to]] · [[2026-09-24-openevidence-raises-250m-at-a-15b-valuation-as-clinical-ai-c]] · [[2026-09-12-weill-cornell-in-nejm-ai-agents-may-expand-not-shrink-the-cl]] · [[2026-12-11-oura-closes-625-million-acquisition-of-ai-primary-care-start]] · [[2026-09-26-insurers-say-hospital-ai-tools-added-942m-to-healthcare-spen]]
+**Related:** [[2026-09-14-oracle-health-rolls-out-clinical-ai-agent-for-nurses]] · [[2026-12-10-oracle-health-brings-ai-agent-clinical-note-capabilities-to]] · [[2026-09-12-weill-cornell-in-nejm-ai-agents-may-expand-not-shrink-the-cl]] · [[2026-12-11-oura-closes-625-million-acquisition-of-ai-primary-care-start]] · [[2026-09-26-insurers-say-hospital-ai-tools-added-942m-to-healthcare-spen]]
 <!-- graph:end -->

@@ -21,14 +21,9 @@ themes:
 - model-capabilities
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-12-early-benchmarks-gpt-6-astra-shows-a-step-change-in-spatial
-- 2026-09-12-stationerybench-gpt-6-astra-clears-7-of-100-dual-arm-manipul
-- 2026-09-26-gpt-6-astra-hits-80-on-the-ikea-furniture-assembly-evaluatio
-- 2026-05-06-may-2026-frontier-snapshot-leadership-is-now-category-by-cat
-- 2026-11-02-mit-csail-uses-gpt-6-astra-to-rewrite-qwen-s-weights-directl
+dedupe_status: duplicate
+canonical_article_id: 2026-11-08-co-design-bench-best-coding-agent-fully-solves-only-26-of-re
+related_article_ids: []
 embedding_id: 2026-11-08-co-design-bench-the-best-coding-agent-fully-completes-only-2
 event_name: ''
 ---
@@ -42,5 +37,5 @@ Researchers from Alibaba and several Asian universities built Co-Design Bench fr
 
 **Entities:** [[Alibaba]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-09-12-early-benchmarks-gpt-6-astra-shows-a-step-change-in-spatial]] · [[2026-09-12-stationerybench-gpt-6-astra-clears-7-of-100-dual-arm-manipul]] · [[2026-09-26-gpt-6-astra-hits-80-on-the-ikea-furniture-assembly-evaluatio]] · [[2026-05-06-may-2026-frontier-snapshot-leadership-is-now-category-by-cat]] · [[2026-11-02-mit-csail-uses-gpt-6-astra-to-rewrite-qwen-s-weights-directl]]
+**Canonical:** [[2026-11-08-co-design-bench-best-coding-agent-fully-solves-only-26-of-re]]
 <!-- graph:end -->

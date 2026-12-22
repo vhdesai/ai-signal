@@ -24,11 +24,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-12-huang-agrees-to-testify-before-congress-as-democrats-open-pr
 - 2026-11-12-the-nvidia-china-fallout-widens-huang-will-testify-democrats
 - 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
 - 2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur
-- 2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu
-- 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
+- 2026-12-17-lutnick-tells-the-senate-that-alice-huang-will-soon-be-indic
 embedding_id: 2026-11-12-democrats-open-a-second-congressional-probe-into-nvidia-s-ch
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Sen. Ron Wyden and Rep. Richard Neal wrote to Commerce Secretary Howard Lutnick,
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-testify-democrats]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur]] · [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-brief-congress-lu]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]]
+**Related:** [[2026-11-12-huang-agrees-to-testify-before-congress-as-democrats-open-pr]] · [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-testify-democrats]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur]] · [[2026-12-17-lutnick-tells-the-senate-that-alice-huang-will-soon-be-indic]]
 <!-- graph:end -->

@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-07-alibaba-releases-qwen-drive-1-0-a-unified-perception-and-pla
+- 2026-09-27-alibaba-s-robotics-push-extends-the-zhenwu-qwen-roadmap
 - 2026-08-18-alibaba-s-qwen3-8-27b-brings-frontier-class-local-coding-and
 - 2026-09-07-alibaba-releases-qwen-drive-1-0-a-unified-perception-plannin
 - 2026-09-14-shanghai-ai-lab-ships-intern-w0-a-force-tactile-physical-wor
-- 2026-09-14-shanghai-ai-lab-ships-intern-w0-a-physical-world-model-for-f
 embedding_id: 2026-04-03-sanctuary-ai-demonstrated-a-hydraulic-robotic-hand-achieving
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Sanctuary AI demonstrated a hydraulic robotic hand achieving fingertip-only cube
 
 **Entities:** [[Alibaba]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-07-alibaba-releases-qwen-drive-1-0-a-unified-perception-and-pla]] · [[2026-08-18-alibaba-s-qwen3-8-27b-brings-frontier-class-local-coding-and]] · [[2026-09-07-alibaba-releases-qwen-drive-1-0-a-unified-perception-plannin]] · [[2026-09-14-shanghai-ai-lab-ships-intern-w0-a-force-tactile-physical-wor]] · [[2026-09-14-shanghai-ai-lab-ships-intern-w0-a-physical-world-model-for-f]]
+**Related:** [[2026-09-07-alibaba-releases-qwen-drive-1-0-a-unified-perception-and-pla]] · [[2026-09-27-alibaba-s-robotics-push-extends-the-zhenwu-qwen-roadmap]] · [[2026-08-18-alibaba-s-qwen3-8-27b-brings-frontier-class-local-coding-and]] · [[2026-09-07-alibaba-releases-qwen-drive-1-0-a-unified-perception-plannin]] · [[2026-09-14-shanghai-ai-lab-ships-intern-w0-a-force-tactile-physical-wor]]
 <!-- graph:end -->

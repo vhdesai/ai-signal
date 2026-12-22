@@ -20,14 +20,9 @@ themes:
 - policy-regulation
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-12-openai-publishes-12-manuscripts-claiming-proofs-of-the-abc-c
-- 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
-- 2026-12-12-openai-posts-12-manuscripts-claiming-proofs-of-the-extended
-- 2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof
-- 2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
+dedupe_status: duplicate
+canonical_article_id: 2026-12-12-math-war-openai-posts-12-ai-written-preprints-that-undercut
+related_article_ids: []
 embedding_id: 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
 event_name: ''
 ---
@@ -41,5 +36,5 @@ OpenAI published 12 manuscripts produced by an unreleased internal model, claimi
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-12-openai-publishes-12-manuscripts-claiming-proofs-of-the-abc-c]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-12-12-openai-posts-12-manuscripts-claiming-proofs-of-the-extended]] · [[2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof]] · [[2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
+**Canonical:** [[2026-12-12-math-war-openai-posts-12-ai-written-preprints-that-undercut]]
 <!-- graph:end -->

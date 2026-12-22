@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-18-openai-s-b2b-signals-report-found-that-companies-operating-a
-- 2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu
 - 2026-08-12-openai-enterprise-report-codex-now-drives-64-of-enterprise-t
+- 2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu
+- 2026-12-15-openai-enterprise-ai-use-more-than-doubled-in-2026-and-the-g
 - 2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data
-- 2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu
 embedding_id: 2026-12-15-openai-data-gap-between-frontier-and-typical-enterprises-wid
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI's Enterprise Signals report says the usage gap between frontier and typic
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-18-openai-s-b2b-signals-report-found-that-companies-operating-a]] · [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu]] · [[2026-08-12-openai-enterprise-report-codex-now-drives-64-of-enterprise-t]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu]]
+**Related:** [[2026-05-18-openai-s-b2b-signals-report-found-that-companies-operating-a]] · [[2026-08-12-openai-enterprise-report-codex-now-drives-64-of-enterprise-t]] · [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu]] · [[2026-12-15-openai-enterprise-ai-use-more-than-doubled-in-2026-and-the-g]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]]
 <!-- graph:end -->

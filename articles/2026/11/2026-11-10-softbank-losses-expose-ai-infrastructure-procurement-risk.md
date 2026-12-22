@@ -23,7 +23,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-softbank-s-7-billion-quarterly-loss-highlights-infrastructur
-- 2026-11-10-november-10-2026-wall-street-journal-3
+- 2026-11-10-the-financing-squeeze-shows-up-in-results-softbank-s-7-billi
+- 2026-11-10-the-ai-financing-squeeze-shows-up-in-results-softbank-s-7-bi
 - 2026-06-10-softbank-faces-more-friction-on-6b-loan-backed-by-openai-sta
 embedding_id: 2026-11-10-softbank-losses-expose-ai-infrastructure-procurement-risk
 event_name: ''
@@ -38,5 +39,5 @@ CNBC reports that SoftBank recorded a quarterly net loss of about $7 billion, in
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-09-softbank-s-7-billion-quarterly-loss-highlights-infrastructur]] · [[2026-11-10-november-10-2026-wall-street-journal-3]] · [[2026-06-10-softbank-faces-more-friction-on-6b-loan-backed-by-openai-sta]]
+**Related:** [[2026-11-09-softbank-s-7-billion-quarterly-loss-highlights-infrastructur]] · [[2026-11-10-the-financing-squeeze-shows-up-in-results-softbank-s-7-billi]] · [[2026-11-10-the-ai-financing-squeeze-shows-up-in-results-softbank-s-7-bi]] · [[2026-06-10-softbank-faces-more-friction-on-6b-loan-backed-by-openai-sta]]
 <!-- graph:end -->

@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-lyrics-in
 related_article_ids:
+- 2026-08-30-anthropic-faces-renewed-music-copyright-allegations-over-cla
 - 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co
 - 2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-over
 embedding_id: 2026-08-29-sony-music-and-warner-sue-anthropic-over-lyrics-in-training
@@ -38,5 +39,5 @@ Filed in N.D. Cal., naming Anthropic, CEO Amodei, and co-founder Mann. Alleges t
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
 **Canonical:** [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-lyrics-in]]
-**Related:** [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]] · [[2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-over]]
+**Related:** [[2026-08-30-anthropic-faces-renewed-music-copyright-allegations-over-cla]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]] · [[2026-08-29-sony-music-publishing-and-warner-chappell-sue-anthropic-over]]
 <!-- graph:end -->

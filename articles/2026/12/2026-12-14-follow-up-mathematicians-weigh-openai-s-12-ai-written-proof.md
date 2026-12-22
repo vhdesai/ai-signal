@@ -22,7 +22,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
-- 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
 embedding_id: 2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof
 event_name: ''
 ---
@@ -36,5 +35,5 @@ Coverage of OpenAI's proposed proofs of the abc conjecture, Schanuel's conjectur
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]] · [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
+**Related:** [[2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
 <!-- graph:end -->

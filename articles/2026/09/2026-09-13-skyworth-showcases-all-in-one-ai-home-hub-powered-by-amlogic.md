@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-18-google-reframes-cc-as-an-ai-agent-for-household-coordination
 - 2026-10-11-apple-s-reported-homeview-hub-would-put-siri-back-at-the-cen
+- 2026-12-16-anthropic-and-arm-extend-the-model-hardware-standard-to-sens
 - 2026-10-07-automation-anywhere-acquires-boost-ai-connecting-conversatio
-- 2026-09-04-ifa-berlin-highlights-local-ai-as-amd-pushes-personal-device
-- 2026-05-03-google-gemini-ai-assistant-deployed-in-millions-of-vehicles
+- 2026-12-20-apple-job-listing-shows-it-is-building-on-device-siri-ai-age
 embedding_id: 2026-09-13-skyworth-showcases-all-in-one-ai-home-hub-powered-by-amlogic
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Skyworth Digital announced an all-in-one AI Home Hub built on Amlogic's S905D5 S
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-18-google-reframes-cc-as-an-ai-agent-for-household-coordination]] · [[2026-10-11-apple-s-reported-homeview-hub-would-put-siri-back-at-the-cen]] · [[2026-10-07-automation-anywhere-acquires-boost-ai-connecting-conversatio]] · [[2026-09-04-ifa-berlin-highlights-local-ai-as-amd-pushes-personal-device]] · [[2026-05-03-google-gemini-ai-assistant-deployed-in-millions-of-vehicles]]
+**Related:** [[2026-09-18-google-reframes-cc-as-an-ai-agent-for-household-coordination]] · [[2026-10-11-apple-s-reported-homeview-hub-would-put-siri-back-at-the-cen]] · [[2026-12-16-anthropic-and-arm-extend-the-model-hardware-standard-to-sens]] · [[2026-10-07-automation-anywhere-acquires-boost-ai-connecting-conversatio]] · [[2026-12-20-apple-job-listing-shows-it-is-building-on-device-siri-ai-age]]
 <!-- graph:end -->

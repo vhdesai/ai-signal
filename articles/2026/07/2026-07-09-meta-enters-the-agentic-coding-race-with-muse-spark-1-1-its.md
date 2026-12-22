@@ -8,7 +8,7 @@ url_canonical: https://techcrunch.com/2026/07/09/meta-enters-the-crowded-ai-codi
 url_status: ok
 digest_source: digests\raw\2026-07-10_082135_Inbox_Fw Daily AI News Digest - July
   10, 2026.md
-content_hash: 17a82a76c59fc1f94271b569f3445f6734e2bcb7673e65fcc0f68b5f45f1d888
+content_hash: 3c37c80c6fd1121e8e7cc201eafa13287a7badd555e3e214eb4d7386aa983150
 normalized_title_hash: 16799a96bf490793
 canonical_url_hash: 9683c84e437bc211
 tags: []
@@ -29,7 +29,7 @@ event_name: ''
 
 # Meta enters the agentic-coding race with Muse Spark 1.1, its first paid API
 
-Meta's Superintelligence Labs released Muse Spark 1.1, its first paid developer API, with pricing pitched at roughly a quarter of rival frontier-model costs. The model emphasizes computer-use skills, app navigation, browsing, and form completion with a 1M-token multimodal context window. Meta is explicitly using price to pressure OpenAI, Anthropic, and Google. NEW ROBOTICS
+Meta's Superintelligence Labs released Muse Spark 1.1, its first paid developer API, with pricing pitched at roughly a quarter of rival frontier-model costs. The model emphasizes computer-use skills, app navigation, browsing, and form completion with a 1M-token multimodal context window. Meta is explicitly using price to pressure OpenAI, Anthropic, and Google. ROBOTICS
 
 <!-- graph:start -->
 ## Connections

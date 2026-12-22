@@ -38,7 +38,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-29-october-29-2026-cursor
+- 2026-10-29-the-ai-developer-toolchain-becomes-a-primary-attack-surface
 - 2026-11-13-cursor-traces-a-malicious-claude-code-extension-to-a-key-lea
 - 2026-11-13-cursor-traces-its-breach-and-a-malicious-claude-code-extensi
 - 2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym
@@ -56,5 +56,5 @@ Source Date-uncertain exception: October 30 date only; retained as a 24–48-hou
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-10-29-october-29-2026-cursor]] · [[2026-11-13-cursor-traces-a-malicious-claude-code-extension-to-a-key-lea]] · [[2026-11-13-cursor-traces-its-breach-and-a-malicious-claude-code-extensi]] · [[2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym]] · [[2026-11-05-verification-limits-the-openai-linux-security-article-and-re]]
+**Related:** [[2026-10-29-the-ai-developer-toolchain-becomes-a-primary-attack-surface]] · [[2026-11-13-cursor-traces-a-malicious-claude-code-extension-to-a-key-lea]] · [[2026-11-13-cursor-traces-its-breach-and-a-malicious-claude-code-extensi]] · [[2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym]] · [[2026-11-05-verification-limits-the-openai-linux-security-article-and-re]]
 <!-- graph:end -->

@@ -18,14 +18,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo
-- 2026-05-24-stanford-hai-publishes-the-2026-ai-index-capability-is-not-p
-- 2026-09-22-stanford-hai-experts-on-whether-ai-can-be-slowed-down-the-ki
-- 2026-05-05-stanford-hai-2026-ai-index-china-has-erased-the-u-s-ai-perfo
-- 2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at
+dedupe_status: duplicate
+canonical_article_id: 2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t
+related_article_ids: []
 embedding_id: 2026-12-08-stanford-scholars-document-rise-of-benchmark-gag-clauses-tha
 event_name: ''
 ---
@@ -39,5 +34,5 @@ Stanford HAI scholars documented a sharp rise in terms of use that prohibit benc
 
 **Entities:** [[Oracle]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo]] · [[2026-05-24-stanford-hai-publishes-the-2026-ai-index-capability-is-not-p]] · [[2026-09-22-stanford-hai-experts-on-whether-ai-can-be-slowed-down-the-ki]] · [[2026-05-05-stanford-hai-2026-ai-index-china-has-erased-the-u-s-ai-perfo]] · [[2026-05-05-stanford-hai-s-400-page-2026-ai-index-documented-a-field-at]]
+**Canonical:** [[2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t]]
 <!-- graph:end -->

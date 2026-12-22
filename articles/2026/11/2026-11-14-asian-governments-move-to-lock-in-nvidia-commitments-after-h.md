@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-11-15-south-korea-s-science-ministry-said-nvidia-reaffirmed-its-pl
 - 2026-11-14-asian-governments-emphasize-continuity-in-nvidia-infrastruct
 - 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
-- 2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as
+- 2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f
 embedding_id: 2026-11-14-asian-governments-move-to-lock-in-nvidia-commitments-after-h
 event_name: ''
 ---
@@ -38,5 +38,5 @@ South Korea's Science Ministry said Nvidia reaffirmed its plan to supply 260,000
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-15-south-korea-s-science-ministry-said-nvidia-reaffirmed-its-pl]] · [[2026-11-14-asian-governments-emphasize-continuity-in-nvidia-infrastruct]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as]]
+**Related:** [[2026-11-15-south-korea-s-science-ministry-said-nvidia-reaffirmed-its-pl]] · [[2026-11-14-asian-governments-emphasize-continuity-in-nvidia-infrastruct]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f]]
 <!-- graph:end -->

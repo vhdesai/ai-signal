@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-26-new-arxiv-work-questions-two-load-bearing-assumptions-about
-- 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
 - 2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness
+- 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
 - 2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a
 - 2026-05-28-arxiv-sees-new-wave-of-agentic-rl-and-tool-use-papers
 embedding_id: 2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta
@@ -37,5 +37,5 @@ The paper argues LLM agents stay "reactive" in long-horizon tasks because they l
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-26-new-arxiv-work-questions-two-load-bearing-assumptions-about]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness]] · [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a]] · [[2026-05-28-arxiv-sees-new-wave-of-agentic-rl-and-tool-use-papers]]
+**Related:** [[2026-06-26-new-arxiv-work-questions-two-load-bearing-assumptions-about]] · [[2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a]] · [[2026-05-28-arxiv-sees-new-wave-of-agentic-rl-and-tool-use-papers]]
 <!-- graph:end -->

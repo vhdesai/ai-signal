@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-nvidia-proposes-keeping-ownership-of-its-servers-outside-the
 - 2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv
 - 2026-12-11-dell-shares-fall-9-as-investors-weigh-nvidia-s-shift-to-rent
-- 2026-08-28-nvidia-pauses-ai-cloud-revenue-sharing-deals-amid-antitrust
 embedding_id: 2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl
 event_name: ''
 ---
@@ -38,5 +38,5 @@ In a Dec. 10 statement to the House Intelligence Committee, CEO Jensen Huang sai
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv]] · [[2026-12-11-dell-shares-fall-9-as-investors-weigh-nvidia-s-shift-to-rent]] · [[2026-08-28-nvidia-pauses-ai-cloud-revenue-sharing-deals-amid-antitrust]]
+**Related:** [[2026-12-18-nvidia-proposes-keeping-ownership-of-its-servers-outside-the]] · [[2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv]] · [[2026-12-11-dell-shares-fall-9-as-investors-weigh-nvidia-s-shift-to-rent]]
 <!-- graph:end -->

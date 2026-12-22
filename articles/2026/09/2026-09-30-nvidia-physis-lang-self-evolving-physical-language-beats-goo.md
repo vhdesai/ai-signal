@@ -34,10 +34,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-08-28-subject-daily-ai-news-digest-august-28-2026
-- 2026-08-27-subject-daily-ai-news-digest-august-27-2026
+- 2026-09-30-nvidia-physis-lang-self-evolving-physical-language-beats-veo
 - 2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i
+- 2026-05-22-curated-executive-briefing-on-the-most-significant-developme
 - 2026-10-06-subject-daily-ai-news-digest-october-6-2026
+- 2026-04-20-model-cadence-tightening-anthropic-openai-and-xai-all-pushed
 embedding_id: 2026-09-30-nvidia-physis-lang-self-evolving-physical-language-beats-goo
 event_name: ''
 ---
@@ -51,5 +52,5 @@ NVIDIA Research introduced Physis-Lang, a self-evolving symbolic language for ph
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-08-27-subject-daily-ai-news-digest-august-27-2026]] · [[2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]]
+**Related:** [[2026-09-30-nvidia-physis-lang-self-evolving-physical-language-beats-veo]] · [[2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-04-20-model-cadence-tightening-anthropic-openai-and-xai-all-pushed]]
 <!-- graph:end -->

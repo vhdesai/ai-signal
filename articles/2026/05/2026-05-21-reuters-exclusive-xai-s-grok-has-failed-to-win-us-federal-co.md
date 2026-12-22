@@ -4,14 +4,14 @@ title: 'Reuters exclusive: xAI''s Grok has failed to win US federal contracts, u
   SpaceX IPO pitch'
 date: '2026-05-21'
 source: Reuters via U.S. News  · xAI / SpaceX
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.usnews.com/news/top-news/articles/2026-05-21/exclusive-grok-falls-flat-in-washington-undercutting-spacexs-ai-growth-story
+url_canonical: https://www.usnews.com/news/top-news/articles/2026-05-21/exclusive-grok-falls-flat-in-washington-undercutting-spacexs-ai-growth-story
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 402161f69302012940e47a551aa50c935d9347d1d1246567d520ca10985568fd
 normalized_title_hash: 11bfbd817c9eb5ba
-canonical_url_hash: ''
+canonical_url_hash: 9b4af47731301dc6
 tags:
 - Breaking
 entities:

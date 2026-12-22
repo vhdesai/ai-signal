@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-18-rhodium-top-chinese-ai-models-generate-10-of-openai-anthropi
+- 2026-10-07-china-s-open-ai-models-are-winning-global-users-but-value-ca
 - 2026-08-03-chinese-open-models-are-reshaping-the-competitive-math-for-a
 - 2026-07-02-china-s-low-cost-glm-5-2-z-ai-rivals-openai-and-anthropic-on
-- 2026-10-07-scmp-reports-china-s-open-ai-models-are-winning-global-users
 embedding_id: 2026-12-10-chinese-ai-models-drop-out-of-a-global-top-10-as-rhodium-war
 event_name: ''
 ---
@@ -41,5 +41,5 @@ No Chinese model made the top 10 of a closely watched AI ranking released Thursd
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-18-rhodium-top-chinese-ai-models-generate-10-of-openai-anthropi]] · [[2026-08-03-chinese-open-models-are-reshaping-the-competitive-math-for-a]] · [[2026-07-02-china-s-low-cost-glm-5-2-z-ai-rivals-openai-and-anthropic-on]] · [[2026-10-07-scmp-reports-china-s-open-ai-models-are-winning-global-users]]
+**Related:** [[2026-09-18-rhodium-top-chinese-ai-models-generate-10-of-openai-anthropi]] · [[2026-10-07-china-s-open-ai-models-are-winning-global-users-but-value-ca]] · [[2026-08-03-chinese-open-models-are-reshaping-the-competitive-math-for-a]] · [[2026-07-02-china-s-low-cost-glm-5-2-z-ai-rivals-openai-and-anthropic-on]]
 <!-- graph:end -->

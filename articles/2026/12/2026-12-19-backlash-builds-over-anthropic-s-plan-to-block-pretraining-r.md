@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-19-anthropic-will-block-claude-users-from-ai-pretraining-resear
 - 2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear
 - 2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for
 - 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
-- 2026-11-30-anthropic-delays-frontier-training-and-proposes-enforceable
 embedding_id: 2026-12-19-backlash-builds-over-anthropic-s-plan-to-block-pretraining-r
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic's next Opus model will refuse LLM pretraining research (training data,
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-11-30-anthropic-delays-frontier-training-and-proposes-enforceable]]
+**Related:** [[2026-12-19-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]]
 <!-- graph:end -->

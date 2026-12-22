@@ -23,7 +23,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-12-baidu-launches-ernie-5-5-flash-preview-and-a-token-exchange
 - 2026-11-05-baidu-released-downloadable-weights-for-ernie-5-5-flash-base
-- 2026-11-09-baidu-s-ernie-evolve-agents-beat-public-benchmark-records-an
 embedding_id: 2026-11-24-baidu-s-ernie-5-5-flash-preview-gets-day-zero-vllm-support
 event_name: ''
 ---
@@ -37,5 +36,5 @@ Baidu and vLLM describe a plugin that runs ERNIE 5.5 Flash Preview on the releas
 
 **Entities:** [[Baidu]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-12-baidu-launches-ernie-5-5-flash-preview-and-a-token-exchange]] · [[2026-11-05-baidu-released-downloadable-weights-for-ernie-5-5-flash-base]] · [[2026-11-09-baidu-s-ernie-evolve-agents-beat-public-benchmark-records-an]]
+**Related:** [[2026-11-12-baidu-launches-ernie-5-5-flash-preview-and-a-token-exchange]] · [[2026-11-05-baidu-released-downloadable-weights-for-ernie-5-5-flash-base]]
 <!-- graph:end -->

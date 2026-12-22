@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-claude-can-now-build-custom-home-screen-widgets-for-iphone-i
 - 2026-12-10-apple-homeview-27-3-brings-chatgpt-claude-and-gemini-apps-to
 - 2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation
 - 2026-12-10-claude-duet-opens-to-all-paid-tiers-and-apple-s-homeview-add
-- 2026-07-07-anthropic-expands-claude-cowork-to-iphone-and-the-web
 embedding_id: 2026-12-15-claude-can-now-build-custom-home-screen-widgets-on-ios-and-a
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Claude users can now generate custom phone widgets, in effect mini-apps that byp
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-10-apple-homeview-27-3-brings-chatgpt-claude-and-gemini-apps-to]] · [[2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation]] · [[2026-12-10-claude-duet-opens-to-all-paid-tiers-and-apple-s-homeview-add]] · [[2026-07-07-anthropic-expands-claude-cowork-to-iphone-and-the-web]]
+**Related:** [[2026-12-14-claude-can-now-build-custom-home-screen-widgets-for-iphone-i]] · [[2026-12-10-apple-homeview-27-3-brings-chatgpt-claude-and-gemini-apps-to]] · [[2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation]] · [[2026-12-10-claude-duet-opens-to-all-paid-tiers-and-apple-s-homeview-add]]
 <!-- graph:end -->

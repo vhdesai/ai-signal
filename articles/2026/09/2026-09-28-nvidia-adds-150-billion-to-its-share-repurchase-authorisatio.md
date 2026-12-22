@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-09-28-nvidia-authorises-an-additional-150b-in-buybacks-raising-the
 - 2026-09-28-nvidia-authorizes-additional-150-billion-share-repurchase
 - 2026-09-28-nvidia-authorizes-an-additional-150-billion-in-buybacks-the
-- 2026-09-28-nvidia-authorizes-additional-150-billion-buyback-largest-inc
+- 2026-09-28-nvidia-authorizes-a-record-150b-stock-buyback-largest-single
 embedding_id: 2026-09-28-nvidia-adds-150-billion-to-its-share-repurchase-authorisatio
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Nvidia's board authorised an additional $150 billion under the existing share re
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-28-nvidia-authorizes-an-additional-150b-in-buybacks-total-remai]] · [[2026-09-28-nvidia-authorises-an-additional-150b-in-buybacks-raising-the]] · [[2026-09-28-nvidia-authorizes-additional-150-billion-share-repurchase]] · [[2026-09-28-nvidia-authorizes-an-additional-150-billion-in-buybacks-the]] · [[2026-09-28-nvidia-authorizes-additional-150-billion-buyback-largest-inc]]
+**Related:** [[2026-09-28-nvidia-authorizes-an-additional-150b-in-buybacks-total-remai]] · [[2026-09-28-nvidia-authorises-an-additional-150b-in-buybacks-raising-the]] · [[2026-09-28-nvidia-authorizes-additional-150-billion-share-repurchase]] · [[2026-09-28-nvidia-authorizes-an-additional-150-billion-in-buybacks-the]] · [[2026-09-28-nvidia-authorizes-a-record-150b-stock-buyback-largest-single]]
 <!-- graph:end -->

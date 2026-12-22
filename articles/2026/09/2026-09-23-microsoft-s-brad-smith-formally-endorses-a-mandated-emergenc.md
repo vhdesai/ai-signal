@@ -9,7 +9,7 @@ url_canonical: https://www.wsj.com/business/a-kill-switch-for-ai-microsofts-brad
 url_status: broken
 digest_source: digests\raw\2026-09-24_070124_Inbox_Daily AI News Digest - September
   24, 2026.md
-content_hash: 937884715fcae4b18ea2afaa9668956089aba040c603d70b85664819e9cee42f
+content_hash: 9daf27bf94161c986f3bf8d7848460749b31e38b937ca1fd82607640904dde9b
 normalized_title_hash: 668c03cc6d3a8601
 canonical_url_hash: 0f5fa1e32a76b7d3
 tags: []
@@ -28,7 +28,7 @@ event_name: ''
 
 # Microsoft’s Brad Smith Formally Endorses a Mandated "Emergency Brake" for Advanced AI Systems
 
-Microsoft Vice Chair and President Brad Smith told the WSJ Leadership Institute that some AI regulation is "inevitable" and argued any AI automating critical infrastructure or autonomous systems should carry an emergency brake — with shutdown authority held redundantly by the model developer, the cloud infrastructure provider, and the enterprise operating the agents. Smith said he would not object to regulation requiring such a mechanism, a notable position from the largest commercial deployer of frontier models. Arriving the same week as the Australian disclosure and Microsoft’s own Humanist AI Code of Conduct, it signals the hyperscaler position shifting from voluntary frameworks toward enforceable controls at the deployment layer — and it opens visible daylight with the White House on safety governance. Industry News BREAKING EXCLUSIVE FINANCE
+Microsoft Vice Chair and President Brad Smith told the WSJ Leadership Institute that some AI regulation is "inevitable" and argued any AI automating critical infrastructure or autonomous systems should carry an emergency brake — with shutdown authority held redundantly by the model developer, the cloud infrastructure provider, and the enterprise operating the agents. Smith said he would not object to regulation requiring such a mechanism, a notable position from the largest commercial deployer of frontier models. Arriving the same week as the Australian disclosure and Microsoft’s own Humanist AI Code of Conduct, it signals the hyperscaler position shifting from voluntary frameworks toward enforceable controls at the deployment layer — and it opens visible daylight with the White House on safety governance. Industry News EXCLUSIVE FINANCE
 
 <!-- graph:start -->
 ## Connections

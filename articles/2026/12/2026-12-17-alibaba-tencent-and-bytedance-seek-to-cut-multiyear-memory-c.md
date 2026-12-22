@@ -29,9 +29,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit
 - 2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an
+- 2026-12-17-china-alibaba-bytedance-and-tencent-seek-to-cut-memory-contr
 - 2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de
 - 2026-10-13-asian-memory-chip-stocks-sell-off-despite-ai-demand
-- 2026-11-06-tsmc-weighs-making-3d-dram-at-nvidia-s-request-as-the-memory
 embedding_id: 2026-12-17-alibaba-tencent-and-bytedance-seek-to-cut-multiyear-memory-c
 event_name: ''
 ---
@@ -45,5 +45,5 @@ According to The Information, which cited people involved in the talks, China's 
 
 **Entities:** [[Alibaba]] · [[ByteDance]] · [[Samsung]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit]] · [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an]] · [[2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de]] · [[2026-10-13-asian-memory-chip-stocks-sell-off-despite-ai-demand]] · [[2026-11-06-tsmc-weighs-making-3d-dram-at-nvidia-s-request-as-the-memory]]
+**Related:** [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit]] · [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an]] · [[2026-12-17-china-alibaba-bytedance-and-tencent-seek-to-cut-memory-contr]] · [[2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de]] · [[2026-10-13-asian-memory-chip-stocks-sell-off-despite-ai-demand]]
 <!-- graph:end -->

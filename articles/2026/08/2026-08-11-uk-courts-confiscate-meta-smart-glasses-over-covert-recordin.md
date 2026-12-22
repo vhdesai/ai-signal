@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-14-ai-glasses-land-meta-oakley-and-ray-ban-in-german-court
 - 2026-08-27-meta-closes-smart-glasses-loophole-that-allowed-recording-wi
 - 2026-07-08-meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strateg
-- 2026-10-18-ai-wearables-run-into-wiretap-law-limits-as-personal-agents
+- 2026-10-18-ai-wearables-hit-wiretap-law-limits-in-12-states
 embedding_id: 2026-08-11-uk-courts-confiscate-meta-smart-glasses-over-covert-recordin
 event_name: ''
 ---
@@ -38,5 +38,5 @@ His Majesty's Courts & Tribunals Service will seize camera-equipped smart glasse
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-28-meta-closes-smart-glasses-recording-loophole-launches-privac]] · [[2026-08-14-ai-glasses-land-meta-oakley-and-ray-ban-in-german-court]] · [[2026-08-27-meta-closes-smart-glasses-loophole-that-allowed-recording-wi]] · [[2026-07-08-meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strateg]] · [[2026-10-18-ai-wearables-run-into-wiretap-law-limits-as-personal-agents]]
+**Related:** [[2026-08-28-meta-closes-smart-glasses-recording-loophole-launches-privac]] · [[2026-08-14-ai-glasses-land-meta-oakley-and-ray-ban-in-german-court]] · [[2026-08-27-meta-closes-smart-glasses-loophole-that-allowed-recording-wi]] · [[2026-07-08-meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strateg]] · [[2026-10-18-ai-wearables-hit-wiretap-law-limits-in-12-states]]
 <!-- graph:end -->

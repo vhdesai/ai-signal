@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-15-uc-san-diego-joins-doe-funded-ai-driven-geothermal-energy-pr
+- 2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met
 - 2026-06-26-chevron-signals-more-ai-data-center-power-deals-after-micros
 - 2026-06-18-ai-data-centers-receive-a-government-mandated-fast-lane-to-t
 - 2026-06-22-chevron-strikes-power-deal-with-microsoft-for-west-texas-ai
-- 2026-06-30-brookfield-and-bloom-energy-scale-ai-power-partnership-to-25
-- 2026-07-13-white-house-reportedly-seeks-utility-and-data-center-pledge
 embedding_id: 2026-08-24-uc-san-diego-to-test-novel-power-technology-for-ai-data-cent
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The San Diego Supercomputer Center will pilot a new power-delivery technology in
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-26-chevron-signals-more-ai-data-center-power-deals-after-micros]] · [[2026-06-18-ai-data-centers-receive-a-government-mandated-fast-lane-to-t]] · [[2026-06-22-chevron-strikes-power-deal-with-microsoft-for-west-texas-ai]] · [[2026-06-30-brookfield-and-bloom-energy-scale-ai-power-partnership-to-25]] · [[2026-07-13-white-house-reportedly-seeks-utility-and-data-center-pledge]]
+**Related:** [[2026-10-15-uc-san-diego-joins-doe-funded-ai-driven-geothermal-energy-pr]] · [[2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met]] · [[2026-06-26-chevron-signals-more-ai-data-center-power-deals-after-micros]] · [[2026-06-18-ai-data-centers-receive-a-government-mandated-fast-lane-to-t]] · [[2026-06-22-chevron-strikes-power-deal-with-microsoft-for-west-texas-ai]]
 <!-- graph:end -->

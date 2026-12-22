@@ -43,6 +43,7 @@ related_article_ids:
 - 2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections
 - 2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un
 - 2026-09-11-california-enacts-adam-s-law-the-first-comprehensive-chatbot
+- 2026-10-11-chatgpt-for-teens-puts-openai-s-age-aware-safeguards-into-th
 embedding_id: 2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors
 event_name: ''
 ---
@@ -56,5 +57,5 @@ Governor Hochul signed legislation restricting unsafe chatbot features for minor
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections]] · [[2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un]] · [[2026-09-11-california-enacts-adam-s-law-the-first-comprehensive-chatbot]]
+**Related:** [[2026-10-28-lawmakers-move-toward-ai-incident-disclosure-and-protections]] · [[2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un]] · [[2026-09-11-california-enacts-adam-s-law-the-first-comprehensive-chatbot]] · [[2026-10-11-chatgpt-for-teens-puts-openai-s-age-aware-safeguards-into-th]]
 <!-- graph:end -->

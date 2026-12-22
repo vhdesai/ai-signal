@@ -27,7 +27,6 @@ related_article_ids:
 - 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab
 - 2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an
 - 2026-11-14-major-nvidia-shareholders-urge-the-board-not-to-rush-huang-s
-- 2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs
 embedding_id: 2026-11-15-bessent-demands-an-outside-nvidia-ceo-as-huang-s-allies-push
 event_name: ''
 ---
@@ -41,5 +40,5 @@ Treasury Secretary Scott Bessent called for a dramatic shake-up and an outside C
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]] · [[2026-11-14-major-nvidia-shareholders-urge-the-board-not-to-rush-huang-s]] · [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-after-washington-signs]]
+**Related:** [[2026-11-23-nvidia-reinstates-jensen-huang-as-ceo-and-the-stock-jumps-ab]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]] · [[2026-11-14-major-nvidia-shareholders-urge-the-board-not-to-rush-huang-s]]
 <!-- graph:end -->

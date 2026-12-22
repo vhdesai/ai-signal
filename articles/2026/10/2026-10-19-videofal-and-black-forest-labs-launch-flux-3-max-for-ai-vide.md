@@ -17,13 +17,9 @@ themes:
 - model-capabilities
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-07-23-black-forest-labs-launches-flux-3-for-image-and-short-video
-- 2026-10-02-black-forest-labs-ships-flux-3-image-with-multi-step-localiz
-- 2026-09-23-black-forest-labs-debuts-flux-3-action-an-open-weights-robot
-- 2026-07-31-bytedance-launches-seedance-2-5-as-chinese-labs-press-a-gene
+dedupe_status: duplicate
+canonical_article_id: 2026-10-19-fal-launches-flux-3-max-claiming-22-faster-ai-video-generati
+related_article_ids: []
 embedding_id: 2026-10-19-videofal-and-black-forest-labs-launch-flux-3-max-for-ai-vide
 event_name: ''
 ---
@@ -36,5 +32,5 @@ The companies say FLUX 3 Max generated a 10-second clip in 12.45 seconds, versus
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-07-23-black-forest-labs-launches-flux-3-for-image-and-short-video]] · [[2026-10-02-black-forest-labs-ships-flux-3-image-with-multi-step-localiz]] · [[2026-09-23-black-forest-labs-debuts-flux-3-action-an-open-weights-robot]] · [[2026-07-31-bytedance-launches-seedance-2-5-as-chinese-labs-press-a-gene]]
+**Canonical:** [[2026-10-19-fal-launches-flux-3-max-claiming-22-faster-ai-video-generati]]
 <!-- graph:end -->

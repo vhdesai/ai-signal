@@ -25,6 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a
 - 2026-06-04-anthropic-s-daniela-amodei-shrugs-off-doubts-about-ai-return
+- 2026-12-07-amodei-backs-a-global-ai-pause-only-if-it-is-verifiable-and
 - 2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but
 - 2026-05-15-anthropic-calls-for-tighter-us-chip-restrictions-on-china
 embedding_id: 2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export
@@ -40,5 +41,5 @@ Anthropic president Daniela Amodei said in an interview with The Atlantic this w
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a]] · [[2026-06-04-anthropic-s-daniela-amodei-shrugs-off-doubts-about-ai-return]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-05-15-anthropic-calls-for-tighter-us-chip-restrictions-on-china]]
+**Related:** [[2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a]] · [[2026-06-04-anthropic-s-daniela-amodei-shrugs-off-doubts-about-ai-return]] · [[2026-12-07-amodei-backs-a-global-ai-pause-only-if-it-is-verifiable-and]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-05-15-anthropic-calls-for-tighter-us-chip-restrictions-on-china]]
 <!-- graph:end -->

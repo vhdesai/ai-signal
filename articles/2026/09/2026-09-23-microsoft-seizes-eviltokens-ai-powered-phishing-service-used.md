@@ -21,14 +21,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-22-microsoft-disrupts-eviltokens-an-ai-native-cybercrime-servic
-- 2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc
-- 2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co
-- 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
-- 2026-12-17-the-justice-department-confirmed-a-breach-of-a-legacy-system
+dedupe_status: duplicate
+canonical_article_id: 2026-09-23-microsoft-seizes-eviltokens-ai-powered-phishing-service-infr
+related_article_ids: []
 embedding_id: 2026-09-23-microsoft-seizes-eviltokens-ai-powered-phishing-service-used
 event_name: ''
 ---
@@ -42,5 +37,5 @@ Microsoft announced it helped dismantle EvilTokens, an AI chatbot designed to as
 
 **Entities:** [[Google]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-22-microsoft-disrupts-eviltokens-an-ai-native-cybercrime-servic]] · [[2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc]] · [[2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-12-17-the-justice-department-confirmed-a-breach-of-a-legacy-system]]
+**Canonical:** [[2026-09-23-microsoft-seizes-eviltokens-ai-powered-phishing-service-infr]]
 <!-- graph:end -->

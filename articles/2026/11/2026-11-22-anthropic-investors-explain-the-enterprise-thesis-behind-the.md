@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-22-anthropic-investors-explain-the-adoption-signals-behind-thei
+- 2026-10-28-anthropic-ipo-economics-spotlight-strategic-hyperscaler-upsi
 - 2026-08-24-investor-speculation-builds-around-a-potential-2-trillion-an
 - 2026-07-15-anthropic-moves-closer-to-a-mega-ipo-as-bankers-line-up-inve
 - 2026-10-19-anthropic-public-benefit-pledge-draws-market-debate
-- 2026-08-12-anthropic-works-to-shore-up-investor-confidence-ahead-of-a-b
 embedding_id: 2026-11-22-anthropic-investors-explain-the-enterprise-thesis-behind-the
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Notable Capital, GIC and Baillie Gifford describe why they backed Anthropic at v
 
 **Entities:** [[Anthropic]] · [[IBM]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-22-anthropic-investors-explain-the-adoption-signals-behind-thei]] · [[2026-08-24-investor-speculation-builds-around-a-potential-2-trillion-an]] · [[2026-07-15-anthropic-moves-closer-to-a-mega-ipo-as-bankers-line-up-inve]] · [[2026-10-19-anthropic-public-benefit-pledge-draws-market-debate]] · [[2026-08-12-anthropic-works-to-shore-up-investor-confidence-ahead-of-a-b]]
+**Related:** [[2026-11-22-anthropic-investors-explain-the-adoption-signals-behind-thei]] · [[2026-10-28-anthropic-ipo-economics-spotlight-strategic-hyperscaler-upsi]] · [[2026-08-24-investor-speculation-builds-around-a-potential-2-trillion-an]] · [[2026-07-15-anthropic-moves-closer-to-a-mega-ipo-as-bankers-line-up-inve]] · [[2026-10-19-anthropic-public-benefit-pledge-draws-market-debate]]
 <!-- graph:end -->

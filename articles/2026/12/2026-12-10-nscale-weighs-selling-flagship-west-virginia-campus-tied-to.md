@@ -26,9 +26,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale
+- 2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over
 - 2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for
 - 2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro
-- 2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45
 embedding_id: 2026-12-10-nscale-weighs-selling-flagship-west-virginia-campus-tied-to
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Nscale is considering a sale of its 2,250-acre Monarch Compute Campus in West Vi
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale]] · [[2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for]] · [[2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro]] · [[2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45]]
+**Related:** [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale]] · [[2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over]] · [[2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for]] · [[2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro]]
 <!-- graph:end -->

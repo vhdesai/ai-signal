@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-12-20-china-s-world-ai-cooperation-organization-begins-operations
 - 2026-07-17-xi-jinping-champions-open-source-ai-and-launches-the-waico-a
 - 2026-07-13-xi-jinping-to-personally-keynote-shanghai-s-world-ai-confere
-- 2026-12-20-about-300-delegates-from-the-founding-countries-attended-the
 - 2026-09-14-xi-at-brics-china-will-lead-ai-cooperation-for-the-global-so
 embedding_id: 2026-12-19-china-led-world-ai-cooperation-organization-waico-begins-ful
 event_name: ''
@@ -38,5 +37,5 @@ At WAICO's first Council plenary in Shanghai, members adopted internal rules and
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-20-china-s-world-ai-cooperation-organization-begins-operations]] · [[2026-07-17-xi-jinping-champions-open-source-ai-and-launches-the-waico-a]] · [[2026-07-13-xi-jinping-to-personally-keynote-shanghai-s-world-ai-confere]] · [[2026-12-20-about-300-delegates-from-the-founding-countries-attended-the]] · [[2026-09-14-xi-at-brics-china-will-lead-ai-cooperation-for-the-global-so]]
+**Related:** [[2026-12-20-china-s-world-ai-cooperation-organization-begins-operations]] · [[2026-07-17-xi-jinping-champions-open-source-ai-and-launches-the-waico-a]] · [[2026-07-13-xi-jinping-to-personally-keynote-shanghai-s-world-ai-confere]] · [[2026-09-14-xi-at-brics-china-will-lead-ai-cooperation-for-the-global-so]]
 <!-- graph:end -->

@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-05-22-ai-is-being-used-to-resurrect-the-voices-of-dead-pilots
 - 2026-08-18-fda-opens-public-docket-on-regulating-generative-ai-enabled
 - 2026-12-19-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con
-- 2026-08-01-judge-lets-minnesota-s-ai-nudify-app-ban-take-effect-despite
+- 2026-09-02-u-s-government-sides-with-openai-in-copyright-training-data
 embedding_id: 2026-05-23-ntsb-blocks-public-docket-access-after-researchers-used-ai-t
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The National Transportation Safety Board temporarily suspended public access to 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-05-22-ntsb-to-review-docket-access-after-ai-reconstructs-deceased]] · [[2026-05-22-ai-is-being-used-to-resurrect-the-voices-of-dead-pilots]] · [[2026-08-18-fda-opens-public-docket-on-regulating-generative-ai-enabled]] · [[2026-12-19-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con]] · [[2026-08-01-judge-lets-minnesota-s-ai-nudify-app-ban-take-effect-despite]]
+**Related:** [[2026-05-22-ntsb-to-review-docket-access-after-ai-reconstructs-deceased]] · [[2026-05-22-ai-is-being-used-to-resurrect-the-voices-of-dead-pilots]] · [[2026-08-18-fda-opens-public-docket-on-regulating-generative-ai-enabled]] · [[2026-12-19-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con]] · [[2026-09-02-u-s-government-sides-with-openai-in-copyright-training-data]]
 <!-- graph:end -->

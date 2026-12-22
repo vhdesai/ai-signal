@@ -22,8 +22,7 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-08-31-nvidia-and-mediatek-deepen-partnership-across-ai-infrastruct
-related_article_ids:
-- 2026-08-31-nvidia-invests-3-5b-in-mediatek-and-opens-nvlink-fusion-to-c
+related_article_ids: []
 embedding_id: 2026-08-31-nvidia-invests-3-5b-in-mediatek-and-extends-nvlink-fusion-to
 event_name: ''
 ---
@@ -38,5 +37,4 @@ Nvidia is investing $3.5 billion in MediaTek convertible bonds and deepening a p
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Infrastructure Investments]]
 **Canonical:** [[2026-08-31-nvidia-and-mediatek-deepen-partnership-across-ai-infrastruct]]
-**Related:** [[2026-08-31-nvidia-invests-3-5b-in-mediatek-and-opens-nvlink-fusion-to-c]]
 <!-- graph:end -->

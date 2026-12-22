@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-unsealed-filings-detail-meta-s-project-vellum-to-scan-up-to
 - 2026-12-14-unsealed-filings-detail-meta-s-project-vellum-plan-to-scan-u
 - 2026-08-14-anthropic-s-book-scanning-training-method-ruled-fair-use-but
 - 2026-12-08-court-documents-allege-apple-expanded-scanning-of-physical-b
@@ -39,5 +40,5 @@ Unsealed documents show Meta planned to buy and destructively scan up to 20M pri
 
 **Entities:** [[Anthropic]] · [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-14-unsealed-filings-detail-meta-s-project-vellum-plan-to-scan-u]] · [[2026-08-14-anthropic-s-book-scanning-training-method-ruled-fair-use-but]] · [[2026-12-08-court-documents-allege-apple-expanded-scanning-of-physical-b]] · [[2026-09-28-meta-pushes-to-monetize-ai-spending-through-business-custome]]
+**Related:** [[2026-12-14-unsealed-filings-detail-meta-s-project-vellum-to-scan-up-to]] · [[2026-12-14-unsealed-filings-detail-meta-s-project-vellum-plan-to-scan-u]] · [[2026-08-14-anthropic-s-book-scanning-training-method-ruled-fair-use-but]] · [[2026-12-08-court-documents-allege-apple-expanded-scanning-of-physical-b]] · [[2026-09-28-meta-pushes-to-monetize-ai-spending-through-business-custome]]
 <!-- graph:end -->

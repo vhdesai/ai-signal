@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met
 - 2026-06-08-meta-launches-workforce-academy-to-train-data-center-constru
 - 2026-08-25-meta-ai-introduces-metaroce-a-clean-sheet-rdma-transport-for
 - 2026-10-06-nokia-ceo-says-data-centers-would-be-built-twice-as-fast-wit
 - 2026-06-18-ai-data-centers-receive-a-government-mandated-fast-lane-to-t
-- 2026-09-10-spacex-overhauls-xai-data-center-build-out-reliability-over
 embedding_id: 2026-06-04-meta-builds-data-centers-in-tents-to-keep-pace-with-ai-compu
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Meta is deploying data center infrastructure in tent structures — borrowing a 
 
 **Entities:** [[Meta]] · [[Tesla]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-08-meta-launches-workforce-academy-to-train-data-center-constru]] · [[2026-08-25-meta-ai-introduces-metaroce-a-clean-sheet-rdma-transport-for]] · [[2026-10-06-nokia-ceo-says-data-centers-would-be-built-twice-as-fast-wit]] · [[2026-06-18-ai-data-centers-receive-a-government-mandated-fast-lane-to-t]] · [[2026-09-10-spacex-overhauls-xai-data-center-build-out-reliability-over]]
+**Related:** [[2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met]] · [[2026-06-08-meta-launches-workforce-academy-to-train-data-center-constru]] · [[2026-08-25-meta-ai-introduces-metaroce-a-clean-sheet-rdma-transport-for]] · [[2026-10-06-nokia-ceo-says-data-centers-would-be-built-twice-as-fast-wit]] · [[2026-06-18-ai-data-centers-receive-a-government-mandated-fast-lane-to-t]]
 <!-- graph:end -->

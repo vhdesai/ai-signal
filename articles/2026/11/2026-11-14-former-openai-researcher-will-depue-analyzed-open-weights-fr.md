@@ -26,7 +26,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-13-forensic-analysis-of-model-weights-suggests-deepseek-v4-and
 - 2026-11-13-model-weight-analysis-raises-questions-about-nvidia-export-c
-- 2026-11-13-weight-forensics-tie-china-s-top-open-models-to-export-banne
 embedding_id: 2026-11-14-former-openai-researcher-will-depue-analyzed-open-weights-fr
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Former OpenAI researcher Will DePue analyzed open weights from DeepSeek, Moonsho
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-13-forensic-analysis-of-model-weights-suggests-deepseek-v4-and]] · [[2026-11-13-model-weight-analysis-raises-questions-about-nvidia-export-c]] · [[2026-11-13-weight-forensics-tie-china-s-top-open-models-to-export-banne]]
+**Related:** [[2026-11-13-forensic-analysis-of-model-weights-suggests-deepseek-v4-and]] · [[2026-11-13-model-weight-analysis-raises-questions-about-nvidia-export-c]]
 <!-- graph:end -->

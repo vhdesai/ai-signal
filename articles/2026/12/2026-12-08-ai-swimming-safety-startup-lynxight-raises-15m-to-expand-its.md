@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-05-26-ai-startup-funding-hits-25b-across-37-deals-in-may-lambda-ra
 - 2026-07-09-ollama-raises-65m-series-b-as-local-ai-adoption-scales
 - 2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai
-- 2026-06-11-jeff-bezos-s-prometheus-raises-12b-largest-ai-startup-round
+- 2026-12-07-funding-roundup-viktor-hits-2b-inco-ai-and-photonic-chip-sta
 embedding_id: 2026-12-08-ai-swimming-safety-startup-lynxight-raises-15m-to-expand-its
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Israeli swimming safety startup Lynxight raised $15 million led by Egis Capital 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-26-ai-startup-funding-hits-25b-across-37-deals-in-may-lambda-ra]] · [[2026-07-09-ollama-raises-65m-series-b-as-local-ai-adoption-scales]] · [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai]] · [[2026-06-11-jeff-bezos-s-prometheus-raises-12b-largest-ai-startup-round]]
+**Related:** [[2026-05-26-ai-startup-funding-hits-25b-across-37-deals-in-may-lambda-ra]] · [[2026-07-09-ollama-raises-65m-series-b-as-local-ai-adoption-scales]] · [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai]] · [[2026-12-07-funding-roundup-viktor-hits-2b-inco-ai-and-photonic-chip-sta]]
 <!-- graph:end -->

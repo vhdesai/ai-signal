@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-07-31-aws-announces-agentic-catalog-experience-in-amazon-quick
 - 2026-08-01-aws-announced-a-preview-of-an-agentic-catalog-experience-in
 - 2026-03-30-aws-launches-agent-plugin-for-serverless-and-100-000-learner
-- 2026-09-15-salesforce-and-aws-expand-ai-integrations-across-slack-and-a
+- 2026-10-14-aws-adds-sagemaker-jumpstart-support-for-model-deployment-an
 embedding_id: 2026-12-10-aws-lets-teams-catalog-sagemaker-ai-models-features-and-eval
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context, s
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-13-aws-ships-a-low-code-ui-for-generative-ai-inference-recommen]] · [[2026-07-31-aws-announces-agentic-catalog-experience-in-amazon-quick]] · [[2026-08-01-aws-announced-a-preview-of-an-agentic-catalog-experience-in]] · [[2026-03-30-aws-launches-agent-plugin-for-serverless-and-100-000-learner]] · [[2026-09-15-salesforce-and-aws-expand-ai-integrations-across-slack-and-a]]
+**Related:** [[2026-07-13-aws-ships-a-low-code-ui-for-generative-ai-inference-recommen]] · [[2026-07-31-aws-announces-agentic-catalog-experience-in-amazon-quick]] · [[2026-08-01-aws-announced-a-preview-of-an-agentic-catalog-experience-in]] · [[2026-03-30-aws-launches-agent-plugin-for-serverless-and-100-000-learner]] · [[2026-10-14-aws-adds-sagemaker-jumpstart-support-for-model-deployment-an]]
 <!-- graph:end -->

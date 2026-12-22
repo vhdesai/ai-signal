@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365-in-mul
 - 2026-09-26-google-research-s-mseb-a-multi-task-benchmark-contract-for-s
 - 2026-05-14-four-chinese-open-weight-coding-models-match-western-frontie
 - 2026-04-06-collaborative-work-from-carnegie-mellon-and-cornell-introduc
 - 2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365
-- 2026-08-06-microsoft-open-sources-unit-test-ai-agent-claims-gains-over
 embedding_id: 2026-03-30-microsoft-open-sources-harrier-oss-v1-sota-multilingual-embe
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Microsoft released Harrier-OSS-v1, a family of three multilingual text embedding
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-26-google-research-s-mseb-a-multi-task-benchmark-contract-for-s]] · [[2026-05-14-four-chinese-open-weight-coding-models-match-western-frontie]] · [[2026-04-06-collaborative-work-from-carnegie-mellon-and-cornell-introduc]] · [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365]] · [[2026-08-06-microsoft-open-sources-unit-test-ai-agent-claims-gains-over]]
+**Related:** [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365-in-mul]] · [[2026-09-26-google-research-s-mseb-a-multi-task-benchmark-contract-for-s]] · [[2026-05-14-four-chinese-open-weight-coding-models-match-western-frontie]] · [[2026-04-06-collaborative-work-from-carnegie-mellon-and-cornell-introduc]] · [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365]]
 <!-- graph:end -->

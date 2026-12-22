@@ -25,10 +25,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-china-s-military-has-repeatedly-sought-restricted-nvidia-chi
 - 2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-more-th
 - 2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-304-pro
 - 2026-05-15-trump-and-xi-discuss-ai-guardrails-as-nvidia-chip-export-fut
-- 2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la
 embedding_id: 2026-12-15-china-s-military-chased-restricted-nvidia-chips-as-beijing-s
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Research by Georgetown's CSET, reported by The Wall Street Journal, found at lea
 
 **Entities:** [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-more-th]] · [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-304-pro]] · [[2026-05-15-trump-and-xi-discuss-ai-guardrails-as-nvidia-chip-export-fut]] · [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la]]
+**Related:** [[2026-12-16-china-s-military-has-repeatedly-sought-restricted-nvidia-chi]] · [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-more-th]] · [[2026-12-15-records-show-china-s-military-sought-nvidia-chips-in-304-pro]] · [[2026-05-15-trump-and-xi-discuss-ai-guardrails-as-nvidia-chip-export-fut]]
 <!-- graph:end -->

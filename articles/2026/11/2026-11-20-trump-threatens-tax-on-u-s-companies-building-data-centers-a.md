@@ -47,6 +47,7 @@ related_article_ids:
 - 2026-11-20-trump-signals-penalties-for-us-companies-building-data-cente
 - 2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg
 - 2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a
+- 2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a
 embedding_id: 2026-11-20-trump-threatens-tax-on-u-s-companies-building-data-centers-a
 event_name: ''
 ---
@@ -60,5 +61,5 @@ Strict 24h — exact publication timestamp confirmed. CNBC reports that Presiden
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-20-trump-signals-penalties-for-us-companies-building-data-cente]] · [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg]] · [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]]
+**Related:** [[2026-11-20-trump-signals-penalties-for-us-companies-building-data-cente]] · [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg]] · [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]] · [[2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a]]
 <!-- graph:end -->

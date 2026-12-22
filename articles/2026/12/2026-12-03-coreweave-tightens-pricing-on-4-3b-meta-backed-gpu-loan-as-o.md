@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba
 - 2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge
 - 2026-07-26-nvidia-weighs-250b-financing-backstop-for-openai-s-10-gigawa
+- 2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru
 embedding_id: 2026-12-03-coreweave-tightens-pricing-on-4-3b-meta-backed-gpu-loan-as-o
 event_name: ''
 ---
@@ -39,5 +40,5 @@ CoreWeave cut the spread on its six-year, investment-grade loan by a quarter poi
 
 **Entities:** [[Meta]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge]] · [[2026-07-26-nvidia-weighs-250b-financing-backstop-for-openai-s-10-gigawa]]
+**Related:** [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-10-19-coreweave-s-bonds-yield-around-15-as-leveraged-loans-emerge]] · [[2026-07-26-nvidia-weighs-250b-financing-backstop-for-openai-s-10-gigawa]] · [[2026-10-20-coreweave-s-debt-puts-ai-infrastructure-financing-under-scru]]
 <!-- graph:end -->

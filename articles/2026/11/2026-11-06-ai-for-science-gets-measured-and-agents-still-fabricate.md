@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-06-openai-launches-biobasicsbench-to-test-ai-agents-on-everyday
 - 2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal
 - 2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st
 - 2026-04-23-
-- 2026-09-05-artificial-analysis-overhauls-its-intelligence-index-after-a
 embedding_id: 2026-11-06-ai-for-science-gets-measured-and-agents-still-fabricate
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI and Ligo released BioBasicsBench, 100 tasks built from real lab data such
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal]] · [[2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st]] · [[2026-04-23-]] · [[2026-09-05-artificial-analysis-overhauls-its-intelligence-index-after-a]]
+**Related:** [[2026-11-06-openai-launches-biobasicsbench-to-test-ai-agents-on-everyday]] · [[2026-11-06-openai-introduces-biobasicsbench-for-routine-laboratory-anal]] · [[2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st]] · [[2026-04-23-]]
 <!-- graph:end -->

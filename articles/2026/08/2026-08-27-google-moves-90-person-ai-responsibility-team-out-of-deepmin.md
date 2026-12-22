@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-27-google-moves-its-90-person-ai-responsibility-team-out-of-dee
 - 2026-09-13-google-deepmind-safety-researcher-resigns-as-google-moves-ai
 - 2026-09-13-google-deepmind-safety-researcher-resigns-warns-of-terrifyin
-- 2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl
+- 2026-09-13-google-deepmind-safety-researcher-quits-warns-of-terrifying
 - 2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d
 embedding_id: 2026-08-27-google-moves-90-person-ai-responsibility-team-out-of-deepmin
 event_name: ''
@@ -39,5 +39,5 @@ Google is relocating its AI responsibility unit into its global affairs division
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-27-google-moves-its-90-person-ai-responsibility-team-out-of-dee]] · [[2026-09-13-google-deepmind-safety-researcher-resigns-as-google-moves-ai]] · [[2026-09-13-google-deepmind-safety-researcher-resigns-warns-of-terrifyin]] · [[2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl]] · [[2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d]]
+**Related:** [[2026-08-27-google-moves-its-90-person-ai-responsibility-team-out-of-dee]] · [[2026-09-13-google-deepmind-safety-researcher-resigns-as-google-moves-ai]] · [[2026-09-13-google-deepmind-safety-researcher-resigns-warns-of-terrifyin]] · [[2026-09-13-google-deepmind-safety-researcher-quits-warns-of-terrifying]] · [[2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d]]
 <!-- graph:end -->

@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-mit-s-flex-lets-robots-infer-the-intent-behind-spoken-instru
-- 2026-11-09-november-9-2026-mit-news
-- 2026-11-09-ai-assisted-learning-platform-helps-robots-reason-beyond-lit
 - 2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins
+- 2026-11-09-ai-assisted-learning-platform-helps-robots-reason-beyond-lit
+- 2026-11-09-mit-s-flex-lets-robots-read-intent-behind-natural-language-c
 embedding_id: 2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT and NYU's FLEX uses a large language model to turn conversational correction
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-09-mit-s-flex-lets-robots-infer-the-intent-behind-spoken-instru]] · [[2026-11-09-november-9-2026-mit-news]] · [[2026-11-09-ai-assisted-learning-platform-helps-robots-reason-beyond-lit]] · [[2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins]]
+**Related:** [[2026-11-09-mit-s-flex-lets-robots-infer-the-intent-behind-spoken-instru]] · [[2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins]] · [[2026-11-09-ai-assisted-learning-platform-helps-robots-reason-beyond-lit]] · [[2026-11-09-mit-s-flex-lets-robots-read-intent-behind-natural-language-c]]
 <!-- graph:end -->

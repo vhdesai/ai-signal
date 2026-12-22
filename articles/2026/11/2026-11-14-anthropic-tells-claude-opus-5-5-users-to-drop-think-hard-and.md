@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-14-anthropic-tells-users-to-drop-think-hard-and-other-outdated
 - 2026-07-28-anthropic-says-claude-5-works-better-with-much-shorter-promp
 - 2026-08-09-anthropic-makes-claude-code-auto-mode-default-catches-89-of
 - 2026-09-22-opus-5-5-carries-four-breaking-api-changes-for-existing-opus
@@ -38,5 +39,5 @@ Anthropic published guidance for Claude Opus 5.5, now the default on its Pro, Ma
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-28-anthropic-says-claude-5-works-better-with-much-shorter-promp]] · [[2026-08-09-anthropic-makes-claude-code-auto-mode-default-catches-89-of]] · [[2026-09-22-opus-5-5-carries-four-breaking-api-changes-for-existing-opus]]
+**Related:** [[2026-11-14-anthropic-tells-users-to-drop-think-hard-and-other-outdated]] · [[2026-07-28-anthropic-says-claude-5-works-better-with-much-shorter-promp]] · [[2026-08-09-anthropic-makes-claude-code-auto-mode-default-catches-89-of]] · [[2026-09-22-opus-5-5-carries-four-breaking-api-changes-for-existing-opus]]
 <!-- graph:end -->

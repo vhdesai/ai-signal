@@ -22,7 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-23-crowdstrike-agrees-to-buy-zscaler-for-43-9-billion-in-stock
 - 2026-11-04-agent-security-consolidates-palo-alto-networks-in-talks-to-b
-- 2026-07-30-thursday-july-30-2026
+- 2026-09-01-nvidia-and-crowdstrike-deepen-partnership-on-agentic-cyberse
 embedding_id: 2026-11-23-crowdstrike-to-buy-zscaler-for-43-9-billion-in-all-stock-dea
 event_name: ''
 ---
@@ -35,5 +35,5 @@ CrowdStrike will acquire Zscaler at 1.135 CrowdStrike shares per Zscaler share, 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-23-crowdstrike-agrees-to-buy-zscaler-for-43-9-billion-in-stock]] · [[2026-11-04-agent-security-consolidates-palo-alto-networks-in-talks-to-b]] · [[2026-07-30-thursday-july-30-2026]]
+**Related:** [[2026-11-23-crowdstrike-agrees-to-buy-zscaler-for-43-9-billion-in-stock]] · [[2026-11-04-agent-security-consolidates-palo-alto-networks-in-talks-to-b]] · [[2026-09-01-nvidia-and-crowdstrike-deepen-partnership-on-agentic-cyberse]]
 <!-- graph:end -->

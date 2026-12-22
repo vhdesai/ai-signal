@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 - 2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit
+- 2026-10-15-huang-calls-for-u-s-china-dialogue-on-dangerous-ai
 - 2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a
-- 2026-12-01-december-1-2026-the-information
 - 2026-05-20-jensen-huang-publicly-concedes-china-ai-chip-market-to-huawe
 embedding_id: 2026-06-08-nvidia-ceo-declines-senate-testimony-on-ai-china-and-exports
 event_name: ''
@@ -39,5 +39,5 @@ Jensen Huang declined an invitation to testify before the Senate on AI, China, a
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit]] · [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a]] · [[2026-12-01-december-1-2026-the-information]] · [[2026-05-20-jensen-huang-publicly-concedes-china-ai-chip-market-to-huawe]]
+**Related:** [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit]] · [[2026-10-15-huang-calls-for-u-s-china-dialogue-on-dangerous-ai]] · [[2026-12-03-jensen-huang-admits-nvidia-chips-were-smuggled-to-china-at-a]] · [[2026-05-20-jensen-huang-publicly-concedes-china-ai-chip-market-to-huawe]]
 <!-- graph:end -->

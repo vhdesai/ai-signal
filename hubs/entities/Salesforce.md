@@ -1,12 +1,12 @@
 ---
 type: entity-hub
 hub: Salesforce
-member_count: 131
+member_count: 134
 ---
 
 # Salesforce
 
-> Auto-generated entity hub. 131 connected article(s).
+> Auto-generated entity hub. 134 connected article(s).
 
 - `2026-12-20` [[2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c|The Information expects the AI-driven software sell-off to continue into 2027]]
 - `2026-12-16` [[2026-12-16-meta-will-cap-employee-ai-token-use-with-monthly-budgets-fro|Meta will cap employee AI token use with monthly budgets from January]]
@@ -20,10 +20,10 @@ member_count: 131
 - `2026-12-09` [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it|Google takes its Gemini agent global, adds "minis" and opens it to Claude and OpenAI models]]
 - `2026-12-09` [[2026-12-09-google-rolls-out-gemini-agent-and-minis-co-workers-worldwide|Google rolls out Gemini agent and "minis" co-workers worldwide, with Claude inside, to challenge Copilot Cowork]]
 - `2026-12-09` [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m|Google Rolls Out Gemini Agent to Businesses Worldwide With 'Minis' Coworkers and Rival AI Models]]
+- `2026-12-09` [[2026-12-09-google-rolls-out-gemini-agent-and-minis-globally-with-claude|Google Rolls Out Gemini Agent and “Minis” Globally, With Claude and OpenAI Models Inside]]
 - `2026-12-08` [[2026-12-08-salesforce-s-fee-on-claude-and-other-outside-ai-tools-backfi|Salesforce's fee on Claude and other outside AI tools backfired with customers and stalled deals]]
 - `2026-12-08` [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th|MIT measures an AI data center's pollution from space for the first time]]
 - `2026-12-04` [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk|NeurIPS 2026 draws a record 30,709 submissions, up 42%, as Berkeley brings 224 papers to Sydney]]
-- `2026-12-03` [[2026-12-03-subject-daily-ai-news-digest-december-3-2026|Subject: Daily AI News Digest – December 3, 2026]]
 - `2026-12-03` [[2026-12-03-salesforce-open-sources-sov-omni-1-mini-a-speech-to-action-m|Salesforce open-sources SOV-Omni-1-Mini, a speech-to-action model built on Google's Gemma 4]]
 - `2026-12-03` [[2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy|OpenAI details how it measures alignment: static evals, deployment monitoring and adversarial auditing]]
 - `2026-12-03` [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech|Microsoft's MAI-Transcribe 2.5 and Salesforce's open speech-to-action model target enterprise voice agents]]
@@ -44,8 +44,12 @@ member_count: 131
 - `2026-11-03` [[2026-11-03-enterprise-ai-consolidation-salesforce-buys-cresta-as-crowds|Enterprise AI consolidation: Salesforce buys Cresta as CrowdStrike buys two AI-security startups]]
 - `2026-11-03` [[2026-11-03-copyright-pressure-moves-down-the-ai-supply-chain-eu-adviser|Copyright pressure moves down the AI supply chain: EU adviser on Gemini, NYT sues Brave]]
 - `2026-11-02` [[2026-11-02-salesforce-agrees-to-buy-contact-center-ai-startup-cresta-re|Salesforce agrees to buy contact-center AI startup Cresta, reportedly for $2.7 billion]]
+- `2026-10-09` [[2026-10-09-microsoft-turns-dynamics-365-into-an-ambient-crm-layer|Microsoft Turns Dynamics 365 Into an Ambient CRM Layer]]
+- `2026-10-06` [[2026-10-06-oracle-adds-fusion-ai-studio-extension-for-vs-code|Oracle Adds Fusion AI Studio Extension for VS Code]]
 - `2026-10-06` [[2026-10-06-google-amazon-and-oracle-push-deeper-into-enterprise-agent-t|Google, Amazon and Oracle push deeper into enterprise-agent tooling]]
+- `2026-10-06` [[2026-10-06-decagon-launches-ai-for-the-era-of-personal-agents|Decagon Launches AI for the Era of Personal Agents]]
 - `2026-09-30` [[2026-09-30-oracle-shares-slip-on-an-unconfirmed-wisconsin-ai-mega-campu|Oracle Shares Slip on an Unconfirmed Wisconsin AI Mega-Campus Delay — Stargate Story Widens]]
+- `2026-09-30` [[2026-09-30-oracle-shares-slip-on-unconfirmed-wisconsin-ai-mega-campus-d|Oracle Shares Slip on Unconfirmed Wisconsin AI Mega-Campus Delay]]
 - `2026-09-28` [[2026-09-28-xai-opens-public-beta-of-team-bots-shared-grok-ai-coworkers|xAI Opens Public Beta of Team Bots — Shared Grok AI Coworkers]]
 - `2026-09-28` [[2026-09-28-nvidia-launches-open-agent-safety-platform-to-contain-agents|Nvidia launches Open Agent Safety Platform to contain agents in silicon]]
 - `2026-09-28` [[2026-09-28-nvidia-moves-agent-enforcement-into-silicon-with-the-open-ag|Nvidia Moves Agent Enforcement Into Silicon With the Open Agent Safety Platform]]
@@ -82,7 +86,6 @@ member_count: 131
 - `2026-08-28` [[2026-08-28-salesforce-anthropic-claudeforce-signals-the-end-of-model-ag|Salesforce–Anthropic "Claudeforce" Signals the End of Model-Agnostic Enterprise AI]]
 - `2026-08-28` [[2026-08-28-salesforce-rockets-23-saasaissance-declared-as-software-stoc|Salesforce Rockets 23% — “SaaSaissance” Declared as Software Stocks Rally]]
 - `2026-08-28` [[2026-08-28-nvidia-warns-of-supply-constraints-enterprises-bet-on-agents|Nvidia Warns of Supply Constraints; Enterprises Bet on Agents for In-House Software]]
-- `2026-08-27` [[2026-08-27-subject-daily-ai-news-digest-august-27-2026|Subject: Daily AI News Digest – August 27, 2026]]
 - `2026-08-27` [[2026-08-27-salesforce-and-anthropic-launch-claudeforce|Salesforce and Anthropic launch “Claudeforce”]]
 - `2026-08-27` [[2026-08-27-salesforce-and-anthropic-launch-claudeforce-crm-plugin|Salesforce and Anthropic Launch "Claudeforce" CRM Plugin]]
 - `2026-08-27` [[2026-08-27-nvidia-agrees-to-acquire-hugging-face-for-12-9b|Nvidia agrees to acquire Hugging Face for $12.9B]]

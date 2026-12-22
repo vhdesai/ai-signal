@@ -1,0 +1,11 @@
+$previousToken = $env:GH_TOKEN
+try {
+    $env:GH_TOKEN = gh auth token --hostname github.com --user vhdesai
+    if ($LASTEXITCODE -ne 0) { throw "Could not retrieve vhdesai credentials" }
+
+    git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push
+}
+finally {
+    $env:GH_TOKEN = $previousToken
+}
+

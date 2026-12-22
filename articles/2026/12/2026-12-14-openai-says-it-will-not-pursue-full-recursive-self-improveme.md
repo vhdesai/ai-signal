@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-14-openai-s-noam-brown-recursive-self-improvement-is-our-top-pr
 - 2026-07-30-lilian-weng-returns-to-openai-for-recursive-self-improvement
 - 2026-09-22-openai-calls-for-international-standards-on-recursive-self-i
-- 2026-09-24-sakana-ai-hires-j-rgen-schmidhuber-to-lead-new-recursive-sel
+- 2026-12-15-openai-asks-washington-for-new-federal-and-global-ai-agencie
 embedding_id: 2026-12-14-openai-says-it-will-not-pursue-full-recursive-self-improveme
 event_name: ''
 ---
@@ -40,5 +40,5 @@ In "Preserving human understanding in the age of superintelligence," Head of Ali
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-14-openai-s-noam-brown-recursive-self-improvement-is-our-top-pr]] · [[2026-07-30-lilian-weng-returns-to-openai-for-recursive-self-improvement]] · [[2026-09-22-openai-calls-for-international-standards-on-recursive-self-i]] · [[2026-09-24-sakana-ai-hires-j-rgen-schmidhuber-to-lead-new-recursive-sel]]
+**Related:** [[2026-09-14-openai-s-noam-brown-recursive-self-improvement-is-our-top-pr]] · [[2026-07-30-lilian-weng-returns-to-openai-for-recursive-self-improvement]] · [[2026-09-22-openai-calls-for-international-standards-on-recursive-self-i]] · [[2026-12-15-openai-asks-washington-for-new-federal-and-global-ai-agencie]]
 <!-- graph:end -->

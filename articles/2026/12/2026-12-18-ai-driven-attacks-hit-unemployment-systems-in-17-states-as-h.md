@@ -21,13 +21,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s
-- 2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17
-- 2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks
-- 2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency
+dedupe_status: duplicate
+canonical_article_id: 2026-12-18-ai-cyber-wave-banks-suspect-china-behind-ai-driven-attacks-a
+related_article_ids: []
 embedding_id: 2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h
 event_name: ''
 ---
@@ -41,5 +37,5 @@ A government official told the Associated Press that cyberattacks involving AI h
 
 **Entities:** [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-09-ai-assisted-attacks-hit-unemployment-systems-in-at-least-17]] · [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]]
+**Canonical:** [[2026-12-18-ai-cyber-wave-banks-suspect-china-behind-ai-driven-attacks-a]]
 <!-- graph:end -->

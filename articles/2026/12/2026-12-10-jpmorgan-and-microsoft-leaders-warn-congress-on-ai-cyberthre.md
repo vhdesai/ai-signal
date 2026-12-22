@@ -21,8 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said
-- 2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai
+- 2026-12-09-microsoft-s-smith-warns-of-ai-neuralese-as-white-house-conve
+- 2026-12-08-microsoft-s-brad-smith-ai-is-slipping-beyond-our-control-con
+- 2026-12-14-microsoft-s-suleyman-we-ve-been-boiling-the-frog-smith-press
 embedding_id: 2026-12-10-jpmorgan-and-microsoft-leaders-warn-congress-on-ai-cyberthre
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Axios reported that JPMorgan CEO Jamie Dimon and Microsoft President Brad Smith 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said]] · [[2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai]]
+**Related:** [[2026-12-09-microsoft-s-smith-warns-of-ai-neuralese-as-white-house-conve]] · [[2026-12-08-microsoft-s-brad-smith-ai-is-slipping-beyond-our-control-con]] · [[2026-12-14-microsoft-s-suleyman-we-ve-been-boiling-the-frog-smith-press]]
 <!-- graph:end -->

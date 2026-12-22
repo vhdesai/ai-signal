@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-01-google-launches-agentic-video-understanding-across-gemini-mo
 - 2026-08-26-gemini-live-gains-agentic-spark-tasks-daily-brief-and-voice
 - 2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl
-- 2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own
 embedding_id: 2026-12-08-google-analytics-adds-gemini-powered-ask-advisor-for-convers
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Google introduced Ask Advisor in Google Analytics, an agentic, conversational ex
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-26-gemini-live-gains-agentic-spark-tasks-daily-brief-and-voice]] · [[2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl]] · [[2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own]]
+**Related:** [[2026-09-01-google-launches-agentic-video-understanding-across-gemini-mo]] · [[2026-08-26-gemini-live-gains-agentic-spark-tasks-daily-brief-and-voice]] · [[2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl]]
 <!-- graph:end -->

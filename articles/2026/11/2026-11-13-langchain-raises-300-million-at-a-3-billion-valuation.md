@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-12-langchain-raises-300m-led-by-capitalg-at-a-3b-valuation
 - 2026-11-14-capitalg-led-the-round-with-gic-dfj-growth-ivp-and-sapphire
 - 2026-11-13-langchain-raises-300-million-at-a-3-billion-valuation-on-its
 - 2026-11-12-agent-infrastructure-draws-capital-langchain-doubles-to-3-bi
@@ -37,5 +38,5 @@ LangChain raised a $300 million Series C led by CapitalG, with GIC, DFJ Growth, 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-14-capitalg-led-the-round-with-gic-dfj-growth-ivp-and-sapphire]] · [[2026-11-13-langchain-raises-300-million-at-a-3-billion-valuation-on-its]] · [[2026-11-12-agent-infrastructure-draws-capital-langchain-doubles-to-3-bi]]
+**Related:** [[2026-11-12-langchain-raises-300m-led-by-capitalg-at-a-3b-valuation]] · [[2026-11-14-capitalg-led-the-round-with-gic-dfj-growth-ivp-and-sapphire]] · [[2026-11-13-langchain-raises-300-million-at-a-3-billion-valuation-on-its]] · [[2026-11-12-agent-infrastructure-draws-capital-langchain-doubles-to-3-bi]]
 <!-- graph:end -->

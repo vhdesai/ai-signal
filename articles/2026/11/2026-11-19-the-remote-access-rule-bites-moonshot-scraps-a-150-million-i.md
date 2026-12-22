@@ -25,9 +25,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-19-chinese-ai-firms-tap-restricted-nvidia-compute-offshore-as-u
-- 2026-10-01-tencent-leases-100-000-ai-chips-from-oracle-in-a-7b-deal-reo
+- 2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f
 - 2026-12-18-new-u-s-chip-export-rule-stalls-ooredoo-s-indonesian-data-ce
-- 2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr
 embedding_id: 2026-11-19-the-remote-access-rule-bites-moonshot-scraps-a-150-million-i
 event_name: ''
 ---
@@ -41,5 +40,5 @@ Moonshot AI, maker of the Kimi models, cancelled a $150 million contract to rent
 
 **Entities:** [[NVIDIA]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-19-chinese-ai-firms-tap-restricted-nvidia-compute-offshore-as-u]] · [[2026-10-01-tencent-leases-100-000-ai-chips-from-oracle-in-a-7b-deal-reo]] · [[2026-12-18-new-u-s-chip-export-rule-stalls-ooredoo-s-indonesian-data-ce]] · [[2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr]]
+**Related:** [[2026-08-19-chinese-ai-firms-tap-restricted-nvidia-compute-offshore-as-u]] · [[2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f]] · [[2026-12-18-new-u-s-chip-export-rule-stalls-ooredoo-s-indonesian-data-ce]]
 <!-- graph:end -->

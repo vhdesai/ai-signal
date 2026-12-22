@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-20-carnegie-mellon-university-april-18-2026-cmu-opened-its-forg
-- 2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur
 - 2026-04-10-the-national-science-foundation-has-funded-a-new-ai-research
+- 2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur
 - 2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking
 - 2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl
 embedding_id: 2026-10-29-carnegie-mellon-to-host-hugging-face-protostar-challenge-on
@@ -38,5 +38,5 @@ Carnegie Mellon will host the inaugural ProtoStar Challenge with Hugging Face an
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-20-carnegie-mellon-university-april-18-2026-cmu-opened-its-forg]] · [[2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur]] · [[2026-04-10-the-national-science-foundation-has-funded-a-new-ai-research]] · [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]] · [[2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl]]
+**Related:** [[2026-04-20-carnegie-mellon-university-april-18-2026-cmu-opened-its-forg]] · [[2026-04-10-the-national-science-foundation-has-funded-a-new-ai-research]] · [[2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur]] · [[2026-08-27-navigating-the-ai-era-with-a-cmu-focus-on-critical-thinking]] · [[2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl]]
 <!-- graph:end -->

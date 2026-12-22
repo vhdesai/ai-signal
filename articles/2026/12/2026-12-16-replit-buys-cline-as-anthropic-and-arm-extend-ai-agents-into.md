@@ -28,7 +28,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-16-replit-acquires-cline-its-largest-acquisition-to-date
 - 2026-05-14-cline-releases-open-source-agent-runtime-sdk-powering-its-cl
-- 2026-05-18-anthropic-acquires-dev-tools-startup-used-by-openai-google-a
 embedding_id: 2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into
 event_name: ''
 ---
@@ -42,5 +41,5 @@ Replit acquired Cline, the open-source coding agent with more than 15 million do
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Arm]] · [[Google]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-12-16-replit-acquires-cline-its-largest-acquisition-to-date]] · [[2026-05-14-cline-releases-open-source-agent-runtime-sdk-powering-its-cl]] · [[2026-05-18-anthropic-acquires-dev-tools-startup-used-by-openai-google-a]]
+**Related:** [[2026-12-16-replit-acquires-cline-its-largest-acquisition-to-date]] · [[2026-05-14-cline-releases-open-source-agent-runtime-sdk-powering-its-cl]]
 <!-- graph:end -->

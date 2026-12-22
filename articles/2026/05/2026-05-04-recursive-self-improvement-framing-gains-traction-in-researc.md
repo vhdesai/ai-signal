@@ -3,13 +3,13 @@ article_id: 2026-05-04-recursive-self-improvement-framing-gains-traction-in-rese
 title: '"Recursive self-improvement" framing gains traction in research circles'
 date: '2026-05-04'
 source: Import AI
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://llm-stats.com/ai-news
+url_canonical: https://llm-stats.com/ai-news
+url_status: found
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: f39a04e219127966b1d273083954ee25b45ba1d20b26678cb11185c0839e7b09
 normalized_title_hash: dca9822faca23852
-canonical_url_hash: ''
+canonical_url_hash: 9d0ea901574f5f48
 tags: []
 entities: []
 themes:

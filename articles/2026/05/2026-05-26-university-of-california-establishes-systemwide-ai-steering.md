@@ -22,8 +22,8 @@ related_article_ids:
 - 2026-12-09-uc-san-diego-creates-chancellor-s-ai-council-and-showcases-c
 - 2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council
 - 2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care
+- 2026-12-08-uc-berkeley-haas-and-three-universities-launch-an-ai-in-educ
 - 2026-05-19-trending-uc-san-diego-admits-first-cohort-for-new-undergradu
-- 2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra
 embedding_id: 2026-05-26-university-of-california-establishes-systemwide-ai-steering
 event_name: ''
 ---
@@ -36,5 +36,5 @@ UC President Michael Drake and UCSD Chancellor Pradeep Khosla announced a new sy
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-09-uc-san-diego-creates-chancellor-s-ai-council-and-showcases-c]] · [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council]] · [[2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care]] · [[2026-05-19-trending-uc-san-diego-admits-first-cohort-for-new-undergradu]] · [[2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra]]
+**Related:** [[2026-12-09-uc-san-diego-creates-chancellor-s-ai-council-and-showcases-c]] · [[2026-12-09-uc-san-diego-launches-a-chancellor-s-ai-council]] · [[2026-07-28-uc-san-diego-spotlights-its-leadership-in-ai-for-health-care]] · [[2026-12-08-uc-berkeley-haas-and-three-universities-launch-an-ai-in-educ]] · [[2026-05-19-trending-uc-san-diego-admits-first-cohort-for-new-undergradu]]
 <!-- graph:end -->

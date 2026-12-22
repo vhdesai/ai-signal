@@ -33,7 +33,7 @@ related_article_ids:
 - 2026-07-29-zuckerberg-defends-open-ai-models-warns-rival-labs-are-sprea
 - 2026-07-29-mark-zuckerberg-says-the-u-s-should-accelerate-ai-developmen
 - 2026-08-03-25-industry-splits-over-superintelligence-rules-head-to-wash
-- 2026-08-28-subject-daily-ai-news-digest-august-28-2026
+- 2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg
 embedding_id: 2026-09-03-mark-zuckerberg-opposed-a-national-ai-regulator-in-a-private
 event_name: ''
 ---
@@ -47,5 +47,5 @@ Business Insider reported that Meta CEO Mark Zuckerberg opposed a proposal for a
 
 **Entities:** [[Anthropic]] · [[ByteDance]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-03-zuckerberg-pushed-back-on-national-ai-regulator-proposal-in]] · [[2026-07-29-zuckerberg-defends-open-ai-models-warns-rival-labs-are-sprea]] · [[2026-07-29-mark-zuckerberg-says-the-u-s-should-accelerate-ai-developmen]] · [[2026-08-03-25-industry-splits-over-superintelligence-rules-head-to-wash]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]]
+**Related:** [[2026-09-03-zuckerberg-pushed-back-on-national-ai-regulator-proposal-in]] · [[2026-07-29-zuckerberg-defends-open-ai-models-warns-rival-labs-are-sprea]] · [[2026-07-29-mark-zuckerberg-says-the-u-s-should-accelerate-ai-developmen]] · [[2026-08-03-25-industry-splits-over-superintelligence-rules-head-to-wash]] · [[2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg]]
 <!-- graph:end -->

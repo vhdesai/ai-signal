@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-02-human-guided-ai-system-proposed-to-strengthen-advanced-nucle
+- 2026-10-15-uc-san-diego-joins-doe-funded-ai-driven-geothermal-energy-pr
 - 2026-07-16-ai-growth-pressures-power-prices-and-pushes-states-to-revisi
 - 2026-06-21-forbes-energy-sovereignty-will-decide-the-ai-race
 - 2026-08-19-terrapower-s-molten-salt-nuclear-reactor-has-a-secret-weapon
-- 2026-08-24-uc-san-diego-to-test-novel-power-technology-for-ai-data-cent
 embedding_id: 2026-08-18-ai-s-energy-appetite-sparks-activity-at-nuclear-research-fac
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Nuclear research facilities are seeing renewed investment driven by AI's insatia
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-02-human-guided-ai-system-proposed-to-strengthen-advanced-nucle]] · [[2026-07-16-ai-growth-pressures-power-prices-and-pushes-states-to-revisi]] · [[2026-06-21-forbes-energy-sovereignty-will-decide-the-ai-race]] · [[2026-08-19-terrapower-s-molten-salt-nuclear-reactor-has-a-secret-weapon]] · [[2026-08-24-uc-san-diego-to-test-novel-power-technology-for-ai-data-cent]]
+**Related:** [[2026-05-02-human-guided-ai-system-proposed-to-strengthen-advanced-nucle]] · [[2026-10-15-uc-san-diego-joins-doe-funded-ai-driven-geothermal-energy-pr]] · [[2026-07-16-ai-growth-pressures-power-prices-and-pushes-states-to-revisi]] · [[2026-06-21-forbes-energy-sovereignty-will-decide-the-ai-race]] · [[2026-08-19-terrapower-s-molten-salt-nuclear-reactor-has-a-secret-weapon]]
 <!-- graph:end -->

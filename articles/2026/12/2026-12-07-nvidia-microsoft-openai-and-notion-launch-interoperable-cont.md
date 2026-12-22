@@ -30,6 +30,7 @@ related_article_ids:
 - 2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age
 - 2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co
 - 2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl
+- 2026-09-28-nvidia-launches-open-agent-safety-platform-moving-agent-cont
 embedding_id: 2026-12-07-nvidia-microsoft-openai-and-notion-launch-interoperable-cont
 event_name: ''
 ---
@@ -43,5 +44,5 @@ Nvidia, Microsoft, OpenAI and Notion formed an initiative to let files, instruct
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age]] · [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co]] · [[2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl]]
+**Related:** [[2026-12-07-nvidia-microsoft-and-openai-form-a-consortium-to-make-ai-age]] · [[2026-12-07-nvidia-microsoft-openai-and-notion-form-the-interoperable-co]] · [[2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl]] · [[2026-09-28-nvidia-launches-open-agent-safety-platform-moving-agent-cont]]
 <!-- graph:end -->

@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-11-16-openai-adds-embedded-assessors-with-scoped-access-and-disclo
 - 2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe
 - 2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut
+- 2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob
 embedding_id: 2026-11-17-q-a-why-building-math-muscles-remains-important-in-the-ai-er
 event_name: ''
 ---
@@ -36,5 +37,5 @@ In a published MIT News interview, John Urschel discusses people working with AI
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-16-openai-adds-embedded-assessors-with-scoped-access-and-disclo]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]]
+**Related:** [[2026-11-16-openai-adds-embedded-assessors-with-scoped-access-and-disclo]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]] · [[2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob]]
 <!-- graph:end -->

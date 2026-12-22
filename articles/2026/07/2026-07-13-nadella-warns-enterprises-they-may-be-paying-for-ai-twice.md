@@ -8,7 +8,7 @@ url_canonical: https://techcrunch.com/2026/07/13/satya-nadella-has-issued-a-shoc
 url_status: ok
 digest_source: digests\raw\2026-07-14_082213_Inbox_Fw Daily AI News Digest - July
   14, 2026.md
-content_hash: e202107076bce6550dc5d2c49da88b977114467799518c31a209572b7a295311
+content_hash: 90c04c4ac984beee99a6bd672f972cfaf2c76e248e4e422164599bcee7469ded
 normalized_title_hash: e654315b79aa8ba9
 canonical_url_hash: 6fc155c9f7612184
 tags: []
@@ -30,7 +30,7 @@ event_name: ''
 
 # Nadella warns enterprises they may be paying for AI twice
 
-Satya Nadella warned that companies using proprietary AI models may pay once in token fees and again by exposing proprietary knowledge through prompts, corrections, tool use, and workflow data. Microsoft is framing enterprise AI advantage around control of data, routing, and proprietary learning loops. Industry News NEW FUNDING
+Satya Nadella warned that companies using proprietary AI models may pay once in token fees and again by exposing proprietary knowledge through prompts, corrections, tool use, and workflow data. Microsoft is framing enterprise AI advantage around control of data, routing, and proprietary learning loops. Industry News FUNDING
 
 <!-- graph:start -->
 ## Connections

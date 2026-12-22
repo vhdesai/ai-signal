@@ -18,13 +18,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-08-18-openai-s-q2-revenue-growth-lags-anthropic-as-margins-worsen
-- 2026-10-08-openai-s-revenue-reportedly-comes-in-20b-below-prior-project
-- 2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo
-- 2026-11-10-openai-s-revenue-rebounds-50-to-about-10-billion-as-losses-d
+dedupe_status: duplicate
+canonical_article_id: 2026-11-11-openai-s-quarterly-revenue-reportedly-tops-10-billion-for-th
+related_article_ids: []
 embedding_id: 2026-11-11-trending-openai-s-reported-quarterly-revenue-exceeds-10-bill
 event_name: ''
 ---
@@ -38,5 +34,5 @@ TechCrunch reports, citing Bloomberg’s sources, that OpenAI’s quarterly reve
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-18-openai-s-q2-revenue-growth-lags-anthropic-as-margins-worsen]] · [[2026-10-08-openai-s-revenue-reportedly-comes-in-20b-below-prior-project]] · [[2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo]] · [[2026-11-10-openai-s-revenue-rebounds-50-to-about-10-billion-as-losses-d]]
+**Canonical:** [[2026-11-11-openai-s-quarterly-revenue-reportedly-tops-10-billion-for-th]]
 <!-- graph:end -->

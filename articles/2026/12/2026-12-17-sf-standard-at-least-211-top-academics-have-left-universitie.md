@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-at-least-211-top-academics-have-left-us-universities-for-ope
 - 2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as
 - 2026-08-01-fields-medal-mathematician-joins-openai-citing-ai-existentia
 - 2026-09-14-openai-pulls-1m-sponsorship-of-caltech-ai-maths-contest-afte
 - 2026-12-10-stanford-review-investigation-finds-five-chinese-universitie
-- 2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai
 embedding_id: 2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie
 event_name: ''
 ---
@@ -42,5 +42,5 @@ The Standard's count includes high-profile departures: Fields Medalist Jacob Tsi
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as]] · [[2026-08-01-fields-medal-mathematician-joins-openai-citing-ai-existentia]] · [[2026-09-14-openai-pulls-1m-sponsorship-of-caltech-ai-maths-contest-afte]] · [[2026-12-10-stanford-review-investigation-finds-five-chinese-universitie]] · [[2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai]]
+**Related:** [[2026-12-18-at-least-211-top-academics-have-left-us-universities-for-ope]] · [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as]] · [[2026-08-01-fields-medal-mathematician-joins-openai-citing-ai-existentia]] · [[2026-09-14-openai-pulls-1m-sponsorship-of-caltech-ai-maths-contest-afte]] · [[2026-12-10-stanford-review-investigation-finds-five-chinese-universitie]]
 <!-- graph:end -->

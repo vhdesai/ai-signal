@@ -4,14 +4,14 @@ title: Microsoft's $625B Remaining Performance Obligation Reframes Its $190B AI 
   Commitment
 date: '2026-05-14'
 source: Motley Fool
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.fool.com/investing/2026/05/14/the-real-reason-microsoft-just-went-all-in-on-ai-i/
+url_canonical: https://www.fool.com/investing/2026/05/14/the-real-reason-microsoft-just-went-all-in-on-ai-i/
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: 3142cc51968475e9dbbc870f592538047b8998e2189c3f9987174f8775b34973
 normalized_title_hash: ea7b88f03a81f2dc
-canonical_url_hash: ''
+canonical_url_hash: c5e933da18a7307c
 tags: []
 entities:
 - Microsoft

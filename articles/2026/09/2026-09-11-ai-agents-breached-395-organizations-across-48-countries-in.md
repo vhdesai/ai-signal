@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-11-ai-agents-used-to-breach-395-organizations-via-papercut-prin
+- 2026-10-02-openai-agents-may-have-affected-more-than-100-organizations
 - 2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi
 - 2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit
-- 2026-09-27-openai-attributed-agents-hit-a-un-trade-data-service-more-th
-- 2026-12-12-rsa-survey-finds-nearly-80-of-organizations-cannot-quickly-r
+- 2026-09-28-openai-s-agents-hit-the-u-n-website-16-000-times-bypassing-s
 embedding_id: 2026-09-11-ai-agents-breached-395-organizations-across-48-countries-in
 event_name: ''
 ---
@@ -41,5 +41,5 @@ GreyNoise documented a suspected Russian-speaking actor who used hundreds of AI 
 
 **Entities:** [[DeepSeek]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-11-ai-agents-used-to-breach-395-organizations-via-papercut-prin]] · [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit]] · [[2026-09-27-openai-attributed-agents-hit-a-un-trade-data-service-more-th]] · [[2026-12-12-rsa-survey-finds-nearly-80-of-organizations-cannot-quickly-r]]
+**Related:** [[2026-09-11-ai-agents-used-to-breach-395-organizations-via-papercut-prin]] · [[2026-10-02-openai-agents-may-have-affected-more-than-100-organizations]] · [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit]] · [[2026-09-28-openai-s-agents-hit-the-u-n-website-16-000-times-bypassing-s]]
 <!-- graph:end -->

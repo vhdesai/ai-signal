@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-09-microsoft-turns-dynamics-365-into-an-ambient-crm-layer
 - 2026-10-09-google-unifies-fragmented-agents-while-microsoft-turns-windo
+- 2026-10-09-microsoft-adds-guardrails-around-ai-agents-inside-windows
 - 2026-05-05-microsoft-ships-agent-365-ga-with-new-shadow-ai-discovery-co
-- 2026-12-09-microsoft-pushes-agentic-processes-in-dynamics-365-and-ties
-- 2026-05-01-microsoft-agent-365-launches-as-dedicated-enterprise-ai-agen
 embedding_id: 2026-10-09-microsoft-turns-dynamics-365-into-ambient-crm-and-adds-stron
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Microsoft is turning Dynamics 365 into an ambient CRM layer, embedding AI into r
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-09-google-unifies-fragmented-agents-while-microsoft-turns-windo]] · [[2026-05-05-microsoft-ships-agent-365-ga-with-new-shadow-ai-discovery-co]] · [[2026-12-09-microsoft-pushes-agentic-processes-in-dynamics-365-and-ties]] · [[2026-05-01-microsoft-agent-365-launches-as-dedicated-enterprise-ai-agen]]
+**Related:** [[2026-10-09-microsoft-turns-dynamics-365-into-an-ambient-crm-layer]] · [[2026-10-09-google-unifies-fragmented-agents-while-microsoft-turns-windo]] · [[2026-10-09-microsoft-adds-guardrails-around-ai-agents-inside-windows]] · [[2026-05-05-microsoft-ships-agent-365-ga-with-new-shadow-ai-discovery-co]]
 <!-- graph:end -->

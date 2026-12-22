@@ -2,7 +2,7 @@
 article_id: 2026-05-26-ai-startup-funding-hits-25b-across-37-deals-in-may-lambda-ra
 title: AI Startup Funding Hits ~$25B Across 37 Deals in May; Lambda Raises $1B
 date: '2026-05-26'
-source: 'Source: TechCrunch / VentureBeat roundup'
+source: TechCrunch / VentureBeat roundup
 url_original: null
 url_canonical: null
 url_status: missing

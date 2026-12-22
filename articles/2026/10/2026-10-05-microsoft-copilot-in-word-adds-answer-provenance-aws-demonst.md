@@ -25,11 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-05-aws-demonstrates-trust-earned-autonomy-with-texas-capital-ba
+- 2026-10-05-copilot-in-word-finally-shows-where-its-answers-come-from
 - 2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter
 - 2026-08-04-microsoft-expands-zero-trust-for-ai-with-new-assessment-and
 - 2026-08-06-microsoft-open-sources-unit-test-ai-agent-claims-gains-over
-- 2026-05-15-breaking-microsoft-revoking-claude-code-licenses-pivoting-to
-- 2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app
 embedding_id: 2026-10-05-microsoft-copilot-in-word-adds-answer-provenance-aws-demonst
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Windows Central reports Microsoft is adding source-citation visibility to Copilo
 
 **Entities:** [[Amazon]] · [[Cohere]] · [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter]] · [[2026-08-04-microsoft-expands-zero-trust-for-ai-with-new-assessment-and]] · [[2026-08-06-microsoft-open-sources-unit-test-ai-agent-claims-gains-over]] · [[2026-05-15-breaking-microsoft-revoking-claude-code-licenses-pivoting-to]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]]
+**Related:** [[2026-10-05-aws-demonstrates-trust-earned-autonomy-with-texas-capital-ba]] · [[2026-10-05-copilot-in-word-finally-shows-where-its-answers-come-from]] · [[2026-05-09-microsoft-copilot-fabric-data-agents-enable-autonomous-enter]] · [[2026-08-04-microsoft-expands-zero-trust-for-ai-with-new-assessment-and]] · [[2026-08-06-microsoft-open-sources-unit-test-ai-agent-claims-gains-over]]
 <!-- graph:end -->

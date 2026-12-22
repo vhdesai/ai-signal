@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate
 - 2026-07-31-aws-taps-apple-executive-to-lead-key-ai-products
+- 2026-10-06-google-overhauls-cloud-modernization-portfolio-with-new-ai-a
 - 2026-07-30-aws-vp-swami-sivasubramanian-takes-expanded-agentic-ai-role
 - 2026-07-31-aws-hires-apple-and-google-veteran-to-lead-key-ai-products
-- 2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d
 embedding_id: 2026-12-11-google-cloud-hires-netapp-s-ashish-dhawan-to-lead-ai-go-to-m
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google Cloud has hired Ashish Dhawan, previously NetApp’s cloud and AI revenue
 
 **Entities:** [[Amazon]] · [[Google]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate]] · [[2026-07-31-aws-taps-apple-executive-to-lead-key-ai-products]] · [[2026-07-30-aws-vp-swami-sivasubramanian-takes-expanded-agentic-ai-role]] · [[2026-07-31-aws-hires-apple-and-google-veteran-to-lead-key-ai-products]] · [[2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d]]
+**Related:** [[2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate]] · [[2026-07-31-aws-taps-apple-executive-to-lead-key-ai-products]] · [[2026-10-06-google-overhauls-cloud-modernization-portfolio-with-new-ai-a]] · [[2026-07-30-aws-vp-swami-sivasubramanian-takes-expanded-agentic-ai-role]] · [[2026-07-31-aws-hires-apple-and-google-veteran-to-lead-key-ai-products]]
 <!-- graph:end -->

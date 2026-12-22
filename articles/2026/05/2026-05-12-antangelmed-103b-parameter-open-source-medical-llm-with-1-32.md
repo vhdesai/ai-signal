@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones
 - 2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er
 - 2026-11-05-open-weights-advance-baidu-releases-ernie-5-5-flash-base-as
+- 2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine
 - 2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model
-- 2026-12-20-prime-intellect-releases-intellect-4-a-284-billion-parameter
 embedding_id: 2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32
 event_name: ''
 ---
@@ -39,5 +39,5 @@ MedAIBase released AntAngelMed, a 103B-parameter open-source medical model using
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-11-05-open-weights-advance-baidu-releases-ernie-5-5-flash-base-as]] · [[2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model]] · [[2026-12-20-prime-intellect-releases-intellect-4-a-284-billion-parameter]]
+**Related:** [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-11-05-open-weights-advance-baidu-releases-ernie-5-5-flash-base-as]] · [[2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine]] · [[2026-05-22-cohere-releases-command-a-218b-sparse-moe-open-weight-model]]
 <!-- graph:end -->

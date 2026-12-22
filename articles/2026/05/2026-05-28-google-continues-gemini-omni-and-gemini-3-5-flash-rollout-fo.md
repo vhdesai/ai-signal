@@ -2,7 +2,7 @@
 article_id: 2026-05-28-google-continues-gemini-omni-and-gemini-3-5-flash-rollout-fo
 title: Google Continues Gemini Omni and Gemini 3.5 Flash Rollout Following I/O 2026
 date: '2026-05-28'
-source: 'Source: The Keyword (Google) / MarketBeat'
+source: The Keyword (Google) / MarketBeat
 url_original: null
 url_canonical: null
 url_status: missing
@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-26-google-i-o-2026-recap-highlights-gemini-3-5-flash-omni-and-a
 - 2026-05-23-google-gemini-3-5-flash-continues-post-i-o-global-rollout
-- 2026-05-26-gemini-3-5-flash-and-gemini-spark-continue-post-i-o-rollout
 - 2026-05-19-breaking-google-gemini-3-5-flash-gemini-omni-launch-at-googl
 - 2026-05-19-gemini-3-5-flash-and-gemini-omni-roll-out-globally-as-google
+- 2026-05-26-gemini-3-5-flash-and-gemini-spark-continue-post-i-o-rollout
 embedding_id: 2026-05-28-google-continues-gemini-omni-and-gemini-3-5-flash-rollout-fo
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google continued to push out Gemini 3.5 Flash and Gemini Omni capabilities this 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-26-google-i-o-2026-recap-highlights-gemini-3-5-flash-omni-and-a]] · [[2026-05-23-google-gemini-3-5-flash-continues-post-i-o-global-rollout]] · [[2026-05-26-gemini-3-5-flash-and-gemini-spark-continue-post-i-o-rollout]] · [[2026-05-19-breaking-google-gemini-3-5-flash-gemini-omni-launch-at-googl]] · [[2026-05-19-gemini-3-5-flash-and-gemini-omni-roll-out-globally-as-google]]
+**Related:** [[2026-05-26-google-i-o-2026-recap-highlights-gemini-3-5-flash-omni-and-a]] · [[2026-05-23-google-gemini-3-5-flash-continues-post-i-o-global-rollout]] · [[2026-05-19-breaking-google-gemini-3-5-flash-gemini-omni-launch-at-googl]] · [[2026-05-19-gemini-3-5-flash-and-gemini-omni-roll-out-globally-as-google]] · [[2026-05-26-gemini-3-5-flash-and-gemini-spark-continue-post-i-o-rollout]]
 <!-- graph:end -->

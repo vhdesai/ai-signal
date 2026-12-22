@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-10-big-tech-s-ai-debt-load-doubles-to-350b-as-infrastructure-sp
+- 2026-11-02-big-tech-s-ai-bond-binge-continues-alphabet-oracle-and-meta
 - 2026-08-21-u-s-ai-related-debt-issuance-hits-220b-as-bond-investors-pus
 - 2026-06-10-amazon-borrows-17-5b-from-banks-as-ai-infrastructure-spendin
 - 2026-08-28-lambda-1b-debt-400b-global-ai-debt-continued
-- 2026-08-28-lambda-1b-debt-global-ai-debt-crosses-400b-continued
 embedding_id: 2026-07-10-big-tech-s-ai-debt-load-doubles-to-350-billion
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Alphabet, Amazon, Meta, Microsoft and Oracle have collectively added about $350B
 
 **Entities:** [[Amazon]] · [[Meta]] · [[Microsoft]] · [[Oracle]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-10-big-tech-s-ai-debt-load-doubles-to-350b-as-infrastructure-sp]] · [[2026-08-21-u-s-ai-related-debt-issuance-hits-220b-as-bond-investors-pus]] · [[2026-06-10-amazon-borrows-17-5b-from-banks-as-ai-infrastructure-spendin]] · [[2026-08-28-lambda-1b-debt-400b-global-ai-debt-continued]] · [[2026-08-28-lambda-1b-debt-global-ai-debt-crosses-400b-continued]]
+**Related:** [[2026-07-10-big-tech-s-ai-debt-load-doubles-to-350b-as-infrastructure-sp]] · [[2026-11-02-big-tech-s-ai-bond-binge-continues-alphabet-oracle-and-meta]] · [[2026-08-21-u-s-ai-related-debt-issuance-hits-220b-as-bond-investors-pus]] · [[2026-06-10-amazon-borrows-17-5b-from-banks-as-ai-infrastructure-spendin]] · [[2026-08-28-lambda-1b-debt-400b-global-ai-debt-continued]]
 <!-- graph:end -->

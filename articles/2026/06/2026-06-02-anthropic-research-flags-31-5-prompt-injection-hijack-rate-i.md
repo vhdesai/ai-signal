@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
+- 2026-10-10-anthropic-cuts-live-internet-access-for-internal-ai-tests
 - 2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen
 - 2026-10-12-anthropic-examines-replication-risks-beyond-datacenter-hardw
-- 2026-11-06-november-5-2026-metr
 - 2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur
 embedding_id: 2026-06-02-anthropic-research-flags-31-5-prompt-injection-hijack-rate-i
 event_name: ''
@@ -39,5 +39,5 @@ Reporting on Anthropic findings cited a ~31.5% successful prompt-injection hijac
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-10-12-anthropic-examines-replication-risks-beyond-datacenter-hardw]] · [[2026-11-06-november-5-2026-metr]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]]
+**Related:** [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-10-10-anthropic-cuts-live-internet-access-for-internal-ai-tests]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-10-12-anthropic-examines-replication-risks-beyond-datacenter-hardw]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]]
 <!-- graph:end -->

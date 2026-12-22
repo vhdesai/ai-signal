@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-nvidia-proposes-keeping-ownership-of-its-servers-outside-the
 - 2026-12-18-nvidia-proposes-owning-its-overseas-servers-and-taking-the-f
 - 2026-07-22-nvidia-helps-customers-finance-gpu-purchases-to-expand-ai-ch
 - 2026-11-03-nvidia-tells-cloud-partners-to-limit-future-business-with-ch
-- 2026-08-28-nvidia-36b-ai-compute-partnership-paused-company-disputes
 embedding_id: 2026-12-17-nvidia-pitches-revenue-sharing-terms-to-cloud-providers-outs
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Nvidia is proposing to retain ownership of data-center servers deployed outside 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-18-nvidia-proposes-owning-its-overseas-servers-and-taking-the-f]] · [[2026-07-22-nvidia-helps-customers-finance-gpu-purchases-to-expand-ai-ch]] · [[2026-11-03-nvidia-tells-cloud-partners-to-limit-future-business-with-ch]] · [[2026-08-28-nvidia-36b-ai-compute-partnership-paused-company-disputes]]
+**Related:** [[2026-12-18-nvidia-proposes-keeping-ownership-of-its-servers-outside-the]] · [[2026-12-18-nvidia-proposes-owning-its-overseas-servers-and-taking-the-f]] · [[2026-07-22-nvidia-helps-customers-finance-gpu-purchases-to-expand-ai-ch]] · [[2026-11-03-nvidia-tells-cloud-partners-to-limit-future-business-with-ch]]
 <!-- graph:end -->

@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t
 - 2026-07-29-fcc-bars-import-of-chinese-humanoid-robots-and-grid-connecte
 - 2026-08-30-u-s-raises-barriers-on-foreign-drones-and-robots-china-s-sca
+- 2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi
 embedding_id: 2026-07-30-beijing-threatens-retaliation-over-u-s-proposal-to-block-chi
 event_name: ''
 ---
@@ -36,5 +37,5 @@ China's Ministry of Commerce warned that the Trump administration's proposal to 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t]] · [[2026-07-29-fcc-bars-import-of-chinese-humanoid-robots-and-grid-connecte]] · [[2026-08-30-u-s-raises-barriers-on-foreign-drones-and-robots-china-s-sca]]
+**Related:** [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t]] · [[2026-07-29-fcc-bars-import-of-chinese-humanoid-robots-and-grid-connecte]] · [[2026-08-30-u-s-raises-barriers-on-foreign-drones-and-robots-china-s-sca]] · [[2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi]]
 <!-- graph:end -->

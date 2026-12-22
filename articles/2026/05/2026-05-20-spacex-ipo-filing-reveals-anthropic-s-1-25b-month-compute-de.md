@@ -3,14 +3,14 @@ article_id: 2026-05-20-spacex-ipo-filing-reveals-anthropic-s-1-25b-month-compute
 title: SpaceX IPO filing reveals Anthropic's $1.25B/month compute deal with SpaceX
 date: '2026-05-20'
 source: The Information  · Anthropic / SpaceX
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.theinformation.com/topics/ai
+url_canonical: https://www.theinformation.com/topics/ai
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 406b7c78323a5614935d19b4404b1b7ac625ced54d564da31e2e4bd9ac546c12
 normalized_title_hash: b11485fb61e65cf6
-canonical_url_hash: ''
+canonical_url_hash: 9accdd2566796df5
 tags:
 - Breaking
 entities:

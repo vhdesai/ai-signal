@@ -20,7 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-05-planetizen-reports-mit-is-creating-an-ai-powered-hub-for-pub
+- 2026-10-05-mit-to-create-ai-powered-hub-for-public-transportation-compa
 - 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
 - 2026-10-30-mit-s-llm-election-observatory-tracks-how-chatbots-answer-mi
 - 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
@@ -37,5 +37,5 @@ MIT described PTIQ, a transit-agency decision-support platform. Google.org is pr
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-05-planetizen-reports-mit-is-creating-an-ai-powered-hub-for-pub]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-10-30-mit-s-llm-election-observatory-tracks-how-chatbots-answer-mi]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]]
+**Related:** [[2026-10-05-mit-to-create-ai-powered-hub-for-public-transportation-compa]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-10-30-mit-s-llm-election-observatory-tracks-how-chatbots-answer-mi]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]]
 <!-- graph:end -->

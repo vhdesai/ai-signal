@@ -26,10 +26,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-grok-faces-its-first-wrongful-death-lawsuit-over-gambling-ad
 - 2026-12-17-first-wrongful-death-lawsuit-filed-over-grok
 - 2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst
-- 2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train
-- 2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-lawsuit-cla
 embedding_id: 2026-12-17-grok-faces-its-first-wrongful-death-lawsuit-as-newsweek-sues
 event_name: ''
 ---
@@ -43,5 +42,5 @@ The family of Richard Webb, a 27-year-old Maryland man, sued Elon Musk's xAI, no
 
 **Entities:** [[OpenAI]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-12-17-first-wrongful-death-lawsuit-filed-over-grok]] · [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst]] · [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train]] · [[2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-lawsuit-cla]]
+**Related:** [[2026-12-18-grok-faces-its-first-wrongful-death-lawsuit-over-gambling-ad]] · [[2026-12-17-first-wrongful-death-lawsuit-filed-over-grok]] · [[2026-12-17-wrongful-death-lawsuit-alleges-grok-gave-a-user-suicide-inst]]
 <!-- graph:end -->

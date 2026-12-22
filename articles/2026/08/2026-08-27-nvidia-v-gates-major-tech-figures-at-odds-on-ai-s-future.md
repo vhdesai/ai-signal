@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again
 - 2026-08-06-nvidia-still-dominates-ai-chips-but-bofa-sees-amd-closing-in
 - 2026-10-06-nvidia-heads-toward-6t-while-openai-and-anthropic-face-custo
 - 2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening
 - 2026-08-30-chipmakers-displace-big-tech-as-ai-era-winners-nvidia-s-quar
-- 2026-08-24-can-nvidia-keep-the-ai-party-going-wsj-preview-ahead-of-earn
 embedding_id: 2026-08-27-nvidia-v-gates-major-tech-figures-at-odds-on-ai-s-future
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The Information highlights a stark disconnect: Nvidia is bullish on exponential 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-06-nvidia-still-dominates-ai-chips-but-bofa-sees-amd-closing-in]] · [[2026-10-06-nvidia-heads-toward-6t-while-openai-and-anthropic-face-custo]] · [[2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening]] · [[2026-08-30-chipmakers-displace-big-tech-as-ai-era-winners-nvidia-s-quar]] · [[2026-08-24-can-nvidia-keep-the-ai-party-going-wsj-preview-ahead-of-earn]]
+**Related:** [[2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again]] · [[2026-08-06-nvidia-still-dominates-ai-chips-but-bofa-sees-amd-closing-in]] · [[2026-10-06-nvidia-heads-toward-6t-while-openai-and-anthropic-face-custo]] · [[2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening]] · [[2026-08-30-chipmakers-displace-big-tech-as-ai-era-winners-nvidia-s-quar]]
 <!-- graph:end -->

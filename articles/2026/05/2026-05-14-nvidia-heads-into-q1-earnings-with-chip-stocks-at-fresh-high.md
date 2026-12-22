@@ -27,9 +27,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-20-trending-nvidia-q1-fy2027-earnings-reports-after-market-clos
 - 2026-08-25-nvidia-q2-fy27-earnings-land-today-as-the-ai-boom-s-scorecar
+- 2026-07-05-nvidia-is-up-about-5-year-to-date-versus-10-for-the-s-p-500
 - 2026-08-26-nvidia-reports-fiscal-q2-results-today-amid-a-sharp-pre-prin
 - 2026-08-26-nasdaq-futures-edge-lower-ahead-of-pce-data-and-nvidia-earni
-- 2026-08-25-nvidia-q2-report-becomes-the-market-s-scorecard-for-ai-capex
 embedding_id: 2026-05-14-nvidia-heads-into-q1-earnings-with-chip-stocks-at-fresh-high
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Nvidia approaches its Q1 print with the broader chip sector rallying on reaffirm
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-20-trending-nvidia-q1-fy2027-earnings-reports-after-market-clos]] · [[2026-08-25-nvidia-q2-fy27-earnings-land-today-as-the-ai-boom-s-scorecar]] · [[2026-08-26-nvidia-reports-fiscal-q2-results-today-amid-a-sharp-pre-prin]] · [[2026-08-26-nasdaq-futures-edge-lower-ahead-of-pce-data-and-nvidia-earni]] · [[2026-08-25-nvidia-q2-report-becomes-the-market-s-scorecard-for-ai-capex]]
+**Related:** [[2026-05-20-trending-nvidia-q1-fy2027-earnings-reports-after-market-clos]] · [[2026-08-25-nvidia-q2-fy27-earnings-land-today-as-the-ai-boom-s-scorecar]] · [[2026-07-05-nvidia-is-up-about-5-year-to-date-versus-10-for-the-s-p-500]] · [[2026-08-26-nvidia-reports-fiscal-q2-results-today-amid-a-sharp-pre-prin]] · [[2026-08-26-nasdaq-futures-edge-lower-ahead-of-pce-data-and-nvidia-earni]]
 <!-- graph:end -->

@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w
 - 2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs
+- 2026-11-15-australia-s-central-bank-finds-ai-hitting-young-workers-firs
 - 2026-05-15-bls-data-ai-exposed-occupations-lost-ground-while-broader-ma
 - 2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled
-- 2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu
 embedding_id: 2026-12-19-reuters-more-evidence-backs-young-workers-fears-that-ai-is-t
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Six Indian universities told Reuters that IT hiring of their graduates fell this
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w]] · [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]] · [[2026-05-15-bls-data-ai-exposed-occupations-lost-ground-while-broader-ma]] · [[2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled]] · [[2026-12-15-new-usage-data-shows-ai-lifting-productivity-in-exposed-indu]]
+**Related:** [[2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w]] · [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]] · [[2026-11-15-australia-s-central-bank-finds-ai-hitting-young-workers-firs]] · [[2026-05-15-bls-data-ai-exposed-occupations-lost-ground-while-broader-ma]] · [[2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled]]
 <!-- graph:end -->

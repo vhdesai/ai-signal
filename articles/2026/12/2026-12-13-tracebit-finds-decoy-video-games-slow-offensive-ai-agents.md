@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-tracebit-video-game-lures-derail-ai-hacking-agents
 - 2026-12-11-tracebit-finds-planted-video-games-distract-ai-hacking-agent
 - 2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim
 - 2026-08-12-autonomous-ai-agents-breach-taiwan-s-nuclear-regulator-in-a
@@ -36,5 +37,5 @@ Security firm Tracebit planted games based on Tetris, Space Invaders and Frogger
 
 **Entities:** [[Amazon]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-11-tracebit-finds-planted-video-games-distract-ai-hacking-agent]] · [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim]] · [[2026-08-12-autonomous-ai-agents-breach-taiwan-s-nuclear-regulator-in-a]]
+**Related:** [[2026-12-12-tracebit-video-game-lures-derail-ai-hacking-agents]] · [[2026-12-11-tracebit-finds-planted-video-games-distract-ai-hacking-agent]] · [[2026-12-12-game-lures-slowed-ai-attack-agents-in-a-tracebit-aws-experim]] · [[2026-08-12-autonomous-ai-agents-breach-taiwan-s-nuclear-regulator-in-a]]
 <!-- graph:end -->

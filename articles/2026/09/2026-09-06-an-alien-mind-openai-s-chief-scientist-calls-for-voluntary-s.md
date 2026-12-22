@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-09-06-openai-chief-scientist-pachocki-alignment-and-monitoring-are
 - 2026-09-06-openai-s-chief-scientist-calls-frontier-models-an-alien-mind
 - 2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo
-- 2026-11-23-november-22-2026-openai
+- 2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs
 embedding_id: 2026-09-06-an-alien-mind-openai-s-chief-scientist-calls-for-voluntary-s
 event_name: ''
 ---
@@ -41,5 +41,5 @@ OpenAI Chief Scientist Jakub Pachocki published an essay arguing that current pr
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-06-openai-s-chief-scientist-calls-for-voluntary-slowdowns-acros]] · [[2026-09-06-openai-chief-scientist-pachocki-alignment-and-monitoring-are]] · [[2026-09-06-openai-s-chief-scientist-calls-frontier-models-an-alien-mind]] · [[2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo]] · [[2026-11-23-november-22-2026-openai]]
+**Related:** [[2026-09-06-openai-s-chief-scientist-calls-for-voluntary-slowdowns-acros]] · [[2026-09-06-openai-chief-scientist-pachocki-alignment-and-monitoring-are]] · [[2026-09-06-openai-s-chief-scientist-calls-frontier-models-an-alien-mind]] · [[2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo]] · [[2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs]]
 <!-- graph:end -->

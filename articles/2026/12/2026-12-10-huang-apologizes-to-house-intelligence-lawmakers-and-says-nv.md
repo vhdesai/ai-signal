@@ -29,8 +29,8 @@ related_article_ids:
 - 2026-12-10-nvidia-will-keep-ownership-of-ai-systems-supplied-to-regiona
 - 2026-12-10-nvidia-will-keep-ownership-of-systems-it-supplies-to-oversea
 - 2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f
+- 2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces
 - 2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c
-- 2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl
 embedding_id: 2026-12-10-huang-apologizes-to-house-intelligence-lawmakers-and-says-nv
 event_name: ''
 ---
@@ -44,5 +44,5 @@ In a classified House Intelligence Committee hearing, Jensen Huang apologized fo
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-10-nvidia-will-keep-ownership-of-ai-systems-supplied-to-regiona]] · [[2026-12-10-nvidia-will-keep-ownership-of-systems-it-supplies-to-oversea]] · [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]] · [[2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c]] · [[2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl]]
+**Related:** [[2026-12-10-nvidia-will-keep-ownership-of-ai-systems-supplied-to-regiona]] · [[2026-12-10-nvidia-will-keep-ownership-of-systems-it-supplies-to-oversea]] · [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]] · [[2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces]] · [[2026-12-10-huang-apologizes-to-house-intelligence-committee-as-nvidia-c]]
 <!-- graph:end -->

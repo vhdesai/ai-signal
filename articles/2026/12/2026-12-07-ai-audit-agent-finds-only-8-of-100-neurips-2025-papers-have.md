@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk
 - 2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele
 - 2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80
-- 2026-07-08-openai-audit-finds-30-of-swe-bench-pro-coding-tasks-are-brok
 - 2026-12-10-microsoft-research-brings-175-papers-including-seven-orals-t
+- 2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear
 embedding_id: 2026-12-07-ai-audit-agent-finds-only-8-of-100-neurips-2025-papers-have
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The AuditOwl agent, from Freie Universität Berlin, the Hasso Plattner Institute
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80]] · [[2026-07-08-openai-audit-finds-30-of-swe-bench-pro-coding-tasks-are-brok]] · [[2026-12-10-microsoft-research-brings-175-papers-including-seven-orals-t]]
+**Related:** [[2026-12-04-neurips-2026-draws-a-record-30-709-submissions-up-42-as-berk]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-more-than-80]] · [[2026-12-10-microsoft-research-brings-175-papers-including-seven-orals-t]] · [[2026-12-07-neurips-2026-names-four-main-track-best-papers-spanning-lear]]
 <!-- graph:end -->

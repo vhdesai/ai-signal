@@ -19,11 +19,10 @@ themes:
 - model-capabilities
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-10-19-microsoft-adds-guardian-agents-to-monitor-enterprise-ai-agen
 related_article_ids:
 - 2026-10-19-microsoft-adds-guardian-agents-and-agent-discovery-to-enterp
-- 2026-10-19-microsoft-warns-enterprises-to-treat-ai-agents-like-insider
 embedding_id: 2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie
 event_name: ''
 ---
@@ -37,5 +36,6 @@ Microsoft introduced Guardian Agents and Defender capabilities for monitoring en
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-19-microsoft-adds-guardian-agents-and-agent-discovery-to-enterp]] · [[2026-10-19-microsoft-warns-enterprises-to-treat-ai-agents-like-insider]]
+**Canonical:** [[2026-10-19-microsoft-adds-guardian-agents-to-monitor-enterprise-ai-agen]]
+**Related:** [[2026-10-19-microsoft-adds-guardian-agents-and-agent-discovery-to-enterp]]
 <!-- graph:end -->

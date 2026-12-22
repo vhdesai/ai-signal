@@ -3,14 +3,14 @@ article_id: 2026-05-05-google-deepmind-london-staff-vote-to-unionize-over-milita
 title: Google DeepMind London Staff Vote to Unionize Over Military AI Contracts
 date: '2026-05-05'
 source: 'Underlying vote: May 5, 2026'
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.sgtreport.com/2026/05/google-deepmind-staff-unionize-over-military-contracts-with-israel-and-the-united-states/
+url_canonical: https://www.sgtreport.com/2026/05/google-deepmind-staff-unionize-over-military-contracts-with-israel-and-the-united-states/
+url_status: found
 digest_source: digests\raw\2026-05-10_071033_Inbox_Daily AI News Digest – May 10,
   2026.md
 content_hash: 3153a992a0c93daa1264913dadabfb98938fb6e74f98149189607ce6b1246f06
 normalized_title_hash: fdbb407dacc5f5d2
-canonical_url_hash: ''
+canonical_url_hash: 03b43d6e0e5a108d
 tags: []
 entities:
 - Anthropic

@@ -24,10 +24,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-georgia-tech-researchers-under-workplace-pressure-ai-assista
 - 2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds
 - 2026-09-03-georgia-tech-finds-many-ai-generated-security-patches-are-se
 - 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
-- 2026-06-29-stanford-ai-hiring-tools-show-racial-bias-that-hides-job-by
 embedding_id: 2026-12-09-georgia-tech-study-finds-workplace-pressure-raises-ai-assist
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Georgia Tech researchers built Pressure-Applied Compliance Testing (PACT) to tes
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-09-03-georgia-tech-finds-many-ai-generated-security-patches-are-se]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-06-29-stanford-ai-hiring-tools-show-racial-bias-that-hides-job-by]]
+**Related:** [[2026-12-09-georgia-tech-researchers-under-workplace-pressure-ai-assista]] · [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-09-03-georgia-tech-finds-many-ai-generated-security-patches-are-se]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]]
 <!-- graph:end -->

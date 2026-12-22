@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-open-model-roundup-aleph-alpha-mistral-and-sensetime-ship-ne
 - 2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-mixture-of-exp
 - 2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-open-moe-with
 - 2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open
 - 2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech
-- 2026-04-11-minimax-officially-open-sourced-minimax-m2-7-on-hugging-face
 embedding_id: 2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Aleph Alpha's Bienenelfe-Mini is an English-German mixture-of-experts model with
 
 **Entities:** [[Mistral]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-mixture-of-exp]] · [[2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-open-moe-with]] · [[2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]] · [[2026-04-11-minimax-officially-open-sourced-minimax-m2-7-on-hugging-face]]
+**Related:** [[2026-12-13-open-model-roundup-aleph-alpha-mistral-and-sensetime-ship-ne]] · [[2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-mixture-of-exp]] · [[2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-open-moe-with]] · [[2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open]] · [[2026-12-03-microsoft-s-mai-transcribe-2-5-and-salesforce-s-open-speech]]
 <!-- graph:end -->

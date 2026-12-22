@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l
+- 2026-12-17-former-openai-and-anthropic-safety-researchers-say-under-oat
 - 2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro
 - 2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek
 - 2026-05-26-anthropic-and-openai-publish-updated-frontier-safety-commitm
-- 2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a
 embedding_id: 2026-12-16-former-openai-and-anthropic-researchers-allege-safety-rules
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Sworn statements filed with the four-state suit include a claim that Anthropic c
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l]] · [[2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro]] · [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]] · [[2026-05-26-anthropic-and-openai-publish-updated-frontier-safety-commitm]] · [[2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a]]
+**Related:** [[2026-12-16-former-openai-and-anthropic-researchers-say-under-oath-the-l]] · [[2026-12-17-former-openai-and-anthropic-safety-researchers-say-under-oat]] · [[2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro]] · [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]] · [[2026-05-26-anthropic-and-openai-publish-updated-frontier-safety-commitm]]
 <!-- graph:end -->

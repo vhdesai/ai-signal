@@ -8,7 +8,7 @@ url_canonical: https://techcrunch.com/2026/07/09/anthropics-new-claude-feature-i
 url_status: ok
 digest_source: digests\raw\2026-07-10_082135_Inbox_Fw Daily AI News Digest - July
   10, 2026.md
-content_hash: d72ecdd50cd8f41d4a7b9dc0797da0076a5913787382db0205d933a3ff540c0a
+content_hash: 3ff02a0b0c26691b03dc0c25ecf667058b216efe0845cc6aa3c565ebd177e688
 normalized_title_hash: bb5ee74bcab69755
 canonical_url_hash: 30e870106f056953
 tags: []
@@ -26,7 +26,7 @@ event_name: ''
 
 # Anthropic rolls out Claude Reflect, an AI-usage analytics dashboard
 
-Anthropic launched Reflect, a dashboard that uses Claude memory to surface recurring topics, usage patterns, and delegated tasks over one- to twelve-month windows. It is available to Free, Pro, and Max users, but not Team or Enterprise accounts, raising governance questions about employees creating persistent work summaries through personal accounts. Industry News TRENDING COPILOT
+Anthropic launched Reflect, a dashboard that uses Claude memory to surface recurring topics, usage patterns, and delegated tasks over one- to twelve-month windows. It is available to Free, Pro, and Max users, but not Team or Enterprise accounts, raising governance questions about employees creating persistent work summaries through personal accounts. Industry News COPILOT
 
 <!-- graph:start -->
 ## Connections

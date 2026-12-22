@@ -28,6 +28,7 @@ related_article_ids:
 - 2026-10-10-a16z-few-consumers-pay-for-ai-but-top-payers-spend-heavily
 - 2026-09-28-wsj-ai-usage-reaches-18-8-of-working-age-population-as-meta
 - 2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu
+- 2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of
 embedding_id: 2026-12-06-harvard-study-only-2-9-of-u-s-consumers-pay-for-ai-and-annua
 event_name: ''
 ---
@@ -41,5 +42,5 @@ As of April 2026, about 2.9% of U.S. consumers paid for at least one major gener
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-06-harvard-study-only-2-9-of-us-consumers-pay-for-a-major-gen-a]] · [[2026-10-10-a16z-few-consumers-pay-for-ai-but-top-payers-spend-heavily]] · [[2026-09-28-wsj-ai-usage-reaches-18-8-of-working-age-population-as-meta]] · [[2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu]]
+**Related:** [[2026-12-06-harvard-study-only-2-9-of-us-consumers-pay-for-a-major-gen-a]] · [[2026-10-10-a16z-few-consumers-pay-for-ai-but-top-payers-spend-heavily]] · [[2026-09-28-wsj-ai-usage-reaches-18-8-of-working-age-population-as-meta]] · [[2026-08-20-ramp-data-openai-gaining-on-anthropic-with-business-users-bu]] · [[2026-09-20-us-daily-ai-usage-doubled-in-six-months-ipsos-epoch-8-19-of]]
 <!-- graph:end -->

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-08-05-4b-open-model-post-trained-to-match-gpt-5-6-sol-on-agentic-r
 - 2026-04-03-researchers-at-tohoku-university-and-future-university-hakod
 - 2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro
-- 2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf
+- 2026-12-07-mit-and-mit-ibm-watson-ai-lab-dynamic-short-convolutions-cut
 embedding_id: 2026-09-22-tiny-software-layer-from-lab-grown-neurons-promises-faster-c
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Biological Computing Co. is teaming with AWS to sell a text-to-video model c
 
 **Entities:** [[Amazon]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-12-meta-stanford-propose-fast-byte-latent-transformer-50-infere]] · [[2026-08-05-4b-open-model-post-trained-to-match-gpt-5-6-sol-on-agentic-r]] · [[2026-04-03-researchers-at-tohoku-university-and-future-university-hakod]] · [[2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro]] · [[2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf]]
+**Related:** [[2026-05-12-meta-stanford-propose-fast-byte-latent-transformer-50-infere]] · [[2026-08-05-4b-open-model-post-trained-to-match-gpt-5-6-sol-on-agentic-r]] · [[2026-04-03-researchers-at-tohoku-university-and-future-university-hakod]] · [[2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro]] · [[2026-12-07-mit-and-mit-ibm-watson-ai-lab-dynamic-short-convolutions-cut]]
 <!-- graph:end -->

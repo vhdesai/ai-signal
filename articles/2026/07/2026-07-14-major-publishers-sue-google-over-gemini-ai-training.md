@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it
 - 2026-05-08-a-group-of-publishers-and-bestselling-author-scott-turow-fil
 - 2026-11-03-copyright-pressure-moves-down-the-ai-supply-chain-eu-adviser
+- 2026-12-18-newsweek-files-a-proposed-class-action-against-openai-over-a
 - 2026-08-23-training-ai-on-copyrighted-books-remains-legally-unsettled
 - 2026-08-23-techcrunch-is-it-legal-to-train-ai-on-copyrighted-books-it-s
 embedding_id: 2026-07-14-major-publishers-sue-google-over-gemini-ai-training
@@ -39,5 +39,5 @@ Hachette, Cengage, Elsevier, Scott Turow, and S.C.R.I.B.E. filed a class action 
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it]] · [[2026-05-08-a-group-of-publishers-and-bestselling-author-scott-turow-fil]] · [[2026-11-03-copyright-pressure-moves-down-the-ai-supply-chain-eu-adviser]] · [[2026-08-23-training-ai-on-copyrighted-books-remains-legally-unsettled]] · [[2026-08-23-techcrunch-is-it-legal-to-train-ai-on-copyrighted-books-it-s]]
+**Related:** [[2026-05-08-a-group-of-publishers-and-bestselling-author-scott-turow-fil]] · [[2026-11-03-copyright-pressure-moves-down-the-ai-supply-chain-eu-adviser]] · [[2026-12-18-newsweek-files-a-proposed-class-action-against-openai-over-a]] · [[2026-08-23-training-ai-on-copyrighted-books-remains-legally-unsettled]] · [[2026-08-23-techcrunch-is-it-legal-to-train-ai-on-copyrighted-books-it-s]]
 <!-- graph:end -->

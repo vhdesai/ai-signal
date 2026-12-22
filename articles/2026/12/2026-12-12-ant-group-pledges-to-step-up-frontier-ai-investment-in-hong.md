@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-08-03-14-ant-group-s-embodied-ai-arm-robbyant-begins-fundraising
 - 2026-07-28-openai-and-anthropic-reportedly-team-up-in-washington
 - 2026-07-29-openai-and-anthropic-endorse-letter-asking-u-s-to-help-pace
-- 2026-06-28-washington-capital-compute-now-set-the-ceiling-on-ai
+- 2026-09-28-anthropic-investor-ai-firms-are-inflating-risks-to-influence
 embedding_id: 2026-12-12-ant-group-pledges-to-step-up-frontier-ai-investment-in-hong
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Ant Group chairman Eric Jing pledged to step up strategic investment in Hong Kon
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-03-14-ant-group-s-embodied-ai-arm-robbyant-begins-fundraising]] · [[2026-07-28-openai-and-anthropic-reportedly-team-up-in-washington]] · [[2026-07-29-openai-and-anthropic-endorse-letter-asking-u-s-to-help-pace]] · [[2026-06-28-washington-capital-compute-now-set-the-ceiling-on-ai]]
+**Related:** [[2026-08-03-14-ant-group-s-embodied-ai-arm-robbyant-begins-fundraising]] · [[2026-07-28-openai-and-anthropic-reportedly-team-up-in-washington]] · [[2026-07-29-openai-and-anthropic-endorse-letter-asking-u-s-to-help-pace]] · [[2026-09-28-anthropic-investor-ai-firms-are-inflating-risks-to-influence]]
 <!-- graph:end -->

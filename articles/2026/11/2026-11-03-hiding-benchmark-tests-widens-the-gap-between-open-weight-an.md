@@ -18,13 +18,9 @@ entities:
 themes:
 - datacenter-infrastructure
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-03-private-benchmarks-widen-the-open-weight-gap-from-3-points-t
-- 2026-07-18-kimi-k3-intensifies-the-open-weight-challenge-to-u-s-frontie
-- 2026-08-04-18-hai-open-weight-models-aren-t-enough-we-need-truly-open-s
-- 2026-07-29-moonshot-ai-opens-kimi-k3-weights-the-largest-open-weight-mo
+dedupe_status: duplicate
+canonical_article_id: 2026-11-03-chinese-open-models-fall-in-rankings-after-artificial-analys
+related_article_ids: []
 embedding_id: 2026-11-03-hiding-benchmark-tests-widens-the-gap-between-open-weight-an
 event_name: ''
 ---
@@ -38,5 +34,5 @@ Artificial Analysis, an independent firm that benchmarks AI models, overhauled i
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-03-private-benchmarks-widen-the-open-weight-gap-from-3-points-t]] · [[2026-07-18-kimi-k3-intensifies-the-open-weight-challenge-to-u-s-frontie]] · [[2026-08-04-18-hai-open-weight-models-aren-t-enough-we-need-truly-open-s]] · [[2026-07-29-moonshot-ai-opens-kimi-k3-weights-the-largest-open-weight-mo]]
+**Canonical:** [[2026-11-03-chinese-open-models-fall-in-rankings-after-artificial-analys]]
 <!-- graph:end -->

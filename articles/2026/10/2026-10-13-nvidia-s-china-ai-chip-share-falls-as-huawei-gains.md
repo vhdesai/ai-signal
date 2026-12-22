@@ -24,9 +24,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-15-nvidia-s-china-ai-market-share-falls-to-34-as-huawei-gains
 - 2026-10-13-huawei-narrows-nvidia-s-china-ai-chip-shipment-lead
 - 2026-08-10-nvidia-falls-3-1-as-washington-reviews-offshore-routes-to-ch
-- 2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am
 embedding_id: 2026-10-13-nvidia-s-china-ai-chip-share-falls-as-huawei-gains
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Multiple outlets report Nvidia's China AI-chip share has fallen sharply as Huawe
 
 **Entities:** [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-10-13-huawei-narrows-nvidia-s-china-ai-chip-shipment-lead]] · [[2026-08-10-nvidia-falls-3-1-as-washington-reviews-offshore-routes-to-ch]] · [[2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am]]
+**Related:** [[2026-10-15-nvidia-s-china-ai-market-share-falls-to-34-as-huawei-gains]] · [[2026-10-13-huawei-narrows-nvidia-s-china-ai-chip-shipment-lead]] · [[2026-08-10-nvidia-falls-3-1-as-washington-reviews-offshore-routes-to-ch]]
 <!-- graph:end -->

@@ -24,14 +24,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for
-- 2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl
-- 2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci
-- 2026-12-15-google-and-nvidia-launch-decision-models-that-score-options
-- 2026-12-18-google-launches-gemini-helium-a-cheaper-token-efficient-fron
+dedupe_status: duplicate
+canonical_article_id: 2026-12-15-google-releases-gemini-decision-2-which-ties-for-first-on-th
+related_article_ids: []
 embedding_id: 2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha
 event_name: ''
 ---
@@ -45,5 +40,5 @@ Gemini Decision 2 takes text, images, audio, video or PDFs plus a fixed set of a
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for]] · [[2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl]] · [[2026-11-11-new-google-introduces-gemini-decision-1-for-high-volume-deci]] · [[2026-12-15-google-and-nvidia-launch-decision-models-that-score-options]] · [[2026-12-18-google-launches-gemini-helium-a-cheaper-token-efficient-fron]]
+**Canonical:** [[2026-12-15-google-releases-gemini-decision-2-which-ties-for-first-on-th]]
 <!-- graph:end -->

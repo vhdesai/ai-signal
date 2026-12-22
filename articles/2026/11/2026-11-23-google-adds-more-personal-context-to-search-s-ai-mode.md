@@ -20,8 +20,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-google-and-meta-push-personal-ai-further-as-ai-mode-taps-wal
-- 2026-11-23-november-24-2026-the-guardian
 - 2026-11-14-all-u-s-gemini-app-users-can-now-connect-google-wallet-under
+- 2026-08-14-gemini-3-7-flash-rolls-into-google-search-ai-mode
+- 2026-09-26-google-tests-buying-from-flipkart-through-gemini-and-ai-mode
 embedding_id: 2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode
 event_name: ''
 ---
@@ -34,5 +35,5 @@ Source: TechCrunch; Google Google is beginning an opt-in rollout connecting Wall
 ## Connections
 
 **Entities:** [[Google]]
-**Related:** [[2026-11-23-google-and-meta-push-personal-ai-further-as-ai-mode-taps-wal]] · [[2026-11-23-november-24-2026-the-guardian]] · [[2026-11-14-all-u-s-gemini-app-users-can-now-connect-google-wallet-under]]
+**Related:** [[2026-11-23-google-and-meta-push-personal-ai-further-as-ai-mode-taps-wal]] · [[2026-11-14-all-u-s-gemini-app-users-can-now-connect-google-wallet-under]] · [[2026-08-14-gemini-3-7-flash-rolls-into-google-search-ai-mode]] · [[2026-09-26-google-tests-buying-from-flipkart-through-gemini-and-ai-mode]]
 <!-- graph:end -->

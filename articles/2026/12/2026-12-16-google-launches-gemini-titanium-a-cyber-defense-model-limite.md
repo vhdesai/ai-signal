@@ -24,9 +24,9 @@ cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-kept-t
 related_article_ids:
+- 2026-12-16-google-launches-gemini-titanium-its-first-model-built-specif
 - 2026-12-16-google-introduces-gemini-titanium-a-restricted-frontier-cybe
 - 2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe
-- 2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant
 embedding_id: 2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-limite
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Gemini 4 Titanium is built for seven areas of security work, from vulnerability 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-12-16-google-launches-gemini-titanium-a-cyber-defense-model-kept-t]]
-**Related:** [[2026-12-16-google-introduces-gemini-titanium-a-restricted-frontier-cybe]] · [[2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe]] · [[2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant]]
+**Related:** [[2026-12-16-google-launches-gemini-titanium-its-first-model-built-specif]] · [[2026-12-16-google-introduces-gemini-titanium-a-restricted-frontier-cybe]] · [[2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe]]
 <!-- graph:end -->

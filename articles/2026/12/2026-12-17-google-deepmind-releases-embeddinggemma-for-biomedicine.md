@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine
 - 2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h
 - 2026-10-06-embeddinggemma-2-brings-multimodal-retrieval-to-devices
 - 2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones
@@ -37,5 +38,5 @@ The open, lightweight model maps medical images, clinical text and single-cell g
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h]] · [[2026-10-06-embeddinggemma-2-brings-multimodal-retrieval-to-devices]] · [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones]]
+**Related:** [[2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine]] · [[2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h]] · [[2026-10-06-embeddinggemma-2-brings-multimodal-retrieval-to-devices]] · [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones]]
 <!-- graph:end -->

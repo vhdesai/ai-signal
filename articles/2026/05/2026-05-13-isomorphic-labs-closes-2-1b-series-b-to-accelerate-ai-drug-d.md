@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-05-12-isomorphic-labs-raises-2-1b-series-b-led-by-thrive-capital
 - 2026-11-05-bloomberg-reports-that-isomorphic-labs-the-ai-drug-discovery
 - 2026-10-09-isomorphic-labs-reportedly-seeks-funding-at-a-40b-valuation
-- 2026-11-17-isomorphic-labs-announces-a-5-billion-series-c-for-ai-driven
+- 2026-10-09-isomorphic-labs-eyes-40b-valuation
 embedding_id: 2026-05-13-isomorphic-labs-closes-2-1b-series-b-to-accelerate-ai-drug-d
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Isomorphic Labs — the Google DeepMind spinout behind AlphaFold — closed a $2
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-05-13-isomorphic-labs-deepmind-spinout-raises-2-1b-series-b-for-ai]] · [[2026-05-12-isomorphic-labs-raises-2-1b-series-b-led-by-thrive-capital]] · [[2026-11-05-bloomberg-reports-that-isomorphic-labs-the-ai-drug-discovery]] · [[2026-10-09-isomorphic-labs-reportedly-seeks-funding-at-a-40b-valuation]] · [[2026-11-17-isomorphic-labs-announces-a-5-billion-series-c-for-ai-driven]]
+**Related:** [[2026-05-13-isomorphic-labs-deepmind-spinout-raises-2-1b-series-b-for-ai]] · [[2026-05-12-isomorphic-labs-raises-2-1b-series-b-led-by-thrive-capital]] · [[2026-11-05-bloomberg-reports-that-isomorphic-labs-the-ai-drug-discovery]] · [[2026-10-09-isomorphic-labs-reportedly-seeks-funding-at-a-40b-valuation]] · [[2026-10-09-isomorphic-labs-eyes-40b-valuation]]
 <!-- graph:end -->

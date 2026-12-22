@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-28-mistral-explores-custom-chips-and-new-french-data-center
 - 2026-04-01-european-ai-lab-mistral-ai-has-secured-830-million-in-debt-f
-- 2026-08-12-mistral-commits-to-in-region-inference-and-up-to-1-gw-of-eur
+- 2026-10-02-mistral-hits-24b-valuation-and-opens-up-an-ai-safety-tool
+- 2026-09-28-mistral-closes-its-third-acquisition-of-2026
 - 2026-04-03-mistral-ai-secured-830m-in-its-first-ever-debt-financing-bnp
-- 2026-05-22-openai-opens-singapore-ai-lab-as-imda-refreshes-national-ai
 embedding_id: 2026-11-20-mistral-opens-a-singapore-science-hub-and-plans-to-double-it
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Mistral opened its Asia-Pacific headquarters and a science hub in Singapore to b
 
 **Entities:** [[Mistral]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-28-mistral-explores-custom-chips-and-new-french-data-center]] · [[2026-04-01-european-ai-lab-mistral-ai-has-secured-830-million-in-debt-f]] · [[2026-08-12-mistral-commits-to-in-region-inference-and-up-to-1-gw-of-eur]] · [[2026-04-03-mistral-ai-secured-830m-in-its-first-ever-debt-financing-bnp]] · [[2026-05-22-openai-opens-singapore-ai-lab-as-imda-refreshes-national-ai]]
+**Related:** [[2026-05-28-mistral-explores-custom-chips-and-new-french-data-center]] · [[2026-04-01-european-ai-lab-mistral-ai-has-secured-830-million-in-debt-f]] · [[2026-10-02-mistral-hits-24b-valuation-and-opens-up-an-ai-safety-tool]] · [[2026-09-28-mistral-closes-its-third-acquisition-of-2026]] · [[2026-04-03-mistral-ai-secured-830m-in-its-first-ever-debt-financing-bnp]]
 <!-- graph:end -->

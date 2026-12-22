@@ -21,6 +21,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-13-amex-introduces-intent-framework-to-prevent-unauthorized-ai
 - 2026-10-13-amex-introduces-framework-to-prevent-unauthorized-ai-agent-p
+- 2026-10-29-agentic-payments-standardize-as-shopify-adopts-card-network
 - 2026-09-28-google-moves-agentic-commerce-to-checkout-a-buy-button-on-fl
 - 2026-05-27-breaking-robinhood-launches-an-ai-agent-for-stock-trading-an
 embedding_id: 2026-10-13-american-express-introduces-an-intent-framework-for-agentic
@@ -35,5 +36,5 @@ American Express introduced an Intent Intelligence Framework intended to prevent
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-13-amex-introduces-intent-framework-to-prevent-unauthorized-ai]] · [[2026-10-13-amex-introduces-framework-to-prevent-unauthorized-ai-agent-p]] · [[2026-09-28-google-moves-agentic-commerce-to-checkout-a-buy-button-on-fl]] · [[2026-05-27-breaking-robinhood-launches-an-ai-agent-for-stock-trading-an]]
+**Related:** [[2026-10-13-amex-introduces-intent-framework-to-prevent-unauthorized-ai]] · [[2026-10-13-amex-introduces-framework-to-prevent-unauthorized-ai-agent-p]] · [[2026-10-29-agentic-payments-standardize-as-shopify-adopts-card-network]] · [[2026-09-28-google-moves-agentic-commerce-to-checkout-a-buy-button-on-fl]] · [[2026-05-27-breaking-robinhood-launches-an-ai-agent-for-stock-trading-an]]
 <!-- graph:end -->

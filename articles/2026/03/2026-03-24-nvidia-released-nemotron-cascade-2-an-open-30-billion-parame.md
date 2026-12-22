@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex
 - 2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable
 - 2026-10-19-nvidia-releases-nemotron-models-for-enterprise-agents-and-lo
+- 2026-12-19-nvidia-releases-open-weights-for-cascade-3-a-30b-coding-and
 - 2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo
-- 2026-08-11-nvidia-releases-nemotron-3-5-lightning-and-nemo-switchyard-f
 embedding_id: 2026-03-24-nvidia-released-nemotron-cascade-2-an-open-30-billion-parame
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Nvidia released Nemotron-Cascade 2, an open 30-billion-parameter Mixture-of-Expe
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex]] · [[2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable]] · [[2026-10-19-nvidia-releases-nemotron-models-for-enterprise-agents-and-lo]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]] · [[2026-08-11-nvidia-releases-nemotron-3-5-lightning-and-nemo-switchyard-f]]
+**Related:** [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex]] · [[2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable]] · [[2026-10-19-nvidia-releases-nemotron-models-for-enterprise-agents-and-lo]] · [[2026-12-19-nvidia-releases-open-weights-for-cascade-3-a-30b-coding-and]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]]
 <!-- graph:end -->

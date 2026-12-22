@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-21-palantir-targets-new-defense-analytics-contract-q1-u-s-gov-r
 - 2026-08-13-draft-pentagon-memo-directs-up-to-244m-to-palantir-without-c
+- 2026-12-08-new-york-times-sues-spacex-s-ai-unit-over-grok
 - 2026-11-18-military-ai-safeguards-face-scrutiny-over-oversight-and-evid
-- 2026-10-29-october-28-2026-cnbc
-- 2026-05-01-anthropic-s-pentagon-exclusion-litigation-ongoing-white-hous
+- 2026-11-12-nonprofits-sue-openai-google-anthropic-meta-and-spacex-s-ai
 embedding_id: 2026-05-21-palantir-sues-pentagon-to-compete-for-dia-ai-analytics-contr
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Palantir has sued for the right to bid on the Defense Intelligence Agency's data
 
 **Entities:** [[Palantir]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-21-palantir-targets-new-defense-analytics-contract-q1-u-s-gov-r]] · [[2026-08-13-draft-pentagon-memo-directs-up-to-244m-to-palantir-without-c]] · [[2026-11-18-military-ai-safeguards-face-scrutiny-over-oversight-and-evid]] · [[2026-10-29-october-28-2026-cnbc]] · [[2026-05-01-anthropic-s-pentagon-exclusion-litigation-ongoing-white-hous]]
+**Related:** [[2026-05-21-palantir-targets-new-defense-analytics-contract-q1-u-s-gov-r]] · [[2026-08-13-draft-pentagon-memo-directs-up-to-244m-to-palantir-without-c]] · [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-over-grok]] · [[2026-11-18-military-ai-safeguards-face-scrutiny-over-oversight-and-evid]] · [[2026-11-12-nonprofits-sue-openai-google-anthropic-meta-and-spacex-s-ai]]
 <!-- graph:end -->

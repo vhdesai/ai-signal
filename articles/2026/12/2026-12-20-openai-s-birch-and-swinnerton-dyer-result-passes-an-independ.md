@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank
 related_article_ids:
+- 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje
 - 2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op
 - 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
 - 2026-09-08-quanta-the-proof-is-lean-verified-but-scope-and-precedence-a
@@ -37,5 +38,5 @@ OpenAI posted a nearly 1,000-page manuscript and a Lean formal proof on GitHub o
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]]
-**Related:** [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-09-08-quanta-the-proof-is-lean-verified-but-scope-and-precedence-a]]
+**Related:** [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje]] · [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-09-08-quanta-the-proof-is-lean-verified-but-scope-and-precedence-a]]
 <!-- graph:end -->

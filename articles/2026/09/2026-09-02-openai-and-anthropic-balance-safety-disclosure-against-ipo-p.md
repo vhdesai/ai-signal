@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-18-anthropic-weighs-a-new-frontier-model-before-its-ipo-as-gpt
+- 2026-09-28-anthropic-investor-ai-firms-are-inflating-risks-to-influence
 - 2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute
 - 2026-09-19-anthropic-weighing-a-pre-ipo-model-release-to-counter-gpt-6
 - 2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe
@@ -39,5 +40,5 @@ Axios analyzed the same-day Fable 5.1 and Astra announcements as evidence of a s
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-18-anthropic-weighs-a-new-frontier-model-before-its-ipo-as-gpt]] · [[2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute]] · [[2026-09-19-anthropic-weighing-a-pre-ipo-model-release-to-counter-gpt-6]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]]
+**Related:** [[2026-09-18-anthropic-weighs-a-new-frontier-model-before-its-ipo-as-gpt]] · [[2026-09-28-anthropic-investor-ai-firms-are-inflating-risks-to-influence]] · [[2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute]] · [[2026-09-19-anthropic-weighing-a-pre-ipo-model-release-to-counter-gpt-6]] · [[2026-09-11-an-anthropic-researcher-s-doomsday-warning-lands-at-a-pointe]]
 <!-- graph:end -->

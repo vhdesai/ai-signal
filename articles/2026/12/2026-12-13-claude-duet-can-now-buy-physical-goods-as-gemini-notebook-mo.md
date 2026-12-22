@@ -23,9 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-anthropic-s-claude-duet-agent-can-now-buy-physical-goods-cap
+- 2026-12-12-google-moves-gemini-notebook-to-gemini-4-claiming-93-fewer-h
 - 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
-- 2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa
-- 2026-12-09-google-brings-gemini-4-reasoning-to-gemini-notebook-citing-9
 embedding_id: 2026-12-13-claude-duet-can-now-buy-physical-goods-as-gemini-notebook-mo
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic's Claude Duet agent can now place online orders for US Pro, Max and Ul
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]] · [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa]] · [[2026-12-09-google-brings-gemini-4-reasoning-to-gemini-notebook-citing-9]]
+**Related:** [[2026-12-13-anthropic-s-claude-duet-agent-can-now-buy-physical-goods-cap]] · [[2026-12-12-google-moves-gemini-notebook-to-gemini-4-claiming-93-fewer-h]] · [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]]
 <!-- graph:end -->

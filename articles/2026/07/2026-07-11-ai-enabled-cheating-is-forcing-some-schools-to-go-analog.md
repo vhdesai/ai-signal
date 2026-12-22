@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-13-two-year-law-school-study-banning-ai-in-the-classroom-leaves
 - 2026-05-23-uc-berkeley-school-of-law-announced-it-will-prohibit-ai-use
 - 2026-08-25-mit-argues-ai-is-forcing-a-structural-rethink-of-higher-educ
-- 2026-07-06-new-study-argues-universities-must-rethink-teaching-and-asse
+- 2026-08-31-mit-linked-coverage-says-colleges-may-need-to-rethink-assess
 embedding_id: 2026-07-11-ai-enabled-cheating-is-forcing-some-schools-to-go-analog
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The University of Chicago Law School is banning laptops in first-year classes wh
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-05-22-uc-berkeley-law-bans-ai-for-nearly-all-graded-work]] · [[2026-09-13-two-year-law-school-study-banning-ai-in-the-classroom-leaves]] · [[2026-05-23-uc-berkeley-school-of-law-announced-it-will-prohibit-ai-use]] · [[2026-08-25-mit-argues-ai-is-forcing-a-structural-rethink-of-higher-educ]] · [[2026-07-06-new-study-argues-universities-must-rethink-teaching-and-asse]]
+**Related:** [[2026-05-22-uc-berkeley-law-bans-ai-for-nearly-all-graded-work]] · [[2026-09-13-two-year-law-school-study-banning-ai-in-the-classroom-leaves]] · [[2026-05-23-uc-berkeley-school-of-law-announced-it-will-prohibit-ai-use]] · [[2026-08-25-mit-argues-ai-is-forcing-a-structural-rethink-of-higher-educ]] · [[2026-08-31-mit-linked-coverage-says-colleges-may-need-to-rethink-assess]]
 <!-- graph:end -->

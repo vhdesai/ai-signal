@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-19-deepmind-ceo-demis-hassabis-at-google-i-o-agi-is-just-a-few
+- 2026-10-14-hassabis-calls-recent-ai-hacks-early-warning-shots
+- 2026-12-07-at-mit-demis-hassabis-says-ai-s-speed-is-his-biggest-worry
 - 2026-07-14-demis-hassabis-calls-for-a-u-s-led-global-ai-watchdog
 - 2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i
-- 2026-07-14-hassabis-calls-for-a-u-s-led-global-ai-watchdog-able-to-paus
-- 2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body
 embedding_id: 2026-05-22-at-google-i-o-2026-deepmind-ceo-demis-hassabis-showcased-how
 event_name: ''
 ---
@@ -41,5 +41,5 @@ At Google I/O 2026, DeepMind CEO Demis Hassabis showcased how the company's AI-p
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-05-19-deepmind-ceo-demis-hassabis-at-google-i-o-agi-is-just-a-few]] · [[2026-07-14-demis-hassabis-calls-for-a-u-s-led-global-ai-watchdog]] · [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i]] · [[2026-07-14-hassabis-calls-for-a-u-s-led-global-ai-watchdog-able-to-paus]] · [[2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body]]
+**Related:** [[2026-05-19-deepmind-ceo-demis-hassabis-at-google-i-o-agi-is-just-a-few]] · [[2026-10-14-hassabis-calls-recent-ai-hacks-early-warning-shots]] · [[2026-12-07-at-mit-demis-hassabis-says-ai-s-speed-is-his-biggest-worry]] · [[2026-07-14-demis-hassabis-calls-for-a-u-s-led-global-ai-watchdog]] · [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i]]
 <!-- graph:end -->

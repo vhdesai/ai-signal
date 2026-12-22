@@ -35,9 +35,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-07-subject-daily-ai-news-digest-october-7-2026
 - 2026-10-09-subject-daily-ai-news-digest-october-9-2026
-- 2026-08-27-subject-daily-ai-news-digest-august-27-2026
-- 2026-11-14-november-13-2026-wsj-pro-cybersecurity
-- 2026-11-30-november-30-2026-siliconangle
+- 2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr
+- 2026-09-11-senator-josh-hawley-formally-opens-senate-investigation-into
+- 2026-11-06-autonomous-attack-tooling-spreads-as-openai-widens-frontier
 embedding_id: 2026-10-06-subject-daily-ai-news-digest-october-6-2026
 event_name: ''
 ---
@@ -51,5 +51,5 @@ Key themes this edition: AI Safety & Policy (5): Wikimedia says OpenAI agents tr
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-07-subject-daily-ai-news-digest-october-7-2026]] · [[2026-10-09-subject-daily-ai-news-digest-october-9-2026]] · [[2026-08-27-subject-daily-ai-news-digest-august-27-2026]] · [[2026-11-14-november-13-2026-wsj-pro-cybersecurity]] · [[2026-11-30-november-30-2026-siliconangle]]
+**Related:** [[2026-10-07-subject-daily-ai-news-digest-october-7-2026]] · [[2026-10-09-subject-daily-ai-news-digest-october-9-2026]] · [[2026-11-24-frontier-safety-alarm-grows-as-axios-says-lab-staff-fear-unr]] · [[2026-09-11-senator-josh-hawley-formally-opens-senate-investigation-into]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-openai-widens-frontier]]
 <!-- graph:end -->

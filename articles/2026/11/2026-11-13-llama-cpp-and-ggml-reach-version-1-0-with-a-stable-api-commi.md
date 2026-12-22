@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-14-the-ggml-org-team-released-v1-0-0-of-llama-cpp-and-ggml-afte
+- 2026-11-13-llama-cpp-reaches-v1-0-0-with-stable-api-commitments
 - 2026-11-13-open-inference-plumbing-matures-google-open-sources-tpu-sync
 - 2026-08-29-nvidia-developer-updates-point-to-local-tensorrt-llm-deploym
 - 2026-09-05-nous-research-adds-one-click-local-model-setup-to-hermes-des
@@ -38,5 +39,5 @@ The ggml-org project released v1.0.0 of llama.cpp and ggml after 3.5 years. It c
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-14-the-ggml-org-team-released-v1-0-0-of-llama-cpp-and-ggml-afte]] · [[2026-11-13-open-inference-plumbing-matures-google-open-sources-tpu-sync]] · [[2026-08-29-nvidia-developer-updates-point-to-local-tensorrt-llm-deploym]] · [[2026-09-05-nous-research-adds-one-click-local-model-setup-to-hermes-des]]
+**Related:** [[2026-11-14-the-ggml-org-team-released-v1-0-0-of-llama-cpp-and-ggml-afte]] · [[2026-11-13-llama-cpp-reaches-v1-0-0-with-stable-api-commitments]] · [[2026-11-13-open-inference-plumbing-matures-google-open-sources-tpu-sync]] · [[2026-08-29-nvidia-developer-updates-point-to-local-tensorrt-llm-deploym]] · [[2026-09-05-nous-research-adds-one-click-local-model-setup-to-hermes-des]]
 <!-- graph:end -->

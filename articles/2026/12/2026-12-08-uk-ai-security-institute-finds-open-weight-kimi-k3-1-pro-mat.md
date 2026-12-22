@@ -22,8 +22,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-uk-ai-security-institute-downloadable-chinese-model-now-hack
 - 2026-07-24-uk-aisi-and-us-caisi-find-moonshot-s-kimi-k3-well-behind-u-s
-- 2026-07-29-moonshot-ai-opens-kimi-k3-weights-the-largest-open-weight-mo
 embedding_id: 2026-12-08-uk-ai-security-institute-finds-open-weight-kimi-k3-1-pro-mat
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The UK AI Security Institute reported that Moonshot’s open-weight Kimi K3.1 Pr
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-24-uk-aisi-and-us-caisi-find-moonshot-s-kimi-k3-well-behind-u-s]] · [[2026-07-29-moonshot-ai-opens-kimi-k3-weights-the-largest-open-weight-mo]]
+**Related:** [[2026-12-09-uk-ai-security-institute-downloadable-chinese-model-now-hack]] · [[2026-07-24-uk-aisi-and-us-caisi-find-moonshot-s-kimi-k3-well-behind-u-s]]
 <!-- graph:end -->

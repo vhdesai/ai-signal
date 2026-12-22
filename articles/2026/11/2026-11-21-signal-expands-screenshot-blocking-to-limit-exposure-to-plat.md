@@ -27,10 +27,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-20-signal-president-meredith-whittaker-announced-that-the-app-n
 - 2026-11-21-attackers-ai-agents-exploit-a-zero-day-in-11-minutes-as-sign
 - 2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf
 - 2026-07-25-why-the-openai-agent-broke-into-hugging-face-reward-hacking
+- 2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m
+- 2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment
 embedding_id: 2026-11-21-signal-expands-screenshot-blocking-to-limit-exposure-to-plat
 event_name: ''
 ---
@@ -44,5 +45,5 @@ TechCrunch reports that Signal is enabling screenshot blocking by default on And
 
 **Entities:** [[Alibaba]] · [[Apple]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-20-signal-president-meredith-whittaker-announced-that-the-app-n]] · [[2026-11-21-attackers-ai-agents-exploit-a-zero-day-in-11-minutes-as-sign]] · [[2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf]] · [[2026-07-25-why-the-openai-agent-broke-into-hugging-face-reward-hacking]]
+**Related:** [[2026-11-21-attackers-ai-agents-exploit-a-zero-day-in-11-minutes-as-sign]] · [[2026-11-10-fireworks-exposure-and-hugging-face-warning-sharpen-ai-platf]] · [[2026-07-25-why-the-openai-agent-broke-into-hugging-face-reward-hacking]] · [[2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m]] · [[2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment]]
 <!-- graph:end -->

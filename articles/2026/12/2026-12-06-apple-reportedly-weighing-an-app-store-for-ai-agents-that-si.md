@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-apple-weighs-a-dedicated-app-store-for-ai-agents-as-siri-goe
 - 2026-12-06-apple-has-discussed-an-app-store-for-ai-agents
 - 2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea
 - 2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents
 - 2026-11-09-apple-reportedly-targets-more-agent-like-siri-capabilities
-- 2026-12-07-december-7-2026-meta
 embedding_id: 2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si
 event_name: ''
 ---
@@ -39,5 +39,5 @@ According to Bloomberg's Mark Gurman, Apple has discussed bundling an app's AI a
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents]] · [[2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea]] · [[2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents]] · [[2026-11-09-apple-reportedly-targets-more-agent-like-siri-capabilities]] · [[2026-12-07-december-7-2026-meta]]
+**Related:** [[2026-12-07-apple-weighs-a-dedicated-app-store-for-ai-agents-as-siri-goe]] · [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents]] · [[2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea]] · [[2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents]] · [[2026-11-09-apple-reportedly-targets-more-agent-like-siri-capabilities]]
 <!-- graph:end -->

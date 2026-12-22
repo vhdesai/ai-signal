@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-28-coinbase-cuts-ai-spend-50-by-defaulting-engineers-to-chinese
+- 2026-06-29-coinbase-ceo-brian-armstrong-said-the-company-cut-internal-a
 - 2026-07-02-inexpensive-chinese-model-glm-5-2-gains-ground-with-western
 - 2026-08-31-z-ai-first-half-revenue-rises-nearly-fivefold-but-misses-tar
-- 2026-07-07-chinese-open-weight-models-gain-u-s-enterprise-adoption-as-f
 embedding_id: 2026-06-29-coinbase-is-switching-to-chinese-ai-models-like-glm-5-2-and
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Coinbase is switching to Chinese AI models like GLM 5.2 and Kimi 2.7, using an a
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-06-28-coinbase-cuts-ai-spend-50-by-defaulting-engineers-to-chinese]] · [[2026-07-02-inexpensive-chinese-model-glm-5-2-gains-ground-with-western]] · [[2026-08-31-z-ai-first-half-revenue-rises-nearly-fivefold-but-misses-tar]] · [[2026-07-07-chinese-open-weight-models-gain-u-s-enterprise-adoption-as-f]]
+**Related:** [[2026-06-28-coinbase-cuts-ai-spend-50-by-defaulting-engineers-to-chinese]] · [[2026-06-29-coinbase-ceo-brian-armstrong-said-the-company-cut-internal-a]] · [[2026-07-02-inexpensive-chinese-model-glm-5-2-gains-ground-with-western]] · [[2026-08-31-z-ai-first-half-revenue-rises-nearly-fivefold-but-misses-tar]]
 <!-- graph:end -->

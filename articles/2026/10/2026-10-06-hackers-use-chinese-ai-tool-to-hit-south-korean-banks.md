@@ -21,10 +21,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-25-wsj-flags-cyber-risk-narrative-around-a-chinese-ai-tool-link
 - 2026-11-06-black-october-shows-ai-s-edge-going-to-cybercriminals-as-doj
 - 2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr
 - 2026-09-05-ai-agents-in-cyberattacks-target-asian-governments
-- 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
 embedding_id: 2026-10-06-hackers-use-chinese-ai-tool-to-hit-south-korean-banks
 event_name: ''
 ---
@@ -37,5 +37,5 @@ WSJ reports hackers used a Chinese AI tool to target South Korean banks, opening
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-06-black-october-shows-ai-s-edge-going-to-cybercriminals-as-doj]] · [[2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr]] · [[2026-09-05-ai-agents-in-cyberattacks-target-asian-governments]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]]
+**Related:** [[2026-10-25-wsj-flags-cyber-risk-narrative-around-a-chinese-ai-tool-link]] · [[2026-11-06-black-october-shows-ai-s-edge-going-to-cybercriminals-as-doj]] · [[2026-10-22-japanese-analysis-links-chinese-ai-tooling-to-a-broader-intr]] · [[2026-09-05-ai-agents-in-cyberattacks-target-asian-governments]]
 <!-- graph:end -->

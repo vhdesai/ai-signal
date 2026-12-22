@@ -23,10 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead
+- 2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original
+- 2026-11-12-openai-raises-15b-at-a-1-25-trillion-valuation
 - 2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va
-- 2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini
-- 2026-10-08-openai-s-revenue-reportedly-comes-in-20b-below-prior-project
-- 2026-08-10-openai-completes-7b-employee-tender-offer-at-852b-valuation
 embedding_id: 2026-10-09-openai-seeks-30b-in-fresh-capital-at-1-4t-valuation-after-re
 event_name: ''
 ---
@@ -40,5 +39,5 @@ OpenAI is reportedly negotiating to raise at least $30B at a $1.4T valuation, ev
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead]] · [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]] · [[2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini]] · [[2026-10-08-openai-s-revenue-reportedly-comes-in-20b-below-prior-project]] · [[2026-08-10-openai-completes-7b-employee-tender-offer-at-852b-valuation]]
+**Related:** [[2026-10-22-openai-is-reportedly-preparing-a-new-30b-private-raise-ahead]] · [[2026-11-06-openai-raises-11b-at-a-1-25t-valuation-short-of-its-original]] · [[2026-11-12-openai-raises-15b-at-a-1-25-trillion-valuation]] · [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]]
 <!-- graph:end -->

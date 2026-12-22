@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-04-palantir-stock-jumps-16-after-q2-blowout-as-aip-deployments
+- 2026-10-10-palantir-hits-record-high-as-wall-street-bets-on-sovereign-a
 - 2026-08-04-palantir-stock-surges-as-u-s-enterprise-ai-sales-jump
 - 2026-08-05-palantir-posts-a-q2-2026-blowout-revenue-up-93-stock-surges
 - 2026-08-02-ai-stock-pullback-barely-dents-broader-market-but-bubble-ris
-- 2026-06-26-ten-major-tech-leaders-are-already-deep-in-bear-market-terri
 embedding_id: 2026-08-04-dow-hits-54-000-as-palantir-surges-and-the-ai-trade-roars-ba
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Dow Jones Industrial Average crossed 54,000 for the first time as stocks ral
 
 **Entities:** [[Apple]] · [[Palantir]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-04-palantir-stock-jumps-16-after-q2-blowout-as-aip-deployments]] · [[2026-08-04-palantir-stock-surges-as-u-s-enterprise-ai-sales-jump]] · [[2026-08-05-palantir-posts-a-q2-2026-blowout-revenue-up-93-stock-surges]] · [[2026-08-02-ai-stock-pullback-barely-dents-broader-market-but-bubble-ris]] · [[2026-06-26-ten-major-tech-leaders-are-already-deep-in-bear-market-terri]]
+**Related:** [[2026-08-04-palantir-stock-jumps-16-after-q2-blowout-as-aip-deployments]] · [[2026-10-10-palantir-hits-record-high-as-wall-street-bets-on-sovereign-a]] · [[2026-08-04-palantir-stock-surges-as-u-s-enterprise-ai-sales-jump]] · [[2026-08-05-palantir-posts-a-q2-2026-blowout-revenue-up-93-stock-surges]] · [[2026-08-02-ai-stock-pullback-barely-dents-broader-market-but-bubble-ris]]
 <!-- graph:end -->

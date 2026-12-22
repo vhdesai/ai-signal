@@ -4,14 +4,14 @@ title: Industry alliance drafts SAFE guidelines for sharing AI incident data at 
   Hat
 date: '2026-08-05'
 source: SecurityWeek · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.securityweek.com/cybersecurity-alliance-drafts-safe-guidelines-for-sharing-ai-incident-data/
+url_canonical: https://www.securityweek.com/cybersecurity-alliance-drafts-safe-guidelines-for-sharing-ai-incident-data/
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 18bdcdc803c686481a03f840129e19248ae5facca892dfdd11d3dee207b3b101
 normalized_title_hash: 219232725cfcfaed
-canonical_url_hash: ''
+canonical_url_hash: a7f2c9ca10e5f815
 tags: []
 entities:
 - NVIDIA

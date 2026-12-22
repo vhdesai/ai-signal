@@ -43,10 +43,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a
+- 2026-12-16-ai-cyber-wave-missouri-declares-an-emergency-allstate-blames
 - 2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency
 - 2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h
 - 2026-12-16-ai-powered-attacks-reach-the-justice-department-as-banks-tel
-- 2026-11-19-after-weeks-of-disruptions-an-faa-nationwide-ground-stop-app
 embedding_id: 2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri
 event_name: ''
 ---
@@ -60,5 +60,5 @@ In a Form 8-K, Allstate said suspicious activity began Nov 18 and it took apps o
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Perplexity]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]] · [[Global AI Race]]
-**Related:** [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a]] · [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h]] · [[2026-12-16-ai-powered-attacks-reach-the-justice-department-as-banks-tel]] · [[2026-11-19-after-weeks-of-disruptions-an-faa-nationwide-ground-stop-app]]
+**Related:** [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a]] · [[2026-12-16-ai-cyber-wave-missouri-declares-an-emergency-allstate-blames]] · [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h]] · [[2026-12-16-ai-powered-attacks-reach-the-justice-department-as-banks-tel]]
 <!-- graph:end -->

@@ -26,8 +26,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ru
+- 2026-12-16-databricks-raises-4b-at-a-236b-valuation-as-its-revenue-run
 - 2026-11-20-databricks-in-early-talks-to-raise-at-a-225-billion-valuatio
 - 2026-12-15-interpretability-startup-goodfire-raises-200m-at-a-2-1b-valu
+- 2026-12-16-ai-safety-and-security-funding-goodfire-at-2-1b-doppel-at-1
 embedding_id: 2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai
 event_name: ''
 ---
@@ -41,5 +43,5 @@ Databricks raised $4 billion at a $236 billion valuation in a round led by TPG, 
 
 **Entities:** [[Databricks]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ru]] · [[2026-11-20-databricks-in-early-talks-to-raise-at-a-225-billion-valuatio]] · [[2026-12-15-interpretability-startup-goodfire-raises-200m-at-a-2-1b-valu]]
+**Related:** [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ru]] · [[2026-12-16-databricks-raises-4b-at-a-236b-valuation-as-its-revenue-run]] · [[2026-11-20-databricks-in-early-talks-to-raise-at-a-225-billion-valuatio]] · [[2026-12-15-interpretability-startup-goodfire-raises-200m-at-a-2-1b-valu]] · [[2026-12-16-ai-safety-and-security-funding-goodfire-at-2-1b-doppel-at-1]]
 <!-- graph:end -->

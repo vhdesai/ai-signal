@@ -26,8 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-16-copilot-reportedly-passes-80-million-weekly-commercial-users
 - 2026-12-15-salesforce-in-claude-reaches-general-availability-expanding
+- 2026-12-15-microsoft-copilot-passes-80-million-weekly-commercial-users
 - 2026-11-16-microsoft-data-shows-claude-for-microsoft-365-at-under-a-ten
-- 2026-09-15-anthropic-opens-salesforce-in-claude-beta-with-37-prebuilt-s
 embedding_id: 2026-12-16-enterprise-agents-scale-as-copilot-passes-80-million-weekly
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Microsoft's Copilot now counts more than 80 million weekly commercial users, fre
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-16-copilot-reportedly-passes-80-million-weekly-commercial-users]] · [[2026-12-15-salesforce-in-claude-reaches-general-availability-expanding]] · [[2026-11-16-microsoft-data-shows-claude-for-microsoft-365-at-under-a-ten]] · [[2026-09-15-anthropic-opens-salesforce-in-claude-beta-with-37-prebuilt-s]]
+**Related:** [[2026-12-16-copilot-reportedly-passes-80-million-weekly-commercial-users]] · [[2026-12-15-salesforce-in-claude-reaches-general-availability-expanding]] · [[2026-12-15-microsoft-copilot-passes-80-million-weekly-commercial-users]] · [[2026-11-16-microsoft-data-shows-claude-for-microsoft-365-at-under-a-ten]]
 <!-- graph:end -->

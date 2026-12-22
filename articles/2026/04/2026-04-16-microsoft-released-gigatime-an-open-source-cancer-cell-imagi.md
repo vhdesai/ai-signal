@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-09-02-gigapath-flash-and-gigatime-flash-toward-population-scale-di
 - 2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic
 - 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human
-- 2026-12-01-december-1-2026-google
 - 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells
+- 2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine
 embedding_id: 2026-04-16-microsoft-released-gigatime-an-open-source-cancer-cell-imagi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft released GigaTIME, an open-source cancer cell imaging model trained on
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-02-gigapath-flash-and-gigatime-flash-toward-population-scale-di]] · [[2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic]] · [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human]] · [[2026-12-01-december-1-2026-google]] · [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells]]
+**Related:** [[2026-09-02-gigapath-flash-and-gigatime-flash-toward-population-scale-di]] · [[2026-12-01-google-deepmind-releases-cellgemma-an-open-model-that-predic]] · [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-human]] · [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells]] · [[2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine]]
 <!-- graph:end -->

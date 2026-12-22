@@ -4,14 +4,14 @@ title: 'Jensen Huang at Carnegie Mellon commencement: AI won''t take your job â€
   AI users will'
 date: '2026-05-12'
 source: Entrepreneur
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.entrepreneur.com/business-news/nvidia-ceo-jensen-huang-ai-jobs-message-for-graduates-commencement-speech
+url_canonical: https://www.entrepreneur.com/business-news/nvidia-ceo-jensen-huang-ai-jobs-message-for-graduates-commencement-speech
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest â€“ May 13,
   2026.md
 content_hash: 4265f7db3dfddbf01f719775dc519db11ee33d2276d46ea6fd32d7a922a83f9c
 normalized_title_hash: e766ee87076c4aa8
-canonical_url_hash: ''
+canonical_url_hash: 65edd9938b2dbeca
 tags:
 - Trending
 entities:

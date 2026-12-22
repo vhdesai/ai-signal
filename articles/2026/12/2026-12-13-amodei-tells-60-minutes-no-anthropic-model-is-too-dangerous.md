@@ -28,11 +28,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-amodei-on-60-minutes-no-anthropic-model-is-too-dangerous-to
 - 2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed
 - 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
-- 2026-09-14-monday-september-14-2026
 - 2026-12-13-amodei-on-60-minutes-the-industry-still-does-not-know-how-it
-- 2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6
 embedding_id: 2026-12-13-amodei-tells-60-minutes-no-anthropic-model-is-too-dangerous
 event_name: ''
 ---
@@ -46,5 +45,5 @@ Asked by correspondent Ross Douthat whether Anthropic has built models too dange
 
 **Entities:** [[Anthropic]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-09-14-monday-september-14-2026]] · [[2026-12-13-amodei-on-60-minutes-the-industry-still-does-not-know-how-it]] · [[2026-12-04-anthropic-argues-pretraining-loss-alone-can-t-pace-ai-as-mi6]]
+**Related:** [[2026-12-14-amodei-on-60-minutes-no-anthropic-model-is-too-dangerous-to]] · [[2026-12-13-amodei-on-60-minutes-frontier-models-are-grown-not-designed]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-13-amodei-on-60-minutes-the-industry-still-does-not-know-how-it]]
 <!-- graph:end -->

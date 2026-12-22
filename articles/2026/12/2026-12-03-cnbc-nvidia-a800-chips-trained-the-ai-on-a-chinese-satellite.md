@@ -24,8 +24,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as
-- 2026-12-03-december-2-2026-the-information-2
 - 2026-09-04-u-s-used-promise-of-nvidia-chips-to-broker-armenia-azerbaija
+- 2026-12-14-counterpoint-china-s-ai-chips-trail-nvidia-by-two-years-but
 - 2026-09-05-wsj-reports-u-s-used-promise-of-nvidia-chips-in-armenia-azer
 embedding_id: 2026-12-03-cnbc-nvidia-a800-chips-trained-the-ai-on-a-chinese-satellite
 event_name: ''
@@ -40,5 +40,5 @@ Documents reviewed by CNBC, which came from the intelligence firm Tesari, indica
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as]] · [[2026-12-03-december-2-2026-the-information-2]] · [[2026-09-04-u-s-used-promise-of-nvidia-chips-to-broker-armenia-azerbaija]] · [[2026-09-05-wsj-reports-u-s-used-promise-of-nvidia-chips-in-armenia-azer]]
+**Related:** [[2026-12-02-chinese-labs-turn-to-nvidia-desktop-chips-for-ai-training-as]] · [[2026-09-04-u-s-used-promise-of-nvidia-chips-to-broker-armenia-azerbaija]] · [[2026-12-14-counterpoint-china-s-ai-chips-trail-nvidia-by-two-years-but]] · [[2026-09-05-wsj-reports-u-s-used-promise-of-nvidia-chips-in-armenia-azer]]
 <!-- graph:end -->

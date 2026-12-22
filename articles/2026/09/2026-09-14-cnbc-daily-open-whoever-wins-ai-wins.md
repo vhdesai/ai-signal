@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-06-11-reuters-anthropic-v-openai-behind-the-bitter-battle-for-ai-s
 - 2026-09-23-dueling-price-cuts-land-days-after-both-ceos-called-for-a-sl
 - 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt
-- 2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety
+- 2026-10-01-anthropic-delay-would-pose-a-real-problem-for-the-market-say
 embedding_id: 2026-09-14-cnbc-daily-open-whoever-wins-ai-wins
 event_name: ''
 ---
@@ -42,5 +42,5 @@ CNBC's morning briefing consolidates the window: “Rivals Anthropic, OpenAI and
 
 **Entities:** [[Anthropic]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-06-11-reuters-anthropic-v-openai-behind-the-bitter-battle-for-ai-s]] · [[2026-09-23-dueling-price-cuts-land-days-after-both-ceos-called-for-a-sl]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]]
+**Related:** [[2026-06-11-reuters-anthropic-v-openai-behind-the-bitter-battle-for-ai-s]] · [[2026-09-23-dueling-price-cuts-land-days-after-both-ceos-called-for-a-sl]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-10-01-anthropic-delay-would-pose-a-real-problem-for-the-market-say]]
 <!-- graph:end -->

@@ -19,14 +19,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha
-- 2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a
-- 2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek
-- 2026-10-20-anthropic-circulates-draft-u-s-bill-with-catastrophic-risk-i
-- 2026-07-30-judge-says-the-u-s-still-lacks-evidence-for-anthropic-supply
+dedupe_status: duplicate
+canonical_article_id: 2026-10-18-anthropic-proposes-ai-safety-bill-with-u-s-power-to-block-hi
+related_article_ids: []
 embedding_id: 2026-10-18-anthropic-proposes-federal-ai-safety-bill-with-u-s-power-to
 event_name: ''
 ---
@@ -40,5 +35,5 @@ Anthropic proposed an AI safety bill that would give the U.S. government authori
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]] · [[2026-09-03-anthropic-breaks-with-google-and-openai-over-massachusetts-a]] · [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]] · [[2026-10-20-anthropic-circulates-draft-u-s-bill-with-catastrophic-risk-i]] · [[2026-07-30-judge-says-the-u-s-still-lacks-evidence-for-anthropic-supply]]
+**Canonical:** [[2026-10-18-anthropic-proposes-ai-safety-bill-with-u-s-power-to-block-hi]]
 <!-- graph:end -->

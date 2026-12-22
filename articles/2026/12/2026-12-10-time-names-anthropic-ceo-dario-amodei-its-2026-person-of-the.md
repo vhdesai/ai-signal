@@ -20,13 +20,9 @@ themes:
 - company-storylines
 - company-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an
-- 2026-08-06-how-dario-amodei-spread-anthropic-s-religion-and-angered-riv
-- 2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk
-- 2026-08-18-anthropic-prepares-supervoting-power-for-dario-amodei-as-it
+dedupe_status: duplicate
+canonical_article_id: 2026-12-10-time-names-anthropic-ceo-dario-amodei-2026-person-of-the-yea
+related_article_ids: []
 embedding_id: 2026-12-10-time-names-anthropic-ceo-dario-amodei-its-2026-person-of-the
 event_name: ''
 ---
@@ -40,5 +36,5 @@ TIME named Anthropic co-founder and CEO Dario Amodei its 2026 Person of the Year
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-07-in-a-long-post-on-x-anthropic-ceo-dario-amodei-wrote-that-an]] · [[2026-08-06-how-dario-amodei-spread-anthropic-s-religion-and-angered-riv]] · [[2026-09-13-amodei-says-the-industry-lied-about-ai-risks-altman-and-musk]] · [[2026-08-18-anthropic-prepares-supervoting-power-for-dario-amodei-as-it]]
+**Canonical:** [[2026-12-10-time-names-anthropic-ceo-dario-amodei-2026-person-of-the-yea]]
 <!-- graph:end -->

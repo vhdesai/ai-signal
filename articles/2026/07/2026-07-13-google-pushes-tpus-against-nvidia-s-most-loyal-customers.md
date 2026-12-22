@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch
 - 2026-06-18-google-borrows-nvidia-s-playbook-to-build-a-rival-ai-chip-bu
-- 2026-10-28-october-27-2026-the-information
 - 2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as
 - 2026-05-18-bloomberg-reported-monday-that-google-has-sold-so-much-tpu-c
+- 2026-10-27-google-will-sell-tpus-to-openai-and-oracle-challenging-nvidi
 embedding_id: 2026-07-13-google-pushes-tpus-against-nvidia-s-most-loyal-customers
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The Information reports that Google is mounting a TPU campaign to win customers 
 
 **Entities:** [[Google]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch]] · [[2026-06-18-google-borrows-nvidia-s-playbook-to-build-a-rival-ai-chip-bu]] · [[2026-10-28-october-27-2026-the-information]] · [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as]] · [[2026-05-18-bloomberg-reported-monday-that-google-has-sold-so-much-tpu-c]]
+**Related:** [[2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch]] · [[2026-06-18-google-borrows-nvidia-s-playbook-to-build-a-rival-ai-chip-bu]] · [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as]] · [[2026-05-18-bloomberg-reported-monday-that-google-has-sold-so-much-tpu-c]] · [[2026-10-27-google-will-sell-tpus-to-openai-and-oracle-challenging-nvidi]]
 <!-- graph:end -->

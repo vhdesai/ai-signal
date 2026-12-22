@@ -22,7 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-02-december-3-2026-pitchbook
+- 2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a
 embedding_id: 2026-08-06-jeff-dean-s-new-ai-for-science-startup-discovery-loop-surfac
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Outgoing Google chief scientist Jeff Dean shared a pitch deck for Discovery Loop
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-02-december-3-2026-pitchbook]]
+**Related:** [[2026-12-03-jeff-dean-s-discovery-loop-raises-a-1-2-billion-seed-round-a]]
 <!-- graph:end -->

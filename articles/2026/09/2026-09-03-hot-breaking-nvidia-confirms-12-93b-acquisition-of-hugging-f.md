@@ -23,6 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-03-nvidia-agrees-to-acquire-hugging-face-for-12-93b
 - 2026-09-03-nvidia-confirms-12-9-billion-acquisition-of-hugging-face
 - 2026-09-04-nvidia-to-acquire-hugging-face-for-roughly-13-billion
 - 2026-09-03-nvidia-agrees-to-acquire-hugging-face-for-nearly-13-billion
@@ -39,5 +40,5 @@ Nvidia formally confirmed an agreement to acquire Hugging Face for just over $12
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-09-03-nvidia-confirms-12-9-billion-acquisition-of-hugging-face]] · [[2026-09-04-nvidia-to-acquire-hugging-face-for-roughly-13-billion]] · [[2026-09-03-nvidia-agrees-to-acquire-hugging-face-for-nearly-13-billion]]
+**Related:** [[2026-09-03-nvidia-agrees-to-acquire-hugging-face-for-12-93b]] · [[2026-09-03-nvidia-confirms-12-9-billion-acquisition-of-hugging-face]] · [[2026-09-04-nvidia-to-acquire-hugging-face-for-roughly-13-billion]] · [[2026-09-03-nvidia-agrees-to-acquire-hugging-face-for-nearly-13-billion]]
 <!-- graph:end -->

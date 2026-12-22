@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-13-oracle-launches-fusion-claw-for-autonomous-business-tasks
 - 2026-07-22-oracle-and-databricks-add-ai-native-enterprise-workflow-buil
 - 2026-10-06-google-amazon-and-oracle-push-deeper-into-enterprise-agent-t
+- 2026-10-06-oracle-adds-fusion-ai-studio-extension-for-vs-code
 - 2026-05-10-aws-labs-introduces-ai-dlc-workflow-governance-for-ai-progra
-- 2026-09-04-oracle-expands-oci-enterprise-ai-model-catalog-in-its-septem
-- 2026-07-31-aws-announces-agentic-catalog-experience-in-amazon-quick
 embedding_id: 2026-06-29-oracle-adds-four-agentic-supply-chain-apps-to-fusion-cloud-s
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Oracle launched four new agentic applications inside Oracle Fusion Cloud SCM —
 
 **Entities:** [[Oracle]] · [[Salesforce]] · [[SAP]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-22-oracle-and-databricks-add-ai-native-enterprise-workflow-buil]] · [[2026-10-06-google-amazon-and-oracle-push-deeper-into-enterprise-agent-t]] · [[2026-05-10-aws-labs-introduces-ai-dlc-workflow-governance-for-ai-progra]] · [[2026-09-04-oracle-expands-oci-enterprise-ai-model-catalog-in-its-septem]] · [[2026-07-31-aws-announces-agentic-catalog-experience-in-amazon-quick]]
+**Related:** [[2026-10-13-oracle-launches-fusion-claw-for-autonomous-business-tasks]] · [[2026-07-22-oracle-and-databricks-add-ai-native-enterprise-workflow-buil]] · [[2026-10-06-google-amazon-and-oracle-push-deeper-into-enterprise-agent-t]] · [[2026-10-06-oracle-adds-fusion-ai-studio-extension-for-vs-code]] · [[2026-05-10-aws-labs-introduces-ai-dlc-workflow-governance-for-ai-progra]]
 <!-- graph:end -->

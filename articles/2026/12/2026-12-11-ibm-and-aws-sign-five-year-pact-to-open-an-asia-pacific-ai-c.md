@@ -21,11 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-09-ibm-and-aws-form-joint-transformation-group-for-certified-ai
+- 2026-12-09-ibm-and-aws-form-a-joint-group-to-scale-enterprise-ai-agents
 - 2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform
 - 2026-09-01-aws-and-accenture-sign-six-year-middle-east-ai-and-cloud-agr
 - 2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime
-- 2026-05-04-ibm-oracle-expanded-partnership-for-ai-and-cloud-modernizati
 embedding_id: 2026-12-11-ibm-and-aws-sign-five-year-pact-to-open-an-asia-pacific-ai-c
 event_name: ''
 ---
@@ -39,5 +38,5 @@ IBM and Amazon Web Services entered a five-year strategic collaboration to estab
 
 **Entities:** [[Amazon]] · [[IBM]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-ibm-and-aws-form-joint-transformation-group-for-certified-ai]] · [[2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform]] · [[2026-09-01-aws-and-accenture-sign-six-year-middle-east-ai-and-cloud-agr]] · [[2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime]] · [[2026-05-04-ibm-oracle-expanded-partnership-for-ai-and-cloud-modernizati]]
+**Related:** [[2026-12-09-ibm-and-aws-form-a-joint-group-to-scale-enterprise-ai-agents]] · [[2026-05-04-ibm-consulting-aws-enterprise-scale-agentic-ai-platform]] · [[2026-09-01-aws-and-accenture-sign-six-year-middle-east-ai-and-cloud-agr]] · [[2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime]]
 <!-- graph:end -->

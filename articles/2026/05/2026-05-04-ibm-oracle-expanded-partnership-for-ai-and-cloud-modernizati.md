@@ -3,13 +3,13 @@ article_id: 2026-05-04-ibm-oracle-expanded-partnership-for-ai-and-cloud-moderniz
 title: 'IBM × Oracle: expanded partnership for AI and cloud modernization'
 date: '2026-05-04'
 source: IBM Newsroom
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://newsroom.ibm.com/
+url_canonical: https://newsroom.ibm.com/
+url_status: found
 digest_source: digests\raw\2026-05-05_080124_Inbox_Daily AI News Digest – May 5, 2026.md
 content_hash: 1e72f01ee97d5ec1ba618dfe0bc699d291565e1ee4aa1a573dc9aa6a614ce3f4
 normalized_title_hash: e5f613f9178a3491
-canonical_url_hash: ''
+canonical_url_hash: f94acd62bb27bb2c
 tags: []
 entities:
 - IBM
@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-11-ibm-and-aws-sign-five-year-pact-to-open-an-asia-pacific-ai-c
+- 2026-09-03-ibm-watsonx-orchestrate-adds-cross-platform-agent-discovery
 - 2026-09-03-hpe-expands-oracle-collaboration-for-ai-data-center-networki
 - 2026-06-04-ibm-and-google-cloud-announce-strategic-ai-partnership
 - 2026-05-05-ibm-watsonx-orchestrate-unified-ai-agent-management
-- 2026-08-13-ibm-embeds-openai-models-across-its-consulting-delivery-plat
 embedding_id: 2026-05-04-ibm-oracle-expanded-partnership-for-ai-and-cloud-modernizati
 event_name: ''
 ---
@@ -39,5 +39,5 @@ IBM and Oracle announced an expanded partnership to help organizations modernize
 
 **Entities:** [[IBM]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-11-ibm-and-aws-sign-five-year-pact-to-open-an-asia-pacific-ai-c]] · [[2026-09-03-hpe-expands-oracle-collaboration-for-ai-data-center-networki]] · [[2026-06-04-ibm-and-google-cloud-announce-strategic-ai-partnership]] · [[2026-05-05-ibm-watsonx-orchestrate-unified-ai-agent-management]] · [[2026-08-13-ibm-embeds-openai-models-across-its-consulting-delivery-plat]]
+**Related:** [[2026-12-11-ibm-and-aws-sign-five-year-pact-to-open-an-asia-pacific-ai-c]] · [[2026-09-03-ibm-watsonx-orchestrate-adds-cross-platform-agent-discovery]] · [[2026-09-03-hpe-expands-oracle-collaboration-for-ai-data-center-networki]] · [[2026-06-04-ibm-and-google-cloud-announce-strategic-ai-partnership]] · [[2026-05-05-ibm-watsonx-orchestrate-unified-ai-agent-management]]
 <!-- graph:end -->

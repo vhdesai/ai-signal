@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-11-mit-lincoln-laboratory-s-ai-guided-catheterization-device-wi
+- 2026-10-07-nih-pioneer-award-funds-ai-scientist-engine-for-cancer-disco
 - 2026-08-06-stanford-awarded-up-to-27-2m-by-arpa-h-for-ai-powered-blood
 - 2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy
 - 2026-05-09-mit-technology-review-published-an-in-depth-feature-examinin
-- 2026-03-28-research-from-mit-and-collaborating-institutions-demonstrate
 embedding_id: 2026-09-11-mit-lincoln-laboratory-s-ai-guide-wins-2026-excellence-in-te
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Federal Laboratory Consortium recognized AI-GUIDE, an AI-assisted handheld c
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-11-mit-lincoln-laboratory-s-ai-guided-catheterization-device-wi]] · [[2026-08-06-stanford-awarded-up-to-27-2m-by-arpa-h-for-ai-powered-blood]] · [[2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy]] · [[2026-05-09-mit-technology-review-published-an-in-depth-feature-examinin]] · [[2026-03-28-research-from-mit-and-collaborating-institutions-demonstrate]]
+**Related:** [[2026-09-11-mit-lincoln-laboratory-s-ai-guided-catheterization-device-wi]] · [[2026-10-07-nih-pioneer-award-funds-ai-scientist-engine-for-cancer-disco]] · [[2026-08-06-stanford-awarded-up-to-27-2m-by-arpa-h-for-ai-powered-blood]] · [[2026-04-04-an-mit-led-team-published-work-on-designing-ai-diagnostic-sy]] · [[2026-05-09-mit-technology-review-published-an-in-depth-feature-examinin]]
 <!-- graph:end -->

@@ -31,7 +31,7 @@ related_article_ids:
 - 2026-10-19-safety-governancealtman-outlines-three-possible-endgames-for
 - 2026-09-03-hot-altman-raises-the-stakes-on-government-scrutiny-of-front
 - 2026-07-28-sam-altman-says-he-is-ready-to-consider-pacing-ai-developmen
-- 2026-07-14-subject-daily-ai-news-digest-july-14-2026
+- 2026-10-04-sam-altman-says-society-should-accept-some-ai-harms-to-prese
 embedding_id: 2026-10-19-altman-outlines-competing-endgames-for-governing-frontier-ai
 event_name: ''
 ---
@@ -45,5 +45,5 @@ The Information reports that Sam Altman described three industry proposals for s
 
 **Entities:** [[Amazon]] · [[DeepSeek]] · [[Huawei]] · [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-10-19-governancereported-proposalsaltman-outlines-competing-endgam]] · [[2026-10-19-safety-governancealtman-outlines-three-possible-endgames-for]] · [[2026-09-03-hot-altman-raises-the-stakes-on-government-scrutiny-of-front]] · [[2026-07-28-sam-altman-says-he-is-ready-to-consider-pacing-ai-developmen]] · [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]]
+**Related:** [[2026-10-19-governancereported-proposalsaltman-outlines-competing-endgam]] · [[2026-10-19-safety-governancealtman-outlines-three-possible-endgames-for]] · [[2026-09-03-hot-altman-raises-the-stakes-on-government-scrutiny-of-front]] · [[2026-07-28-sam-altman-says-he-is-ready-to-consider-pacing-ai-developmen]] · [[2026-10-04-sam-altman-says-society-should-accept-some-ai-harms-to-prese]]
 <!-- graph:end -->

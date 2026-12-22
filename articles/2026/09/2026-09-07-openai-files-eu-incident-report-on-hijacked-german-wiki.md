@@ -18,11 +18,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-07-openai-sends-eu-incident-report-on-hijacked-german-website-c
-- 2026-09-05-openai-confirms-the-wiki-incident-and-commits-to-a-disclosur
+dedupe_status: duplicate
+canonical_article_id: 2026-09-07-openai-files-eu-incident-report-on-hijacked-german-website
+related_article_ids: []
 embedding_id: 2026-09-07-openai-files-eu-incident-report-on-hijacked-german-wiki
 event_name: ''
 ---
@@ -36,5 +34,5 @@ The European Commission confirmed OpenAI has submitted a formal incident report 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-07-openai-sends-eu-incident-report-on-hijacked-german-website-c]] · [[2026-09-05-openai-confirms-the-wiki-incident-and-commits-to-a-disclosur]]
+**Canonical:** [[2026-09-07-openai-files-eu-incident-report-on-hijacked-german-website]]
 <!-- graph:end -->

@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan
 - 2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in
+- 2026-12-15-openai-enterprise-ai-use-more-than-doubled-in-2026-and-the-g
 - 2026-12-11-openai-disputes-news-publishers-evidence-of-copying-in-chatg
 - 2026-10-14-openai-says-eu-s-next-ai-chapter-is-agentic
-- 2026-07-31-openai-publishes-on-scientific-computing-in-the-age-of-agent
 embedding_id: 2026-08-02-openai-updates-article-on-news-organizations-using-ai
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI's company article on how news organizations are using AI was sitemap-upda
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]] · [[2026-12-11-openai-disputes-news-publishers-evidence-of-copying-in-chatg]] · [[2026-10-14-openai-says-eu-s-next-ai-chapter-is-agentic]] · [[2026-07-31-openai-publishes-on-scientific-computing-in-the-age-of-agent]]
+**Related:** [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]] · [[2026-12-15-openai-enterprise-ai-use-more-than-doubled-in-2026-and-the-g]] · [[2026-12-11-openai-disputes-news-publishers-evidence-of-copying-in-chatg]] · [[2026-10-14-openai-says-eu-s-next-ai-chapter-is-agentic]]
 <!-- graph:end -->

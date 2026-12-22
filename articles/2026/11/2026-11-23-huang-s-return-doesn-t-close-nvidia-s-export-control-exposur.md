@@ -23,10 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite
-- 2026-11-09-november-9-2026-dealbook
-- 2026-11-14-november-15-2026-cnbc
 - 2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in
 - 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
+- 2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi
 embedding_id: 2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Director of National Intelligence Jay Clayton said the investigation into Alice 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite]] · [[2026-11-09-november-9-2026-dealbook]] · [[2026-11-14-november-15-2026-cnbc]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]]
+**Related:** [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi]]
 <!-- graph:end -->

@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-20-jensen-huang-says-ai-ceos-have-ulterior-reasons-for-warning
+- 2026-09-02-nvidia-ceo-urges-g20-to-avoid-regulating-theoretical-ai-harm
 - 2026-09-20-jensen-huang-rejects-ai-extinction-warnings-opposes-new-regu
 - 2026-09-20-nvidia-s-huang-calls-ai-extinction-warnings-doomsday-narrati
 - 2026-09-20-techcrunch-ai-industry-remains-split-over-whether-it-is-real
-- 2026-09-20-jensen-huang-rejects-ai-extinction-warnings-as-doomsday-narr
 embedding_id: 2026-09-20-huang-ai-ceos-calling-for-regulation-must-be-doing-it-for-ul
 event_name: ''
 ---
@@ -42,5 +42,5 @@ In a CBS News interview aired Sunday, Nvidia CEO Jensen Huang rejected the front
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-20-jensen-huang-says-ai-ceos-have-ulterior-reasons-for-warning]] · [[2026-09-20-jensen-huang-rejects-ai-extinction-warnings-opposes-new-regu]] · [[2026-09-20-nvidia-s-huang-calls-ai-extinction-warnings-doomsday-narrati]] · [[2026-09-20-techcrunch-ai-industry-remains-split-over-whether-it-is-real]] · [[2026-09-20-jensen-huang-rejects-ai-extinction-warnings-as-doomsday-narr]]
+**Related:** [[2026-09-20-jensen-huang-says-ai-ceos-have-ulterior-reasons-for-warning]] · [[2026-09-02-nvidia-ceo-urges-g20-to-avoid-regulating-theoretical-ai-harm]] · [[2026-09-20-jensen-huang-rejects-ai-extinction-warnings-opposes-new-regu]] · [[2026-09-20-nvidia-s-huang-calls-ai-extinction-warnings-doomsday-narrati]] · [[2026-09-20-techcrunch-ai-industry-remains-split-over-whether-it-is-real]]
 <!-- graph:end -->

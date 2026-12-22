@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac
+- 2026-12-15-g20-miami-burnham-warns-a-dangerous-ai-incident-may-be-weeks
 - 2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan
 - 2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro
 - 2026-05-08-the-international-monetary-fund-issued-a-formal-warning-on-m
-- 2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard
 embedding_id: 2026-12-14-at-the-g20-in-miami-carney-calls-ai-driven-cyberattacks-a-cr
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Canadian Prime Minister Mark Carney said AI-enabled attacks have risen tenfold a
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac]] · [[2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan]] · [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro]] · [[2026-05-08-the-international-monetary-fund-issued-a-formal-warning-on-m]] · [[2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard]]
+**Related:** [[2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac]] · [[2026-12-15-g20-miami-burnham-warns-a-dangerous-ai-incident-may-be-weeks]] · [[2026-12-15-g20-leaders-edge-toward-ai-guardrails-as-burnham-warns-a-dan]] · [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro]] · [[2026-05-08-the-international-monetary-fund-issued-a-formal-warning-on-m]]
 <!-- graph:end -->

@@ -9,7 +9,7 @@ url_canonical: https://www.scmp.com/tech/big-tech/article/3368338/alibaba-teases
 url_status: broken
 digest_source: digests\raw\2026-09-22_090723_Inbox_Fw Daily AI News Digest - September
   22, 2026.md
-content_hash: d631fb3431207e011cdf6337f1dc39eb3c878f534eca789edb90c7125a307564
+content_hash: b6f5d1b41a063e19e366029e5cf193f83977c48c0e33088106957bca4181ff44
 normalized_title_hash: 1b118172e5e5d7e6
 canonical_url_hash: 95d3ff50af458161
 tags:
@@ -33,7 +33,7 @@ event_name: ''
 
 # Alibaba Unveils Zhenwu V900 AI Chip and Teases a 10-Trillion-Parameter Model at Apsara
 
-At its annual Apsara conference in Hangzhou, Alibaba chairman Joe Tsai declared the company is "firmly investing in building full-stack AI capabilities" targeting artificial superintelligence, teased an upcoming model with up to 10 trillion parameters, and unveiled the Zhenwu V900, positioned as "China’s most powerful" AI chip. It is the sharpest single-vendor consolidation of silicon, training, and model layers any Chinese company has publicly claimed, and it lands alongside Tencent's new AI model announcement and DeepSeek's confirmed Huawei Ascend deployment. For executives modeling Chinese AI capacity independence, this is the most consequential single-day announcement of the quarter. HOT PRICING
+At its annual Apsara conference in Hangzhou, Alibaba chairman Joe Tsai declared the company is "firmly investing in building full-stack AI capabilities" targeting artificial superintelligence, teased an upcoming model with up to 10 trillion parameters, and unveiled the Zhenwu V900, positioned as "China’s most powerful" AI chip. It is the sharpest single-vendor consolidation of silicon, training, and model layers any Chinese company has publicly claimed, and it lands alongside Tencent's new AI model announcement and DeepSeek's confirmed Huawei Ascend deployment. For executives modeling Chinese AI capacity independence, this is the most consequential single-day announcement of the quarter. PRICING
 
 <!-- graph:start -->
 ## Connections

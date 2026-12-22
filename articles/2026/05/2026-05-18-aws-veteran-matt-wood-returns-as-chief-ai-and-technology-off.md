@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate
 - 2026-07-31-aws-taps-apple-executive-to-lead-key-ai-products
 - 2026-05-18-aws-ceo-pushes-back-on-ai-job-apocalypse-warnings
-- 2026-07-30-aws-vp-swami-sivasubramanian-takes-expanded-agentic-ai-role
+- 2026-10-06-amazon-hires-former-microsoft-copilot-cto-to-build-ai-agents
 embedding_id: 2026-05-18-aws-veteran-matt-wood-returns-as-chief-ai-and-technology-off
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Amazon Web Services veteran Matt Wood is returning to AWS in a newly created rol
 
 **Entities:** [[Amazon]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-18-new-aws-appoints-matt-wood-as-chief-ai-and-technology-office]] · [[2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate]] · [[2026-07-31-aws-taps-apple-executive-to-lead-key-ai-products]] · [[2026-05-18-aws-ceo-pushes-back-on-ai-job-apocalypse-warnings]] · [[2026-07-30-aws-vp-swami-sivasubramanian-takes-expanded-agentic-ai-role]]
+**Related:** [[2026-05-18-new-aws-appoints-matt-wood-as-chief-ai-and-technology-office]] · [[2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate]] · [[2026-07-31-aws-taps-apple-executive-to-lead-key-ai-products]] · [[2026-05-18-aws-ceo-pushes-back-on-ai-job-apocalypse-warnings]] · [[2026-10-06-amazon-hires-former-microsoft-copilot-cto-to-build-ai-agents]]
 <!-- graph:end -->

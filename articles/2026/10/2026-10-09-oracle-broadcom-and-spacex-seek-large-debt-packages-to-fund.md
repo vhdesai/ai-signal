@@ -24,7 +24,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-21-broadcom-backed-vehicle-seeks-up-to-70-billion-in-debt-for-a
 - 2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom
-- 2026-08-03-big-tech-taps-long-duration-bonds-to-fund-ai-infrastructure
 embedding_id: 2026-10-09-oracle-broadcom-and-spacex-seek-large-debt-packages-to-fund
 event_name: ''
 ---
@@ -38,5 +37,5 @@ WSJ reported that Oracle, Broadcom and SpaceX are seeking blockbuster debt deals
 
 **Entities:** [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-21-broadcom-backed-vehicle-seeks-up-to-70-billion-in-debt-for-a]] · [[2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom]] · [[2026-08-03-big-tech-taps-long-duration-bonds-to-fund-ai-infrastructure]]
+**Related:** [[2026-08-21-broadcom-backed-vehicle-seeks-up-to-70-billion-in-debt-for-a]] · [[2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom]]
 <!-- graph:end -->

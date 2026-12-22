@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-10-claude-adds-meetings-whiteboards-and-spreadsheets-to-its-wor
 - 2026-11-10-claude-moves-into-spreadsheets-whiteboards-and-meetings-as-c
+- 2026-11-12-anthropic-brings-claude-into-google-meet-with-claude-meeting
 - 2026-10-06-claude-moves-into-google-workspace-as-assistants-converge-on
 - 2026-07-07-anthropic-brings-claude-cowork-to-web-and-mobile-adds-micros
-- 2026-12-09-anthropic-launches-claude-explore-to-let-teams-find-and-remi
 embedding_id: 2026-11-10-claude-adds-shared-spreadsheets-and-whiteboards-claude-data
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic announced paid-plan betas for Claude Sheets and Claude Whiteboards, al
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-10-claude-adds-meetings-whiteboards-and-spreadsheets-to-its-wor]] · [[2026-11-10-claude-moves-into-spreadsheets-whiteboards-and-meetings-as-c]] · [[2026-10-06-claude-moves-into-google-workspace-as-assistants-converge-on]] · [[2026-07-07-anthropic-brings-claude-cowork-to-web-and-mobile-adds-micros]] · [[2026-12-09-anthropic-launches-claude-explore-to-let-teams-find-and-remi]]
+**Related:** [[2026-11-10-claude-adds-meetings-whiteboards-and-spreadsheets-to-its-wor]] · [[2026-11-10-claude-moves-into-spreadsheets-whiteboards-and-meetings-as-c]] · [[2026-11-12-anthropic-brings-claude-into-google-meet-with-claude-meeting]] · [[2026-10-06-claude-moves-into-google-workspace-as-assistants-converge-on]] · [[2026-07-07-anthropic-brings-claude-cowork-to-web-and-mobile-adds-micros]]
 <!-- graph:end -->

@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-30-aws-brings-agent-collaboration-into-docs-sheets-and-slides
-- 2026-11-30-november-30-2026-cnbc
 - 2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch
-- 2026-11-29-november-28-2026-the-information
 - 2026-07-31-aws-announces-agentic-catalog-experience-in-amazon-quick
+- 2026-08-01-aws-announced-a-preview-of-an-agentic-catalog-experience-in
+- 2026-09-15-salesforce-and-aws-expand-ai-integrations-across-slack-and-a
 embedding_id: 2026-11-30-amazon-takes-agent-collaboration-into-documents-spreadsheets
 event_name: ''
 ---
@@ -40,5 +40,5 @@ AWS announced Quick Docs, Quick Sheets and Quick Slides as cloud-based work surf
 
 **Entities:** [[Amazon]] · [[Google]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-30-aws-brings-agent-collaboration-into-docs-sheets-and-slides]] · [[2026-11-30-november-30-2026-cnbc]] · [[2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch]] · [[2026-11-29-november-28-2026-the-information]] · [[2026-07-31-aws-announces-agentic-catalog-experience-in-amazon-quick]]
+**Related:** [[2026-11-30-aws-brings-agent-collaboration-into-docs-sheets-and-slides]] · [[2026-11-30-aws-launches-agent-native-quick-docs-sheets-and-slides-to-ch]] · [[2026-07-31-aws-announces-agentic-catalog-experience-in-amazon-quick]] · [[2026-08-01-aws-announced-a-preview-of-an-agentic-catalog-experience-in]] · [[2026-09-15-salesforce-and-aws-expand-ai-integrations-across-slack-and-a]]
 <!-- graph:end -->

@@ -21,8 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-19-november-20-2026-dealbook
 - 2026-06-01-anthropic-confidentially-files-s-1-for-landmark-ipo
+- 2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract
 - 2026-09-18-anthropic-considers-a-pre-ipo-model-release-wall-street-on-e
 - 2026-05-23-anthropic-funding-round-to-top-30b-at-900b-valuation
 - 2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i
@@ -39,5 +39,5 @@ The Wall Street Journal profiled Anthropic CFO Krishna Rao, noting his deliberat
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-19-november-20-2026-dealbook]] · [[2026-06-01-anthropic-confidentially-files-s-1-for-landmark-ipo]] · [[2026-09-18-anthropic-considers-a-pre-ipo-model-release-wall-street-on-e]] · [[2026-05-23-anthropic-funding-round-to-top-30b-at-900b-valuation]] · [[2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i]]
+**Related:** [[2026-06-01-anthropic-confidentially-files-s-1-for-landmark-ipo]] · [[2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract]] · [[2026-09-18-anthropic-considers-a-pre-ipo-model-release-wall-street-on-e]] · [[2026-05-23-anthropic-funding-round-to-top-30b-at-900b-valuation]] · [[2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i]]
 <!-- graph:end -->

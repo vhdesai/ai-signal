@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-11-commerce-officials-say-jensen-huang-s-clout-with-trump-slowe
+- 2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces
 - 2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit
 - 2026-12-11-trump-s-role-in-huang-s-reinstatement-draws-scrutiny-as-maxi
-- 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
-- 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
+- 2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi
 embedding_id: 2026-12-11-commerce-officials-say-huang-s-clout-with-trump-slowed-nvidi
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Top Commerce Department officials said Nvidia CEO Jensen Huang’s clout with Pr
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-11-commerce-officials-say-jensen-huang-s-clout-with-trump-slowe]] · [[2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit]] · [[2026-12-11-trump-s-role-in-huang-s-reinstatement-draws-scrutiny-as-maxi]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]]
+**Related:** [[2026-12-11-commerce-officials-say-jensen-huang-s-clout-with-trump-slowe]] · [[2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces]] · [[2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit]] · [[2026-12-11-trump-s-role-in-huang-s-reinstatement-draws-scrutiny-as-maxi]] · [[2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi]]
 <!-- graph:end -->

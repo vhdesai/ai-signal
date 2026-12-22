@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-26-silicon-valley-and-washington-continue-to-debate-chinese-ope
 - 2026-07-21-u-s-threatens-sanctions-against-chinese-ai-models-over-alleg
+- 2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo
 - 2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr
 embedding_id: 2026-07-26-making-sense-of-the-panic-over-chinese-ai
 event_name: ''
@@ -37,5 +38,5 @@ TechCrunch's Equity unpacks why Moonshot's Kimi and cheap, capable Chinese open-
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-26-silicon-valley-and-washington-continue-to-debate-chinese-ope]] · [[2026-07-21-u-s-threatens-sanctions-against-chinese-ai-models-over-alleg]] · [[2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr]]
+**Related:** [[2026-07-26-silicon-valley-and-washington-continue-to-debate-chinese-ope]] · [[2026-07-21-u-s-threatens-sanctions-against-chinese-ai-models-over-alleg]] · [[2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo]] · [[2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr]]
 <!-- graph:end -->

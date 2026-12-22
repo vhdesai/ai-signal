@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag
 - 2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders
 - 2026-09-04-openai-releases-gpt-6-astra-and-suggests-it-could-be-agi
+- 2026-12-14-openai-plans-texas-data-centers-on-a-fracking-family-s-land
 - 2026-09-18-anthropic-weighs-a-new-frontier-model-before-its-ipo-as-gpt
 embedding_id: 2026-12-14-openai-pitches-gpt-6-3-astra-as-a-rebound-and-lines-up-more
 event_name: ''
@@ -40,5 +41,5 @@ Sam Altman told reporters that OpenAI "listened to our users" after the lukewarm
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag]] · [[2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders]] · [[2026-09-04-openai-releases-gpt-6-astra-and-suggests-it-could-be-agi]] · [[2026-09-18-anthropic-weighs-a-new-frontier-model-before-its-ipo-as-gpt]]
+**Related:** [[2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag]] · [[2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders]] · [[2026-09-04-openai-releases-gpt-6-astra-and-suggests-it-could-be-agi]] · [[2026-12-14-openai-plans-texas-data-centers-on-a-fracking-family-s-land]] · [[2026-09-18-anthropic-weighs-a-new-frontier-model-before-its-ipo-as-gpt]]
 <!-- graph:end -->

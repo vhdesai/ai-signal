@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs
 - 2026-11-22-openai-scientist-proposes-a-shared-measure-for-frontier-deve
 - 2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic
 - 2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on
-- 2026-11-23-november-22-2026-openai
 - 2026-09-06-openai-s-chief-scientist-calls-frontier-models-an-alien-mind
 embedding_id: 2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo
 event_name: ''
@@ -39,5 +39,5 @@ OpenAI chief scientist Jakub Pachocki proposes using perplexity—a measure of p
 
 **Entities:** [[OpenAI]] · [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-22-openai-scientist-proposes-a-shared-measure-for-frontier-deve]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on]] · [[2026-11-23-november-22-2026-openai]] · [[2026-09-06-openai-s-chief-scientist-calls-frontier-models-an-alien-mind]]
+**Related:** [[2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs]] · [[2026-11-22-openai-scientist-proposes-a-shared-measure-for-frontier-deve]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on]] · [[2026-09-06-openai-s-chief-scientist-calls-frontier-models-an-alien-mind]]
 <!-- graph:end -->

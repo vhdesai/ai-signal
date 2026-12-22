@@ -21,7 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-04-techcrunch-reports-that-independent-researchers-found-agents
+- 2026-10-27-frontier-lab-math-claims-spark-active-verification-on-expone
 - 2026-05-03-harvard-beth-israel-llms-vs-attending-physicians-science
 - 2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod
 - 2026-05-02-hotharvard-study-ai-outperformed-two-human-er-doctors-on-dia
@@ -39,5 +39,5 @@ TechCrunch reports Microsoft's multi-agent diagnostic orchestration outperformed
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-04-techcrunch-reports-that-independent-researchers-found-agents]] · [[2026-05-03-harvard-beth-israel-llms-vs-attending-physicians-science]] · [[2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod]] · [[2026-05-02-hotharvard-study-ai-outperformed-two-human-er-doctors-on-dia]] · [[2026-10-24-cross-model-political-preference-findings-raise-governance-a]]
+**Related:** [[2026-10-27-frontier-lab-math-claims-spark-active-verification-on-expone]] · [[2026-05-03-harvard-beth-israel-llms-vs-attending-physicians-science]] · [[2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod]] · [[2026-05-02-hotharvard-study-ai-outperformed-two-human-er-doctors-on-dia]] · [[2026-10-24-cross-model-political-preference-findings-raise-governance-a]]
 <!-- graph:end -->

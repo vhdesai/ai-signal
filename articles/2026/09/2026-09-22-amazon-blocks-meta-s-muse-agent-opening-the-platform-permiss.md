@@ -19,9 +19,12 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
+- 2026-09-20-amazon-cuts-off-meta-s-muse-agent-from-shopping-on-amazon-co
+- 2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping
 embedding_id: 2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss
 event_name: ''
 ---
@@ -35,5 +38,5 @@ Amazon cut off Meta's Muse personal AI agent from shopping on Amazon.com, twelve
 
 **Entities:** [[Amazon]] · [[Meta]] · [[Perplexity]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]]
+**Related:** [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]] · [[2026-09-20-amazon-cuts-off-meta-s-muse-agent-from-shopping-on-amazon-co]] · [[2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping]]
 <!-- graph:end -->

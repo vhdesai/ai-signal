@@ -22,7 +22,7 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-14-oracle-begins-layoffs-as-ellison-cancels-7-5b-share-sale-sev
+canonical_article_id: 2026-09-14-oracle-begins-layoffs-amid-700m-expanded-restructuring
 related_article_ids: []
 embedding_id: 2026-09-14-oracle-begins-layoffs-as-ellison-cancels-7-5b-stock-sale
 event_name: ''
@@ -37,5 +37,5 @@ Oracle has begun executing the $700M expanded restructuring plan announced Frida
 
 **Entities:** [[Google]] · [[Meta]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-09-14-oracle-begins-layoffs-as-ellison-cancels-7-5b-share-sale-sev]]
+**Canonical:** [[2026-09-14-oracle-begins-layoffs-amid-700m-expanded-restructuring]]
 <!-- graph:end -->

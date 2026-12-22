@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-08-16-farmers-become-symbol-of-resistance-to-ai-data-center-land-d
 - 2026-07-14-farmers-emerge-as-a-new-source-of-data-center-backlash
 - 2026-09-22-opinion-why-america-s-ai-dream-is-failing-to-launch-130b-of
-- 2026-11-06-november-6-2026-wall-street-journal
-- 2026-08-30-data-center-backlash-continues-to-shape-ai-infrastructure-po
+- 2026-10-02-amazon-pledges-1b-to-data-center-communities-warns-local-opp
+- 2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli
 embedding_id: 2026-08-16-kentucky-farmers-refuse-26-million-from-ai-data-center-devel
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Two self-described "country hicks" in Maysville, Kentucky, turned down a life-ch
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-16-farmers-become-symbol-of-resistance-to-ai-data-center-land-d]] · [[2026-07-14-farmers-emerge-as-a-new-source-of-data-center-backlash]] · [[2026-09-22-opinion-why-america-s-ai-dream-is-failing-to-launch-130b-of]] · [[2026-11-06-november-6-2026-wall-street-journal]] · [[2026-08-30-data-center-backlash-continues-to-shape-ai-infrastructure-po]]
+**Related:** [[2026-08-16-farmers-become-symbol-of-resistance-to-ai-data-center-land-d]] · [[2026-07-14-farmers-emerge-as-a-new-source-of-data-center-backlash]] · [[2026-09-22-opinion-why-america-s-ai-dream-is-failing-to-launch-130b-of]] · [[2026-10-02-amazon-pledges-1b-to-data-center-communities-warns-local-opp]] · [[2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli]]
 <!-- graph:end -->

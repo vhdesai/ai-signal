@@ -22,7 +22,7 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl
+canonical_article_id: 2026-09-13-google-deepmind-safety-researcher-quits-warns-of-terrifying
 related_article_ids: []
 embedding_id: 2026-09-13-google-deepmind-safety-researcher-resigns-as-google-moves-ai
 event_name: ''
@@ -37,5 +37,5 @@ Firstpost, Moneycontrol, and Storyboard18 report another Google DeepMind AI safe
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-09-13-firstpost-moneycontrol-and-storyboard18-report-another-googl]]
+**Canonical:** [[2026-09-13-google-deepmind-safety-researcher-quits-warns-of-terrifying]]
 <!-- graph:end -->

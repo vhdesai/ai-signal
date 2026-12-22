@@ -3,14 +3,14 @@ article_id: 2026-05-26-from-model-scaling-to-system-scaling-scaling-the-agent-ha
 title: 'From Model Scaling to System Scaling: scaling the agent "harness"'
 date: '2026-05-26'
 source: arXiv
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://arxiv.org/abs/2605.26112
+url_canonical: https://arxiv.org/abs/2605.26112
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 90a91010ead60c5367d46a5ed9c7c049377649241ce63289243244fde8fc3bc7
 normalized_title_hash: e5581e48b7fd9fe3
-canonical_url_hash: ''
+canonical_url_hash: 80b4d5d598a41822
 tags: []
 entities: []
 themes:

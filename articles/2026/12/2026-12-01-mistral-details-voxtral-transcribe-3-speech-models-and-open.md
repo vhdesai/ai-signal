@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-open-model-roundup-aleph-alpha-mistral-and-sensetime-ship-ne
 - 2026-10-21-mistral-releases-voxtral-3-speech-models-and-voice-agent-sdk
 - 2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear
-- 2026-03-28-mistral-released-voxtral-tts-an-open-source-text-to-speech-m
 embedding_id: 2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Mistral's technical deep dive covers the architecture and training behind Voxtra
 
 **Entities:** [[Mistral]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-21-mistral-releases-voxtral-3-speech-models-and-voice-agent-sdk]] · [[2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear]] · [[2026-03-28-mistral-released-voxtral-tts-an-open-source-text-to-speech-m]]
+**Related:** [[2026-12-13-open-model-roundup-aleph-alpha-mistral-and-sensetime-ship-ne]] · [[2026-10-21-mistral-releases-voxtral-3-speech-models-and-voice-agent-sdk]] · [[2026-12-13-aleph-alpha-and-mistral-release-small-open-models-for-resear]]
 <!-- graph:end -->

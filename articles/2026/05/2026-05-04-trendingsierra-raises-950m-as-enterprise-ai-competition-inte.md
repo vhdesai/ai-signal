@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-11-23-sierra-doubles-its-valuation-to-30-billion-in-six-months-as
 - 2026-08-12-openai-backed-thrive-holdings-raises-2b-to-push-ai-into-the
 - 2026-09-23-ema-raises-77m-as-ai-agents-start-eating-into-enterprise-sof
-- 2026-11-18-november-18-2026-wall-street-journal
+- 2026-11-19-palo-alto-networks-buys-applied-compute-for-4-5-billion-as-s
 embedding_id: 2026-05-04-trendingsierra-raises-950m-as-enterprise-ai-competition-inte
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Bret Taylor's Sierra closed a $950M round as the contest to own the enterprise A
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]]
-**Related:** [[2026-11-23-sierra-doubles-valuation-to-30-billion-in-six-months]] · [[2026-11-23-sierra-doubles-its-valuation-to-30-billion-in-six-months-as]] · [[2026-08-12-openai-backed-thrive-holdings-raises-2b-to-push-ai-into-the]] · [[2026-09-23-ema-raises-77m-as-ai-agents-start-eating-into-enterprise-sof]] · [[2026-11-18-november-18-2026-wall-street-journal]]
+**Related:** [[2026-11-23-sierra-doubles-valuation-to-30-billion-in-six-months]] · [[2026-11-23-sierra-doubles-its-valuation-to-30-billion-in-six-months-as]] · [[2026-08-12-openai-backed-thrive-holdings-raises-2b-to-push-ai-into-the]] · [[2026-09-23-ema-raises-77m-as-ai-agents-start-eating-into-enterprise-sof]] · [[2026-11-19-palo-alto-networks-buys-applied-compute-for-4-5-billion-as-s]]
 <!-- graph:end -->

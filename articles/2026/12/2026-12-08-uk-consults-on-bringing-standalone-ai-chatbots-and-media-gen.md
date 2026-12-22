@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-uk-plans-to-extend-online-safety-law-to-standalone-ai-chatbo
+- 2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move
 - 2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk
 - 2026-12-09-uk-competition-regulator-investigates-meta-for-blocking-riva
 - 2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr
-- 2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors
 embedding_id: 2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The UK government opened a seven-week consultation on covering chatbots that do 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-uk-plans-to-extend-online-safety-law-to-standalone-ai-chatbo]] · [[2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk]] · [[2026-12-09-uk-competition-regulator-investigates-meta-for-blocking-riva]] · [[2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]]
+**Related:** [[2026-12-08-uk-plans-to-extend-online-safety-law-to-standalone-ai-chatbo]] · [[2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move]] · [[2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk]] · [[2026-12-09-uk-competition-regulator-investigates-meta-for-blocking-riva]] · [[2026-09-01-pentagon-deploys-chatgpt-gov-and-grok-notably-excludes-anthr]]
 <!-- graph:end -->

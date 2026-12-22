@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-18-eight-states-sue-openai-over-chatgpt-safety
 - 2026-11-16-california-sues-openai-over-alleged-failures-in-experimental
+- 2026-10-27-new-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-int
 - 2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright
-- 2026-11-16-california-attorney-general-november-16-2026
-- 2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi
+- 2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse
 embedding_id: 2026-10-14-eight-states-challenge-openai-s-safety-representations
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Eight states individually sued OpenAI, alleging deceptive safety representations
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-18-eight-states-sue-openai-over-chatgpt-safety]] · [[2026-11-16-california-sues-openai-over-alleged-failures-in-experimental]] · [[2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright]] · [[2026-11-16-california-attorney-general-november-16-2026]] · [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]]
+**Related:** [[2026-10-18-eight-states-sue-openai-over-chatgpt-safety]] · [[2026-11-16-california-sues-openai-over-alleged-failures-in-experimental]] · [[2026-10-27-new-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-int]] · [[2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright]] · [[2026-11-16-california-attorney-general-sues-openai-over-alleged-cyberse]]
 <!-- graph:end -->

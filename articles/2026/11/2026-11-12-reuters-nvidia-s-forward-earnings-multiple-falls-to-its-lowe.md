@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-11-20-nvidia-drops-14-on-reported-sec-accounting-probe-extending-i
 - 2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade
 - 2026-08-24-can-nvidia-keep-the-ai-party-going-wsj-preview-ahead-of-earn
-- 2026-11-18-november-18-2026-the-information
+- 2026-11-17-kress-faces-her-first-nvidia-earnings-call-as-the-ai-trade-s
 - 2026-05-20-trending-nvidia-q1-fy2027-earnings-reports-after-market-clos
 embedding_id: 2026-11-12-reuters-nvidia-s-forward-earnings-multiple-falls-to-its-lowe
 event_name: ''
@@ -38,5 +38,5 @@ Reuters reports that Nvidia trades at about 12 times forward earnings, its lowes
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-20-nvidia-drops-14-on-reported-sec-accounting-probe-extending-i]] · [[2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade]] · [[2026-08-24-can-nvidia-keep-the-ai-party-going-wsj-preview-ahead-of-earn]] · [[2026-11-18-november-18-2026-the-information]] · [[2026-05-20-trending-nvidia-q1-fy2027-earnings-reports-after-market-clos]]
+**Related:** [[2026-11-20-nvidia-drops-14-on-reported-sec-accounting-probe-extending-i]] · [[2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade]] · [[2026-08-24-can-nvidia-keep-the-ai-party-going-wsj-preview-ahead-of-earn]] · [[2026-11-17-kress-faces-her-first-nvidia-earnings-call-as-the-ai-trade-s]] · [[2026-05-20-trending-nvidia-q1-fy2027-earnings-reports-after-market-clos]]
 <!-- graph:end -->

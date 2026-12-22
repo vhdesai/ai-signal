@@ -20,14 +20,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-07-14-subject-daily-ai-news-digest-july-14-2026
-- 2026-07-23-ai-s-capital-and-compute-race-outpaces-the-model-cycle
-- 2026-06-29-good-morning-vik-today-s-frontier-news-is-driven-less-by-blo
-- 2026-10-06-china-says-model-fatigue-is-becoming-the-next-ai-competition
-- 2026-09-20-techcrunch-is-the-ai-industry-really-ready-to-slow-down
+dedupe_status: duplicate
+canonical_article_id: 2026-09-06-cnbc-model-fatigue-sets-in-as-labs-iterate-at-frenetic-pace
+related_article_ids: []
 embedding_id: 2026-09-06-model-fatigue-sets-in-as-ai-labs-iterate-at-a-frenetic-pace
 event_name: ''
 ---
@@ -41,5 +36,5 @@ CNBC reports that "model fatigue" is affecting enterprise buyers as OpenAI, Anth
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-14-subject-daily-ai-news-digest-july-14-2026]] · [[2026-07-23-ai-s-capital-and-compute-race-outpaces-the-model-cycle]] · [[2026-06-29-good-morning-vik-today-s-frontier-news-is-driven-less-by-blo]] · [[2026-10-06-china-says-model-fatigue-is-becoming-the-next-ai-competition]] · [[2026-09-20-techcrunch-is-the-ai-industry-really-ready-to-slow-down]]
+**Canonical:** [[2026-09-06-cnbc-model-fatigue-sets-in-as-labs-iterate-at-frenetic-pace]]
 <!-- graph:end -->

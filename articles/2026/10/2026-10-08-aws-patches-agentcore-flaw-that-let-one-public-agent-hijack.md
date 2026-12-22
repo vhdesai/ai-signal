@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-08-aws-brings-strands-box-sandboxing-to-bedrock-agentcore-so-ag
 - 2026-11-20-agentic-commerce-scales-up-retail-shopping-agents-and-aws-ag
+- 2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed
 - 2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r
 - 2026-09-21-cybernews-aws-agentcore-leaves-credentials-vulnerable-to-exf
-- 2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici
 embedding_id: 2026-10-08-aws-patches-agentcore-flaw-that-let-one-public-agent-hijack
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Zenity Labs found that one public-facing Amazon Bedrock AgentCore agent could re
 
 **Entities:** [[Amazon]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-aws-brings-strands-box-sandboxing-to-bedrock-agentcore-so-ag]] · [[2026-11-20-agentic-commerce-scales-up-retail-shopping-agents-and-aws-ag]] · [[2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r]] · [[2026-09-21-cybernews-aws-agentcore-leaves-credentials-vulnerable-to-exf]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]]
+**Related:** [[2026-12-08-aws-brings-strands-box-sandboxing-to-bedrock-agentcore-so-ag]] · [[2026-11-20-agentic-commerce-scales-up-retail-shopping-agents-and-aws-ag]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r]] · [[2026-09-21-cybernews-aws-agentcore-leaves-credentials-vulnerable-to-exf]]
 <!-- graph:end -->

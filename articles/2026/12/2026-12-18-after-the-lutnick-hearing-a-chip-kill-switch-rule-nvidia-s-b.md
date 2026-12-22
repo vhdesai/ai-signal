@@ -25,10 +25,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-after-the-lutnick-hearing-a-kill-switch-rule-for-chips-deeps
 - 2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi
 - 2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as
-- 2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat
-- 2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee
 embedding_id: 2026-12-18-after-the-lutnick-hearing-a-chip-kill-switch-rule-nvidia-s-b
 event_name: ''
 ---
@@ -42,5 +41,5 @@ Senate Banking Committee Chairman Tim Scott asked four Nvidia board members to t
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]] · [[2026-12-16-lutnick-quietly-delayed-openai-s-gpt-6-2-launch-the-informat]] · [[2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee]]
+**Related:** [[2026-12-18-after-the-lutnick-hearing-a-kill-switch-rule-for-chips-deeps]] · [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]]
 <!-- graph:end -->

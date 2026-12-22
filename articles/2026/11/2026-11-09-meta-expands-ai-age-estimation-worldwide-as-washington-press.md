@@ -30,9 +30,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-meta-expands-instagram-s-ai-age-detection-worldwide
 - 2026-11-09-expanding-teen-account-protections-to-teens-around-the-world
 - 2026-11-09-meta-expands-ai-based-age-estimation-for-instagram-teen-prot
-- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
 - 2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment
 - 2026-08-06-openai-partners-with-the-american-psychological-association
 embedding_id: 2026-11-09-meta-expands-ai-age-estimation-worldwide-as-washington-press
@@ -48,5 +48,5 @@ Meta is rolling out AI age estimation globally on Instagram, moving suspected te
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-09-expanding-teen-account-protections-to-teens-around-the-world]] · [[2026-11-09-meta-expands-ai-based-age-estimation-for-instagram-teen-prot]] · [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]] · [[2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment]] · [[2026-08-06-openai-partners-with-the-american-psychological-association]]
+**Related:** [[2026-11-09-meta-expands-instagram-s-ai-age-detection-worldwide]] · [[2026-11-09-expanding-teen-account-protections-to-teens-around-the-world]] · [[2026-11-09-meta-expands-ai-based-age-estimation-for-instagram-teen-prot]] · [[2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment]] · [[2026-08-06-openai-partners-with-the-american-psychological-association]]
 <!-- graph:end -->

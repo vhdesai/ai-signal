@@ -17,14 +17,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-11-wsj-openai-missed-a-product-revenue-goal-by-42-and-is-bettin
-- 2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target
-- 2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets
-- 2026-08-18-openai-q2-sales-show-tepid-growth-compared-with-anthropic
-- 2026-08-12-openai-business-revenue-surges-32-month-on-month-in-july
+dedupe_status: duplicate
+canonical_article_id: 2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu
+related_article_ids: []
 embedding_id: 2026-12-12-wsj-openai-missed-most-of-its-november-revenue-targets-as-gr
 event_name: ''
 ---
@@ -38,5 +33,5 @@ OpenAI missed most of its November revenue targets, and growth has slowed sharpl
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-11-wsj-openai-missed-a-product-revenue-goal-by-42-and-is-bettin]] · [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target]] · [[2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets]] · [[2026-08-18-openai-q2-sales-show-tepid-growth-compared-with-anthropic]] · [[2026-08-12-openai-business-revenue-surges-32-month-on-month-in-july]]
+**Canonical:** [[2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu]]
 <!-- graph:end -->

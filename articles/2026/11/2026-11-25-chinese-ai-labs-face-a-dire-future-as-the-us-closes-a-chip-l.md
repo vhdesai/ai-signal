@@ -24,11 +24,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f
 - 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
-- 2026-08-28-subject-daily-ai-news-digest-august-28-2026
 - 2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud
 - 2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am
-- 2026-06-30-tuesday-june-30-2026
+- 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
 embedding_id: 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
 event_name: ''
 ---
@@ -42,5 +42,5 @@ The Information reports that Chinese AI model developers are scrambling after a 
 
 **Entities:** [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud]] · [[2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am]] · [[2026-06-30-tuesday-june-30-2026]]
+**Related:** [[2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud]] · [[2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]]
 <!-- graph:end -->

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-14-senate-drafts-ai-duty-of-care-bill-that-could-block-risky-mo
 - 2026-05-18-political-pressure-is-intensifying-in-washington-and-brussel
 - 2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could
-- 2026-07-07-illinois-enacts-ai-safety-measures-act-imposing-transparency
+- 2026-12-07-california-s-assure-act-would-embed-safety-auditors-inside-f
 embedding_id: 2026-09-12-thune-cruz-and-klobuchar-move-ai-safety-from-voluntary-pledg
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Tech Times reported that Senate leaders are drafting bipartisan legislation that
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-14-us-senate-begins-drafting-duty-of-care-ai-bill-with-model-re]] · [[2026-09-14-senate-drafts-ai-duty-of-care-bill-that-could-block-risky-mo]] · [[2026-05-18-political-pressure-is-intensifying-in-washington-and-brussel]] · [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could]] · [[2026-07-07-illinois-enacts-ai-safety-measures-act-imposing-transparency]]
+**Related:** [[2026-09-14-us-senate-begins-drafting-duty-of-care-ai-bill-with-model-re]] · [[2026-09-14-senate-drafts-ai-duty-of-care-bill-that-could-block-risky-mo]] · [[2026-05-18-political-pressure-is-intensifying-in-washington-and-brussel]] · [[2026-12-08-microsoft-urges-congress-to-pass-an-ai-safety-law-that-could]] · [[2026-12-07-california-s-assure-act-would-embed-safety-auditors-inside-f]]
 <!-- graph:end -->

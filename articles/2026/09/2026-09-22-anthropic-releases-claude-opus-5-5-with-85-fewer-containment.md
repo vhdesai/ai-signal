@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-22-anthropic-releases-claude-opus-5-5-with-claimed-85-fewer-con
 - 2026-07-11-claude-opus-4-7-is-now-generally-available
 - 2026-05-17-anthropic-released-claude-opus-4-7-fast-this-week-an-inferen
 - 2026-07-24-anthropic-launches-claude-opus-5-a-cheaper-agent-focused-fla
@@ -39,5 +40,5 @@ Anthropic released Claude Opus 5.5, positioning it as "a major step up from Opus
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-11-claude-opus-4-7-is-now-generally-available]] · [[2026-05-17-anthropic-released-claude-opus-4-7-fast-this-week-an-inferen]] · [[2026-07-24-anthropic-launches-claude-opus-5-a-cheaper-agent-focused-fla]] · [[2026-05-02-anthropic-releases-claude-opus-4-7-with-improved-software-en]]
+**Related:** [[2026-09-22-anthropic-releases-claude-opus-5-5-with-claimed-85-fewer-con]] · [[2026-07-11-claude-opus-4-7-is-now-generally-available]] · [[2026-05-17-anthropic-released-claude-opus-4-7-fast-this-week-an-inferen]] · [[2026-07-24-anthropic-launches-claude-opus-5-a-cheaper-agent-focused-fla]] · [[2026-05-02-anthropic-releases-claude-opus-4-7-with-improved-software-en]]
 <!-- graph:end -->

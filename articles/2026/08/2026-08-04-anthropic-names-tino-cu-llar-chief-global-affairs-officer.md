@@ -3,14 +3,14 @@ article_id: 2026-08-04-anthropic-names-tino-cu-llar-chief-global-affairs-officer
 title: Anthropic names Tino Cuéllar Chief Global Affairs Officer
 date: '2026-08-04'
 source: Anthropic Newsroom · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.anthropic.com/news
+url_canonical: https://www.anthropic.com/news
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 02bf790ebe3322fc4027886c9a7c09f32418e7cd15828fe5ae62574eba5a1c06
 normalized_title_hash: c12a96bf3fa161ce
-canonical_url_hash: ''
+canonical_url_hash: f6aa679babd7a46a
 tags: []
 entities:
 - Anthropic

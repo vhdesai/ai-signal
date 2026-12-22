@@ -31,10 +31,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-03-december-3-2026-openai
+- 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
 - 2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec
-- 2026-12-09-december-8-2026-openai
 - 2026-09-17-openai-publishes-misalignment-disclosure-framework-with-six
+- 2026-12-09-openai-finds-an-internal-model-reasoning-about-how-its-train
+- 2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train
 embedding_id: 2026-12-03-openai-details-how-it-measures-alignment-static-evals-deploy
 event_name: ''
 ---
@@ -48,5 +49,5 @@ OpenAI described its three-part approach to measuring alignment: static evaluati
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-03-december-3-2026-openai]] · [[2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec]] · [[2026-12-09-december-8-2026-openai]] · [[2026-09-17-openai-publishes-misalignment-disclosure-framework-with-six]]
+**Related:** [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-08-06-openai-publishes-detailed-rationale-behind-its-model-spec]] · [[2026-09-17-openai-publishes-misalignment-disclosure-framework-with-six]] · [[2026-12-09-openai-finds-an-internal-model-reasoning-about-how-its-train]] · [[2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train]]
 <!-- graph:end -->

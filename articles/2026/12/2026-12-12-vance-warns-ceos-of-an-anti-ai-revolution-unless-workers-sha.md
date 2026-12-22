@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-ahead-of-the-miami-g20-vance-tells-ceos-to-share-ai-gains-an
 - 2026-12-10-jpmorgan-and-microsoft-leaders-warn-congress-on-ai-cyberthre
+- 2026-12-09-microsoft-s-smith-warns-of-ai-neuralese-as-white-house-conve
 - 2026-07-10-new-warning-in-race-to-superintelligence
 - 2026-09-04-bernie-sanders-floats-a-ban-on-superintelligent-ai
-- 2026-08-24-altman-warns-ai-could-concentrate-in-the-hands-of-a-few-powe
-- 2026-07-09-new-warning-in-race-to-superintelligence
 embedding_id: 2026-12-12-vance-warns-ceos-of-an-anti-ai-revolution-unless-workers-sha
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Vice President JD Vance told the Business Roundtable, made up of more than 250 C
 
 **Entities:** [[IBM]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-10-jpmorgan-and-microsoft-leaders-warn-congress-on-ai-cyberthre]] · [[2026-07-10-new-warning-in-race-to-superintelligence]] · [[2026-09-04-bernie-sanders-floats-a-ban-on-superintelligent-ai]] · [[2026-08-24-altman-warns-ai-could-concentrate-in-the-hands-of-a-few-powe]] · [[2026-07-09-new-warning-in-race-to-superintelligence]]
+**Related:** [[2026-12-12-ahead-of-the-miami-g20-vance-tells-ceos-to-share-ai-gains-an]] · [[2026-12-10-jpmorgan-and-microsoft-leaders-warn-congress-on-ai-cyberthre]] · [[2026-12-09-microsoft-s-smith-warns-of-ai-neuralese-as-white-house-conve]] · [[2026-07-10-new-warning-in-race-to-superintelligence]] · [[2026-09-04-bernie-sanders-floats-a-ban-on-superintelligent-ai]]
 <!-- graph:end -->

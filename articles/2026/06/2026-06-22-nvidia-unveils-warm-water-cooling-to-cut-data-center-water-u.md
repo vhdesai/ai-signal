@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-07-tech-giants-say-ai-data-centers-are-getting-less-thirsty-as
 - 2026-07-02-nvidia-and-valar-atomics-demo-a-nuclear-powered-waterless-da
+- 2026-11-05-nvidia-s-workaround-for-the-data-center-backlash-retrofittin
 - 2026-08-11-nvidia-details-800-vdc-power-architecture-for-denser-ai-fact
 - 2026-09-07-ai-data-center-water-consumption-returns-as-an-infrastructur
-- 2026-08-21-nvidia-dsx-maxlps-targets-ai-factory-performance-per-watt
 embedding_id: 2026-06-22-nvidia-unveils-warm-water-cooling-to-cut-data-center-water-u
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Nvidia announced a warm-water cooling design it says can eliminate nearly all wa
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-09-07-tech-giants-say-ai-data-centers-are-getting-less-thirsty-as]] · [[2026-07-02-nvidia-and-valar-atomics-demo-a-nuclear-powered-waterless-da]] · [[2026-08-11-nvidia-details-800-vdc-power-architecture-for-denser-ai-fact]] · [[2026-09-07-ai-data-center-water-consumption-returns-as-an-infrastructur]] · [[2026-08-21-nvidia-dsx-maxlps-targets-ai-factory-performance-per-watt]]
+**Related:** [[2026-09-07-tech-giants-say-ai-data-centers-are-getting-less-thirsty-as]] · [[2026-07-02-nvidia-and-valar-atomics-demo-a-nuclear-powered-waterless-da]] · [[2026-11-05-nvidia-s-workaround-for-the-data-center-backlash-retrofittin]] · [[2026-08-11-nvidia-details-800-vdc-power-architecture-for-denser-ai-fact]] · [[2026-09-07-ai-data-center-water-consumption-returns-as-an-infrastructur]]
 <!-- graph:end -->

@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-09-14-nvidia-expands-open-source-cuda-q-with-cuda-q-logical-for-fa
 - 2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-develo
 - 2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-codesi
-- 2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev
+- 2026-10-15-riverlane-and-nvidia-use-ai-to-speed-quantum-decoder-calibra
 embedding_id: 2026-09-14-infleqtion-reports-5x-better-code-rate-in-quantum-error-corr
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Using an early-access build of CUDA-Q Logical with its open-source qLDPC library
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-09-14-infleqtion-reports-5x-reduction-in-physical-qubits-per-logic]] · [[2026-09-14-nvidia-expands-open-source-cuda-q-with-cuda-q-logical-for-fa]] · [[2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-develo]] · [[2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-codesi]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]]
+**Related:** [[2026-09-14-infleqtion-reports-5x-reduction-in-physical-qubits-per-logic]] · [[2026-09-14-nvidia-expands-open-source-cuda-q-with-cuda-q-logical-for-fa]] · [[2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-develo]] · [[2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-codesi]] · [[2026-10-15-riverlane-and-nvidia-use-ai-to-speed-quantum-decoder-calibra]]
 <!-- graph:end -->

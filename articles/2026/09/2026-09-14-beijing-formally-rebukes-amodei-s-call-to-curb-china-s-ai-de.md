@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-09-14-beijing-pushes-back-on-anthropic-ceo-s-call-to-curb-china-s
 - 2026-12-12-dario-amodei-says-he-asks-claude-for-advice-on-company-decis
 - 2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but
+- 2026-12-08-china-says-it-backs-a-global-ai-safety-framework
 - 2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export
 embedding_id: 2026-09-14-beijing-formally-rebukes-amodei-s-call-to-curb-china-s-ai-de
 event_name: ''
@@ -40,5 +41,5 @@ AP News reports Beijing has issued a formal diplomatic rebuke of Anthropic CEO D
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-14-beijing-pushes-back-on-anthropic-ceo-s-call-to-curb-china-s]] · [[2026-12-12-dario-amodei-says-he-asks-claude-for-advice-on-company-decis]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export]]
+**Related:** [[2026-09-14-beijing-pushes-back-on-anthropic-ceo-s-call-to-curb-china-s]] · [[2026-12-12-dario-amodei-says-he-asks-claude-for-advice-on-company-decis]] · [[2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but]] · [[2026-12-08-china-says-it-backs-a-global-ai-safety-framework]] · [[2026-12-12-daniela-amodei-says-anthropic-still-backs-china-chip-export]]
 <!-- graph:end -->

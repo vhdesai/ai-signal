@@ -30,10 +30,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r
+- 2026-10-05-ibm-s-bob-ai-assistant-can-now-live-in-your-datacenter
 - 2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m
 - 2026-07-10-techcrunch-openai-launches-gpt-5-6-meta-enters-ai-coding-goo
 - 2026-04-20-databricks-april-2026-sql-ai-functions-ga-supervisor-agent-a
-- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
 embedding_id: 2026-05-03-google-gemini-ai-assistant-deployed-in-millions-of-vehicles
 event_name: ''
 ---
@@ -47,5 +47,5 @@ Google Gemini AI Assistant Deployed in Millions of Vehicles NEW TechCrunch · Ap
 
 **Entities:** [[Adobe]] · [[Amazon]] · [[Apple]] · [[Google]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[Salesforce]] · [[xAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-07-10-techcrunch-openai-launches-gpt-5-6-meta-enters-ai-coding-goo]] · [[2026-04-20-databricks-april-2026-sql-ai-functions-ga-supervisor-agent-a]] · [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]]
+**Related:** [[2026-05-17-products-tools-google-launches-gemini-ai-career-coach-for-r]] · [[2026-10-05-ibm-s-bob-ai-assistant-can-now-live-in-your-datacenter]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-07-10-techcrunch-openai-launches-gpt-5-6-meta-enters-ai-coding-goo]] · [[2026-04-20-databricks-april-2026-sql-ai-functions-ga-supervisor-agent-a]]
 <!-- graph:end -->

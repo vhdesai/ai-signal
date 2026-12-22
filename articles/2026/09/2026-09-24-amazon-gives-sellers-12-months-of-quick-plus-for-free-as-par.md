@@ -9,7 +9,7 @@ url_canonical: https://www.theinformation.com/articles/amazon-gives-sellers-12-m
 url_status: broken
 digest_source: digests\raw\2026-09-24_083752_Inbox_Fw Daily AI News Digest - September
   24, 2026.md
-content_hash: a28a344f97f5251e227adabf1955438ae56b6db634ca2c46ee028cfc4c88528c
+content_hash: 1fcee8a6957320bd4d13d3ebe1269dab0df2cc31ae5647d9295c1f3fd4d95500
 normalized_title_hash: 923ca2fd32fa2be8
 canonical_url_hash: 7c23ba3e0ef45794
 tags:
@@ -31,7 +31,7 @@ event_name: ''
 
 # Amazon gives sellers 12 months of Quick Plus for free as part of AI freebies race
 
-At Amazon Accelerate, Amazon gave the merchants that sell on its platform 12 free months of Quick Plus — the AWS AI workplace assistant that normally costs $20/month. Amazon also announced integrations that let sellers use Quick and Claude with Seller Assistant, plus new autonomous-action capabilities. Both products use Anthropic Claude models under the hood, which will be more expensive for Amazon to run when a new pricing arrangement takes effect next year. The offer is the latest data point in the AI-freebie race — following yesterday's Software Firms Discount AI reporting and matching Bank of America's plan to double its AI budget next year (per CIO Dive). NEW FUNDING
+At Amazon Accelerate, Amazon gave the merchants that sell on its platform 12 free months of Quick Plus — the AWS AI workplace assistant that normally costs $20/month. Amazon also announced integrations that let sellers use Quick and Claude with Seller Assistant, plus new autonomous-action capabilities. Both products use Anthropic Claude models under the hood, which will be more expensive for Amazon to run when a new pricing arrangement takes effect next year. The offer is the latest data point in the AI-freebie race — following yesterday's Software Firms Discount AI reporting and matching Bank of America's plan to double its AI budget next year (per CIO Dive). FUNDING
 
 <!-- graph:start -->
 ## Connections

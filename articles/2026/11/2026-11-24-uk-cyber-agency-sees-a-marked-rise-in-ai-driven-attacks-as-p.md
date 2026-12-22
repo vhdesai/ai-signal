@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 - 2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h
 - 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t
-- 2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a
 - 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
+- 2026-10-12-britain-steps-up-national-defences-against-growing-ai-risks
 embedding_id: 2026-11-24-uk-cyber-agency-sees-a-marked-rise-in-ai-driven-attacks-as-p
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The UK's National Cyber Security Centre says that since September it has seen se
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]]
+**Related:** [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-10-12-britain-steps-up-national-defences-against-growing-ai-risks]]
 <!-- graph:end -->

@@ -26,8 +26,7 @@ related_article_ids:
 - 2026-09-06-mistral-reportedly-closes-3b-round-with-samsung-nvidia-and-s
 - 2026-09-10-mistral-valued-at-21b-after-3b-round-asml-maintains-400m-sta
 - 2026-09-10-mistral-partners-with-cloudera-on-sovereign-enterprise-ai-ne
-- 2026-04-03-mistral-ai-secured-830m-in-its-first-ever-debt-financing-bnp
-- 2026-03-30-mistral-ai-secures-830m-in-debt-to-build-13-800-gpu-paris-da
+- 2026-10-02-mistral-hits-24b-valuation-and-opens-up-an-ai-safety-tool
 embedding_id: 2026-09-08-mistral-raises-3b-at-24b-valuation-in-a-samsung-led-series-d
 event_name: ''
 ---
@@ -41,5 +40,5 @@ Mistral closed €3 billion (~$3.5 billion) led by Samsung Electronics, with the
 
 **Entities:** [[Mistral]] · [[Samsung]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-06-mistral-reportedly-closes-3b-round-with-samsung-nvidia-and-s]] · [[2026-09-10-mistral-valued-at-21b-after-3b-round-asml-maintains-400m-sta]] · [[2026-09-10-mistral-partners-with-cloudera-on-sovereign-enterprise-ai-ne]] · [[2026-04-03-mistral-ai-secured-830m-in-its-first-ever-debt-financing-bnp]] · [[2026-03-30-mistral-ai-secures-830m-in-debt-to-build-13-800-gpu-paris-da]]
+**Related:** [[2026-09-06-mistral-reportedly-closes-3b-round-with-samsung-nvidia-and-s]] · [[2026-09-10-mistral-valued-at-21b-after-3b-round-asml-maintains-400m-sta]] · [[2026-09-10-mistral-partners-with-cloudera-on-sovereign-enterprise-ai-ne]] · [[2026-10-02-mistral-hits-24b-valuation-and-opens-up-an-ai-safety-tool]]
 <!-- graph:end -->

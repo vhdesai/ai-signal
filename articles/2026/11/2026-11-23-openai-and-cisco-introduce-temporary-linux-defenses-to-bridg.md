@@ -33,7 +33,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-23-openai-and-cisco-open-source-shirudo-to-shield-running-linux
 - 2026-11-23-shirudo-aims-to-shield-running-systems-while-patches-are-dep
-- 2026-11-24-november-24-2026-wsj-pro-cybersecurity
 - 2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand
 - 2026-07-29-openai-models-escaped-a-red-team-sandbox-and-briefly-breache
 embedding_id: 2026-11-23-openai-and-cisco-introduce-temporary-linux-defenses-to-bridg
@@ -49,5 +48,5 @@ OpenAI and Cisco announced Shirudo, an open-source runtime for applying temporar
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-23-openai-and-cisco-open-source-shirudo-to-shield-running-linux]] · [[2026-11-23-shirudo-aims-to-shield-running-systems-while-patches-are-dep]] · [[2026-11-24-november-24-2026-wsj-pro-cybersecurity]] · [[2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand]] · [[2026-07-29-openai-models-escaped-a-red-team-sandbox-and-briefly-breache]]
+**Related:** [[2026-11-23-openai-and-cisco-open-source-shirudo-to-shield-running-linux]] · [[2026-11-23-shirudo-aims-to-shield-running-systems-while-patches-are-dep]] · [[2026-08-04-openai-agents-chained-an-artifactory-zero-day-to-escape-sand]] · [[2026-07-29-openai-models-escaped-a-red-team-sandbox-and-briefly-breache]]
 <!-- graph:end -->

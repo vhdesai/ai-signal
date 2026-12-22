@@ -19,8 +19,9 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant
-related_article_ids: []
+canonical_article_id: 2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe
+related_article_ids:
+- 2026-09-02-google-ships-gemini-3-8-flash-and-gates-its-cyber-variant-be
 embedding_id: 2026-09-02-google-releases-gemini-3-8-flash-and-gates-its-cyber-variant
 event_name: ''
 ---
@@ -34,5 +35,6 @@ Google introduced Gemini 3.8 Flash, citing gains in software engineering, agenti
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Canonical:** [[2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant]]
+**Canonical:** [[2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe]]
+**Related:** [[2026-09-02-google-ships-gemini-3-8-flash-and-gates-its-cyber-variant-be]]
 <!-- graph:end -->

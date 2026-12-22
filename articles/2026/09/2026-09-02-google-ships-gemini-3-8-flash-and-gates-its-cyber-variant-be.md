@@ -23,8 +23,9 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant
-related_article_ids: []
+canonical_article_id: 2026-09-02-google-releases-gemini-3-8-flash-and-gates-its-cyber-variant
+related_article_ids:
+- 2026-09-03-google-ships-gemini-3-8-flash-and-a-restricted-gemini-3-8-fl
 embedding_id: 2026-09-02-google-ships-gemini-3-8-flash-and-gates-its-cyber-variant-be
 event_name: ''
 ---
@@ -38,5 +39,6 @@ Google DeepMind released Gemini 3.8 Flash alongside Gemini 3.8 Flash Cyber, desc
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]] · [[Snowflake]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant]]
+**Canonical:** [[2026-09-02-google-releases-gemini-3-8-flash-and-gates-its-cyber-variant]]
+**Related:** [[2026-09-03-google-ships-gemini-3-8-flash-and-a-restricted-gemini-3-8-fl]]
 <!-- graph:end -->

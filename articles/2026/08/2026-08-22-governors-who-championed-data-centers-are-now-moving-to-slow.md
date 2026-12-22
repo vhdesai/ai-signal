@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli
 - 2026-08-19-the-great-bipartisan-data-center-smackdown-has-begun
 - 2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati
 - 2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue
@@ -35,5 +36,5 @@ Politicians who courted AI data-center investment—including Pennsylvania’s S
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-19-the-great-bipartisan-data-center-smackdown-has-begun]] · [[2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati]] · [[2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue]]
+**Related:** [[2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli]] · [[2026-08-19-the-great-bipartisan-data-center-smackdown-has-begun]] · [[2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati]] · [[2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue]]
 <!-- graph:end -->

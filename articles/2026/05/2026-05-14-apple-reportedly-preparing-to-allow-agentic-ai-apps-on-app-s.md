@@ -24,8 +24,8 @@ related_article_ids:
 - event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-app-store-and-agent-policy
 - 2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea
 - 2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si
+- 2026-12-07-apple-weighs-a-dedicated-app-store-for-ai-agents-as-siri-goe
 - 2026-12-06-apple-has-discussed-an-app-store-for-ai-agents
-- 2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents
 embedding_id: 2026-05-14-apple-reportedly-preparing-to-allow-agentic-ai-apps-on-app-s
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Apple reportedly preparing to allow agentic AI apps on App Store — Engadget, M
 
 **Entities:** [[Apple]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-app-store-and-agent-policy]] · [[2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea]] · [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents]] · [[2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents]]
+**Related:** [[event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-app-store-and-agent-policy]] · [[2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea]] · [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-12-07-apple-weighs-a-dedicated-app-store-for-ai-agents-as-siri-goe]] · [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents]]
 <!-- graph:end -->

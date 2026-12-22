@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-12-05-huang-s-house-transcript-i-do-not-recall-138-times-as-commit
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 - 2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel
-- 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
+- 2026-11-12-huang-agrees-to-testify-before-congress-as-democrats-open-pr
 embedding_id: 2026-12-05-house-releases-jensen-huang-testimony-transcript-i-do-not-re
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The transcript of Nvidia CEO Jensen Huang's closed-door testimony to the House F
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-05-huang-s-house-transcript-i-do-not-recall-138-times-as-commit]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]]
+**Related:** [[2026-12-05-huang-s-house-transcript-i-do-not-recall-138-times-as-commit]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-02-nvidia-s-huang-testifies-for-nearly-12-hours-general-counsel]] · [[2026-11-12-huang-agrees-to-testify-before-congress-as-democrats-open-pr]]
 <!-- graph:end -->

@@ -20,8 +20,7 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth
-related_article_ids:
-- 2026-11-09-third-party-traffic-study-points-to-renewed-chatgpt-growth
+related_article_ids: []
 embedding_id: 2026-11-09-chatgpt-s-traffic-rebounds-as-it-holds-more-than-81-of-chatb
 event_name: ''
 ---
@@ -36,5 +35,4 @@ A Graphite study of Similarweb data finds ChatGPT accounts for more than 81% of 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
 **Canonical:** [[2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth]]
-**Related:** [[2026-11-09-third-party-traffic-study-points-to-renewed-chatgpt-growth]]
 <!-- graph:end -->

@@ -8,7 +8,7 @@ url_canonical: https://www.marktechpost.com/
 url_status: broken
 digest_source: digests\raw\2026-05-25_071611_Inbox_Daily AI News Digest – May 25,
   2026.md
-content_hash: 8a5f759f4626be36581904ec4663dbda40fb51d4b44c513ae01bb226498540d7
+content_hash: a1083336a4f12b055660aba6be8083b7ca9ffa1d359e16ae1f13f004b8f82e41
 normalized_title_hash: 6371780d62c60cdd
 canonical_url_hash: df49ec7b07c297a4
 tags: []
@@ -26,7 +26,7 @@ event_name: ''
 
 # StepFun ships StepAudio 2.5 Realtime, a roleplay-tuned voice rival to GPT-realtime
 
-Chinese lab StepFun released an end-to-end realtime voice model that pairs paralinguistic comprehension (tone and prosody) with roleplay-specific RLHF. The model is positioned as a direct competitor to GPT-realtime, with low-latency speech-in/speech-out and explicit handling of vocal expression alongside semantic content. TRENDING RESEARCH
+Chinese lab StepFun released an end-to-end realtime voice model that pairs paralinguistic comprehension (tone and prosody) with roleplay-specific RLHF. The model is positioned as a direct competitor to GPT-realtime, with low-latency speech-in/speech-out and explicit handling of vocal expression alongside semantic content.
 
 <!-- graph:start -->
 ## Connections

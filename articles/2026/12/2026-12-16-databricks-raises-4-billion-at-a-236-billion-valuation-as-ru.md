@@ -22,7 +22,8 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai
-related_article_ids: []
+related_article_ids:
+- 2026-12-16-databricks-raises-4b-at-a-236b-valuation-as-its-revenue-run
 embedding_id: 2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ru
 event_name: ''
 ---
@@ -37,4 +38,5 @@ Databricks raised $4 billion in a round led by TPG and co-led by Clearlake, J.P.
 **Entities:** [[Databricks]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
 **Canonical:** [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai]]
+**Related:** [[2026-12-16-databricks-raises-4b-at-a-236b-valuation-as-its-revenue-run]]
 <!-- graph:end -->

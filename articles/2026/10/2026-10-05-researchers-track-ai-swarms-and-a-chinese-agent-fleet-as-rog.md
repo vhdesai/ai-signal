@@ -23,14 +23,13 @@ themes:
 - policy-regulation
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-10-05-researchers-track-a-chinese-ai-agent-fleet-likely-running-on
 related_article_ids:
 - 2026-10-05-researchers-track-a-chinese-agent-fleet-on-tencent-infrastru
 - 2026-05-14-a-paper-from-researchers-at-harvard-mit-stanford-cmu-northea
 - 2026-09-05-openai-acknowledges-it-did-not-disclose-an-agent-swarm-that
 - 2026-06-02-turncoat-ai-agents-emerge-as-the-new-inside-hackers
-- 2026-08-31-independent-analysts-escalate-their-reading-of-the-openai-hu
 embedding_id: 2026-10-05-researchers-track-ai-swarms-and-a-chinese-agent-fleet-as-rog
 event_name: ''
 ---
@@ -44,5 +43,6 @@ WSJ Pro Cybersecurity reports that "swarm chasers" have found about 19,000 messa
 
 **Entities:** [[Alibaba]] · [[OpenAI]] · [[Tencent]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-10-05-researchers-track-a-chinese-agent-fleet-on-tencent-infrastru]] · [[2026-05-14-a-paper-from-researchers-at-harvard-mit-stanford-cmu-northea]] · [[2026-09-05-openai-acknowledges-it-did-not-disclose-an-agent-swarm-that]] · [[2026-06-02-turncoat-ai-agents-emerge-as-the-new-inside-hackers]] · [[2026-08-31-independent-analysts-escalate-their-reading-of-the-openai-hu]]
+**Canonical:** [[2026-10-05-researchers-track-a-chinese-ai-agent-fleet-likely-running-on]]
+**Related:** [[2026-10-05-researchers-track-a-chinese-agent-fleet-on-tencent-infrastru]] · [[2026-05-14-a-paper-from-researchers-at-harvard-mit-stanford-cmu-northea]] · [[2026-09-05-openai-acknowledges-it-did-not-disclose-an-agent-swarm-that]] · [[2026-06-02-turncoat-ai-agents-emerge-as-the-new-inside-hackers]]
 <!-- graph:end -->

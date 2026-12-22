@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-replit-acquires-cline-its-largest-deal-to-date
+- 2026-12-16-replit-acquires-open-source-coding-agent-cline-in-its-larges
 - 2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into
 - 2026-05-14-cline-releases-open-source-agent-runtime-sdk-powering-its-cl
 - 2026-05-26-replit-closes-400m-round-at-9b-valuation-as-ai-coding-wars-i
-- 2026-05-18-startuphub-ai-s-2026-ranking-of-the-top-20-coding-agents-con
 embedding_id: 2026-12-16-replit-acquires-cline-its-largest-acquisition-to-date
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Replit acquired the open-source coding agent Cline (15M+ downloads, 100k+ daily 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-12-16-replit-acquires-cline-its-largest-deal-to-date]] · [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into]] · [[2026-05-14-cline-releases-open-source-agent-runtime-sdk-powering-its-cl]] · [[2026-05-26-replit-closes-400m-round-at-9b-valuation-as-ai-coding-wars-i]] · [[2026-05-18-startuphub-ai-s-2026-ranking-of-the-top-20-coding-agents-con]]
+**Related:** [[2026-12-16-replit-acquires-cline-its-largest-deal-to-date]] · [[2026-12-16-replit-acquires-open-source-coding-agent-cline-in-its-larges]] · [[2026-12-16-replit-buys-cline-as-anthropic-and-arm-extend-ai-agents-into]] · [[2026-05-14-cline-releases-open-source-agent-runtime-sdk-powering-its-cl]] · [[2026-05-26-replit-closes-400m-round-at-9b-valuation-as-ai-coding-wars-i]]
 <!-- graph:end -->

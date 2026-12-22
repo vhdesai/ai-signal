@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-mit-s-worldparticle-points-toward-a-general-purpose-learned
+- 2026-11-09-mit-s-worldparticle-simulates-sand-fluids-and-proteins-with
 - 2026-11-09-single-ai-model-simulates-the-behavior-of-many-substances-fr
 - 2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins
 - 2026-11-09-mit-s-worldparticle-explores-a-unified-architecture-for-phys
@@ -38,5 +39,5 @@ WorldParticle breaks any material into particles and uses a neural network to pr
 
 **Entities:** [[Meta]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-09-mit-s-worldparticle-points-toward-a-general-purpose-learned]] · [[2026-11-09-single-ai-model-simulates-the-behavior-of-many-substances-fr]] · [[2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins]] · [[2026-11-09-mit-s-worldparticle-explores-a-unified-architecture-for-phys]]
+**Related:** [[2026-11-09-mit-s-worldparticle-points-toward-a-general-purpose-learned]] · [[2026-11-09-mit-s-worldparticle-simulates-sand-fluids-and-proteins-with]] · [[2026-11-09-single-ai-model-simulates-the-behavior-of-many-substances-fr]] · [[2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins]] · [[2026-11-09-mit-s-worldparticle-explores-a-unified-architecture-for-phys]]
 <!-- graph:end -->

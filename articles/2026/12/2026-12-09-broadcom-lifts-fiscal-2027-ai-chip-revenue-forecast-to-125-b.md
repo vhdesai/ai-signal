@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs
 - 2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo
 - 2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai
+- 2026-12-10-broadcom-revenue-nearly-doubles-as-ai-demand-exceeds-our-abi
 - 2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui
-- 2026-12-10-broadcom-raises-its-fy2027-ai-revenue-outlook-to-125b-its-gu
 embedding_id: 2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Broadcom raised its fiscal 2027 AI semiconductor revenue forecast to $125 billio
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs]] · [[2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]] · [[2026-12-10-broadcom-raises-its-fy2027-ai-revenue-outlook-to-125b-its-gu]]
+**Related:** [[2026-12-09-broadcom-s-ai-chip-revenue-jumps-245-to-22-3b-as-it-designs]] · [[2026-12-09-broadcom-s-ai-chip-revenue-rises-245-to-22-3b-fy27-ai-outloo]] · [[2026-09-03-broadcom-projects-ai-chip-revenue-to-double-in-2027-and-agai]] · [[2026-12-10-broadcom-revenue-nearly-doubles-as-ai-demand-exceeds-our-abi]] · [[2026-09-03-broadcom-s-custom-ai-chip-revenue-surges-221-to-16-7b-q4-gui]]
 <!-- graph:end -->

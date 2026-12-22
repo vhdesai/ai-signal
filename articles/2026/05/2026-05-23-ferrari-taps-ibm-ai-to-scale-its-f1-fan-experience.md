@@ -2,7 +2,7 @@
 article_id: 2026-05-23-ferrari-taps-ibm-ai-to-scale-its-f1-fan-experience
 title: Ferrari taps IBM AI to scale its F1 fan experience
 date: '2026-05-23'
-source: 'Source: TechCrunch'
+source: TechCrunch
 url_original: null
 url_canonical: null
 url_status: missing

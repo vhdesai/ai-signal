@@ -31,8 +31,8 @@ related_article_ids:
 - 2026-11-20-house-report-pushes-us-companies-off-chinese-open-weight-mod
 - 2026-11-20-cursor-reportedly-weighs-phasing-out-chinese-developed-ai-mo
 - 2026-11-20-house-report-maps-us-reliance-on-chinese-open-models-as-a-to
-- 2026-11-20-november-20-2026-unite-ai
 - 2026-08-31-openai-cuts-off-cursor-after-spacex-s-60-billion-takeover
+- 2026-11-19-washington-s-china-ai-scrutiny-widens-879-000-chip-approvals
 embedding_id: 2026-11-20-house-report-cursor-maker-exploring-a-phase-out-of-chinese-o
 event_name: ''
 ---
@@ -46,5 +46,5 @@ A joint report from the House Homeland Security and China Select committees says
 
 **Entities:** [[Amazon]] · [[Apple]] · [[Cohere]] · [[Databricks]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-20-house-report-pushes-us-companies-off-chinese-open-weight-mod]] · [[2026-11-20-cursor-reportedly-weighs-phasing-out-chinese-developed-ai-mo]] · [[2026-11-20-house-report-maps-us-reliance-on-chinese-open-models-as-a-to]] · [[2026-11-20-november-20-2026-unite-ai]] · [[2026-08-31-openai-cuts-off-cursor-after-spacex-s-60-billion-takeover]]
+**Related:** [[2026-11-20-house-report-pushes-us-companies-off-chinese-open-weight-mod]] · [[2026-11-20-cursor-reportedly-weighs-phasing-out-chinese-developed-ai-mo]] · [[2026-11-20-house-report-maps-us-reliance-on-chinese-open-models-as-a-to]] · [[2026-08-31-openai-cuts-off-cursor-after-spacex-s-60-billion-takeover]] · [[2026-11-19-washington-s-china-ai-scrutiny-widens-879-000-chip-approvals]]
 <!-- graph:end -->

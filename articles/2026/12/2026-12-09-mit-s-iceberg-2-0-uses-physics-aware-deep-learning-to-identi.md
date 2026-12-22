@@ -20,9 +20,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-mit-models-identify-unknown-molecules-and-shrink-networks-fo
 - 2026-12-09-mit-s-iceberg-2-0-identifies-unknown-molecules-from-mass-spe
 - 2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials
-- 2026-05-22-mit-technology-review-ai-in-science-is-shifting-from-special
 embedding_id: 2026-12-09-mit-s-iceberg-2-0-uses-physics-aware-deep-learning-to-identi
 event_name: ''
 ---
@@ -35,5 +35,5 @@ MIT researchers developed ICEBERG 2.0, a deep-learning model that uses knowledge
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-09-mit-s-iceberg-2-0-identifies-unknown-molecules-from-mass-spe]] · [[2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials]] · [[2026-05-22-mit-technology-review-ai-in-science-is-shifting-from-special]]
+**Related:** [[2026-12-09-mit-models-identify-unknown-molecules-and-shrink-networks-fo]] · [[2026-12-09-mit-s-iceberg-2-0-identifies-unknown-molecules-from-mass-spe]] · [[2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials]]
 <!-- graph:end -->

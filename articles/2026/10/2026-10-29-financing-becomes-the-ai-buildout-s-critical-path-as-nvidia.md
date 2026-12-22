@@ -28,8 +28,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch
+- 2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par
 - 2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l
-- 2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin
 embedding_id: 2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Nvidia is in talks to give Nscale billions of dollars in credit guarantees for a
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch]] · [[2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l]] · [[2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin]]
+**Related:** [[2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch]] · [[2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par]] · [[2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l]]
 <!-- graph:end -->

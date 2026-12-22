@@ -20,10 +20,14 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com
+dedupe_status: canonical
+canonical_article_id: null
 related_article_ids:
 - 2026-09-21-amazon-blocks-meta-s-muse-agent-opening-a-platform-control-f
+- 2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss
+- 2026-09-20-amazon-cuts-off-meta-s-muse-agent-from-shopping-on-amazon-co
+- 2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
+- 2026-09-21-amazon-blocks-meta-s-muse-ai-agent-from-shopping-the-amazon
 embedding_id: 2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
 event_name: ''
 ---
@@ -37,6 +41,5 @@ Amazon began serving Muse users a blocking notice on the night of September 20, 
 
 **Entities:** [[Amazon]] · [[Meta]] · [[Perplexity]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com]]
-**Related:** [[2026-09-21-amazon-blocks-meta-s-muse-agent-opening-a-platform-control-f]]
+**Related:** [[2026-09-21-amazon-blocks-meta-s-muse-agent-opening-a-platform-control-f]] · [[2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss]] · [[2026-09-20-amazon-cuts-off-meta-s-muse-agent-from-shopping-on-amazon-co]] · [[2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]] · [[2026-09-21-amazon-blocks-meta-s-muse-ai-agent-from-shopping-the-amazon]]
 <!-- graph:end -->

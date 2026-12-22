@@ -17,12 +17,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
-- 2026-11-12-consumer-and-small-business-agents-start-spending-money-meta
-- 2026-09-03-meta-offers-95-token-discounts-to-users-who-share-muse-spark
+dedupe_status: duplicate
+canonical_article_id: 2026-11-12-meta-s-muse-agent-can-now-phone-us-businesses-for-paying-use
+related_article_ids: []
 embedding_id: 2026-11-12-new-meta-expands-muse-s-business-calling-capability-to-paid
 event_name: ''
 ---
@@ -36,5 +33,5 @@ Meta's Muse can now place calls to U.S. businesses for paid subscribers, followi
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]] · [[2026-11-12-consumer-and-small-business-agents-start-spending-money-meta]] · [[2026-09-03-meta-offers-95-token-discounts-to-users-who-share-muse-spark]]
+**Canonical:** [[2026-11-12-meta-s-muse-agent-can-now-phone-us-businesses-for-paying-use]]
 <!-- graph:end -->

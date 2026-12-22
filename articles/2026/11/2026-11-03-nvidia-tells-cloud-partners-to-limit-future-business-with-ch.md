@@ -22,11 +22,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-03-nvidia-tells-cloud-partners-to-sell-at-least-51-of-capacity
 - 2026-11-02-nvidia-tells-some-cloud-customers-to-cut-their-exposure-to-c
 - 2026-09-13-nvidia-s-growing-dependence-on-a-handful-of-ai-customers
+- 2026-12-18-nvidia-proposes-keeping-ownership-of-its-servers-outside-the
 - 2026-12-17-nvidia-pitches-revenue-sharing-terms-to-cloud-providers-outs
-- 2026-09-13-nvidia-s-customer-concentration-reaches-a-new-high
-- 2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates
 embedding_id: 2026-11-03-nvidia-tells-cloud-partners-to-limit-future-business-with-ch
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Nvidia has verbally told data-center and cloud partners that future contracts sh
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-11-02-nvidia-tells-some-cloud-customers-to-cut-their-exposure-to-c]] · [[2026-09-13-nvidia-s-growing-dependence-on-a-handful-of-ai-customers]] · [[2026-12-17-nvidia-pitches-revenue-sharing-terms-to-cloud-providers-outs]] · [[2026-09-13-nvidia-s-customer-concentration-reaches-a-new-high]] · [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates]]
+**Related:** [[2026-11-03-nvidia-tells-cloud-partners-to-sell-at-least-51-of-capacity]] · [[2026-11-02-nvidia-tells-some-cloud-customers-to-cut-their-exposure-to-c]] · [[2026-09-13-nvidia-s-growing-dependence-on-a-handful-of-ai-customers]] · [[2026-12-18-nvidia-proposes-keeping-ownership-of-its-servers-outside-the]] · [[2026-12-17-nvidia-pitches-revenue-sharing-terms-to-cloud-providers-outs]]
 <!-- graph:end -->

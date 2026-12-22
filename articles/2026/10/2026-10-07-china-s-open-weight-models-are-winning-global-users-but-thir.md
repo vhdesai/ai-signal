@@ -20,12 +20,9 @@ themes:
 - company-storylines
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-07-scmp-reports-china-s-open-ai-models-are-winning-global-users
-- 2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr
-- 2026-07-18-kimi-k3-intensifies-the-open-weight-challenge-to-u-s-frontie
+dedupe_status: duplicate
+canonical_article_id: 2026-10-07-china-s-open-ai-models-are-winning-global-users-but-value-ca
+related_article_ids: []
 embedding_id: 2026-10-07-china-s-open-weight-models-are-winning-global-users-but-thir
 event_name: ''
 ---
@@ -39,5 +36,5 @@ SCMP reports that Chinese open-weight models from DeepSeek, Moonshot, Alibaba, a
 
 **Entities:** [[Alibaba]] · [[DeepSeek]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-07-scmp-reports-china-s-open-ai-models-are-winning-global-users]] · [[2026-07-29-moonshot-ai-closes-3-5b-round-as-open-weight-china-models-dr]] · [[2026-07-18-kimi-k3-intensifies-the-open-weight-challenge-to-u-s-frontie]]
+**Canonical:** [[2026-10-07-china-s-open-ai-models-are-winning-global-users-but-value-ca]]
 <!-- graph:end -->

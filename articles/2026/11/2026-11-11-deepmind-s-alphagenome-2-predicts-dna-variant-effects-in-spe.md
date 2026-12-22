@@ -19,7 +19,8 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-11-11-alphagenome-2-adds-cell-specific-predictions-for-genetic-res
-related_article_ids: []
+related_article_ids:
+- 2026-11-11-google-deepmind-releases-alphagenome-2-to-predict-dna-varian
 embedding_id: 2026-11-11-deepmind-s-alphagenome-2-predicts-dna-variant-effects-in-spe
 event_name: ''
 ---
@@ -34,4 +35,5 @@ AlphaGenome 2 predicts how DNA variants affect gene activity in specific cell ty
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-11-11-alphagenome-2-adds-cell-specific-predictions-for-genetic-res]]
+**Related:** [[2026-11-11-google-deepmind-releases-alphagenome-2-to-predict-dna-varian]]
 <!-- graph:end -->

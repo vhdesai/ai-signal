@@ -29,11 +29,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-08-27-subject-daily-ai-news-digest-august-27-2026
 - 2026-09-11-senator-josh-hawley-formally-opens-senate-investigation-into
 - 2026-08-25-hugging-face-revenue-jumps-50-to-150m-annualized
 - 2026-08-29-the-hugging-face-hack-s-chilling-postmortem
 - 2026-08-29-nvidia-agrees-to-acquire-hugging-face-for-12-9-billion
+- 2026-08-28-hugging-face-s-answer-to-dystopian-humanoid-robots
 embedding_id: 2026-08-25-hugging-face-revenue-jumps-50-to-150m-annualized-alabama-pro
 event_name: ''
 ---
@@ -47,5 +47,5 @@ Hugging Face’s annualized revenue jumped 50% to $150 million. Separately, Alab
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[DeepSeek]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-08-27-subject-daily-ai-news-digest-august-27-2026]] · [[2026-09-11-senator-josh-hawley-formally-opens-senate-investigation-into]] · [[2026-08-25-hugging-face-revenue-jumps-50-to-150m-annualized]] · [[2026-08-29-the-hugging-face-hack-s-chilling-postmortem]] · [[2026-08-29-nvidia-agrees-to-acquire-hugging-face-for-12-9-billion]]
+**Related:** [[2026-09-11-senator-josh-hawley-formally-opens-senate-investigation-into]] · [[2026-08-25-hugging-face-revenue-jumps-50-to-150m-annualized]] · [[2026-08-29-the-hugging-face-hack-s-chilling-postmortem]] · [[2026-08-29-nvidia-agrees-to-acquire-hugging-face-for-12-9-billion]] · [[2026-08-28-hugging-face-s-answer-to-dystopian-humanoid-robots]]
 <!-- graph:end -->

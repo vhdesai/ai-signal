@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c
+- 2026-11-10-adobe-goes-all-in-on-agents-at-max-and-opens-creative-cloud
 - 2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v
 - 2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini-ca
-- 2026-11-09-november-10-2026-techcrunch
-- 2026-09-09-the-information-openai-blocks-adobe-and-others-from-advertis
+- 2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete
 embedding_id: 2026-06-19-adobe-embeds-firefly-creative-agent-into-chatgpt-claude-and
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Adobe's AI "Creative Agent" now lets users invoke it from third-party assistants
 
 **Entities:** [[Adobe]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c]] · [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini-ca]] · [[2026-11-09-november-10-2026-techcrunch]] · [[2026-09-09-the-information-openai-blocks-adobe-and-others-from-advertis]]
+**Related:** [[2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c]] · [[2026-11-10-adobe-goes-all-in-on-agents-at-max-and-opens-creative-cloud]] · [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-11-10-adobe-launches-an-mcp-server-so-chatgpt-claude-and-gemini-ca]] · [[2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete]]
 <!-- graph:end -->

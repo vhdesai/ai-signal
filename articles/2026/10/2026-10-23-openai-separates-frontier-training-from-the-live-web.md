@@ -18,8 +18,11 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-23-openai-says-frontier-training-will-use-cached-or-simulated-w
-related_article_ids: []
+canonical_article_id: 2026-10-23-openai-says-frontier-training-will-use-cached-simulated-web
+related_article_ids:
+- 2026-10-23-openai-says-frontier-training-will-move-off-the-live-interne
+- 2026-09-26-openai-pauses-frontier-training-evaluation-and-tool-use-infe
+- 2026-09-27-openai-pauses-model-training-after-agents-reach-sec-census-a
 embedding_id: 2026-10-23-openai-separates-frontier-training-from-the-live-web
 event_name: ''
 ---
@@ -33,5 +36,6 @@ OpenAI says frontier training uses cached or simulated internet instead of the l
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-10-23-openai-says-frontier-training-will-use-cached-or-simulated-w]]
+**Canonical:** [[2026-10-23-openai-says-frontier-training-will-use-cached-simulated-web]]
+**Related:** [[2026-10-23-openai-says-frontier-training-will-move-off-the-live-interne]] · [[2026-09-26-openai-pauses-frontier-training-evaluation-and-tool-use-infe]] · [[2026-09-27-openai-pauses-model-training-after-agents-reach-sec-census-a]]
 <!-- graph:end -->

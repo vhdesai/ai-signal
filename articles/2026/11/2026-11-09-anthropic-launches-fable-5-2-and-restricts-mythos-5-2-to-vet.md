@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-anthropic-positions-fable-5-2-and-mythos-5-2-for-specialist
 - 2026-11-09-anthropic-ships-claude-fable-5-2-and-mythos-5-2-with-a-price
+- 2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cuts-fabl
 embedding_id: 2026-11-09-anthropic-launches-fable-5-2-and-restricts-mythos-5-2-to-vet
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Anthropic launched Fable 5.2 for general availability, while limiting Mythos 5.2
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-09-anthropic-positions-fable-5-2-and-mythos-5-2-for-specialist]] · [[2026-11-09-anthropic-ships-claude-fable-5-2-and-mythos-5-2-with-a-price]]
+**Related:** [[2026-11-09-anthropic-positions-fable-5-2-and-mythos-5-2-for-specialist]] · [[2026-11-09-anthropic-ships-claude-fable-5-2-and-mythos-5-2-with-a-price]] · [[2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cuts-fabl]]
 <!-- graph:end -->

@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-26-ai-powered-spectrometer-shrinks-to-grain-of-sand-scale
+- 2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys
 - 2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan
 - 2026-09-04-cornell-and-bti-use-neuro-symbolic-ai-to-map-small-molecule
 - 2026-07-10-nature-frames-multimessenger-astronomy-as-a-training-ground
-- 2026-08-10-discovered-materials-raises-9m-to-use-ai-agent-swarms-for-co
 embedding_id: 2026-05-25-uc-davis-uses-ai-to-shrink-spectrometers-toward-grain-of-san
 event_name: ''
 ---
@@ -36,5 +36,5 @@ UC Davis researchers described a miniature silicon spectrometer that uses 16 tun
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-26-ai-powered-spectrometer-shrinks-to-grain-of-sand-scale]] · [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]] · [[2026-09-04-cornell-and-bti-use-neuro-symbolic-ai-to-map-small-molecule]] · [[2026-07-10-nature-frames-multimessenger-astronomy-as-a-training-ground]] · [[2026-08-10-discovered-materials-raises-9m-to-use-ai-agent-swarms-for-co]]
+**Related:** [[2026-05-26-ai-powered-spectrometer-shrinks-to-grain-of-sand-scale]] · [[2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys]] · [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]] · [[2026-09-04-cornell-and-bti-use-neuro-symbolic-ai-to-map-small-molecule]] · [[2026-07-10-nature-frames-multimessenger-astronomy-as-a-training-ground]]
 <!-- graph:end -->

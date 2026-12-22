@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-25-perplexity-trains-its-computer-use-agent-on-its-own-failures
 - 2026-06-18-perplexity-launches-brain-a-self-improving-memory-system-for
+- 2026-12-17-perplexity-open-sources-hydra-1-flash-a-321b-multi-agent-res
 - 2026-09-02-perplexity-adds-hybrid-compute-so-agents-can-keep-sensitive
-- 2026-06-25-agent-reliability-and-verification-dominate-this-week-s-arxi
 embedding_id: 2026-09-25-perplexity-trains-its-computer-agent-on-real-mistakes-with-h
 event_name: ''
 ---
@@ -38,5 +38,5 @@ MarkTechPost reported that Perplexity is training its computer-use agent on real
 
 **Entities:** [[Perplexity]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-09-25-perplexity-trains-its-computer-use-agent-on-its-own-failures]] · [[2026-06-18-perplexity-launches-brain-a-self-improving-memory-system-for]] · [[2026-09-02-perplexity-adds-hybrid-compute-so-agents-can-keep-sensitive]] · [[2026-06-25-agent-reliability-and-verification-dominate-this-week-s-arxi]]
+**Related:** [[2026-09-25-perplexity-trains-its-computer-use-agent-on-its-own-failures]] · [[2026-06-18-perplexity-launches-brain-a-self-improving-memory-system-for]] · [[2026-12-17-perplexity-open-sources-hydra-1-flash-a-321b-multi-agent-res]] · [[2026-09-02-perplexity-adds-hybrid-compute-so-agents-can-keep-sensitive]]
 <!-- graph:end -->

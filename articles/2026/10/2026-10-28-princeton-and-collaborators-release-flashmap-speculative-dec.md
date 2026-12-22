@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-28-flashmap-reports-up-to-6-14x-lossless-decoding-speedup-on-qw
 - 2026-10-24-cognition-details-devin-vulnerability-remediation-across-plu
 - 2026-09-25-liquid-ai-brings-speculative-decoding-to-vision-language-mod
 - 2026-09-13-princeton-researcher-proposes-the-recurrent-looped-transform
 - 2026-08-10-meta-ai-research-details-the-distillation-and-quantization-s
-- 2026-05-12-meta-stanford-propose-fast-byte-latent-transformer-50-infere
 embedding_id: 2026-10-28-princeton-and-collaborators-release-flashmap-speculative-dec
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MarkTechPost reports FlashMap from Polymathic AI, Princeton, and collaborators p
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-24-cognition-details-devin-vulnerability-remediation-across-plu]] · [[2026-09-25-liquid-ai-brings-speculative-decoding-to-vision-language-mod]] · [[2026-09-13-princeton-researcher-proposes-the-recurrent-looped-transform]] · [[2026-08-10-meta-ai-research-details-the-distillation-and-quantization-s]] · [[2026-05-12-meta-stanford-propose-fast-byte-latent-transformer-50-infere]]
+**Related:** [[2026-10-28-flashmap-reports-up-to-6-14x-lossless-decoding-speedup-on-qw]] · [[2026-10-24-cognition-details-devin-vulnerability-remediation-across-plu]] · [[2026-09-25-liquid-ai-brings-speculative-decoding-to-vision-language-mod]] · [[2026-09-13-princeton-researcher-proposes-the-recurrent-looped-transform]] · [[2026-08-10-meta-ai-research-details-the-distillation-and-quantization-s]]
 <!-- graph:end -->

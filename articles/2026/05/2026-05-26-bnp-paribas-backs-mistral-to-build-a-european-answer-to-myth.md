@@ -3,14 +3,14 @@ article_id: 2026-05-26-bnp-paribas-backs-mistral-to-build-a-european-answer-to-m
 title: BNP Paribas backs Mistral to build a European answer to Mythos
 date: '2026-05-26'
 source: The Next Web
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://thenextweb.com/news/bnp-paribas-mistral-mythos-rival-sovereign-ai
+url_canonical: https://thenextweb.com/news/bnp-paribas-mistral-mythos-rival-sovereign-ai
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: aee6927555b417855f2263c2aeedffbccd788ec983fa25db9fc42d2b93ead180
 normalized_title_hash: ccaaed8f464a0e64
-canonical_url_hash: ''
+canonical_url_hash: 04fa8983600aa78e
 tags: []
 entities:
 - Anthropic

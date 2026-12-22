@@ -19,10 +19,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-08-staff-at-the-us-ai-safety-center-now-report-to-the-white-hou
+- 2026-11-08-ap-staff-at-the-us-ai-safety-center-now-report-to-the-white
 - 2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi
 - 2026-05-27-white-house-delays-ai-cybersecurity-executive-order-hhs-embe
-- 2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy
 embedding_id: 2026-12-11-white-house-weighs-an-industry-funded-ai-safety-institute
 event_name: ''
 ---
@@ -35,5 +34,5 @@ The White House is weighing a new industry-backed AI safety group, Politico repo
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-08-staff-at-the-us-ai-safety-center-now-report-to-the-white-hou]] · [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]] · [[2026-05-27-white-house-delays-ai-cybersecurity-executive-order-hhs-embe]] · [[2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy]]
+**Related:** [[2026-11-08-ap-staff-at-the-us-ai-safety-center-now-report-to-the-white]] · [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]] · [[2026-05-27-white-house-delays-ai-cybersecurity-executive-order-hhs-embe]]
 <!-- graph:end -->

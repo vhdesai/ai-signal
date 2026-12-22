@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi
 - 2026-12-10-runlayer-raises-90-million-for-ai-agent-security-with-backin
+- 2026-09-19-vals-raises-40m-series-a-led-by-a16z-to-build-independent-ai
+- 2026-09-28-viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuatio
 - 2026-06-25-patronus-ai-raises-50m-series-b-to-stress-test-ai-agents
-- 2026-06-30-agentic-ai-startup-kapture-cx-raises-10m-led-by-bajaj-finser
-- 2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b
 embedding_id: 2026-06-30-agentic-security-startup-straiker-announced-a-64m-series-a-l
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Agentic-security startup Straiker announced a $64M Series A — led by Marathon 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi]] · [[2026-12-10-runlayer-raises-90-million-for-ai-agent-security-with-backin]] · [[2026-06-25-patronus-ai-raises-50m-series-b-to-stress-test-ai-agents]] · [[2026-06-30-agentic-ai-startup-kapture-cx-raises-10m-led-by-bajaj-finser]] · [[2026-05-29-salesforce-spotlights-agentforce-as-snowflake-makes-6b-aws-b]]
+**Related:** [[2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi]] · [[2026-12-10-runlayer-raises-90-million-for-ai-agent-security-with-backin]] · [[2026-09-19-vals-raises-40m-series-a-led-by-a16z-to-build-independent-ai]] · [[2026-09-28-viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuatio]] · [[2026-06-25-patronus-ai-raises-50m-series-b-to-stress-test-ai-agents]]
 <!-- graph:end -->

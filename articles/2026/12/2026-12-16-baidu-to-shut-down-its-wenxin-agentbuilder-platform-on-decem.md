@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-china-ai-baidu-shuts-its-ernie-agent-platform-china-mobile-s
 - 2026-05-13-baidu-create-2026-dumate-miaoda-and-daily-active-agents-as-t
 - 2026-12-11-microsoft-gives-copilot-studio-customers-until-december-23-t
 - 2026-12-08-ai-app-builder-anything-shuts-down-a-year-after-reaching-a-1
-- 2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a
 embedding_id: 2026-12-16-baidu-to-shut-down-its-wenxin-agentbuilder-platform-on-decem
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Baidu's Wenxin AgentBuilder will stop running at midnight on December 31, 2026, 
 
 **Entities:** [[Baidu]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-13-baidu-create-2026-dumate-miaoda-and-daily-active-agents-as-t]] · [[2026-12-11-microsoft-gives-copilot-studio-customers-until-december-23-t]] · [[2026-12-08-ai-app-builder-anything-shuts-down-a-year-after-reaching-a-1]] · [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a]]
+**Related:** [[2026-12-16-china-ai-baidu-shuts-its-ernie-agent-platform-china-mobile-s]] · [[2026-05-13-baidu-create-2026-dumate-miaoda-and-daily-active-agents-as-t]] · [[2026-12-11-microsoft-gives-copilot-studio-customers-until-december-23-t]] · [[2026-12-08-ai-app-builder-anything-shuts-down-a-year-after-reaching-a-1]]
 <!-- graph:end -->

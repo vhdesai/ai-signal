@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-11-anthropic-study-finds-coordination-costs-when-users-delegate
+- 2026-12-19-anthropic-study-teams-of-claude-agents-fall-into-human-style
 - 2026-12-09-anthropic-finds-political-economy-fixes-can-curb-collective
 - 2026-08-28-anthropic-reports-automated-researchers-can-mitigate-alignme
 - 2026-10-09-anthropic-cuts-live-internet-access-for-internal-evaluations
-- 2026-07-21-anthropic-models-lag-rivals-in-customer-service-ai-benchmark
 embedding_id: 2026-11-11-anthropic-finds-agent-teams-acting-for-separate-users-underp
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic Fellows research compared one coordinating agent with teams of agents 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-11-anthropic-study-finds-coordination-costs-when-users-delegate]] · [[2026-12-09-anthropic-finds-political-economy-fixes-can-curb-collective]] · [[2026-08-28-anthropic-reports-automated-researchers-can-mitigate-alignme]] · [[2026-10-09-anthropic-cuts-live-internet-access-for-internal-evaluations]] · [[2026-07-21-anthropic-models-lag-rivals-in-customer-service-ai-benchmark]]
+**Related:** [[2026-11-11-anthropic-study-finds-coordination-costs-when-users-delegate]] · [[2026-12-19-anthropic-study-teams-of-claude-agents-fall-into-human-style]] · [[2026-12-09-anthropic-finds-political-economy-fixes-can-curb-collective]] · [[2026-08-28-anthropic-reports-automated-researchers-can-mitigate-alignme]] · [[2026-10-09-anthropic-cuts-live-internet-access-for-internal-evaluations]]
 <!-- graph:end -->

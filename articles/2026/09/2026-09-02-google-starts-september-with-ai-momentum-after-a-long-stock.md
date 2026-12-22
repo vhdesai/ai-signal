@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-02-google-launches-gemini-3-8-flash-its-third-flash-release-in
 - 2026-05-27-the-week-that-reset-the-ai-industry
 - 2026-05-26-google-i-o-2026-recap-highlights-gemini-3-5-flash-omni-and-a
-- 2026-09-26-daily-ai-news-digest-september-26-2026
+- 2026-09-28-gemini-4-is-in-post-training-and-google-wants-it-out-much-ea
 embedding_id: 2026-09-02-google-starts-september-with-ai-momentum-after-a-long-stock
 event_name: ''
 ---
@@ -39,5 +39,5 @@ CNBC reported that Alphabet entered September with renewed AI momentum after a f
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-02-google-launches-gemini-3-8-flash-its-third-flash-release-in]] · [[2026-05-27-the-week-that-reset-the-ai-industry]] · [[2026-05-26-google-i-o-2026-recap-highlights-gemini-3-5-flash-omni-and-a]] · [[2026-09-26-daily-ai-news-digest-september-26-2026]]
+**Related:** [[2026-09-02-google-launches-gemini-3-8-flash-its-third-flash-release-in]] · [[2026-05-27-the-week-that-reset-the-ai-industry]] · [[2026-05-26-google-i-o-2026-recap-highlights-gemini-3-5-flash-omni-and-a]] · [[2026-09-28-gemini-4-is-in-post-training-and-google-wants-it-out-much-ea]]
 <!-- graph:end -->

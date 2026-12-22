@@ -19,8 +19,10 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
-related_article_ids: []
+canonical_article_id: 2026-12-12-openai-posts-12-manuscripts-claiming-proofs-of-the-extended
+related_article_ids:
+- 2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof
+- 2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
 embedding_id: 2026-12-12-openai-publishes-12-manuscripts-claiming-proofs-of-the-abc-c
 event_name: ''
 ---
@@ -34,5 +36,6 @@ OpenAI added 12 math manuscripts, with Lean formalizations, to its public math r
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
+**Canonical:** [[2026-12-12-openai-posts-12-manuscripts-claiming-proofs-of-the-extended]]
+**Related:** [[2026-12-14-follow-up-mathematicians-weigh-openai-s-12-ai-written-proof]] · [[2026-12-14-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
 <!-- graph:end -->

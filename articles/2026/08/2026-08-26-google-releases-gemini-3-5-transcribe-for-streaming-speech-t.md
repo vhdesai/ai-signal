@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-27_084528_Inbox_Fw Daily AI News Digest – August
   27, 2026.md
-content_hash: 99566c5c321c0815089057a52e333fa61bb489b500895772b3716f6b721039fd
+content_hash: be00a595d8c5c58f8ed4e59e34d727a5323079559d0230ab8c3208dc20567073
 normalized_title_hash: 3bad2370f693335d
 canonical_url_hash: ''
 tags:
@@ -28,7 +28,7 @@ event_name: ''
 
 # Google Releases Gemini 3.5 Transcribe for Streaming Speech-to-Text
 
-Gemini 3.5 Transcribe auto-detects 85+ languages, learns custom vocabulary, and reliably captures alphanumeric strings. It removes filler words and resolves self-corrections. Governance note: because the model edits disfluencies, compliance and legal workflows should retain original audio as the system of record. Engadget → AI Safety & Policy BREAKING SECURITY
+Gemini 3.5 Transcribe auto-detects 85+ languages, learns custom vocabulary, and reliably captures alphanumeric strings. It removes filler words and resolves self-corrections. Governance note: because the model edits disfluencies, compliance and legal workflows should retain original audio as the system of record. Engadget → AI Safety & Policy SECURITY
 
 <!-- graph:start -->
 ## Connections

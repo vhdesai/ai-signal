@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-nemesiis-fallout-widens-90-gov-sites-backdoored-as-attackers
 - 2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f
+- 2026-12-12-microsoft-attackers-used-the-artex-ai-framework-to-exploit-a
 - 2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic
 - 2026-11-16-separate-google-and-fbi-linked-reports-show-different-paths
-- 2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart
-- 2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in
 embedding_id: 2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Attackers used Artex, an open-source agentic offensive framework, to exploit CVE
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f]] · [[2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic]] · [[2026-11-16-separate-google-and-fbi-linked-reports-show-different-paths]] · [[2026-12-14-new-ai-assisted-hacking-wave-hits-nasa-and-the-energy-depart]] · [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in]]
+**Related:** [[2026-12-14-nemesiis-fallout-widens-90-gov-sites-backdoored-as-attackers]] · [[2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f]] · [[2026-12-12-microsoft-attackers-used-the-artex-ai-framework-to-exploit-a]] · [[2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic]] · [[2026-11-16-separate-google-and-fbi-linked-reports-show-different-paths]]
 <!-- graph:end -->

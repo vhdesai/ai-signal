@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-28_103358_Inbox_Fw Daily AI News Digest – August
   28, 2026.md
-content_hash: e64ffa85c8c965b55ddc7d1bea8bbcee39d767a726b9824b9eb660af7fe69bf7
+content_hash: 3f51c7858f2b13331797bc99cdce884aa7184ff19e6a0f1f12cd9934384b84fe
 normalized_title_hash: 3f3d35c019563e24
 canonical_url_hash: ''
 tags:
@@ -27,7 +27,7 @@ event_name: ''
 
 # Google AI Mode Adds Flight Tracking and In-Chat Hotel Booking
 
-Flight price tracking, rewards-points comparison, and in-chat hotel booking. Moves AI Mode from information retrieval to transaction execution. A template for how agentic search captures booking intent. TechCrunch → AI Safety & Policy BREAKING SECURITY
+Flight price tracking, rewards-points comparison, and in-chat hotel booking. Moves AI Mode from information retrieval to transaction execution. A template for how agentic search captures booking intent. TechCrunch → AI Safety & Policy SECURITY
 
 <!-- graph:start -->
 ## Connections

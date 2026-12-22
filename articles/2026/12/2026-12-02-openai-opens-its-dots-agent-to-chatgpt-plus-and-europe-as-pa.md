@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-08-25-openai-details-chatgpt-work-agent-strategy-cites-20-million
 - 2026-07-29-chatgpt-nears-1-billion-weekly-active-users
 - 2026-12-08-openai-gives-chatgpt-dots-their-own-dotmail-email-addresses
-- 2026-09-30-openai-dev-day-dots-agents-gpt-6-1-sol-chatgpt-space-and-a-5
 embedding_id: 2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Dots, OpenAI's agent with its own virtual computer and more than 10,000 plugins 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and]] · [[2026-08-25-openai-details-chatgpt-work-agent-strategy-cites-20-million]] · [[2026-07-29-chatgpt-nears-1-billion-weekly-active-users]] · [[2026-12-08-openai-gives-chatgpt-dots-their-own-dotmail-email-addresses]] · [[2026-09-30-openai-dev-day-dots-agents-gpt-6-1-sol-chatgpt-space-and-a-5]]
+**Related:** [[2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and]] · [[2026-08-25-openai-details-chatgpt-work-agent-strategy-cites-20-million]] · [[2026-07-29-chatgpt-nears-1-billion-weekly-active-users]] · [[2026-12-08-openai-gives-chatgpt-dots-their-own-dotmail-email-addresses]]
 <!-- graph:end -->

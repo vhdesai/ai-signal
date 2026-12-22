@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model
 - 2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned
 - 2026-10-12-uk-regains-pre-release-access-to-openai-and-anthropic-models
-- 2026-09-09-anthropic-withheld-claude-mythos-5-1-from-the-uk-ai-security
+- 2026-07-05-the-us-is-negotiating-voluntary-standards-with-openai-google
 embedding_id: 2026-09-24-white-house-asks-openai-and-anthropic-to-withhold-new-models
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The Office of the National Cyber Director asked OpenAI and Anthropic not to give
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model]] · [[2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned]] · [[2026-10-12-uk-regains-pre-release-access-to-openai-and-anthropic-models]] · [[2026-09-09-anthropic-withheld-claude-mythos-5-1-from-the-uk-ai-security]]
+**Related:** [[2026-09-25-white-house-tells-openai-and-anthropic-to-withhold-new-model]] · [[2026-05-20-white-house-briefs-openai-anthropic-reflection-ai-on-planned]] · [[2026-10-12-uk-regains-pre-release-access-to-openai-and-anthropic-models]] · [[2026-07-05-the-us-is-negotiating-voluntary-standards-with-openai-google]]
 <!-- graph:end -->

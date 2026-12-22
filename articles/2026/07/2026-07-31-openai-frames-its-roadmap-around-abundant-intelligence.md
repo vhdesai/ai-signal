@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-07-31-openai-lays-out-abundant-intelligence-full-stack-strategy
 - 2026-07-31-openai-lays-out-building-abundant-intelligence-full-stack-st
 - 2026-09-23-openai-blog-focused-on-new-models-and-evaluation-principles
-- 2026-10-31-directly-scanned-blogs-and-publications-openai-news-and-rss
+- 2026-10-23-openai-details-how-it-scaled-storage-for-chatgpt-at-billion
 embedding_id: 2026-07-31-openai-frames-its-roadmap-around-abundant-intelligence
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI published a strategy essay describing a full-stack approach to making adv
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-01-openai-published-a-strategy-essay-describing-a-full-stack-ap]] · [[2026-07-31-openai-lays-out-abundant-intelligence-full-stack-strategy]] · [[2026-07-31-openai-lays-out-building-abundant-intelligence-full-stack-st]] · [[2026-09-23-openai-blog-focused-on-new-models-and-evaluation-principles]] · [[2026-10-31-directly-scanned-blogs-and-publications-openai-news-and-rss]]
+**Related:** [[2026-08-01-openai-published-a-strategy-essay-describing-a-full-stack-ap]] · [[2026-07-31-openai-lays-out-abundant-intelligence-full-stack-strategy]] · [[2026-07-31-openai-lays-out-building-abundant-intelligence-full-stack-st]] · [[2026-09-23-openai-blog-focused-on-new-models-and-evaluation-principles]] · [[2026-10-23-openai-details-how-it-scaled-storage-for-chatgpt-at-billion]]
 <!-- graph:end -->

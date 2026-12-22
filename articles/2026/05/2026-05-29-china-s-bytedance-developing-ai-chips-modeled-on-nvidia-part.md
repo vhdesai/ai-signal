@@ -3,14 +3,14 @@ article_id: 2026-05-29-china-s-bytedance-developing-ai-chips-modeled-on-nvidia-p
 title: China's ByteDance developing AI chips modeled on Nvidia partner Groq
 date: '2026-05-29'
 source: The Information
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.theinformation.com/search?utf8=%E2%9C%93&query=bytedance-developing-ai-chips-like-groq
+url_canonical: https://www.theinformation.com/search?utf8=%E2%9C%93&query=bytedance-developing-ai-chips-like-groq
+url_status: found
 digest_source: digests\raw\2026-05-29_075712_Inbox_Daily AI News Digest –– May 29,
   2026.md
 content_hash: a02f715b296cbffddc51e3409e8ce2fc5d2a3d9b09cb3ed5c367413c30c32bce
 normalized_title_hash: e964466d315113e6
-canonical_url_hash: ''
+canonical_url_hash: 824ceef44c53b9dc
 tags:
 - New
 entities:

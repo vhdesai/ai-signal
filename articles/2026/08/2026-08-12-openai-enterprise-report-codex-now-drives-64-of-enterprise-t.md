@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-13_101657_Inbox_Fw Daily AI News Digest - August
   13, 2026.md
-content_hash: 205b52d2af021670a593e4319640bdeb9c1b7eb997019cda04ac7cfd8ddc6400
+content_hash: e3ef352f44af336d2c596a42b4afdfa5998ac6399aaece44198d7e575cbd3801
 normalized_title_hash: 82fb71a26e312046
 canonical_url_hash: ''
 tags: []
@@ -30,7 +30,7 @@ event_name: ''
 
 # OpenAI Enterprise Report: Codex Now Drives 64% of Enterprise Tokens
 
-OpenAI published usage data showing frontier firms generate 8.3× more output tokens per active user than typical enterprises (up from 2.6×). Codex accounts for 64% of combined enterprise token volume. The shape of the data is the story: enterprise AI consumption is migrating from interactive assistants to autonomous agents doing sustained background work, generating enormous token volumes without direct human interaction. This migration changes both cost modeling (token bills scale with agent runtime, not headcount) and governance requirements (autonomous work needs audit trails, containment, and rollback). Engineering and finance leaders should revisit AI budget assumptions in light of the gap between “typical” and “frontier” enterprise usage. OpenAI NEW ON-DEVICE AI
+OpenAI published usage data showing frontier firms generate 8.3× more output tokens per active user than typical enterprises (up from 2.6×). Codex accounts for 64% of combined enterprise token volume. The shape of the data is the story: enterprise AI consumption is migrating from interactive assistants to autonomous agents doing sustained background work, generating enormous token volumes without direct human interaction. This migration changes both cost modeling (token bills scale with agent runtime, not headcount) and governance requirements (autonomous work needs audit trails, containment, and rollback). Engineering and finance leaders should revisit AI budget assumptions in light of the gap between “typical” and “frontier” enterprise usage. OpenAI ON-DEVICE AI
 
 <!-- graph:start -->
 ## Connections

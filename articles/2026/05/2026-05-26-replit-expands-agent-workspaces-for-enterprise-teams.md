@@ -2,7 +2,7 @@
 article_id: 2026-05-26-replit-expands-agent-workspaces-for-enterprise-teams
 title: Replit Expands Agent Workspaces for Enterprise Teams
 date: '2026-05-26'
-source: 'Source: Replit Blog'
+source: Replit Blog
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-04-23-cursor-and-replit-push-deeper-agentic-coding-workflows
 - 2026-11-18-replit-makes-fabric-and-teams-integrations-generally-availab
 - 2026-04-20-openai-april-18-2026-openai-expanded-codex-with-new-desktop
-- 2026-09-26-cursor-s-ai-bots-gain-security-flaw-detection-and-bad-deploy
 - 2026-05-18-startuphub-ai-s-2026-ranking-of-the-top-20-coding-agents-con
+- 2026-09-26-cursor-s-ai-bots-gain-security-flaw-detection-and-bad-deploy
 embedding_id: 2026-05-26-replit-expands-agent-workspaces-for-enterprise-teams
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Replit pushed an update extending its Agent product to multi-user enterprise wor
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-23-cursor-and-replit-push-deeper-agentic-coding-workflows]] · [[2026-11-18-replit-makes-fabric-and-teams-integrations-generally-availab]] · [[2026-04-20-openai-april-18-2026-openai-expanded-codex-with-new-desktop]] · [[2026-09-26-cursor-s-ai-bots-gain-security-flaw-detection-and-bad-deploy]] · [[2026-05-18-startuphub-ai-s-2026-ranking-of-the-top-20-coding-agents-con]]
+**Related:** [[2026-04-23-cursor-and-replit-push-deeper-agentic-coding-workflows]] · [[2026-11-18-replit-makes-fabric-and-teams-integrations-generally-availab]] · [[2026-04-20-openai-april-18-2026-openai-expanded-codex-with-new-desktop]] · [[2026-05-18-startuphub-ai-s-2026-ranking-of-the-top-20-coding-agents-con]] · [[2026-09-26-cursor-s-ai-bots-gain-security-flaw-detection-and-bad-deploy]]
 <!-- graph:end -->

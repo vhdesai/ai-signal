@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-07-20-tsmc-accelerates-arizona-buildout-to-capture-the-ai-megatren
 - 2026-11-14-asian-governments-emphasize-continuity-in-nvidia-infrastruct
 - 2026-08-10-tsmc-july-revenue-rises-about-45-year-over-year-on-sustained
+- 2026-10-15-tsmc-posts-record-profit-on-robust-ai-chip-demand
 - 2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian
-- 2026-08-10-tsmc-july-revenue-surges-roughly-45-year-over-year-on-ai-chi
 embedding_id: 2026-07-29-tsmc-gradually-resumes-japan-operations-after-earthquake
 event_name: ''
 ---
@@ -41,5 +41,5 @@ TSMC said it is gradually resuming operations at its Kumamoto, Japan, plant afte
 
 **Entities:** [[TSMC]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-07-20-tsmc-accelerates-arizona-buildout-to-capture-the-ai-megatren]] · [[2026-11-14-asian-governments-emphasize-continuity-in-nvidia-infrastruct]] · [[2026-08-10-tsmc-july-revenue-rises-about-45-year-over-year-on-sustained]] · [[2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian]] · [[2026-08-10-tsmc-july-revenue-surges-roughly-45-year-over-year-on-ai-chi]]
+**Related:** [[2026-07-20-tsmc-accelerates-arizona-buildout-to-capture-the-ai-megatren]] · [[2026-11-14-asian-governments-emphasize-continuity-in-nvidia-infrastruct]] · [[2026-08-10-tsmc-july-revenue-rises-about-45-year-over-year-on-sustained]] · [[2026-10-15-tsmc-posts-record-profit-on-robust-ai-chip-demand]] · [[2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian]]
 <!-- graph:end -->

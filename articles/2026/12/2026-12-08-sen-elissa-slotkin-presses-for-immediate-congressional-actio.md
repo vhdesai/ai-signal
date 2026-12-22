@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center
 - 2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio
+- 2026-09-14-senator-ossoff-calls-for-federal-inspectors-inside-frontier
 - 2026-08-10-sanders-calls-for-a-pause-in-frontier-ai-development
 - 2026-05-08-hot-behind-washington-s-ai-safety-pivot-what-changed-and-why
 embedding_id: 2026-12-08-sen-elissa-slotkin-presses-for-immediate-congressional-actio
@@ -37,5 +38,5 @@ Sen. Elissa Slotkin said at an Axios News Shapers event Tuesday that she will fo
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center]] · [[2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio]] · [[2026-08-10-sanders-calls-for-a-pause-in-frontier-ai-development]] · [[2026-05-08-hot-behind-washington-s-ai-safety-pivot-what-changed-and-why]]
+**Related:** [[2026-12-07-sen-slotkin-calls-for-a-pause-on-frontier-ai-new-data-center]] · [[2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio]] · [[2026-09-14-senator-ossoff-calls-for-federal-inspectors-inside-frontier]] · [[2026-08-10-sanders-calls-for-a-pause-in-frontier-ai-development]] · [[2026-05-08-hot-behind-washington-s-ai-safety-pivot-what-changed-and-why]]
 <!-- graph:end -->

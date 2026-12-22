@@ -25,11 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-23-amazon-rehiring-laid-off-workers-for-ai-and-cloud-roles
 - 2026-05-18-aws-ceo-pushes-back-on-ai-job-apocalypse-warnings
 - 2026-07-12-welcome-to-the-era-of-the-forever-layoff
 - 2026-07-23-amazon-shuts-ai-agent-research-lab-during-agi-layoffs
 - 2026-05-15-amazon-workers-reportedly-fabricating-ai-tasks-to-meet-inter
-- 2026-05-28-amazon-kills-internal-ai-leaderboard-after-employees-gamed-i
 embedding_id: 2026-09-23-amazon-rehires-laid-off-workers-for-ai-and-cloud-roles-as-bi
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Quartz, Business Insider, and Benzinga report Amazon has begun rehiring previous
 
 **Entities:** [[Amazon]] · [[Meta]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-18-aws-ceo-pushes-back-on-ai-job-apocalypse-warnings]] · [[2026-07-12-welcome-to-the-era-of-the-forever-layoff]] · [[2026-07-23-amazon-shuts-ai-agent-research-lab-during-agi-layoffs]] · [[2026-05-15-amazon-workers-reportedly-fabricating-ai-tasks-to-meet-inter]] · [[2026-05-28-amazon-kills-internal-ai-leaderboard-after-employees-gamed-i]]
+**Related:** [[2026-09-23-amazon-rehiring-laid-off-workers-for-ai-and-cloud-roles]] · [[2026-05-18-aws-ceo-pushes-back-on-ai-job-apocalypse-warnings]] · [[2026-07-12-welcome-to-the-era-of-the-forever-layoff]] · [[2026-07-23-amazon-shuts-ai-agent-research-lab-during-agi-layoffs]] · [[2026-05-15-amazon-workers-reportedly-fabricating-ai-tasks-to-meet-inter]]
 <!-- graph:end -->

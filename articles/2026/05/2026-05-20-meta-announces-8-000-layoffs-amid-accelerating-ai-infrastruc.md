@@ -3,14 +3,14 @@ article_id: 2026-05-20-meta-announces-8-000-layoffs-amid-accelerating-ai-infrast
 title: Meta announces 8,000 layoffs amid accelerating AI infrastructure spending
 date: '2026-05-20'
 source: Forbes  · Meta
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.forbes.com/sites/danrunkevicius/2026/05/20/meta-layoffs-signal-ai-bill-is-coming-due/
+url_canonical: https://www.forbes.com/sites/danrunkevicius/2026/05/20/meta-layoffs-signal-ai-bill-is-coming-due/
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 0ac49f98111eed1a81904bf370ebfe3104340d541f174cd80f941a7df4d1a225
 normalized_title_hash: 4877fe252e56c4e8
-canonical_url_hash: ''
+canonical_url_hash: b62451b8c2225513
 tags:
 - Hot
 entities:

@@ -21,8 +21,9 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-23-openai-says-frontier-training-will-use-cached-or-simulated-w
-related_article_ids: []
+canonical_article_id: 2026-10-23-openai-says-frontier-training-will-move-off-the-live-interne
+related_article_ids:
+- 2026-10-23-openai-separates-frontier-training-from-the-live-web
 embedding_id: 2026-10-23-openai-says-frontier-training-will-use-cached-simulated-web
 event_name: ''
 ---
@@ -36,5 +37,6 @@ TechCrunch reports OpenAI said it will stop training frontier models directly on
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-10-23-openai-says-frontier-training-will-use-cached-or-simulated-w]]
+**Canonical:** [[2026-10-23-openai-says-frontier-training-will-move-off-the-live-interne]]
+**Related:** [[2026-10-23-openai-separates-frontier-training-from-the-live-web]]
 <!-- graph:end -->

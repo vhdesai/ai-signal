@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i
+- 2026-12-21-carnegie-mellon-fights-a-suspected-ai-driven-cyberattack-duk
 - 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 - 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
-- 2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d
 embedding_id: 2026-12-20-carnegie-mellon-takes-networks-offline-after-a-suspected-ai
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Carnegie Mellon University told its campus it believes it is facing an AI-based 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]]
+**Related:** [[2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i]] · [[2026-12-21-carnegie-mellon-fights-a-suspected-ai-driven-cyberattack-duk]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]]
 <!-- graph:end -->

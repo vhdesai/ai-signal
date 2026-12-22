@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-19-google-research-s-model-specializer-an-agent-system-that-fin
 - 2026-12-18-google-research-previews-model-specializer-an-agent-that-fin
+- 2026-12-20-google-research-s-model-specializer-lets-domain-experts-fine
 - 2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti
-- 2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu
 embedding_id: 2026-12-19-google-research-s-model-specializer-agents-that-fine-tune-an
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Model Specializer is an experimental multi-agent system that checks a domain exp
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-19-google-research-s-model-specializer-an-agent-system-that-fin]] · [[2026-12-18-google-research-previews-model-specializer-an-agent-that-fin]] · [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]] · [[2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu]]
+**Related:** [[2026-12-19-google-research-s-model-specializer-an-agent-system-that-fin]] · [[2026-12-18-google-research-previews-model-specializer-an-agent-that-fin]] · [[2026-12-20-google-research-s-model-specializer-lets-domain-experts-fine]] · [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]]
 <!-- graph:end -->

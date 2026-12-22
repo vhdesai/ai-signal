@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-stanford-review-of-52-studies-how-students-use-ai-determines
 - 2026-05-26-princeton-ai-lab-recaps-physical-foundations-of-intelligent
 - 2026-04-06-collaborative-work-from-carnegie-mellon-and-cornell-introduc
+- 2026-10-11-neuroscience-ai-research-maps-how-the-brain-processes-spoken
 - 2026-09-01-princeton-expands-institutional-support-for-ai-and-data-scie
-- 2026-05-13-ai-speech-analysis-everyday-ums-pauses-and-word-finding-diff
-- 2026-03-28-mit-researchers-published-findings-on-a-new-training-approac
 embedding_id: 2026-11-05-princeton-researchers-train-ai-to-learn-language-the-way-chi
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Princeton researchers studied language learning by training models on children's
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-26-princeton-ai-lab-recaps-physical-foundations-of-intelligent]] · [[2026-04-06-collaborative-work-from-carnegie-mellon-and-cornell-introduc]] · [[2026-09-01-princeton-expands-institutional-support-for-ai-and-data-scie]] · [[2026-05-13-ai-speech-analysis-everyday-ums-pauses-and-word-finding-diff]] · [[2026-03-28-mit-researchers-published-findings-on-a-new-training-approac]]
+**Related:** [[2026-11-09-stanford-review-of-52-studies-how-students-use-ai-determines]] · [[2026-05-26-princeton-ai-lab-recaps-physical-foundations-of-intelligent]] · [[2026-04-06-collaborative-work-from-carnegie-mellon-and-cornell-introduc]] · [[2026-10-11-neuroscience-ai-research-maps-how-the-brain-processes-spoken]] · [[2026-09-01-princeton-expands-institutional-support-for-ai-and-data-scie]]
 <!-- graph:end -->

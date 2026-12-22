@@ -27,6 +27,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-minimax-says-its-2-74-trillion-parameter-m4-on-huawei-ascend
 - 2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho
 - 2026-04-16-deepseek-s-v4-model-is-targeting-a-late-april-launch-with-ap
 - 2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m
@@ -43,5 +44,5 @@ MiniMax's M4 is a multimodal mixture-of-experts model with 2.74 trillion total p
 
 **Entities:** [[Alibaba]] · [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho]] · [[2026-04-16-deepseek-s-v4-model-is-targeting-a-late-april-launch-with-ap]] · [[2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m]]
+**Related:** [[2026-12-07-minimax-says-its-2-74-trillion-parameter-m4-on-huawei-ascend]] · [[2026-12-04-alibaba-s-qwen4-and-minimax-s-2-74-trillion-parameter-m4-sho]] · [[2026-04-16-deepseek-s-v4-model-is-targeting-a-late-april-launch-with-ap]] · [[2026-07-08-china-s-minimax-plans-a-2-7-trillion-parameter-open-weight-m]]
 <!-- graph:end -->

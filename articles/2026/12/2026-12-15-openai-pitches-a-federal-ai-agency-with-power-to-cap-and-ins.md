@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 - 2026-07-26-openai-presses-the-white-house-to-fast-track-frontier-model
+- 2026-12-15-openai-asks-washington-for-new-federal-and-global-ai-agencie
 - 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
-- 2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai
 embedding_id: 2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Sam Altman and Greg Brockman met lawmakers and administration officials in Washi
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-07-26-openai-presses-the-white-house-to-fast-track-frontier-model]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]] · [[2026-12-16-openai-proposes-a-us-agency-with-power-to-pause-advanced-ai]]
+**Related:** [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-07-26-openai-presses-the-white-house-to-fast-track-frontier-model]] · [[2026-12-15-openai-asks-washington-for-new-federal-and-global-ai-agencie]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]]
 <!-- graph:end -->

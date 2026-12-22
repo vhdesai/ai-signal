@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou
 - 2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f
-- 2026-12-01-bankrupt-character-ai-s-proposed-asset-sale-scheduled-for-au
-- 2026-12-01-december-1-2026-reuters
 - 2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch
+- 2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat
+- 2026-10-13-character-ai-files-for-chapter-11-after-legal-regulatory-and
 embedding_id: 2026-12-01-bankrupt-character-ai-poised-to-sell-user-data-for-10m-to-an
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The once-$1B+ company's data on 21M US accounts, including 2.1M teens, is set to
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou]] · [[2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f]] · [[2026-12-01-bankrupt-character-ai-s-proposed-asset-sale-scheduled-for-au]] · [[2026-12-01-december-1-2026-reuters]] · [[2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch]]
+**Related:** [[2026-12-01-bankrupt-character-ai-poised-to-sell-data-from-21m-u-s-accou]] · [[2026-12-01-bankrupt-character-ai-moves-toward-a-10m-sale-of-user-data-f]] · [[2026-10-13-character-ai-files-for-bankruptcy-five-years-after-launch]] · [[2026-12-01-legal-pressure-mounts-on-consumer-ai-character-ai-s-user-dat]] · [[2026-10-13-character-ai-files-for-chapter-11-after-legal-regulatory-and]]
 <!-- graph:end -->

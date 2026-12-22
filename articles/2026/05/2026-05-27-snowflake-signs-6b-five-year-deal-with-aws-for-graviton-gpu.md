@@ -3,14 +3,14 @@ article_id: 2026-05-27-snowflake-signs-6b-five-year-deal-with-aws-for-graviton-g
 title: Snowflake Signs $6B Five-Year Deal with AWS for Graviton + GPU Compute Hot
 date: '2026-05-27'
 source: TechCrunch  / CNBC  / WSJ
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/2026/05/27/in-more-good-news-for-amazon-snowflake-signs-6b-deal-with-aws-for-ai-cpu-chips/
+url_canonical: https://techcrunch.com/2026/05/27/in-more-good-news-for-amazon-snowflake-signs-6b-deal-with-aws-for-ai-cpu-chips/
+url_status: found
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: 66c3b0e481bc225341095ea38eda9aabeb321853bbbdbb5436a435dba764379b
 normalized_title_hash: 37411808969557ac
-canonical_url_hash: ''
+canonical_url_hash: 6c8689e3261715b6
 tags: []
 entities:
 - Amazon

@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases
 - 2026-12-13-google-deepmind-s-alphafold-kinome-maps-154-million-kinase-p
+- 2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-the-cell-s-s
 - 2026-12-13-marktechpost-breaks-down-alphafold-kinome-deepmind-s-model-f
 - 2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele
-- 2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells
 embedding_id: 2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AlphaFold Kinome is built on AlphaFold 3. It predicts which kinases switch on sp
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases]] · [[2026-12-13-google-deepmind-s-alphafold-kinome-maps-154-million-kinase-p]] · [[2026-12-13-marktechpost-breaks-down-alphafold-kinome-deepmind-s-model-f]] · [[2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele]] · [[2026-12-01-google-deepmind-open-sources-cellgemma-to-predict-how-cells]]
+**Related:** [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases]] · [[2026-12-13-google-deepmind-s-alphafold-kinome-maps-154-million-kinase-p]] · [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-the-cell-s-s]] · [[2026-12-13-marktechpost-breaks-down-alphafold-kinome-deepmind-s-model-f]] · [[2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele]]
 <!-- graph:end -->

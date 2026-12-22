@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-10-01-nvidia-kumo-tabular-open-foundation-models-that-predict-new
 - 2026-06-30-google-introduces-tabfm-a-zero-shot-foundation-model-for-tab
 - 2026-05-04-sap-to-acquire-prior-labs-and-stand-up-a-european-frontier-a
-- 2026-05-04-tabpfn-2-6-matches-the-accuracy-of-a-four-hour-automated-ml
 embedding_id: 2026-12-02-prior-labs-launches-tabpfn-4-a-foundation-model-that-reads-u
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Prior Labs released TabPFN-4, a foundation model for tabular data that handles a
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-15-prior-labs-tabpfn-3-5-beats-a-decade-old-kaggle-winner-with]] · [[2026-10-01-nvidia-kumo-tabular-open-foundation-models-that-predict-new]] · [[2026-06-30-google-introduces-tabfm-a-zero-shot-foundation-model-for-tab]] · [[2026-05-04-sap-to-acquire-prior-labs-and-stand-up-a-european-frontier-a]] · [[2026-05-04-tabpfn-2-6-matches-the-accuracy-of-a-four-hour-automated-ml]]
+**Related:** [[2026-09-15-prior-labs-tabpfn-3-5-beats-a-decade-old-kaggle-winner-with]] · [[2026-10-01-nvidia-kumo-tabular-open-foundation-models-that-predict-new]] · [[2026-06-30-google-introduces-tabfm-a-zero-shot-foundation-model-for-tab]] · [[2026-05-04-sap-to-acquire-prior-labs-and-stand-up-a-european-frontier-a]]
 <!-- graph:end -->

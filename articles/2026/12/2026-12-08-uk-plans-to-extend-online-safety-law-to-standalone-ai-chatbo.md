@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen
+- 2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move
 - 2026-08-31-openai-wants-california-to-strengthen-its-newly-passed-ai-sa
 - 2026-07-25-wsj-investigation-chatbots-coaxed-into-detailed-weapons-inst
 - 2026-03-31-white-house-ai-framework-vs-state-regulations-california-and
-- 2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors
 embedding_id: 2026-12-08-uk-plans-to-extend-online-safety-law-to-standalone-ai-chatbo
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The UK government plans to extend its online safety law to cover standalone AI c
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen]] · [[2026-08-31-openai-wants-california-to-strengthen-its-newly-passed-ai-sa]] · [[2026-07-25-wsj-investigation-chatbots-coaxed-into-detailed-weapons-inst]] · [[2026-03-31-white-house-ai-framework-vs-state-regulations-california-and]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]]
+**Related:** [[2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-and-media-gen]] · [[2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move]] · [[2026-08-31-openai-wants-california-to-strengthen-its-newly-passed-ai-sa]] · [[2026-07-25-wsj-investigation-chatbots-coaxed-into-detailed-weapons-inst]] · [[2026-03-31-white-house-ai-framework-vs-state-regulations-california-and]]
 <!-- graph:end -->

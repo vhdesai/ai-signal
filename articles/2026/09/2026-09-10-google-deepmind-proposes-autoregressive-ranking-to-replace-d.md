@@ -23,8 +23,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-07-apple-compares-diffusion-and-autoregressive-language-model-p
+- 2026-10-07-google-deepmind-launches-embeddinggemma-2-for-multimodal-on
 - 2026-05-22-google-deepmind-ai-driven-formal-proof-search-advances-mathe
-- 2026-05-29-two-speeds-of-learning-a-representation-readout-decompositio
 embedding_id: 2026-09-10-google-deepmind-proposes-autoregressive-ranking-to-replace-d
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google DeepMind, UMass Amherst, and UT Austin researchers published Autoregressi
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-07-apple-compares-diffusion-and-autoregressive-language-model-p]] · [[2026-05-22-google-deepmind-ai-driven-formal-proof-search-advances-mathe]] · [[2026-05-29-two-speeds-of-learning-a-representation-readout-decompositio]]
+**Related:** [[2026-08-07-apple-compares-diffusion-and-autoregressive-language-model-p]] · [[2026-10-07-google-deepmind-launches-embeddinggemma-2-for-multimodal-on]] · [[2026-05-22-google-deepmind-ai-driven-formal-proof-search-advances-mathe]]
 <!-- graph:end -->

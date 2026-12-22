@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-07-google-deepmind-picks-16-environmental-ai-projects-across-as
+- 2026-10-14-google-deepmind-and-google-cloud-open-science-ai-models-to-e
 - 2026-05-19-google-deepmind-publishes-co-scientist-in-nature-multi-agent
 - 2026-04-13-stanford-ai-index-world-ai-compute-grows-3-3-per-year-traini
-- 2026-05-20-google-deepmind-publishes-co-scientist-in-nature
-- 2026-05-21-google-deepmind-establishes-singapore-national-ai-partnershi
 embedding_id: 2026-12-09-google-deepmind-s-first-asia-pacific-ai-for-the-planet-accel
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Sixteen organizations from Google DeepMind's inaugural Asia-Pacific accelerator,
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-19-google-deepmind-publishes-co-scientist-in-nature-multi-agent]] · [[2026-04-13-stanford-ai-index-world-ai-compute-grows-3-3-per-year-traini]] · [[2026-05-20-google-deepmind-publishes-co-scientist-in-nature]] · [[2026-05-21-google-deepmind-establishes-singapore-national-ai-partnershi]]
+**Related:** [[2026-09-07-google-deepmind-picks-16-environmental-ai-projects-across-as]] · [[2026-10-14-google-deepmind-and-google-cloud-open-science-ai-models-to-e]] · [[2026-05-19-google-deepmind-publishes-co-scientist-in-nature-multi-agent]] · [[2026-04-13-stanford-ai-index-world-ai-compute-grows-3-3-per-year-traini]]
 <!-- graph:end -->

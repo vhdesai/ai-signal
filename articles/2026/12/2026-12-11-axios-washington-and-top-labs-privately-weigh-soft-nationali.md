@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-11-washington-and-top-labs-weigh-a-soft-nationalization-of-fron
 - 2026-12-11-security-clearance-hurdles-complicate-talk-of-a-soft-nationa
+- 2026-10-02-grassroots-rebellion-frontier-lab-elite-researchers-push-bac
 - 2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th
-- 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
 - 2026-11-24-axios-reports-growing-internal-concern-over-releasing-fronti
 embedding_id: 2026-12-11-axios-washington-and-top-labs-privately-weigh-soft-nationali
 event_name: ''
@@ -39,5 +39,5 @@ According to Axios's sources, national security officials and leading AI compani
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-11-washington-and-top-labs-weigh-a-soft-nationalization-of-fron]] · [[2026-12-11-security-clearance-hurdles-complicate-talk-of-a-soft-nationa]] · [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-11-24-axios-reports-growing-internal-concern-over-releasing-fronti]]
+**Related:** [[2026-12-11-washington-and-top-labs-weigh-a-soft-nationalization-of-fron]] · [[2026-12-11-security-clearance-hurdles-complicate-talk-of-a-soft-nationa]] · [[2026-10-02-grassroots-rebellion-frontier-lab-elite-researchers-push-bac]] · [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]] · [[2026-11-24-axios-reports-growing-internal-concern-over-releasing-fronti]]
 <!-- graph:end -->

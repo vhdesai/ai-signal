@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t
 - 2026-07-30-beijing-threatens-retaliation-over-u-s-proposal-to-block-chi
 - 2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi
+- 2026-08-04-washington-drafting-ban-on-new-chinese-data-center-component
 embedding_id: 2026-07-29-fcc-bars-import-of-chinese-humanoid-robots-and-grid-connecte
 event_name: ''
 ---
@@ -38,5 +39,5 @@ The Federal Communications Commission released new rules barring the import of C
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-07-29-u-s-bans-new-chinese-humanoid-robots-and-grid-connected-powe]] · [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t]] · [[2026-07-30-beijing-threatens-retaliation-over-u-s-proposal-to-block-chi]] · [[2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi]]
+**Related:** [[2026-07-29-u-s-bans-new-chinese-humanoid-robots-and-grid-connected-powe]] · [[2026-08-30-u-s-builds-barriers-around-drones-and-robots-but-china-has-t]] · [[2026-07-30-beijing-threatens-retaliation-over-u-s-proposal-to-block-chi]] · [[2026-12-01-china-imposes-export-controls-on-advanced-legged-robots-citi]] · [[2026-08-04-washington-drafting-ban-on-new-chinese-data-center-component]]
 <!-- graph:end -->

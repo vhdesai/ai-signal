@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-15-google-deepmind-launches-lyria-4-music-model-with-enterprise
+- 2026-12-15-google-deepmind-s-lyria-4-outlines-a-song-s-structure-before
 embedding_id: 2026-12-15-google-deepmind-launches-lyria-4-music-generation-model
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Lyria 4 plans a song's structure before generating it, can build around a user's
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-15-google-deepmind-launches-lyria-4-music-model-with-enterprise]]
+**Related:** [[2026-12-15-google-deepmind-launches-lyria-4-music-model-with-enterprise]] · [[2026-12-15-google-deepmind-s-lyria-4-outlines-a-song-s-structure-before]]
 <!-- graph:end -->

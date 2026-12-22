@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-31-factory-s-droid-1-0-makes-harness-design-a-cost-lever-for-co
+- 2026-10-31-factory-releases-droid-1-0-a-model-independent-coding-agent
 - 2026-10-31-factory-s-droid-1-0-harness-has-models-write-sandboxed-javas
 - 2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti
-- 2026-09-11-harnessdev-models-are-poor-engineers-of-their-own-agent-scaf
 embedding_id: 2026-10-31-factory-releases-droid-1-0-a-coding-agent-harness-that-works
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Factory's Droid 1.0 makes programmatic tool calling ("script mode") the default 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-10-31-factory-s-droid-1-0-makes-harness-design-a-cost-lever-for-co]] · [[2026-10-31-factory-s-droid-1-0-harness-has-models-write-sandboxed-javas]] · [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]] · [[2026-09-11-harnessdev-models-are-poor-engineers-of-their-own-agent-scaf]]
+**Related:** [[2026-10-31-factory-s-droid-1-0-makes-harness-design-a-cost-lever-for-co]] · [[2026-10-31-factory-releases-droid-1-0-a-model-independent-coding-agent]] · [[2026-10-31-factory-s-droid-1-0-harness-has-models-write-sandboxed-javas]] · [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]]
 <!-- graph:end -->

@@ -19,14 +19,9 @@ themes:
 - company-storylines
 - company-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-10-runlayer-raises-90-million-for-ai-agent-security-with-backin
-- 2026-09-11-jeff-dean-s-stealth-ai-startup-reportedly-raising-at-50b-val
-- 2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation
-- 2026-07-28-hush-security-raises-30m-series-a-for-ai-agent-governance
-- 2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation
+dedupe_status: duplicate
+canonical_article_id: 2026-09-02-hiddenlayer-raises-100m-as-ai-security-spending-accelerates
+related_article_ids: []
 embedding_id: 2026-09-02-trending-hiddenlayer-raises-100m-series-b-as-enterprises-rus
 event_name: ''
 ---
@@ -40,5 +35,5 @@ AI-security startup HiddenLayer closed a $100M Series B led by Delta-v Capital, 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-10-runlayer-raises-90-million-for-ai-agent-security-with-backin]] · [[2026-09-11-jeff-dean-s-stealth-ai-startup-reportedly-raising-at-50b-val]] · [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]] · [[2026-07-28-hush-security-raises-30m-series-a-for-ai-agent-governance]] · [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]]
+**Canonical:** [[2026-09-02-hiddenlayer-raises-100m-as-ai-security-spending-accelerates]]
 <!-- graph:end -->

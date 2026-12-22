@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-11-20-the-ai-trade-cracks-nasdaq-sheds-4-trillion-in-a-week-as-ant
 - 2026-11-01-money-leaves-the-ai-trade-as-financing-becomes-the-build-out
 - 2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market
-- 2026-12-10-dow-drops-nearly-1-600-points-as-nscale-pause-and-rate-hike
+- 2026-10-30-cracks-emerge-in-the-ai-spending-boom-as-nasdaq-falls-2-9
 embedding_id: 2026-11-05-ai-trade-cracks-a-record-2-5-trillion-nasdaq-rout-follows-th
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Stocks reversed sharply on Thursday as fears centered on AI companies: the Nasda
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-20-the-ai-trade-cracks-nasdaq-loses-more-than-4-trillion-in-a-w]] · [[2026-11-20-the-ai-trade-cracks-nasdaq-sheds-4-trillion-in-a-week-as-ant]] · [[2026-11-01-money-leaves-the-ai-trade-as-financing-becomes-the-build-out]] · [[2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market]] · [[2026-12-10-dow-drops-nearly-1-600-points-as-nscale-pause-and-rate-hike]]
+**Related:** [[2026-11-20-the-ai-trade-cracks-nasdaq-loses-more-than-4-trillion-in-a-w]] · [[2026-11-20-the-ai-trade-cracks-nasdaq-sheds-4-trillion-in-a-week-as-ant]] · [[2026-11-01-money-leaves-the-ai-trade-as-financing-becomes-the-build-out]] · [[2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market]] · [[2026-10-30-cracks-emerge-in-the-ai-spending-boom-as-nasdaq-falls-2-9]]
 <!-- graph:end -->

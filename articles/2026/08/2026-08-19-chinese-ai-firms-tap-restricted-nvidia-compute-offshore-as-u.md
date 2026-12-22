@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-19-chinese-ai-firms-tap-restricted-nvidia-compute-overseas-as-u
 - 2026-08-28-trump-administration-working-on-rule-to-curb-china-s-remote
+- 2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f
 - 2026-09-21-scmp-chinese-labs-still-access-frontier-compute-via-cross-bo
 - 2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing
-- 2026-11-19-the-remote-access-rule-bites-moonshot-scraps-a-150-million-i
 embedding_id: 2026-08-19-chinese-ai-firms-tap-restricted-nvidia-compute-offshore-as-u
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Chinese labs including Moonshot AI have accessed restricted Nvidia GB300-class c
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-08-19-chinese-ai-firms-tap-restricted-nvidia-compute-overseas-as-u]] · [[2026-08-28-trump-administration-working-on-rule-to-curb-china-s-remote]] · [[2026-09-21-scmp-chinese-labs-still-access-frontier-compute-via-cross-bo]] · [[2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing]] · [[2026-11-19-the-remote-access-rule-bites-moonshot-scraps-a-150-million-i]]
+**Related:** [[2026-08-19-chinese-ai-firms-tap-restricted-nvidia-compute-overseas-as-u]] · [[2026-08-28-trump-administration-working-on-rule-to-curb-china-s-remote]] · [[2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f]] · [[2026-09-21-scmp-chinese-labs-still-access-frontier-compute-via-cross-bo]] · [[2026-12-10-defense-bill-would-bar-chinese-firms-from-remotely-accessing]]
 <!-- graph:end -->

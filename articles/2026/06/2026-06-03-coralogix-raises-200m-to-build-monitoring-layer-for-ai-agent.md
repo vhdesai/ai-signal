@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-03-coralogix-raises-200m-to-build-the-monitoring-layer-for-ai-a
-- 2026-07-01-agentic-ai-gets-cheaper-and-cost-deployment-reliability-beco
 - 2026-08-01-venturebeat-reports-that-observability-startup-groundcover-r
 - 2026-05-27-geordie-ai-raises-30m-series-a-for-air-traffic-control-of-en
 - 2026-07-28-hush-security-raises-30m-series-a-for-ai-agent-governance
+- 2026-09-11-cognition-raises-2b-at-a-48b-valuation-as-agentic-coding-tak
 embedding_id: 2026-06-03-coralogix-raises-200m-to-build-monitoring-layer-for-ai-agent
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Coralogix raised $200M in a Series F, positioning itself as the observability pl
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-06-03-coralogix-raises-200m-to-build-the-monitoring-layer-for-ai-a]] · [[2026-07-01-agentic-ai-gets-cheaper-and-cost-deployment-reliability-beco]] · [[2026-08-01-venturebeat-reports-that-observability-startup-groundcover-r]] · [[2026-05-27-geordie-ai-raises-30m-series-a-for-air-traffic-control-of-en]] · [[2026-07-28-hush-security-raises-30m-series-a-for-ai-agent-governance]]
+**Related:** [[2026-06-03-coralogix-raises-200m-to-build-the-monitoring-layer-for-ai-a]] · [[2026-08-01-venturebeat-reports-that-observability-startup-groundcover-r]] · [[2026-05-27-geordie-ai-raises-30m-series-a-for-air-traffic-control-of-en]] · [[2026-07-28-hush-security-raises-30m-series-a-for-ai-agent-governance]] · [[2026-09-11-cognition-raises-2b-at-a-48b-valuation-as-agentic-coding-tak]]
 <!-- graph:end -->

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-07-30-top-30-vc-firms-ai-portfolios-hit-7-trillion-combined-valuat
 - 2026-07-25-corporate-capital-is-concentrating-the-u-s-ai-startup-market
 - 2026-07-26-pitchbook-warns-pe-firms-lack-frameworks-for-ai-costs-and-qu
-- 2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for
+- 2026-10-30-late-stage-capital-concentrates-on-enterprise-models-inferen
 embedding_id: 2026-08-23-meet-petra-the-ai-that-runs-a-7b-pe-firm
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Ethos Capital spent five years building “Petra,” an AI agent trained on 50,0
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-15-ai-capital-concentration-increasingly-defines-the-market-pit]] · [[2026-07-30-top-30-vc-firms-ai-portfolios-hit-7-trillion-combined-valuat]] · [[2026-07-25-corporate-capital-is-concentrating-the-u-s-ai-startup-market]] · [[2026-07-26-pitchbook-warns-pe-firms-lack-frameworks-for-ai-costs-and-qu]] · [[2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for]]
+**Related:** [[2026-08-15-ai-capital-concentration-increasingly-defines-the-market-pit]] · [[2026-07-30-top-30-vc-firms-ai-portfolios-hit-7-trillion-combined-valuat]] · [[2026-07-25-corporate-capital-is-concentrating-the-u-s-ai-startup-market]] · [[2026-07-26-pitchbook-warns-pe-firms-lack-frameworks-for-ai-costs-and-qu]] · [[2026-10-30-late-stage-capital-concentrates-on-enterprise-models-inferen]]
 <!-- graph:end -->

@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-26-consumer-ai-agent-instinct-raises-250m-series-b-at-a-2-5b-va
+- 2026-09-28-viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuatio
 - 2026-08-26-consumer-ai-agent-instinct-raises-250m-series-b-at-2-5b-valu
 - 2026-08-26-consumer-ai-agent-instinct-raises-350m-at-2-5b-valuation-bef
 - 2026-09-02-trending-hiddenlayer-raises-100m-series-b-as-enterprises-rus
-- 2026-08-12-lovable-confirms-400m-series-c-at-a-13-3b-valuation
 embedding_id: 2026-07-09-lyzr-raises-100m-series-b-run-largely-by-its-own-ai-agent
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Enterprise-agent startup Lyzr closed a $100M Series B at roughly a $500M valuati
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-26-consumer-ai-agent-instinct-raises-250m-series-b-at-a-2-5b-va]] · [[2026-08-26-consumer-ai-agent-instinct-raises-250m-series-b-at-2-5b-valu]] · [[2026-08-26-consumer-ai-agent-instinct-raises-350m-at-2-5b-valuation-bef]] · [[2026-09-02-trending-hiddenlayer-raises-100m-series-b-as-enterprises-rus]] · [[2026-08-12-lovable-confirms-400m-series-c-at-a-13-3b-valuation]]
+**Related:** [[2026-08-26-consumer-ai-agent-instinct-raises-250m-series-b-at-a-2-5b-va]] · [[2026-09-28-viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuatio]] · [[2026-08-26-consumer-ai-agent-instinct-raises-250m-series-b-at-2-5b-valu]] · [[2026-08-26-consumer-ai-agent-instinct-raises-350m-at-2-5b-valuation-bef]] · [[2026-09-02-trending-hiddenlayer-raises-100m-series-b-as-enterprises-rus]]
 <!-- graph:end -->

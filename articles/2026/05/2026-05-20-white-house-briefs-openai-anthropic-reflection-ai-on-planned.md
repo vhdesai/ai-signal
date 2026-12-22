@@ -4,14 +4,14 @@ title: White House briefs OpenAI, Anthropic, Reflection AI on planned pre-releas
   frontier model review executive order
 date: '2026-05-20'
 source: The Information  (exclusive) · US Government / OpenAI / Anthropic
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.theinformation.com/topics/ai
+url_canonical: https://www.theinformation.com/topics/ai
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 10baf4f406bd0eef3fe90e5366d43a0cfc9870a9d5a03e2953b2dad5b65215b6
 normalized_title_hash: 00dee2e870a44fe9
-canonical_url_hash: ''
+canonical_url_hash: 9accdd2566796df5
 tags:
 - Breaking
 entities:

@@ -25,7 +25,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-11-anthropic-co-founder-tom-brown-pledges-personal-shares-to-ab
 - 2026-09-13-anthropic-signs-13-7b-six-year-compute-deal-with-trump-linke
-- 2026-10-18-industry-anthropic-commits-5-of-shares-to-public-benefit-fun
 embedding_id: 2026-12-11-anthropic-co-founder-tom-brown-pledges-a-share-to-nearly-20
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Anthropic co-founder and chief compute officer Tom Brown said every US child bor
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-11-anthropic-co-founder-tom-brown-pledges-personal-shares-to-ab]] · [[2026-09-13-anthropic-signs-13-7b-six-year-compute-deal-with-trump-linke]] · [[2026-10-18-industry-anthropic-commits-5-of-shares-to-public-benefit-fun]]
+**Related:** [[2026-12-11-anthropic-co-founder-tom-brown-pledges-personal-shares-to-ab]] · [[2026-09-13-anthropic-signs-13-7b-six-year-compute-deal-with-trump-linke]]
 <!-- graph:end -->

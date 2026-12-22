@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-01-google-s-orbital-ai-computing-experiment-approaches-launch
 - 2026-10-01-google-says-starship-must-launch-1-800-times-before-orbital
+- 2026-10-01-google-s-project-suncatcher-takes-ai-chips-into-orbit
 embedding_id: 2026-10-30-satlyt-takes-another-step-toward-turning-satellites-into-spa
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Source Timing note: Published October 30 at 11:01 PDT; the experiment occurred e
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-01-google-s-orbital-ai-computing-experiment-approaches-launch]] · [[2026-10-01-google-says-starship-must-launch-1-800-times-before-orbital]]
+**Related:** [[2026-10-01-google-s-orbital-ai-computing-experiment-approaches-launch]] · [[2026-10-01-google-says-starship-must-launch-1-800-times-before-orbital]] · [[2026-10-01-google-s-project-suncatcher-takes-ai-chips-into-orbit]]
 <!-- graph:end -->

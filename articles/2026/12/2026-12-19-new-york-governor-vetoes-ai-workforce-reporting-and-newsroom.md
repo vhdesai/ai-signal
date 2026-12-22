@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-12-20-new-york-gov-hochul-vetoes-ai-bills-on-newsrooms-and-workfor
 - 2026-06-08-new-york-legislature-passes-landmark-ai-generated-news-discl
 - 2026-12-09-new-york-uses-claude-assisted-review-to-flag-516-state-rules
-- 2026-11-23-hochul-vetoed-legislation-that-would-have-required-ai-platfo
+- 2026-09-01-california-legislature-sends-newsom-a-slate-of-ai-bills-incl
 embedding_id: 2026-12-19-new-york-governor-vetoes-ai-workforce-reporting-and-newsroom
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Gov. Kathy Hochul vetoed A9581 (veto memo 108), which would have required large 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-20-new-york-gov-hochul-vetoes-ai-bills-on-newsrooms-and-workfor]] · [[2026-06-08-new-york-legislature-passes-landmark-ai-generated-news-discl]] · [[2026-12-09-new-york-uses-claude-assisted-review-to-flag-516-state-rules]] · [[2026-11-23-hochul-vetoed-legislation-that-would-have-required-ai-platfo]]
+**Related:** [[2026-12-20-new-york-gov-hochul-vetoes-ai-bills-on-newsrooms-and-workfor]] · [[2026-06-08-new-york-legislature-passes-landmark-ai-generated-news-discl]] · [[2026-12-09-new-york-uses-claude-assisted-review-to-flag-516-state-rules]] · [[2026-09-01-california-legislature-sends-newsom-a-slate-of-ai-bills-incl]]
 <!-- graph:end -->

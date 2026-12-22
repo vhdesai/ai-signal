@@ -17,7 +17,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-models
+canonical_article_id: 2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-ai-mode
 related_article_ids: []
 embedding_id: 2026-12-17-mit-csail-s-lars-method-cuts-fine-tuning-memory-for-on-devic
 event_name: ''
@@ -31,5 +31,5 @@ Researchers at MIT CSAIL and Harvard developed LARS (Low-memory Activation Rank 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-models]]
+**Canonical:** [[2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-ai-mode]]
 <!-- graph:end -->

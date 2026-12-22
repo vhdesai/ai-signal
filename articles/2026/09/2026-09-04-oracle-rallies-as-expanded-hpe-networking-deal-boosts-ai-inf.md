@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-03-hpe-expands-oracle-collaboration-for-ai-data-center-networki
+- 2026-10-29-ai-buildout-financing-shifts-toward-discipline-as-oracle-cap
 - 2026-05-14-cisco-shares-jump-18-as-cloud-providers-increase-ai-product
 - 2026-09-03-trending-oracle-closes-up-5-7-on-ai-infrastructure-demand
 - 2026-08-03-oracle-s-position-highlights-the-risk-embedded-in-infrastruc
-- 2026-09-13-hpe-carries-a-7-6b-ai-order-backlog-as-memory-supply-lags
 embedding_id: 2026-09-04-oracle-rallies-as-expanded-hpe-networking-deal-boosts-ai-inf
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Oracle shares rose after an expanded networking partnership with HPE strengthene
 
 **Entities:** [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-03-hpe-expands-oracle-collaboration-for-ai-data-center-networki]] · [[2026-05-14-cisco-shares-jump-18-as-cloud-providers-increase-ai-product]] · [[2026-09-03-trending-oracle-closes-up-5-7-on-ai-infrastructure-demand]] · [[2026-08-03-oracle-s-position-highlights-the-risk-embedded-in-infrastruc]] · [[2026-09-13-hpe-carries-a-7-6b-ai-order-backlog-as-memory-supply-lags]]
+**Related:** [[2026-09-03-hpe-expands-oracle-collaboration-for-ai-data-center-networki]] · [[2026-10-29-ai-buildout-financing-shifts-toward-discipline-as-oracle-cap]] · [[2026-05-14-cisco-shares-jump-18-as-cloud-providers-increase-ai-product]] · [[2026-09-03-trending-oracle-closes-up-5-7-on-ai-infrastructure-demand]] · [[2026-08-03-oracle-s-position-highlights-the-risk-embedded-in-infrastruc]]
 <!-- graph:end -->

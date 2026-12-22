@@ -19,9 +19,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a
+- 2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder
 - 2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p
-- 2026-03-28-openai-officially-discontinued-its-sora-ai-video-generation
 embedding_id: 2026-12-08-ai-app-builder-anything-shuts-down-a-year-after-reaching-a-1
 event_name: ''
 ---
@@ -34,5 +33,5 @@ Anything is shutting down its AI app builder and will end app hosting in January
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a]] · [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p]] · [[2026-03-28-openai-officially-discontinued-its-sora-ai-video-generation]]
+**Related:** [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder]] · [[2026-11-29-rocket-new-sets-shutdown-timetable-for-its-ai-app-building-p]]
 <!-- graph:end -->

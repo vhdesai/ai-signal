@@ -3,14 +3,14 @@ article_id: 2026-05-27-ai-and-strategic-stability-a-framework-for-us-china-techn
 title: 'AI and Strategic Stability: A Framework for US-China Technology Competition'
 date: '2026-05-27'
 source: Eyck Freymann (Stanford HAI seminar) · Stanford HAI
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://hai.stanford.edu/
+url_canonical: https://hai.stanford.edu/
+url_status: found
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: 4476794c006248c0bbffb0ef839e9bda4ed1258dc3456e838322900fdb508782
 normalized_title_hash: 387934161835f39b
-canonical_url_hash: ''
+canonical_url_hash: c0a5858881a7ac1c
 tags: []
 entities:
 - Amazon

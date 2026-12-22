@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union
 - 2026-09-12-meta-s-muse-agent-climbs-to-no-2-on-the-us-app-store
 - 2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu
 - 2026-10-20-meta-s-muse-reaches-10-million-u-s-downloads-in-40-days
-- 2026-09-20-meta-s-ai-agent-muse-hits-no-1-on-the-app-store-with-fewer-d
-- 2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s
+- 2026-12-16-meta-launches-its-muse-agent-in-india-whatsapp-s-biggest-mar
 embedding_id: 2026-12-11-meta-s-muse-ai-agent-tops-app-charts-in-five-major-european
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Five days after its EU launch, Meta’s personal AI agent Muse ranks first in th
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-12-meta-s-muse-agent-climbs-to-no-2-on-the-us-app-store]] · [[2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu]] · [[2026-10-20-meta-s-muse-reaches-10-million-u-s-downloads-in-40-days]] · [[2026-09-20-meta-s-ai-agent-muse-hits-no-1-on-the-app-store-with-fewer-d]] · [[2026-09-09-meta-ships-muse-a-consumer-ai-agent-with-payment-email-and-s]]
+**Related:** [[2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union]] · [[2026-09-12-meta-s-muse-agent-climbs-to-no-2-on-the-us-app-store]] · [[2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu]] · [[2026-10-20-meta-s-muse-reaches-10-million-u-s-downloads-in-40-days]] · [[2026-12-16-meta-launches-its-muse-agent-in-india-whatsapp-s-biggest-mar]]
 <!-- graph:end -->

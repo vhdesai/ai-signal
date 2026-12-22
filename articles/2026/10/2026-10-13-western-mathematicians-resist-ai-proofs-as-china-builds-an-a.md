@@ -20,11 +20,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-11-chinese-mathematicians-unite-behind-ai-in-research
 - 2026-10-08-mathematicians-call-for-openai-boycott-after-ai-generated-pr
 - 2026-09-12-25-fields-medalists-sign-joint-statement-ai-industry-s-goals
 - 2026-08-11-ai-systems-begin-producing-solutions-to-long-standing-open-m
 - 2026-05-27-ai-generated-mathematical-proofs-land-in-peer-reviewed-journ
-- 2026-09-21-openai-stands-up-advisory-group-on-mathematics-and-ai-at-the
 embedding_id: 2026-10-13-western-mathematicians-resist-ai-proofs-as-china-builds-an-a
 event_name: ''
 ---
@@ -37,5 +37,5 @@ While many Western mathematicians warn that AI-generated proofs could damage the
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-10-08-mathematicians-call-for-openai-boycott-after-ai-generated-pr]] · [[2026-09-12-25-fields-medalists-sign-joint-statement-ai-industry-s-goals]] · [[2026-08-11-ai-systems-begin-producing-solutions-to-long-standing-open-m]] · [[2026-05-27-ai-generated-mathematical-proofs-land-in-peer-reviewed-journ]] · [[2026-09-21-openai-stands-up-advisory-group-on-mathematics-and-ai-at-the]]
+**Related:** [[2026-10-11-chinese-mathematicians-unite-behind-ai-in-research]] · [[2026-10-08-mathematicians-call-for-openai-boycott-after-ai-generated-pr]] · [[2026-09-12-25-fields-medalists-sign-joint-statement-ai-industry-s-goals]] · [[2026-08-11-ai-systems-begin-producing-solutions-to-long-standing-open-m]] · [[2026-05-27-ai-generated-mathematical-proofs-land-in-peer-reviewed-journ]]
 <!-- graph:end -->

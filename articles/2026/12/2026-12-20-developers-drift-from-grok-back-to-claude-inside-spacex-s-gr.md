@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-20-developers-abandon-grok-for-claude-inside-spacex-s-grok-buil
 - 2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes
 - 2026-12-20-google-opens-antigravity-remote-agents-to-free-and-plus-user
 - 2026-12-21-google-opens-antigravity-remote-agents-to-free-tier-users
 - 2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with
-- 2026-07-08-spacex-xai-launches-grok-4-5-at-roughly-half-the-price-of-ri
 embedding_id: 2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Grok's share of model usage inside Grok Build, the coding tool formerly called C
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes]] · [[2026-12-20-google-opens-antigravity-remote-agents-to-free-and-plus-user]] · [[2026-12-21-google-opens-antigravity-remote-agents-to-free-tier-users]] · [[2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with]] · [[2026-07-08-spacex-xai-launches-grok-4-5-at-roughly-half-the-price-of-ri]]
+**Related:** [[2026-12-20-developers-abandon-grok-for-claude-inside-spacex-s-grok-buil]] · [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes]] · [[2026-12-20-google-opens-antigravity-remote-agents-to-free-and-plus-user]] · [[2026-12-21-google-opens-antigravity-remote-agents-to-free-tier-users]] · [[2026-12-02-openai-reverses-its-grok-build-cutoff-after-a-new-deal-with]]
 <!-- graph:end -->

@@ -24,9 +24,12 @@ themes:
 - infrastructure-investments
 cross_cutting_topics:
 - china-compete
-dedupe_status: duplicate
-canonical_article_id: 2026-07-28-nvidia-anchors-a-750b-compute-frenzy-as-opus-5-and-kimi-k3-r
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-05-22-curated-executive-briefing-on-the-most-significant-developme
+- 2026-10-06-nvidia-heads-toward-6t-while-openai-and-anthropic-face-custo
+- 2026-06-05-nvidia-ships-nemotron-3-ultra-its-largest-open-weights-reaso
 embedding_id: 2026-07-28-nvidia-s-triple-play-china-s-largest-open-model-and-the-agen
 event_name: ''
 ---
@@ -40,5 +43,5 @@ The past 24 hours were dominated by Nvidia, which moved on three fronts at once:
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Canonical:** [[2026-07-28-nvidia-anchors-a-750b-compute-frenzy-as-opus-5-and-kimi-k3-r]]
+**Related:** [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]] · [[2026-10-06-nvidia-heads-toward-6t-while-openai-and-anthropic-face-custo]] · [[2026-06-05-nvidia-ships-nemotron-3-ultra-its-largest-open-weights-reaso]]
 <!-- graph:end -->

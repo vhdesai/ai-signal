@@ -27,8 +27,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-06-policy-china-us-judge-orders-pentagon-to-stop-treating-aliba
 - 2026-07-10-openai-and-google-supply-frontier-ai-to-blacklisted-chinese
+- 2026-10-02-baidu-s-chip-unit-reportedly-pursues-50b-hong-kong-ipo
 - 2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin
-- 2026-05-03-tencent-and-alibaba-eye-deepseek-funding-round
 embedding_id: 2026-06-09-pentagon-designates-alibaba-baidu-and-other-chinese-tech-fir
 event_name: ''
 ---
@@ -42,5 +42,5 @@ The Pentagon added Alibaba, Baidu, and other Chinese tech companies to its CMC L
 
 **Entities:** [[Alibaba]] · [[Baidu]] · [[DeepSeek]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]] · [[Global AI Race]]
-**Related:** [[2026-07-06-policy-china-us-judge-orders-pentagon-to-stop-treating-aliba]] · [[2026-07-10-openai-and-google-supply-frontier-ai-to-blacklisted-chinese]] · [[2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin]] · [[2026-05-03-tencent-and-alibaba-eye-deepseek-funding-round]]
+**Related:** [[2026-07-06-policy-china-us-judge-orders-pentagon-to-stop-treating-aliba]] · [[2026-07-10-openai-and-google-supply-frontier-ai-to-blacklisted-chinese]] · [[2026-10-02-baidu-s-chip-unit-reportedly-pursues-50b-hong-kong-ipo]] · [[2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin]]
 <!-- graph:end -->

@@ -19,14 +19,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-02-google-releases-gemini-3-8-flash-and-gates-its-cyber-variant
-- 2026-09-02-google-launches-gemini-3-8-flash-and-a-restricted-gemini-3-8
-- 2026-09-03-google-ships-gemini-3-8-flash-and-a-restricted-gemini-3-8-fl
-- 2026-09-02-google-ships-gemini-3-8-flash-and-gates-its-cyber-variant-be
-- 2026-09-02-google-releases-gemini-3-8-flash-and-a-restricted-cybersecur
+dedupe_status: duplicate
+canonical_article_id: 2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe
+related_article_ids: []
 embedding_id: 2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant
 event_name: ''
 ---
@@ -40,5 +35,5 @@ Google introduced Gemini 3.8 Flash, describing it as its strongest reasoning and
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-02-google-releases-gemini-3-8-flash-and-gates-its-cyber-variant]] · [[2026-09-02-google-launches-gemini-3-8-flash-and-a-restricted-gemini-3-8]] · [[2026-09-03-google-ships-gemini-3-8-flash-and-a-restricted-gemini-3-8-fl]] · [[2026-09-02-google-ships-gemini-3-8-flash-and-gates-its-cyber-variant-be]] · [[2026-09-02-google-releases-gemini-3-8-flash-and-a-restricted-cybersecur]]
+**Canonical:** [[2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe]]
 <!-- graph:end -->

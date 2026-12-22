@@ -26,7 +26,11 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-12-16-apollo-and-goldman-design-a-tranched-structure-for-nvidia-ch
-related_article_ids: []
+related_article_ids:
+- 2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par
+- 2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth
+- 2026-08-14-goldman-sachs-courts-investors-for-nvidia-s-500b-ai-financin
+- 2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch
 embedding_id: 2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic
 event_name: ''
 ---
@@ -41,4 +45,5 @@ Apollo and Goldman Sachs are discussing a structure under Nvidia's $500 billion 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
 **Canonical:** [[2026-12-16-apollo-and-goldman-design-a-tranched-structure-for-nvidia-ch]]
+**Related:** [[2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par]] · [[2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth]] · [[2026-08-14-goldman-sachs-courts-investors-for-nvidia-s-500b-ai-financin]] · [[2026-12-17-anthropic-lines-up-about-17-billion-in-debt-to-buy-nvidia-ch]]
 <!-- graph:end -->

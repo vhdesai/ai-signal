@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions
-- 2026-05-27-how-ai-is-transforming-scientific-discovery-stanford-hai-syn
+- 2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t
+- 2026-10-13-stanford-hai-humans-and-ai-engage-in-meaningful-collaboratio
 - 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
-- 2026-09-23-stanford-faculty-split-on-ai-and-the-humanities-poetry-will
-- 2026-12-14-stanford-hai-recaps-six-2026-seminars-from-world-model-gover
+- 2026-05-27-how-ai-is-transforming-scientific-discovery-stanford-hai-syn
 embedding_id: 2026-09-22-stanford-hai-experts-on-whether-ai-can-be-slowed-down-the-ki
 event_name: ''
 ---
@@ -40,5 +40,5 @@ HAI launched its “Prompt Response” series with Surya Ganguli, Diyi Yang, and
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions]] · [[2026-05-27-how-ai-is-transforming-scientific-discovery-stanford-hai-syn]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-09-23-stanford-faculty-split-on-ai-and-the-humanities-poetry-will]] · [[2026-12-14-stanford-hai-recaps-six-2026-seminars-from-world-model-gover]]
+**Related:** [[2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions]] · [[2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t]] · [[2026-10-13-stanford-hai-humans-and-ai-engage-in-meaningful-collaboratio]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-05-27-how-ai-is-transforming-scientific-discovery-stanford-hai-syn]]
 <!-- graph:end -->

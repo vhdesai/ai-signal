@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-01-openai-spotlights-how-ai-native-companies-turn-workflows-int
 - 2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan
 - 2026-08-10-openai-describes-building-an-ai-native-finance-function
 - 2026-08-03-the-enterprise-bottleneck-has-clearly-shifted-from-gaining-m
 - 2026-07-31-openai-highlights-unive-s-ai-ready-workforce-program
-- 2026-08-24-openai-is-building-ai-agents-for-everything-will-everyone-us
 embedding_id: 2026-09-01-how-ai-native-companies-turn-workflows-into-operating-capabi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI published examples from Basis, Clay, and Exa Labs on using AI agents in o
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-08-10-openai-describes-building-an-ai-native-finance-function]] · [[2026-08-03-the-enterprise-bottleneck-has-clearly-shifted-from-gaining-m]] · [[2026-07-31-openai-highlights-unive-s-ai-ready-workforce-program]] · [[2026-08-24-openai-is-building-ai-agents-for-everything-will-everyone-us]]
+**Related:** [[2026-09-01-openai-spotlights-how-ai-native-companies-turn-workflows-int]] · [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-08-10-openai-describes-building-an-ai-native-finance-function]] · [[2026-08-03-the-enterprise-bottleneck-has-clearly-shifted-from-gaining-m]] · [[2026-07-31-openai-highlights-unive-s-ai-ready-workforce-program]]
 <!-- graph:end -->

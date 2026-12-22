@@ -4,14 +4,14 @@ title: Tencent launches Marvis — an OS-level AI assistant with cross-device co
   and local privacy mode
 date: '2026-05-21'
 source: AIbase Daily  · Tencent
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.aibase.com/daily
+url_canonical: https://www.aibase.com/daily
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 7192160712ffa068ece36c7d3ac644defc327efa8533577ed0015fcf70d8ffb0
 normalized_title_hash: a9d0ac6f23b78468
-canonical_url_hash: ''
+canonical_url_hash: 234b9e78436ce091
 tags:
 - New
 entities:

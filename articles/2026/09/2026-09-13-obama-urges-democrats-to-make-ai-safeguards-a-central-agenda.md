@@ -22,7 +22,7 @@ related_article_ids:
 - 2026-09-13-obama-urges-democrats-to-make-ai-a-central-agenda-item
 - 2026-09-13-obama-urges-democrats-to-have-a-clear-plan-for-ai-safeguards
 - 2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi
-- 2026-12-03-december-2-2026-the-guardian
+- 2026-11-06-democrats-plan-a-flood-of-ai-and-data-center-bills-for-the-n
 embedding_id: 2026-09-13-obama-urges-democrats-to-make-ai-safeguards-a-central-agenda
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Former President Barack Obama said Democrats need to make artificial intelligenc
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-13-obama-urges-democrats-to-make-ai-a-central-agenda-item]] · [[2026-09-13-obama-urges-democrats-to-have-a-clear-plan-for-ai-safeguards]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]] · [[2026-12-03-december-2-2026-the-guardian]]
+**Related:** [[2026-09-13-obama-urges-democrats-to-make-ai-a-central-agenda-item]] · [[2026-09-13-obama-urges-democrats-to-have-a-clear-plan-for-ai-safeguards]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]] · [[2026-11-06-democrats-plan-a-flood-of-ai-and-data-center-bills-for-the-n]]
 <!-- graph:end -->

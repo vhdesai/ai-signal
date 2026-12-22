@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-apple-weighs-a-dedicated-app-store-for-ai-agents-as-siri-goe
 - 2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si
 - 2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea
 - event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-app-store-and-agent-policy
 - 2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents
-- 2026-05-14-apple-reportedly-preparing-to-allow-agentic-ai-apps-on-app-s
 embedding_id: 2026-12-06-apple-has-discussed-an-app-store-for-ai-agents
 event_name: ''
 ---
@@ -40,5 +40,5 @@ According to Bloomberg's Mark Gurman, Apple has explored a model in which downlo
 
 **Entities:** [[Apple]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea]] · [[event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-app-store-and-agent-policy]] · [[2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents]] · [[2026-05-14-apple-reportedly-preparing-to-allow-agentic-ai-apps-on-app-s]]
+**Related:** [[2026-12-07-apple-weighs-a-dedicated-app-store-for-ai-agents-as-siri-goe]] · [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-05-13-apple-is-designing-an-ai-agent-system-for-the-app-store-ahea]] · [[event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-app-store-and-agent-policy]] · [[2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents]]
 <!-- graph:end -->

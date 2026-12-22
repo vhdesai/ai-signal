@@ -22,7 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-10-mit-led-team-wins-up-to-53-million-from-arpa-h-to-design-her
 - 2026-11-10-mit-led-plow-project-receives-up-to-53-million-for-ai-design
-- 2026-11-10-november-9-2026-education-week
+- 2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling
 - 2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am
 embedding_id: 2026-11-10-mit-leads-up-to-53m-arpa-h-effort-to-design-safer-herbicides
 event_name: ''
@@ -36,5 +36,5 @@ The PLOW project, led by MIT biological engineering head Christopher Voigt with 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-10-mit-led-team-wins-up-to-53-million-from-arpa-h-to-design-her]] · [[2026-11-10-mit-led-plow-project-receives-up-to-53-million-for-ai-design]] · [[2026-11-10-november-9-2026-education-week]] · [[2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am]]
+**Related:** [[2026-11-10-mit-led-team-wins-up-to-53-million-from-arpa-h-to-design-her]] · [[2026-11-10-mit-led-plow-project-receives-up-to-53-million-for-ai-design]] · [[2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling]] · [[2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am]]
 <!-- graph:end -->

@@ -22,9 +22,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-02-trending-hiddenlayer-raises-100m-series-b-as-enterprises-rus
+- 2026-09-02-hiddenlayer-raises-100m-as-ai-security-spending-accelerates
 - 2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi
-- 2026-06-30-agentic-security-startup-straiker-announced-a-64m-series-a-l
 embedding_id: 2026-12-10-runlayer-raises-90-million-for-ai-agent-security-with-backin
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Enterprise AI agent security startup Runlayer raised a $90 million Series B at a
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-02-trending-hiddenlayer-raises-100m-series-b-as-enterprises-rus]] · [[2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi]] · [[2026-06-30-agentic-security-startup-straiker-announced-a-64m-series-a-l]]
+**Related:** [[2026-09-02-hiddenlayer-raises-100m-as-ai-security-spending-accelerates]] · [[2026-11-11-venture-capital-follows-the-agent-stack-mercor-reaches-20-bi]]
 <!-- graph:end -->

@@ -24,9 +24,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-14-november-13-2026-wsj-pro-cybersecurity
+- 2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak
 - 2026-11-12-the-fireworks-ai-breach-reached-notion-ai-chat-transcripts-s
 - 2026-11-13-openai-unveils-daybreak-red-team-defense-factory-security-to
+- 2026-05-12-openai-introduces-daybreak-cybersecurity-initiative-built-on
 embedding_id: 2026-11-12-ai-raises-the-stakes-on-both-sides-of-security-as-free-chine
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Tenzai's CTO says freely downloadable Chinese open-weight models can now break i
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-14-november-13-2026-wsj-pro-cybersecurity]] · [[2026-11-12-the-fireworks-ai-breach-reached-notion-ai-chat-transcripts-s]] · [[2026-11-13-openai-unveils-daybreak-red-team-defense-factory-security-to]]
+**Related:** [[2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak]] · [[2026-11-12-the-fireworks-ai-breach-reached-notion-ai-chat-transcripts-s]] · [[2026-11-13-openai-unveils-daybreak-red-team-defense-factory-security-to]] · [[2026-05-12-openai-introduces-daybreak-cybersecurity-initiative-built-on]]
 <!-- graph:end -->

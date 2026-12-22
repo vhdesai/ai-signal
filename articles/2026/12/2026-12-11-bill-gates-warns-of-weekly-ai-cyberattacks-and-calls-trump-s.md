@@ -23,9 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-02-nvidia-ceo-urges-g20-to-avoid-regulating-theoretical-ai-harm
 - 2026-09-20-huang-ai-ceos-calling-for-regulation-must-be-doing-it-for-ul
 - 2026-09-27-bill-gates-says-unchecked-ai-could-cause-a-billion-deaths-an
-- 2026-12-10-jpmorgan-and-microsoft-leaders-warn-congress-on-ai-cyberthre
 embedding_id: 2026-12-11-bill-gates-warns-of-weekly-ai-cyberattacks-and-calls-trump-s
 event_name: ''
 ---
@@ -39,5 +39,5 @@ In a CNBC Squawk Box interview that aired Friday, Microsoft co-founder Bill Gate
 
 **Entities:** [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-20-huang-ai-ceos-calling-for-regulation-must-be-doing-it-for-ul]] · [[2026-09-27-bill-gates-says-unchecked-ai-could-cause-a-billion-deaths-an]] · [[2026-12-10-jpmorgan-and-microsoft-leaders-warn-congress-on-ai-cyberthre]]
+**Related:** [[2026-09-02-nvidia-ceo-urges-g20-to-avoid-regulating-theoretical-ai-harm]] · [[2026-09-20-huang-ai-ceos-calling-for-regulation-must-be-doing-it-for-ul]] · [[2026-09-27-bill-gates-says-unchecked-ai-could-cause-a-billion-deaths-an]]
 <!-- graph:end -->

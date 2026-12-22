@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param
 - 2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202
 - 2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a
+- 2026-12-12-huawei-ships-over-1-million-ascend-ai-chips-baidu-logs-expos
 embedding_id: 2026-12-14-huawei-expects-ascend-ai-chip-shipments-to-grow-tenfold-over
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Citing the South China Morning Post, TrendForce reports Huawei expects Ascend sh
 
 **Entities:** [[Huawei]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param]] · [[2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202]] · [[2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a]]
+**Related:** [[2026-12-14-huawei-forecasts-tenfold-ascend-growth-and-10-trillion-param]] · [[2026-12-11-huawei-says-ascend-ai-chip-shipments-topped-1-million-in-202]] · [[2026-12-12-huawei-says-ascend-ai-shipments-topped-one-million-in-2026-a]] · [[2026-12-12-huawei-ships-over-1-million-ascend-ai-chips-baidu-logs-expos]]
 <!-- graph:end -->

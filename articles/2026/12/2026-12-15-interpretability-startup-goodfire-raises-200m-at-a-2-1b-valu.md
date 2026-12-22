@@ -21,11 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-ai-safety-and-security-funding-goodfire-at-2-1b-doppel-at-1
 - 2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai
 - 2026-11-16-openai-explored-a-5-billion-plus-acquisition-of-goodfire-a-s
 - 2026-11-12-openai-raises-15-billion-at-a-1-25-trillion-valuation-half-t
-- 2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va
-- 2026-09-25-fal-and-fireworks-ai-raising-at-15b-30b-on-soaring-inference
 embedding_id: 2026-12-15-interpretability-startup-goodfire-raises-200m-at-a-2-1b-valu
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Goodfire raised a $200M Series C led by NEA, up from a $1.25B valuation in Febru
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai]] · [[2026-11-16-openai-explored-a-5-billion-plus-acquisition-of-goodfire-a-s]] · [[2026-11-12-openai-raises-15-billion-at-a-1-25-trillion-valuation-half-t]] · [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]] · [[2026-09-25-fal-and-fireworks-ai-raising-at-15b-30b-on-soaring-inference]]
+**Related:** [[2026-12-16-ai-safety-and-security-funding-goodfire-at-2-1b-doppel-at-1]] · [[2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-as-ai]] · [[2026-11-16-openai-explored-a-5-billion-plus-acquisition-of-goodfire-a-s]] · [[2026-11-12-openai-raises-15-billion-at-a-1-25-trillion-valuation-half-t]]
 <!-- graph:end -->

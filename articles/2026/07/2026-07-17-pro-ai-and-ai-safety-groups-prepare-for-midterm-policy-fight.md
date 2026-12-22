@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-17-pro-ai-and-ai-safety-groups-prepare-major-midterm-spending
 - 2026-08-16-ai-super-pacs-move-into-state-races-ahead-of-the-midterms
+- 2026-11-09-anthropic-backed-safety-groups-map-their-post-midterm-washin
 - 2026-07-17-ai-policy-groups-and-researchers-converge-on-regulation-effo
-- 2026-05-08-hot-behind-washington-s-ai-safety-pivot-what-changed-and-why
-- 2026-07-22-anthropic-doubles-midterm-spending-to-push-ai-regulation
+- 2026-09-22-axios-with-7-trillion-on-the-line-ai-safety-may-always-take
 embedding_id: 2026-07-17-pro-ai-and-ai-safety-groups-prepare-for-midterm-policy-fight
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Axios reports that a pro-AI super PAC has $31 million ready for the midterms, wh
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-17-pro-ai-and-ai-safety-groups-prepare-major-midterm-spending]] · [[2026-08-16-ai-super-pacs-move-into-state-races-ahead-of-the-midterms]] · [[2026-07-17-ai-policy-groups-and-researchers-converge-on-regulation-effo]] · [[2026-05-08-hot-behind-washington-s-ai-safety-pivot-what-changed-and-why]] · [[2026-07-22-anthropic-doubles-midterm-spending-to-push-ai-regulation]]
+**Related:** [[2026-07-17-pro-ai-and-ai-safety-groups-prepare-major-midterm-spending]] · [[2026-08-16-ai-super-pacs-move-into-state-races-ahead-of-the-midterms]] · [[2026-11-09-anthropic-backed-safety-groups-map-their-post-midterm-washin]] · [[2026-07-17-ai-policy-groups-and-researchers-converge-on-regulation-effo]] · [[2026-09-22-axios-with-7-trillion-on-the-line-ai-safety-may-always-take]]
 <!-- graph:end -->

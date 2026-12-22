@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-01-nvidia-releases-kumo-tabular-open-foundation-models-that-pre
 - 2026-06-30-google-introduces-tabfm-a-zero-shot-foundation-model-for-tab
 - 2026-12-02-prior-labs-launches-tabpfn-4-a-foundation-model-that-reads-u
 - 2026-12-03-nvidia-open-sources-codonfm-5b-rna-models-and-the-kumo-graph
-- 2026-09-14-nvidia-open-sources-osmo-one-yaml-file-orchestrates-physical
 embedding_id: 2026-10-01-nvidia-kumo-tabular-open-foundation-models-that-predict-new
 event_name: ''
 ---
@@ -39,5 +39,5 @@ NVIDIA Research released Kumo Tabular, an open family of tabular foundation mode
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-30-google-introduces-tabfm-a-zero-shot-foundation-model-for-tab]] · [[2026-12-02-prior-labs-launches-tabpfn-4-a-foundation-model-that-reads-u]] · [[2026-12-03-nvidia-open-sources-codonfm-5b-rna-models-and-the-kumo-graph]] · [[2026-09-14-nvidia-open-sources-osmo-one-yaml-file-orchestrates-physical]]
+**Related:** [[2026-10-01-nvidia-releases-kumo-tabular-open-foundation-models-that-pre]] · [[2026-06-30-google-introduces-tabfm-a-zero-shot-foundation-model-for-tab]] · [[2026-12-02-prior-labs-launches-tabpfn-4-a-foundation-model-that-reads-u]] · [[2026-12-03-nvidia-open-sources-codonfm-5b-rna-models-and-the-kumo-graph]]
 <!-- graph:end -->

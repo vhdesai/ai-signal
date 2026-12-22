@@ -22,8 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss
+- 2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
 - 2026-09-20-amazon-cuts-off-meta-s-muse-agent-from-shopping-on-amazon-co
-- 2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
+- 2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping
 embedding_id: 2026-09-22-amazon-s-block-on-meta-s-muse-agent-opens-the-agentic-commer
 event_name: ''
 ---
@@ -37,5 +39,5 @@ Two days after Amazon cut off Meta's Muse agent for violating its Conditions of 
 
 **Entities:** [[Amazon]] · [[Meta]] · [[Perplexity]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-20-amazon-cuts-off-meta-s-muse-agent-from-shopping-on-amazon-co]] · [[2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]]
+**Related:** [[2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss]] · [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]] · [[2026-09-20-amazon-cuts-off-meta-s-muse-agent-from-shopping-on-amazon-co]] · [[2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-05-26-cmu-and-ut-austin-detail-new-methods-for-long-context-retrie
 title: CMU and UT Austin Detail New Methods for Long-Context Retrieval
 date: '2026-05-26'
-source: 'Source: CMU SCS / UT Austin CS'
+source: CMU SCS / UT Austin CS
 url_original: null
 url_canonical: null
 url_status: missing
@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-04-23-cmu-and-princeton-propose-new-long-context-training-curricul
 - 2026-05-27-natural-language-query-to-configuration-for-retrieval-agents
 - 2026-11-02-zyphra-s-hierarchical-attention-method-aims-to-cut-the-cost
+- 2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys
 - 2026-10-27-berkeley-linked-leann-work-highlights-major-vector-index-mem
 embedding_id: 2026-05-26-cmu-and-ut-austin-detail-new-methods-for-long-context-retrie
 event_name: ''
@@ -40,5 +41,5 @@ Researchers at Carnegie Mellon and UT Austin released a paper on hierarchical re
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-04-23-cmu-and-princeton-propose-new-long-context-training-curricul]] · [[2026-05-27-natural-language-query-to-configuration-for-retrieval-agents]] · [[2026-11-02-zyphra-s-hierarchical-attention-method-aims-to-cut-the-cost]] · [[2026-10-27-berkeley-linked-leann-work-highlights-major-vector-index-mem]]
+**Related:** [[2026-04-23-cmu-and-princeton-propose-new-long-context-training-curricul]] · [[2026-05-27-natural-language-query-to-configuration-for-retrieval-agents]] · [[2026-11-02-zyphra-s-hierarchical-attention-method-aims-to-cut-the-cost]] · [[2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys]] · [[2026-10-27-berkeley-linked-leann-work-highlights-major-vector-index-mem]]
 <!-- graph:end -->

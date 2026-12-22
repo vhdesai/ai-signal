@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-07-09-nyt-accuses-openai-of-hiding-evidence-in-chatgpt-copyright-t
 - 2026-12-11-openai-disputes-news-publishers-evidence-of-copying-in-chatg
 - 2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in
-- 2026-12-18-newsweek-filed-the-suit-in-manhattan-federal-court-on-thursd
-- 2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training
+- 2026-10-27-new-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-int
+- 2026-12-18-newsweek-files-a-proposed-class-action-against-openai-over-a
 embedding_id: 2026-07-09-new-york-times-says-openai-hid-evidence-in-chatgpt-copyright
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The New York Times and The Daily News filed a sanctions motion alleging OpenAI c
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-09-nyt-accuses-openai-of-hiding-evidence-in-chatgpt-copyright-t]] · [[2026-12-11-openai-disputes-news-publishers-evidence-of-copying-in-chatg]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]] · [[2026-12-18-newsweek-filed-the-suit-in-manhattan-federal-court-on-thursd]] · [[2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training]]
+**Related:** [[2026-07-09-nyt-accuses-openai-of-hiding-evidence-in-chatgpt-copyright-t]] · [[2026-12-11-openai-disputes-news-publishers-evidence-of-copying-in-chatg]] · [[2026-07-09-news-organizations-ask-a-federal-court-to-sanction-openai-in]] · [[2026-10-27-new-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-int]] · [[2026-12-18-newsweek-files-a-proposed-class-action-against-openai-over-a]]
 <!-- graph:end -->

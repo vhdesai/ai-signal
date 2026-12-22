@@ -26,10 +26,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-25-saturday-september-26-2026
 - 2026-11-05-executive-ai-briefing
-- 2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing
 - 2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data
+- 2026-05-09-today-s-ai-landscape-is-dominated-by-three-intersecting-them
+- 2026-12-11-executive-ai-briefing
 embedding_id: 2026-11-07-executive-ai-briefing
 event_name: ''
 ---
@@ -43,5 +43,5 @@ The post-midterm repricing of AI moved from public markets into private capital 
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-25-saturday-september-26-2026]] · [[2026-11-05-executive-ai-briefing]] · [[2026-12-10-agents-go-multi-model-as-ai-infrastructure-hits-a-financing]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]]
+**Related:** [[2026-11-05-executive-ai-briefing]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-05-09-today-s-ai-landscape-is-dominated-by-three-intersecting-them]] · [[2026-12-11-executive-ai-briefing]]
 <!-- graph:end -->

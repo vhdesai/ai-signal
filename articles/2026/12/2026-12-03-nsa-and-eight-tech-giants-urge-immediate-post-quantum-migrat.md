@@ -31,10 +31,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
+- 2026-12-18-microsoft-moves-its-post-quantum-encryption-deadline-for-cri
 - 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet
 - 2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan
-- 2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses
-- 2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research
+- 2026-12-07-post-quantum-scramble-accelerates-ibm-migration-events-chrom
 embedding_id: 2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat
 event_name: ''
 ---
@@ -48,5 +48,5 @@ The National Security Agency told operators of national security systems to "imm
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Google]] · [[Microsoft]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]] · [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]] · [[2026-12-05-openai-and-anthropic-say-unreleased-models-found-weaknesses]] · [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]]
+**Related:** [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-18-microsoft-moves-its-post-quantum-encryption-deadline-for-cri]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]] · [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]] · [[2026-12-07-post-quantum-scramble-accelerates-ibm-migration-events-chrom]]
 <!-- graph:end -->

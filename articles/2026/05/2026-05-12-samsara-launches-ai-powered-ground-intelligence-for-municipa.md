@@ -4,14 +4,14 @@ title: Samsara launches AI-powered Ground Intelligence for municipal infrastruct
   monitoring
 date: '2026-05-12'
 source: TechCrunch
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/2026/05/12/potholes-cost-cities-millions-samsara-using-ai-trucks-fix/
+url_canonical: https://techcrunch.com/2026/05/12/potholes-cost-cities-millions-samsara-using-ai-trucks-fix/
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 0f1faf51eaacf04f1cb265dbdc700322d0271bf7df20d8900c17c9526b3c652a
 normalized_title_hash: 1d5496453f7144d1
-canonical_url_hash: ''
+canonical_url_hash: 4bf1a07451dd8065
 tags:
 - New
 entities: []

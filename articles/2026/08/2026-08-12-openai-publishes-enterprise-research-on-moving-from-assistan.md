@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-10-14-openai-says-eu-s-next-ai-chapter-is-agentic
 - 2026-07-31-openai-publishes-on-scientific-computing-in-the-age-of-agent
 - 2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the
+- 2026-09-01-openai-spotlights-how-ai-native-companies-turn-workflows-int
 - 2026-09-01-how-ai-native-companies-turn-workflows-into-operating-capabi
-- 2026-10-06-openai-and-ironclad-publish-work-on-computer-use-agents-for
 embedding_id: 2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI published research on how enterprises are adopting agentic AI, focusing o
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-14-openai-says-eu-s-next-ai-chapter-is-agentic]] · [[2026-07-31-openai-publishes-on-scientific-computing-in-the-age-of-agent]] · [[2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the]] · [[2026-09-01-how-ai-native-companies-turn-workflows-into-operating-capabi]] · [[2026-10-06-openai-and-ironclad-publish-work-on-computer-use-agents-for]]
+**Related:** [[2026-10-14-openai-says-eu-s-next-ai-chapter-is-agentic]] · [[2026-07-31-openai-publishes-on-scientific-computing-in-the-age-of-agent]] · [[2026-07-28-openai-publishes-field-report-on-scientific-computing-in-the]] · [[2026-09-01-openai-spotlights-how-ai-native-companies-turn-workflows-int]] · [[2026-09-01-how-ai-native-companies-turn-workflows-into-operating-capabi]]
 <!-- graph:end -->

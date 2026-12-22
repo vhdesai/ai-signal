@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-23-openai-extends-free-cyber-defense-access-to-ukraine-for-civi
 - 2026-09-23-openai-extends-daybreak-cyber-defense-program-to-ukraine
 - 2026-09-24-openai-to-supply-ukraine-s-cyber-teams-with-models-and-1b-in
 - 2026-08-10-openai-ships-a-less-restricted-cyber-model-for-defenders-und
 - 2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at
-- 2026-06-23-five-eyes-alliance-warns-ai-will-outpace-cyber-defenses-in-m
 embedding_id: 2026-09-23-openai-extends-cyber-access-to-ukraine-for-civilian-defense
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI announced that it is extending cyber access to Ukraine for civilian defen
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-23-openai-extends-daybreak-cyber-defense-program-to-ukraine]] · [[2026-09-24-openai-to-supply-ukraine-s-cyber-teams-with-models-and-1b-in]] · [[2026-08-10-openai-ships-a-less-restricted-cyber-model-for-defenders-und]] · [[2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at]] · [[2026-06-23-five-eyes-alliance-warns-ai-will-outpace-cyber-defenses-in-m]]
+**Related:** [[2026-09-23-openai-extends-free-cyber-defense-access-to-ukraine-for-civi]] · [[2026-09-23-openai-extends-daybreak-cyber-defense-program-to-ukraine]] · [[2026-09-24-openai-to-supply-ukraine-s-cyber-teams-with-models-and-1b-in]] · [[2026-08-10-openai-ships-a-less-restricted-cyber-model-for-defenders-und]] · [[2026-09-01-palo-alto-networks-frontier-ai-now-tips-the-scales-toward-at]]
 <!-- graph:end -->

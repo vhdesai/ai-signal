@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-microsoft-attackers-used-the-artex-ai-framework-to-exploit-a
+- 2026-12-14-nemesiis-fallout-widens-90-gov-sites-backdoored-as-attackers
 - 2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites
 - 2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in
-- 2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f
-- 2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d
 embedding_id: 2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Microsoft’s security team said nation-state actors and cybercriminals are abus
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites]] · [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in]] · [[2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]]
+**Related:** [[2026-12-12-microsoft-attackers-used-the-artex-ai-framework-to-exploit-a]] · [[2026-12-14-nemesiis-fallout-widens-90-gov-sites-backdoored-as-attackers]] · [[2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites]] · [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in]]
 <!-- graph:end -->

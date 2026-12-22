@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-27-databricks-acquires-row-zero-to-accelerate-agentic-ai-strate
+- 2026-09-27-replit-acquires-atta-to-bring-ai-business-analysis-into-its
+- 2026-10-02-replit-acquires-egyptian-tunisian-ai-analytics-startup-atta
 - 2026-05-02-databricks-appkit-replit-native-connector-for-enterprise-dat
 - 2026-05-26-replit-databricks-lakebase-launch-partner-vibe-code-apps-ins
-- 2026-08-06-databricks-releases-enterprise-grounded-reasoning-benchmark
-- 2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and
-- 2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f
 embedding_id: 2026-09-27-databricks-acquires-row-zero-replit-acquires-atta
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Databricks acquired Row Zero — a spreadsheet-native analytics tool designed fo
 
 **Entities:** [[Databricks]] · [[Microsoft]] · [[Snowflake]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-05-02-databricks-appkit-replit-native-connector-for-enterprise-dat]] · [[2026-05-26-replit-databricks-lakebase-launch-partner-vibe-code-apps-ins]] · [[2026-08-06-databricks-releases-enterprise-grounded-reasoning-benchmark]] · [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]]
+**Related:** [[2026-09-27-databricks-acquires-row-zero-to-accelerate-agentic-ai-strate]] · [[2026-09-27-replit-acquires-atta-to-bring-ai-business-analysis-into-its]] · [[2026-10-02-replit-acquires-egyptian-tunisian-ai-analytics-startup-atta]] · [[2026-05-02-databricks-appkit-replit-native-connector-for-enterprise-dat]] · [[2026-05-26-replit-databricks-lakebase-launch-partner-vibe-code-apps-ins]]
 <!-- graph:end -->

@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve
-- 2026-05-18-trending-microsoft-ai-chief-suleyman-white-collar-jobs-could
-- 2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star
-- 2026-05-18-mustafa-suleiman-microsoft-s-ai-chief-stated-today-that-most
+- 2026-12-07-suleyman-microsoft-ai-trails-the-frontier-by-two-to-three-mo
+- 2026-12-13-suleyman-blames-the-ai-race-on-male-competitive-paranoia
+- 2026-12-14-microsoft-s-suleyman-we-ve-been-boiling-the-frog-smith-press
+- 2026-11-01-microsoft-ai-ceo-mustafa-suleyman-warns-the-industry-against
 embedding_id: 2026-12-08-microsoft-ai-ceo-mustafa-suleyman-says-ai-wealth-won-t-trick
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Microsoft AI CEO Mustafa Suleyman told Fortune at its Brainstorm AI conference t
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-13-microsoft-ai-ceo-mustafa-suleyman-said-the-race-to-build-eve]] · [[2026-05-18-trending-microsoft-ai-chief-suleyman-white-collar-jobs-could]] · [[2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star]] · [[2026-05-18-mustafa-suleiman-microsoft-s-ai-chief-stated-today-that-most]]
+**Related:** [[2026-12-07-suleyman-microsoft-ai-trails-the-frontier-by-two-to-three-mo]] · [[2026-12-13-suleyman-blames-the-ai-race-on-male-competitive-paranoia]] · [[2026-12-14-microsoft-s-suleyman-we-ve-been-boiling-the-frog-smith-press]] · [[2026-11-01-microsoft-ai-ceo-mustafa-suleyman-warns-the-industry-against]]
 <!-- graph:end -->

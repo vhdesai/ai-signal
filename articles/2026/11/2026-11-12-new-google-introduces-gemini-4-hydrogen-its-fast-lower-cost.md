@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f
 - 2026-12-18-google-launches-gemini-helium-a-cheaper-token-efficient-fron
 - 2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score
-- 2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for
+- 2026-12-18-google-launches-gemini-helium-replacing-the-month-old-gemini
 embedding_id: 2026-11-12-new-google-introduces-gemini-4-hydrogen-its-fast-lower-cost
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Hydrogen sits below Carbon and Argon and becomes the default model in Search AI 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]] · [[2026-12-18-google-launches-gemini-helium-a-cheaper-token-efficient-fron]] · [[2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score]] · [[2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for]]
+**Related:** [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]] · [[2026-12-18-google-launches-gemini-helium-a-cheaper-token-efficient-fron]] · [[2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score]] · [[2026-12-18-google-launches-gemini-helium-replacing-the-month-old-gemini]]
 <!-- graph:end -->

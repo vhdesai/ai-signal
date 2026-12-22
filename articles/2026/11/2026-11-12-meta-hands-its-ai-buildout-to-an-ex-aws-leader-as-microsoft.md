@@ -25,10 +25,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-11-november-11-2026-cnbc
+- 2026-11-12-meta-hands-its-ai-buildout-to-ex-aws-executive-dave-brown-as
+- 2026-11-11-meta-s-longtime-infrastructure-chief-to-depart-ex-aws-execut
 - 2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate
 - 2026-11-11-meta-changes-leadership-of-its-ai-infrastructure-buildout
-- 2026-07-01-meta-plans-a-cloud-business-meta-compute-to-sell-excess-ai-c
+- 2026-12-15-meta-s-2026-data-center-push-is-behind-target-and-its-infras
 embedding_id: 2026-11-12-meta-hands-its-ai-buildout-to-an-ex-aws-leader-as-microsoft
 event_name: ''
 ---
@@ -42,5 +43,5 @@ Santosh Janardhan, who led Meta's infrastructure as capital spending grew from $
 
 **Entities:** [[Amazon]] · [[Meta]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-11-november-11-2026-cnbc]] · [[2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate]] · [[2026-11-11-meta-changes-leadership-of-its-ai-infrastructure-buildout]] · [[2026-07-01-meta-plans-a-cloud-business-meta-compute-to-sell-excess-ai-c]]
+**Related:** [[2026-11-12-meta-hands-its-ai-buildout-to-ex-aws-executive-dave-brown-as]] · [[2026-11-11-meta-s-longtime-infrastructure-chief-to-depart-ex-aws-execut]] · [[2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate]] · [[2026-11-11-meta-changes-leadership-of-its-ai-infrastructure-buildout]] · [[2026-12-15-meta-s-2026-data-center-push-is-behind-target-and-its-infras]]
 <!-- graph:end -->

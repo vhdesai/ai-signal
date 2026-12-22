@@ -23,10 +23,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-06-openai-and-anthropic-face-price-pressure-from-large-ai-custo
 - 2026-08-13-openai-and-anthropic-in-price-war-as-chinese-ai-rivals-gain
+- 2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027
 - 2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on
-- 2026-06-11-openai-considers-drastic-price-cuts-to-compete-with-anthropi
-- 2026-08-18-openai-q2-sales-show-tepid-growth-compared-with-anthropic
 embedding_id: 2026-09-23-dueling-price-cuts-land-days-after-both-ceos-called-for-a-sl
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic and OpenAI released cheaper models within hours of each other just day
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-13-openai-and-anthropic-in-price-war-as-chinese-ai-rivals-gain]] · [[2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on]] · [[2026-06-11-openai-considers-drastic-price-cuts-to-compete-with-anthropi]] · [[2026-08-18-openai-q2-sales-show-tepid-growth-compared-with-anthropic]]
+**Related:** [[2026-10-06-openai-and-anthropic-face-price-pressure-from-large-ai-custo]] · [[2026-08-13-openai-and-anthropic-in-price-war-as-chinese-ai-rivals-gain]] · [[2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027]] · [[2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on]]
 <!-- graph:end -->

@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-09-10-oracle-books-664b-ai-backlog-and-negative-free-cash-flow
 - 2026-09-11-oracle-posts-664b-ai-cloud-backlog-and-negative-free-cash-fl
 - 2026-06-09-oracle-reports-earnings-with-record-553b-ai-backlog
+- 2026-12-15-oracle-s-cloud-revenue-jumps-80-and-revives-the-ai-trade-tho
 - 2026-06-10-oracle-reports-record-q4-oci-revenue-surges-93-yoy-ai-backlo
-- 2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe
 embedding_id: 2026-09-11-oracle-books-664b-ai-cloud-backlog-then-gives-back-most-of-a
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Oracle's fiscal Q1 put remaining performance obligations at $664 billion, up $20
 
 **Entities:** [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-10-oracle-books-664b-ai-backlog-and-negative-free-cash-flow]] · [[2026-09-11-oracle-posts-664b-ai-cloud-backlog-and-negative-free-cash-fl]] · [[2026-06-09-oracle-reports-earnings-with-record-553b-ai-backlog]] · [[2026-06-10-oracle-reports-record-q4-oci-revenue-surges-93-yoy-ai-backlo]] · [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe]]
+**Related:** [[2026-09-10-oracle-books-664b-ai-backlog-and-negative-free-cash-flow]] · [[2026-09-11-oracle-posts-664b-ai-cloud-backlog-and-negative-free-cash-fl]] · [[2026-06-09-oracle-reports-earnings-with-record-553b-ai-backlog]] · [[2026-12-15-oracle-s-cloud-revenue-jumps-80-and-revives-the-ai-trade-tho]] · [[2026-06-10-oracle-reports-record-q4-oci-revenue-surges-93-yoy-ai-backlo]]
 <!-- graph:end -->

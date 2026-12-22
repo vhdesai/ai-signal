@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-05-16-may-api-pricing-shakeup-xai-raises-10-deepseek-mistral-cut-7
 - 2026-09-22-xai-ships-grok-4-7-at-same-2-6-price-with-faster-coding
 - 2026-04-17-grok-4-3-beta-goes-live-for-supergrok-heavy
-- 2026-09-21-xai-ships-grok-4-7-at-unchanged-2-6-pricing-with-a-larger-ba
+- 2026-09-22-xai-ships-grok-4-7-at-same-price-with-faster-coding-but-unde
 embedding_id: 2026-05-06-xai-ships-grok-4-3-now-available-in-palantir-aip
 event_name: ''
 ---
@@ -40,5 +40,5 @@ xAI released Grok 4.3 on May 6, posting 53+ on the Artificial Analysis Intellige
 
 **Entities:** [[Palantir]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-21-xai-releases-grok-4-7-at-the-same-2-6-price-as-grok-4-6]] · [[2026-05-16-may-api-pricing-shakeup-xai-raises-10-deepseek-mistral-cut-7]] · [[2026-09-22-xai-ships-grok-4-7-at-same-2-6-price-with-faster-coding]] · [[2026-04-17-grok-4-3-beta-goes-live-for-supergrok-heavy]] · [[2026-09-21-xai-ships-grok-4-7-at-unchanged-2-6-pricing-with-a-larger-ba]]
+**Related:** [[2026-09-21-xai-releases-grok-4-7-at-the-same-2-6-price-as-grok-4-6]] · [[2026-05-16-may-api-pricing-shakeup-xai-raises-10-deepseek-mistral-cut-7]] · [[2026-09-22-xai-ships-grok-4-7-at-same-2-6-price-with-faster-coding]] · [[2026-04-17-grok-4-3-beta-goes-live-for-supergrok-heavy]] · [[2026-09-22-xai-ships-grok-4-7-at-same-price-with-faster-coding-but-unde]]
 <!-- graph:end -->

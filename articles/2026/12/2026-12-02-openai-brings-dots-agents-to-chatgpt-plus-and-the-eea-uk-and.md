@@ -21,8 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-02-december-2-2026-techcrunch
-- 2026-09-30-openai-dev-day-dots-agents-gpt-6-1-sol-chatgpt-space-and-a-5
+- 2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa
+- 2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own
 - 2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh
 embedding_id: 2026-12-02-openai-brings-dots-agents-to-chatgpt-plus-and-the-eea-uk-and
 event_name: ''
@@ -37,5 +37,5 @@ Dots — always-on agents with their own cloud computer and browser — are now 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-02-december-2-2026-techcrunch]] · [[2026-09-30-openai-dev-day-dots-agents-gpt-6-1-sol-chatgpt-space-and-a-5]] · [[2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh]]
+**Related:** [[2026-12-02-openai-opens-its-dots-agent-to-chatgpt-plus-and-europe-as-pa]] · [[2026-11-19-computer-use-agents-go-mainstream-gemini-on-mac-apple-s-own]] · [[2026-11-14-chatgpt-wallet-lets-openai-s-dots-agents-buy-on-a-user-s-beh]]
 <!-- graph:end -->

@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-microsoft-s-smith-warns-of-ai-neuralese-as-white-house-conve
 - 2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy
+- 2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa
 - 2026-12-10-jpmorgan-and-microsoft-leaders-warn-congress-on-ai-cyberthre
-- 2026-09-20-altman-huang-cook-and-musk-reported-as-confirmed-for-the-tru
-- 2026-09-29-ai-ceos-meet-trump-and-speaker-johnson-at-the-white-house
 embedding_id: 2026-12-08-white-house-super-intelligence-task-force-summons-bank-and-t
 event_name: ''
 ---
@@ -36,5 +36,5 @@ President Trump’s Super Intelligence Task Force scheduled a cybersecurity and 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy]] · [[2026-12-10-jpmorgan-and-microsoft-leaders-warn-congress-on-ai-cyberthre]] · [[2026-09-20-altman-huang-cook-and-musk-reported-as-confirmed-for-the-tru]] · [[2026-09-29-ai-ceos-meet-trump-and-speaker-johnson-at-the-white-house]]
+**Related:** [[2026-12-09-microsoft-s-smith-warns-of-ai-neuralese-as-white-house-conve]] · [[2026-11-13-the-white-house-ai-task-force-s-second-meeting-focuses-on-cy]] · [[2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa]] · [[2026-12-10-jpmorgan-and-microsoft-leaders-warn-congress-on-ai-cyberthre]]
 <!-- graph:end -->

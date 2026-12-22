@@ -26,8 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-13-sam-altman-confirms-openai-will-not-ipo-in-2026
 - 2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety
+- 2026-09-13-sam-altman-confirms-openai-will-not-go-public-in-2026
 - 2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing
-- 2026-06-10-sam-altman-tells-staff-openai-could-go-public-within-the-nex
 embedding_id: 2026-09-12-sam-altman-an-openai-ipo-in-2026-would-be-ill-advised
 event_name: ''
 ---
@@ -41,5 +41,5 @@ In a Fortune interview, Altman said “We’re not rushing into an IPO. I actual
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-13-sam-altman-confirms-openai-will-not-ipo-in-2026]] · [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]] · [[2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing]] · [[2026-06-10-sam-altman-tells-staff-openai-could-go-public-within-the-nex]]
+**Related:** [[2026-09-13-sam-altman-confirms-openai-will-not-ipo-in-2026]] · [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]] · [[2026-09-13-sam-altman-confirms-openai-will-not-go-public-in-2026]] · [[2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing]]
 <!-- graph:end -->

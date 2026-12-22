@@ -21,14 +21,9 @@ themes:
 - company-storylines
 - company-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-12-altman-confirms-openai-ipo-pushed-to-2027-nvidia-in-talks-to
-- 2026-09-12-sam-altman-an-openai-ipo-in-2026-would-be-ill-advised
-- 2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety
-- 2026-06-26-openai-reportedly-delays-ipo-to-2027-as-altman-holds-out-for
-- 2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing
+dedupe_status: duplicate
+canonical_article_id: 2026-09-13-sam-altman-confirms-openai-will-not-go-public-in-2026
+related_article_ids: []
 embedding_id: 2026-09-13-sam-altman-confirms-openai-will-not-ipo-in-2026
 event_name: ''
 ---
@@ -42,5 +37,5 @@ Sam Altman told Fortune that OpenAI will not IPO in 2026, calling this "an ill-a
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-12-altman-confirms-openai-ipo-pushed-to-2027-nvidia-in-talks-to]] · [[2026-09-12-sam-altman-an-openai-ipo-in-2026-would-be-ill-advised]] · [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]] · [[2026-06-26-openai-reportedly-delays-ipo-to-2027-as-altman-holds-out-for]] · [[2026-06-01-altman-downplays-openai-ipo-timing-after-anthropic-s-filing]]
+**Canonical:** [[2026-09-13-sam-altman-confirms-openai-will-not-go-public-in-2026]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-05-28-nvidia-plans-new-taiwan-hq-and-100-150b-annual-taiwan-invest
 title: Nvidia Plans New Taiwan HQ and $100–150B Annual Taiwan Investment
 date: '2026-05-28'
-source: 'Source: Money Morning Magnificent 7 Weekly'
+source: Money Morning Magnificent 7 Weekly
 url_original: null
 url_canonical: null
 url_status: missing
@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-05-27-nvidia-commits-150b-per-year-to-make-taiwan-the-epicenter-of
 - 2026-08-27-nvidia-posts-record-96-2b-quarter-adds-440b-in-market-value
 - 2026-05-23-nvidia-reported-81-6b-in-quarterly-revenue-another-record-wi
-- 2026-09-04-nvidia-s-investments-grow-to-99-billion-as-chip-giant-become
 embedding_id: 2026-05-28-nvidia-plans-new-taiwan-hq-and-100-150b-annual-taiwan-invest
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Nvidia CEO Jensen Huang on May 27 announced plans for a new Taiwan headquarters 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-27-nvidia-commits-150b-per-year-to-make-taiwan-the-epicenter-of]] · [[2026-08-27-nvidia-posts-record-96-2b-quarter-adds-440b-in-market-value]] · [[2026-05-23-nvidia-reported-81-6b-in-quarterly-revenue-another-record-wi]] · [[2026-09-04-nvidia-s-investments-grow-to-99-billion-as-chip-giant-become]]
+**Related:** [[2026-05-27-nvidia-commits-150b-per-year-to-make-taiwan-the-epicenter-of]] · [[2026-08-27-nvidia-posts-record-96-2b-quarter-adds-440b-in-market-value]] · [[2026-05-23-nvidia-reported-81-6b-in-quarterly-revenue-another-record-wi]]
 <!-- graph:end -->

@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-senator-hawley-introduces-first-republican-bill-for-a-one-ye
+- 2026-12-10-warren-calls-for-jail-time-for-ai-executives-hawley-files-da
 - 2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai
 - 2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the
 - 2026-12-09-sen-hawley-introduces-the-first-republican-ai-data-center-mo
-- 2026-07-10-senator-markey-unveils-an-ai-accountability-package-of-bills
 embedding_id: 2026-03-28-a-bipartisan-senate-coalition-introduced-legislation-requiri
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A bipartisan Senate coalition introduced legislation requiring mandatory energy 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-09-senator-hawley-introduces-first-republican-bill-for-a-one-ye]] · [[2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-12-09-sen-hawley-introduces-the-first-republican-ai-data-center-mo]] · [[2026-07-10-senator-markey-unveils-an-ai-accountability-package-of-bills]]
+**Related:** [[2026-12-09-senator-hawley-introduces-first-republican-bill-for-a-one-ye]] · [[2026-12-10-warren-calls-for-jail-time-for-ai-executives-hawley-files-da]] · [[2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-12-09-sen-hawley-introduces-the-first-republican-ai-data-center-mo]]
 <!-- graph:end -->

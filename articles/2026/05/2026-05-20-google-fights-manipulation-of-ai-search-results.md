@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-07-27-google-s-ai-search-is-rapidly-becoming-the-default
 - 2026-10-19-german-court-ruling-adds-to-legal-pressure-over-google-ai-an
 - 2026-08-20-google-gives-publishers-a-new-way-to-fight-ai-driven-traffic
-- 2026-05-18-google-s-threat-intelligence-group-disrupted-a-planned-mass
+- 2026-12-21-in-a-since-deleted-post-google-staff-said-ai-answers-are-bre
 embedding_id: 2026-05-20-google-fights-manipulation-of-ai-search-results
 event_name: ''
 ---
@@ -39,5 +39,5 @@ BBC coverage cited in the daily digest said Google’s AI search results are bei
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-22-google-ai-overviews-vulnerable-to-disregard-prompt-style-man]] · [[2026-07-27-google-s-ai-search-is-rapidly-becoming-the-default]] · [[2026-10-19-german-court-ruling-adds-to-legal-pressure-over-google-ai-an]] · [[2026-08-20-google-gives-publishers-a-new-way-to-fight-ai-driven-traffic]] · [[2026-05-18-google-s-threat-intelligence-group-disrupted-a-planned-mass]]
+**Related:** [[2026-05-22-google-ai-overviews-vulnerable-to-disregard-prompt-style-man]] · [[2026-07-27-google-s-ai-search-is-rapidly-becoming-the-default]] · [[2026-10-19-german-court-ruling-adds-to-legal-pressure-over-google-ai-an]] · [[2026-08-20-google-gives-publishers-a-new-way-to-fight-ai-driven-traffic]] · [[2026-12-21-in-a-since-deleted-post-google-staff-said-ai-answers-are-bre]]
 <!-- graph:end -->

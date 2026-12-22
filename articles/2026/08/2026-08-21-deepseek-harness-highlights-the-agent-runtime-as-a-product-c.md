@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-08-17-deepseek-releases-deepseek-harness-developer-preview
 - 2026-08-14-deepseek-open-sources-deepseek-harness-a-modular-agent-runti
 - 2026-08-21-nvidia-research-the-agent-harness-not-the-base-model-drives
-- 2026-08-13-deepseek-open-sources-harness-and-moves-v4-pro-to-general-av
+- 2026-11-03-deepseek-adds-creator-mode-to-its-harness-agent-platform
 embedding_id: 2026-08-21-deepseek-harness-highlights-the-agent-runtime-as-a-product-c
 event_name: ''
 ---
@@ -39,5 +39,5 @@ TechCrunch covered NVIDIA's conclusion that the harness around an AI model can m
 
 **Entities:** [[DeepSeek]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-08-17-deepseek-releases-deepseek-harness-developer-preview]] · [[2026-08-14-deepseek-open-sources-deepseek-harness-a-modular-agent-runti]] · [[2026-08-21-nvidia-research-the-agent-harness-not-the-base-model-drives]] · [[2026-08-13-deepseek-open-sources-harness-and-moves-v4-pro-to-general-av]]
+**Related:** [[2026-08-17-deepseek-releases-deepseek-harness-developer-preview]] · [[2026-08-14-deepseek-open-sources-deepseek-harness-a-modular-agent-runti]] · [[2026-08-21-nvidia-research-the-agent-harness-not-the-base-model-drives]] · [[2026-11-03-deepseek-adds-creator-mode-to-its-harness-agent-platform]]
 <!-- graph:end -->

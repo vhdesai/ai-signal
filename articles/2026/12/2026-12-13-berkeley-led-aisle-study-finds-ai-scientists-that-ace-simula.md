@@ -28,11 +28,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-uc-berkeley-led-aisle-study-ai-scientists-ace-simulations-bu
 - 2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele
 - 2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips
 - 2026-11-24-shellbench-finds-even-the-best-ai-agents-fail-more-than-a-th
 - 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
-- 2026-04-15-research-breakthroughs
 embedding_id: 2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula
 event_name: ''
 ---
@@ -46,5 +46,5 @@ Researchers from UC Berkeley, the University of Toronto, UNSW and other institut
 
 **Entities:** [[Baidu]] · [[Google]] · [[Meta]] · [[OpenAI]] · [[Oracle]] · [[TSMC]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips]] · [[2026-11-24-shellbench-finds-even-the-best-ai-agents-fail-more-than-a-th]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-04-15-research-breakthroughs]]
+**Related:** [[2026-12-12-uc-berkeley-led-aisle-study-ai-scientists-ace-simulations-bu]] · [[2026-12-04-neurips-evaluations-datasets-track-grows-about-80-as-berkele]] · [[2026-12-10-lam-commits-25-million-to-berkeley-chip-research-as-neurips]] · [[2026-11-24-shellbench-finds-even-the-best-ai-agents-fail-more-than-a-th]] · [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]]
 <!-- graph:end -->

@@ -4,14 +4,14 @@ title: 'Reuters: Magnificent Seven AI-fueled earnings wrap — Nvidia still lead
   85% YoY growth'
 date: '2026-05-21'
 source: Reuters via U.S. News Money
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://money.usnews.com/investing/news/articles/2026-05-21/major-takeaways-from-magnificent-sevens-ai-fueled-earnings
+url_canonical: https://money.usnews.com/investing/news/articles/2026-05-21/major-takeaways-from-magnificent-sevens-ai-fueled-earnings
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: fb3e3656262c8e706b38f63e32b76d6b5de84a4878105f63bbc5d2c735d26248
 normalized_title_hash: 8cb13bea3443d6b3
-canonical_url_hash: ''
+canonical_url_hash: 3ad5fe3a1dd98a6f
 tags:
 - New
 entities:

@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-09-24-oracle-issues-force-majeure-notice-on-project-jupiter-data-c
 - 2026-09-24-oracle-issues-force-majeure-notice-on-165b-project-jupiter-d
 - 2026-09-25-oracle-issues-force-majeure-notice-on-project-jupiter-openai
+- 2026-10-02-oracle-issues-force-majeure-notice-on-165b-project-jupiter
 - 2026-09-24-oracle-issues-force-majeure-notice-on-its-165b-stargate-camp
-- 2026-09-24-oracle-sends-force-majeure-notice-on-project-jupiter-its-fla
 embedding_id: 2026-09-24-oracle-invokes-force-majeure-on-the-2-45gw-project-jupiter-a
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Oracle sent a force majeure notice to a Blue Owl Capital unit tied to Project Ju
 
 **Entities:** [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-24-oracle-issues-force-majeure-notice-on-project-jupiter-data-c]] · [[2026-09-24-oracle-issues-force-majeure-notice-on-165b-project-jupiter-d]] · [[2026-09-25-oracle-issues-force-majeure-notice-on-project-jupiter-openai]] · [[2026-09-24-oracle-issues-force-majeure-notice-on-its-165b-stargate-camp]] · [[2026-09-24-oracle-sends-force-majeure-notice-on-project-jupiter-its-fla]]
+**Related:** [[2026-09-24-oracle-issues-force-majeure-notice-on-project-jupiter-data-c]] · [[2026-09-24-oracle-issues-force-majeure-notice-on-165b-project-jupiter-d]] · [[2026-09-25-oracle-issues-force-majeure-notice-on-project-jupiter-openai]] · [[2026-10-02-oracle-issues-force-majeure-notice-on-165b-project-jupiter]] · [[2026-09-24-oracle-issues-force-majeure-notice-on-its-165b-stargate-camp]]
 <!-- graph:end -->

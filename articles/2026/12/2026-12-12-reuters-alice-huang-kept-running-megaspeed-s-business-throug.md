@@ -23,10 +23,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-06-nyt-china-s-top-spy-agency-recruited-woman-who-targeted-jens
 - 2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur
 - 2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in
-- 2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls
-- 2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web
 embedding_id: 2026-12-12-reuters-alice-huang-kept-running-megaspeed-s-business-throug
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Alice Huang, a central figure in the alleged diversion of advanced Nvidia AI chi
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]] · [[2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls]] · [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]]
+**Related:** [[2026-11-06-nyt-china-s-top-spy-agency-recruited-woman-who-targeted-jens]] · [[2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]]
 <!-- graph:end -->

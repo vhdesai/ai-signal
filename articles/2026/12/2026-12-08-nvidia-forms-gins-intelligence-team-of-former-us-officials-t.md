@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-11-07-us-intelligence-memo-reportedly-says-china-recruited-a-tech
 - 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 - 2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls
+- 2026-11-06-nyt-china-s-top-spy-agency-recruited-woman-who-targeted-jens
 - 2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus
-- 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
 embedding_id: 2026-12-08-nvidia-forms-gins-intelligence-team-of-former-us-officials-t
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Nvidia has formed a Global Intelligence/National Security team, dubbed GINS, tha
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-07-us-intelligence-memo-reportedly-says-china-recruited-a-tech]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls]] · [[2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]]
+**Related:** [[2026-11-07-us-intelligence-memo-reportedly-says-china-recruited-a-tech]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls]] · [[2026-11-06-nyt-china-s-top-spy-agency-recruited-woman-who-targeted-jens]] · [[2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus]]
 <!-- graph:end -->

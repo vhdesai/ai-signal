@@ -24,9 +24,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-29-october-28-2026-wall-street-journal
 - 2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec
 - 2026-07-22-alphabet-s-earnings-show-ai-capex-is-now-a-governance-questi
+- 2026-10-29-alphabet-posts-its-worst-day-ever-as-amazon-follows-it-lower
 - 2026-07-26-alphabet-leans-on-neoclouds-conceding-it-can-t-build-fast-en
 - 2026-07-30-amazon-lifts-2026-capex-to-220b-as-aws-growth-accelerates-to
 embedding_id: 2026-07-22-alphabet-beats-on-revenue-and-82-cloud-growth-but-205b-capex
@@ -42,5 +42,5 @@ Alphabet reported Q2 revenue of $119.8B (up 24%), with Google Cloud surging 82% 
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-29-october-28-2026-wall-street-journal]] · [[2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec]] · [[2026-07-22-alphabet-s-earnings-show-ai-capex-is-now-a-governance-questi]] · [[2026-07-26-alphabet-leans-on-neoclouds-conceding-it-can-t-build-fast-en]] · [[2026-07-30-amazon-lifts-2026-capex-to-220b-as-aws-growth-accelerates-to]]
+**Related:** [[2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec]] · [[2026-07-22-alphabet-s-earnings-show-ai-capex-is-now-a-governance-questi]] · [[2026-10-29-alphabet-posts-its-worst-day-ever-as-amazon-follows-it-lower]] · [[2026-07-26-alphabet-leans-on-neoclouds-conceding-it-can-t-build-fast-en]] · [[2026-07-30-amazon-lifts-2026-capex-to-220b-as-aws-growth-accelerates-to]]
 <!-- graph:end -->

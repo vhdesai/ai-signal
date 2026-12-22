@@ -9,7 +9,7 @@ url_canonical: https://www.marktechpost.com/2026/09/21/nvidia-sol-pi-ai-discover
 url_status: broken
 digest_source: digests\raw\2026-09-22_090723_Inbox_Fw Daily AI News Digest - September
   22, 2026.md
-content_hash: 6b7657c23bb48956596b4fb3c92a49eb1a56aa331980c56b7502311d533e4569
+content_hash: aca8f9fd6b6b6bc0bb532bb560ff6c582b098098a0b8b652901b91e37d6a26f0
 normalized_title_hash: 1dc8119f25de8126
 canonical_url_hash: 50f2512d301d493f
 tags: []
@@ -31,7 +31,7 @@ event_name: ''
 
 # NVIDIA's SoL-Pi: AI-Discovered Harness Optimizations Cut Coding-Agent Token Traffic Up to 49%
 
-Researchers from NVIDIA, NTU, and MIT released SoL-Pi, four harness-level efficiency mechanisms — Action Fusion, Online Context Compact, ObservationPack, and an Evidence-Preserving Reducer — for the open-source Pi coding agent. Notably, the mechanisms were discovered by an AI running automated research loops across 152 proposed directions and 535 executable environments, totaling more than 3,000 runs and 60,000 agent-environment interactions. On the held-out 51-task EdgeBench, SoL-Pi cuts token traffic 44.7–49.0% and API cost roughly 33% while retaining about 94% of Pi's score on both GPT-5.6 Sol and Opus 5. It ships on GitHub under NVlabs as an MIT-licensed extension to unmodified Pi — agent efficiency is moving into the harness layer, and it can be captured without changing models. Academic Research HOT ACADEMIC
+Researchers from NVIDIA, NTU, and MIT released SoL-Pi, four harness-level efficiency mechanisms — Action Fusion, Online Context Compact, ObservationPack, and an Evidence-Preserving Reducer — for the open-source Pi coding agent. Notably, the mechanisms were discovered by an AI running automated research loops across 152 proposed directions and 535 executable environments, totaling more than 3,000 runs and 60,000 agent-environment interactions. On the held-out 51-task EdgeBench, SoL-Pi cuts token traffic 44.7–49.0% and API cost roughly 33% while retaining about 94% of Pi's score on both GPT-5.6 Sol and Opus 5. It ships on GitHub under NVlabs as an MIT-licensed extension to unmodified Pi — agent efficiency is moving into the harness layer, and it can be captured without changing models. Academic Research ACADEMIC
 
 <!-- graph:start -->
 ## Connections

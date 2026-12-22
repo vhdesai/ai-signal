@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-09-09-oracle-is-the-ai-hyperscaler-most-likely-to-blink-earnings-t
 - 2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex
 - 2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic
-- 2026-12-13-on-cbs-s-face-the-nation-minneapolis-fed-president-neel-kash
 - 2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop
+- 2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe
 embedding_id: 2026-12-13-oracle-and-micron-earnings-test-the-ai-trade-as-the-economy
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Oracle, which The Wall Street Journal calls the smallest hyperscaler with the sh
 
 **Entities:** [[Oracle]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-09-oracle-is-the-ai-hyperscaler-most-likely-to-blink-earnings-t]] · [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex]] · [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-12-13-on-cbs-s-face-the-nation-minneapolis-fed-president-neel-kash]] · [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop]]
+**Related:** [[2026-09-09-oracle-is-the-ai-hyperscaler-most-likely-to-blink-earnings-t]] · [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex]] · [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop]] · [[2026-12-15-oracle-burns-a-record-24-4-billion-but-calms-ai-financing-fe]]
 <!-- graph:end -->

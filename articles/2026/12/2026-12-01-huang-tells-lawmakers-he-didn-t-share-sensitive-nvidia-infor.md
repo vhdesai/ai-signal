@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o
 - 2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12
+- 2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces
 - 2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before
 - 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
-- 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 embedding_id: 2026-12-01-huang-tells-lawmakers-he-didn-t-share-sensitive-nvidia-infor
 event_name: ''
 ---
@@ -42,5 +42,5 @@ In a closed-door House session, Jensen Huang said he doesn't believe he gave sen
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]]
+**Related:** [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-nearly-12]] · [[2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces]] · [[2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]]
 <!-- graph:end -->

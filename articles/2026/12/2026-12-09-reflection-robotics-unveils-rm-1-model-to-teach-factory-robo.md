@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse
 - 2026-12-08-reflection-ai-completes-pretraining-of-839b-parameter-beam-2
 - 2026-08-20-generalist-ai-s-gen-1-5-robot-model-learns-new-tasks-from-a
-- 2026-12-11-memories-ai-launches-memories-replay-models-to-turn-first-pe
+- 2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i
 embedding_id: 2026-12-09-reflection-robotics-unveils-rm-1-model-to-teach-factory-robo
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Reflection Robotics unveiled RM-1, an AI model it says can learn precise assembl
 
 **Entities:** [[Meta]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]]
-**Related:** [[2026-10-05-reflection-ai-introduces-beam-a-501b-open-weight-moe-model-f]] · [[2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse]] · [[2026-12-08-reflection-ai-completes-pretraining-of-839b-parameter-beam-2]] · [[2026-08-20-generalist-ai-s-gen-1-5-robot-model-learns-new-tasks-from-a]] · [[2026-12-11-memories-ai-launches-memories-replay-models-to-turn-first-pe]]
+**Related:** [[2026-10-05-reflection-ai-introduces-beam-a-501b-open-weight-moe-model-f]] · [[2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse]] · [[2026-12-08-reflection-ai-completes-pretraining-of-839b-parameter-beam-2]] · [[2026-08-20-generalist-ai-s-gen-1-5-robot-model-learns-new-tasks-from-a]] · [[2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i]]
 <!-- graph:end -->

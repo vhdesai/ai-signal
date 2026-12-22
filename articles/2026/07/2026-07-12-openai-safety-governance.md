@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-12-openai-safety-leadership-turnover-remains-under-scrutiny
+- 2026-10-05-openai-safety-employee-david-robinson-resigns-warning-on-ai
 - 2026-10-02-openai-cuts-ties-with-three-safety-researchers-a-fourth-also
 - 2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a
-- 2026-04-06-openai-s-c-suite-experienced-significant-turbulence-this-wee
-- 2026-08-11-openai-s-head-of-ethics-departs-under-a-year-after-joining
+- 2026-12-18-openai-moves-its-safety-teams-back-under-research-chief-mark
 embedding_id: 2026-07-12-openai-safety-governance
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Business Insider reports that leaders responsible for AI safety at OpenAI contin
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-07-12-openai-safety-leadership-turnover-remains-under-scrutiny]] · [[2026-10-02-openai-cuts-ties-with-three-safety-researchers-a-fourth-also]] · [[2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a]] · [[2026-04-06-openai-s-c-suite-experienced-significant-turbulence-this-wee]] · [[2026-08-11-openai-s-head-of-ethics-departs-under-a-year-after-joining]]
+**Related:** [[2026-07-12-openai-safety-leadership-turnover-remains-under-scrutiny]] · [[2026-10-05-openai-safety-employee-david-robinson-resigns-warning-on-ai]] · [[2026-10-02-openai-cuts-ties-with-three-safety-researchers-a-fourth-also]] · [[2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a]] · [[2026-12-18-openai-moves-its-safety-teams-back-under-research-chief-mark]]
 <!-- graph:end -->

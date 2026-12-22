@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-07-30-thursday-july-30-2026
+- 2026-10-01-microsoft-caps-best-quarter-since-1998-up-37-5-in-q3-2026
 - 2026-07-27-amazon-and-microsoft-head-into-earnings-defending-400b-in-20
-- 2026-09-25-saturday-september-26-2026
 - 2026-05-14-microsoft-s-625b-remaining-performance-obligation-reframes-i
 - 2026-05-03-hyperscaler-2026-ai-capex-tracking-700b-combined
+- 2026-11-08-ai-companies-have-issued-more-than-300-billion-in-new-stock
 embedding_id: 2026-08-04-microsoft-closes-up-for-2026-finally
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The Information reports that Microsoft's stock has finally closed positive for 2
 
 **Entities:** [[Anthropic]] · [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-30-thursday-july-30-2026]] · [[2026-07-27-amazon-and-microsoft-head-into-earnings-defending-400b-in-20]] · [[2026-09-25-saturday-september-26-2026]] · [[2026-05-14-microsoft-s-625b-remaining-performance-obligation-reframes-i]] · [[2026-05-03-hyperscaler-2026-ai-capex-tracking-700b-combined]]
+**Related:** [[2026-10-01-microsoft-caps-best-quarter-since-1998-up-37-5-in-q3-2026]] · [[2026-07-27-amazon-and-microsoft-head-into-earnings-defending-400b-in-20]] · [[2026-05-14-microsoft-s-625b-remaining-performance-obligation-reframes-i]] · [[2026-05-03-hyperscaler-2026-ai-capex-tracking-700b-combined]] · [[2026-11-08-ai-companies-have-issued-more-than-300-billion-in-new-stock]]
 <!-- graph:end -->

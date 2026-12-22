@@ -23,7 +23,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-20-mit-keeps-ai-models-of-chaotic-systems-within-physically-pos
 - 2026-11-20-mit-method-guarantees-ai-models-of-chaotic-systems-stay-phys
-- 2026-10-12-hardwired-frontier-ai-pause-is-technically-feasible-uc-berke
 embedding_id: 2026-11-20-mit-guarantees-that-ai-models-of-chaotic-systems-stay-within
 event_name: ''
 ---
@@ -36,5 +35,5 @@ Researchers at MIT's Laboratory for Information and Decision Systems built physi
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-mit-keeps-ai-models-of-chaotic-systems-within-physically-pos]] · [[2026-11-20-mit-method-guarantees-ai-models-of-chaotic-systems-stay-phys]] · [[2026-10-12-hardwired-frontier-ai-pause-is-technically-feasible-uc-berke]]
+**Related:** [[2026-11-20-mit-keeps-ai-models-of-chaotic-systems-within-physically-pos]] · [[2026-11-20-mit-method-guarantees-ai-models-of-chaotic-systems-stay-phys]]
 <!-- graph:end -->

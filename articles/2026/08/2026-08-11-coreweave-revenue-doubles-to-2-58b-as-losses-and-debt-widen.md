@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-12_075416_Inbox_Fw Daily AI News Digest - August
   12, 2026.md
-content_hash: 8c32df514a3e2eece90ad09c69d5adcd7839ca28bee96320d99e041c5d7b7d52
+content_hash: 938399d30e4b11bcf06cc8aac8d7de51b494ab2f76f78d04b45607ffeedfbd0f
 normalized_title_hash: d7f7873ac6621ddf
 canonical_url_hash: ''
 tags: []
@@ -32,7 +32,7 @@ event_name: ''
 
 # CoreWeave Revenue Doubles to $2.58B as Losses and Debt Widen
 
-CoreWeave reported Q2 revenue of ~$2.58B — ~2× YoY — with net losses widening to ~$626M against ~$35B of debt and a ~$99B backlog. The clearest current read on AI infrastructure demand and how that demand is being funded. Stock rose sharply on the print. CNBC Industry News BREAKING LEADERSHIP
+CoreWeave reported Q2 revenue of ~$2.58B — ~2× YoY — with net losses widening to ~$626M against ~$35B of debt and a ~$99B backlog. The clearest current read on AI infrastructure demand and how that demand is being funded. Stock rose sharply on the print. CNBC Industry News LEADERSHIP
 
 <!-- graph:start -->
 ## Connections

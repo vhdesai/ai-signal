@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-10-nvidia-shrugs-off-ai-credit-jitters-hitting-broadcom-and-ora
 - 2026-08-03-xsight-labs-is-a-reminder-that-networking-silicon-is-becomin
 - 2026-10-05-morgan-stanley-says-nvidia-and-broadcom-are-shielded-as-ai-p
 - 2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n
-- 2026-09-02-broadcom-s-ai-revenue-surge-reinforces-the-non-gpu-infrastru
 embedding_id: 2026-09-05-ai-s-next-bottlenecks-nvidia-broadcom-and-crowdstrike-move-u
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Investing.com reports that Nvidia, Broadcom, and CrowdStrike are moving up the A
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-03-xsight-labs-is-a-reminder-that-networking-silicon-is-becomin]] · [[2026-10-05-morgan-stanley-says-nvidia-and-broadcom-are-shielded-as-ai-p]] · [[2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n]] · [[2026-09-02-broadcom-s-ai-revenue-surge-reinforces-the-non-gpu-infrastru]]
+**Related:** [[2026-10-10-nvidia-shrugs-off-ai-credit-jitters-hitting-broadcom-and-ora]] · [[2026-08-03-xsight-labs-is-a-reminder-that-networking-silicon-is-becomin]] · [[2026-10-05-morgan-stanley-says-nvidia-and-broadcom-are-shielded-as-ai-p]] · [[2026-10-10-gpu-access-becomes-a-fragmented-market-across-hyperscalers-n]]
 <!-- graph:end -->

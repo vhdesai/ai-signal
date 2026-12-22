@@ -2,7 +2,7 @@
 article_id: 2026-05-28-microsoft-outperforms-in-holiday-shortened-magnificent-7-wee
 title: Microsoft Outperforms in Holiday-Shortened Magnificent 7 Week
 date: '2026-05-28'
-source: 'Source: Money Morning'
+source: Money Morning
 url_original: null
 url_canonical: null
 url_status: missing
@@ -26,8 +26,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-23-microsoft-is-worst-magnificent-seven-performer-of-2026-down
 - 2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel
-- 2026-07-30-thursday-july-30-2026
-- 2026-10-29-october-28-2026-wall-street-journal
+- 2026-10-01-microsoft-caps-best-quarter-since-1998-up-37-5-in-q3-2026
+- 2026-11-20-nvidia-drops-14-on-reported-sec-accounting-probe-extending-i
 embedding_id: 2026-05-28-microsoft-outperforms-in-holiday-shortened-magnificent-7-wee
 event_name: ''
 ---
@@ -41,5 +41,5 @@ In a two-session, Memorial-Day-shortened week, Microsoft rose roughly 3.4% to cl
 
 **Entities:** [[Microsoft]] · [[NVIDIA]] · [[Tesla]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-05-23-microsoft-is-worst-magnificent-seven-performer-of-2026-down]] · [[2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel]] · [[2026-07-30-thursday-july-30-2026]] · [[2026-10-29-october-28-2026-wall-street-journal]]
+**Related:** [[2026-05-23-microsoft-is-worst-magnificent-seven-performer-of-2026-down]] · [[2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel]] · [[2026-10-01-microsoft-caps-best-quarter-since-1998-up-37-5-in-q3-2026]] · [[2026-11-20-nvidia-drops-14-on-reported-sec-accounting-probe-extending-i]]
 <!-- graph:end -->

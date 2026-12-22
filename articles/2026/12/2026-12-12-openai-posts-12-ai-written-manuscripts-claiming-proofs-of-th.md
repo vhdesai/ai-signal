@@ -23,7 +23,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
+canonical_article_id: 2026-12-12-math-war-openai-posts-12-ai-written-preprints-that-undercut
 related_article_ids: []
 embedding_id: 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
 event_name: ''
@@ -38,5 +38,5 @@ OpenAI released 12 AI-generated manuscripts claiming proofs of the extended Riem
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
+**Canonical:** [[2026-12-12-math-war-openai-posts-12-ai-written-preprints-that-undercut]]
 <!-- graph:end -->

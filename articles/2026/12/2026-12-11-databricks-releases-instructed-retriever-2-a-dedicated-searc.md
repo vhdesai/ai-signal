@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-08-07-databricks-adds-ai-search-sql-function-and-natural-language
 - 2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found
 - 2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f
-- 2026-08-06-databricks-releases-enterprise-grounded-reasoning-benchmark
 embedding_id: 2026-12-11-databricks-releases-instructed-retriever-2-a-dedicated-searc
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Databricks introduced Instructed-Retriever-2, a single agentic search model that
 
 **Entities:** [[Databricks]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-08-07-databricks-adds-ai-search-sql-function-and-natural-language]] · [[2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-08-06-databricks-releases-enterprise-grounded-reasoning-benchmark]]
+**Related:** [[2026-11-11-databricks-positions-genie-for-extended-data-grounded-assign]] · [[2026-08-07-databricks-adds-ai-search-sql-function-and-natural-language]] · [[2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]]
 <!-- graph:end -->

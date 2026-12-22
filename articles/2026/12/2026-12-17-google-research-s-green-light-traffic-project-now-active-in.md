@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-07-07-google-research-using-collaboration-and-algorithms-to-reduce
 - 2026-07-07-the-power-of-collaboration-how-we-can-reduce-traffic-congest
 - 2026-09-24-mit-researchers-assess-the-promise-and-peril-of-visual-ai-fo
-- 2026-10-05-planetizen-reports-mit-is-creating-an-ai-powered-hub-for-pub
+- 2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth
 embedding_id: 2026-12-17-google-research-s-green-light-traffic-project-now-active-in
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Green Light uses aggregated Google Maps driving data and AI to recommend better 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-07-google-research-using-collaboration-and-algorithms-to-reduce]] · [[2026-07-07-the-power-of-collaboration-how-we-can-reduce-traffic-congest]] · [[2026-09-24-mit-researchers-assess-the-promise-and-peril-of-visual-ai-fo]] · [[2026-10-05-planetizen-reports-mit-is-creating-an-ai-powered-hub-for-pub]]
+**Related:** [[2026-07-07-google-research-using-collaboration-and-algorithms-to-reduce]] · [[2026-07-07-the-power-of-collaboration-how-we-can-reduce-traffic-congest]] · [[2026-09-24-mit-researchers-assess-the-promise-and-peril-of-visual-ai-fo]] · [[2026-11-09-chatgpt-holds-more-than-81-of-chatbot-traffic-as-its-growth]]
 <!-- graph:end -->

@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites
 - 2026-11-16-google-warns-agentic-hacking-tools-have-hit-an-inflection-po
+- 2026-12-14-nemesiis-fallout-widens-90-gov-sites-backdoored-as-attackers
 - 2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f
-- 2026-10-23-security-leaders-warn-of-faster-flaw-discovery
-- 2026-09-12-the-decoder-openai-agents-ran-a-2-000-package-rubygems-cyber
+- 2026-09-23-transluce-publishes-30-000-agent-logs-showing-exploit-style
 embedding_id: 2026-11-16-separate-google-and-fbi-linked-reports-show-different-paths
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google Threat Intelligence Group reported finding exploit_agent on an exposed th
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites]] · [[2026-11-16-google-warns-agentic-hacking-tools-have-hit-an-inflection-po]] · [[2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f]] · [[2026-10-23-security-leaders-warn-of-faster-flaw-discovery]] · [[2026-09-12-the-decoder-openai-agents-ran-a-2-000-package-rubygems-cyber]]
+**Related:** [[2026-12-14-ai-run-nemesiis-attacks-hit-80-us-government-websites]] · [[2026-11-16-google-warns-agentic-hacking-tools-have-hit-an-inflection-po]] · [[2026-12-14-nemesiis-fallout-widens-90-gov-sites-backdoored-as-attackers]] · [[2026-12-14-nemesiis-fallout-widens-as-attackers-lean-on-an-agentic-ai-f]] · [[2026-09-23-transluce-publishes-30-000-agent-logs-showing-exploit-style]]
 <!-- graph:end -->

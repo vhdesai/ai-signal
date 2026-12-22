@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-mit-s-dan-huttenlocher-to-step-down-as-dean-of-the-schwarzma
 - 2026-05-27-cornell-tech-hosts-inaugural-frontiers-of-ai-summit
 embedding_id: 2026-07-31-cornell-tech-appoints-new-associate-deans-for-research-and-e
 event_name: ''
@@ -33,5 +34,5 @@ Cornell Tech named Mert Sabuncu as Associate Dean for Research and Huseyin Topal
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-27-cornell-tech-hosts-inaugural-frontiers-of-ai-summit]]
+**Related:** [[2026-12-14-mit-s-dan-huttenlocher-to-step-down-as-dean-of-the-schwarzma]] · [[2026-05-27-cornell-tech-hosts-inaugural-frontiers-of-ai-summit]]
 <!-- graph:end -->

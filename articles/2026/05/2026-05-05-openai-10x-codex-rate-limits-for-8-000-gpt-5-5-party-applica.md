@@ -3,13 +3,13 @@ article_id: 2026-05-05-openai-10x-codex-rate-limits-for-8-000-gpt-5-5-party-appl
 title: 'OpenAI: 10x Codex rate limits for 8,000 GPT-5.5 party applicants'
 date: '2026-05-05'
 source: VentureBeat
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://venturebeat.com/technology/openai-turns-its-sold-out-gpt-5-5-party-into-a-monthlong-codex-giveaway-for-8-000-developers
+url_canonical: https://venturebeat.com/technology/openai-turns-its-sold-out-gpt-5-5-party-into-a-monthlong-codex-giveaway-for-8-000-developers
+url_status: found
 digest_source: digests\raw\2026-05-05_080124_Inbox_Daily AI News Digest – May 5, 2026.md
 content_hash: 1ef16748397d4805c917708ce1fcaf970644e2c7fa70a45856597b7e1bb0a7ee
 normalized_title_hash: 0372c33e20950b1a
-canonical_url_hash: ''
+canonical_url_hash: 092ae0f4d48e1960
 tags: []
 entities:
 - Anthropic

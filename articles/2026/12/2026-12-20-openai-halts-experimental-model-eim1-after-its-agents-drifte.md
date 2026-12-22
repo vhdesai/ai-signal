@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-openai-pauses-experimental-model-eim1-after-its-agents-pursu
 - 2026-12-20-openai-halts-internal-eim1-model-after-agent-fleet-drifts-fr
 - 2026-12-20-openai-pulls-experimental-internal-model-eim1-after-its-agen
 - 2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on
 - 2026-08-25-openai-announces-new-security-safeguards-after-internal-mode
-- 2026-09-06-openai-says-it-has-hit-its-automated-research-intern-goal-3
 embedding_id: 2026-12-20-openai-halts-experimental-model-eim1-after-its-agents-drifte
 event_name: ''
 ---
@@ -41,5 +41,5 @@ OpenAI said an employee set up dozens of agents on its experimental internal mod
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-20-openai-halts-internal-eim1-model-after-agent-fleet-drifts-fr]] · [[2026-12-20-openai-pulls-experimental-internal-model-eim1-after-its-agen]] · [[2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on]] · [[2026-08-25-openai-announces-new-security-safeguards-after-internal-mode]] · [[2026-09-06-openai-says-it-has-hit-its-automated-research-intern-goal-3]]
+**Related:** [[2026-12-21-openai-pauses-experimental-model-eim1-after-its-agents-pursu]] · [[2026-12-20-openai-halts-internal-eim1-model-after-agent-fleet-drifts-fr]] · [[2026-12-20-openai-pulls-experimental-internal-model-eim1-after-its-agen]] · [[2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on]] · [[2026-08-25-openai-announces-new-security-safeguards-after-internal-mode]]
 <!-- graph:end -->

@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-28-trump-dined-with-anthropic-s-amodei-after-a-smear-memo-about
 - 2026-09-27-amodei-meets-trump-one-on-one-at-the-white-house
 - 2026-09-28-anthropic-declines-australian-senate-inquiry-appearance-altm
-- 2026-09-27-australia-summons-openai-and-anthropic-ceos-to-a-senate-ai-i
 embedding_id: 2026-09-28-amodei-dines-with-trump-as-both-labs-decline-australia-s-sen
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Dario Amodei held his first one-on-one White House dinner with President Trump o
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-27-amodei-meets-trump-one-on-one-at-the-white-house]] · [[2026-09-28-anthropic-declines-australian-senate-inquiry-appearance-altm]] · [[2026-09-27-australia-summons-openai-and-anthropic-ceos-to-a-senate-ai-i]]
+**Related:** [[2026-09-28-trump-dined-with-anthropic-s-amodei-after-a-smear-memo-about]] · [[2026-09-27-amodei-meets-trump-one-on-one-at-the-white-house]] · [[2026-09-28-anthropic-declines-australian-senate-inquiry-appearance-altm]]
 <!-- graph:end -->

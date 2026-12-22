@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-15-nyc-comptroller-urges-anthropic-to-pause-ipo
 - 2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute
 - 2026-08-12-anthropic-courts-investors-ahead-of-a-potential-fall-ipo
 - 2026-08-28-u-s-judge-orders-pentagon-to-rescind-blacklisting-of-anthrop
 - 2026-08-28-federal-judge-orders-pentagon-to-rescind-blacklisting-of-ant
-- 2026-10-02-trump-orders-us-government-to-cut-ties-with-anthropic-hegset
 embedding_id: 2026-06-05-anthropic-previously-blacklisted-eases-white-house-tensions
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Reuters reported that Anthropic—which had been blacklisted by the White House�
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute]] · [[2026-08-12-anthropic-courts-investors-ahead-of-a-potential-fall-ipo]] · [[2026-08-28-u-s-judge-orders-pentagon-to-rescind-blacklisting-of-anthrop]] · [[2026-08-28-federal-judge-orders-pentagon-to-rescind-blacklisting-of-ant]] · [[2026-10-02-trump-orders-us-government-to-cut-ties-with-anthropic-hegset]]
+**Related:** [[2026-10-15-nyc-comptroller-urges-anthropic-to-pause-ipo]] · [[2026-09-19-anthropic-considers-releasing-a-new-model-ahead-of-ipo-reute]] · [[2026-08-12-anthropic-courts-investors-ahead-of-a-potential-fall-ipo]] · [[2026-08-28-u-s-judge-orders-pentagon-to-rescind-blacklisting-of-anthrop]] · [[2026-08-28-federal-judge-orders-pentagon-to-rescind-blacklisting-of-ant]]
 <!-- graph:end -->

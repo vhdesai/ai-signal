@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-07-nine-frontier-ai-agents-attempt-open-national-lab-research-a
 - 2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute
 - 2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier
-- 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
 embedding_id: 2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The benchmark contains 29 long-horizon AI research tasks, each run on a single 8
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute]] · [[2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]]
+**Related:** [[2026-11-07-nine-frontier-ai-agents-attempt-open-national-lab-research-a]] · [[2026-05-22-ai-agents-leap-from-12-to-66-task-success-on-osworld-compute]] · [[2026-12-06-meta-fair-and-university-partners-open-source-mini-frontier]]
 <!-- graph:end -->

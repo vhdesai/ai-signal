@@ -23,13 +23,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-14-nvidia-palantir-and-booz-allen-restrict-anthropic-and-openai
-- 2026-09-14-nvidia-palantir-and-booz-allen-restrict-anthropic-model-use
-- 2026-07-25-nyt-openai-and-anthropic-quietly-lobby-washington-to-curb-op
-- 2026-05-14-anthropic-reaches-ga-on-aws-palantir-posts-triple-digit-ai-g
+dedupe_status: duplicate
+canonical_article_id: 2026-09-14-anthropic-data-usage-terms-prompt-nvidia-palantir-and-booz-a
+related_article_ids: []
 embedding_id: 2026-09-14-exclusive-nvidia-palantir-and-booz-allen-restrict-anthropic
 event_name: ''
 ---
@@ -43,5 +39,5 @@ The Information reports NVIDIA, Palantir, and Booz Allen — all major AI infras
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Palantir]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-14-nvidia-palantir-and-booz-allen-restrict-anthropic-and-openai]] · [[2026-09-14-nvidia-palantir-and-booz-allen-restrict-anthropic-model-use]] · [[2026-07-25-nyt-openai-and-anthropic-quietly-lobby-washington-to-curb-op]] · [[2026-05-14-anthropic-reaches-ga-on-aws-palantir-posts-triple-digit-ai-g]]
+**Canonical:** [[2026-09-14-anthropic-data-usage-terms-prompt-nvidia-palantir-and-booz-a]]
 <!-- graph:end -->

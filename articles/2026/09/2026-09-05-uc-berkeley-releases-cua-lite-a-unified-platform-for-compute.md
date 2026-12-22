@@ -31,8 +31,8 @@ related_article_ids:
 - 2026-09-05-uc-berkeley-releases-cua-lite-an-open-platform-for-computer
 - 2026-09-05-uc-berkeley-researchers-release-cua-lite-an-open-platform-fo
 - 2026-09-06-uc-berkeley-researchers-release-cua-lite-an-open-platform-fo
+- 2026-09-06-uc-berkeley-releases-cua-lite-an-open-platform-for-computer
 - 2026-09-05-uc-berkeley-releases-cua-lite-unifying-sandboxes-data-evalua
-- 2026-08-17-bytedance-seed-and-tsinghua-air-introduce-cuda-agent-for-gpu
 embedding_id: 2026-09-05-uc-berkeley-releases-cua-lite-a-unified-platform-for-compute
 event_name: ''
 ---
@@ -46,5 +46,5 @@ A UC Berkeley-led team released CUA-Lite, which consolidates the four ingredient
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[DeepSeek]] · [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-05-uc-berkeley-releases-cua-lite-an-open-platform-for-computer]] · [[2026-09-05-uc-berkeley-researchers-release-cua-lite-an-open-platform-fo]] · [[2026-09-06-uc-berkeley-researchers-release-cua-lite-an-open-platform-fo]] · [[2026-09-05-uc-berkeley-releases-cua-lite-unifying-sandboxes-data-evalua]] · [[2026-08-17-bytedance-seed-and-tsinghua-air-introduce-cuda-agent-for-gpu]]
+**Related:** [[2026-09-05-uc-berkeley-releases-cua-lite-an-open-platform-for-computer]] · [[2026-09-05-uc-berkeley-researchers-release-cua-lite-an-open-platform-fo]] · [[2026-09-06-uc-berkeley-researchers-release-cua-lite-an-open-platform-fo]] · [[2026-09-06-uc-berkeley-releases-cua-lite-an-open-platform-for-computer]] · [[2026-09-05-uc-berkeley-releases-cua-lite-unifying-sandboxes-data-evalua]]
 <!-- graph:end -->

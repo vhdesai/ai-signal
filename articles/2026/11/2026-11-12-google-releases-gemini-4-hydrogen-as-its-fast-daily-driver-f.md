@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-12-new-google-introduces-gemini-4-hydrogen-its-fast-lower-cost
+- 2026-11-12-google-launches-gemini-4-hydrogen-replacing-3-8-flash-across
 - 2026-11-12-google-makes-gemini-4-hydrogen-the-fast-default-as-perplexit
 - 2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score
-- 2026-12-18-google-launches-gemini-helium-a-cheaper-token-efficient-fron
 embedding_id: 2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Hydrogen is a closed-weight model adapted from Gemini 4 Carbon. It has a 1M-toke
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-12-new-google-introduces-gemini-4-hydrogen-its-fast-lower-cost]] · [[2026-11-12-google-makes-gemini-4-hydrogen-the-fast-default-as-perplexit]] · [[2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score]] · [[2026-12-18-google-launches-gemini-helium-a-cheaper-token-efficient-fron]]
+**Related:** [[2026-11-12-new-google-introduces-gemini-4-hydrogen-its-fast-lower-cost]] · [[2026-11-12-google-launches-gemini-4-hydrogen-replacing-3-8-flash-across]] · [[2026-11-12-google-makes-gemini-4-hydrogen-the-fast-default-as-perplexit]] · [[2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score]]
 <!-- graph:end -->

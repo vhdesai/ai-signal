@@ -44,6 +44,7 @@ related_article_ids:
 - 2026-10-08-3-questions-what-is-the-best-path-forward-for-ai-in-academia
 - 2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social
 - 2026-09-22-mit-s-poitras-center-to-fund-early-careers-of-50-young-scien
+- 2026-11-01-mit-survey-76-of-young-mathematicians-are-less-likely-to-sta
 - 2026-06-30-sources-scanned-companies-nvidia-google-alphabet-deepmind-op
 embedding_id: 2026-10-09-3-questions-what-is-the-best-path-forward-for-ai-in-academia
 event_name: ''
@@ -58,5 +59,5 @@ MIT’s IDSS director argues polished papers increasingly obscure individual exp
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-08-3-questions-what-is-the-best-path-forward-for-ai-in-academia]] · [[2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social]] · [[2026-09-22-mit-s-poitras-center-to-fund-early-careers-of-50-young-scien]] · [[2026-06-30-sources-scanned-companies-nvidia-google-alphabet-deepmind-op]]
+**Related:** [[2026-10-08-3-questions-what-is-the-best-path-forward-for-ai-in-academia]] · [[2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social]] · [[2026-09-22-mit-s-poitras-center-to-fund-early-careers-of-50-young-scien]] · [[2026-11-01-mit-survey-76-of-young-mathematicians-are-less-likely-to-sta]] · [[2026-06-30-sources-scanned-companies-nvidia-google-alphabet-deepmind-op]]
 <!-- graph:end -->

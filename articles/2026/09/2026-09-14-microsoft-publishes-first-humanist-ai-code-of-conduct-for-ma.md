@@ -22,9 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-14-microsoft-publishes-first-humanist-ai-code-of-conduct-nadell
-- 2026-09-14-monday-september-14-2026
-- 2026-11-18-november-17-2026-microsoft-ai
 - 2026-06-02-microsoft-debuts-in-house-mai-models-to-cut-openai-dependenc
+- 2026-07-31-microsoft-introduces-mai-cyber-1-flash-and-project-perceptio
 embedding_id: 2026-09-14-microsoft-publishes-first-humanist-ai-code-of-conduct-for-ma
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Microsoft AI published its first-ever public Code of Conduct for MAI models, ope
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-14-microsoft-publishes-first-humanist-ai-code-of-conduct-nadell]] · [[2026-09-14-monday-september-14-2026]] · [[2026-11-18-november-17-2026-microsoft-ai]] · [[2026-06-02-microsoft-debuts-in-house-mai-models-to-cut-openai-dependenc]]
+**Related:** [[2026-09-14-microsoft-publishes-first-humanist-ai-code-of-conduct-nadell]] · [[2026-06-02-microsoft-debuts-in-house-mai-models-to-cut-openai-dependenc]] · [[2026-07-31-microsoft-introduces-mai-cyber-1-flash-and-project-perceptio]]
 <!-- graph:end -->

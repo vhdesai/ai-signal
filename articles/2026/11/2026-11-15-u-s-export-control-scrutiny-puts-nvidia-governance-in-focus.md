@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-11-10-nvidia-s-selloff-highlights-governance-and-concentration-ris
 - 2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to
 - 2026-11-17-nvidia-creates-a-board-committee-for-national-security-and-e
+- 2026-11-15-bessent-demands-an-outside-nvidia-ceo-as-huang-s-allies-push
 embedding_id: 2026-11-15-u-s-export-control-scrutiny-puts-nvidia-governance-in-focus
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Source: CNBC Treasury Secretary Scott Bessent called for Nvidia to recruit an ou
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-10-nvidia-s-selloff-highlights-governance-and-concentration-ris]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-11-17-nvidia-creates-a-board-committee-for-national-security-and-e]]
+**Related:** [[2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia]] · [[2026-11-10-nvidia-s-selloff-highlights-governance-and-concentration-ris]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-11-17-nvidia-creates-a-board-committee-for-national-security-and-e]] · [[2026-11-15-bessent-demands-an-outside-nvidia-ceo-as-huang-s-allies-push]]
 <!-- graph:end -->

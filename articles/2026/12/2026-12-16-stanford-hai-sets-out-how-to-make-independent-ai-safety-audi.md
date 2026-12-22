@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t
 - 2026-05-24-stanford-hai-tracks-233-global-ai-regulatory-actions-in-2024
 - 2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions
 - 2026-12-14-stanford-hai-recaps-six-2026-seminars-from-world-model-gover
-- 2026-10-11-ai-s-quiet-safety-gatekeepers-step-into-the-spotlight
-- 2026-11-10-stanford-s-ai100-introduction-highlights-a-deployment-govern
+- 2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-res
 embedding_id: 2026-12-16-stanford-hai-sets-out-how-to-make-independent-ai-safety-audi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Drawing on a two-day workshop of 35 experts from labs, audit firms, academia and
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-24-stanford-hai-tracks-233-global-ai-regulatory-actions-in-2024]] · [[2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions]] · [[2026-12-14-stanford-hai-recaps-six-2026-seminars-from-world-model-gover]] · [[2026-10-11-ai-s-quiet-safety-gatekeepers-step-into-the-spotlight]] · [[2026-11-10-stanford-s-ai100-introduction-highlights-a-deployment-govern]]
+**Related:** [[2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t]] · [[2026-05-24-stanford-hai-tracks-233-global-ai-regulatory-actions-in-2024]] · [[2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions]] · [[2026-12-14-stanford-hai-recaps-six-2026-seminars-from-world-model-gover]] · [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-res]]
 <!-- graph:end -->

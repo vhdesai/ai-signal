@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-09-november-9-2026-the-straits-times-reuters
 - 2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian
-- 2026-11-08-november-8-2026-financial-times-via-yahoo-finance
+- 2026-11-09-power-and-politics-squeeze-data-centers-used-turbines-a-norw
 - 2026-07-13-hyperscaler-demand-turns-turbine-suppliers-into-an-ai-infras
+- 2026-11-28-pitchbook-s-2027-outlook-bets-on-edge-ai-nuclear-power-and-t
 embedding_id: 2026-11-09-ai-power-rush-sends-data-centres-hunting-for-used-turbines-a
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Reuters reports that utilities and AI data-center developers are buying used tur
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-09-november-9-2026-the-straits-times-reuters]] · [[2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian]] · [[2026-11-08-november-8-2026-financial-times-via-yahoo-finance]] · [[2026-07-13-hyperscaler-demand-turns-turbine-suppliers-into-an-ai-infras]]
+**Related:** [[2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian]] · [[2026-11-09-power-and-politics-squeeze-data-centers-used-turbines-a-norw]] · [[2026-07-13-hyperscaler-demand-turns-turbine-suppliers-into-an-ai-infras]] · [[2026-11-28-pitchbook-s-2027-outlook-bets-on-edge-ai-nuclear-power-and-t]]
 <!-- graph:end -->

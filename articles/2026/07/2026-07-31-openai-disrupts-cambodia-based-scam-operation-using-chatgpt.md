@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-12-openai-makes-progress-reducing-chatgpt-delusions
+- 2026-10-27-new-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-int
 - 2026-09-22-openai-terminates-contractors-who-used-ai-tools-while-rating
 - 2026-05-14-openai-forces-chatgpt-mac-app-update-after-tanstack-supply-c
 - 2026-05-05-openai-gpt-5-5-instant-becomes-default-chatgpt-model-improve
-- 2026-12-09-openai-adds-in-chat-warnings-and-account-pauses-to-curb-viol
 embedding_id: 2026-07-31-openai-disrupts-cambodia-based-scam-operation-using-chatgpt
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI said it disrupted a Cambodia-based scam operation that used ChatGPT to su
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-12-openai-makes-progress-reducing-chatgpt-delusions]] · [[2026-09-22-openai-terminates-contractors-who-used-ai-tools-while-rating]] · [[2026-05-14-openai-forces-chatgpt-mac-app-update-after-tanstack-supply-c]] · [[2026-05-05-openai-gpt-5-5-instant-becomes-default-chatgpt-model-improve]] · [[2026-12-09-openai-adds-in-chat-warnings-and-account-pauses-to-curb-viol]]
+**Related:** [[2026-10-12-openai-makes-progress-reducing-chatgpt-delusions]] · [[2026-10-27-new-lawsuit-alleges-harmful-medical-guidance-from-gpt-4o-int]] · [[2026-09-22-openai-terminates-contractors-who-used-ai-tools-while-rating]] · [[2026-05-14-openai-forces-chatgpt-mac-app-update-after-tanstack-supply-c]] · [[2026-05-05-openai-gpt-5-5-instant-becomes-default-chatgpt-model-improve]]
 <!-- graph:end -->

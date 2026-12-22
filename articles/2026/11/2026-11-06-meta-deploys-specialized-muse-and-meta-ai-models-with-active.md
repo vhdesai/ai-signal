@@ -24,8 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-06-meta-deploys-specialized-muse-models-with-active-memory-and
+- 2026-11-06-meta-rolls-out-specialized-muse-models-with-active-memory-an
+- 2026-10-14-meta-muse-wonder-continues-its-rollout-as-meta-s-most-advanc
 - 2026-10-13-meta-unveils-muse-wonder-models-to-compete-with-openai
-- 2026-11-09-meta-releases-muse-ember-a-low-cost-hosted-model-for-repetit
 embedding_id: 2026-11-06-meta-deploys-specialized-muse-and-meta-ai-models-with-active
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Meta is rolling out specialized versions of the models behind Muse and Meta AI, 
 
 **Entities:** [[Meta]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-06-meta-deploys-specialized-muse-models-with-active-memory-and]] · [[2026-10-13-meta-unveils-muse-wonder-models-to-compete-with-openai]] · [[2026-11-09-meta-releases-muse-ember-a-low-cost-hosted-model-for-repetit]]
+**Related:** [[2026-11-06-meta-deploys-specialized-muse-models-with-active-memory-and]] · [[2026-11-06-meta-rolls-out-specialized-muse-models-with-active-memory-an]] · [[2026-10-14-meta-muse-wonder-continues-its-rollout-as-meta-s-most-advanc]] · [[2026-10-13-meta-unveils-muse-wonder-models-to-compete-with-openai]]
 <!-- graph:end -->

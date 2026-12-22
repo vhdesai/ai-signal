@@ -2,7 +2,7 @@
 article_id: 2026-05-28-cerebras-positioned-as-most-watched-ai-chip-ipo-of-2026
 title: Cerebras Positioned as Most-Watched AI Chip IPO of 2026
 date: '2026-05-28'
-source: 'Source: The Motley Fool'
+source: The Motley Fool
 url_original: null
 url_canonical: null
 url_status: missing

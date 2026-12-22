@@ -26,10 +26,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-20-november-20-2026-dealbook
+- 2026-11-19-anthropic-s-record-nasdaq-debut-collides-with-a-deepening-ai
 - 2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8
 - 2026-11-20-anthropic-s-post-ipo-decline-tests-investor-appetite-for-ai
-- 2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900-billio
 embedding_id: 2026-11-20-anthropic-falls-8-5-on-its-first-full-trading-day-as-tech-st
 event_name: ''
 ---
@@ -43,5 +42,5 @@ Anthropic opened at $111.50 on its Thursday debut and closed at $97.17, 17% abov
 
 **Entities:** [[AMD]] · [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-20-november-20-2026-dealbook]] · [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8]] · [[2026-11-20-anthropic-s-post-ipo-decline-tests-investor-appetite-for-ai]] · [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900-billio]]
+**Related:** [[2026-11-19-anthropic-s-record-nasdaq-debut-collides-with-a-deepening-ai]] · [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8]] · [[2026-11-20-anthropic-s-post-ipo-decline-tests-investor-appetite-for-ai]]
 <!-- graph:end -->

@@ -28,7 +28,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-01-aries-secures-500-million-for-ai-led-software-acquisitions
 - 2026-06-23-sovereign-ai-startup-dream-raises-260m-at-a-3b-valuation
-- 2026-08-10-australia-s-firmus-raises-2b-for-ai-data-centers-at-a-10-5b
+- 2026-11-11-applied-intuition-in-talks-to-raise-1-5b-at-about-30b-valuat
 embedding_id: 2026-12-09-hercules-raises-41-million-series-a-to-challenge-salesforce
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Australian-founded Hercules raised a $41 million Series A led by General Catalys
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]] · [[Salesforce]] · [[SAP]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-01-aries-secures-500-million-for-ai-led-software-acquisitions]] · [[2026-06-23-sovereign-ai-startup-dream-raises-260m-at-a-3b-valuation]] · [[2026-08-10-australia-s-firmus-raises-2b-for-ai-data-centers-at-a-10-5b]]
+**Related:** [[2026-12-01-aries-secures-500-million-for-ai-led-software-acquisitions]] · [[2026-06-23-sovereign-ai-startup-dream-raises-260m-at-a-3b-valuation]] · [[2026-11-11-applied-intuition-in-talks-to-raise-1-5b-at-about-30b-valuat]]
 <!-- graph:end -->

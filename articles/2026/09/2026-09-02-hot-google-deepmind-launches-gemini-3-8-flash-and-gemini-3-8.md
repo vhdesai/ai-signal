@@ -18,7 +18,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-02-google-releases-gemini-3-8-flash-and-a-restricted-cybersecur
+canonical_article_id: 2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe
 related_article_ids: []
 embedding_id: 2026-09-02-hot-google-deepmind-launches-gemini-3-8-flash-and-gemini-3-8
 event_name: ''
@@ -33,5 +33,5 @@ Three weeks after its last release, Google launched two models built on a single
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-09-02-google-releases-gemini-3-8-flash-and-a-restricted-cybersecur]]
+**Canonical:** [[2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe]]
 <!-- graph:end -->

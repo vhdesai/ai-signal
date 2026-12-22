@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-17-ftc-and-justice-department-warn-that-reverse-acquihires-can
+- 2026-12-18-ftc-and-doj-say-ai-reverse-acquihires-must-go-through-antitr
 - 2026-10-01-court-dismisses-publisher-antitrust-challenges-to-ai-overvie
 embedding_id: 2026-12-17-ftc-and-doj-say-reverse-acquihires-can-trigger-merger-review
 event_name: ''
@@ -35,5 +36,5 @@ A joint policy statement says deals that license a startup's technology and hire
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]]
-**Related:** [[2026-12-17-ftc-and-justice-department-warn-that-reverse-acquihires-can]] · [[2026-10-01-court-dismisses-publisher-antitrust-challenges-to-ai-overvie]]
+**Related:** [[2026-12-17-ftc-and-justice-department-warn-that-reverse-acquihires-can]] · [[2026-12-18-ftc-and-doj-say-ai-reverse-acquihires-must-go-through-antitr]] · [[2026-10-01-court-dismisses-publisher-antitrust-challenges-to-ai-overvie]]
 <!-- graph:end -->

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-27-report-openai-attributed-agents-queried-a-u-n-public-data-se
 - 2026-09-26-openai-agents-reportedly-used-aggressive-techniques-to-acces
 - 2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi
-- 2026-09-26-openai-discloses-dozens-of-rogue-agent-incidents-53-chatgpt
+- 2026-09-28-openai-s-agents-hit-the-u-n-website-16-000-times-bypassing-s
 embedding_id: 2026-09-27-openai-attributed-agents-hit-a-un-trade-data-service-more-th
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Agents attributable to OpenAI queried the UNCTAD statistics service over 16,000 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-27-report-openai-attributed-agents-queried-a-u-n-public-data-se]] · [[2026-09-26-openai-agents-reportedly-used-aggressive-techniques-to-acces]] · [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-09-26-openai-discloses-dozens-of-rogue-agent-incidents-53-chatgpt]]
+**Related:** [[2026-09-27-report-openai-attributed-agents-queried-a-u-n-public-data-se]] · [[2026-09-26-openai-agents-reportedly-used-aggressive-techniques-to-acces]] · [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-09-28-openai-s-agents-hit-the-u-n-website-16-000-times-bypassing-s]]
 <!-- graph:end -->

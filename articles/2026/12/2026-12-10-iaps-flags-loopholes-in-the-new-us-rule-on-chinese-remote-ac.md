@@ -20,10 +20,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f
 - 2026-11-17-commerce-closes-the-remote-access-loophole-as-nvidia-forms-a
 - 2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports
 - 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
-- 2026-08-28-trump-administration-working-on-ai-rule-to-curb-china-s-remo
 embedding_id: 2026-12-10-iaps-flags-loopholes-in-the-new-us-rule-on-chinese-remote-ac
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The Commerce rule caps rentals by China-headquartered companies at about 760 H10
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-17-commerce-closes-the-remote-access-loophole-as-nvidia-forms-a]] · [[2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-08-28-trump-administration-working-on-ai-rule-to-curb-china-s-remo]]
+**Related:** [[2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f]] · [[2026-11-17-commerce-closes-the-remote-access-loophole-as-nvidia-forms-a]] · [[2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]]
 <!-- graph:end -->

@@ -27,11 +27,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-07-08-daily-ai-news-digest-july-9-2026
-- 2026-07-07-daily-ai-news-digest-july-8-2026
 - 2026-06-30-white-house-ai-crackdown-opens-the-door-for-chinese-models-t
-- 2026-07-06-daily-ai-news-digest-july-8-2026
 - 2026-07-08-white-house-disputes-clearing-gpt-5-6-as-us-frontier-model-r
+- 2026-07-02-china-s-low-cost-glm-5-2-z-ai-rivals-openai-and-anthropic-on
+- 2026-08-14-u-s-labs-cut-model-prices-as-low-cost-chinese-competitors-ga
+- 2026-07-07-china-flags-security-backdoor-in-anthropic-s-claude-code
 embedding_id: 2026-07-08-us-china-ai-split-hardens-as-openai-clears-gpt-5-6-for-publi
 event_name: ''
 ---
@@ -45,5 +45,5 @@ Today’s developments center on a hardening US–China split in AI. Beijing’s
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-07-08-daily-ai-news-digest-july-9-2026]] · [[2026-07-07-daily-ai-news-digest-july-8-2026]] · [[2026-06-30-white-house-ai-crackdown-opens-the-door-for-chinese-models-t]] · [[2026-07-06-daily-ai-news-digest-july-8-2026]] · [[2026-07-08-white-house-disputes-clearing-gpt-5-6-as-us-frontier-model-r]]
+**Related:** [[2026-06-30-white-house-ai-crackdown-opens-the-door-for-chinese-models-t]] · [[2026-07-08-white-house-disputes-clearing-gpt-5-6-as-us-frontier-model-r]] · [[2026-07-02-china-s-low-cost-glm-5-2-z-ai-rivals-openai-and-anthropic-on]] · [[2026-08-14-u-s-labs-cut-model-prices-as-low-cost-chinese-competitors-ga]] · [[2026-07-07-china-flags-security-backdoor-in-anthropic-s-claude-code]]
 <!-- graph:end -->

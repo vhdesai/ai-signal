@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-22-ai-promises-to-cure-cancer-scientists-feel-existential-dread
+- 2026-08-23-scientists-push-back-ai-probably-won-t-cure-cancer-anytime-s
 - 2026-08-22-the-information-questions-near-term-claims-that-ai-will-cure
+- 2026-10-07-nih-pioneer-award-funds-ai-scientist-engine-for-cancer-disco
 - 2026-08-23-scientists-say-ai-probably-won-t-cure-cancer-anytime-soon
-- 2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera
-- 2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17
 embedding_id: 2026-05-28-business-insider-a-google-researcher-s-quest-to-cure-cancer
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Business Insider profiled a Google researcher working to apply foundation models
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-22-ai-promises-to-cure-cancer-scientists-feel-existential-dread]] · [[2026-08-22-the-information-questions-near-term-claims-that-ai-will-cure]] · [[2026-08-23-scientists-say-ai-probably-won-t-cure-cancer-anytime-soon]] · [[2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera]] · [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17]]
+**Related:** [[2026-08-22-ai-promises-to-cure-cancer-scientists-feel-existential-dread]] · [[2026-08-23-scientists-push-back-ai-probably-won-t-cure-cancer-anytime-s]] · [[2026-08-22-the-information-questions-near-term-claims-that-ai-will-cure]] · [[2026-10-07-nih-pioneer-award-funds-ai-scientist-engine-for-cancer-disco]] · [[2026-08-23-scientists-say-ai-probably-won-t-cure-cancer-anytime-soon]]
 <!-- graph:end -->

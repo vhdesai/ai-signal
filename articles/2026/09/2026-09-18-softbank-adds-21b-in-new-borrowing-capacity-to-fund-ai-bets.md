@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-28-softbank-seeks-another-10b-loan-backed-by-its-openai-stake
 - 2026-08-06-softbank-secures-a-10b-margin-loan-backed-by-its-openai-stak
+- 2026-09-21-softbank-raises-over-11b-in-junk-bonds-to-fund-openai-bet
 - 2026-07-27-softbank-s-40b-bridge-loan-for-its-openai-stake-draws-21-new
-- 2026-06-10-softbank-faces-more-friction-on-6b-loan-backed-by-openai-sta
 embedding_id: 2026-09-18-softbank-adds-21b-in-new-borrowing-capacity-to-fund-ai-bets
 event_name: ''
 ---
@@ -39,5 +39,5 @@ SoftBank raised its Arm-backed margin loan by $5B to $25B — the third upsizing
 
 **Entities:** [[Arm]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-28-softbank-seeks-another-10b-loan-backed-by-its-openai-stake]] · [[2026-08-06-softbank-secures-a-10b-margin-loan-backed-by-its-openai-stak]] · [[2026-07-27-softbank-s-40b-bridge-loan-for-its-openai-stake-draws-21-new]] · [[2026-06-10-softbank-faces-more-friction-on-6b-loan-backed-by-openai-sta]]
+**Related:** [[2026-08-28-softbank-seeks-another-10b-loan-backed-by-its-openai-stake]] · [[2026-08-06-softbank-secures-a-10b-margin-loan-backed-by-its-openai-stak]] · [[2026-09-21-softbank-raises-over-11b-in-junk-bonds-to-fund-openai-bet]] · [[2026-07-27-softbank-s-40b-bridge-loan-for-its-openai-stake-draws-21-new]]
 <!-- graph:end -->

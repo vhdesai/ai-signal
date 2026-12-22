@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-10-19-chip-designchinadeepseek-is-helping-shape-huawei-s-future-ai
 - 2026-04-02-research-breakthroughs
 - 2026-10-06-mit-researchers-document-the-evolving-ai-accelerator-landsca
-- 2026-10-13-applied-materials-and-lam-research-emerge-as-less-obvious-ai
+- 2026-10-06-applied-materials-and-intel-collaborate-on-ai-driven-chipmak
 embedding_id: 2026-04-01-a-joint-research-team-from-stanford-carnegie-mellon-mit-and
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A joint research team from Stanford, Carnegie Mellon, MIT, and the University of
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a]] · [[2026-10-19-chip-designchinadeepseek-is-helping-shape-huawei-s-future-ai]] · [[2026-04-02-research-breakthroughs]] · [[2026-10-06-mit-researchers-document-the-evolving-ai-accelerator-landsca]] · [[2026-10-13-applied-materials-and-lam-research-emerge-as-less-obvious-ai]]
+**Related:** [[2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a]] · [[2026-10-19-chip-designchinadeepseek-is-helping-shape-huawei-s-future-ai]] · [[2026-04-02-research-breakthroughs]] · [[2026-10-06-mit-researchers-document-the-evolving-ai-accelerator-landsca]] · [[2026-10-06-applied-materials-and-intel-collaborate-on-ai-driven-chipmak]]
 <!-- graph:end -->

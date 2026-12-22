@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-18-new-u-s-chip-export-rule-stalls-ooredoo-s-indonesian-data-ce
+- 2026-12-19-commerce-blacklists-47-entities-including-megaspeed-s-indone
 - 2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th
 - 2026-11-13-treasury-points-to-commerce-over-proposed-megaspeed-restrict
 - 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
-- 2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web
 embedding_id: 2026-12-18-commerce-blacklists-47-entities-as-us-chip-curbs-stall-oored
 event_name: ''
 ---
@@ -42,5 +42,5 @@ A day after Commerce Secretary Howard Lutnick's Senate hearing, Commerce added 4
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-18-new-u-s-chip-export-rule-stalls-ooredoo-s-indonesian-data-ce]] · [[2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th]] · [[2026-11-13-treasury-points-to-commerce-over-proposed-megaspeed-restrict]] · [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-11-17-new-reporting-widens-the-nvidia-megaspeed-export-control-web]]
+**Related:** [[2026-12-18-new-u-s-chip-export-rule-stalls-ooredoo-s-indonesian-data-ce]] · [[2026-12-19-commerce-blacklists-47-entities-including-megaspeed-s-indone]] · [[2026-11-23-commerce-blacklists-megaspeed-and-six-related-entities-as-th]] · [[2026-11-13-treasury-points-to-commerce-over-proposed-megaspeed-restrict]] · [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]]
 <!-- graph:end -->

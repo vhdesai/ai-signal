@@ -22,10 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-14-oracle-begins-layoffs-as-ellison-cancels-7-5b-stock-sale
 - 2026-09-13-oracle-begins-layoffs-as-ellison-cancels-7-5b-share-sale
+- 2026-09-14-oracle-begins-layoffs-amid-700m-expanded-restructuring
 - 2026-09-13-larry-ellison-cancels-7-5-billion-oracle-stock-sale
-- 2026-04-02-trending-oracle-announces-30-000-layoffs-apr-1-oracle-confir
 embedding_id: 2026-09-14-oracle-begins-layoffs-as-ellison-cancels-7-5b-share-sale-sev
 event_name: ''
 ---
@@ -39,5 +38,5 @@ Oracle has begun executing the $700M expanded restructuring, with severance capp
 
 **Entities:** [[Oracle]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-14-oracle-begins-layoffs-as-ellison-cancels-7-5b-stock-sale]] · [[2026-09-13-oracle-begins-layoffs-as-ellison-cancels-7-5b-share-sale]] · [[2026-09-13-larry-ellison-cancels-7-5-billion-oracle-stock-sale]] · [[2026-04-02-trending-oracle-announces-30-000-layoffs-apr-1-oracle-confir]]
+**Related:** [[2026-09-13-oracle-begins-layoffs-as-ellison-cancels-7-5b-share-sale]] · [[2026-09-14-oracle-begins-layoffs-amid-700m-expanded-restructuring]] · [[2026-09-13-larry-ellison-cancels-7-5-billion-oracle-stock-sale]]
 <!-- graph:end -->

@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-meta-launches-muse-video-2-and-muse-image-2-for-consumers-an
+- 2026-12-17-meta-s-muse-video-2-tops-the-video-leaderboards-muse-reaches
 - 2026-12-16-google-s-gemini-live-duplex-1-can-talk-and-listen-at-once-an
 - 2026-04-20-meta-ai-april-8-2026-updated-apr-19-meta-expanded-access-to
 embedding_id: 2026-12-16-meta-launches-muse-video-2-and-muse-image-2-across-its-apps
@@ -37,5 +38,5 @@ Muse Video 2 generates clips of up to 30 seconds with synchronized audio. Both m
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-16-meta-launches-muse-video-2-and-muse-image-2-for-consumers-an]] · [[2026-12-16-google-s-gemini-live-duplex-1-can-talk-and-listen-at-once-an]] · [[2026-04-20-meta-ai-april-8-2026-updated-apr-19-meta-expanded-access-to]]
+**Related:** [[2026-12-16-meta-launches-muse-video-2-and-muse-image-2-for-consumers-an]] · [[2026-12-17-meta-s-muse-video-2-tops-the-video-leaderboards-muse-reaches]] · [[2026-12-16-google-s-gemini-live-duplex-1-can-talk-and-listen-at-once-an]] · [[2026-04-20-meta-ai-april-8-2026-updated-apr-19-meta-expanded-access-to]]
 <!-- graph:end -->

@@ -3,13 +3,13 @@ article_id: 2026-05-04-openai-raises-4b-for-the-deployment-company-at-10b-pre-mo
 title: OpenAI raises $4B+ for "The Deployment Company" at $10B pre-money
 date: '2026-05-04'
 source: Bloomberg / The Decoder
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://llm-stats.com/ai-news
+url_canonical: https://llm-stats.com/ai-news
+url_status: found
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: c88fb15b07ab2cdd890fdf98e48699e4c9dd5408d9b5e2f4562c1182d27fb5a8
 normalized_title_hash: 88230a54256817bd
-canonical_url_hash: ''
+canonical_url_hash: 9d0ea901574f5f48
 tags: []
 entities:
 - Anthropic

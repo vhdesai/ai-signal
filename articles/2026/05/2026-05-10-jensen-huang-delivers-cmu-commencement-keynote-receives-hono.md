@@ -4,14 +4,14 @@ title: Jensen Huang Delivers CMU Commencement Keynote, Receives Honorary Doctora
   — Rejects AI Job Doom Narrative
 date: '2026-05-10'
 source: 🔗 CMU News  · 🏛 Carnegie Mellon University / NVIDIA
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.cmu.edu/news/stories/archives/2026/may/nvidia-founder-ceo-jensen-huang-to-carnegie-mellon-university-graduates-shape-what-comes-next
+url_canonical: https://www.cmu.edu/news/stories/archives/2026/may/nvidia-founder-ceo-jensen-huang-to-carnegie-mellon-university-graduates-shape-what-comes-next
+url_status: found
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: f32340a964fd39745488c291323c89a683092432e05319c46ba891545faded33
 normalized_title_hash: 3c70c85234c3a53f
-canonical_url_hash: ''
+canonical_url_hash: 69d08e4ee8d70c3f
 tags:
 - Trending
 entities: []

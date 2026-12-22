@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones
 - 2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine
+- 2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine
 - 2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh
 - 2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32
-- 2026-04-04-google-released-gemma-4-in-four-sizes-e2b-e4b-26b-moe-and-31
 embedding_id: 2026-12-03-google-launches-medgemma-2-its-most-capable-open-model-for-h
 event_name: ''
 ---
@@ -39,5 +39,5 @@ MedGemma 2 is built on Gemma 4 and trained on a broader body of clinical knowled
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones]] · [[2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine]] · [[2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh]] · [[2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32]] · [[2026-04-04-google-released-gemma-4-in-four-sizes-e2b-e4b-26b-moe-and-31]]
+**Related:** [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones]] · [[2026-12-17-google-deepmind-releases-embeddinggemma-for-biomedicine]] · [[2026-12-18-google-deepmind-open-sources-embeddinggemma-for-biomedicine]] · [[2026-04-03-google-deepmind-released-gemma-4-a-family-of-four-open-weigh]] · [[2026-05-12-antangelmed-103b-parameter-open-source-medical-llm-with-1-32]]
 <!-- graph:end -->

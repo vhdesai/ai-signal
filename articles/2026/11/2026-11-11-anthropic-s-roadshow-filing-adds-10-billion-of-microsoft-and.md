@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen
 - 2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l
 - 2026-05-10-anthropic-agrees-to-200b-google-cloud-commitment-over-5-year
-- 2026-09-29-anthropic-s-518b-buildout-rests-largely-on-non-cancelable-de
+- 2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract
 embedding_id: 2026-11-11-anthropic-s-roadshow-filing-adds-10-billion-of-microsoft-and
 event_name: ''
 ---
@@ -43,5 +43,5 @@ An updated filing shows Anthropic committing roughly $10 billion more to rent Az
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen]] · [[2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l]] · [[2026-05-10-anthropic-agrees-to-200b-google-cloud-commitment-over-5-year]] · [[2026-09-29-anthropic-s-518b-buildout-rests-largely-on-non-cancelable-de]]
+**Related:** [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen]] · [[2026-08-31-anthropic-signs-35-billion-compute-deal-with-nvidia-backed-l]] · [[2026-05-10-anthropic-agrees-to-200b-google-cloud-commitment-over-5-year]] · [[2026-11-20-anthropic-s-next-test-nearly-900-billion-in-compute-contract]]
 <!-- graph:end -->

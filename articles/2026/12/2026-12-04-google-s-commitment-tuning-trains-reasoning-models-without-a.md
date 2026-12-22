@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-19-google-research-s-model-specializer-agents-that-fine-tune-an
+- 2026-12-20-google-research-s-model-specializer-lets-domain-experts-fine
 - 2026-05-28-restoring-the-sweet-spot-pass-rate-weighted-self-distillatio
 - 2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu
 - 2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro
-- 2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta
 embedding_id: 2026-12-04-google-s-commitment-tuning-trains-reasoning-models-without-a
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google Research proposes a family of training losses with a single setting that 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-19-google-research-s-model-specializer-agents-that-fine-tune-an]] · [[2026-05-28-restoring-the-sweet-spot-pass-rate-weighted-self-distillatio]] · [[2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu]] · [[2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro]] · [[2026-06-29-the-paper-argues-llm-agents-stay-reactive-in-long-horizon-ta]]
+**Related:** [[2026-12-19-google-research-s-model-specializer-agents-that-fine-tune-an]] · [[2026-12-20-google-research-s-model-specializer-lets-domain-experts-fine]] · [[2026-05-28-restoring-the-sweet-spot-pass-rate-weighted-self-distillatio]] · [[2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu]] · [[2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro]]
 <!-- graph:end -->

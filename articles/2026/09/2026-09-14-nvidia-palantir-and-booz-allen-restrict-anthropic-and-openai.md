@@ -24,7 +24,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-14-exclusive-nvidia-palantir-and-booz-allen-restrict-anthropic
+canonical_article_id: 2026-09-14-anthropic-data-usage-terms-prompt-nvidia-palantir-and-booz-a
 related_article_ids: []
 embedding_id: 2026-09-14-nvidia-palantir-and-booz-allen-restrict-anthropic-and-openai
 event_name: ''
@@ -39,5 +39,5 @@ NVIDIA, Palantir, and Booz Allen — all major AI infrastructure vendors and gov
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[Palantir]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-09-14-exclusive-nvidia-palantir-and-booz-allen-restrict-anthropic]]
+**Canonical:** [[2026-09-14-anthropic-data-usage-terms-prompt-nvidia-palantir-and-booz-a]]
 <!-- graph:end -->

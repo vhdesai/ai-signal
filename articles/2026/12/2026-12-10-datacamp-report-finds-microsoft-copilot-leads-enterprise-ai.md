@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-25-saturday-september-26-2026
+- 2026-12-09-microsoft-large-copilot-deployments-up-eightfold-as-customer
 - 2026-06-19-microsoft-confirmed-two-significant-copilot-cowork-changes-i
 - 2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app
 - 2026-05-13-microsoft-q1-2026-global-ai-diffusion-report-enterprise-adop
-- 2026-09-27-microsoft-consolidates-copilot-into-a-single-enterprise-ai-p
+- 2026-08-12-openai-enterprise-report-codex-now-drives-64-of-enterprise-t
 embedding_id: 2026-12-10-datacamp-report-finds-microsoft-copilot-leads-enterprise-ai
 event_name: ''
 ---
@@ -40,5 +40,5 @@ DataCamp’s first annual platform report, drawing on more than 21 million learn
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-25-saturday-september-26-2026]] · [[2026-06-19-microsoft-confirmed-two-significant-copilot-cowork-changes-i]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]] · [[2026-05-13-microsoft-q1-2026-global-ai-diffusion-report-enterprise-adop]] · [[2026-09-27-microsoft-consolidates-copilot-into-a-single-enterprise-ai-p]]
+**Related:** [[2026-12-09-microsoft-large-copilot-deployments-up-eightfold-as-customer]] · [[2026-06-19-microsoft-confirmed-two-significant-copilot-cowork-changes-i]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]] · [[2026-05-13-microsoft-q1-2026-global-ai-diffusion-report-enterprise-adop]] · [[2026-08-12-openai-enterprise-report-codex-now-drives-64-of-enterprise-t]]
 <!-- graph:end -->

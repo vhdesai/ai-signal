@@ -19,6 +19,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-02-big-tech-s-ai-bond-binge-continues-alphabet-oracle-and-meta
 - 2026-06-01-alphabet-plans-80b-capital-raise-for-ai-infrastructure-berks
 - 2026-06-02-alphabet-launches-80b-equity-raise-with-10b-berkshire-hathaw
 - 2026-08-06-shares-of-memory-giants-drop-on-soft-guidance-alphabet-draws
@@ -34,5 +35,5 @@ Alphabet launched a multi-tranche U.S. bond offering seeking up to $25 billion, 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-01-alphabet-plans-80b-capital-raise-for-ai-infrastructure-berks]] · [[2026-06-02-alphabet-launches-80b-equity-raise-with-10b-berkshire-hathaw]] · [[2026-08-06-shares-of-memory-giants-drop-on-soft-guidance-alphabet-draws]]
+**Related:** [[2026-11-02-big-tech-s-ai-bond-binge-continues-alphabet-oracle-and-meta]] · [[2026-06-01-alphabet-plans-80b-capital-raise-for-ai-infrastructure-berks]] · [[2026-06-02-alphabet-launches-80b-equity-raise-with-10b-berkshire-hathaw]] · [[2026-08-06-shares-of-memory-giants-drop-on-soft-guidance-alphabet-draws]]
 <!-- graph:end -->

@@ -36,6 +36,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-29-music-publishers-anthropic-lawsuit-escalates-training-data-l
+- 2026-08-30-anthropic-faces-renewed-music-copyright-allegations-over-cla
 - 2026-09-01-sony-music-publishing-and-warner-chappell-sue-anthropic-over
 - 2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co
 embedding_id: 2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics
@@ -51,5 +52,5 @@ The music publisher and five related companies sued Anthropic in federal court i
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[Google]] · [[IBM]] · [[Meta]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-08-29-music-publishers-anthropic-lawsuit-escalates-training-data-l]] · [[2026-09-01-sony-music-publishing-and-warner-chappell-sue-anthropic-over]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]]
+**Related:** [[2026-08-29-music-publishers-anthropic-lawsuit-escalates-training-data-l]] · [[2026-08-30-anthropic-faces-renewed-music-copyright-allegations-over-cla]] · [[2026-09-01-sony-music-publishing-and-warner-chappell-sue-anthropic-over]] · [[2026-08-29-sony-music-and-warner-chappell-sue-anthropic-over-alleged-co]]
 <!-- graph:end -->

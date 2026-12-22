@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-07-13-google-pushes-tpus-against-nvidia-s-most-loyal-customers
 - 2026-07-14-wsj-chinese-ai-startup-dfsx-releases-a-chip-to-take-on-the-w
 - 2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as
-- 2026-11-09-november-9-2026-google-blog
+- 2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu
 embedding_id: 2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch
 event_name: ''
 ---
@@ -42,5 +42,5 @@ The Information reports that Google is mounting a TPU campaign to win customers 
 
 **Entities:** [[Google]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-07-14-chinese-ai-startup-dfsx-releases-chip-to-compete-with-wester]] · [[2026-07-13-google-pushes-tpus-against-nvidia-s-most-loyal-customers]] · [[2026-07-14-wsj-chinese-ai-startup-dfsx-releases-a-chip-to-take-on-the-w]] · [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as]] · [[2026-11-09-november-9-2026-google-blog]]
+**Related:** [[2026-07-14-chinese-ai-startup-dfsx-releases-chip-to-compete-with-wester]] · [[2026-07-13-google-pushes-tpus-against-nvidia-s-most-loyal-customers]] · [[2026-07-14-wsj-chinese-ai-startup-dfsx-releases-a-chip-to-take-on-the-w]] · [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as]] · [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu]]
 <!-- graph:end -->

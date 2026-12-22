@@ -19,14 +19,9 @@ entities: []
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-09-new-pew-research-center-survey-found-americans-markedly-more
-- 2026-05-20-hot-ai-anxiety-grows-in-the-us-graduation-boos-voter-unease
-- 2026-12-20-calls-to-rein-in-ai-go-mainstream-as-chalamet-s-snl-plea-dra
-- 2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur
-- 2026-05-01-survey-9-in-10-u-s-and-european-policy-experts-say-ai-govern
+dedupe_status: duplicate
+canonical_article_id: 2026-12-20-public-alarm-grows-7-in-10-americans-fear-an-ai-caused-crisi
+related_article_ids: []
 embedding_id: 2026-12-20-seven-in-10-americans-fear-an-ai-caused-crisis-within-a-year
 event_name: ''
 ---
@@ -39,5 +34,5 @@ About 7 in 10 Americans worry AI will cause a major crisis in the US within the 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-09-new-pew-research-center-survey-found-americans-markedly-more]] · [[2026-05-20-hot-ai-anxiety-grows-in-the-us-graduation-boos-voter-unease]] · [[2026-12-20-calls-to-rein-in-ai-go-mainstream-as-chalamet-s-snl-plea-dra]] · [[2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur]] · [[2026-05-01-survey-9-in-10-u-s-and-european-policy-experts-say-ai-govern]]
+**Canonical:** [[2026-12-20-public-alarm-grows-7-in-10-americans-fear-an-ai-caused-crisi]]
 <!-- graph:end -->

@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-ai-video-startup-higgsfield-nears-a-15-billion-valuation
 - 2026-05-05-global-startup-funding-doubled-year-over-year-to-56b-in-apri
 - 2026-08-09-situational-awareness-puts-400m-into-chip-startup-source-fou
 - 2026-09-11-jeff-dean-s-stealth-ai-startup-reportedly-raising-at-50b-val
-- 2026-06-27-a24-s-75m-google-deepmind-ai-research-partnership-sparks-cre
 embedding_id: 2026-07-19-netflix-paid-587m-for-ben-affleck-s-ai-filmmaking-startup
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A new Netflix regulatory filing revealed it paid $587 million in cash for InterP
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-05-05-global-startup-funding-doubled-year-over-year-to-56b-in-apri]] · [[2026-08-09-situational-awareness-puts-400m-into-chip-startup-source-fou]] · [[2026-09-11-jeff-dean-s-stealth-ai-startup-reportedly-raising-at-50b-val]] · [[2026-06-27-a24-s-75m-google-deepmind-ai-research-partnership-sparks-cre]]
+**Related:** [[2026-12-07-ai-video-startup-higgsfield-nears-a-15-billion-valuation]] · [[2026-05-05-global-startup-funding-doubled-year-over-year-to-56b-in-apri]] · [[2026-08-09-situational-awareness-puts-400m-into-chip-startup-source-fou]] · [[2026-09-11-jeff-dean-s-stealth-ai-startup-reportedly-raising-at-50b-val]]
 <!-- graph:end -->

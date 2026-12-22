@@ -23,6 +23,9 @@ dedupe_status: duplicate
 canonical_article_id: 2026-06-28-google-caps-meta-s-gemini-usage-as-compute-scarcity-bites
 related_article_ids:
 - 2026-06-28-per-a-financial-times-report-google-told-meta-around-march-t
+- 2026-06-30-google-was-forced-to-limit-meta-s-consumption-of-gemini-afte
+- 2026-06-29-google-capped-meta-s-gemini-usage-as-the-compute-crunch-hits
+- 2026-06-29-google-caps-meta-s-gemini-usage-amid-a-compute-crunch
 embedding_id: 2026-06-28-google-rations-gemini-capacity-to-meta-amid-a-deepening-comp
 event_name: ''
 ---
@@ -37,5 +40,5 @@ Google has capped Meta's purchases of Gemini model capacity after Meta sought mo
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]]
 **Canonical:** [[2026-06-28-google-caps-meta-s-gemini-usage-as-compute-scarcity-bites]]
-**Related:** [[2026-06-28-per-a-financial-times-report-google-told-meta-around-march-t]]
+**Related:** [[2026-06-28-per-a-financial-times-report-google-told-meta-around-march-t]] · [[2026-06-30-google-was-forced-to-limit-meta-s-consumption-of-gemini-afte]] · [[2026-06-29-google-capped-meta-s-gemini-usage-as-the-compute-crunch-hits]] · [[2026-06-29-google-caps-meta-s-gemini-usage-amid-a-compute-crunch]]
 <!-- graph:end -->

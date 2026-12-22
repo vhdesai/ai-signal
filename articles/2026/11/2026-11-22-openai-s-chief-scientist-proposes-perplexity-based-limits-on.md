@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-23-november-22-2026-openai
+- 2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs
 - 2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo
+- 2026-12-07-openai-s-altman-and-chief-scientist-pachocki-call-for-an-ind
 - 2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic
-- 2026-11-30-openai-supports-capability-thresholds-but-leaves-enforcement
 embedding_id: 2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on
 event_name: ''
 ---
@@ -40,5 +40,5 @@ In a post Sam Altman called "the most important thing OpenAI has published in a 
 
 **Entities:** [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-23-november-22-2026-openai]] · [[2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic]] · [[2026-11-30-openai-supports-capability-thresholds-but-leaves-enforcement]]
+**Related:** [[2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs]] · [[2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo]] · [[2026-12-07-openai-s-altman-and-chief-scientist-pachocki-call-for-an-ind]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic]]
 <!-- graph:end -->

@@ -29,11 +29,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-13-terence-tao-ai-is-driving-a-copernican-revolution-in-cogniti
 - 2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth
 - 2026-09-13-princeton-and-ucla-mathematicians-press-for-norms-on-ai-assi
 - 2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh
 - 2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on
-- 2026-12-12-reuters-ai-s-advances-in-mathematics-unsettle-academic-mathe
 embedding_id: 2026-12-14-mathematicians-grapple-with-ai-as-terence-tao-describes-a-co
 event_name: ''
 ---
@@ -47,5 +47,5 @@ UCLA mathematician Terence Tao told physicist Brian Greene that humanity is at t
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[Huawei]] · [[Meta]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth]] · [[2026-09-13-princeton-and-ucla-mathematicians-press-for-norms-on-ai-assi]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on]] · [[2026-12-12-reuters-ai-s-advances-in-mathematics-unsettle-academic-mathe]]
+**Related:** [[2026-12-13-terence-tao-ai-is-driving-a-copernican-revolution-in-cogniti]] · [[2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth]] · [[2026-09-13-princeton-and-ucla-mathematicians-press-for-norms-on-ai-assi]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on]]
 <!-- graph:end -->

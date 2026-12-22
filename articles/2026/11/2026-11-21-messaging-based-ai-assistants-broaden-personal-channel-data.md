@@ -23,7 +23,6 @@ related_article_ids:
 - 2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m
 - 2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr
 - 2026-09-24-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag
-- 2026-09-25-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag
 embedding_id: 2026-11-21-messaging-based-ai-assistants-broaden-personal-channel-data
 event_name: ''
 ---
@@ -36,5 +35,5 @@ By Lauren Forristal. Published November 21, 2026, 17:00 UTC / 09:00 PST. This ne
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m]] · [[2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr]] · [[2026-09-24-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag]] · [[2026-09-25-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag]]
+**Related:** [[2026-10-24-messaging-native-ai-agents-are-expanding-as-a-distribution-m]] · [[2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr]] · [[2026-09-24-ando-targets-slack-with-messaging-built-for-humans-and-ai-ag]]
 <!-- graph:end -->

@@ -26,10 +26,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-new-york-times-sues-spacex-s-ai-unit-over-grok
 - 2026-12-08-the-new-york-times-sues-musk-s-spacexsi-for-copyright-infrin
 - 2026-12-12-skyhorse-publishing-sues-spacex-s-ai-unit-alleging-grok-was
 - 2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai
-- 2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-lawsuit-cla
 embedding_id: 2026-12-08-new-york-times-sues-spacex-s-ai-unit-alleging-grok-was-train
 event_name: ''
 ---
@@ -43,5 +43,5 @@ The New York Times Company filed a 41-page copyright complaint in federal court 
 
 **Entities:** [[Microsoft]] · [[OpenAI]] · [[Perplexity]] · [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-the-new-york-times-sues-musk-s-spacexsi-for-copyright-infrin]] · [[2026-12-12-skyhorse-publishing-sues-spacex-s-ai-unit-alleging-grok-was]] · [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai]] · [[2026-06-10-xai-fired-engineer-who-raised-grok-safety-alarms-lawsuit-cla]]
+**Related:** [[2026-12-08-new-york-times-sues-spacex-s-ai-unit-over-grok]] · [[2026-12-08-the-new-york-times-sues-musk-s-spacexsi-for-copyright-infrin]] · [[2026-12-12-skyhorse-publishing-sues-spacex-s-ai-unit-alleging-grok-was]] · [[2026-12-08-the-new-york-times-sues-spacexsi-formerly-xai-over-grok-trai]]
 <!-- graph:end -->

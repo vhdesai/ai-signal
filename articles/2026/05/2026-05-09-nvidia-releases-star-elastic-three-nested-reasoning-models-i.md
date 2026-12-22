@@ -3,14 +3,14 @@ article_id: 2026-05-09-nvidia-releases-star-elastic-three-nested-reasoning-model
 title: 'NVIDIA Releases Star Elastic: Three Nested Reasoning Models in One Checkpoint'
 date: '2026-05-09'
 source: MarkTechPost
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.marktechpost.com/2026/05/09/nvidia-ai-releases-star-elastic-one-checkpoint-that-contains-30b-23b-and-12b-reasoning-models-with-zero-shot-slicing/
+url_canonical: https://www.marktechpost.com/2026/05/09/nvidia-ai-releases-star-elastic-one-checkpoint-that-contains-30b-23b-and-12b-reasoning-models-with-zero-shot-slicing/
+url_status: found
 digest_source: digests\raw\2026-05-10_071033_Inbox_Daily AI News Digest – May 10,
   2026.md
 content_hash: 2d645b69729863d95eb609af489956a6110bb39274fdb8a6100bdaebb549ed8c
 normalized_title_hash: 249b26aa283df778
-canonical_url_hash: ''
+canonical_url_hash: 2d4fed29fea91900
 tags: []
 entities:
 - NVIDIA

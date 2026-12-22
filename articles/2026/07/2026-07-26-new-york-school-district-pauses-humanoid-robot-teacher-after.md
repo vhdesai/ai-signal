@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-09-05-new-york-city-and-los-angeles-school-districts-impose-new-ai
 - 2026-09-02-new-york-city-bans-generative-ai-in-schools-through-eighth-g
 - 2026-09-04-nyc-parents-push-back-after-discovering-classroom-ai-use
-- 2026-10-28-october-28-2026-house-science-committee-democrats
+- 2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur
 embedding_id: 2026-07-26-new-york-school-district-pauses-humanoid-robot-teacher-after
 event_name: ''
 ---
@@ -36,5 +36,5 @@ The Salamanca City Central School District paused plans to place a ~$57,590 Real
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-05-nyc-and-los-angeles-school-districts-impose-new-ai-moratoriu]] · [[2026-09-05-new-york-city-and-los-angeles-school-districts-impose-new-ai]] · [[2026-09-02-new-york-city-bans-generative-ai-in-schools-through-eighth-g]] · [[2026-09-04-nyc-parents-push-back-after-discovering-classroom-ai-use]] · [[2026-10-28-october-28-2026-house-science-committee-democrats]]
+**Related:** [[2026-09-05-nyc-and-los-angeles-school-districts-impose-new-ai-moratoriu]] · [[2026-09-05-new-york-city-and-los-angeles-school-districts-impose-new-ai]] · [[2026-09-02-new-york-city-bans-generative-ai-in-schools-through-eighth-g]] · [[2026-09-04-nyc-parents-push-back-after-discovering-classroom-ai-use]] · [[2026-07-09-carnegie-mellon-releases-robot-i-o-open-source-infrastructur]]
 <!-- graph:end -->

@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-25-general-intuition-raises-320m-to-train-agents-on-video-game
 - 2026-06-18-general-intuition-reportedly-in-talks-to-raise-300m-at-rough
+- 2026-11-11-applied-intuition-in-talks-to-raise-1-5b-at-about-30b-valuat
 - 2026-08-25-robotics-startup-generalist-hits-3b-valuation-with-200m-exte
 - 2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation
-- 2026-08-25-robotics-startup-generalist-reaches-3b-valuation-on-200m-ext
 embedding_id: 2026-06-25-general-intuition-raises-320m-series-a-at-a-2-3b-valuation-t
 event_name: ''
 ---
@@ -39,5 +39,5 @@ York lab General Intuition closed a $320 million Series A at a $2.3 billion valu
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-06-25-general-intuition-raises-320m-to-train-agents-on-video-game]] · [[2026-06-18-general-intuition-reportedly-in-talks-to-raise-300m-at-rough]] · [[2026-08-25-robotics-startup-generalist-hits-3b-valuation-with-200m-exte]] · [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]] · [[2026-08-25-robotics-startup-generalist-reaches-3b-valuation-on-200m-ext]]
+**Related:** [[2026-06-25-general-intuition-raises-320m-to-train-agents-on-video-game]] · [[2026-06-18-general-intuition-reportedly-in-talks-to-raise-300m-at-rough]] · [[2026-11-11-applied-intuition-in-talks-to-raise-1-5b-at-about-30b-valuat]] · [[2026-08-25-robotics-startup-generalist-hits-3b-valuation-with-200m-exte]] · [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]]
 <!-- graph:end -->

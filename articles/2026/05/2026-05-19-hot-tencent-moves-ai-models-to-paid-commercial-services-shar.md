@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-05-27-tencent-cloud-begins-paid-commercial-services-for-hy3-previe
 - 2026-05-22-deepseek-targets-10b-valuation-in-first-external-fundraise-t
 - 2026-08-28-z-ai-s-latest-model-intensifies-low-cost-competition-tencent
-- 2026-05-03-tencent-and-alibaba-eye-deepseek-funding-round
+- 2026-07-05-tencent-cloud-plans-to-launch-deepseek-s-official-factory-di
 embedding_id: 2026-05-19-hot-tencent-moves-ai-models-to-paid-commercial-services-shar
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Tencent announced its Tencent Cloud division will launch paid commercial service
 
 **Entities:** [[DeepSeek]] · [[Tencent]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-05-19-tencent-commercializes-hy3-and-deepseek-v4-pro-shares-jump-4]] · [[2026-05-27-tencent-cloud-begins-paid-commercial-services-for-hy3-previe]] · [[2026-05-22-deepseek-targets-10b-valuation-in-first-external-fundraise-t]] · [[2026-08-28-z-ai-s-latest-model-intensifies-low-cost-competition-tencent]] · [[2026-05-03-tencent-and-alibaba-eye-deepseek-funding-round]]
+**Related:** [[2026-05-19-tencent-commercializes-hy3-and-deepseek-v4-pro-shares-jump-4]] · [[2026-05-27-tencent-cloud-begins-paid-commercial-services-for-hy3-previe]] · [[2026-05-22-deepseek-targets-10b-valuation-in-first-external-fundraise-t]] · [[2026-08-28-z-ai-s-latest-model-intensifies-low-cost-competition-tencent]] · [[2026-07-05-tencent-cloud-plans-to-launch-deepseek-s-official-factory-di]]
 <!-- graph:end -->

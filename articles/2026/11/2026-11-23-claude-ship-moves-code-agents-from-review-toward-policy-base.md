@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-23-anthropic-launches-claude-ship-to-let-agents-fix-and-approve
-- 2026-11-24-november-23-2026-anthropic
 - 2026-05-12-anthropic-ships-claude-code-agent-view-with-goal-loop-schedu
+- 2026-09-03-anthropic-publishes-claude-commerce-agents-blueprint-for-ret
 - 2026-04-23-anthropic-ships-claude-code-quality-and-reliability-fixes
 embedding_id: 2026-11-23-claude-ship-moves-code-agents-from-review-toward-policy-base
 event_name: ''
@@ -37,5 +37,5 @@ Source: TechCrunch Anthropic introduced Claude Ship, a suite of agents for revie
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-23-anthropic-launches-claude-ship-to-let-agents-fix-and-approve]] · [[2026-11-24-november-23-2026-anthropic]] · [[2026-05-12-anthropic-ships-claude-code-agent-view-with-goal-loop-schedu]] · [[2026-04-23-anthropic-ships-claude-code-quality-and-reliability-fixes]]
+**Related:** [[2026-11-23-anthropic-launches-claude-ship-to-let-agents-fix-and-approve]] · [[2026-05-12-anthropic-ships-claude-code-agent-view-with-goal-loop-schedu]] · [[2026-09-03-anthropic-publishes-claude-commerce-agents-blueprint-for-ret]] · [[2026-04-23-anthropic-ships-claude-code-quality-and-reliability-fixes]]
 <!-- graph:end -->

@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-09-18-techcrunch-world-model-companies-are-unusually-secretive-abo
 - 2026-09-20-techcrunch-world-model-companies-are-collecting-cash-and-buz
 - 2026-09-18-world-model-companies-remain-secretive-about-paths-to-market
-- 2026-09-04-techcrunch-reports-that-independent-researchers-found-agents
 - 2026-08-23-the-unsettled-law-of-training-models-on-copyrighted-books
+- 2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm
 embedding_id: 2026-09-20-world-model-companies-are-keeping-a-lot-of-secrets
 event_name: ''
 ---
@@ -37,5 +37,5 @@ TechCrunch reports that the heavily funded world-models sector is unusually opaq
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-18-techcrunch-world-model-companies-are-unusually-secretive-abo]] · [[2026-09-20-techcrunch-world-model-companies-are-collecting-cash-and-buz]] · [[2026-09-18-world-model-companies-remain-secretive-about-paths-to-market]] · [[2026-09-04-techcrunch-reports-that-independent-researchers-found-agents]] · [[2026-08-23-the-unsettled-law-of-training-models-on-copyrighted-books]]
+**Related:** [[2026-09-18-techcrunch-world-model-companies-are-unusually-secretive-abo]] · [[2026-09-20-techcrunch-world-model-companies-are-collecting-cash-and-buz]] · [[2026-09-18-world-model-companies-remain-secretive-about-paths-to-market]] · [[2026-08-23-the-unsettled-law-of-training-models-on-copyrighted-books]] · [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]]
 <!-- graph:end -->

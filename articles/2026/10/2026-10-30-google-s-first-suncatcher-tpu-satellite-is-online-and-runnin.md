@@ -17,11 +17,9 @@ entities:
 themes:
 - datacenter-infrastructure
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-30-google-s-suncatcher-satellite-returns-the-first-ai-response
-- 2026-10-31-google-s-prototype-space-data-center-carrying-four-tpus-and
+dedupe_status: duplicate
+canonical_article_id: 2026-10-30-google-s-first-data-center-satellite-is-online-running-gemma
+related_article_ids: []
 embedding_id: 2026-10-30-google-s-first-suncatcher-tpu-satellite-is-online-and-runnin
 event_name: ''
 ---
@@ -35,5 +33,5 @@ Google's Suncatcher prototype carries four TPUs on up to 1 kW of power and is no
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-10-30-google-s-suncatcher-satellite-returns-the-first-ai-response]] · [[2026-10-31-google-s-prototype-space-data-center-carrying-four-tpus-and]]
+**Canonical:** [[2026-10-30-google-s-first-data-center-satellite-is-online-running-gemma]]
 <!-- graph:end -->

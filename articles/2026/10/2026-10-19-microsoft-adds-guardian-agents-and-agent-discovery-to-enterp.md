@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-19-newagent-securitymicrosoft-adds-guardian-agents-and-agent-di
+- 2026-10-19-microsoft-adds-guardian-agents-to-monitor-enterprise-ai-agen
 - 2026-10-19-securitymicrosoft-adds-guardian-agents-to-monitor-enterprise
 - 2026-10-19-microsoft-introduces-guardian-agents-to-monitor-enterprise-a
 - 2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie
-- 2026-07-29-microsoft-launches-agentic-security-platform-to-counter-ai-b
 embedding_id: 2026-10-19-microsoft-adds-guardian-agents-and-agent-discovery-to-enterp
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Microsoft introduced Guardian Agents within Project Perception and agent discove
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-19-newagent-securitymicrosoft-adds-guardian-agents-and-agent-di]] · [[2026-10-19-securitymicrosoft-adds-guardian-agents-to-monitor-enterprise]] · [[2026-10-19-microsoft-introduces-guardian-agents-to-monitor-enterprise-a]] · [[2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie]] · [[2026-07-29-microsoft-launches-agentic-security-platform-to-counter-ai-b]]
+**Related:** [[2026-10-19-newagent-securitymicrosoft-adds-guardian-agents-and-agent-di]] · [[2026-10-19-microsoft-adds-guardian-agents-to-monitor-enterprise-ai-agen]] · [[2026-10-19-securitymicrosoft-adds-guardian-agents-to-monitor-enterprise]] · [[2026-10-19-microsoft-introduces-guardian-agents-to-monitor-enterprise-a]] · [[2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie]]
 <!-- graph:end -->

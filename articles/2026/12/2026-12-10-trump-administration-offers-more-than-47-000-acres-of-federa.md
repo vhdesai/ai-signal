@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-openai-plans-texas-data-centers-on-a-fracking-family-s-land
 - 2026-07-14-farmers-emerge-as-a-new-source-of-data-center-backlash
 - 2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati
 - 2026-08-16-farmers-become-symbol-of-resistance-to-ai-data-center-land-d
@@ -36,5 +37,5 @@ As communities mobilize against AI data centers, the Trump administration is off
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-14-farmers-emerge-as-a-new-source-of-data-center-backlash]] · [[2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati]] · [[2026-08-16-farmers-become-symbol-of-resistance-to-ai-data-center-land-d]] · [[2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai]]
+**Related:** [[2026-12-14-openai-plans-texas-data-centers-on-a-fracking-family-s-land]] · [[2026-07-14-farmers-emerge-as-a-new-source-of-data-center-backlash]] · [[2026-08-10-local-bans-and-restrictions-on-ai-data-centers-pass-500-nati]] · [[2026-08-16-farmers-become-symbol-of-resistance-to-ai-data-center-land-d]] · [[2026-12-09-sen-hawley-introduces-a-bill-for-a-one-year-moratorium-on-ai]]
 <!-- graph:end -->

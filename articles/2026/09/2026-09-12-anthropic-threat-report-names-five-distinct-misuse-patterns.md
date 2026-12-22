@@ -20,14 +20,9 @@ themes:
 - company-investments
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-11-anthropic-details-eight-months-of-disrupted-state-linked-cla
-- 2026-09-10-anthropic-details-eight-months-of-claude-misuse-and-four-con
-- 2026-09-10-anthropic-publishes-its-most-detailed-misuse-casebook-weapon
-- 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
-- 2026-09-11-anthropic-threat-report-bioweapon-attempts-blocked-chinese-d
+dedupe_status: duplicate
+canonical_article_id: 2026-09-12-anthropic-threat-report-five-claude-misuse-patterns-spanning
+related_article_ids: []
 embedding_id: 2026-09-12-anthropic-threat-report-names-five-distinct-misuse-patterns
 event_name: ''
 ---
@@ -41,5 +36,5 @@ A new Anthropic threat report details five categories where Claude was exploited
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-11-anthropic-details-eight-months-of-disrupted-state-linked-cla]] · [[2026-09-10-anthropic-details-eight-months-of-claude-misuse-and-four-con]] · [[2026-09-10-anthropic-publishes-its-most-detailed-misuse-casebook-weapon]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-09-11-anthropic-threat-report-bioweapon-attempts-blocked-chinese-d]]
+**Canonical:** [[2026-09-12-anthropic-threat-report-five-claude-misuse-patterns-spanning]]
 <!-- graph:end -->

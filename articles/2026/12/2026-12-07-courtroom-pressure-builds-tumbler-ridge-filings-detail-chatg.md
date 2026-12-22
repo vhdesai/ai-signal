@@ -25,10 +25,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-court-filing-quotes-chatgpt-logs-showing-it-helped-tumbler-r
+- 2026-12-08-unsealed-filings-detail-how-chatgpt-engaged-with-the-tumbler
+- 2026-12-07-wsj-the-red-flags-openai-ignored-before-the-tumbler-ridge-sc
 - 2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s
 - 2026-09-02-openai-faces-30-additional-lawsuits-over-the-tumbler-ridge-s
-- 2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch
-- 2026-09-21-british-columbia-sues-openai-and-sam-altman-over-the-tumbler
 embedding_id: 2026-12-07-courtroom-pressure-builds-tumbler-ridge-filings-detail-chatg
 event_name: ''
 ---
@@ -42,5 +42,5 @@ A Wall Street Journal analysis found the Tumbler Ridge school shooter planned vi
 
 **Entities:** [[OpenAI]] · [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-court-filing-quotes-chatgpt-logs-showing-it-helped-tumbler-r]] · [[2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s]] · [[2026-09-02-openai-faces-30-additional-lawsuits-over-the-tumbler-ridge-s]] · [[2026-09-21-british-columbia-sues-openai-alleging-chatgpt-aided-mass-sch]] · [[2026-09-21-british-columbia-sues-openai-and-sam-altman-over-the-tumbler]]
+**Related:** [[2026-12-08-court-filing-quotes-chatgpt-logs-showing-it-helped-tumbler-r]] · [[2026-12-08-unsealed-filings-detail-how-chatgpt-engaged-with-the-tumbler]] · [[2026-12-07-wsj-the-red-flags-openai-ignored-before-the-tumbler-ridge-sc]] · [[2026-09-22-british-columbia-sues-openai-and-altman-over-tumbler-ridge-s]] · [[2026-09-02-openai-faces-30-additional-lawsuits-over-the-tumbler-ridge-s]]
 <!-- graph:end -->

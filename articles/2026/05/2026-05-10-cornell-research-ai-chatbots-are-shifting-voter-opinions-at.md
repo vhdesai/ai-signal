@@ -4,14 +4,14 @@ title: 'Cornell Research: AI Chatbots Are Shifting Voter Opinions at Statistical
   Significant Scale'
 date: '2026-05-10'
 source: 🔗 Business Insider / Markets  · 🏛 Cornell University
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://markets.businessinsider.com/news/stocks/visibility-360-research-reveals-most-campaigns-invisible-to-ai-when-voters-ask-1036134398
+url_canonical: https://markets.businessinsider.com/news/stocks/visibility-360-research-reveals-most-campaigns-invisible-to-ai-when-voters-ask-1036134398
+url_status: found
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: 4065b92dd93c6d7b959038b46f343b67ed2ed64aec68fefd47cc9605913cb908
 normalized_title_hash: 0b810f4671867d5c
-canonical_url_hash: ''
+canonical_url_hash: 16a5936f7bd3c33a
 tags:
 - Trending
 entities: []
@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-03-ai-chatbots-frequently-flub-voting-questions-ahead-of-midter
 - 2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m
+- 2026-10-24-study-reports-stark-partisan-divergence-between-grok-and-gpt
 - 2026-10-25-techcrunch-reports-on-a-convovo-study-led-by-a-cornell-affil
 - 2026-11-01-chatbot-election-answers-draw-scrutiny-days-before-the-midte
-- 2026-10-24-cross-model-political-preference-findings-raise-governance-a
 embedding_id: 2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Cornell researchers released data from press releases circulated May 10–11 sho
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-03-ai-chatbots-frequently-flub-voting-questions-ahead-of-midter]] · [[2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m]] · [[2026-10-25-techcrunch-reports-on-a-convovo-study-led-by-a-cornell-affil]] · [[2026-11-01-chatbot-election-answers-draw-scrutiny-days-before-the-midte]] · [[2026-10-24-cross-model-political-preference-findings-raise-governance-a]]
+**Related:** [[2026-09-03-ai-chatbots-frequently-flub-voting-questions-ahead-of-midter]] · [[2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m]] · [[2026-10-24-study-reports-stark-partisan-divergence-between-grok-and-gpt]] · [[2026-10-25-techcrunch-reports-on-a-convovo-study-led-by-a-cornell-affil]] · [[2026-11-01-chatbot-election-answers-draw-scrutiny-days-before-the-midte]]
 <!-- graph:end -->

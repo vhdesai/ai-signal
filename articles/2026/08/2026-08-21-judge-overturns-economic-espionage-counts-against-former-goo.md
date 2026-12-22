@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
 - 2026-07-28-china-rejects-u-s-claims-that-chinese-ai-firms-are-stealing
 - 2026-07-10-apple-sues-openai-over-alleged-trade-secret-theft
+- 2026-11-15-congress-moves-to-pass-tighter-ai-chip-export-rules-after-th
 - 2026-08-04-openai-calls-apple-s-trade-secret-suit-careless-and-oddly-pe
-- 2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act
 embedding_id: 2026-08-21-judge-overturns-economic-espionage-counts-against-former-goo
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A federal judge vacated seven economic-espionage convictions against former Goog
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-07-28-china-rejects-u-s-claims-that-chinese-ai-firms-are-stealing]] · [[2026-07-10-apple-sues-openai-over-alleged-trade-secret-theft]] · [[2026-08-04-openai-calls-apple-s-trade-secret-suit-careless-and-oddly-pe]] · [[2026-12-14-sen-hawley-introduces-the-no-ai-chips-to-china-act]]
+**Related:** [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-07-28-china-rejects-u-s-claims-that-chinese-ai-firms-are-stealing]] · [[2026-07-10-apple-sues-openai-over-alleged-trade-secret-theft]] · [[2026-11-15-congress-moves-to-pass-tighter-ai-chip-export-rules-after-th]] · [[2026-08-04-openai-calls-apple-s-trade-secret-suit-careless-and-oddly-pe]]
 <!-- graph:end -->

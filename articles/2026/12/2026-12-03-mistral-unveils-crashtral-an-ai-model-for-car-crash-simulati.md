@@ -19,7 +19,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-03-december-3-2026-unite-ai
+canonical_article_id: 2026-12-03-mistral-unveils-crashtral-a-physics-foundation-model-that-si
 related_article_ids: []
 embedding_id: 2026-12-03-mistral-unveils-crashtral-an-ai-model-for-car-crash-simulati
 event_name: ''
@@ -34,5 +34,5 @@ Mistral trained the physics-focused model on 40,000 crash simulations across eig
 
 **Entities:** [[Mistral]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-12-03-december-3-2026-unite-ai]]
+**Canonical:** [[2026-12-03-mistral-unveils-crashtral-a-physics-foundation-model-that-si]]
 <!-- graph:end -->

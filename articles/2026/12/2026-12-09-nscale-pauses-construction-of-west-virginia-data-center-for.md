@@ -24,11 +24,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over
 - 2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop
 - 2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45
 - 2026-12-10-nscale-weighs-selling-flagship-west-virginia-campus-tied-to
-- 2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale
-- 2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro
 embedding_id: 2026-12-09-nscale-pauses-construction-of-west-virginia-data-center-for
 event_name: ''
 ---
@@ -42,5 +41,5 @@ AI cloud provider Nscale said Wednesday it is beginning a managed ramp-down of w
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop]] · [[2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45]] · [[2026-12-10-nscale-weighs-selling-flagship-west-virginia-campus-tied-to]] · [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale]] · [[2026-12-09-nscale-pauses-its-west-virginia-campus-behind-its-45b-anthro]]
+**Related:** [[2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over]] · [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop]] · [[2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45]] · [[2026-12-10-nscale-weighs-selling-flagship-west-virginia-campus-tied-to]]
 <!-- graph:end -->

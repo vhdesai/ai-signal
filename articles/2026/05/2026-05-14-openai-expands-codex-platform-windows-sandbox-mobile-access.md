@@ -4,14 +4,14 @@ title: 'OpenAI Expands Codex Platform: Windows Sandbox, Mobile Access & ChatGPT 
   Summaries'
 date: '2026-05-14'
 source: OpenAI Blog  · TechCrunch
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://openai.com/news
+url_canonical: https://openai.com/news
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: a889af227921de4dd4227cc3a28384408249a32048712d47e69121d0ddd4b0d1
 normalized_title_hash: b4294e1d769f468a
-canonical_url_hash: ''
+canonical_url_hash: 1b6229ca02e0650d
 tags: []
 entities:
 - OpenAI

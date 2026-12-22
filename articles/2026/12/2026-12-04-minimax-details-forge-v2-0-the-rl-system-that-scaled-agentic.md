@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-11-minimax-officially-open-sourced-minimax-m2-7-on-hugging-face
+- 2026-11-20-open-weight-wave-thinking-machines-inkling-2-mini-baseten-s
 - 2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar
 embedding_id: 2026-12-04-minimax-details-forge-v2-0-the-rl-system-that-scaled-agentic
 event_name: ''
@@ -35,5 +36,5 @@ MiniMax published the reinforcement-learning stack behind its open-weight M4 mod
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-04-11-minimax-officially-open-sourced-minimax-m2-7-on-hugging-face]] · [[2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar]]
+**Related:** [[2026-04-11-minimax-officially-open-sourced-minimax-m2-7-on-hugging-face]] · [[2026-11-20-open-weight-wave-thinking-machines-inkling-2-mini-baseten-s]] · [[2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar]]
 <!-- graph:end -->

@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-04-december-3-2026-dcd
 - 2026-06-18-google-borrows-nvidia-s-playbook-to-build-a-rival-ai-chip-bu
 - 2026-05-18-bloomberg-reported-monday-that-google-has-sold-so-much-tpu-c
 - 2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba
 - 2026-09-17-crux-ai-lines-up-22b-in-tpu-collateralized-bank-financing-la
+- 2026-07-26-alphabet-leans-on-neoclouds-as-it-struggles-to-build-fast-en
 embedding_id: 2026-12-03-meta-nears-a-deal-to-lease-375mw-of-google-tpu-capacity-from
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Meta is reportedly close to a five-year lease of about 375MW of Google TPU capac
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-04-december-3-2026-dcd]] · [[2026-06-18-google-borrows-nvidia-s-playbook-to-build-a-rival-ai-chip-bu]] · [[2026-05-18-bloomberg-reported-monday-that-google-has-sold-so-much-tpu-c]] · [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-09-17-crux-ai-lines-up-22b-in-tpu-collateralized-bank-financing-la]]
+**Related:** [[2026-06-18-google-borrows-nvidia-s-playbook-to-build-a-rival-ai-chip-bu]] · [[2026-05-18-bloomberg-reported-monday-that-google-has-sold-so-much-tpu-c]] · [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-09-17-crux-ai-lines-up-22b-in-tpu-collateralized-bank-financing-la]] · [[2026-07-26-alphabet-leans-on-neoclouds-as-it-struggles-to-build-fast-en]]
 <!-- graph:end -->

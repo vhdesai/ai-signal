@@ -23,10 +23,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-nvidia-shifts-newest-ai-systems-to-lease-only-supply-dell-fa
 - 2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl
 - 2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates
 - 2026-06-24-nvidia-s-huang-calls-smuggled-chip-data-centers-a-dead-end-s
-- 2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s
 embedding_id: 2026-12-11-dell-shares-fall-9-as-investors-weigh-nvidia-s-shift-to-rent
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Dell shares fell 9% on Friday after Nvidia said it would stop selling its advanc
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl]] · [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates]] · [[2026-06-24-nvidia-s-huang-calls-smuggled-chip-data-centers-a-dead-end-s]] · [[2026-11-25-mixed-signals-on-ai-compute-dell-s-ai-server-sales-soar-as-s]]
+**Related:** [[2026-12-12-nvidia-shifts-newest-ai-systems-to-lease-only-supply-dell-fa]] · [[2026-12-11-nvidia-will-keep-ownership-of-ai-systems-sold-to-regional-cl]] · [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates]] · [[2026-06-24-nvidia-s-huang-calls-smuggled-chip-data-centers-a-dead-end-s]]
 <!-- graph:end -->

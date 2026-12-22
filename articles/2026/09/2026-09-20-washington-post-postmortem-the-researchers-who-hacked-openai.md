@@ -22,8 +22,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-20-washington-post-the-researchers-who-hacked-openai-warn-the-a
 - 2026-09-17-researchers-used-anthropic-s-claude-opus-5-to-breach-openai
-- 2026-09-18-researchers-used-anthropic-s-claude-to-breach-openai
 embedding_id: 2026-09-20-washington-post-postmortem-the-researchers-who-hacked-openai
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Washington Post published a full postmortem interview with the Hacktron team
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-17-researchers-used-anthropic-s-claude-opus-5-to-breach-openai]] · [[2026-09-18-researchers-used-anthropic-s-claude-to-breach-openai]]
+**Related:** [[2026-09-20-washington-post-the-researchers-who-hacked-openai-warn-the-a]] · [[2026-09-17-researchers-used-anthropic-s-claude-opus-5-to-breach-openai]]
 <!-- graph:end -->

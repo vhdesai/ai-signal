@@ -21,7 +21,7 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-19-aws-releases-torchneuron-to-lower-the-barrier-to-trainium
+canonical_article_id: 2026-10-19-amazon-introduces-torchneuron-to-make-pytorch-apps-run-on-tr
 related_article_ids: []
 embedding_id: 2026-10-19-aws-releases-torchneuron-to-simplify-pytorch-deployment-on-t
 event_name: ''
@@ -36,5 +36,5 @@ AWS introduced TorchNeuron, a PyTorch-oriented tool intended to let developers r
 
 **Entities:** [[Amazon]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-10-19-aws-releases-torchneuron-to-lower-the-barrier-to-trainium]]
+**Canonical:** [[2026-10-19-amazon-introduces-torchneuron-to-make-pytorch-apps-run-on-tr]]
 <!-- graph:end -->

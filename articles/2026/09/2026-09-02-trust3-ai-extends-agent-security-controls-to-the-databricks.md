@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found
 - 2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f
 - 2026-09-06-databricks-launches-context-engineer-certification-and-expan
+- 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
 - 2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and
-- 2026-11-11-november-12-2026-cio-dive-2
-- event-microsoft-build-2026-microsoft-build-2026-security-trust-governance-and-responsib
 embedding_id: 2026-09-02-trust3-ai-extends-agent-security-controls-to-the-databricks
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Trust3 AI, founded by the creators of Apache Ranger, extended purpose-based agen
 
 **Entities:** [[Databricks]] · [[Snowflake]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-09-06-databricks-launches-context-engineer-certification-and-expan]] · [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and]] · [[2026-11-11-november-12-2026-cio-dive-2]] · [[event-microsoft-build-2026-microsoft-build-2026-security-trust-governance-and-responsib]]
+**Related:** [[2026-11-11-databricks-makes-genie-an-always-on-agent-as-the-linux-found]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-09-06-databricks-launches-context-engineer-certification-and-expan]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-06-15-databricks-closes-dais-2026-with-genie-one-agent-bricks-and]]
 <!-- graph:end -->

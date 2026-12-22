@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-develo
 - 2026-09-14-nvidia-expands-open-source-cuda-q-with-cuda-q-logical-for-fa
+- 2026-09-14-nvidia-expands-cuda-q-to-support-fault-tolerant-quantum-proc
 - 2026-09-14-nvidia-expands-cuda-q-to-fault-tolerant-quantum-processors
-- 2026-09-14-infleqtion-reports-5x-better-code-rate-in-quantum-error-corr
 embedding_id: 2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-codesi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ At IEEE Quantum Week, NVIDIA expanded its open-source CUDA-Q platform with CUDA-
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-develo]] · [[2026-09-14-nvidia-expands-open-source-cuda-q-with-cuda-q-logical-for-fa]] · [[2026-09-14-nvidia-expands-cuda-q-to-fault-tolerant-quantum-processors]] · [[2026-09-14-infleqtion-reports-5x-better-code-rate-in-quantum-error-corr]]
+**Related:** [[2026-09-14-nvidia-adds-cuda-q-logical-for-fault-tolerant-quantum-develo]] · [[2026-09-14-nvidia-expands-open-source-cuda-q-with-cuda-q-logical-for-fa]] · [[2026-09-14-nvidia-expands-cuda-q-to-support-fault-tolerant-quantum-proc]] · [[2026-09-14-nvidia-expands-cuda-q-to-fault-tolerant-quantum-processors]]
 <!-- graph:end -->

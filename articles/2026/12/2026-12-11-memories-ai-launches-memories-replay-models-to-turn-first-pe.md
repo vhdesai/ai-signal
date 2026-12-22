@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
 - 2026-12-09-reflection-robotics-unveils-rm-1-model-to-teach-factory-robo
 - 2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai
-- 2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness
 embedding_id: 2026-12-11-memories-ai-launches-memories-replay-models-to-turn-first-pe
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Memories.ai, founded by former Meta researchers, introduced Memories Replay, a s
 
 **Entities:** [[Meta]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-12-09-reflection-robotics-unveils-rm-1-model-to-teach-factory-robo]] · [[2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai]] · [[2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness]]
+**Related:** [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-12-09-reflection-robotics-unveils-rm-1-model-to-teach-factory-robo]] · [[2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai]]
 <!-- graph:end -->

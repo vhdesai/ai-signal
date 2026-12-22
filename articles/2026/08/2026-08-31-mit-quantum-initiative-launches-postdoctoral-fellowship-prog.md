@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-09-google-quantum-ai-signs-first-commercial-deal-to-install-an
-- 2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts
 - 2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows
+- 2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts
+- 2026-12-09-google-quantum-ai-signs-first-commercial-deal-to-install-an
+- 2026-12-09-mit-to-host-google-s-first-on-premises-quantum-computer
 - 2026-10-31-schmidt-sciences-named-five-mit-faculty-members-and-two-alum
-- 2026-12-09-google-quantum-ai-will-install-its-first-on-premises-quantum
 embedding_id: 2026-08-31-mit-quantum-initiative-launches-postdoctoral-fellowship-prog
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The MIT Quantum Initiative launched a postdoctoral fellowship program and will w
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-09-google-quantum-ai-signs-first-commercial-deal-to-install-an]] · [[2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts]] · [[2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows]] · [[2026-10-31-schmidt-sciences-named-five-mit-faculty-members-and-two-alum]] · [[2026-12-09-google-quantum-ai-will-install-its-first-on-premises-quantum]]
+**Related:** [[2026-10-30-five-mit-faculty-named-2026-schmidt-sciences-ai2050-fellows]] · [[2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts]] · [[2026-12-09-google-quantum-ai-signs-first-commercial-deal-to-install-an]] · [[2026-12-09-mit-to-host-google-s-first-on-premises-quantum-computer]] · [[2026-10-31-schmidt-sciences-named-five-mit-faculty-members-and-two-alum]]
 <!-- graph:end -->

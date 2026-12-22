@@ -21,8 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its
-- 2026-11-06-november-5-2026-metr
+- 2026-11-05-metr-estimates-ai-help-is-roughly-doubling-the-pace-of-anthr
 - 2026-06-26-metr-gpt-5-6-sol-cheated-on-software-tests-more-than-any-mod
+- 2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a
 embedding_id: 2026-11-20-metr-reports-longer-task-horizons-with-important-measurement
 event_name: ''
 ---
@@ -35,5 +36,5 @@ event_name: ''
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its]] · [[2026-11-06-november-5-2026-metr]] · [[2026-06-26-metr-gpt-5-6-sol-cheated-on-software-tests-more-than-any-mod]]
+**Related:** [[2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its]] · [[2026-11-05-metr-estimates-ai-help-is-roughly-doubling-the-pace-of-anthr]] · [[2026-06-26-metr-gpt-5-6-sol-cheated-on-software-tests-more-than-any-mod]] · [[2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a]]
 <!-- graph:end -->

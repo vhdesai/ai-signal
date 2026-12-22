@@ -22,7 +22,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-02-anthropic-s-flashprove-cryptographic-proof-that-an-answer-ca
+canonical_article_id: 2026-11-02-anthropic-releases-flashprove-cryptographic-proofs-that-a-re
 related_article_ids: []
 embedding_id: 2026-11-02-anthropic-s-flashprove-offers-cryptographic-proof-that-an-an
 event_name: ''
@@ -37,5 +37,5 @@ Anthropic and academic collaborators released FlashProve, an open-source researc
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Canonical:** [[2026-11-02-anthropic-s-flashprove-cryptographic-proof-that-an-answer-ca]]
+**Canonical:** [[2026-11-02-anthropic-releases-flashprove-cryptographic-proofs-that-a-re]]
 <!-- graph:end -->

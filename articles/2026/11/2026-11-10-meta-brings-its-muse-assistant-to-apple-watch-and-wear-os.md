@@ -21,10 +21,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c
 - 2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions
 - 2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions
-- 2026-09-23-meta-previews-muse-charm-a-pocket-wearable-for-its-ai-agent
 embedding_id: 2026-11-10-meta-brings-its-muse-assistant-to-apple-watch-and-wear-os
 event_name: ''
 ---
@@ -38,5 +36,5 @@ Meta's Muse assistant is expanding to Apple Watch and Wear OS, supporting voice,
 
 **Entities:** [[Apple]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-19-meta-s-muse-assistant-lands-on-mac-with-access-to-messages-c]] · [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions]] · [[2026-09-23-meta-previews-muse-charm-a-pocket-wearable-for-its-ai-agent]]
+**Related:** [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-09-18-meta-s-muse-arrives-on-mac-with-the-ability-to-take-actions]]
 <!-- graph:end -->

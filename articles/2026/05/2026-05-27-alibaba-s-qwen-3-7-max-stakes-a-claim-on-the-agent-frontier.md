@@ -24,8 +24,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-04-alibaba-qwen3-8-max-intensifies-frontier-and-price-competiti
-- 2026-08-04-qwen3-8-max-claims-frontier-level-agentic-computer-use-perfo
 - 2026-05-23-alibaba-previews-qwen-3-7-max-as-china-s-price-performance-l
+- 2026-08-04-qwen3-8-max-claims-frontier-level-agentic-computer-use-perfo
 - 2026-08-03-qwen3-8-max-claims-frontier-level-agentic-computer-use-perfo
 embedding_id: 2026-05-27-alibaba-s-qwen-3-7-max-stakes-a-claim-on-the-agent-frontier
 event_name: ''
@@ -40,5 +40,5 @@ Alibaba's Qwen team released Qwen 3.7-Max, positioning it explicitly as an "agen
 
 **Entities:** [[Alibaba]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-08-04-alibaba-qwen3-8-max-intensifies-frontier-and-price-competiti]] · [[2026-08-04-qwen3-8-max-claims-frontier-level-agentic-computer-use-perfo]] · [[2026-05-23-alibaba-previews-qwen-3-7-max-as-china-s-price-performance-l]] · [[2026-08-03-qwen3-8-max-claims-frontier-level-agentic-computer-use-perfo]]
+**Related:** [[2026-08-04-alibaba-qwen3-8-max-intensifies-frontier-and-price-competiti]] · [[2026-05-23-alibaba-previews-qwen-3-7-max-as-china-s-price-performance-l]] · [[2026-08-04-qwen3-8-max-claims-frontier-level-agentic-computer-use-perfo]] · [[2026-08-03-qwen3-8-max-claims-frontier-level-agentic-computer-use-perfo]]
 <!-- graph:end -->

@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-06-autonomous-attack-tooling-spreads-as-openai-widens-frontier
+- 2026-11-06-hundreds-of-exposed-artex-ai-hacking-deployments-found-onlin
 - 2026-11-06-censys-finds-more-than-800-instances-of-the-ai-hacking-tool
 - 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
 - 2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in
-- 2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i
 embedding_id: 2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Censys found more than 800 internet-exposed, password-free deployments of Artex,
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-06-autonomous-attack-tooling-spreads-as-openai-widens-frontier]] · [[2026-11-06-censys-finds-more-than-800-instances-of-the-ai-hacking-tool]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in]] · [[2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i]]
+**Related:** [[2026-11-06-autonomous-attack-tooling-spreads-as-openai-widens-frontier]] · [[2026-11-06-hundreds-of-exposed-artex-ai-hacking-deployments-found-onlin]] · [[2026-11-06-censys-finds-more-than-800-instances-of-the-ai-hacking-tool]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in]]
 <!-- graph:end -->

@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-07-10_082135_Inbox_Fw Daily AI News Digest - July
   10, 2026.md
-content_hash: 39a7480f4227d4f8e39bb44be5b495ab7fc5889d409f4a4da60e84c41dc337f4
+content_hash: 0c718e3345f8e68db633e9cb54eeac4c8b5ee06d0a99b5d32da7fedfcddd0a11
 normalized_title_hash: 270f14620909754d
 canonical_url_hash: ''
 tags: []
@@ -26,7 +26,7 @@ event_name: ''
 
 # Amazon CTO says enterprises are pivoting to cheaper open-source models
 
-At the UN AI for Good summit, Amazon CTO Werner Vogels said enterprises are shifting workloads from expensive frontier APIs to cheaper open-weight models to control runaway token bills. He described companies burning through AI budgets in months and framed model choice as an architecture decision, reinforcing cost governance as a board-level AI issue. HOT ENTERPRISE SOFTWARE
+At the UN AI for Good summit, Amazon CTO Werner Vogels said enterprises are shifting workloads from expensive frontier APIs to cheaper open-weight models to control runaway token bills. He described companies burning through AI budgets in months and framed model choice as an architecture decision, reinforcing cost governance as a board-level AI issue. ENTERPRISE SOFTWARE
 
 <!-- graph:start -->
 ## Connections

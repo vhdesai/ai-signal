@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-20-u-s-orders-federal-civilian-agencies-to-remove-deepseek-tech
+- 2026-10-20-u-s-orders-federal-agencies-to-remove-deepseek-ai-from-their
 - 2026-10-20-policy-governmentu-s-federal-agencies-told-to-remove-deepsee
 - 2026-10-20-policymodel-provenancenewly-public-dhs-order-excludes-deepse
-- 2026-10-20-october-20-2026-wsj-pro-cybersecurity
-- 2026-10-20-us-orders-federal-agencies-to-remove-china-s-deepseek-ai-fro
+- 2026-10-20-newly-public-dhs-order-excludes-deepseek-from-federal-civili
 embedding_id: 2026-10-20-dhs-order-removes-deepseek-technology-from-federal-civilian
 event_name: ''
 ---
@@ -40,5 +40,5 @@ TechCrunch reports the Department of Homeland Security order requiring federal c
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-10-20-u-s-orders-federal-civilian-agencies-to-remove-deepseek-tech]] · [[2026-10-20-policy-governmentu-s-federal-agencies-told-to-remove-deepsee]] · [[2026-10-20-policymodel-provenancenewly-public-dhs-order-excludes-deepse]] · [[2026-10-20-october-20-2026-wsj-pro-cybersecurity]] · [[2026-10-20-us-orders-federal-agencies-to-remove-china-s-deepseek-ai-fro]]
+**Related:** [[2026-10-20-u-s-orders-federal-civilian-agencies-to-remove-deepseek-tech]] · [[2026-10-20-u-s-orders-federal-agencies-to-remove-deepseek-ai-from-their]] · [[2026-10-20-policy-governmentu-s-federal-agencies-told-to-remove-deepsee]] · [[2026-10-20-policymodel-provenancenewly-public-dhs-order-excludes-deepse]] · [[2026-10-20-newly-public-dhs-order-excludes-deepseek-from-federal-civili]]
 <!-- graph:end -->

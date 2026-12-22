@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-06-frontier-lab-valuations-reset-openai-banks-11-billion-as-ant
+- 2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027
 - 2026-11-06-frontier-valuations-reset-openai-banks-11-billion-as-anthrop
 - 2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on
-- 2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos
 embedding_id: 2026-11-06-anthropic-will-start-its-ipo-roadshow-next-week-despite-pres
 event_name: ''
 ---
@@ -40,5 +40,5 @@ According to people familiar with the plans, Anthropic will start formally marke
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-06-frontier-lab-valuations-reset-openai-banks-11-billion-as-ant]] · [[2026-11-06-frontier-valuations-reset-openai-banks-11-billion-as-anthrop]] · [[2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on]] · [[2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos]]
+**Related:** [[2026-11-06-frontier-lab-valuations-reset-openai-banks-11-billion-as-ant]] · [[2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027]] · [[2026-11-06-frontier-valuations-reset-openai-banks-11-billion-as-anthrop]] · [[2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on]]
 <!-- graph:end -->

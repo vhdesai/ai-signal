@@ -26,10 +26,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-09-november-9-2026-google-blog
-- 2026-11-08-november-9-2026-nvidia-blog
+- 2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-to
 - 2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu
 - 2026-11-09-google-adds-tpu-8tx-for-confidential-inference-and-tpu-8i-ma
+- 2026-11-09-google-adds-tpu-8i-max-and-tpu-8tx-to-its-eighth-generation
 - 2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch
 embedding_id: 2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as
 event_name: ''
@@ -44,5 +44,5 @@ Google introduced TPU 8tx, which pairs the TPU 8t chip with custom AMD hosts and
 
 **Entities:** [[AMD]] · [[Google]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-09-november-9-2026-google-blog]] · [[2026-11-08-november-9-2026-nvidia-blog]] · [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu]] · [[2026-11-09-google-adds-tpu-8tx-for-confidential-inference-and-tpu-8i-ma]] · [[2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch]]
+**Related:** [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-to]] · [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu]] · [[2026-11-09-google-adds-tpu-8tx-for-confidential-inference-and-tpu-8i-ma]] · [[2026-11-09-google-adds-tpu-8i-max-and-tpu-8tx-to-its-eighth-generation]] · [[2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch]]
 <!-- graph:end -->

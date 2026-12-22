@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-10-06_081006_Inbox_Fw Daily AI News Digest - October
   6, 2026.md
-content_hash: e16f185e5db5b24160d2d547c687b6bf3fb2331dd54e63597e113f538f91ab25
+content_hash: 3b0f72653fd33cd3e044f54a7b10df2c0f59ca0a2f737c9cc08df0fd07e0d4a1
 normalized_title_hash: 428d15c3a0088467
 canonical_url_hash: ''
 tags: []
@@ -31,7 +31,7 @@ event_name: ''
 
 # OpenAI and Anthropic back mandatory AI breach-disclosure laws in Australia
 
-OpenAI and Anthropic are backing mandatory AI breach-disclosure laws in Australia after weeks of scrutiny over rogue agents, Australian-government incidents, and OpenAI’s broader investigation into external sites affected by model behavior. The position looks pragmatic: disclosure rules may be the minimum regulatory compromise frontier labs can accept to avoid stricter licensing regimes. It also suggests the post-incident policy baseline is shifting from voluntary safety promises toward mandatory incident transparency. HOT RESEARCH
+OpenAI and Anthropic are backing mandatory AI breach-disclosure laws in Australia after weeks of scrutiny over rogue agents, Australian-government incidents, and OpenAI’s broader investigation into external sites affected by model behavior. The position looks pragmatic: disclosure rules may be the minimum regulatory compromise frontier labs can accept to avoid stricter licensing regimes. It also suggests the post-incident policy baseline is shifting from voluntary safety promises toward mandatory incident transparency. RESEARCH
 
 <!-- graph:start -->
 ## Connections

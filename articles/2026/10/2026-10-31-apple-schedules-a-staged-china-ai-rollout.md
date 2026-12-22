@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-31-apple-schedules-a-staged-apple-intelligence-rollout-in-china
+- 2026-12-16-apple-caps-siri-ai-use-and-pushes-icloud-upgrades-apple-inte
 - 2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba
-- 2026-08-16-apple-is-training-a-custom-china-market-ai-model-with-alibab
-- 2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a
-- 2026-06-28-no-qualifying-items-confirmed-published-in-the-last-24-hours
+- 2026-10-15-apple-intelligence-reportedly-coming-to-china-with-alibaba-b
+- 2026-11-09-apple-intelligence-registered-in-china-for-ipads-and-macs
 embedding_id: 2026-10-31-apple-schedules-a-staged-china-ai-rollout
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Timing exception: Outside the strict 24-hour window, but within 48 hours. The or
 
 **Entities:** [[Alibaba]] · [[Apple]]
 **Topics:** [[Global AI Race]]
-**Related:** [[2026-10-31-apple-schedules-a-staged-apple-intelligence-rollout-in-china]] · [[2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba]] · [[2026-08-16-apple-is-training-a-custom-china-market-ai-model-with-alibab]] · [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]] · [[2026-06-28-no-qualifying-items-confirmed-published-in-the-last-24-hours]]
+**Related:** [[2026-10-31-apple-schedules-a-staged-apple-intelligence-rollout-in-china]] · [[2026-12-16-apple-caps-siri-ai-use-and-pushes-icloud-upgrades-apple-inte]] · [[2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba]] · [[2026-10-15-apple-intelligence-reportedly-coming-to-china-with-alibaba-b]] · [[2026-11-09-apple-intelligence-registered-in-china-for-ipads-and-macs]]
 <!-- graph:end -->

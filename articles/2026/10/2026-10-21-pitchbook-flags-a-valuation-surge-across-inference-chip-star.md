@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-10-22_100251_Inbox_Fw- Daily AI News Digest – October
   22, 2026.md
-content_hash: 16311d48d21488de0a6436ccaebab2dd3e28db03e46af0e8ea5d7e435630b47f
+content_hash: 1510a1b540f85249e70ccfaea06729429920c9b261ddfade532fcec0de49da48
 normalized_title_hash: 321ed75e6aa8ca97
 canonical_url_hash: ''
 tags: []
@@ -30,7 +30,7 @@ event_name: ''
 
 # PitchBook flags a valuation surge across inference-chip startups
 
-PitchBook described inference-chip startups as entering a funding and valuation upswing tied to agentic and production-serving demand. The core thesis is that specialized inference silicon can win on cost and latency against more general-purpose accelerators in selected workloads. Competitive durability still depends on software ecosystem traction and sustained design-win conversion. HOT COST PRESSURE
+PitchBook described inference-chip startups as entering a funding and valuation upswing tied to agentic and production-serving demand. The core thesis is that specialized inference silicon can win on cost and latency against more general-purpose accelerators in selected workloads. Competitive durability still depends on software ecosystem traction and sustained design-win conversion. COST PRESSURE
 
 <!-- graph:start -->
 ## Connections

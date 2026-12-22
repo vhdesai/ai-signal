@@ -23,6 +23,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-alibaba-launches-happywan-generating-45-second-ai-videos-in
 - 2026-12-08-alibaba-launches-happywan-video-model-with-45-second-single
 - 2026-08-24-alibaba-releases-wan3-0-turning-pdfs-and-slide-decks-into-30
 - 2026-12-17-alibaba-s-ai-model-revenue-run-rate-passes-30-billion
@@ -40,5 +41,5 @@ Alibaba Cloud's Model Studio documentation for HappyWan, updated December 8, des
 
 **Entities:** [[Alibaba]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-08-alibaba-launches-happywan-video-model-with-45-second-single]] · [[2026-08-24-alibaba-releases-wan3-0-turning-pdfs-and-slide-decks-into-30]] · [[2026-12-17-alibaba-s-ai-model-revenue-run-rate-passes-30-billion]] · [[2026-06-22-alibaba-ships-happyhorse-1-1-image-to-video-model]]
+**Related:** [[2026-12-08-alibaba-launches-happywan-generating-45-second-ai-videos-in]] · [[2026-12-08-alibaba-launches-happywan-video-model-with-45-second-single]] · [[2026-08-24-alibaba-releases-wan3-0-turning-pdfs-and-slide-decks-into-30]] · [[2026-12-17-alibaba-s-ai-model-revenue-run-rate-passes-30-billion]] · [[2026-06-22-alibaba-ships-happyhorse-1-1-image-to-video-model]]
 <!-- graph:end -->

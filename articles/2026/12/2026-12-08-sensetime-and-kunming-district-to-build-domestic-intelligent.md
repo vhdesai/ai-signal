@@ -22,8 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni
 - 2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center
-- 2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da
-- 2026-11-18-sensetime-reports-accelerating-revenue-and-generative-ai-act
+- 2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in
 embedding_id: 2026-12-08-sensetime-and-kunming-district-to-build-domestic-intelligent
 event_name: ''
 ---
@@ -36,5 +35,5 @@ SenseTime signed an agreement with Kunming’s Chenggong District in Yunnan Prov
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni]] · [[2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center]] · [[2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da]] · [[2026-11-18-sensetime-reports-accelerating-revenue-and-generative-ai-act]]
+**Related:** [[2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni]] · [[2026-09-01-cerebras-and-compute-nordic-announce-a-165-mw-ai-data-center]] · [[2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in]]
 <!-- graph:end -->

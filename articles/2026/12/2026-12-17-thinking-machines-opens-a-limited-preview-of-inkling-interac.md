@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-17-thinking-machines-opens-a-limited-preview-of-its-real-time-m
 - 2026-12-17-voice-becomes-the-new-agent-battleground-as-thinking-machine
+- 2026-12-18-voice-model-race-meta-opens-muse-realtime-voice-to-developer
 embedding_id: 2026-12-17-thinking-machines-opens-a-limited-preview-of-inkling-interac
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Mira Murati's Thinking Machines Lab released a limited preview of Inkling Intera
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-17-thinking-machines-opens-a-limited-preview-of-its-real-time-m]] · [[2026-12-17-voice-becomes-the-new-agent-battleground-as-thinking-machine]]
+**Related:** [[2026-12-17-thinking-machines-opens-a-limited-preview-of-its-real-time-m]] · [[2026-12-17-voice-becomes-the-new-agent-battleground-as-thinking-machine]] · [[2026-12-18-voice-model-race-meta-opens-muse-realtime-voice-to-developer]]
 <!-- graph:end -->

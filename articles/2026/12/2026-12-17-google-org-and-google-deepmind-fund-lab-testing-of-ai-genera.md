@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-google-deepmind-funds-cancer-research-uk-fellowship-to-build
+- 2026-10-14-google-org-funds-17-organizations-using-ai-for-scientific-br
 - 2026-12-08-google-org-launches-new-ai-collaboratives-for-global-health
 - 2026-05-19-google-deepmind-publishes-co-scientist-in-nature-multi-agent
 - 2026-05-01-google-research-catalyzing-scientific-impact-through-global
-- 2026-09-22-mit-s-poitras-center-to-fund-early-careers-of-50-young-scien
 embedding_id: 2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera
 event_name: ''
 ---
@@ -40,5 +40,5 @@ A new Research Activation Fund provides funding, compute and access to Google to
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-09-google-deepmind-funds-cancer-research-uk-fellowship-to-build]] · [[2026-12-08-google-org-launches-new-ai-collaboratives-for-global-health]] · [[2026-05-19-google-deepmind-publishes-co-scientist-in-nature-multi-agent]] · [[2026-05-01-google-research-catalyzing-scientific-impact-through-global]] · [[2026-09-22-mit-s-poitras-center-to-fund-early-careers-of-50-young-scien]]
+**Related:** [[2026-12-09-google-deepmind-funds-cancer-research-uk-fellowship-to-build]] · [[2026-10-14-google-org-funds-17-organizations-using-ai-for-scientific-br]] · [[2026-12-08-google-org-launches-new-ai-collaboratives-for-global-health]] · [[2026-05-19-google-deepmind-publishes-co-scientist-in-nature-multi-agent]] · [[2026-05-01-google-research-catalyzing-scientific-impact-through-global]]
 <!-- graph:end -->

@@ -24,10 +24,9 @@ themes:
 - company-storylines
 - company-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-13-november-13-2026-wall-street-journal-2
+dedupe_status: duplicate
+canonical_article_id: 2026-11-12-openai-settles-for-15-billion-at-1-25-trillion-as-anthropic
+related_article_ids: []
 embedding_id: 2026-11-12-openai-takes-15-billion-at-1-25-trillion-half-its-target-as
 event_name: ''
 ---
@@ -41,5 +40,5 @@ CNBC reports that OpenAI raised $15 billion at a $1.25 trillion valuation, half 
 
 **Entities:** [[AMD]] · [[Anthropic]] · [[Google]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-13-november-13-2026-wall-street-journal-2]]
+**Canonical:** [[2026-11-12-openai-settles-for-15-billion-at-1-25-trillion-as-anthropic]]
 <!-- graph:end -->

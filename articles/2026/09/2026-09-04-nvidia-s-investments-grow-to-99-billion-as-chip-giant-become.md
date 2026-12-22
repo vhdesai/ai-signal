@@ -20,9 +20,8 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-04-nvidia-s-equity-portfolio-reaches-99-billion-as-it-becomes-a
-related_article_ids:
-- 2026-09-04-nvidia-s-99b-equity-portfolio-turns-supplier-exposure-into-c
+canonical_article_id: 2026-09-04-nvidia-s-ai-equity-investments-reportedly-reach-99b-in-one-y
+related_article_ids: []
 embedding_id: 2026-09-04-nvidia-s-investments-grow-to-99-billion-as-chip-giant-become
 event_name: ''
 ---
@@ -36,6 +35,5 @@ CNBC reports that Nvidia's AI-related investments have grown to roughly $99 bill
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-09-04-nvidia-s-equity-portfolio-reaches-99-billion-as-it-becomes-a]]
-**Related:** [[2026-09-04-nvidia-s-99b-equity-portfolio-turns-supplier-exposure-into-c]]
+**Canonical:** [[2026-09-04-nvidia-s-ai-equity-investments-reportedly-reach-99b-in-one-y]]
 <!-- graph:end -->

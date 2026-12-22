@@ -16,13 +16,9 @@ entities: []
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-06-mit-s-chemeleon-predicts-molecular-properties-when-lab-data
-- 2026-11-06-mit-reports-chemeleon-s-data-efficient-molecular-property-pr
-- 2026-12-09-mit-s-iceberg-2-0-identifies-unknown-molecules-from-mass-spe
-- 2026-12-09-mit-s-iceberg-2-0-uses-physics-aware-deep-learning-to-identi
+dedupe_status: duplicate
+canonical_article_id: 2026-11-06-mit-s-chemeleon-foundation-model-predicts-molecular-properti
+related_article_ids: []
 embedding_id: 2026-11-06-mit-s-chemeleon-model-predicts-molecular-properties-from-ver
 event_name: ''
 ---
@@ -35,5 +31,5 @@ CheMeleon is an open-source model from William Green's group at MIT, built with 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-06-mit-s-chemeleon-predicts-molecular-properties-when-lab-data]] · [[2026-11-06-mit-reports-chemeleon-s-data-efficient-molecular-property-pr]] · [[2026-12-09-mit-s-iceberg-2-0-identifies-unknown-molecules-from-mass-spe]] · [[2026-12-09-mit-s-iceberg-2-0-uses-physics-aware-deep-learning-to-identi]]
+**Canonical:** [[2026-11-06-mit-s-chemeleon-foundation-model-predicts-molecular-properti]]
 <!-- graph:end -->

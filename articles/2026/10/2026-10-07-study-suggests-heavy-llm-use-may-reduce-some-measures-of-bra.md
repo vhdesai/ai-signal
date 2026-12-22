@@ -15,14 +15,9 @@ tags: []
 entities: []
 themes: []
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-05-14-mit-media-lab-researchers-used-eeg-to-measure-cognitive-load
-- 2026-05-17-mit-media-lab-prolonged-llm-use-linked-to-measurable-cogniti
-- 2026-09-03-trending-brain-signals-can-sharpen-llm-deductive-reasoning-n
-- 2026-08-02-ai-images-are-everywhere-here-s-what-they-do-to-our-brains
-- 2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea
+dedupe_status: duplicate
+canonical_article_id: 2026-10-07-study-suggests-brain-function-is-reduced-by-llm-use
+related_article_ids: []
 embedding_id: 2026-10-07-study-suggests-heavy-llm-use-may-reduce-some-measures-of-bra
 event_name: ''
 ---
@@ -34,5 +29,5 @@ IAI TV covered a new study suggesting certain measures of brain function may be 
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-05-14-mit-media-lab-researchers-used-eeg-to-measure-cognitive-load]] · [[2026-05-17-mit-media-lab-prolonged-llm-use-linked-to-measurable-cogniti]] · [[2026-09-03-trending-brain-signals-can-sharpen-llm-deductive-reasoning-n]] · [[2026-08-02-ai-images-are-everywhere-here-s-what-they-do-to-our-brains]] · [[2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea]]
+**Canonical:** [[2026-10-07-study-suggests-brain-function-is-reduced-by-llm-use]]
 <!-- graph:end -->

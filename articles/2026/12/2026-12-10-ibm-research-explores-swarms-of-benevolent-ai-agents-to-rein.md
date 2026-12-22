@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-ibm-research-restorative-swarming-lets-benevolent-agents-pul
 - 2026-04-06-research-from-uc-berkeley-found-that-large-ai-models-when-pl
+- 2026-12-07-google-deepmind-paper-shows-ai-agent-swarms-can-police-their
 - 2026-05-14-a-paper-from-researchers-at-harvard-mit-stanford-cmu-northea
 - 2026-05-20-research-agents-of-chaos-paper-harvard-mit-stanford-cmu-docu
-- 2026-10-15-new-research-reports-that-personal-ai-agents-can-help-networ
-- 2026-05-22-agents-of-chaos-mit-stanford-cmu-paper-documents-10-critical
 embedding_id: 2026-12-10-ibm-research-explores-swarms-of-benevolent-ai-agents-to-rein
 event_name: ''
 ---
@@ -39,5 +39,5 @@ IBM Research described work across its AI Foundations organization on using AI a
 
 **Entities:** [[IBM]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-06-research-from-uc-berkeley-found-that-large-ai-models-when-pl]] · [[2026-05-14-a-paper-from-researchers-at-harvard-mit-stanford-cmu-northea]] · [[2026-05-20-research-agents-of-chaos-paper-harvard-mit-stanford-cmu-docu]] · [[2026-10-15-new-research-reports-that-personal-ai-agents-can-help-networ]] · [[2026-05-22-agents-of-chaos-mit-stanford-cmu-paper-documents-10-critical]]
+**Related:** [[2026-12-10-ibm-research-restorative-swarming-lets-benevolent-agents-pul]] · [[2026-04-06-research-from-uc-berkeley-found-that-large-ai-models-when-pl]] · [[2026-12-07-google-deepmind-paper-shows-ai-agent-swarms-can-police-their]] · [[2026-05-14-a-paper-from-researchers-at-harvard-mit-stanford-cmu-northea]] · [[2026-05-20-research-agents-of-chaos-paper-harvard-mit-stanford-cmu-docu]]
 <!-- graph:end -->

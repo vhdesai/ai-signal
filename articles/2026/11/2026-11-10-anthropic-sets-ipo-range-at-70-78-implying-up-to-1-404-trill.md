@@ -28,7 +28,8 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion
-related_article_ids: []
+related_article_ids:
+- 2026-11-10-anthropic-sets-ipo-range-at-70-78-implying-up-to-a-1-4-trill
 embedding_id: 2026-11-10-anthropic-sets-ipo-range-at-70-78-implying-up-to-1-404-trill
 event_name: ''
 ---
@@ -43,4 +44,5 @@ Anthropic's amended filing offers 825 million Class A shares to raise $57.75–$
 **Entities:** [[AMD]] · [[Anthropic]] · [[Google]] · [[Microsoft]] · [[NVIDIA]] · [[TSMC]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
 **Canonical:** [[2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion]]
+**Related:** [[2026-11-10-anthropic-sets-ipo-range-at-70-78-implying-up-to-a-1-4-trill]]
 <!-- graph:end -->

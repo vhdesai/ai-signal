@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-10-22_100251_Inbox_Fw- Daily AI News Digest – October
   22, 2026.md
-content_hash: 8e4e772e369e3d75ca2dd2e7e9fe2aca8f260b944bcb568e8d0818d9652c3fca
+content_hash: 8baca16246c937a3abc849ab467f87bacf2f197f5c0231faf54c2f8ba74980d1
 normalized_title_hash: 2bca9b946df6e29d
 canonical_url_hash: ''
 tags: []
@@ -31,7 +31,7 @@ event_name: ''
 
 # IBM releases Granite Speech 5.0 2B under Apache 2.0
 
-MarkTechPost reported IBM's Granite Speech 5.0 2B release for multilingual transcription and translation workflows, plus updates to related speech models. The launch emphasizes deployability across local and cloud environments and practical enterprise transcription use cases. Reported benchmark and ranking claims are vendor-attributed and should be treated as directional. MarkTechPost (https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.marktechpost.com%2F2026%2F10%2F22%2Fibm-granite-speech-5-0-2b-release%2F&data=05%7C02%7Cvdesai%40microsoft.com%7Cbbb47edc336d48a0171308df304580da%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C639282747202702030%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=WBdVRhn9Zc55UcVWzwV6kXCZx%2Fe7Cn9MkWuIM12A0Io%3D&reserved=0) AI Safety & Policy BREAKING VULNERABILITY RESPONSE
+MarkTechPost reported IBM's Granite Speech 5.0 2B release for multilingual transcription and translation workflows, plus updates to related speech models. The launch emphasizes deployability across local and cloud environments and practical enterprise transcription use cases. Reported benchmark and ranking claims are vendor-attributed and should be treated as directional. MarkTechPost (https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.marktechpost.com%2F2026%2F10%2F22%2Fibm-granite-speech-5-0-2b-release%2F&data=05%7C02%7Cvdesai%40microsoft.com%7Cbbb47edc336d48a0171308df304580da%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C639282747202702030%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=WBdVRhn9Zc55UcVWzwV6kXCZx%2Fe7Cn9MkWuIM12A0Io%3D&reserved=0) AI Safety & Policy VULNERABILITY RESPONSE
 
 <!-- graph:start -->
 ## Connections

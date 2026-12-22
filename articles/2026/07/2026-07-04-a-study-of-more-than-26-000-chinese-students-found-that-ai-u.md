@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-11-09-stanford-s-ai100-report-calls-the-last-five-years-a-scaling
 - 2026-09-23-studentbench-finds-ai-and-human-tutoring-produce-equivalent
 - 2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos
-- 2026-11-10-november-9-2026-education-week
+- 2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling
 embedding_id: 2026-07-04-a-study-of-more-than-26-000-chinese-students-found-that-ai-u
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A study of more than 26,000 Chinese students found that AI users completed homew
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-09-14-oecd-links-heavy-ai-use-in-schoolwork-to-sharp-learning-decl]] · [[2026-11-09-stanford-s-ai100-report-calls-the-last-five-years-a-scaling]] · [[2026-09-23-studentbench-finds-ai-and-human-tutoring-produce-equivalent]] · [[2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos]] · [[2026-11-10-november-9-2026-education-week]]
+**Related:** [[2026-09-14-oecd-links-heavy-ai-use-in-schoolwork-to-sharp-learning-decl]] · [[2026-11-09-stanford-s-ai100-report-calls-the-last-five-years-a-scaling]] · [[2026-09-23-studentbench-finds-ai-and-human-tutoring-produce-equivalent]] · [[2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos]] · [[2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling]]
 <!-- graph:end -->

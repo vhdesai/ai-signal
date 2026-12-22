@@ -3,14 +3,14 @@ article_id: 2026-05-20-mit-building-ai-models-that-understand-chemical-principle
 title: 'MIT: Building AI models that understand chemical principles for drug discovery'
 date: '2026-05-20'
 source: MIT News  · Massachusetts Institute of Technology
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://news.mit.edu/topic/artificial-intelligence2
+url_canonical: https://news.mit.edu/topic/artificial-intelligence2
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: ddfd3c8bf4173c558020b11fcaca8a04f43791e2cc4a741c2436fc0e85d655f2
 normalized_title_hash: d40f371180e82736
-canonical_url_hash: ''
+canonical_url_hash: 737f1c628e6ed6a4
 tags:
 - New
 entities: []

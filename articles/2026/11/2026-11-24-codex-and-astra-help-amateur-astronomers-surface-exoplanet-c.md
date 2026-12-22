@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working
 - 2026-12-08-claude-and-an-mit-team-independently-identify-a-dwarf-planet
+- 2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod
 - 2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st
 - 2026-09-25-openai-astra-and-anthropic-opus-help-crack-long-unsolved-eni
-- 2026-06-02-openai-codex-expands-beyond-coding-to-knowledge-workers
 embedding_id: 2026-11-24-codex-and-astra-help-amateur-astronomers-surface-exoplanet-c
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI describes amateur astronomers using Codex and Astra to build searches acr
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working]] · [[2026-12-08-claude-and-an-mit-team-independently-identify-a-dwarf-planet]] · [[2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st]] · [[2026-09-25-openai-astra-and-anthropic-opus-help-crack-long-unsolved-eni]] · [[2026-06-02-openai-codex-expands-beyond-coding-to-knowledge-workers]]
+**Related:** [[2026-11-24-openai-says-general-purpose-gpt-6-models-can-design-working]] · [[2026-12-08-claude-and-an-mit-team-independently-identify-a-dwarf-planet]] · [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]] · [[2026-12-10-openai-s-gpt-6-2-astra-approaches-expert-level-on-cryo-em-st]] · [[2026-09-25-openai-astra-and-anthropic-opus-help-crack-long-unsolved-eni]]
 <!-- graph:end -->

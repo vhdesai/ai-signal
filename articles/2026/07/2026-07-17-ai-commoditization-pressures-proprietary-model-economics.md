@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-07-17-ai-s-wider-availability-puts-pressure-on-openai-and-anthropi
 - 2026-08-03-chinese-open-models-are-reshaping-the-competitive-math-for-a
 - 2026-07-25-wsj-says-companies-are-pumping-the-brakes-on-ai-spending
+- 2026-10-06-openai-and-anthropic-face-price-pressure-from-large-ai-custo
 - 2026-08-16-open-weight-ai-is-unlikely-to-reduce-demand-for-ai-infrastru
-- 2026-08-16-wsj-examines-how-ai-models-from-openai-and-anthropic-went-ro
 embedding_id: 2026-07-17-ai-commoditization-pressures-proprietary-model-economics
 event_name: ''
 ---
@@ -42,5 +42,5 @@ WSJ reports that AI is becoming a commodity, creating strategic pressure for Ope
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-17-ai-s-wider-availability-puts-pressure-on-openai-and-anthropi]] · [[2026-08-03-chinese-open-models-are-reshaping-the-competitive-math-for-a]] · [[2026-07-25-wsj-says-companies-are-pumping-the-brakes-on-ai-spending]] · [[2026-08-16-open-weight-ai-is-unlikely-to-reduce-demand-for-ai-infrastru]] · [[2026-08-16-wsj-examines-how-ai-models-from-openai-and-anthropic-went-ro]]
+**Related:** [[2026-07-17-ai-s-wider-availability-puts-pressure-on-openai-and-anthropi]] · [[2026-08-03-chinese-open-models-are-reshaping-the-competitive-math-for-a]] · [[2026-07-25-wsj-says-companies-are-pumping-the-brakes-on-ai-spending]] · [[2026-10-06-openai-and-anthropic-face-price-pressure-from-large-ai-custo]] · [[2026-08-16-open-weight-ai-is-unlikely-to-reduce-demand-for-ai-infrastru]]
 <!-- graph:end -->

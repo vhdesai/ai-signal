@@ -8,7 +8,7 @@ url_canonical: https://www.nature.com/articles/s41550-026-02910-w
 url_status: ok
 digest_source: digests\raw\2026-07-10_082135_Inbox_Fw Daily AI News Digest - July
   10, 2026.md
-content_hash: 4615f3958386f19a10fe438f7b115770a4c61b3d92c0dbbf1061eef7f6818aa6
+content_hash: c621700035ac3c648f2f5eea40edfa7e78f7b113af8c78ce62256c889dcba7a9
 normalized_title_hash: 11592bd48afcf6c8
 canonical_url_hash: b8a6ba52990f4856
 tags: []
@@ -25,7 +25,7 @@ event_name: ''
 
 # Nature frames multimessenger astronomy as a training ground for frontier AI
 
-A Nature Astronomy Perspective argues that multimessenger astronomy's data deluge — combining electromagnetic, gravitational-wave, and neutrino signals — is an ideal proving ground for physics-informed frontier AI. The authors frame the domain as one where AI can deliver transformative assistance while being disciplined by hard physical constraints. AI Safety & Policy BREAKING COPYRIGHT
+A Nature Astronomy Perspective argues that multimessenger astronomy's data deluge — combining electromagnetic, gravitational-wave, and neutrino signals — is an ideal proving ground for physics-informed frontier AI. The authors frame the domain as one where AI can deliver transformative assistance while being disciplined by hard physical constraints. AI Safety & Policy COPYRIGHT
 
 <!-- graph:start -->
 ## Connections

@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - event-microsoft-build-2026-microsoft-build-2026-github-and-developer-workflow
+- 2026-12-12-github-copilot-adds-decision-models-in-public-preview
 - 2026-10-28-github-expands-copilot-with-managed-projects-and-usage-based
 - 2026-05-26-openai-quietly-launched-a-beta-chatgpt-add-in-for-powerpoint
 - 2026-05-27-microsoft-ships-excel-copilot-redesign-with-live-web-data-fo
-- 2026-05-03-breakingvs-code-auto-inserting-co-authored-by-copilot-withou
 embedding_id: 2026-12-09-github-copilot-app-can-now-create-and-edit-word-excel-and-po
 event_name: ''
 ---
@@ -37,5 +37,5 @@ GitHub added public-preview support for working with Word, Excel and PowerPoint 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[event-microsoft-build-2026-microsoft-build-2026-github-and-developer-workflow]] · [[2026-10-28-github-expands-copilot-with-managed-projects-and-usage-based]] · [[2026-05-26-openai-quietly-launched-a-beta-chatgpt-add-in-for-powerpoint]] · [[2026-05-27-microsoft-ships-excel-copilot-redesign-with-live-web-data-fo]] · [[2026-05-03-breakingvs-code-auto-inserting-co-authored-by-copilot-withou]]
+**Related:** [[event-microsoft-build-2026-microsoft-build-2026-github-and-developer-workflow]] · [[2026-12-12-github-copilot-adds-decision-models-in-public-preview]] · [[2026-10-28-github-expands-copilot-with-managed-projects-and-usage-based]] · [[2026-05-26-openai-quietly-launched-a-beta-chatgpt-add-in-for-powerpoint]] · [[2026-05-27-microsoft-ships-excel-copilot-redesign-with-live-web-data-fo]]
 <!-- graph:end -->

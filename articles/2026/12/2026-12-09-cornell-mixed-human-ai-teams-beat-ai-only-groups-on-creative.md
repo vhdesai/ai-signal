@@ -19,7 +19,11 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-12-09-cornell-led-pnas-study-finds-human-ai-teams-best-balance-cre
-related_article_ids: []
+related_article_ids:
+- 2026-12-09-cornell-human-ai-teams-strike-the-best-balance-of-creativity
+- 2026-08-28-cornell-what-happened-when-we-put-ai-to-work
+- 2026-05-02-carnegie-mellon-researchers-and-collaborators-published-towa
+- 2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling
 embedding_id: 2026-12-09-cornell-mixed-human-ai-teams-beat-ai-only-groups-on-creative
 event_name: ''
 ---
@@ -33,4 +37,5 @@ In a PNAS study with 879 participants and GPT-4o agents writing stories in itera
 
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-12-09-cornell-led-pnas-study-finds-human-ai-teams-best-balance-cre]]
+**Related:** [[2026-12-09-cornell-human-ai-teams-strike-the-best-balance-of-creativity]] · [[2026-08-28-cornell-what-happened-when-we-put-ai-to-work]] · [[2026-05-02-carnegie-mellon-researchers-and-collaborators-published-towa]] · [[2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling]]
 <!-- graph:end -->

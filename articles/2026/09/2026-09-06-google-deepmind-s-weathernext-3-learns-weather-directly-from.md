@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-06-google-s-weathernext-3-drops-physics-simulation-and-learns-w
 - 2026-09-06-google-s-weathernext-3-learns-weather-directly-from-satellit
-- 2026-09-03-google-deepmind-releases-weathernext-3-with-higher-resolutio
+- 2026-09-03-google-deepmind-introduces-weathernext-3-for-hourly-5-km-glo
 embedding_id: 2026-09-06-google-deepmind-s-weathernext-3-learns-weather-directly-from
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Google's WeatherNext 3 drops traditional numerical weather prediction inputs and
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-06-google-s-weathernext-3-drops-physics-simulation-and-learns-w]] · [[2026-09-06-google-s-weathernext-3-learns-weather-directly-from-satellit]] · [[2026-09-03-google-deepmind-releases-weathernext-3-with-higher-resolutio]]
+**Related:** [[2026-09-06-google-s-weathernext-3-drops-physics-simulation-and-learns-w]] · [[2026-09-06-google-s-weathernext-3-learns-weather-directly-from-satellit]] · [[2026-09-03-google-deepmind-introduces-weathernext-3-for-hourly-5-km-glo]]
 <!-- graph:end -->

@@ -1,17 +1,17 @@
 ---
 type: entity-hub
 hub: Tesla
-member_count: 74
+member_count: 75
 ---
 
 # Tesla
 
-> Auto-generated entity hub. 74 connected article(s).
+> Auto-generated entity hub. 75 connected article(s).
 
 - `2026-12-16` [[2026-12-16-meta-will-cap-employee-ai-token-use-with-monthly-budgets-fro|Meta will cap employee AI token use with monthly budgets from January]]
 - `2026-12-09` [[2026-12-09-rivian-unveils-d2-robotaxi-for-uber-and-brings-anthropic-s-c|Rivian Unveils D2 Robotaxi for Uber and Brings Anthropic's Claude to Its AI Assistant]]
 - `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-that-would-have-combi|Tesla and SpaceX call off merger talks that would have combined Musk's AI businesses]]
-- `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
+- `2026-12-07` [[2026-12-07-tesla-and-spacex-call-off-merger-talks-over-valuation|Tesla and SpaceX Call Off Merger Talks Over Valuation]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
 - `2026-12-02` [[2026-12-02-tesla-scraps-its-ai4-5-self-driving-chip-after-memory-bandwi|Tesla scraps its AI4.5 self-driving chip after memory bandwidth problems]]
 - `2026-12-02` [[2026-12-02-musk-s-terafab-chip-venture-blurs-the-line-between-spacex-an|Musk's Terafab chip venture blurs the line between SpaceX and Tesla as delays threaten its timeline]]
@@ -27,6 +27,7 @@ member_count: 74
 - `2026-11-02` [[2026-11-02-an-independent-developer-released-qwengpu-mit-license-which|An independent developer released qwenGPU (MIT license), which adds 45 compiler-generated, untrained layers to…]]
 - `2026-10-02` [[2026-10-02-stanford-china-s-ai-talent-pipeline-may-eclipse-the-us|Stanford: China's AI talent pipeline may eclipse the US]]
 - `2026-10-02` [[2026-10-02-grok-goes-live-in-xchat-tesla-pushes-staff-toward-grok-4-5-u|Grok goes live in XChat; Tesla pushes staff toward Grok 4.5 under new AI-spending cap]]
+- `2026-10-02` [[2026-10-02-grok-goes-live-in-xchat-as-tesla-pushes-staff-toward-grok-4|Grok Goes Live in XChat as Tesla Pushes Staff Toward Grok 4.5]]
 - `2026-10-01` [[2026-10-01-the-information-applied-ai-google-positions-robotics-as-the|The Information Applied AI: Google positions robotics as the "Android" play to Tesla's "Apple"]]
 - `2026-09-25` [[2026-09-25-wsj-markets-a-m-ai-is-supercharging-stock-scams-as-sec-pulls|WSJ Markets A.M.: AI is supercharging stock scams as SEC pulls back]]
 - `2026-09-25` [[2026-09-25-tesla-optimus-scales-tenfold-but-hits-hands-supplier-and-man|Tesla Optimus scales tenfold but hits hands, supplier, and manufacturing snags]]

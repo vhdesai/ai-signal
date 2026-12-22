@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-05-14-arxiv-harnessing-agentic-evolution-self-improving-agent-arch
 - 2026-08-10-meta-ai-research-details-the-distillation-and-quantization-s
 - 2026-08-05-meta-releases-coding-agent-to-compete-with-openai-and-anthro
+- 2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c
 - 2026-05-28-arxiv-sees-new-wave-of-agentic-rl-and-tool-use-papers
 embedding_id: 2026-08-28-meta-ai-s-evoharness-rl-reportedly-boosts-agent-efficiency
 event_name: ''
@@ -37,5 +38,5 @@ VentureBeat reported that Meta AI's EvoHarness-RL improves agent efficiency. The
 
 **Entities:** [[Meta]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-14-arxiv-harnessing-agentic-evolution-self-improving-agent-arch]] · [[2026-08-10-meta-ai-research-details-the-distillation-and-quantization-s]] · [[2026-08-05-meta-releases-coding-agent-to-compete-with-openai-and-anthro]] · [[2026-05-28-arxiv-sees-new-wave-of-agentic-rl-and-tool-use-papers]]
+**Related:** [[2026-05-14-arxiv-harnessing-agentic-evolution-self-improving-agent-arch]] · [[2026-08-10-meta-ai-research-details-the-distillation-and-quantization-s]] · [[2026-08-05-meta-releases-coding-agent-to-compete-with-openai-and-anthro]] · [[2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c]] · [[2026-05-28-arxiv-sees-new-wave-of-agentic-rl-and-tool-use-papers]]
 <!-- graph:end -->

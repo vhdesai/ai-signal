@@ -19,7 +19,7 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da
+canonical_article_id: 2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in
 related_article_ids: []
 embedding_id: 2026-09-02-cerebras-breaks-ground-on-a-165mw-data-center-in-mikkeli-fin
 event_name: ''
@@ -34,5 +34,5 @@ Cerebras began construction on a 165MW campus in Mikkeli, Finland with partner C
 
 **Entities:** [[Cerebras]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-09-02-cerebras-and-compute-nordic-finland-announce-new-165mw-ai-da]]
+**Canonical:** [[2026-09-02-cerebras-and-compute-nordic-announce-165mw-ai-data-center-in]]
 <!-- graph:end -->

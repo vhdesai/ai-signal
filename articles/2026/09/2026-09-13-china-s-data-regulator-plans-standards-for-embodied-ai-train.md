@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai
 - 2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai
 - 2026-09-05-pitchbook-factory-robotics-still-needs-more-than-smarter-fou
-- 2026-06-29-embodied-ai-firm-x-square-robot-tops-a-2-8b-valuation-after
-- 2026-12-21-roadmap-for-ai-foundation-models-in-computational-fluid-dyna
+- 2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i
+- 2026-10-01-china-s-maxwell-embodied-model-tops-a-global-physical-task-r
 embedding_id: 2026-09-13-china-s-data-regulator-plans-standards-for-embodied-ai-train
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Next Web reported that China's National Data Administration plans to develop
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai]] · [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-09-05-pitchbook-factory-robotics-still-needs-more-than-smarter-fou]] · [[2026-06-29-embodied-ai-firm-x-square-robot-tops-a-2-8b-valuation-after]] · [[2026-12-21-roadmap-for-ai-foundation-models-in-computational-fluid-dyna]]
+**Related:** [[2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai]] · [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-09-05-pitchbook-factory-robotics-still-needs-more-than-smarter-fou]] · [[2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i]] · [[2026-10-01-china-s-maxwell-embodied-model-tops-a-global-physical-task-r]]
 <!-- graph:end -->

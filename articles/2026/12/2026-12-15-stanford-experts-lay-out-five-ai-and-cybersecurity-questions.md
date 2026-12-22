@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-12-14-stanford-hai-recaps-six-2026-seminars-from-world-model-gover
 - 2026-09-22-stanford-hai-experts-on-whether-ai-can-be-slowed-down-the-ki
 - 2026-08-04-17-stanford-hai-governing-world-models-is-ai-s-next-big-poli
+- 2026-10-14-stanford-hai-asks-who-is-responsible-when-ai-causes-harm
 - 2026-08-07-amazon-s-security-chief-on-ai-costs-and-smarts-china-investi
-- 2026-07-13-mit-cybersecurity-clinic-highlights-ai-s-changing-role-in-pu
 embedding_id: 2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Experts from Stanford HAI, FSI/CISAC and the Hoover Institution discuss how secu
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-14-stanford-hai-recaps-six-2026-seminars-from-world-model-gover]] · [[2026-09-22-stanford-hai-experts-on-whether-ai-can-be-slowed-down-the-ki]] · [[2026-08-04-17-stanford-hai-governing-world-models-is-ai-s-next-big-poli]] · [[2026-08-07-amazon-s-security-chief-on-ai-costs-and-smarts-china-investi]] · [[2026-07-13-mit-cybersecurity-clinic-highlights-ai-s-changing-role-in-pu]]
+**Related:** [[2026-12-14-stanford-hai-recaps-six-2026-seminars-from-world-model-gover]] · [[2026-09-22-stanford-hai-experts-on-whether-ai-can-be-slowed-down-the-ki]] · [[2026-08-04-17-stanford-hai-governing-world-models-is-ai-s-next-big-poli]] · [[2026-10-14-stanford-hai-asks-who-is-responsible-when-ai-causes-harm]] · [[2026-08-07-amazon-s-security-chief-on-ai-costs-and-smarts-china-investi]]
 <!-- graph:end -->

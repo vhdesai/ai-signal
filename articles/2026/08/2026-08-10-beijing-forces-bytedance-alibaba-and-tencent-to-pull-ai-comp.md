@@ -8,7 +8,7 @@ url_canonical: https://www.euronews.com/next/2026/08/10/new-rules-leave-chinese-
 url_status: ok
 digest_source: digests\raw\2026-08-10_082903_Inbox_Fw Daily AI News Digest - August
   10, 2026.md
-content_hash: 9316e80edce5ff00efcd95836205649fbf1f6ad26f7e421d35561b4927402a75
+content_hash: d9d502170db4497edf4f8b46d6685d16bcf887d7ea67986b7da51239c3d4aca8
 normalized_title_hash: 6f1ac10c536d0f40
 canonical_url_hash: 561d9f3b9f60d192
 tags: []
@@ -33,7 +33,7 @@ event_name: ''
 
 # Beijing Forces ByteDance, Alibaba, and Tencent to Pull AI Companion Apps
 
-ByteDance, Alibaba, and Tencent withdrew their AI companion applications following new Chinese rules aimed at protecting user mental health, particularly among minors. Millions of users lost persistent AI relationships and data with little notice. An early, large-scale demonstration of how quickly consumer AI products can be removed by regulatory action. Infrastructure BREAKING FUNDING
+ByteDance, Alibaba, and Tencent withdrew their AI companion applications following new Chinese rules aimed at protecting user mental health, particularly among minors. Millions of users lost persistent AI relationships and data with little notice. An early, large-scale demonstration of how quickly consumer AI products can be removed by regulatory action. Infrastructure FUNDING
 
 <!-- graph:start -->
 ## Connections

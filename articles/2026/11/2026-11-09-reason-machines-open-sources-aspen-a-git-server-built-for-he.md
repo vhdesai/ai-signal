@@ -17,12 +17,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal
-- 2026-09-21-google-open-sources-ax-an-agentic-orchestrator-for-kubernete
-- 2026-08-08-shepherd-an-open-source-substrate-that-lets-meta-agents-fork
+dedupe_status: duplicate
+canonical_article_id: 2026-11-09-reason-machines-open-sources-aspen-a-git-server-built-for-ag
+related_article_ids: []
 embedding_id: 2026-11-09-reason-machines-open-sources-aspen-a-git-server-built-for-he
 event_name: ''
 ---
@@ -36,5 +33,5 @@ Aspen is a single program written in Rust that stores branches in PostgreSQL or 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-agent-operations-get-their-own-plumbing-and-a-cautionary-tal]] · [[2026-09-21-google-open-sources-ax-an-agentic-orchestrator-for-kubernete]] · [[2026-08-08-shepherd-an-open-source-substrate-that-lets-meta-agents-fork]]
+**Canonical:** [[2026-11-09-reason-machines-open-sources-aspen-a-git-server-built-for-ag]]
 <!-- graph:end -->

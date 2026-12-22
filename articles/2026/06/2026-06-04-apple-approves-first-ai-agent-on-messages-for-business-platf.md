@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-06-04-apple-approves-first-ai-agent-on-messages-for-business
 related_article_ids:
+- 2026-10-24-text-message-native-ai-agents-accelerate-as-no-new-app-assis
 - 2026-12-10-instinct-brings-its-ai-agent-to-google-messages-and-launches
 - 2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si
 - 2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr
@@ -39,5 +40,5 @@ Apple approved Poke as the first AI agent on its Messages for Business platform,
 **Entities:** [[Apple]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
 **Canonical:** [[2026-06-04-apple-approves-first-ai-agent-on-messages-for-business]]
-**Related:** [[2026-12-10-instinct-brings-its-ai-agent-to-google-messages-and-launches]] · [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr]]
+**Related:** [[2026-10-24-text-message-native-ai-agents-accelerate-as-no-new-app-assis]] · [[2026-12-10-instinct-brings-its-ai-agent-to-google-messages-and-launches]] · [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-10-25-techcrunch-s-roundup-of-text-message-based-agents-shows-a-gr]]
 <!-- graph:end -->

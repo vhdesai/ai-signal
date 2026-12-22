@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-14-thousands-march-in-edinburgh-against-large-scale-ai-data-cen
 - 2026-11-14-scotland-s-ai-build-out-faces-organized-public-opposition
 - 2026-11-06-the-data-center-backlash-goes-transatlantic-as-ai-companies
-- 2026-06-11-axios-congress-wants-in-on-the-data-center-backlash
 embedding_id: 2026-11-14-data-center-backlash-spreads-as-thousands-march-in-edinburgh
 event_name: ''
 ---
@@ -37,5 +37,5 @@ An estimated 6,000 people marched in Edinburgh against proposed AI data centers,
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-14-scotland-s-ai-build-out-faces-organized-public-opposition]] · [[2026-11-06-the-data-center-backlash-goes-transatlantic-as-ai-companies]] · [[2026-06-11-axios-congress-wants-in-on-the-data-center-backlash]]
+**Related:** [[2026-11-14-thousands-march-in-edinburgh-against-large-scale-ai-data-cen]] · [[2026-11-14-scotland-s-ai-build-out-faces-organized-public-opposition]] · [[2026-11-06-the-data-center-backlash-goes-transatlantic-as-ai-companies]]
 <!-- graph:end -->

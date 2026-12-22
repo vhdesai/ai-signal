@@ -4,14 +4,14 @@ title: How Could a Superhuman AI Mathematician Come About? Trending
 date: '2026-05-27'
 source: Sanjeev Arora (Princeton Language and Intelligence) at Cornell Tech Frontiers
   of AI Summit
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://tech.cornell.edu/frontiers-of-ai-summit/frontiers-of-ai-summit-2026-program/
+url_canonical: https://tech.cornell.edu/frontiers-of-ai-summit/frontiers-of-ai-summit-2026-program/
+url_status: found
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: 4c49b700681f692c41b28953f3a5c1505990636aec8e7b927885e8b063b069ed
 normalized_title_hash: 46d140e12aa5bf86
-canonical_url_hash: ''
+canonical_url_hash: 9a9591632ee01a81
 tags: []
 entities:
 - OpenAI

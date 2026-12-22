@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-canva-launches-cora-an-ai-agent-that-builds-whole-projects-a
 - 2026-04-16-canva-s-updated-ai-assistant-now-uses-its-ai-model-to-let-us
 - 2026-05-24-enterprise-ai-restructuring-signals-broaden-standard-charter
 - 2026-08-06-at-canva-chatgpt-compounded-an-ai-challenge
 - 2026-09-14-oracle-health-expands-clinical-ai-agent-to-nurses
-- 2026-10-22-canva-releases-its-first-in-house-image-generation-model
 embedding_id: 2026-12-08-canva-launches-cora-a-rebuilt-ai-assistant-meant-to-cut-cost
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Canva released Cora, an AI assistant that works across the platform to build pos
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-16-canva-s-updated-ai-assistant-now-uses-its-ai-model-to-let-us]] · [[2026-05-24-enterprise-ai-restructuring-signals-broaden-standard-charter]] · [[2026-08-06-at-canva-chatgpt-compounded-an-ai-challenge]] · [[2026-09-14-oracle-health-expands-clinical-ai-agent-to-nurses]] · [[2026-10-22-canva-releases-its-first-in-house-image-generation-model]]
+**Related:** [[2026-12-08-canva-launches-cora-an-ai-agent-that-builds-whole-projects-a]] · [[2026-04-16-canva-s-updated-ai-assistant-now-uses-its-ai-model-to-let-us]] · [[2026-05-24-enterprise-ai-restructuring-signals-broaden-standard-charter]] · [[2026-08-06-at-canva-chatgpt-compounded-an-ai-challenge]] · [[2026-09-14-oracle-health-expands-clinical-ai-agent-to-nurses]]
 <!-- graph:end -->

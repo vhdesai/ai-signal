@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-05-03-harvard-beth-israel-llms-vs-attending-physicians-science
 - 2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er
 - 2026-12-08-stanford-scholars-document-rise-of-benchmark-gag-clauses-tha
+- 2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t
 - 2026-04-11-princeton-s-center-for-information-technology-policy-publish
 embedding_id: 2026-09-25-stanford-a-living-benchmark-for-information-retrieval-from-e
 event_name: ''
@@ -37,5 +38,5 @@ Stanford's Center for Biomedical Informatics Research (Nigam Shah, Emily Alsentz
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-03-harvard-beth-israel-llms-vs-attending-physicians-science]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-12-08-stanford-scholars-document-rise-of-benchmark-gag-clauses-tha]] · [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]]
+**Related:** [[2026-05-03-harvard-beth-israel-llms-vs-attending-physicians-science]] · [[2026-05-03-harvard-study-openai-o1-beats-two-attending-physicians-on-er]] · [[2026-12-08-stanford-scholars-document-rise-of-benchmark-gag-clauses-tha]] · [[2026-12-08-stanford-hai-ai-companies-increasingly-ban-benchmarking-in-t]] · [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]]
 <!-- graph:end -->

@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-mit-to-host-google-s-first-on-premises-quantum-computer
 - 2026-12-09-google-quantum-ai-will-install-its-first-on-premises-quantum
 - 2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts
 - 2026-09-02-from-mit-to-ibm-expediting-ai-and-quantum-deployment
 - event-microsoft-build-2026-microsoft-build-2026-science-and-quantum
-- 2026-08-31-mit-quantum-initiative-launches-postdoctoral-fellowship-prog
 embedding_id: 2026-12-09-google-quantum-ai-signs-first-commercial-deal-to-install-an
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google Quantum AI signed a multiyear agreement with MIT to deploy its first comm
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-google-quantum-ai-will-install-its-first-on-premises-quantum]] · [[2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts]] · [[2026-09-02-from-mit-to-ibm-expediting-ai-and-quantum-deployment]] · [[event-microsoft-build-2026-microsoft-build-2026-science-and-quantum]] · [[2026-08-31-mit-quantum-initiative-launches-postdoctoral-fellowship-prog]]
+**Related:** [[2026-12-09-mit-to-host-google-s-first-on-premises-quantum-computer]] · [[2026-12-09-google-quantum-ai-will-install-its-first-on-premises-quantum]] · [[2026-05-28-mit-to-establish-regional-quantum-hub-with-25m-massachusetts]] · [[2026-09-02-from-mit-to-ibm-expediting-ai-and-quantum-deployment]] · [[event-microsoft-build-2026-microsoft-build-2026-science-and-quantum]]
 <!-- graph:end -->

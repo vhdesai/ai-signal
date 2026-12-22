@@ -3,14 +3,14 @@ article_id: 2026-05-20-ai-alignment-via-debate-fresh-empirical-results
 title: '"AI Alignment via Debate" — fresh empirical results'
 date: '2026-05-20'
 source: arXiv · View on arXiv
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://arxiv.org/list/cs.AI/recent
+url_canonical: https://arxiv.org/list/cs.AI/recent
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: a158c026e7ced4dfd8926057249ef354ad120deae2cc0d2c92c245cb9ad0f71d
 normalized_title_hash: 792cda30dac0e408
-canonical_url_hash: ''
+canonical_url_hash: 35cdea9d86a0072c
 tags:
 - Trending
 entities:

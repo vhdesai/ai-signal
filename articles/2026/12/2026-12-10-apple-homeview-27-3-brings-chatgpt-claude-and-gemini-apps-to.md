@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-03-26-apple-to-open-siri-to-claude-and-gemini-in-ios-27-ending-ope
 - 2026-12-10-claude-duet-opens-to-all-paid-tiers-and-apple-s-homeview-add
 - 2026-10-11-apple-s-reported-homeview-hub-would-put-siri-back-at-the-cen
-- event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-siri-redesign-and-model-routing
+- 2026-11-11-gemini-app-and-gemini-live-arrive-on-apple-carplay
 embedding_id: 2026-12-10-apple-homeview-27-3-brings-chatgpt-claude-and-gemini-apps-to
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Apple released HomeView Software Version 27.3, the first major update for its sm
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl]] · [[2026-03-26-apple-to-open-siri-to-claude-and-gemini-in-ios-27-ending-ope]] · [[2026-12-10-claude-duet-opens-to-all-paid-tiers-and-apple-s-homeview-add]] · [[2026-10-11-apple-s-reported-homeview-hub-would-put-siri-back-at-the-cen]] · [[event-apple-wwdc-2026-preview-apple-wwdc-2026-preview-siri-redesign-and-model-routing]]
+**Related:** [[2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl]] · [[2026-03-26-apple-to-open-siri-to-claude-and-gemini-in-ios-27-ending-ope]] · [[2026-12-10-claude-duet-opens-to-all-paid-tiers-and-apple-s-homeview-add]] · [[2026-10-11-apple-s-reported-homeview-hub-would-put-siri-back-at-the-cen]] · [[2026-11-11-gemini-app-and-gemini-live-arrive-on-apple-carplay]]
 <!-- graph:end -->

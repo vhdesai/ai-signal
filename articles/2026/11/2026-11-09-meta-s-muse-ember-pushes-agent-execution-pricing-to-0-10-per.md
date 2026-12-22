@@ -26,7 +26,8 @@ cross_cutting_topics:
 - china-compete
 dedupe_status: duplicate
 canonical_article_id: 2026-11-09-meta-introduces-muse-ember-for-lower-cost-agent-execution
-related_article_ids: []
+related_article_ids:
+- 2026-11-09-meta-targets-repetitive-agent-work-with-lightweight-muse-emb
 embedding_id: 2026-11-09-meta-s-muse-ember-pushes-agent-execution-pricing-to-0-10-per
 event_name: ''
 ---
@@ -41,4 +42,5 @@ Meta Superintelligence Labs released Muse Ember, its smallest multimodal model, 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
 **Canonical:** [[2026-11-09-meta-introduces-muse-ember-for-lower-cost-agent-execution]]
+**Related:** [[2026-11-09-meta-targets-repetitive-agent-work-with-lightweight-muse-emb]]
 <!-- graph:end -->

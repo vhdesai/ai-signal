@@ -24,7 +24,7 @@ themes:
 cross_cutting_topics:
 - china-compete
 dedupe_status: duplicate
-canonical_article_id: 2026-11-08-november-9-2026-wall-street-journal-wsj-politics
+canonical_article_id: 2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi
 related_article_ids: []
 embedding_id: 2026-11-08-nvidia-s-board-opens-an-independent-probe-and-key-person-ris
 event_name: ''
@@ -39,5 +39,5 @@ Nvidia's board said Sunday that independent directors and outside counsel will i
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Canonical:** [[2026-11-08-november-9-2026-wall-street-journal-wsj-politics]]
+**Canonical:** [[2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi]]
 <!-- graph:end -->

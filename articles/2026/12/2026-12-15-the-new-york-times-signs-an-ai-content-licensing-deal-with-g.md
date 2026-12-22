@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-15-the-new-york-times-signs-an-ai-licensing-deal-with-google
 - 2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training
 - 2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-ai-siri
 - 2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu
-- 2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as
 embedding_id: 2026-12-15-the-new-york-times-signs-an-ai-content-licensing-deal-with-g
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The multiyear deal expands an existing partnership and puts licensed Times conte
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training]] · [[2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-ai-siri]] · [[2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu]] · [[2026-11-30-apple-will-pay-news-publishers-by-usage-to-power-siri-ai-as]]
+**Related:** [[2026-12-15-the-new-york-times-signs-an-ai-licensing-deal-with-google]] · [[2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training]] · [[2026-08-12-apple-in-talks-to-pay-publishers-for-news-to-power-ai-siri]] · [[2026-11-30-apple-adds-publisher-partnerships-to-strengthen-siri-ai-s-cu]]
 <!-- graph:end -->

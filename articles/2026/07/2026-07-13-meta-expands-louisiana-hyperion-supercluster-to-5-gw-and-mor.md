@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-07-13-meta-expands-louisiana-hyperion-supercluster-to-50b-and-5-gi
 - 2026-07-13-meta-pours-an-additional-40b-into-its-hyperion-data-center-c
 - 2026-07-13-capital-and-governance-outran-the-model-race-four-multi-bill
+- 2026-07-13-infrastructure-meta-capex
 embedding_id: 2026-07-13-meta-expands-louisiana-hyperion-supercluster-to-5-gw-and-mor
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Meta will scale Hyperion to 5 GW at >$50B — up from initial ~$10B/2 GW. Partne
 
 **Entities:** [[Meta]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-13-meta-expands-louisiana-hyperion-supercluster-to-50b-and-5-gi]] · [[2026-07-13-meta-pours-an-additional-40b-into-its-hyperion-data-center-c]] · [[2026-07-13-capital-and-governance-outran-the-model-race-four-multi-bill]]
+**Related:** [[2026-07-13-meta-expands-louisiana-hyperion-supercluster-to-50b-and-5-gi]] · [[2026-07-13-meta-pours-an-additional-40b-into-its-hyperion-data-center-c]] · [[2026-07-13-capital-and-governance-outran-the-model-race-four-multi-bill]] · [[2026-07-13-infrastructure-meta-capex]]
 <!-- graph:end -->

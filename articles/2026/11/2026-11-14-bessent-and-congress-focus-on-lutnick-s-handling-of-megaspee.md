@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-pen
 - 2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi
+- 2026-12-12-lutnick-points-at-bessent-over-chips-to-china-us-adds-worldw
 - 2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo
-- 2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg
-- 2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite
+- 2026-12-13-sen-kennedy-more-trump-officials-may-be-asked-to-testify-on
 embedding_id: 2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Treasury Secretary Scott Bessent said Treasury, War, USTR and State had pushed "
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-pen]] · [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo]] · [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg]] · [[2026-11-23-us-probe-into-megaspeed-and-alice-huang-remains-open-despite]]
+**Related:** [[2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-pen]] · [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-12-12-lutnick-points-at-bessent-over-chips-to-china-us-adds-worldw]] · [[2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo]] · [[2026-12-13-sen-kennedy-more-trump-officials-may-be-asked-to-testify-on]]
 <!-- graph:end -->

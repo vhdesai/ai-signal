@@ -29,6 +29,7 @@ related_article_ids:
 - 2026-09-23-deepseek-s-annualized-revenue-hits-1b-as-it-finalizes-a-7-5b
 - 2026-09-24-deepseek-s-annualized-revenue-run-rate-reaches-1b-as-it-targ
 - 2026-09-24-deepseek-s-annualized-revenue-crosses-1b-after-price-hikes-t
+- 2026-09-27-deepseek-tops-1b-revenue-pursues-7-5b-round-and-shanghai-ipo
 embedding_id: 2026-09-24-deepseek-annualized-revenue-hits-1b-7-5b-round-targeting-clo
 event_name: ''
 ---
@@ -42,5 +43,5 @@ DeepSeek's annualized revenue run rate has doubled to $1 billion in a few months
 
 **Entities:** [[DeepSeek]] · [[Huawei]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-23-deepseek-s-annualized-revenue-hits-1b-as-it-finalizes-a-7-5b]] · [[2026-09-24-deepseek-s-annualized-revenue-run-rate-reaches-1b-as-it-targ]] · [[2026-09-24-deepseek-s-annualized-revenue-crosses-1b-after-price-hikes-t]]
+**Related:** [[2026-09-23-deepseek-s-annualized-revenue-hits-1b-as-it-finalizes-a-7-5b]] · [[2026-09-24-deepseek-s-annualized-revenue-run-rate-reaches-1b-as-it-targ]] · [[2026-09-24-deepseek-s-annualized-revenue-crosses-1b-after-price-hikes-t]] · [[2026-09-27-deepseek-tops-1b-revenue-pursues-7-5b-round-and-shanghai-ipo]]
 <!-- graph:end -->

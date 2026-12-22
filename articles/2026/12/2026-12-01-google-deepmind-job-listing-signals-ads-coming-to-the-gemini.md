@@ -23,7 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us
-- 2026-11-30-december-1-2026-the-bureau-of-investigative-journalism
+- 2026-10-14-hassabis-calls-recent-ai-hacks-early-warning-shots
 - 2026-08-12-deepmind-shakeup-kavukcuoglu-takes-over-sergey-brin-goes-all
 embedding_id: 2026-12-01-google-deepmind-job-listing-signals-ads-coming-to-the-gemini
 event_name: ''
@@ -38,5 +38,5 @@ A DeepMind listing for a director of engineering to "bring advertising to the Ge
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us]] · [[2026-11-30-december-1-2026-the-bureau-of-investigative-journalism]] · [[2026-08-12-deepmind-shakeup-kavukcuoglu-takes-over-sergey-brin-goes-all]]
+**Related:** [[2026-12-01-google-prepares-chat-targeted-ads-in-gemini-while-letting-us]] · [[2026-10-14-hassabis-calls-recent-ai-hacks-early-warning-shots]] · [[2026-08-12-deepmind-shakeup-kavukcuoglu-takes-over-sergey-brin-goes-all]]
 <!-- graph:end -->

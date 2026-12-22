@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-09-openai-adds-violence-interventions-and-24-hour-suspensions-t
 - 2026-12-09-openai-adds-in-chat-warnings-and-account-pauses-to-curb-viol
 - 2026-08-18-openai-launches-a-safer-chatgpt-for-teens
 - 2026-10-12-openai-makes-progress-reducing-chatgpt-delusions
@@ -37,5 +38,5 @@ OpenAI posted "Preventing violence-related harm in ChatGPT," introducing in-chat
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-09-openai-adds-in-chat-warnings-and-account-pauses-to-curb-viol]] · [[2026-08-18-openai-launches-a-safer-chatgpt-for-teens]] · [[2026-10-12-openai-makes-progress-reducing-chatgpt-delusions]]
+**Related:** [[2026-12-09-openai-adds-violence-interventions-and-24-hour-suspensions-t]] · [[2026-12-09-openai-adds-in-chat-warnings-and-account-pauses-to-curb-viol]] · [[2026-08-18-openai-launches-a-safer-chatgpt-for-teens]] · [[2026-10-12-openai-makes-progress-reducing-chatgpt-delusions]]
 <!-- graph:end -->

@@ -1,12 +1,12 @@
 ---
 type: entity-hub
 hub: AMD
-member_count: 187
+member_count: 192
 ---
 
 # AMD
 
-> Auto-generated entity hub. 187 connected article(s).
+> Auto-generated entity hub. 192 connected article(s).
 
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-to-give-select-partners-its-unreleas|OpenAI launches Voyager to give select partners its unreleased GPT-Ada model]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-program-giving-select-partners-early|OpenAI launches Voyager program, giving select partners early access to GPT-Ada]]
@@ -18,7 +18,6 @@ member_count: 187
 - `2026-12-04` [[2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge|data center bond drought pushes developers to pricier bridge loans as TeraWulf readies a $5 billion bond for Anthropic]]
 - `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]
 - `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c|TSMC breaks ground on its fifth Arizona fab with Trump and chip CEOs, as Huang stays away]]
-- `2026-11-29` [[2026-11-29-in-a-clip-from-walter-isaacson-s-podcast-fei-fei-li-who-in-2|In a clip from Walter Isaacson's podcast, Fei-Fei Li — who in 2018 said weaponizing AI went against her principles and is now AMD's new chief scientist, according to Fortune — said war has always used the latest tools. The shift mirrors a broader warming among AI leaders toward defense work.]]
 - `2026-11-24` [[2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum|AI chip stocks retreat as the rebound loses momentum]]
 - `2026-11-23` [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop|Stocks rebound, but AI's financing math looks shakier: Anthropic's debt is expected to be rated junk and AMD's valuation runs ahead]]
 - `2026-11-23` [[2026-11-23-meta-s-tlx-gives-triton-kernels-cuda-level-control-on-nvidia|Meta's TLX gives Triton kernels CUDA-level control on Nvidia and AMD GPUs]]
@@ -47,19 +46,23 @@ member_count: 187
 - `2026-11-15` [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in|Megaspeed opens internal probe and says Alice Huang left in 2025]]
 - `2026-11-15` [[2026-11-15-anthropic-s-ipo-deck-says-claude-ported-its-stack-to-amd-mi3|Anthropic's IPO deck says Claude ported its stack to AMD MI355 in three days]]
 - `2026-11-15` [[2026-11-15-anthropic-s-ipo-deck-says-claude-ported-its-models-to-amd-mi|Anthropic's IPO deck says Claude ported its models to AMD MI355 in three days, chipping at CUDA lock-in]]
+- `2026-11-15` [[2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a|Anthropic's IPO Lands as the Embattled AI Trade Looks for a Bright Spot]]
 - `2026-11-15` [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp|Anthropic heads into Thursday's Nasdaq debut with $900B+ in spending commitments]]
 - `2026-11-15` [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900-billio|Anthropic heads into Thursday's Nasdaq debut with $900 billion in commitments and a $104 billion nine-month loss]]
 - `2026-11-12` [[2026-11-12-openai-takes-15-billion-at-1-25-trillion-half-its-target-as|OpenAI takes $15 billion at $1.25 trillion, half its target, as Anthropic's IPO draws about six times demand]]
+- `2026-11-12` [[2026-11-12-anthropic-s-ipo-reportedly-about-six-times-oversubscribed|Anthropic's IPO Reportedly About Six Times Oversubscribed]]
 - `2026-11-10` [[2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion|Anthropic’s proposed IPO could raise about $64.4 billion]]
 - `2026-11-10` [[2026-11-10-anthropic-sets-an-ipo-price-range-of-70-to-78-per-share-valu|Anthropic sets an IPO price range of $70 to $78 per share, valuing the company at up to $1.404 trillion]]
 - `2026-11-10` [[2026-11-10-anthropic-sets-a-70-78-ipo-range-valuing-it-at-up-to-1-4-tri|Anthropic sets a $70–$78 IPO range, valuing it at up to $1.4 trillion with a $26 billion strategic side deal]]
 - `2026-11-10` [[2026-11-10-anthropic-sets-ipo-range-at-70-78-implying-up-to-1-404-trill|Anthropic sets IPO range at $70–$78, implying up to $1.404 trillion valuation]]
+- `2026-11-10` [[2026-11-10-anthropic-sets-ipo-range-at-70-78-implying-up-to-a-1-4-trill|Anthropic Sets IPO Range at $70–$78, Implying Up to a $1.4 Trillion Valuation]]
 - `2026-11-09` [[2026-11-09-the-first-shareholder-lawsuit-against-nvidia-over-jensen-hua|The first shareholder lawsuit against Nvidia over Jensen Huang's ties to Megaspeed is filed as rivals' shares rise]]
 - `2026-11-09` [[2026-11-09-google-expands-its-tpu-portfolio-for-regulated-and-large-sca|Google expands its TPU portfolio for regulated and large-scale workloads]]
 - `2026-11-09` [[2026-11-09-google-adds-tpu-8tx-for-confidential-inference-and-tpu-8i-ma|Google adds TPU 8tx for confidential inference and TPU 8i Max for very long contexts]]
 - `2026-11-09` [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-to|Google adds TPU 8tx and TPU 8i Max as Nvidia opens NVLink to Korean chips]]
 - `2026-11-09` [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu|Google adds TPU 8tx and TPU 8i Max as Nvidia opens NVLink Fusion to Korean inference chips]]
 - `2026-11-09` [[2026-11-09-google-adds-tpu-8i-max-and-confidential-tpu-8tx-to-its-eight|Google adds TPU 8i Max and confidential TPU 8tx to its eighth-generation lineup]]
+- `2026-11-09` [[2026-11-09-google-adds-tpu-8i-max-and-tpu-8tx-to-its-eighth-generation|Google Adds TPU 8i Max and TPU 8tx to Its Eighth-Generation Chip Lineup]]
 - `2026-11-08` [[2026-11-08-google-adds-confidential-computing-and-long-context-tpus-as|Google adds confidential-computing and long-context TPUs as Nvidia opens NVLink to Korean chips]]
 - `2026-11-07` [[2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip|Dutch bank moves to shed Stargate loans as the AI trade whipsaws]]
 - `2026-11-04` [[2026-11-04-optics-becomes-the-ai-choke-point-rival-bid-talk-for-lumentu|Optics becomes the AI choke point: rival-bid talk for Lumentum and a fiber squeeze]]
@@ -74,17 +77,20 @@ member_count: 187
 - `2026-09-28` [[2026-09-28-amd-to-acquire-fei-fei-li-s-world-labs-for-8-2-billion-in-al|AMD to acquire Fei-Fei Li’s World Labs for $8.2 billion in all-stock deal]]
 - `2026-09-28` [[2026-09-28-amd-to-acquire-fei-fei-li-s-world-labs-for-8-2-billion|AMD to Acquire Fei-Fei Li’s World Labs for $8.2 Billion]]
 - `2026-09-26` [[2026-09-26-nvidia-commits-to-morocco-for-two-african-ai-compute-project|Nvidia commits to Morocco for two African AI compute projects including a 500MW Casablanca factory]]
+- `2026-09-26` [[2026-09-26-nvidia-confirms-morocco-for-two-african-ai-compute-projects|NVIDIA confirms Morocco for two African AI compute projects including a 500MW Casablanca factory]]
 - `2026-09-22` [[2026-09-22-mit-s-poitras-center-to-fund-early-careers-of-50-young-scien|MIT's Poitras Center to fund early careers of 50 young scientists]]
 - `2026-09-22` [[2026-09-22-amd-crosses-1-trillion-market-cap-on-ai-accelerator-demand|AMD Crosses $1 Trillion Market Cap on AI Accelerator Demand]]
 - `2026-09-21` [[2026-09-21-meta-s-muse-agent-tops-the-app-store-and-pushes-amd-past-1-t|Meta's Muse Agent Tops the App Store and Pushes AMD Past $1 Trillion]]
 - `2026-09-21` [[2026-09-21-amd-crosses-1-trillion-as-agentic-workloads-reprice-cpu-dema|AMD crosses $1 trillion as agentic workloads reprice CPU demand]]
 - `2026-09-16` [[2026-09-16-apple-exploring-return-to-server-market-with-m8-ultra-plus-n|Apple exploring return to server market with M8 Ultra plus Nvidia NVLink Fusion, targeting 2029 sales]]
 - `2026-09-16` [[2026-09-16-apple-exploring-return-to-server-market-with-m8-ultra-nvidia|Apple exploring return to server market with M8 Ultra + Nvidia NVLink Fusion]]
+- `2026-09-14` [[2026-09-14-chip-stocks-sell-off-as-amodei-altman-safety-warnings-hit-ai|Chip stocks sell off as Amodei/Altman safety warnings hit AI trade]]
 - `2026-09-14` [[2026-09-14-chip-and-memory-stocks-sell-off-as-coordinated-safety-warnin|Chip and Memory Stocks Sell Off as Coordinated Safety Warnings Hit the AI Trade — Intel −7%, AMD −6%, NVIDIA −3%]]
 - `2026-09-14` [[2026-09-14-chip-stocks-sell-off-as-amodei-altman-safety-warnings-hit-th|Chip Stocks Sell Off as Amodei/Altman Safety Warnings Hit the AI Trade]]
 - `2026-09-13` [[2026-09-13-ai-stock-weakness-collides-with-oil-shock-and-rate-concerns|AI-stock weakness collides with oil shock and rate concerns]]
 - `2026-09-11` [[2026-09-11-researcher-resignation-reopens-the-pace-of-development-debat|Researcher Resignation Reopens the Pace-of-Development Debate]]
 - `2026-09-10` [[2026-09-10-ayar-labs-extends-round-to-650m-as-copper-interconnect-hits|Ayar Labs Extends Round to $650M as Copper Interconnect Hits Its Limit]]
+- `2026-09-07` [[2026-09-07-anthropic-signed-517-billion-in-compute-agreements-over-11-m|Anthropic signed $517 billion in compute agreements over 11 months]]
 - `2026-09-07` [[2026-09-07-anthropic-has-signed-roughly-517-billion-in-compute-agreemen|Anthropic has signed roughly $517 billion in compute agreements over 11 months]]
 - `2026-09-06` [[2026-09-06-authors-contest-third-party-claims-on-anthropic-s-1-5b-copyr|Authors contest third-party claims on Anthropic's $1.5B copyright settlement]]
 - `2026-09-05` [[2026-09-05-anthropic-ipo-prospectus-reportedly-days-away-as-amd-commits|Anthropic IPO prospectus reportedly days away as AMD commits up to $5B]]
@@ -113,7 +119,6 @@ member_count: 187
 - `2026-08-11` [[2026-08-11-cognition-in-early-talks-at-40b-valuation-river-ai-raises-1|Cognition in Early Talks at $40B+ Valuation; River AI Raises $1.1B]]
 - `2026-08-10` [[2026-08-10-meta-releases-muse-glimmer-a-30b-open-weight-model-built-to|Meta releases Muse Glimmer, a 30B open-weight model built to run on one consumer GPU]]
 - `2026-08-09` [[2026-08-09-nvidia-heads-into-q2-print-as-the-sector-s-next-repricing-ev|Nvidia Heads Into Q2 Print as the Sector's Next Repricing Event]]
-- `2026-08-08` [[2026-08-08-compute-economics-reprice-while-frontier-safety-slows-the-le|Compute Economics Reprice While Frontier Safety Slows the Leaders]]
 - `2026-08-07` [[2026-08-07-anthropic-relaxes-claude-fable-5-s-biology-guardrails-while|Anthropic relaxes Claude Fable 5's biology guardrails while warning of bioweapon risk]]
 - `2026-08-07` [[2026-08-07-anthropic-loosens-claude-fable-5-biology-guardrails-while-wa|Anthropic loosens Claude Fable 5 biology guardrails while warning of bioweapon risk]]
 - `2026-08-07` [[2026-08-07-aws-reportedly-tells-engineers-to-conserve-cpu-capacity-as-t|AWS reportedly tells engineers to conserve CPU capacity as the compute crunch spreads]]

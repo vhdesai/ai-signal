@@ -4,14 +4,14 @@ title: Recursive Superintelligence Emerges from Stealth with $650M, Backed by So
   Norvig & Rocktäschel
 date: '2026-05-14'
 source: TechCrunch
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/2026/05/14/what-happens-when-ai-starts-building-itself/
+url_canonical: https://techcrunch.com/2026/05/14/what-happens-when-ai-starts-building-itself/
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: bbe5b1aca9f3e942943b8ece2052f3c925a828a9cfb374789c36d84019805c32
 normalized_title_hash: 24c92601cfc2f24b
-canonical_url_hash: ''
+canonical_url_hash: 26c6cd205440128d
 tags: []
 entities:
 - Google

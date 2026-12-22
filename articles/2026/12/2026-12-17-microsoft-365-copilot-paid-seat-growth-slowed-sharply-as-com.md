@@ -24,9 +24,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-the-information-paid-microsoft-365-copilot-seat-growth-slowe
 - 2026-07-30-microsoft-365-copilot-paid-subscriptions-double-to-30-millio
 - 2026-12-09-microsoft-says-large-copilot-deployments-rose-eightfold-as-a
-- 2026-07-30-microsoft-shows-ai-capex-with-operating-leverage-while-meta
 embedding_id: 2026-12-17-microsoft-365-copilot-paid-seat-growth-slowed-sharply-as-com
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Microsoft ended September with about 38 million paid Microsoft 365 Copilot seats
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-30-microsoft-365-copilot-paid-subscriptions-double-to-30-millio]] · [[2026-12-09-microsoft-says-large-copilot-deployments-rose-eightfold-as-a]] · [[2026-07-30-microsoft-shows-ai-capex-with-operating-leverage-while-meta]]
+**Related:** [[2026-12-18-the-information-paid-microsoft-365-copilot-seat-growth-slowe]] · [[2026-07-30-microsoft-365-copilot-paid-subscriptions-double-to-30-millio]] · [[2026-12-09-microsoft-says-large-copilot-deployments-rose-eightfold-as-a]]
 <!-- graph:end -->

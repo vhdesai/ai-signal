@@ -17,12 +17,9 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-09-nvidia-lets-korean-chips-plug-into-its-rack-systems-and-plan
-- 2026-07-27-nvidia-backs-naver-and-sk-hynix-linked-ai-infrastructure-in
-- 2026-08-21-nvidia-in-talks-with-korean-inference-chip-designer-rebellio
+dedupe_status: duplicate
+canonical_article_id: 2026-11-09-nvidia-invests-in-korean-ai-startups-point2-motif-rlwrld-and
+related_article_ids: []
 embedding_id: 2026-11-09-nvidia-outlines-further-korean-startup-investments
 event_name: ''
 ---
@@ -36,5 +33,5 @@ At a forum with South Korea's science ministry, Nvidia outlined planned equity i
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-nvidia-lets-korean-chips-plug-into-its-rack-systems-and-plan]] · [[2026-07-27-nvidia-backs-naver-and-sk-hynix-linked-ai-infrastructure-in]] · [[2026-08-21-nvidia-in-talks-with-korean-inference-chip-designer-rebellio]]
+**Canonical:** [[2026-11-09-nvidia-invests-in-korean-ai-startups-point2-motif-rlwrld-and]]
 <!-- graph:end -->

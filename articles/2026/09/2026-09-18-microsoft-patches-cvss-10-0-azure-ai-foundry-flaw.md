@@ -28,6 +28,7 @@ related_article_ids:
 - 2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis
 - 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 - 2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne
+- 2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi
 embedding_id: 2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Microsoft patched 18 vulnerabilities in AI and cloud products this Patch Tuesday
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw-enabling-u]] · [[2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]]
+**Related:** [[2026-09-18-microsoft-patches-cvss-10-0-azure-ai-foundry-flaw-enabling-u]] · [[2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi]]
 <!-- graph:end -->

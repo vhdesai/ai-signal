@@ -23,8 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-19-fewer-americans-saw-untrustworthy-sites-in-2024-but-ai-made
 - 2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc
-- 2026-12-09-pew-survey-finds-americans-views-of-ai-turned-sharply-more-n
-- 2026-03-31-ai-adoption-up-ai-trust-down-widening-gap-among-u-s-users
+- 2026-12-14-anthropic-survey-of-490-000-claude-users-safety-is-the-top-r
 embedding_id: 2026-12-19-stanford-and-ut-austin-study-fewer-americans-visit-untrustwo
 event_name: ''
 ---
@@ -37,5 +36,5 @@ This preregistered study combined browsing logs and surveys from 1,069 U.S. adul
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-19-fewer-americans-saw-untrustworthy-sites-in-2024-but-ai-made]] · [[2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc]] · [[2026-12-09-pew-survey-finds-americans-views-of-ai-turned-sharply-more-n]] · [[2026-03-31-ai-adoption-up-ai-trust-down-widening-gap-among-u-s-users]]
+**Related:** [[2026-12-19-fewer-americans-saw-untrustworthy-sites-in-2024-but-ai-made]] · [[2026-12-12-economist-yougov-polling-shows-daily-ai-use-has-doubled-sinc]] · [[2026-12-14-anthropic-survey-of-490-000-claude-users-safety-is-the-top-r]]
 <!-- graph:end -->

@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-09-16-openai-launches-chatgpt-advertising-surface-with-creator-rev
 - 2026-08-24-chatgpt-ads-go-live-across-europe-as-openai-becomes-a-media
 - 2026-08-12-openai-begins-testing-ads-in-chatgpt
+- 2026-10-05-openai-is-building-ads-for-chatgpt
 - 2026-08-27-openai-to-show-ads-on-chatgpt-free-and-go-tiers-in-india
-- 2026-08-27-openai-begins-showing-ads-on-chatgpt-free-and-go-tiers-in-in
 embedding_id: 2026-08-24-openai-turns-on-chatgpt-ads-across-31-european-countries
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Formalizes advertising as a third revenue line alongside subscriptions and API. 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-09-16-openai-launches-chatgpt-advertising-surface-with-creator-rev]] · [[2026-08-24-chatgpt-ads-go-live-across-europe-as-openai-becomes-a-media]] · [[2026-08-12-openai-begins-testing-ads-in-chatgpt]] · [[2026-08-27-openai-to-show-ads-on-chatgpt-free-and-go-tiers-in-india]] · [[2026-08-27-openai-begins-showing-ads-on-chatgpt-free-and-go-tiers-in-in]]
+**Related:** [[2026-09-16-openai-launches-chatgpt-advertising-surface-with-creator-rev]] · [[2026-08-24-chatgpt-ads-go-live-across-europe-as-openai-becomes-a-media]] · [[2026-08-12-openai-begins-testing-ads-in-chatgpt]] · [[2026-10-05-openai-is-building-ads-for-chatgpt]] · [[2026-08-27-openai-to-show-ads-on-chatgpt-free-and-go-tiers-in-india]]
 <!-- graph:end -->

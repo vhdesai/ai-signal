@@ -23,7 +23,8 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-08-31-nvidia-and-mediatek-deepen-partnership-across-ai-infrastruct
-related_article_ids: []
+related_article_ids:
+- 2026-08-31-nvidia-invests-3-5-billion-in-mediatek-convertible-bonds
 embedding_id: 2026-08-31-nvidia-invests-3-5-billion-in-mediatek-and-deepens-its-ai-in
 event_name: ''
 ---
@@ -38,4 +39,5 @@ Nvidia and MediaTek expanded their collaboration across custom AI infrastructure
 **Entities:** [[NVIDIA]] · [[Scale AI]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Infrastructure Investments]]
 **Canonical:** [[2026-08-31-nvidia-and-mediatek-deepen-partnership-across-ai-infrastruct]]
+**Related:** [[2026-08-31-nvidia-invests-3-5-billion-in-mediatek-convertible-bonds]]
 <!-- graph:end -->

@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-07-20-massive-ai-supply-deals-face-execution-risk
 - 2026-10-28-big-tech-s-ai-buildout-is-colliding-with-rising-capital-requ
 - 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n
-- 2026-06-04-tsmc-warns-ai-demand-is-straining-the-entire-semiconductor-s
+- 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea
 embedding_id: 2026-08-17-arm-cfo-eyes-acquisitions-as-ai-chip-revenue-soars-supply-co
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Arm shares have more than doubled this year, giving the $300 billion company inc
 
 **Entities:** [[Arm]]
 **Topics:** [[Infrastructure & Compute]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-06-shares-of-memory-giants-drop-on-soft-guidance-alphabet-draws]] · [[2026-07-20-massive-ai-supply-deals-face-execution-risk]] · [[2026-10-28-big-tech-s-ai-buildout-is-colliding-with-rising-capital-requ]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n]] · [[2026-06-04-tsmc-warns-ai-demand-is-straining-the-entire-semiconductor-s]]
+**Related:** [[2026-08-06-shares-of-memory-giants-drop-on-soft-guidance-alphabet-draws]] · [[2026-07-20-massive-ai-supply-deals-face-execution-risk]] · [[2026-10-28-big-tech-s-ai-buildout-is-colliding-with-rising-capital-requ]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea]]
 <!-- graph:end -->

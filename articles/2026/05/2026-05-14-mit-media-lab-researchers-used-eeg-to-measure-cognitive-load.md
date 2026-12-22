@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-17-mit-media-lab-prolonged-llm-use-linked-to-measurable-cogniti
 - 2026-10-07-study-suggests-heavy-llm-use-may-reduce-some-measures-of-bra
+- 2026-10-07-study-suggests-brain-function-is-reduced-by-llm-use
 - 2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea
 - 2026-05-13-ai-speech-analysis-everyday-ums-pauses-and-word-finding-diff
-- 2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate
 embedding_id: 2026-05-14-mit-media-lab-researchers-used-eeg-to-measure-cognitive-load
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT Media Lab researchers used EEG to measure cognitive load during essay writin
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-17-mit-media-lab-prolonged-llm-use-linked-to-measurable-cogniti]] · [[2026-10-07-study-suggests-heavy-llm-use-may-reduce-some-measures-of-bra]] · [[2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea]] · [[2026-05-13-ai-speech-analysis-everyday-ums-pauses-and-word-finding-diff]] · [[2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate]]
+**Related:** [[2026-05-17-mit-media-lab-prolonged-llm-use-linked-to-measurable-cogniti]] · [[2026-10-07-study-suggests-heavy-llm-use-may-reduce-some-measures-of-bra]] · [[2026-10-07-study-suggests-brain-function-is-reduced-by-llm-use]] · [[2026-09-13-mit-study-student-cognitive-surrender-to-ai-is-degrading-lea]] · [[2026-05-13-ai-speech-analysis-everyday-ums-pauses-and-word-finding-diff]]
 <!-- graph:end -->

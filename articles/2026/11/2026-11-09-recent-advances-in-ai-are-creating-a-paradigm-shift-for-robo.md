@@ -20,9 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-uc-berkeley-and-nvidia-pitch-agentic-robotics-at-corl
 - 2026-11-09-berkeley-s-graph-as-policy-connects-reusable-robot-skills
 - 2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha
-- 2026-06-30-nvidia-and-university-partners-introduce-aspire-a-self-impro
+- 2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins
 embedding_id: 2026-11-09-recent-advances-in-ai-are-creating-a-paradigm-shift-for-robo
 event_name: ''
 ---
@@ -36,5 +37,5 @@ UC Berkeley roboticist Ken Goldberg, NVIDIA’s Spencer Huang and collaborators 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-09-berkeley-s-graph-as-policy-connects-reusable-robot-skills]] · [[2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha]] · [[2026-06-30-nvidia-and-university-partners-introduce-aspire-a-self-impro]]
+**Related:** [[2026-11-09-uc-berkeley-and-nvidia-pitch-agentic-robotics-at-corl]] · [[2026-11-09-berkeley-s-graph-as-policy-connects-reusable-robot-skills]] · [[2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha]] · [[2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins]]
 <!-- graph:end -->

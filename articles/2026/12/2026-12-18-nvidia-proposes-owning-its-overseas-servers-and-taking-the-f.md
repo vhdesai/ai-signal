@@ -21,13 +21,9 @@ themes:
 - company-storylines
 - infrastructure-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-17-nvidia-pitches-revenue-sharing-terms-to-cloud-providers-outs
-- 2026-09-18-nvidia-backed-nscale-discloses-1-252-revenue-surge-in-us-ipo
-- 2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates
-- 2026-08-28-nvidia-36b-ai-compute-partnership-paused-company-disputes
+dedupe_status: duplicate
+canonical_article_id: 2026-12-18-nvidia-proposes-keeping-ownership-of-its-servers-outside-the
+related_article_ids: []
 embedding_id: 2026-12-18-nvidia-proposes-owning-its-overseas-servers-and-taking-the-f
 event_name: ''
 ---
@@ -41,5 +37,5 @@ Bloomberg reports that Nvidia wants to keep ownership of Vera Rubin servers ship
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-17-nvidia-pitches-revenue-sharing-terms-to-cloud-providers-outs]] · [[2026-09-18-nvidia-backed-nscale-discloses-1-252-revenue-surge-in-us-ipo]] · [[2026-11-30-signs-of-an-ai-compute-glut-gpu-servers-pile-up-rental-rates]] · [[2026-08-28-nvidia-36b-ai-compute-partnership-paused-company-disputes]]
+**Canonical:** [[2026-12-18-nvidia-proposes-keeping-ownership-of-its-servers-outside-the]]
 <!-- graph:end -->

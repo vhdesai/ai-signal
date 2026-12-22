@@ -20,7 +20,7 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f
+canonical_article_id: 2026-11-12-google-makes-gemini-4-hydrogen-the-fast-default-as-perplexit
 related_article_ids: []
 embedding_id: 2026-11-12-google-s-gemini-4-hydrogen-becomes-the-fast-default-for-sear
 event_name: ''
@@ -35,5 +35,5 @@ Google released Gemini 4 Hydrogen immediately rather than in stages, replacing G
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]]
+**Canonical:** [[2026-11-12-google-makes-gemini-4-hydrogen-the-fast-default-as-perplexit]]
 <!-- graph:end -->

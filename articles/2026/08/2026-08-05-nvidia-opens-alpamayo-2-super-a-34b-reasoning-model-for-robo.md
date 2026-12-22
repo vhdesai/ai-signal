@@ -3,14 +3,14 @@ article_id: 2026-08-05-nvidia-opens-alpamayo-2-super-a-34b-reasoning-model-for-r
 title: NVIDIA opens Alpamayo 2 Super, a 34B reasoning model for robotaxi and AV developers
 date: '2026-08-05'
 source: IoT Tech News (NVIDIA Newsroom, Aug 4) · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://iottechnews.com/news/nvidia-opens-av-reasoning-model-robotaxi-developers/
+url_canonical: https://iottechnews.com/news/nvidia-opens-av-reasoning-model-robotaxi-developers/
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: e3ef8a181ef0bf5c9ba4bc95011a812ba53bba8d6da877a08e99786b3b2eb4a8
 normalized_title_hash: 428b7d3815fe8366
-canonical_url_hash: ''
+canonical_url_hash: 27f788a887f15883
 tags: []
 entities:
 - NVIDIA

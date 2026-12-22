@@ -23,10 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-30-anthropic-s-financing-stack-shows-strain-an-expected-junk-ra
+- 2026-10-30-anthropic-expected-to-get-a-high-junk-credit-rating-after-it
+- 2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par
 - 2026-06-07-apollo-and-blackstone-finalize-35b-debt-deal-to-supercharge
-- 2026-05-22-anthropic-closes-30b-round-at-900b-valuation-google-commits
-- 2026-08-24-investor-speculation-builds-around-a-potential-2-trillion-an
 embedding_id: 2026-10-31-according-to-the-financial-times-blackstone-the-anchor-inves
 event_name: ''
 ---
@@ -40,5 +39,5 @@ According to the Financial Times, Blackstone, the anchor investor in a $63 billi
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-30-anthropic-s-financing-stack-shows-strain-an-expected-junk-ra]] · [[2026-06-07-apollo-and-blackstone-finalize-35b-debt-deal-to-supercharge]] · [[2026-05-22-anthropic-closes-30b-round-at-900b-valuation-google-commits]] · [[2026-08-24-investor-speculation-builds-around-a-potential-2-trillion-an]]
+**Related:** [[2026-10-30-anthropic-expected-to-get-a-high-junk-credit-rating-after-it]] · [[2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par]] · [[2026-06-07-apollo-and-blackstone-finalize-35b-debt-deal-to-supercharge]]
 <!-- graph:end -->

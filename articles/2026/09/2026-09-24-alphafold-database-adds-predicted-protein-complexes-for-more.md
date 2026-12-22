@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-24-nvidia-google-deepmind-and-embl-ebi-release-viral-protein-co
+- 2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-the-cell-s-s
 - 2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi
 - 2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases
-- 2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe
 embedding_id: 2026-09-24-alphafold-database-adds-predicted-protein-complexes-for-more
 event_name: ''
 ---
@@ -38,5 +38,5 @@ AI-predicted protein complex structures for over 2,800 viruses are now openly av
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-24-nvidia-google-deepmind-and-embl-ebi-release-viral-protein-co]] · [[2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi]] · [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases]] · [[2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe]]
+**Related:** [[2026-09-24-nvidia-google-deepmind-and-embl-ebi-release-viral-protein-co]] · [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-the-cell-s-s]] · [[2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi]] · [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases]]
 <!-- graph:end -->

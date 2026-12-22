@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-27-pitchbook-weekend-pitch-should-pe-partners-actually-know-how
 - 2026-07-26-pitchbook-warns-pe-firms-lack-frameworks-for-ai-costs-and-qu
 - 2026-07-27-pitchbook-ai-is-changing-diligence-but-not-replacing-bankers
-- 2026-08-15-ai-capital-concentration-increasingly-defines-the-market-pit
+- 2026-10-30-late-stage-capital-concentrates-on-enterprise-models-inferen
 embedding_id: 2026-09-27-pitchbook-should-pe-partners-know-how-to-use-ai-carlyle-at-9
 event_name: ''
 ---
@@ -37,5 +37,5 @@ PitchBook's Weekend Pitch profiles Strattam Capital's Bob Morse writing his firs
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-27-pitchbook-should-pe-partners-master-ai-carlyle-at-90-adoptio]] · [[2026-09-27-pitchbook-weekend-pitch-should-pe-partners-actually-know-how]] · [[2026-07-26-pitchbook-warns-pe-firms-lack-frameworks-for-ai-costs-and-qu]] · [[2026-07-27-pitchbook-ai-is-changing-diligence-but-not-replacing-bankers]] · [[2026-08-15-ai-capital-concentration-increasingly-defines-the-market-pit]]
+**Related:** [[2026-09-27-pitchbook-should-pe-partners-master-ai-carlyle-at-90-adoptio]] · [[2026-09-27-pitchbook-weekend-pitch-should-pe-partners-actually-know-how]] · [[2026-07-26-pitchbook-warns-pe-firms-lack-frameworks-for-ai-costs-and-qu]] · [[2026-07-27-pitchbook-ai-is-changing-diligence-but-not-replacing-bankers]] · [[2026-10-30-late-stage-capital-concentrates-on-enterprise-models-inferen]]
 <!-- graph:end -->

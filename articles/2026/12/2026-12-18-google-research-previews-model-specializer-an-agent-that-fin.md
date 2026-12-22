@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-12-19-google-research-s-model-specializer-agents-that-fine-tune-an
 - 2026-12-19-google-research-s-model-specializer-an-agent-system-that-fin
 - 2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro
+- 2026-12-20-google-research-s-model-specializer-lets-domain-experts-fine
 - 2026-09-29-google-research-open-sources-rrsi-agents-that-improve-their
 embedding_id: 2026-12-18-google-research-previews-model-specializer-an-agent-that-fin
 event_name: ''
@@ -39,5 +40,5 @@ Model Specializer is an experimental agent system that handles data checks, prom
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-19-google-research-s-model-specializer-agents-that-fine-tune-an]] · [[2026-12-19-google-research-s-model-specializer-an-agent-system-that-fin]] · [[2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro]] · [[2026-09-29-google-research-open-sources-rrsi-agents-that-improve-their]]
+**Related:** [[2026-12-19-google-research-s-model-specializer-agents-that-fine-tune-an]] · [[2026-12-19-google-research-s-model-specializer-an-agent-system-that-fin]] · [[2026-12-18-google-s-model-specializer-lets-experts-fine-tune-models-fro]] · [[2026-12-20-google-research-s-model-specializer-lets-domain-experts-fine]] · [[2026-09-29-google-research-open-sources-rrsi-agents-that-improve-their]]
 <!-- graph:end -->

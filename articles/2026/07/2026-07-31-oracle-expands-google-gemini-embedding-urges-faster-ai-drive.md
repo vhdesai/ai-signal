@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-05-20-post-i-o-analysis-gemini-spark-positions-google-as-24-7-agen
 - 2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it
 - 2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m
-- 2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe
+- 2026-12-09-google-rolls-out-gemini-agent-and-minis-globally-with-claude
 embedding_id: 2026-07-31-oracle-expands-google-gemini-embedding-urges-faster-ai-drive
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Analysts detailed Oracle's expanded deal to embed Google's Gemini across Fusion 
 
 **Entities:** [[Google]] · [[Oracle]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-20-post-i-o-analysis-gemini-spark-positions-google-as-24-7-agen]] · [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe]]
+**Related:** [[2026-05-20-post-i-o-analysis-gemini-spark-positions-google-as-24-7-agen]] · [[2026-12-09-google-takes-its-gemini-agent-global-adds-minis-and-opens-it]] · [[2026-12-09-google-rolls-out-gemini-agent-to-businesses-worldwide-with-m]] · [[2026-12-09-google-rolls-out-gemini-agent-and-minis-globally-with-claude]]
 <!-- graph:end -->

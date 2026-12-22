@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-12-16-apple-caps-siri-ai-use-to-push-icloud-upgrades-as-apple-inte
 - 2026-06-21-apple-s-practical-ios-27-ai-features-move-beyond-siri
 - 2026-07-31-apple-considers-paywalling-heavier-siri-ai-usage-through-icl
+- 2026-12-16-apple-caps-siri-ai-use-and-pushes-icloud-upgrades-apple-inte
 - 2026-12-18-ios-27-4-beta-code-points-to-siri-ai-on-homepod-and-apple-in
-- 2026-09-14-apple-s-rebuilt-siri-ships-in-ios-27
 embedding_id: 2026-12-14-apple-expands-siri-ai-in-the-27-3-software-updates-adding-da
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The 27.3 updates let Siri AI handle more complex tasks across Apple's apps, supp
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-16-apple-caps-siri-ai-use-to-push-icloud-upgrades-as-apple-inte]] · [[2026-06-21-apple-s-practical-ios-27-ai-features-move-beyond-siri]] · [[2026-07-31-apple-considers-paywalling-heavier-siri-ai-usage-through-icl]] · [[2026-12-18-ios-27-4-beta-code-points-to-siri-ai-on-homepod-and-apple-in]] · [[2026-09-14-apple-s-rebuilt-siri-ships-in-ios-27]]
+**Related:** [[2026-12-16-apple-caps-siri-ai-use-to-push-icloud-upgrades-as-apple-inte]] · [[2026-06-21-apple-s-practical-ios-27-ai-features-move-beyond-siri]] · [[2026-07-31-apple-considers-paywalling-heavier-siri-ai-usage-through-icl]] · [[2026-12-16-apple-caps-siri-ai-use-and-pushes-icloud-upgrades-apple-inte]] · [[2026-12-18-ios-27-4-beta-code-points-to-siri-ai-on-homepod-and-apple-in]]
 <!-- graph:end -->

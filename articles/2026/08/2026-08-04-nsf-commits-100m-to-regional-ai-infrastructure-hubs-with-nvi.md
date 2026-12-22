@@ -4,14 +4,14 @@ title: NSF commits $100M to regional AI infrastructure hubs with NVIDIA, AMD, In
   and Dell
 date: '2026-08-04'
 source: Unite.AI · Read article →
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.unite.ai/nsf-puts-100-million-into-regional-ai-infrastructure-hubs/
+url_canonical: https://www.unite.ai/nsf-puts-100-million-into-regional-ai-infrastructure-hubs/
+url_status: found
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 249384fe128a788d0bdf062625c1ea3aa30b81bf2d66269f1996e0b7c55d121a
 normalized_title_hash: 5b0d261d86b8d070
-canonical_url_hash: ''
+canonical_url_hash: 776fa18ec72faaf7
 tags: []
 entities:
 - AMD

@@ -29,10 +29,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare
-- 2026-08-28-subject-daily-ai-news-digest-august-28-2026
 - 2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-screening
 - 2026-10-07-subject-daily-ai-news-digest-october-7-2026
-- 2026-08-27-subject-daily-ai-news-digest-august-27-2026
+- 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
+- 2026-09-30-nvidia-physis-lang-self-evolving-physical-language-beats-goo
 embedding_id: 2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17
 event_name: ''
 ---
@@ -46,5 +46,5 @@ Researchers at University Hospital Bonn, the University of Bonn and University H
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Intel]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-08-28-subject-daily-ai-news-digest-august-28-2026]] · [[2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-screening]] · [[2026-10-07-subject-daily-ai-news-digest-october-7-2026]] · [[2026-08-27-subject-daily-ai-news-digest-august-27-2026]]
+**Related:** [[2026-08-16-patients-and-clinicians-increasingly-use-ai-to-identify-rare]] · [[2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-screening]] · [[2026-10-07-subject-daily-ai-news-digest-october-7-2026]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-09-30-nvidia-physis-lang-self-evolving-physical-language-beats-goo]]
 <!-- graph:end -->

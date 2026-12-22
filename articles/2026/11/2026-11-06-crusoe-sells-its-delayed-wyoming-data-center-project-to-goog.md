@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-wyoming-dat
+- 2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google
 - 2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-10-gigawatt
 - 2026-11-06-crusoe-confirms-google-s-acquisition-of-its-wyoming-data-cen
-- 2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google
 embedding_id: 2026-11-06-crusoe-sells-its-delayed-wyoming-data-center-project-to-goog
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Crusoe confirmed it has sold the unfinished southeastern Wyoming campus, origina
 
 **Entities:** [[Google]] · [[Microsoft]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-wyoming-dat]] · [[2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-10-gigawatt]] · [[2026-11-06-crusoe-confirms-google-s-acquisition-of-its-wyoming-data-cen]] · [[2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google]]
+**Related:** [[2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-wyoming-dat]] · [[2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google]] · [[2026-11-06-google-takes-direct-control-of-crusoe-s-troubled-10-gigawatt]] · [[2026-11-06-crusoe-confirms-google-s-acquisition-of-its-wyoming-data-cen]]
 <!-- graph:end -->

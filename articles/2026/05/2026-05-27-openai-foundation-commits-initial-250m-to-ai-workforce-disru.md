@@ -3,14 +3,14 @@ article_id: 2026-05-27-openai-foundation-commits-initial-250m-to-ai-workforce-di
 title: OpenAI Foundation Commits Initial $250M to AI Workforce Disruption Trending
 date: '2026-05-27'
 source: Reuters via Yahoo Finance  / NPR
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://finance.yahoo.com/economy/policy/articles/openai-foundation-commits-250-million-150221757.html
+url_canonical: https://finance.yahoo.com/economy/policy/articles/openai-foundation-commits-250-million-150221757.html
+url_status: found
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: c49c5103edc483b5e5ec716ec047162396e2a078f8aece66bded158bf48c641d
 normalized_title_hash: d75b02f372501393
-canonical_url_hash: ''
+canonical_url_hash: 90dbf35e45a5ff7f
 tags: []
 entities:
 - OpenAI

@@ -18,7 +18,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-18-jetbrains-air-expands-as-claude-code-plugins-become-official
+canonical_article_id: 2026-10-18-jetbrains-air-eap-hits-five-ides-and-runs-five-ai-agents
 related_article_ids: []
 embedding_id: 2026-10-18-jetbrains-air-expands-to-five-ides-as-claude-code-plugins-go
 event_name: ''
@@ -32,5 +32,5 @@ JetBrains Air's early-access program expanded to five IDEs and now runs five AI 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-10-18-jetbrains-air-expands-as-claude-code-plugins-become-official]]
+**Canonical:** [[2026-10-18-jetbrains-air-eap-hits-five-ides-and-runs-five-ai-agents]]
 <!-- graph:end -->

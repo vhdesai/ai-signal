@@ -3,14 +3,14 @@ article_id: 2026-05-18-california-jury-rejects-elon-musk-s-lawsuit-against-opena
 title: California jury rejects Elon Musk's lawsuit against OpenAI in under two hours
 date: '2026-05-18'
 source: KYMA · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://kyma.com/news/california-news/2026/05/18/federal-jury-says-elon-musk-waited-too-long-to-sue-openai/
+url_canonical: https://kyma.com/news/california-news/2026/05/18/federal-jury-says-elon-musk-waited-too-long-to-sue-openai/
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 6bbd7e9225038018799af7255f4134b2030e0d878bb498ccdca1ccf25b126294
 normalized_title_hash: 4b5f347b62f3baba
-canonical_url_hash: ''
+canonical_url_hash: 6dfffc2163a5b746
 tags:
 - Breaking
 entities:

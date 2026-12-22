@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-07-nvidia-s-100b-dealmaking-engine-moves-toward-robots-self-dri
 - 2026-07-27-nvidia-s-reported-750b-deal-pipeline-revives-circular-financ
-- 2026-08-11-nvidia-developing-nemotron-4-a-1-trillion-parameter-open-mod
+- 2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening
 embedding_id: 2026-10-07-nvidia-s-ai-dealmaking-expands-from-chips-into-the-model-and
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Information reported that Nvidia explored an OpenRouter bid before Stripe pr
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-07-nvidia-s-100b-dealmaking-engine-moves-toward-robots-self-dri]] · [[2026-07-27-nvidia-s-reported-750b-deal-pipeline-revives-circular-financ]] · [[2026-08-11-nvidia-developing-nemotron-4-a-1-trillion-parameter-open-mod]]
+**Related:** [[2026-10-07-nvidia-s-100b-dealmaking-engine-moves-toward-robots-self-dri]] · [[2026-07-27-nvidia-s-reported-750b-deal-pipeline-revives-circular-financ]] · [[2026-05-10-signs-nvidia-s-ai-chip-dominance-is-gradually-weakening]]
 <!-- graph:end -->

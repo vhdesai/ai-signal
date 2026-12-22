@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-13-nvidia-s-china-ai-chip-share-falls-as-huawei-gains
+- 2026-10-15-nvidia-s-china-ai-market-share-falls-to-34-as-huawei-gains
 - 2026-06-30-the-ap-reports-that-chinese-chipmakers-led-by-huawei-have-ov
 - 2026-08-10-chinese-ai-labs-still-train-on-nvidia-switching-to-huawei-si
 embedding_id: 2026-08-10-nvidia-falls-3-1-as-washington-reviews-offshore-routes-to-ch
@@ -39,5 +40,5 @@ Nvidia shares dropped 3.1% to $217 as Washington signaled a review of how Chines
 
 **Entities:** [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-10-13-nvidia-s-china-ai-chip-share-falls-as-huawei-gains]] · [[2026-06-30-the-ap-reports-that-chinese-chipmakers-led-by-huawei-have-ov]] · [[2026-08-10-chinese-ai-labs-still-train-on-nvidia-switching-to-huawei-si]]
+**Related:** [[2026-10-13-nvidia-s-china-ai-chip-share-falls-as-huawei-gains]] · [[2026-10-15-nvidia-s-china-ai-market-share-falls-to-34-as-huawei-gains]] · [[2026-06-30-the-ap-reports-that-chinese-chipmakers-led-by-huawei-have-ov]] · [[2026-08-10-chinese-ai-labs-still-train-on-nvidia-switching-to-huawei-si]]
 <!-- graph:end -->

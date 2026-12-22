@@ -24,10 +24,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-09-november-9-2026-dealbook
 - 2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls
 - 2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i
-- 2026-11-08-november-9-2026-wall-street-journal-wsj-politics
+- 2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an
 - 2026-11-12-the-nvidia-china-fallout-widens-huang-will-testify-democrats
 embedding_id: 2026-11-11-the-huang-scandal-becomes-an-export-control-fight-as-nvidia
 event_name: ''
@@ -42,5 +41,5 @@ Lawmakers from both parties are demanding tighter chip-export restrictions after
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-11-09-november-9-2026-dealbook]] · [[2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls]] · [[2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i]] · [[2026-11-08-november-9-2026-wall-street-journal-wsj-politics]] · [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-testify-democrats]]
+**Related:** [[2026-11-09-spy-scandal-revives-push-for-tighter-nvidia-export-controls]] · [[2026-11-10-report-alice-huang-s-companies-routed-at-least-7-5-billion-i]] · [[2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-11-12-the-nvidia-china-fallout-widens-huang-will-testify-democrats]]
 <!-- graph:end -->

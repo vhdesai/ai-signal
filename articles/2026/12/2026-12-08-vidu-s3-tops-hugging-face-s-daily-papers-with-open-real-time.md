@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-04-hugging-face-daily-papers-world-models-gui-grounding-and-res
 - 2026-12-10-genspi-open-sources-vidu-s3-avatar-and-editing-models-for-re
+- 2026-10-10-vidu-q4-preview-makes-flagship-ai-video-creation-more-access
 - 2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl
 embedding_id: 2026-12-08-vidu-s3-tops-hugging-face-s-daily-papers-with-open-real-time
 event_name: ''
@@ -36,5 +37,5 @@ Tsinghua University and Shengshu Technology released Vidu S3, a family of models
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-04-hugging-face-daily-papers-world-models-gui-grounding-and-res]] · [[2026-12-10-genspi-open-sources-vidu-s3-avatar-and-editing-models-for-re]] · [[2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl]]
+**Related:** [[2026-12-04-hugging-face-daily-papers-world-models-gui-grounding-and-res]] · [[2026-12-10-genspi-open-sources-vidu-s3-avatar-and-editing-models-for-re]] · [[2026-10-10-vidu-q4-preview-makes-flagship-ai-video-creation-more-access]] · [[2026-05-11-hugging-face-daily-papers-30-new-submissions-including-googl]]
 <!-- graph:end -->

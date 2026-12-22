@@ -21,9 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-19-xnode-launches-cortx-sentinel-to-control-ai-agent-actions
+- 2026-10-19-microsoft-unveils-tools-to-monitor-and-corral-rogue-ai-agent
+- 2026-10-19-sumsub-expands-know-your-agent-for-ai-access-control
 - 2026-05-05-microsoft-ships-agent-365-ga-with-new-shadow-ai-discovery-co
-- 2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie
-- 2026-09-21-google-open-sources-ax-an-agentic-orchestrator-for-kubernete
 embedding_id: 2026-10-19-microsoft-xnode-and-sumsub-add-control-planes-for-rogue-agen
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Microsoft unveiled tools to monitor and contain rogue AI agents, extending its r
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-05-microsoft-ships-agent-365-ga-with-new-shadow-ai-discovery-co]] · [[2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie]] · [[2026-09-21-google-open-sources-ax-an-agentic-orchestrator-for-kubernete]]
+**Related:** [[2026-10-19-xnode-launches-cortx-sentinel-to-control-ai-agent-actions]] · [[2026-10-19-microsoft-unveils-tools-to-monitor-and-corral-rogue-ai-agent]] · [[2026-10-19-sumsub-expands-know-your-agent-for-ai-access-control]] · [[2026-05-05-microsoft-ships-agent-365-ga-with-new-shadow-ai-discovery-co]]
 <!-- graph:end -->

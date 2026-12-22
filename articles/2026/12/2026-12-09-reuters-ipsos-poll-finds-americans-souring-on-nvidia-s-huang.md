@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces
+- 2026-09-20-jensen-huang-publicly-rejects-doomsday-narratives-emerges-as
 - 2026-05-04-jensen-huang-pushes-back-on-dario-amodei-s-ai-doom-predictio
-- 2026-09-20-jensen-huang-puts-the-odds-of-ai-catastrophe-by-2030-at-0-an
-- 2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit
 embedding_id: 2026-12-09-reuters-ipsos-poll-finds-americans-souring-on-nvidia-s-huang
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A Reuters/Ipsos poll published Wednesday found that Americans have soured on Nvi
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-04-jensen-huang-pushes-back-on-dario-amodei-s-ai-doom-predictio]] · [[2026-09-20-jensen-huang-puts-the-odds-of-ai-catastrophe-by-2030-at-0-an]] · [[2026-05-15-breaking-nvidia-s-china-future-unclear-after-trump-xi-summit]]
+**Related:** [[2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces]] · [[2026-09-20-jensen-huang-publicly-rejects-doomsday-narratives-emerges-as]] · [[2026-05-04-jensen-huang-pushes-back-on-dario-amodei-s-ai-doom-predictio]]
 <!-- graph:end -->

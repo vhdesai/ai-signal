@@ -27,9 +27,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-12-google-s-gemini-4-hydrogen-becomes-the-fast-default-for-sear
 - 2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f
+- 2026-11-12-google-launches-gemini-4-hydrogen-replacing-3-8-flash-across
 - 2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score
-- 2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for
-- 2026-11-13-perplexity-open-sources-decider-v1-3-small-models-that-retur
 embedding_id: 2026-11-12-google-makes-gemini-4-hydrogen-the-fast-default-as-perplexit
 event_name: ''
 ---
@@ -43,5 +42,5 @@ Google released Gemini 4 Hydrogen immediately rather than in stages, replacing G
 
 **Entities:** [[Google]] · [[Perplexity]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-12-google-s-gemini-4-hydrogen-becomes-the-fast-default-for-sear]] · [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]] · [[2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score]] · [[2026-11-11-google-s-gemini-decision-1-adds-a-low-cost-scoring-layer-for]] · [[2026-11-13-perplexity-open-sources-decider-v1-3-small-models-that-retur]]
+**Related:** [[2026-11-12-google-s-gemini-4-hydrogen-becomes-the-fast-default-for-sear]] · [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]] · [[2026-11-12-google-launches-gemini-4-hydrogen-replacing-3-8-flash-across]] · [[2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score]]
 <!-- graph:end -->

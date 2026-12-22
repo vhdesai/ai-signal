@@ -25,10 +25,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-apple-weighs-a-dedicated-app-store-for-ai-agents-as-siri-goe
 - 2026-09-12-meta-s-muse-agent-climbs-to-no-2-on-the-us-app-store
-- 2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si
-- 2026-12-06-apple-has-discussed-an-app-store-for-ai-agents
-- 2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions
+- 2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union
 embedding_id: 2026-12-06-agent-platforms-jostle-apple-weighs-an-app-store-for-agents
 event_name: ''
 ---
@@ -42,5 +41,5 @@ Bloomberg's Mark Gurman reports Apple has discussed an App Store for AI agents i
 
 **Entities:** [[Apple]] · [[Meta]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-12-meta-s-muse-agent-climbs-to-no-2-on-the-us-app-store]] · [[2026-12-06-apple-reportedly-weighing-an-app-store-for-ai-agents-that-si]] · [[2026-12-06-apple-has-discussed-an-app-store-for-ai-agents]] · [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]]
+**Related:** [[2026-12-07-apple-weighs-a-dedicated-app-store-for-ai-agents-as-siri-goe]] · [[2026-09-12-meta-s-muse-agent-climbs-to-no-2-on-the-us-app-store]] · [[2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union]]
 <!-- graph:end -->

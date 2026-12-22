@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-funding-roundup-viktor-hits-2b-inco-ai-and-photonic-chip-sta
 - 2026-09-01-indian-ai-chip-startup-agrani-labs-raising-50m-at-up-to-200m
 - 2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation
 - 2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records
@@ -35,5 +36,5 @@ Composio is in talks with Union Square Ventures to raise around $50 million at a
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-01-indian-ai-chip-startup-agrani-labs-raising-50m-at-up-to-200m]] · [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]] · [[2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records]]
+**Related:** [[2026-12-07-funding-roundup-viktor-hits-2b-inco-ai-and-photonic-chip-sta]] · [[2026-09-01-indian-ai-chip-startup-agrani-labs-raising-50m-at-up-to-200m]] · [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]] · [[2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records]]
 <!-- graph:end -->

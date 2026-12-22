@@ -20,6 +20,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-13-ai-speech-analysis-everyday-ums-pauses-and-word-finding-diff
+- 2026-10-11-neuroscience-ai-research-maps-how-the-brain-processes-spoken
 - 2026-09-06-psychiatry-debates-whether-ai-psychosis-is-a-distinct-diagno
 embedding_id: 2026-09-12-ai-could-help-clinicians-detect-schizophrenia-earlier-from-s
 event_name: ''
@@ -33,5 +34,5 @@ Scientific American reported on research using AI to analyze speech patterns, pa
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-13-ai-speech-analysis-everyday-ums-pauses-and-word-finding-diff]] · [[2026-09-06-psychiatry-debates-whether-ai-psychosis-is-a-distinct-diagno]]
+**Related:** [[2026-05-13-ai-speech-analysis-everyday-ums-pauses-and-word-finding-diff]] · [[2026-10-11-neuroscience-ai-research-maps-how-the-brain-processes-spoken]] · [[2026-09-06-psychiatry-debates-whether-ai-psychosis-is-a-distinct-diagno]]
 <!-- graph:end -->

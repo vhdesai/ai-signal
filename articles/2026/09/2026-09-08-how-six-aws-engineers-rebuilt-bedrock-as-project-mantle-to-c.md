@@ -21,10 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
 - 2026-08-31-aws-broadens-bedrock-model-roster-with-anthropic-meta-and-op
 - 2026-08-03-6-aws-embeds-vibe-coding-startup-superblocks-inside-private
 - 2026-12-08-aws-adds-free-ai-cost-governance-to-billing-console-covering
-- 2026-09-28-xai-s-grok-4-7-arrives-on-amazon-bedrock-with-a-500k-context
+- 2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed
 embedding_id: 2026-09-08-how-six-aws-engineers-rebuilt-bedrock-as-project-mantle-to-c
 event_name: ''
 ---
@@ -38,5 +39,5 @@ The Information details how AWS engineering leader Anthony Liguori and five othe
 
 **Entities:** [[Amazon]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-31-aws-broadens-bedrock-model-roster-with-anthropic-meta-and-op]] · [[2026-08-03-6-aws-embeds-vibe-coding-startup-superblocks-inside-private]] · [[2026-12-08-aws-adds-free-ai-cost-governance-to-billing-console-covering]] · [[2026-09-28-xai-s-grok-4-7-arrives-on-amazon-bedrock-with-a-500k-context]]
+**Related:** [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-08-31-aws-broadens-bedrock-model-roster-with-anthropic-meta-and-op]] · [[2026-08-03-6-aws-embeds-vibe-coding-startup-superblocks-inside-private]] · [[2026-12-08-aws-adds-free-ai-cost-governance-to-billing-console-covering]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]]
 <!-- graph:end -->

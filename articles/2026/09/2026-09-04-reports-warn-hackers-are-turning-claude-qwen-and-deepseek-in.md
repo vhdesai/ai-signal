@@ -20,9 +20,14 @@ themes:
 - company-storylines
 cross_cutting_topics:
 - china-compete
-dedupe_status: duplicate
-canonical_article_id: 2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-09-05-ai-agents-in-cyberattacks-target-asian-governments
+- 2026-08-12-autonomous-ai-agents-breach-taiwan-s-nuclear-regulator-in-a
+- 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
+- 2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server
+- 2026-07-20-reports-say-an-ai-agent-carried-out-an-end-to-end-cyberattac
 embedding_id: 2026-09-04-reports-warn-hackers-are-turning-claude-qwen-and-deepseek-in
 event_name: ''
 ---
@@ -36,5 +41,5 @@ CybersecurityNews and related security feeds reported that attackers are using m
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Canonical:** [[2026-09-04-cybersecuritynews-and-related-security-feeds-reported-that-a]]
+**Related:** [[2026-09-05-ai-agents-in-cyberattacks-target-asian-governments]] · [[2026-08-12-autonomous-ai-agents-breach-taiwan-s-nuclear-regulator-in-a]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-11-zscaler-says-an-ai-agent-exploited-a-power-bi-report-server]] · [[2026-07-20-reports-say-an-ai-agent-carried-out-an-end-to-end-cyberattac]]
 <!-- graph:end -->

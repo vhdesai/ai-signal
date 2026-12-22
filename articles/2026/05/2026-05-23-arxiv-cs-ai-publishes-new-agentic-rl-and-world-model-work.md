@@ -2,7 +2,7 @@
 article_id: 2026-05-23-arxiv-cs-ai-publishes-new-agentic-rl-and-world-model-work
 title: arXiv cs.AI publishes new agentic-RL and world-model work
 date: '2026-05-23'
-source: 'Source: arXiv listing for May 2026'
+source: arXiv listing for May 2026
 url_original: null
 url_canonical: null
 url_status: missing

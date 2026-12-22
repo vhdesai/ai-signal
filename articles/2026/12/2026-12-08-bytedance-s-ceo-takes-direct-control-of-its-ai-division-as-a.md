@@ -25,10 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-bytedance-ceo-liang-rubo-takes-direct-control-of-seed-model
+- 2026-12-08-alibaba-consolidates-workplace-ai-into-a-new-enterprise-ai-u
 - 2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models
 - 2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending
-- 2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt
-- 2026-08-10-beijing-forces-bytedance-alibaba-and-tencent-to-pull-ai-comp
 embedding_id: 2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a
 event_name: ''
 ---
@@ -42,5 +41,5 @@ ByteDance CEO Rubo Liang is taking over as head of Seed, the company's AI unit, 
 
 **Entities:** [[Alibaba]] · [[ByteDance]] · [[DeepSeek]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-08-bytedance-ceo-liang-rubo-takes-direct-control-of-seed-model]] · [[2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models]] · [[2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending]] · [[2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt]] · [[2026-08-10-beijing-forces-bytedance-alibaba-and-tencent-to-pull-ai-comp]]
+**Related:** [[2026-12-08-bytedance-ceo-liang-rubo-takes-direct-control-of-seed-model]] · [[2026-12-08-alibaba-consolidates-workplace-ai-into-a-new-enterprise-ai-u]] · [[2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models]] · [[2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending]]
 <!-- graph:end -->

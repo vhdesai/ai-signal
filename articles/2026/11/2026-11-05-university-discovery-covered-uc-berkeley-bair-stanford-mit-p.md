@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-11-06-search-index-checks-universities-all-11-requested-news-ecosy
 - 2026-11-06-additional-site-grouped-searches-cerebras-oracle-ibm-bair-pu
 - 2026-05-14-mit-vs-stanford-vs-georgia-tech-ai-admissions-policies-compa
-- 2026-07-04-no-confirmed-items-from-the-monitored-universities-and-lab-b
+- 2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra
 embedding_id: 2026-11-05-university-discovery-covered-uc-berkeley-bair-stanford-mit-p
 event_name: ''
 ---
@@ -37,5 +37,5 @@ University discovery covered UC Berkeley/BAIR, Stanford, MIT, Purdue, Georgia Te
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-31-university-coverage-uc-berkeley-stanford-mit-purdue-georgia]] · [[2026-11-06-search-index-checks-universities-all-11-requested-news-ecosy]] · [[2026-11-06-additional-site-grouped-searches-cerebras-oracle-ibm-bair-pu]] · [[2026-05-14-mit-vs-stanford-vs-georgia-tech-ai-admissions-policies-compa]] · [[2026-07-04-no-confirmed-items-from-the-monitored-universities-and-lab-b]]
+**Related:** [[2026-10-31-university-coverage-uc-berkeley-stanford-mit-purdue-georgia]] · [[2026-11-06-search-index-checks-universities-all-11-requested-news-ecosy]] · [[2026-11-06-additional-site-grouped-searches-cerebras-oracle-ibm-bair-pu]] · [[2026-05-14-mit-vs-stanford-vs-georgia-tech-ai-admissions-policies-compa]] · [[2026-05-28-cmu-and-ucsd-lead-2026-us-ai-faculty-output-per-updated-csra]]
 <!-- graph:end -->

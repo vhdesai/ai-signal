@@ -29,7 +29,6 @@ canonical_article_id: 2026-09-11-nvidia-in-talks-to-invest-up-to-10b-as-anchor-i
 related_article_ids:
 - 2026-09-11-reuters-nvidia-in-talks-to-invest-up-to-10b-in-anthropic-s-i
 - 2026-09-12-nvidia-weighing-a-10b-anchor-investment-in-an-anthropic-ipo
-- 2026-09-13-nvidia-weighs-up-to-10b-as-anchor-investor-in-anthropic-s-2t
 embedding_id: 2026-09-11-nvidia-in-talks-to-invest-up-to-10b-in-anthropic-s-ipo
 event_name: ''
 ---
@@ -44,5 +43,5 @@ Reuters and The Information report NVIDIA is discussing an anchor commitment of 
 **Entities:** [[Anthropic]] · [[Mistral]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]] · [[Infrastructure Investments]]
 **Canonical:** [[2026-09-11-nvidia-in-talks-to-invest-up-to-10b-as-anchor-investor-in-an]]
-**Related:** [[2026-09-11-reuters-nvidia-in-talks-to-invest-up-to-10b-in-anthropic-s-i]] · [[2026-09-12-nvidia-weighing-a-10b-anchor-investment-in-an-anthropic-ipo]] · [[2026-09-13-nvidia-weighs-up-to-10b-as-anchor-investor-in-anthropic-s-2t]]
+**Related:** [[2026-09-11-reuters-nvidia-in-talks-to-invest-up-to-10b-in-anthropic-s-i]] · [[2026-09-12-nvidia-weighing-a-10b-anchor-investment-in-an-anthropic-ipo]]
 <!-- graph:end -->

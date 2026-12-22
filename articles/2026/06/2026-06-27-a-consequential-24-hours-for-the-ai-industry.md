@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-06-27-daily-ai-news-digest-june-27-2026
-- 2026-08-11-daily-ai-news-digest-august-11-2026
-- 2026-06-29-daily-ai-news-digest-june-29-2026
-- 2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c
-- 2026-08-04-wednesday-august-5-2026-prepared-for-senior-technology-leade
+- 2026-06-29-the-dominant-thread-over-the-last-24-48-hours-was-the-state
+- 2026-08-13-openai-and-anthropic-in-price-war-as-chinese-ai-rivals-gain
+- 2026-10-06-subject-daily-ai-news-digest-october-6-2026
+- 2026-04-20-model-cadence-tightening-anthropic-openai-and-xai-all-pushed
+- 2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i
 embedding_id: 2026-06-27-a-consequential-24-hours-for-the-ai-industry
 event_name: ''
 ---
@@ -40,5 +40,5 @@ A consequential 24 hours for the AI industry. OpenAI previewed its GPT‑5.6 "So
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]]
-**Related:** [[2026-06-27-daily-ai-news-digest-june-27-2026]] · [[2026-08-11-daily-ai-news-digest-august-11-2026]] · [[2026-06-29-daily-ai-news-digest-june-29-2026]] · [[2026-06-29-washington-tightens-its-grip-on-frontier-ai-as-the-compute-c]] · [[2026-08-04-wednesday-august-5-2026-prepared-for-senior-technology-leade]]
+**Related:** [[2026-06-29-the-dominant-thread-over-the-last-24-48-hours-was-the-state]] · [[2026-08-13-openai-and-anthropic-in-price-war-as-chinese-ai-rivals-gain]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]] · [[2026-04-20-model-cadence-tightening-anthropic-openai-and-xai-all-pushed]] · [[2026-05-17-sunday-may-17-2026-pacific-time-today-s-big-picture-the-ai-i]]
 <!-- graph:end -->

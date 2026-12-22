@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi
 - 2026-12-13-marktechpost-breaks-down-alphafold-kinome-deepmind-s-model-f
 - 2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele
-- 2026-09-24-alphafold-database-adds-predicted-protein-complexes-for-more
 embedding_id: 2026-12-13-google-deepmind-s-alphafold-kinome-maps-154-million-kinase-p
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Built on AlphaFold 3 with the Francis Crick Institute and EMBL-EBI, the model pr
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi]] · [[2026-12-13-marktechpost-breaks-down-alphafold-kinome-deepmind-s-model-f]] · [[2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele]] · [[2026-09-24-alphafold-database-adds-predicted-protein-complexes-for-more]]
+**Related:** [[2026-12-10-google-deepmind-s-alphafold-kinome-releases-more-than-150-mi]] · [[2026-12-13-marktechpost-breaks-down-alphafold-kinome-deepmind-s-model-f]] · [[2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele]]
 <!-- graph:end -->

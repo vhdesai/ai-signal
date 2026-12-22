@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-20-microsoft-s-studentsim-simulated-learners-let-ai-tutors-trai
 - 2026-09-24-studentbench-ai-tutoring-matches-human-tutoring-on-gre-learn
 - 2026-09-23-studentbench-finds-ai-and-human-tutoring-produce-equivalent
-- 2026-09-13-two-year-randomized-classroom-study-banning-ai-leaves-studen
+- 2026-11-09-stanford-review-of-52-studies-how-students-use-ai-determines
 embedding_id: 2026-09-20-microsoft-s-studentsim-realistic-simulated-learners-let-ai-t
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Microsoft Research and the University of Illinois built StudentSim, which replic
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-20-microsoft-s-studentsim-simulated-learners-let-ai-tutors-trai]] · [[2026-09-24-studentbench-ai-tutoring-matches-human-tutoring-on-gre-learn]] · [[2026-09-23-studentbench-finds-ai-and-human-tutoring-produce-equivalent]] · [[2026-09-13-two-year-randomized-classroom-study-banning-ai-leaves-studen]]
+**Related:** [[2026-09-20-microsoft-s-studentsim-simulated-learners-let-ai-tutors-trai]] · [[2026-09-24-studentbench-ai-tutoring-matches-human-tutoring-on-gre-learn]] · [[2026-09-23-studentbench-finds-ai-and-human-tutoring-produce-equivalent]] · [[2026-11-09-stanford-review-of-52-studies-how-students-use-ai-determines]]
 <!-- graph:end -->

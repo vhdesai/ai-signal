@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-07-26-bair-proposes-abbel-for-long-horizon-belief-state-management
 - 2026-08-24-arxiv-agentweave-routing-before-reasoning-for-efficient-func
 - 2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar
+- 2026-05-26-uc-berkeley-bair-posts-work-on-verifier-models-for-agentic-c
 - 2026-07-11-choosing-the-right-ai-agent-memory-strategy-a-decision-tree
-- 2026-07-08-co-lmlm-continuous-query-limited-memory-language-models
 embedding_id: 2026-07-26-abbel-belief-state-memory-for-llm-agents
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Berkeley AI Research introduced ABBEL, a framework that isolates and supervises 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-07-26-bair-proposes-abbel-for-long-horizon-belief-state-management]] · [[2026-08-24-arxiv-agentweave-routing-before-reasoning-for-efficient-func]] · [[2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar]] · [[2026-07-11-choosing-the-right-ai-agent-memory-strategy-a-decision-tree]] · [[2026-07-08-co-lmlm-continuous-query-limited-memory-language-models]]
+**Related:** [[2026-07-26-bair-proposes-abbel-for-long-horizon-belief-state-management]] · [[2026-08-24-arxiv-agentweave-routing-before-reasoning-for-efficient-func]] · [[2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar]] · [[2026-05-26-uc-berkeley-bair-posts-work-on-verifier-models-for-agentic-c]] · [[2026-07-11-choosing-the-right-ai-agent-memory-strategy-a-decision-tree]]
 <!-- graph:end -->

@@ -21,10 +21,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-19-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at-0-15
+- 2026-10-19-hot-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at
 - 2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier
 - 2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-card
-- 2026-10-19-minimax-launch-vendor-claims-minimax-positions-m3-1-flash-ar
+- 2026-12-18-mistral-5-nano-and-flash-built-with-nvidia-are-now-the-top-o
 embedding_id: 2026-10-19-minimax-m3-1-flash-sharpens-china-s-low-cost-model-competiti
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Decoder reports that MiniMax M3.1 Flash scored 42 on the Artificial Analysis
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-19-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at-0-15]] · [[2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier]] · [[2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-card]] · [[2026-10-19-minimax-launch-vendor-claims-minimax-positions-m3-1-flash-ar]]
+**Related:** [[2026-10-19-hot-minimax-launches-m3-1-flash-a-428b-moe-agentic-model-at]] · [[2026-06-01-minimax-releases-m3-an-open-weight-model-targeting-frontier]] · [[2026-09-27-minimax-ships-m3-1-flash-preview-inside-minimax-code-no-card]] · [[2026-12-18-mistral-5-nano-and-flash-built-with-nvidia-are-now-the-top-o]]
 <!-- graph:end -->

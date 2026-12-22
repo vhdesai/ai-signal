@@ -19,14 +19,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds
-- 2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate
-- 2026-05-27-think-before-you-speak-next-gen-llms-with-global-reasoning-a
-- 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
-- 2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability
+dedupe_status: duplicate
+canonical_article_id: 2026-10-02-mit-tech-review-don-t-be-fooled-llms-don-t-reason
+related_article_ids: []
 embedding_id: 2026-10-02-mit-technology-review-don-t-be-fooled-llms-don-t-reason
 event_name: ''
 ---
@@ -40,5 +35,5 @@ MIT Technology Review published a sharp, high-profile piece arguing that despite
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-mit-s-algopilot-lifts-llm-accuracy-34-as-georgia-tech-finds]] · [[2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate]] · [[2026-05-27-think-before-you-speak-next-gen-llms-with-global-reasoning-a]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]]
+**Canonical:** [[2026-10-02-mit-tech-review-don-t-be-fooled-llms-don-t-reason]]
 <!-- graph:end -->

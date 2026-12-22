@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex
 - 2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y
 - 2026-09-09-oracle-is-the-ai-hyperscaler-most-likely-to-blink-earnings-t
-- 2026-10-19-credit-stress-threatens-to-unwind-ai-bull-case-oracle-remain
-- 2026-07-28-hyperscalers-forecast-5-3-trillion-capex-through-2030-borrow
+- 2026-10-14-s-p-downgrade-leaves-oracle-financing-openai-s-bet-years-bef
+- 2026-10-15-ai-selloff-deepens-as-oracle-coreweave-credit-stress-hits-re
 embedding_id: 2026-12-12-ai-debt-boom-cools-hyperscaler-bond-sales-slow-and-oracle-de
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Hyperscaler bond issuance has slowed to a trickle since mid-November. Credit-def
 
 **Entities:** [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex]] · [[2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y]] · [[2026-09-09-oracle-is-the-ai-hyperscaler-most-likely-to-blink-earnings-t]] · [[2026-10-19-credit-stress-threatens-to-unwind-ai-bull-case-oracle-remain]] · [[2026-07-28-hyperscalers-forecast-5-3-trillion-capex-through-2030-borrow]]
+**Related:** [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex]] · [[2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y]] · [[2026-09-09-oracle-is-the-ai-hyperscaler-most-likely-to-blink-earnings-t]] · [[2026-10-14-s-p-downgrade-leaves-oracle-financing-openai-s-bet-years-bef]] · [[2026-10-15-ai-selloff-deepens-as-oracle-coreweave-credit-stress-hits-re]]
 <!-- graph:end -->

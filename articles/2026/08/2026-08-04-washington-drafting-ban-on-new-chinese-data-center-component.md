@@ -21,6 +21,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-10-microsoft-lobbies-trump-to-scrap-an-expected-ban-on-chinese
 - 2026-08-05-u-s-moves-to-ban-chinese-data-center-components
 - 2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device
 - 2026-09-11-fcc-s-finalized-transceiver-rule-lets-chinese-optical-vendor
@@ -37,5 +38,5 @@ The administration is drafting a ban on U.S. imports of new models of Chinese da
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-08-05-u-s-moves-to-ban-chinese-data-center-components]] · [[2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device]] · [[2026-09-11-fcc-s-finalized-transceiver-rule-lets-chinese-optical-vendor]] · [[2026-10-09-chinese-optical-chip-stocks-sell-off-on-fears-of-possible-us]]
+**Related:** [[2026-11-10-microsoft-lobbies-trump-to-scrap-an-expected-ban-on-chinese]] · [[2026-08-05-u-s-moves-to-ban-chinese-data-center-components]] · [[2026-08-04-trump-administration-mulls-ban-on-chinese-data-center-device]] · [[2026-09-11-fcc-s-finalized-transceiver-rule-lets-chinese-optical-vendor]] · [[2026-10-09-chinese-optical-chip-stocks-sell-off-on-fears-of-possible-us]]
 <!-- graph:end -->

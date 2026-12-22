@@ -24,8 +24,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-05-tencent-poaches-former-openai-researcher-as-new-ai-chief-tar
+- 2026-11-08-tencent-s-chief-ai-scientist-warns-ai-will-soon-master-biolo
 - 2026-07-30-lilian-weng-rejoins-openai-after-co-founding-thinking-machin
-- 2026-12-09-december-8-2026-the-information
 - 2026-07-29-thinking-machines-co-founder-lilian-weng-departs-rejoins-ope
 - 2026-08-26-openai-s-executive-exodus-widens-with-departure-of-data-cent
 embedding_id: 2026-06-05-tencent-poaches-former-openai-researcher-as-ai-chief-targets
@@ -41,5 +41,5 @@ Tencent appointed Yao Shunyu — a former OpenAI researcher — as AI chief with
 
 **Entities:** [[OpenAI]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-06-05-tencent-poaches-former-openai-researcher-as-new-ai-chief-tar]] · [[2026-07-30-lilian-weng-rejoins-openai-after-co-founding-thinking-machin]] · [[2026-12-09-december-8-2026-the-information]] · [[2026-07-29-thinking-machines-co-founder-lilian-weng-departs-rejoins-ope]] · [[2026-08-26-openai-s-executive-exodus-widens-with-departure-of-data-cent]]
+**Related:** [[2026-06-05-tencent-poaches-former-openai-researcher-as-new-ai-chief-tar]] · [[2026-11-08-tencent-s-chief-ai-scientist-warns-ai-will-soon-master-biolo]] · [[2026-07-30-lilian-weng-rejoins-openai-after-co-founding-thinking-machin]] · [[2026-07-29-thinking-machines-co-founder-lilian-weng-departs-rejoins-ope]] · [[2026-08-26-openai-s-executive-exodus-widens-with-departure-of-data-cent]]
 <!-- graph:end -->

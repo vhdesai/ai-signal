@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-05-mit-uses-battleship-to-show-small-models-can-out-question-la
 - 2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac
+- 2026-12-10-mit-harvard-and-mit-ibm-system-helps-llms-pick-the-best-prob
 - 2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl
 - 2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast
-- 2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou
 embedding_id: 2026-06-04-mit-uses-battleship-to-show-small-models-can-out-question-la
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT CSAIL and Harvard SEAS used Battleship as a testbed for agent inquiry under 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-05-mit-uses-battleship-to-show-small-models-can-out-question-la]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]] · [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]] · [[2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou]]
+**Related:** [[2026-06-05-mit-uses-battleship-to-show-small-models-can-out-question-la]] · [[2026-12-01-mit-csail-and-cmu-s-workspace-models-give-robots-fast-compac]] · [[2026-12-10-mit-harvard-and-mit-ibm-system-helps-llms-pick-the-best-prob]] · [[2026-12-10-mit-and-cmu-workspace-models-give-robots-faster-more-reliabl]] · [[2026-12-01-mit-and-carnegie-mellon-s-workspace-models-give-robots-fast]]
 <!-- graph:end -->

@@ -24,6 +24,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-25-wsj-flags-cyber-risk-narrative-around-a-chinese-ai-tool-link
 - 2026-05-26-cyber-leaders-brace-for-fragmented-ai-oversight
 - 2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white
 - 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
@@ -41,5 +42,5 @@ WSJ Pro Cybersecurity profiles Amazon's security chief discussing how the compan
 
 **Entities:** [[Amazon]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-26-cyber-leaders-brace-for-fragmented-ai-oversight]] · [[2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions]]
+**Related:** [[2026-10-25-wsj-flags-cyber-risk-narrative-around-a-chinese-ai-tool-link]] · [[2026-05-26-cyber-leaders-brace-for-fragmented-ai-oversight]] · [[2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-12-15-stanford-experts-lay-out-five-ai-and-cybersecurity-questions]]
 <!-- graph:end -->

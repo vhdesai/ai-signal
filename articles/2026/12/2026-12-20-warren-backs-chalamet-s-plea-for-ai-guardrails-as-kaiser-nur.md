@@ -27,8 +27,7 @@ related_article_ids:
 - 2026-12-20-calls-to-rein-in-ai-go-mainstream-as-chalamet-s-snl-plea-dra
 - 2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the
 - 2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o
-- 2026-12-20-seven-in-10-americans-fear-an-ai-caused-crisis-within-a-year
-- 2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate
+- 2026-12-20-public-alarm-grows-7-in-10-americans-fear-an-ai-caused-crisi
 embedding_id: 2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur
 event_name: ''
 ---
@@ -42,5 +41,5 @@ Senator Elizabeth Warren, who is set to chair the Senate Banking Committee in Ja
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-20-calls-to-rein-in-ai-go-mainstream-as-chalamet-s-snl-plea-dra]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o]] · [[2026-12-20-seven-in-10-americans-fear-an-ai-caused-crisis-within-a-year]] · [[2026-12-02-pressure-for-ai-rules-spreads-from-sacramento-to-the-senate]]
+**Related:** [[2026-12-20-calls-to-rein-in-ai-go-mainstream-as-chalamet-s-snl-plea-dra]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o]] · [[2026-12-20-public-alarm-grows-7-in-10-americans-fear-an-ai-caused-crisi]]
 <!-- graph:end -->

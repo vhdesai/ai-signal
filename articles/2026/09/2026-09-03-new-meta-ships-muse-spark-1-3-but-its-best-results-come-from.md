@@ -24,7 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-10-meta-enters-the-coding-model-race-with-muse-spark-1-1
-- 2026-09-03-meta-releases-muse-spark-1-3-as-agent-inference-economics-ti
+- 2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c
 - 2026-09-02-meta-releases-muse-spark-1-3-for-coding-and-long-horizon-age
 embedding_id: 2026-09-03-new-meta-ships-muse-spark-1-3-but-its-best-results-come-from
 event_name: ''
@@ -39,5 +39,5 @@ Meta rolled out Muse Spark 1.3 across Muse Code and the Meta Model API, claiming
 
 **Entities:** [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-07-10-meta-enters-the-coding-model-race-with-muse-spark-1-1]] · [[2026-09-03-meta-releases-muse-spark-1-3-as-agent-inference-economics-ti]] · [[2026-09-02-meta-releases-muse-spark-1-3-for-coding-and-long-horizon-age]]
+**Related:** [[2026-07-10-meta-enters-the-coding-model-race-with-muse-spark-1-1]] · [[2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c]] · [[2026-09-02-meta-releases-muse-spark-1-3-for-coding-and-long-horizon-age]]
 <!-- graph:end -->

@@ -4,14 +4,14 @@ title: 'Physical AI Milestone: Humanoid Robots from Schaeffler/Humanoid and RLWR
   Begin Factory Floor Deployments'
 date: '2026-05-14'
 source: AI News
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.artificialintelligence-news.com/news/physical-ai-humanoid-robots-factories/
+url_canonical: https://www.artificialintelligence-news.com/news/physical-ai-humanoid-robots-factories/
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: 3bfb71d8e6111f889bfd2ca206ef4fff9b3416e74f3e8809ffc2dfee08c3a15f
 normalized_title_hash: 47d2c3a11c4ed44a
-canonical_url_hash: ''
+canonical_url_hash: 1af04dfad5af19b7
 tags: []
 entities: []
 themes:

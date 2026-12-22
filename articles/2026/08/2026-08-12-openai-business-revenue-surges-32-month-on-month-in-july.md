@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu
 - 2026-08-14-openai-passes-40b-run-rate-as-revenue-chief-exits-ahead-of-e
 - 2026-08-14-openai-s-annualized-revenue-run-rate-tops-40-billion-ahead-o
 - 2026-08-14-openai-passes-40b-annualized-run-rate-as-revenue-chief-exits
-- 2026-08-14-openai-passes-40b-run-rate-enterprise-now-larger-than-consum
-- 2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo
+- 2026-11-11-openai-s-quarterly-revenue-reportedly-tops-10-billion-for-th
 embedding_id: 2026-08-12-openai-business-revenue-surges-32-month-on-month-in-july
 event_name: ''
 ---
@@ -41,5 +41,5 @@ OpenAI’s run-rate revenue from business customers increased 32% month-on-month
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-14-openai-passes-40b-run-rate-as-revenue-chief-exits-ahead-of-e]] · [[2026-08-14-openai-s-annualized-revenue-run-rate-tops-40-billion-ahead-o]] · [[2026-08-14-openai-passes-40b-annualized-run-rate-as-revenue-chief-exits]] · [[2026-08-14-openai-passes-40b-run-rate-enterprise-now-larger-than-consum]] · [[2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo]]
+**Related:** [[2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu]] · [[2026-08-14-openai-passes-40b-run-rate-as-revenue-chief-exits-ahead-of-e]] · [[2026-08-14-openai-s-annualized-revenue-run-rate-tops-40-billion-ahead-o]] · [[2026-08-14-openai-passes-40b-annualized-run-rate-as-revenue-chief-exits]] · [[2026-11-11-openai-s-quarterly-revenue-reportedly-tops-10-billion-for-th]]
 <!-- graph:end -->

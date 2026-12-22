@@ -20,14 +20,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-18-november-17-2026-microsoft-ai
-- 2026-11-17-microsoft-expands-mai-lineup-and-previews-licensed-weights
-- 2026-11-18-microsoft-adds-mai-code-2-and-code-2-flash-to-the-coding-mod
-- 2026-07-07-microsoft-begins-swapping-openai-and-anthropic-for-in-house
-- 2026-05-10-hotmicrosoft-releases-mai-transcribe-1-mai-voice-1-and-mai-i
+dedupe_status: duplicate
+canonical_article_id: 2026-11-17-microsoft-launches-mai-code-2-and-licenses-model-weights-at
+related_article_ids: []
 embedding_id: 2026-11-17-microsoft-launches-mai-code-2-and-offers-licensed-model-weig
 event_name: ''
 ---
@@ -41,5 +36,5 @@ At Ignite, Microsoft introduced new MAI models for coding, image editing, transc
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-18-november-17-2026-microsoft-ai]] · [[2026-11-17-microsoft-expands-mai-lineup-and-previews-licensed-weights]] · [[2026-11-18-microsoft-adds-mai-code-2-and-code-2-flash-to-the-coding-mod]] · [[2026-07-07-microsoft-begins-swapping-openai-and-anthropic-for-in-house]] · [[2026-05-10-hotmicrosoft-releases-mai-transcribe-1-mai-voice-1-and-mai-i]]
+**Canonical:** [[2026-11-17-microsoft-launches-mai-code-2-and-licenses-model-weights-at]]
 <!-- graph:end -->

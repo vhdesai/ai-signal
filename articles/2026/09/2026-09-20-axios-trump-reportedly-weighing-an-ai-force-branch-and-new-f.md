@@ -19,7 +19,7 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-20-axios-reports-the-trump-administration-is-considering-standi
+canonical_article_id: 2026-09-20-axios-trump-reportedly-considering-an-ai-force-branch-and-ne
 related_article_ids: []
 embedding_id: 2026-09-20-axios-trump-reportedly-weighing-an-ai-force-branch-and-new-f
 event_name: ''
@@ -34,5 +34,5 @@ Axios reports the Trump administration is considering standing up an "AI Force" 
 
 **Entities:** [[Palantir]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-09-20-axios-reports-the-trump-administration-is-considering-standi]]
+**Canonical:** [[2026-09-20-axios-trump-reportedly-considering-an-ai-force-branch-and-ne]]
 <!-- graph:end -->

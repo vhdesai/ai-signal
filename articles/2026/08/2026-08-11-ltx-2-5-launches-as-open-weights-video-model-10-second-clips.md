@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-12_075416_Inbox_Fw Daily AI News Digest - August
   12, 2026.md
-content_hash: 733c71b14749524ea33826982bcf0e795540f5fc8fb5c04d53a14ec41297c734
+content_hash: ee679c1139a45b84430088fbfe460a33ad01060720f274687d87d50479bbba1c
 normalized_title_hash: d8da4939bbd7064e
 canonical_url_hash: ''
 tags: []
@@ -27,7 +27,7 @@ event_name: ''
 
 # LTX-2.5 Launches as Open-Weights Video Model — 10-Second Clips in 6.8s
 
-An Nvidia-accelerated open-weights video model producing 10-second clips from an image in ~6.8 seconds, with day-one ComfyUI support. Open weights mean iteration runs on owned hardware with no per-generation billing — materially changing creative experimentation economics for media and marketing teams with IP constraints. VentureBeat AI Safety & Policy BREAKING POLICY
+An Nvidia-accelerated open-weights video model producing 10-second clips from an image in ~6.8 seconds, with day-one ComfyUI support. Open weights mean iteration runs on owned hardware with no per-generation billing — materially changing creative experimentation economics for media and marketing teams with IP constraints. VentureBeat AI Safety & Policy POLICY
 
 <!-- graph:start -->
 ## Connections

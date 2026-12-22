@@ -21,9 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-02-timesfm-2-5-update-highlights-end-to-end-forecasting-workflo
+- 2026-12-07-ai2-releases-vernier-an-open-model-for-100-meter-weather-for
 - 2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re
-- 2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up
-- 2026-11-09-november-9-2026-nvidia-blog
 - 2026-11-12-new-research-could-lead-to-faster-trustworthy-ai-models-for
 embedding_id: 2026-08-29-nvidia-earth2studio-tutorial-shows-custom-ensemble-forecasti
 event_name: ''
@@ -38,5 +37,5 @@ MarkTechPost published a technical workflow for building batched ensemble weathe
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-08-02-timesfm-2-5-update-highlights-end-to-end-forecasting-workflo]] · [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re]] · [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-move-up]] · [[2026-11-09-november-9-2026-nvidia-blog]] · [[2026-11-12-new-research-could-lead-to-faster-trustworthy-ai-models-for]]
+**Related:** [[2026-08-02-timesfm-2-5-update-highlights-end-to-end-forecasting-workflo]] · [[2026-12-07-ai2-releases-vernier-an-open-model-for-100-meter-weather-for]] · [[2026-11-09-nvidia-opens-gr00t-2-as-robot-data-suppliers-race-to-stay-re]] · [[2026-11-12-new-research-could-lead-to-faster-trustworthy-ai-models-for]]
 <!-- graph:end -->

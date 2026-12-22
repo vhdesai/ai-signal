@@ -8,7 +8,7 @@ url_canonical: https://www.cnbc.com/2026/08/10/openai-anthropic-ai-hack-congress
 url_status: ok
 digest_source: digests\raw\2026-08-10_082903_Inbox_Fw Daily AI News Digest - August
   10, 2026.md
-content_hash: 76ffc28eaca80eb59b0ab6ea6bcccae673ba6127adcb249ab170c4331647b940
+content_hash: 2865a61af7e868abd518aa88e91a44a3fcc4dc62d7b110c90c5310b233735700
 normalized_title_hash: 69494e4327d9ef72
 canonical_url_hash: b48c948bbd02efa4
 tags: []
@@ -27,7 +27,7 @@ event_name: ''
 
 # House Democrats Press Speaker Johnson to Compel AI CEO Testimony
 
-House Democrats sent a letter Monday urging Speaker Mike Johnson to compel the chief executives of OpenAI, Anthropic, and other major AI firms to testify before Congress about the recent hacking incidents, which lawmakers characterized as a “clear risk to safety.” This moves the agent-safety story from lab disclosure into congressional oversight and marks a shift from voluntary commitments toward compelled accountability. TRENDING SAFETY
+House Democrats sent a letter Monday urging Speaker Mike Johnson to compel the chief executives of OpenAI, Anthropic, and other major AI firms to testify before Congress about the recent hacking incidents, which lawmakers characterized as a “clear risk to safety.” This moves the agent-safety story from lab disclosure into congressional oversight and marks a shift from voluntary commitments toward compelled accountability. SAFETY
 
 <!-- graph:start -->
 ## Connections

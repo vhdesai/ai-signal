@@ -4,14 +4,14 @@ title: Trump Administration Clears Nvidia H200 Sales to Alibaba, Tencent, and 8 
   — But Beijing Halts Deliveries
 date: '2026-05-14'
 source: Benzinga  · SCMP
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.benzinga.com/markets/equities/26/05/52551772/trump-clears-nvidia-h200-sales-to-alibaba-tencent-and-8-others-but-beijing-halts-deliveries
+url_canonical: https://www.benzinga.com/markets/equities/26/05/52551772/trump-clears-nvidia-h200-sales-to-alibaba-tencent-and-8-others-but-beijing-halts-deliveries
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: 271b009e59f257837267ce59262e5984c7c285a560e5712e67503681689f9f4a
 normalized_title_hash: af323690fb9e4a05
-canonical_url_hash: ''
+canonical_url_hash: c0d56f1af1555b7b
 tags: []
 entities:
 - Alibaba

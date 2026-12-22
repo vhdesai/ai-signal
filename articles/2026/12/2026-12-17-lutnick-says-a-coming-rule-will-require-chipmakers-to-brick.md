@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg
+- 2026-12-18-after-the-lutnick-hearing-a-kill-switch-rule-for-chips-deeps
+- 2026-12-14-chip-export-pressure-builds-before-wednesday-s-lutnick-heari
 - 2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c
 - 2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim
-- 2026-10-02-us-arrests-man-for-smuggling-nvidia-chips-to-china-bloomberg
-- 2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p
 embedding_id: 2026-12-17-lutnick-says-a-coming-rule-will-require-chipmakers-to-brick
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Commerce Secretary Howard Lutnick said all chipmakers will soon have to track ex
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg]] · [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c]] · [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim]] · [[2026-10-02-us-arrests-man-for-smuggling-nvidia-chips-to-china-bloomberg]] · [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p]]
+**Related:** [[2026-12-17-lutnick-says-commerce-is-drafting-a-rule-to-make-chips-smugg]] · [[2026-12-18-after-the-lutnick-hearing-a-kill-switch-rule-for-chips-deeps]] · [[2026-12-14-chip-export-pressure-builds-before-wednesday-s-lutnick-heari]] · [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c]] · [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim]]
 <!-- graph:end -->

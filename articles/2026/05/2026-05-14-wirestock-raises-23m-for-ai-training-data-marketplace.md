@@ -3,14 +3,14 @@ article_id: 2026-05-14-wirestock-raises-23m-for-ai-training-data-marketplace
 title: Wirestock Raises $23M for AI Training Data Marketplace
 date: '2026-05-14'
 source: TechCrunch
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/
+url_canonical: https://techcrunch.com/
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: 35c43e11da5f4d6294397c61108d1ac2addbed6d2ea82e994b4b3b94691cfa2a
 normalized_title_hash: 607fe3b61b361323
-canonical_url_hash: ''
+canonical_url_hash: b2f30b8ca0dd850e
 tags: []
 entities: []
 themes:

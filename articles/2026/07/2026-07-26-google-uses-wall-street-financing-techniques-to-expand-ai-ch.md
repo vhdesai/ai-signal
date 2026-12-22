@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-07-13-wall-street-develops-new-financing-structures-for-ai-buildou
 - 2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom
 - 2026-09-05-broadcom-ai-revenue-soars-but-investor-expectations-keep-ris
-- 2026-10-09-oracle-broadcom-and-spacex-seek-large-debt-packages-to-fund
+- 2026-10-09-business-insider-wall-street-is-inventing-a-new-financial-sy
 embedding_id: 2026-07-26-google-uses-wall-street-financing-techniques-to-expand-ai-ch
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The Information reports that Google is using more sophisticated financing struct
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-13-wall-street-develops-new-financing-structures-for-ai-buildou]] · [[2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom]] · [[2026-09-05-broadcom-ai-revenue-soars-but-investor-expectations-keep-ris]] · [[2026-10-09-oracle-broadcom-and-spacex-seek-large-debt-packages-to-fund]]
+**Related:** [[2026-07-13-wall-street-develops-new-financing-structures-for-ai-buildou]] · [[2026-08-07-big-tech-is-borrowing-its-way-through-the-ai-boom]] · [[2026-09-05-broadcom-ai-revenue-soars-but-investor-expectations-keep-ris]] · [[2026-10-09-business-insider-wall-street-is-inventing-a-new-financial-sy]]
 <!-- graph:end -->

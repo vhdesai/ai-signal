@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v
 - 2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c
 - 2026-12-10-adobe-brings-photoshop-express-lightroom-and-acrobat-to-meta
-- 2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete
 embedding_id: 2026-12-08-adobe-acquires-seattle-ai-memory-startup-liminary
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Adobe acquired Liminary, a Seattle startup spun out of Madrona Venture Labs that
 
 **Entities:** [[Adobe]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c]] · [[2026-12-10-adobe-brings-photoshop-express-lightroom-and-acrobat-to-meta]] · [[2026-11-10-adobe-opens-creative-cloud-to-chatbots-via-mcp-as-apple-mete]]
+**Related:** [[2026-11-09-app-vendors-adapt-to-assistants-adobe-opens-creative-cloud-v]] · [[2026-11-10-adobe-goes-agentic-at-max-and-ships-a-local-mcp-server-for-c]] · [[2026-12-10-adobe-brings-photoshop-express-lightroom-and-acrobat-to-meta]]
 <!-- graph:end -->

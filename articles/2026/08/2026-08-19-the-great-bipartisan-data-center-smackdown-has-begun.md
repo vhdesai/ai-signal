@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow
 - 2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat
+- 2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli
 embedding_id: 2026-08-19-the-great-bipartisan-data-center-smackdown-has-begun
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Pennsylvania Gov. Shapiro signed an executive order enabling the state to block 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow]] · [[2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat]]
+**Related:** [[2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow]] · [[2026-07-14-new-york-becomes-first-state-to-halt-approvals-for-large-dat]] · [[2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli]]
 <!-- graph:end -->

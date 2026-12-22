@@ -24,10 +24,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces
 - 2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f
+- 2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi
 - 2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an
 - 2026-12-11-commerce-officials-say-huang-s-clout-with-trump-slowed-nvidi
-- 2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america
 embedding_id: 2026-11-09-trump-says-fbi-is-looking-into-huang-matter-as-nvidia-shares
 event_name: ''
 ---
@@ -41,5 +42,5 @@ At a Monday press conference, Trump defended Jensen Huang as "a very honorable m
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]] · [[2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-12-11-commerce-officials-say-huang-s-clout-with-trump-slowed-nvidi]] · [[2026-11-29-huang-faces-congress-this-week-as-polling-shows-most-america]]
+**Related:** [[2026-11-10-trump-says-fbi-is-looking-into-jensen-huang-as-nvidia-faces]] · [[2026-11-09-nvidia-s-crisis-turns-legal-and-political-fbi-interest-the-f]] · [[2026-11-08-nvidia-board-opens-probe-after-jensen-huang-admits-affair-wi]] · [[2026-11-09-nvidia-s-board-opens-an-independent-probe-of-jensen-huang-an]] · [[2026-12-11-commerce-officials-say-huang-s-clout-with-trump-slowed-nvidi]]
 <!-- graph:end -->

@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene
-- 2026-12-04-december-5-2026-the-decoder
 - 2026-07-20-youtube-clarifies-monetization-rules-for-ai-generated-and-lo
 - 2026-07-21-deezer-says-more-than-half-of-daily-uploads-are-ai-generated
 - 2026-05-27-hot-youtube-to-automatically-label-ai-generated-videos
+- 2026-07-13-record-companies-push-streaming-platforms-to-label-ai-genera
 embedding_id: 2026-12-05-youtube-cuts-fully-ai-generated-music-out-of-subscription-ro
 event_name: ''
 ---
@@ -37,5 +37,5 @@ YouTube is excluding tracks that are entirely AI-generated from the subscription
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene]] · [[2026-12-04-december-5-2026-the-decoder]] · [[2026-07-20-youtube-clarifies-monetization-rules-for-ai-generated-and-lo]] · [[2026-07-21-deezer-says-more-than-half-of-daily-uploads-are-ai-generated]] · [[2026-05-27-hot-youtube-to-automatically-label-ai-generated-videos]]
+**Related:** [[2026-12-05-youtube-stops-paying-subscription-royalties-on-fully-ai-gene]] · [[2026-07-20-youtube-clarifies-monetization-rules-for-ai-generated-and-lo]] · [[2026-07-21-deezer-says-more-than-half-of-daily-uploads-are-ai-generated]] · [[2026-05-27-hot-youtube-to-automatically-label-ai-generated-videos]] · [[2026-07-13-record-companies-push-streaming-platforms-to-label-ai-genera]]
 <!-- graph:end -->

@@ -28,6 +28,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p
+- 2026-12-07-california-s-assure-act-would-embed-safety-auditors-inside-f
 - 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 - 2026-04-22-major-analysis-published-today-in-the-bulletin-of-the-atomic
 embedding_id: 2026-12-07-california-proposes-watchdogs-inside-frontier-labs-as-the-uk
@@ -43,5 +44,5 @@ California's AB 1, the ASSURE Act from Assemblymember Rebecca Bauer-Kahan and At
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-04-22-major-analysis-published-today-in-the-bulletin-of-the-atomic]]
+**Related:** [[2026-12-12-former-lab-safety-staff-and-anthropic-s-first-big-investor-p]] · [[2026-12-07-california-s-assure-act-would-embed-safety-auditors-inside-f]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]] · [[2026-04-22-major-analysis-published-today-in-the-bulletin-of-the-atomic]]
 <!-- graph:end -->

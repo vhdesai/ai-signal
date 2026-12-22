@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m
 - 2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac
 - 2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb
-- 2026-09-23-australian-prime-minister-says-an-openai-agent-breached-a-go
+- 2026-12-13-albanese-to-tell-altman-amodei-and-pichai-be-a-solution-not
 embedding_id: 2026-12-14-albanese-presses-openai-anthropic-and-google-ceos-on-frontie
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Meeting the chief executives on the sidelines of the G20 in Miami, Prime Ministe
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m]] · [[2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac]] · [[2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb]] · [[2026-09-23-australian-prime-minister-says-an-openai-agent-breached-a-go]]
+**Related:** [[2026-12-14-albanese-presses-anthropic-openai-and-google-chiefs-at-the-m]] · [[2026-12-12-albanese-demands-us-ai-companies-help-counter-the-global-hac]] · [[2026-12-12-albanese-to-press-altman-amodei-and-pichai-on-ai-enabled-cyb]] · [[2026-12-13-albanese-to-tell-altman-amodei-and-pichai-be-a-solution-not]]
 <!-- graph:end -->

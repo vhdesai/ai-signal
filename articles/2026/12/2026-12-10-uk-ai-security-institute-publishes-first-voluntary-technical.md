@@ -27,6 +27,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-uk-ai-security-institute-publishes-its-first-technical-best
+- 2026-12-10-uk-ai-security-institute-publishes-draft-frontier-ai-safety
 - 2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft
 - 2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an
 - 2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate
@@ -43,5 +44,5 @@ The UK AI Security Institute published first drafts of three voluntary technical
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-10-uk-ai-security-institute-publishes-its-first-technical-best]] · [[2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft]] · [[2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an]] · [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate]]
+**Related:** [[2026-12-10-uk-ai-security-institute-publishes-its-first-technical-best]] · [[2026-12-10-uk-ai-security-institute-publishes-draft-frontier-ai-safety]] · [[2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft]] · [[2026-09-23-sam-altman-addresses-the-un-security-council-on-ai-safety-an]] · [[2026-12-06-uk-business-secretary-rejects-a-new-law-to-slow-or-regulate]]
 <!-- graph:end -->

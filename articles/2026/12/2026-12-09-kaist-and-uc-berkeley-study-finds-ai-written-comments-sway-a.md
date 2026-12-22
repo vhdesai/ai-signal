@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho
 - 2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at
+- 2026-09-28-stanford-study-ai-detectors-flagged-genuine-student-essays-a
 - 2026-04-02-academic-research
 - 2026-09-21-ntnu-review-of-173-studies-generative-ai-cuts-both-ways-on-c
-- 2026-05-10-ucsd-aer-ai-optimized-summaries-reduce-reader-knowledge-rete
 embedding_id: 2026-12-09-kaist-and-uc-berkeley-study-finds-ai-written-comments-sway-a
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A study led by KAIST professor Kim Yong-dae with UC Berkeley tested 1,000 US adu
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at]] · [[2026-04-02-academic-research]] · [[2026-09-21-ntnu-review-of-173-studies-generative-ai-cuts-both-ways-on-c]] · [[2026-05-10-ucsd-aer-ai-optimized-summaries-reduce-reader-knowledge-rete]]
+**Related:** [[2026-04-12-researchers-from-uc-berkeley-s-center-for-ai-safety-co-autho]] · [[2026-05-10-cornell-research-ai-chatbots-are-shifting-voter-opinions-at]] · [[2026-09-28-stanford-study-ai-detectors-flagged-genuine-student-essays-a]] · [[2026-04-02-academic-research]] · [[2026-09-21-ntnu-review-of-173-studies-generative-ai-cuts-both-ways-on-c]]
 <!-- graph:end -->

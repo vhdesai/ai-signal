@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-06-07-nvidia-reports-doubling-of-uk-sovereign-ai-deployments-at-lo
 - 2026-07-14-nebius-to-sell-1b-of-ai-compute-capacity-to-startup-reflecti
 - 2026-05-10-nebius-acquires-ai-consultancy-eigen-for-643m-nvidia-commits
-- 2026-07-26-alphabet-leans-on-neoclouds-as-it-struggles-to-build-fast-en
+- 2026-10-09-palantir-upgraded-again-on-sovereign-ai-demand
 embedding_id: 2026-09-12-nebius-and-palantir-announce-sovereign-ai-partnership-behind
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Nebius and Palantir announced a sovereign-AI partnership, with CEO Arkady Volozh
 
 **Entities:** [[Palantir]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-10-nvidia-commits-to-australia-2gw-ai-buildout-with-8-local-par]] · [[2026-06-07-nvidia-reports-doubling-of-uk-sovereign-ai-deployments-at-lo]] · [[2026-07-14-nebius-to-sell-1b-of-ai-compute-capacity-to-startup-reflecti]] · [[2026-05-10-nebius-acquires-ai-consultancy-eigen-for-643m-nvidia-commits]] · [[2026-07-26-alphabet-leans-on-neoclouds-as-it-struggles-to-build-fast-en]]
+**Related:** [[2026-09-10-nvidia-commits-to-australia-2gw-ai-buildout-with-8-local-par]] · [[2026-06-07-nvidia-reports-doubling-of-uk-sovereign-ai-deployments-at-lo]] · [[2026-07-14-nebius-to-sell-1b-of-ai-compute-capacity-to-startup-reflecti]] · [[2026-05-10-nebius-acquires-ai-consultancy-eigen-for-643m-nvidia-commits]] · [[2026-10-09-palantir-upgraded-again-on-sovereign-ai-demand]]
 <!-- graph:end -->

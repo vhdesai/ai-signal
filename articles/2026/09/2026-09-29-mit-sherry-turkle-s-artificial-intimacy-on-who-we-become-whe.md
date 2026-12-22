@@ -20,9 +20,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-11-mit-research-simulates-real-humans-through-interview-driven
 - 2026-07-08-study-finds-relationships-with-ai-evolve-much-like-human-one
 - 2026-08-03-love-in-the-time-of-ai-chatbots-are-taking-over-online-datin
-- 2026-10-11-36kr-covered-mit-research-exploring-how-far-interview-driven
 - 2026-06-20-signal-ceo-warns-users-not-to-treat-ai-chatbots-as-friends
 embedding_id: 2026-09-29-mit-sherry-turkle-s-artificial-intimacy-on-who-we-become-whe
 event_name: ''
@@ -36,5 +36,5 @@ MIT STS professor Sherry Turkle’s book, published the same day, draws on inter
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-08-study-finds-relationships-with-ai-evolve-much-like-human-one]] · [[2026-08-03-love-in-the-time-of-ai-chatbots-are-taking-over-online-datin]] · [[2026-10-11-36kr-covered-mit-research-exploring-how-far-interview-driven]] · [[2026-06-20-signal-ceo-warns-users-not-to-treat-ai-chatbots-as-friends]]
+**Related:** [[2026-10-11-mit-research-simulates-real-humans-through-interview-driven]] · [[2026-07-08-study-finds-relationships-with-ai-evolve-much-like-human-one]] · [[2026-08-03-love-in-the-time-of-ai-chatbots-are-taking-over-online-datin]] · [[2026-06-20-signal-ceo-warns-users-not-to-treat-ai-chatbots-as-friends]]
 <!-- graph:end -->

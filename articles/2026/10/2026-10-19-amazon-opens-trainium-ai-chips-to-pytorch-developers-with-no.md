@@ -22,11 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-19-aws-releases-torchneuron-to-simplify-pytorch-deployment-on-t
-- 2026-10-19-newdeveloper-toolsaws-releases-torchneuron-to-lower-the-barr
+- 2026-10-19-hot-amazon-opens-trainium-ai-chips-to-pytorch-developers-wit
+- 2026-10-19-amazon-introduces-torchneuron-to-make-pytorch-apps-run-on-tr
 - 2026-05-19-amazon-s-trainium-starts-winning-over-ai-developers-as-nvidi
-- 2026-10-19-aws-releases-torchneuron-to-lower-the-barrier-to-trainium
-- 2026-12-10-aws-ceo-matt-garman-says-switching-off-nvidia-is-getting-eas
 embedding_id: 2026-10-19-amazon-opens-trainium-ai-chips-to-pytorch-developers-with-no
 event_name: ''
 ---
@@ -40,5 +38,5 @@ Amazon opened its AWS Trainium AI chips to every PyTorch developer without requi
 
 **Entities:** [[Amazon]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-19-aws-releases-torchneuron-to-simplify-pytorch-deployment-on-t]] · [[2026-10-19-newdeveloper-toolsaws-releases-torchneuron-to-lower-the-barr]] · [[2026-05-19-amazon-s-trainium-starts-winning-over-ai-developers-as-nvidi]] · [[2026-10-19-aws-releases-torchneuron-to-lower-the-barrier-to-trainium]] · [[2026-12-10-aws-ceo-matt-garman-says-switching-off-nvidia-is-getting-eas]]
+**Related:** [[2026-10-19-hot-amazon-opens-trainium-ai-chips-to-pytorch-developers-wit]] · [[2026-10-19-amazon-introduces-torchneuron-to-make-pytorch-apps-run-on-tr]] · [[2026-05-19-amazon-s-trainium-starts-winning-over-ai-developers-as-nvidi]]
 <!-- graph:end -->

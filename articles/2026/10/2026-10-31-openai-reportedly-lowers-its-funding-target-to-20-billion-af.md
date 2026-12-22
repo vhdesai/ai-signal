@@ -23,7 +23,7 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-31-openai-cuts-its-round-target-to-20-billion-after-raising-abo
+canonical_article_id: 2026-10-31-openai-cuts-its-funding-target-to-20b-and-has-secured-11b-so
 related_article_ids: []
 embedding_id: 2026-10-31-openai-reportedly-lowers-its-funding-target-to-20-billion-af
 event_name: ''
@@ -38,5 +38,5 @@ The Financial Times reports that OpenAI cut its target for the current round fro
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-10-31-openai-cuts-its-round-target-to-20-billion-after-raising-abo]]
+**Canonical:** [[2026-10-31-openai-cuts-its-funding-target-to-20b-and-has-secured-11b-so]]
 <!-- graph:end -->

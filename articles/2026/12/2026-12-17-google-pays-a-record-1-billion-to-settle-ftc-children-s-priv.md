@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer
+- 2026-12-17-google-will-pay-a-record-1b-ftc-penalty-and-let-schools-and
 - 2026-08-24-tiktok-to-pay-400-million-to-settle-children-s-privacy-case
-- 2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it
+- 2026-11-09-sen-markey-presses-google-to-offer-ai-free-search-for-school
 - 2026-07-19-advocates-tell-google-to-fix-ai-mode-or-leave-classrooms
-- 2026-09-29-the-information-google-tests-paying-100-digital-publishers-f
 embedding_id: 2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Google agreed to pay $1 billion to settle Federal Trade Commission charges under
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer]] · [[2026-08-24-tiktok-to-pay-400-million-to-settle-children-s-privacy-case]] · [[2026-12-01-eight-parents-sued-google-in-texas-federal-court-alleging-it]] · [[2026-07-19-advocates-tell-google-to-fix-ai-mode-or-leave-classrooms]] · [[2026-09-29-the-information-google-tests-paying-100-digital-publishers-f]]
+**Related:** [[2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer]] · [[2026-12-17-google-will-pay-a-record-1b-ftc-penalty-and-let-schools-and]] · [[2026-08-24-tiktok-to-pay-400-million-to-settle-children-s-privacy-case]] · [[2026-11-09-sen-markey-presses-google-to-offer-ai-free-search-for-school]] · [[2026-07-19-advocates-tell-google-to-fix-ai-mode-or-leave-classrooms]]
 <!-- graph:end -->

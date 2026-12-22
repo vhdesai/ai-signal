@@ -23,9 +23,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-palantir-brings-thinking-machines-open-weight-inkling-models
 - 2026-08-03-palantir-ceo-alex-karp-calls-the-ai-industry-marxist-after-s
-- 2026-07-31-thinking-machines-lab-debuts-inkling-small-with-open-weights
-- 2026-07-15-thinking-machines-releases-inkling-its-first-open-weight-mod
+- 2026-10-05-palantir-ceo-says-businesses-are-unhappy-with-frontier-ai-la
 embedding_id: 2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Palantir and Mira Murati’s Thinking Machines Lab announced at AIPCon 12 a part
 
 **Entities:** [[Palantir]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-03-palantir-ceo-alex-karp-calls-the-ai-industry-marxist-after-s]] · [[2026-07-31-thinking-machines-lab-debuts-inkling-small-with-open-weights]] · [[2026-07-15-thinking-machines-releases-inkling-its-first-open-weight-mod]]
+**Related:** [[2026-12-10-palantir-brings-thinking-machines-open-weight-inkling-models]] · [[2026-08-03-palantir-ceo-alex-karp-calls-the-ai-industry-marxist-after-s]] · [[2026-10-05-palantir-ceo-says-businesses-are-unhappy-with-frontier-ai-la]]
 <!-- graph:end -->

@@ -3,14 +3,14 @@ article_id: 2026-05-09-deepseek-tui-terminal-based-programming-agent-for-deepsee
 title: 'DeepSeek-TUI: Terminal-Based Programming Agent for DeepSeek V4'
 date: '2026-05-09'
 source: AIToolly
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://aitoolly.com/ai-news/2026-05-09
+url_canonical: https://aitoolly.com/ai-news/2026-05-09
+url_status: found
 digest_source: digests\raw\2026-05-10_071033_Inbox_Daily AI News Digest – May 10,
   2026.md
 content_hash: f538cfbfd419eddb8b5443e7c769e9b76252b66cc533362f2fc0879fc7c3975e
 normalized_title_hash: 90720fdf503e0b82
-canonical_url_hash: ''
+canonical_url_hash: bc33da038a8069b3
 tags: []
 entities:
 - DeepSeek

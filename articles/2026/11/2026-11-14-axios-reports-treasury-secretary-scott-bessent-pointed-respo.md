@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi
+- 2026-12-12-lutnick-points-at-bessent-over-chips-to-china-us-adds-worldw
 - 2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee
 - 2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-pen
-- 2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as
-- 2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings
+- 2026-12-13-sen-kennedy-more-trump-officials-may-be-asked-to-testify-on
 embedding_id: 2026-11-14-axios-reports-treasury-secretary-scott-bessent-pointed-respo
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Axios reports Treasury Secretary Scott Bessent pointed responsibility for the Me
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee]] · [[2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-pen]] · [[2026-12-17-lutnick-tells-senators-alice-huang-will-soon-be-indicted-as]] · [[2026-11-20-sen-tom-cotton-says-lutnick-repeatedly-ignored-his-warnings]]
+**Related:** [[2026-12-11-lutnick-lobbies-gop-senators-against-bessent-over-nvidia-chi]] · [[2026-12-12-lutnick-points-at-bessent-over-chips-to-china-us-adds-worldw]] · [[2026-11-14-bessent-and-congress-focus-on-lutnick-s-handling-of-megaspee]] · [[2026-11-14-pressure-shifts-to-commerce-as-bessent-says-bis-has-the-pen]] · [[2026-12-13-sen-kennedy-more-trump-officials-may-be-asked-to-testify-on]]
 <!-- graph:end -->

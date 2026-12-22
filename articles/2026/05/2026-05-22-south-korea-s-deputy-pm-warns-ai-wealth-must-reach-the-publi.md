@@ -2,7 +2,7 @@
 article_id: 2026-05-22-south-korea-s-deputy-pm-warns-ai-wealth-must-reach-the-publi
 title: South Korea's deputy PM warns AI wealth must reach the public
 date: '2026-05-22'
-source: 'Source: TechCrunch via Creati.ai'
+source: TechCrunch via Creati.ai
 url_original: null
 url_canonical: null
 url_status: missing
@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo
-- 2026-09-13-south-korea-and-african-development-bank-agree-to-launch-ai
-- 2026-11-02-south-korea-s-2027-budget-puts-state-backed-ai-investment-in
 - 2026-06-29-south-korea-commits-1t-to-memory-fabs-ai-data-centers-and-hu
+- 2026-09-13-south-korea-and-african-development-bank-agree-to-launch-ai
 - 2026-06-29-south-korea-unveils-518b-samsung-sk-hynix-ai-and-chip-mega-p
+- 2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu
 embedding_id: 2026-05-22-south-korea-s-deputy-pm-warns-ai-wealth-must-reach-the-publi
 event_name: ''
 ---
@@ -38,5 +38,5 @@ South Korea's deputy prime minister publicly tied AI wealth distribution to ongo
 
 **Entities:** [[Samsung]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo]] · [[2026-09-13-south-korea-and-african-development-bank-agree-to-launch-ai]] · [[2026-11-02-south-korea-s-2027-budget-puts-state-backed-ai-investment-in]] · [[2026-06-29-south-korea-commits-1t-to-memory-fabs-ai-data-centers-and-hu]] · [[2026-06-29-south-korea-unveils-518b-samsung-sk-hynix-ai-and-chip-mega-p]]
+**Related:** [[2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo]] · [[2026-06-29-south-korea-commits-1t-to-memory-fabs-ai-data-centers-and-hu]] · [[2026-09-13-south-korea-and-african-development-bank-agree-to-launch-ai]] · [[2026-06-29-south-korea-unveils-518b-samsung-sk-hynix-ai-and-chip-mega-p]] · [[2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu]]
 <!-- graph:end -->

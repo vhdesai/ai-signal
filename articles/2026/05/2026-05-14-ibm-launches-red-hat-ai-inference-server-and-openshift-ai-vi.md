@@ -3,14 +3,14 @@ article_id: 2026-05-14-ibm-launches-red-hat-ai-inference-server-and-openshift-ai
 title: IBM Launches Red Hat AI Inference Server and OpenShift AI Virtualization
 date: '2026-05-14'
 source: Yahoo Finance / IBM Newsroom
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://finance.yahoo.com/sectors/technology/articles/ibms-advanced-ai-virtualization-offerings-162000258.html
+url_canonical: https://finance.yahoo.com/sectors/technology/articles/ibms-advanced-ai-virtualization-offerings-162000258.html
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: ba21ec8d8e50045ef00746f43c8c050100c824ece473ba067f928693ec669514
 normalized_title_hash: 7a2b808830305913
-canonical_url_hash: ''
+canonical_url_hash: 320714c922e86e18
 tags: []
 entities:
 - IBM

@@ -22,14 +22,9 @@ themes:
 - ma-activity
 - company-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-08-humanoid-robots-face-their-first-public-market-test-as-amazo
-- 2026-11-08-humanoid-robots-get-their-first-public-market-test-as-amazon
-- 2026-07-05-agility-robotics-is-going-public-via-spac
-- 2026-08-27-softbank-explores-buying-majority-stake-in-1x-humanoid-maker
-- 2026-07-17-agility-robotics-opens-new-training-center-near-tesla-s-fact
+dedupe_status: duplicate
+canonical_article_id: 2026-11-08-agility-robotics-faces-the-profitability-test-after-the-firs
+related_article_ids: []
 embedding_id: 2026-11-08-agility-robotics-is-the-first-us-humanoid-robot-company-to-g
 event_name: ''
 ---
@@ -43,5 +38,5 @@ On Thursday, CEO Peggy Johnson took Agility public through a merger with a speci
 
 **Entities:** [[Amazon]] · [[Tesla]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-11-08-humanoid-robots-face-their-first-public-market-test-as-amazo]] · [[2026-11-08-humanoid-robots-get-their-first-public-market-test-as-amazon]] · [[2026-07-05-agility-robotics-is-going-public-via-spac]] · [[2026-08-27-softbank-explores-buying-majority-stake-in-1x-humanoid-maker]] · [[2026-07-17-agility-robotics-opens-new-training-center-near-tesla-s-fact]]
+**Canonical:** [[2026-11-08-agility-robotics-faces-the-profitability-test-after-the-firs]]
 <!-- graph:end -->

@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-10-the-industry-is-shifting-from-chatbots-to-fully-agentic-syst
+- 2026-10-14-google-and-openai-push-agentic-ai-in-europe
 - 2026-07-10-the-ai-industry-is-focused-on-frontier-model-launches-agenti
 - 2026-07-11-nvidia-remains-central-to-ai-infrastructure-demand-for-gpus
 - 2026-08-01-how-openai-lost-its-ai-crown-and-the-fight-to-win-it-back
-- 2026-06-30-mit-s-phillip-isola-on-what-agentic-ai-is-and-what-we-want-i
 embedding_id: 2026-09-23-1-agentic-ai-is-becoming-mainstream-e-g-muse-gpt-6-claude-op
 event_name: ''
 ---
@@ -41,5 +41,5 @@ event_name: ''
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Mistral]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-10-the-industry-is-shifting-from-chatbots-to-fully-agentic-syst]] · [[2026-07-10-the-ai-industry-is-focused-on-frontier-model-launches-agenti]] · [[2026-07-11-nvidia-remains-central-to-ai-infrastructure-demand-for-gpus]] · [[2026-08-01-how-openai-lost-its-ai-crown-and-the-fight-to-win-it-back]] · [[2026-06-30-mit-s-phillip-isola-on-what-agentic-ai-is-and-what-we-want-i]]
+**Related:** [[2026-07-10-the-industry-is-shifting-from-chatbots-to-fully-agentic-syst]] · [[2026-10-14-google-and-openai-push-agentic-ai-in-europe]] · [[2026-07-10-the-ai-industry-is-focused-on-frontier-model-launches-agenti]] · [[2026-07-11-nvidia-remains-central-to-ai-infrastructure-demand-for-gpus]] · [[2026-08-01-how-openai-lost-its-ai-crown-and-the-fight-to-win-it-back]]
 <!-- graph:end -->

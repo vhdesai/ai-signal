@@ -21,11 +21,9 @@ themes:
 - policy-regulation
 - company-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-07-30-judge-says-the-u-s-still-lacks-evidence-for-anthropic-supply
-- 2026-06-05-anthropic-previously-blacklisted-eases-white-house-tensions
+dedupe_status: duplicate
+canonical_article_id: 2026-10-02-trump-orders-u-s-government-to-cut-ties-with-anthropic-hegse
+related_article_ids: []
 embedding_id: 2026-10-02-trump-orders-us-government-to-cut-ties-with-anthropic-hegset
 event_name: ''
 ---
@@ -39,5 +37,5 @@ ABC News reports President Trump directed the US government to cut ties with Ant
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]]
-**Related:** [[2026-07-30-judge-says-the-u-s-still-lacks-evidence-for-anthropic-supply]] · [[2026-06-05-anthropic-previously-blacklisted-eases-white-house-tensions]]
+**Canonical:** [[2026-10-02-trump-orders-u-s-government-to-cut-ties-with-anthropic-hegse]]
 <!-- graph:end -->

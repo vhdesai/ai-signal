@@ -21,7 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-06-november-5-2026-the-information
+- 2026-11-05-nvidia-s-workaround-for-the-data-center-backlash-retrofittin
 - 2026-09-21-nvidia-highlights-clean-energy-ai-use-cases-from-grid-interc
 - 2026-07-16-nvidia-and-japan-launch-national-ai-infrastructure-for-physi
 - 2026-08-17-nvidia-details-ports-pike-infrastructure-support-for-openai
@@ -39,5 +39,5 @@ At a demonstration in Orangeville, Utah, Nvidia and nuclear startup Valar Atomic
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-06-november-5-2026-the-information]] · [[2026-09-21-nvidia-highlights-clean-energy-ai-use-cases-from-grid-interc]] · [[2026-07-16-nvidia-and-japan-launch-national-ai-infrastructure-for-physi]] · [[2026-08-17-nvidia-details-ports-pike-infrastructure-support-for-openai]] · [[2026-07-16-nvidia-and-japan-launch-a-national-ai-infrastructure-project]]
+**Related:** [[2026-11-05-nvidia-s-workaround-for-the-data-center-backlash-retrofittin]] · [[2026-09-21-nvidia-highlights-clean-energy-ai-use-cases-from-grid-interc]] · [[2026-07-16-nvidia-and-japan-launch-national-ai-infrastructure-for-physi]] · [[2026-08-17-nvidia-details-ports-pike-infrastructure-support-for-openai]] · [[2026-07-16-nvidia-and-japan-launch-a-national-ai-infrastructure-project]]
 <!-- graph:end -->

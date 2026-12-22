@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-07-07-chinese-ai-models-gain-ground-with-u-s-companies-as-openai-a
 - 2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh
 - 2026-06-19-microsoft-confirmed-two-significant-copilot-cowork-changes-i
+- 2026-10-19-hot-u-s-moves-to-ban-deepseek-from-government-agency-it-syst
 - 2026-10-19-u-s-moves-to-ban-deepseek-from-government-agency-it-systems
 embedding_id: 2026-06-22-china-closes-the-a-i-gap-as-microsoft-considers-deepseek-int
 event_name: ''
@@ -41,5 +42,5 @@ DealBook reported that corporate America is increasingly willing to adopt Chines
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-07-chinese-ai-models-gain-ground-with-u-s-companies-as-openai-a]] · [[2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh]] · [[2026-06-19-microsoft-confirmed-two-significant-copilot-cowork-changes-i]] · [[2026-10-19-u-s-moves-to-ban-deepseek-from-government-agency-it-systems]]
+**Related:** [[2026-07-07-chinese-ai-models-gain-ground-with-u-s-companies-as-openai-a]] · [[2026-12-10-deepseek-weighs-a-roughly-250-billion-valuation-for-a-shangh]] · [[2026-06-19-microsoft-confirmed-two-significant-copilot-cowork-changes-i]] · [[2026-10-19-hot-u-s-moves-to-ban-deepseek-from-government-agency-it-syst]] · [[2026-10-19-u-s-moves-to-ban-deepseek-from-government-agency-it-systems]]
 <!-- graph:end -->

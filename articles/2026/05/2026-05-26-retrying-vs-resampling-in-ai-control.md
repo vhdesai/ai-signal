@@ -3,14 +3,14 @@ article_id: 2026-05-26-retrying-vs-resampling-in-ai-control
 title: Retrying vs. Resampling in AI Control
 date: '2026-05-26'
 source: arXiv
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://arxiv.org/abs/2605.26047
+url_canonical: https://arxiv.org/abs/2605.26047
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 4a9980dce2492486256d6b1afaf2f2d1e94fab86c86eec6e188f56a868be93cd
 normalized_title_hash: 0219a454ebaea1fc
-canonical_url_hash: ''
+canonical_url_hash: d13df00965644849
 tags: []
 entities: []
 themes:

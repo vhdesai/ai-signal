@@ -20,7 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-22-axios-published-a-striking-analytical-piece-arguing-that-wit
+- 2026-09-22-axios-with-7-trillion-on-the-line-ai-safety-may-always-take
 - 2026-07-31-axios-highlights-azure-s-100-billion-run-rate-and-ai-capex-d
 - 2026-09-02-openai-and-anthropic-balance-safety-disclosure-against-ipo-p
 - 2026-05-21-two-hours-that-changed-ai-axios-documents-the-historic-may-2
@@ -38,5 +38,5 @@ Axios identified four structural challenges: runaway token costs, uncertain ente
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-22-axios-published-a-striking-analytical-piece-arguing-that-wit]] · [[2026-07-31-axios-highlights-azure-s-100-billion-run-rate-and-ai-capex-d]] · [[2026-09-02-openai-and-anthropic-balance-safety-disclosure-against-ipo-p]] · [[2026-05-21-two-hours-that-changed-ai-axios-documents-the-historic-may-2]] · [[2026-06-05-the-token-bill-comes-due-inside-the-industry-scramble-to-man]]
+**Related:** [[2026-09-22-axios-with-7-trillion-on-the-line-ai-safety-may-always-take]] · [[2026-07-31-axios-highlights-azure-s-100-billion-run-rate-and-ai-capex-d]] · [[2026-09-02-openai-and-anthropic-balance-safety-disclosure-against-ipo-p]] · [[2026-05-21-two-hours-that-changed-ai-axios-documents-the-historic-may-2]] · [[2026-06-05-the-token-bill-comes-due-inside-the-industry-scramble-to-man]]
 <!-- graph:end -->

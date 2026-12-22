@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-01-cerebras-and-nvidia-team-up-on-disaggregated-inference-acros
 - 2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a
-- 2026-12-01-december-1-2026-cerebras
-- 2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i
+- 2026-10-05-cerebras-rebounds-after-sam-altman-calls-it-a-close-partner
+- 2026-09-30-gimlet-cloud-partners-with-cerebras-to-deploy-100mw-of-wafer
 embedding_id: 2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Cerebras and Nvidia announced a multiyear collaboration that separates prompt pr
 
 **Entities:** [[Cerebras]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-01-cerebras-and-nvidia-team-up-on-disaggregated-inference-acros]] · [[2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a]] · [[2026-12-01-december-1-2026-cerebras]] · [[2026-08-05-cerebras-partners-with-lovable-to-power-ai-app-building-on-i]]
+**Related:** [[2026-12-01-cerebras-and-nvidia-team-up-on-disaggregated-inference-acros]] · [[2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a]] · [[2026-10-05-cerebras-rebounds-after-sam-altman-calls-it-a-close-partner]] · [[2026-09-30-gimlet-cloud-partners-with-cerebras-to-deploy-100mw-of-wafer]]
 <!-- graph:end -->

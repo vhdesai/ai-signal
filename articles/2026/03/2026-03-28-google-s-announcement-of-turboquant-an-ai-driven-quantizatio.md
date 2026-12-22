@@ -26,8 +26,8 @@ related_article_ids:
 - 2026-04-04-google-research-published-turboquant-a-vector-quantization-a
 - 2026-05-12-google-turboquant-sets-new-bar-for-efficient-vector-compress
 - 2026-05-12-google-releases-turboquant-for-efficient-vector-compression
+- 2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys
 - 2026-07-13-meta-signals-ai-compute-may-be-overbuilt-even-as-it-commits
-- 2026-04-06-a-georgia-tech-team-published-a-new-sparse-attention-archite
 embedding_id: 2026-03-28-google-s-announcement-of-turboquant-an-ai-driven-quantizatio
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Google's announcement of TurboQuant — an AI-driven quantization technique that
 
 **Entities:** [[Google]] · [[Samsung]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-04-04-google-research-published-turboquant-a-vector-quantization-a]] · [[2026-05-12-google-turboquant-sets-new-bar-for-efficient-vector-compress]] · [[2026-05-12-google-releases-turboquant-for-efficient-vector-compression]] · [[2026-07-13-meta-signals-ai-compute-may-be-overbuilt-even-as-it-commits]] · [[2026-04-06-a-georgia-tech-team-published-a-new-sparse-attention-archite]]
+**Related:** [[2026-04-04-google-research-published-turboquant-a-vector-quantization-a]] · [[2026-05-12-google-turboquant-sets-new-bar-for-efficient-vector-compress]] · [[2026-05-12-google-releases-turboquant-for-efficient-vector-compression]] · [[2026-09-07-stanford-researchers-report-memory-capacity-gains-for-ai-sys]] · [[2026-07-13-meta-signals-ai-compute-may-be-overbuilt-even-as-it-commits]]
 <!-- graph:end -->

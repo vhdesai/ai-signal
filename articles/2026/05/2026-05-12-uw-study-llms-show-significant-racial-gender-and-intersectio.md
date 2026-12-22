@@ -4,14 +4,14 @@ title: 'UW study: LLMs show significant racial, gender, and intersectional bias 
   ranking resumes'
 date: '2026-05-12'
 source: AI@UW / University of Washington
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.ai.uw.edu/uw-research-finds-significant-racial-gender-and-intersectional-bias-in-llm-rankings-of-resumes/
+url_canonical: https://www.ai.uw.edu/uw-research-finds-significant-racial-gender-and-intersectional-bias-in-llm-rankings-of-resumes/
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: b7486672ddda726330979642c3752eda699afeb165120ab8e788892153213ff6
 normalized_title_hash: 566bbe92c02aff19
-canonical_url_hash: ''
+canonical_url_hash: 498df1e025588c89
 tags:
 - Trending
 entities:

@@ -19,10 +19,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-mit-s-flex-lets-robots-read-intent-behind-natural-language-c
 - 2026-11-09-ai-assisted-learning-platform-helps-robots-reason-beyond-lit
 - 2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha
 - 2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins
-- 2026-06-26-mit-s-masked-irl-uses-two-llms-to-help-robots-act-on-vague-i
 embedding_id: 2026-11-09-mit-s-flex-lets-robots-infer-the-intent-behind-spoken-instru
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Researchers from MIT and NYU built FLEX, which uses a large language model to tu
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-09-ai-assisted-learning-platform-helps-robots-reason-beyond-lit]] · [[2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha]] · [[2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins]] · [[2026-06-26-mit-s-masked-irl-uses-two-llms-to-help-robots-act-on-vague-i]]
+**Related:** [[2026-11-09-mit-s-flex-lets-robots-read-intent-behind-natural-language-c]] · [[2026-11-09-ai-assisted-learning-platform-helps-robots-reason-beyond-lit]] · [[2026-11-09-corl-research-pushes-robots-past-literal-instructions-and-ha]] · [[2026-11-09-mit-and-berkeley-push-robots-and-simulators-past-literal-ins]]
 <!-- graph:end -->

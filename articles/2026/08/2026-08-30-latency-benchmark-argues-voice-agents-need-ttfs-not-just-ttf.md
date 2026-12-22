@@ -20,10 +20,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-30-time-to-first-token-benchmark-for-voice-and-realtime-agent-i
+- 2026-08-30-voice-agent-benchmark-warns-that-ttft-alone-misleads-realtim
 - 2026-12-19-inworld-s-realtime-stt-1-5-brings-58-millisecond-speech-to-t
 - 2026-03-30-salesforce-releases-voiceagentrag-316x-faster-retrieval-for
 - 2026-04-02-new-salesforce-voiceagentrag-achieves-316x-retrieval-speedup
-- 2026-09-28-elevenlabs-releases-eleven-v4-and-v4-turbo-adding-90-languag
 embedding_id: 2026-08-30-latency-benchmark-argues-voice-agents-need-ttfs-not-just-ttf
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MarkTechPost published a benchmark-driven analysis of inference APIs for voice a
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-30-time-to-first-token-benchmark-for-voice-and-realtime-agent-i]] · [[2026-12-19-inworld-s-realtime-stt-1-5-brings-58-millisecond-speech-to-t]] · [[2026-03-30-salesforce-releases-voiceagentrag-316x-faster-retrieval-for]] · [[2026-04-02-new-salesforce-voiceagentrag-achieves-316x-retrieval-speedup]] · [[2026-09-28-elevenlabs-releases-eleven-v4-and-v4-turbo-adding-90-languag]]
+**Related:** [[2026-08-30-time-to-first-token-benchmark-for-voice-and-realtime-agent-i]] · [[2026-08-30-voice-agent-benchmark-warns-that-ttft-alone-misleads-realtim]] · [[2026-12-19-inworld-s-realtime-stt-1-5-brings-58-millisecond-speech-to-t]] · [[2026-03-30-salesforce-releases-voiceagentrag-316x-faster-retrieval-for]] · [[2026-04-02-new-salesforce-voiceagentrag-achieves-316x-retrieval-speedup]]
 <!-- graph:end -->

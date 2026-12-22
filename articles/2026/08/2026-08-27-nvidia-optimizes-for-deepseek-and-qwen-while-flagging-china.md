@@ -27,9 +27,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-27-nvidia-optimizes-for-deepseek-and-qwen-while-warning-on-u-s
 - 2026-08-27-nvidia-optimizes-hardware-for-deepseek-and-qwen-while-flaggi
+- 2026-12-14-deepseek-releases-v4-1-flash-1214-trained-on-both-nvidia-and
 - 2026-05-05-deepseek-s-upcoming-v4-model-widely-anticipated-as-a-follow
 - 2026-04-04-alibaba-quietly-released-qwen-3-6-plus-on-openrouter-for-fre
-- 2026-05-13-alibaba-s-qwen-3-6-lands-27b-and-35b-variants-outperform-pri
 embedding_id: 2026-08-27-nvidia-optimizes-for-deepseek-and-qwen-while-flagging-china
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Nvidia disclosed optimizations for DeepSeek V4 Flash and Alibaba’s Qwen 3.8. S
 
 **Entities:** [[Alibaba]] · [[DeepSeek]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-08-27-nvidia-optimizes-for-deepseek-and-qwen-while-warning-on-u-s]] · [[2026-08-27-nvidia-optimizes-hardware-for-deepseek-and-qwen-while-flaggi]] · [[2026-05-05-deepseek-s-upcoming-v4-model-widely-anticipated-as-a-follow]] · [[2026-04-04-alibaba-quietly-released-qwen-3-6-plus-on-openrouter-for-fre]] · [[2026-05-13-alibaba-s-qwen-3-6-lands-27b-and-35b-variants-outperform-pri]]
+**Related:** [[2026-08-27-nvidia-optimizes-for-deepseek-and-qwen-while-warning-on-u-s]] · [[2026-08-27-nvidia-optimizes-hardware-for-deepseek-and-qwen-while-flaggi]] · [[2026-12-14-deepseek-releases-v4-1-flash-1214-trained-on-both-nvidia-and]] · [[2026-05-05-deepseek-s-upcoming-v4-model-widely-anticipated-as-a-follow]] · [[2026-04-04-alibaba-quietly-released-qwen-3-6-plus-on-openrouter-for-fre]]
 <!-- graph:end -->

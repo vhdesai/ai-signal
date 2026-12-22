@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-31-moonshot-s-kimi-cluster-runs-on-20-000-nvidia-chips-leased-f
 - 2026-07-02-nvidia-bets-on-neoclouds-with-a-gpu-financing-platform-strat
-- 2026-11-06-november-5-2026-the-information
 - 2026-07-21-nvidia-discloses-9-3-stake-in-nebius-lifting-neocloud-shares
+- 2026-08-26-moonshot-ai-in-cloud-revenue-share-talks-with-microsoft-amaz
 embedding_id: 2026-11-05-cnbc-reports-that-kimi-maker-moonshot-ai-discussed-leasing-n
 event_name: ''
 ---
@@ -40,5 +40,5 @@ CNBC reports that Kimi maker Moonshot AI discussed leasing Nvidia Blackwell clus
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-07-31-moonshot-s-kimi-cluster-runs-on-20-000-nvidia-chips-leased-f]] · [[2026-07-02-nvidia-bets-on-neoclouds-with-a-gpu-financing-platform-strat]] · [[2026-11-06-november-5-2026-the-information]] · [[2026-07-21-nvidia-discloses-9-3-stake-in-nebius-lifting-neocloud-shares]]
+**Related:** [[2026-07-31-moonshot-s-kimi-cluster-runs-on-20-000-nvidia-chips-leased-f]] · [[2026-07-02-nvidia-bets-on-neoclouds-with-a-gpu-financing-platform-strat]] · [[2026-07-21-nvidia-discloses-9-3-stake-in-nebius-lifting-neocloud-shares]] · [[2026-08-26-moonshot-ai-in-cloud-revenue-share-talks-with-microsoft-amaz]]
 <!-- graph:end -->

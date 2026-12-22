@@ -25,9 +25,10 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-micron-s-revenue-more-than-quadruples-to-63-6b-and-it-plans
 - 2026-07-10-micron-expands-u-s-investment-to-250b-through-2035-on-ai-mem
+- 2026-12-18-reuters-huawei-targets-more-than-2m-ai-chips-in-2027-but-mem
 - 2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion
-- 2026-09-06-micron-s-fully-booked-advanced-fabs-spotlight-ai-memory-cons
 embedding_id: 2026-12-17-micron-s-revenue-quadruples-and-it-plans-a-25-billion-hbm-pl
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Micron's fiscal first-quarter revenue reached $63.61 billion, up from $13.64 bil
 
 **Entities:** [[Huawei]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-07-10-micron-expands-u-s-investment-to-250b-through-2035-on-ai-mem]] · [[2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion]] · [[2026-09-06-micron-s-fully-booked-advanced-fabs-spotlight-ai-memory-cons]]
+**Related:** [[2026-12-18-micron-s-revenue-more-than-quadruples-to-63-6b-and-it-plans]] · [[2026-07-10-micron-expands-u-s-investment-to-250b-through-2035-on-ai-mem]] · [[2026-12-18-reuters-huawei-targets-more-than-2m-ai-chips-in-2027-but-mem]] · [[2026-07-04-micron-breaks-ground-on-a-1-5t-9-3b-hiroshima-hbm-expansion]]
 <!-- graph:end -->

@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-08-12_075416_Inbox_Fw Daily AI News Digest - August
   12, 2026.md
-content_hash: b49c202ac07ef359b0afa9b5396f84edae64657f094d44966f2ee504787e40cd
+content_hash: cc3b050974e239d86f6f43bc44be8886b277e9d20fa9afc18fbbaea2a68a3f11
 normalized_title_hash: ce5848d8afaf555e
 canonical_url_hash: ''
 tags: []
@@ -36,7 +36,7 @@ event_name: ''
 
 # Cognition in Early Talks at $40B+ Valuation; River AI Raises $1.1B
 
-Cognition AI is in early discussions at $40B+ (>50% step-up), signaling the premium on autonomous coding agents. Separately, River AI (founded by xAI co-founder Igor Babuschkin) announced $1.1B with backing from Nvidia, AMD Ventures, and General Catalyst for an open-weights post-training cloud metered per million tokens rather than per GPU hour. Cognition (Yahoo Finance) | River AI (Unite.AI) Model Releases BREAKING SECURITY
+Cognition AI is in early discussions at $40B+ (>50% step-up), signaling the premium on autonomous coding agents. Separately, River AI (founded by xAI co-founder Igor Babuschkin) announced $1.1B with backing from Nvidia, AMD Ventures, and General Catalyst for an open-weights post-training cloud metered per million tokens rather than per GPU hour. Cognition (Yahoo Finance) | River AI (Unite.AI) Model Releases SECURITY
 
 <!-- graph:start -->
 ## Connections

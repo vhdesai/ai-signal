@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate
 - 2026-07-31-aws-taps-apple-executive-to-lead-key-ai-products
 - 2026-07-01-meta-plans-a-cloud-business-meta-compute-to-sell-excess-ai-c
+- 2026-11-12-meta-hands-its-ai-buildout-to-ex-aws-executive-dave-brown-as
 - 2026-05-18-aws-ceo-pushes-back-on-ai-job-apocalypse-warnings
 embedding_id: 2026-07-17-meta-reportedly-plans-to-hire-a-top-amazon-computing-executi
 event_name: ''
@@ -40,5 +41,5 @@ WSJ reports that Meta plans to hire a top Amazon computing executive as it weigh
 
 **Entities:** [[Amazon]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate]] · [[2026-07-31-aws-taps-apple-executive-to-lead-key-ai-products]] · [[2026-07-01-meta-plans-a-cloud-business-meta-compute-to-sell-excess-ai-c]] · [[2026-05-18-aws-ceo-pushes-back-on-ai-job-apocalypse-warnings]]
+**Related:** [[2026-07-17-meta-hires-senior-aws-compute-chief-dave-brown-to-accelerate]] · [[2026-07-31-aws-taps-apple-executive-to-lead-key-ai-products]] · [[2026-07-01-meta-plans-a-cloud-business-meta-compute-to-sell-excess-ai-c]] · [[2026-11-12-meta-hands-its-ai-buildout-to-ex-aws-executive-dave-brown-as]] · [[2026-05-18-aws-ceo-pushes-back-on-ai-job-apocalypse-warnings]]
 <!-- graph:end -->

@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-06-29-per-the-ft-google-was-forced-to-cap-meta-s-gemini-usage-afte
 - 2026-06-29-google-caps-meta-s-gemini-usage-amid-a-compute-crunch
 - 2026-06-30-google-was-forced-to-limit-meta-s-consumption-of-gemini-afte
+- 2026-06-29-google-was-forced-to-cap-meta-s-use-of-gemini-after-meta-exc
 embedding_id: 2026-06-29-google-capped-meta-s-gemini-usage-as-the-compute-crunch-hits
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Google limited Meta's purchased access to Gemini after Meta sought more capacity
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-28-google-caps-meta-s-gemini-usage-as-compute-scarcity-bites]] · [[2026-06-29-per-the-ft-google-was-forced-to-cap-meta-s-gemini-usage-afte]] · [[2026-06-29-google-caps-meta-s-gemini-usage-amid-a-compute-crunch]] · [[2026-06-30-google-was-forced-to-limit-meta-s-consumption-of-gemini-afte]]
+**Related:** [[2026-06-28-google-caps-meta-s-gemini-usage-as-compute-scarcity-bites]] · [[2026-06-29-per-the-ft-google-was-forced-to-cap-meta-s-gemini-usage-afte]] · [[2026-06-29-google-caps-meta-s-gemini-usage-amid-a-compute-crunch]] · [[2026-06-30-google-was-forced-to-limit-meta-s-consumption-of-gemini-afte]] · [[2026-06-29-google-was-forced-to-cap-meta-s-use-of-gemini-after-meta-exc]]
 <!-- graph:end -->

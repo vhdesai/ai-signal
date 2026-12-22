@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-24-anthropic-seeks-palantir-style-voting-control-for-its-seven
 - 2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-a-nasda
+- 2026-12-07-amodei-says-an-investor-made-mafia-style-threats-over-califo
 - 2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-nasdaq
 - 2026-06-04-anthropic-s-daniela-amodei-shrugs-off-doubts-about-ai-return
-- 2026-08-27-anthropic-considers-letting-shareholders-sell-in-ipo-departi
 embedding_id: 2026-08-18-anthropic-prepares-supervoting-power-for-dario-amodei-as-it
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic is preparing to give CEO Dario Amodei and co-founders supervoting stoc
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-24-anthropic-seeks-palantir-style-voting-control-for-its-seven]] · [[2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-a-nasda]] · [[2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-nasdaq]] · [[2026-06-04-anthropic-s-daniela-amodei-shrugs-off-doubts-about-ai-return]] · [[2026-08-27-anthropic-considers-letting-shareholders-sell-in-ipo-departi]]
+**Related:** [[2026-09-24-anthropic-seeks-palantir-style-voting-control-for-its-seven]] · [[2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-a-nasda]] · [[2026-12-07-amodei-says-an-investor-made-mafia-style-threats-over-califo]] · [[2026-09-25-anthropic-seeks-50-1-founder-voting-control-ahead-of-nasdaq]] · [[2026-06-04-anthropic-s-daniela-amodei-shrugs-off-doubts-about-ai-return]]
 <!-- graph:end -->

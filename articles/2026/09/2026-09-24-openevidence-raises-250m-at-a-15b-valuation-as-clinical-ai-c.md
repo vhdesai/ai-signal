@@ -8,7 +8,7 @@ url_canonical: https://www.businessinsider.com/chatgpt-for-medicine-openevidence
 url_status: ok
 digest_source: digests\raw\2026-09-25_065721_Inbox_Daily AI News Digest – September
   25, 2026.md
-content_hash: 26e6909e665d58bafe4be00047b915e90c62159e99e905a5b58629895ca8524c
+content_hash: 7bec091de12bb930d6ff7b1e8160e1dcabf721d548416831d752eb4c6e46ad7d
 normalized_title_hash: d2c41feeb808e5d5
 canonical_url_hash: 404555d99f4544ee
 tags: []
@@ -33,7 +33,7 @@ event_name: ''
 
 # OpenEvidence Raises $250M at a $15B Valuation as Clinical AI Consolidates
 
-OpenEvidence — the clinical search platform used daily by roughly 40% of US physicians — closed a $250M round led by hospital systems and Andreessen Horowitz, lifting its valuation 25% above the $12B mark set in January. Reporting indicates the founders are fielding acquisition interest and would consider deals that include access to compute. The company has raised more than $1B in twelve months, and this week announced a partnership with Anthropic covering nearly 100 low- and middle-income countries. Clinical AI has moved from pilot to consolidation phase inside twelve months — a template for what other vertical categories should expect in 2027. Infrastructure BREAKING INFRASTRUCTURE
+OpenEvidence — the clinical search platform used daily by roughly 40% of US physicians — closed a $250M round led by hospital systems and Andreessen Horowitz, lifting its valuation 25% above the $12B mark set in January. Reporting indicates the founders are fielding acquisition interest and would consider deals that include access to compute. The company has raised more than $1B in twelve months, and this week announced a partnership with Anthropic covering nearly 100 low- and middle-income countries. Clinical AI has moved from pilot to consolidation phase inside twelve months — a template for what other vertical categories should expect in 2027. Infrastructure INFRASTRUCTURE
 
 <!-- graph:start -->
 ## Connections

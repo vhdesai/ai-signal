@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-11-23-sierra-doubles-valuation-to-30-billion-in-six-months
 - 2026-11-23-sierra-raises-1-75-billion-at-a-30-billion-valuation-as-ai-c
 - 2026-05-04-trendingsierra-raises-950m-as-enterprise-ai-competition-inte
+- 2026-11-19-palo-alto-networks-buys-applied-compute-for-4-5-billion-as-s
 - 2026-08-13-openai-backed-thrive-holdings-raises-2b-at-12b-valuation
-- 2026-11-18-november-18-2026-wall-street-journal
 embedding_id: 2026-11-23-sierra-doubles-its-valuation-to-30-billion-in-six-months-as
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Bret Taylor's Sierra raised $1.75 billion in a Series F led by Greenoaks and Lig
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-23-sierra-doubles-valuation-to-30-billion-in-six-months]] · [[2026-11-23-sierra-raises-1-75-billion-at-a-30-billion-valuation-as-ai-c]] · [[2026-05-04-trendingsierra-raises-950m-as-enterprise-ai-competition-inte]] · [[2026-08-13-openai-backed-thrive-holdings-raises-2b-at-12b-valuation]] · [[2026-11-18-november-18-2026-wall-street-journal]]
+**Related:** [[2026-11-23-sierra-doubles-valuation-to-30-billion-in-six-months]] · [[2026-11-23-sierra-raises-1-75-billion-at-a-30-billion-valuation-as-ai-c]] · [[2026-05-04-trendingsierra-raises-950m-as-enterprise-ai-competition-inte]] · [[2026-11-19-palo-alto-networks-buys-applied-compute-for-4-5-billion-as-s]] · [[2026-08-13-openai-backed-thrive-holdings-raises-2b-at-12b-valuation]]
 <!-- graph:end -->

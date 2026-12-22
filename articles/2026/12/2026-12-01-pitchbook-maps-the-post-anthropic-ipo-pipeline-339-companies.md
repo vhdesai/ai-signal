@@ -28,6 +28,7 @@ related_article_ids:
 - 2026-10-01-pitchbook-anthropic-revenue-jumped-from-4-73b-q1-2026-to-11
 - 2026-05-28-anthropic-raises-65b-at-965b-valuation-surpassing-openai-as
 - 2026-07-03-anthropic-taps-freshfields-to-steer-a-potential-trillion-dol
+- 2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took
 embedding_id: 2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies
 event_name: ''
 ---
@@ -41,5 +42,5 @@ PitchBook counts 339 VC-backed companies with a better-than-50% chance of going 
 
 **Entities:** [[Anthropic]] · [[Scale AI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion]] · [[2026-10-01-pitchbook-anthropic-revenue-jumped-from-4-73b-q1-2026-to-11]] · [[2026-05-28-anthropic-raises-65b-at-965b-valuation-surpassing-openai-as]] · [[2026-07-03-anthropic-taps-freshfields-to-steer-a-potential-trillion-dol]]
+**Related:** [[2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion]] · [[2026-10-01-pitchbook-anthropic-revenue-jumped-from-4-73b-q1-2026-to-11]] · [[2026-05-28-anthropic-raises-65b-at-965b-valuation-surpassing-openai-as]] · [[2026-07-03-anthropic-taps-freshfields-to-steer-a-potential-trillion-dol]] · [[2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took]]
 <!-- graph:end -->

@@ -1,17 +1,19 @@
 ---
 type: entity-hub
 hub: TSMC
-member_count: 90
+member_count: 92
 ---
 
 # TSMC
 
-> Auto-generated entity hub. 90 connected article(s).
+> Auto-generated entity hub. 92 connected article(s).
 
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]
 - `2026-12-16` [[2026-12-16-reuters-spacex-is-building-an-ai-chip-with-broadcom-musk-cal|Reuters: SpaceX is building an AI chip with Broadcom; Musk calls the report “not true”]]
 - `2026-12-13` [[2026-12-13-berkeley-led-aisle-study-finds-ai-scientists-that-ace-simula|Berkeley-led AISLE study finds AI "scientists" that ace simulations fail in real labs]]
+- `2026-12-12` [[2026-12-12-china-s-chip-gap-smic-co-founder-says-5-6-years-behind-tsmc|China’s Chip Gap: SMIC Co-Founder Says 5–6 Years Behind TSMC as Huawei Unveils Custom HBM]]
 - `2026-12-12` [[2026-12-12-baidu-logs-hint-at-a-6-144-gpu-nvidia-b300-cluster-as-smic-s|Baidu logs hint at a 6,144-GPU Nvidia B300 cluster as SMIC says China's chip gap with TSMC has widened]]
+- `2026-12-10` [[2026-12-10-broadcom-revenue-nearly-doubles-as-ai-demand-exceeds-our-abi|Broadcom Revenue Nearly Doubles as AI Demand “Exceeds Our Ability to Supply”]]
 - `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-calling-the-buil|TSMC breaks ground on its fifth Arizona fab, calling the build-out the largest foreign direct investment in US history]]
 - `2026-12-04` [[2026-12-04-tsmc-breaks-ground-on-its-fifth-arizona-fab-with-trump-and-c|TSMC breaks ground on its fifth Arizona fab with Trump and chip CEOs, as Huang stays away]]
 - `2026-12-04` [[2026-12-04-purdue-lab-launches-the-synthguard-deepfake-detection-platfo|Purdue lab launches the SynthGuard deepfake-detection platform and partners with Incode]]
@@ -21,6 +23,7 @@ member_count: 90
 - `2026-11-19` [[2026-11-19-anthropic-s-record-nasdaq-debut-collides-with-a-deepening-ai|Anthropic's record Nasdaq debut collides with a deepening AI selloff]]
 - `2026-11-17` [[2026-11-17-anthropic-approaches-ipo-pricing-final-terms-remain-unverifi|Anthropic approaches IPO pricing; final terms remain unverified]]
 - `2026-11-16` [[2026-11-16-nvidia-s-open-checkbook-era-is-ending-as-its-slump-rattles-a|Nvidia's open-checkbook era is ending as its slump rattles Asia's chipmakers and lifts equal-weight funds]]
+- `2026-11-15` [[2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a|Anthropic's IPO Lands as the Embattled AI Trade Looks for a Bright Spot]]
 - `2026-11-15` [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp|Anthropic heads into Thursday's Nasdaq debut with $900B+ in spending commitments]]
 - `2026-11-15` [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900-billio|Anthropic heads into Thursday's Nasdaq debut with $900 billion in commitments and a $104 billion nine-month loss]]
 - `2026-11-14` [[2026-11-14-cerebras-says-its-next-generation-wse-5-chip-is-ahead-of-sch|Cerebras says its next-generation WSE-5 chip is ahead of schedule, with CS-5 systems due in early summer 2027]]
@@ -29,10 +32,12 @@ member_count: 90
 - `2026-11-10` [[2026-11-10-anthropic-sets-an-ipo-price-range-of-70-to-78-per-share-valu|Anthropic sets an IPO price range of $70 to $78 per share, valuing the company at up to $1.404 trillion]]
 - `2026-11-10` [[2026-11-10-anthropic-sets-a-70-78-ipo-range-valuing-it-at-up-to-1-4-tri|Anthropic sets a $70–$78 IPO range, valuing it at up to $1.4 trillion with a $26 billion strategic side deal]]
 - `2026-11-10` [[2026-11-10-anthropic-sets-ipo-range-at-70-78-implying-up-to-1-404-trill|Anthropic sets IPO range at $70–$78, implying up to $1.404 trillion valuation]]
+- `2026-11-10` [[2026-11-10-anthropic-sets-ipo-range-at-70-78-implying-up-to-a-1-4-trill|Anthropic Sets IPO Range at $70–$78, Implying Up to a $1.4 Trillion Valuation]]
 - `2026-11-09` [[2026-11-09-google-adds-tpu-8tx-and-tpu-8i-max-as-nvidia-opens-nvlink-fu|Google adds TPU 8tx and TPU 8i Max as Nvidia opens NVLink Fusion to Korean inference chips]]
 - `2026-11-08` [[2026-11-08-power-and-memory-bottlenecks-bite-used-turbines-a-norwegian|Power and memory bottlenecks bite: used turbines, a Norwegian grid freeze and TSMC eyeing memory]]
 - `2026-11-06` [[2026-11-06-tsmc-weighs-making-3d-dram-at-nvidia-s-request-as-the-memory|TSMC weighs making 3D DRAM at Nvidia's request as the memory shortage deepens]]
 - `2026-11-06` [[2026-11-06-house-committees-ask-jensen-huang-for-a-closed-door-briefing|House committees ask Jensen Huang for a closed-door briefing over an alleged Chinese spy asset]]
+- `2026-10-15` [[2026-10-15-tsmc-posts-record-profit-on-robust-ai-chip-demand|TSMC Posts Record Profit on Robust AI Chip Demand]]
 - `2026-10-12` [[2026-10-12-microsoft-unveils-maia-300-its-latest-custom-ai-chip|Microsoft unveils Maia 300, its latest custom AI chip]]
 - `2026-09-21` [[2026-09-21-meta-s-iris-ai-chip-enters-mass-production-at-tsmc-3nm|Meta's Iris AI Chip Enters Mass Production at TSMC 3nm]]
 - `2026-09-21` [[2026-09-21-meta-s-iris-ai-accelerator-mtia-gen-3-enters-mass-production|Meta's Iris AI Accelerator (MTIA Gen 3) Enters Mass Production at TSMC 3nm]]
@@ -53,7 +58,6 @@ member_count: 90
 - `2026-08-10` [[2026-08-10-microsoft-reportedly-orders-300-000-maia-300-accelerators-fr|Microsoft Reportedly Orders 300,000+ Maia 300 Accelerators from TSMC]]
 - `2026-08-10` [[2026-08-10-microsoft-plans-10-production-ramp-of-next-gen-maia-ai-chip|Microsoft Plans 10× Production Ramp of Next-Gen Maia AI Chip]]
 - `2026-08-10` [[2026-08-10-intel-raises-15-billion-in-a-common-stock-offering-to-fund-a|Intel raises $15 billion in a common stock offering to fund AI chip growth]]
-- `2026-08-09` [[2026-08-09-daily-ai-news-digest-august-10-2026|Daily AI News Digest – August 10, 2026]]
 - `2026-08-06` [[2026-08-06-tesla-and-spacex-commit-16-8b-to-terafab-semiconductor-compl|Tesla and SpaceX commit $16.8B to Terafab semiconductor complex in Texas]]
 - `2026-07-30` [[2026-07-30-tsmc-works-on-advanced-ai-chip-packaging-as-the-infrastructu|TSMC works on advanced AI chip packaging as the infrastructure bottleneck shifts]]
 - `2026-07-30` [[2026-07-30-tsmc-develops-ai-chip-packaging-technology-to-counter-intel|TSMC develops AI chip-packaging technology to counter Intel]]
@@ -66,12 +70,10 @@ member_count: 90
 - `2026-07-16` [[2026-07-16-tsmc-plans-another-100-billion-u-s-investment-as-ai-demand-l|TSMC plans another $100 billion U.S. investment as AI demand lifts earnings]]
 - `2026-07-15` [[2026-07-15-asml-raises-2026-guidance-a-second-time-on-strong-ai-chip-de|ASML raises 2026 guidance a second time on strong AI chip demand]]
 - `2026-07-13` [[2026-07-13-tsmc-posts-record-q2-revenue-up-36-on-ai-demand-june-sales-j|TSMC posts record Q2 revenue, up 36% on AI demand; June sales jump ~68%]]
-- `2026-07-13` [[2026-07-13-monday-july-13-2026|Monday, July 13, 2026]]
 - `2026-07-13` [[2026-07-13-meta-readies-its-custom-iris-ai-chip-for-september-productio|Meta readies its custom “Iris” AI chip for September production]]
 - `2026-07-13` [[2026-07-13-capital-and-governance-outran-the-model-race-four-multi-bill|Capital and governance outran the model race. Four multi-billion-dollar infrastructure commitments — Meta, Intel, Samsung, TSMC — landed in one day. 200+ economists (15 Nobel laureates) warned on AI labor disruption, Xi will keynote next week's World AI Conference, and a security teardown found xAI's Grok CLI uploads entire repos including secrets. Nine items follow.]]
 - `2026-07-12` [[2026-07-12-tsmc-breaks-ground-on-three-more-advanced-packaging-fabs-as|TSMC breaks ground on three more advanced-packaging fabs as Q2 revenue hits record]]
 - `2026-07-12` [[2026-07-12-tsmc-breaks-ground-on-three-more-advanced-packaging-fabs-at|TSMC Breaks Ground on Three More Advanced-Packaging Fabs at Chiayi; Q2 Revenue Hits Record]]
-- `2026-07-12` [[2026-07-12-july-13-2026|July 13, 2026]]
 - `2026-06-26` [[2026-06-26-samsung-group-to-unveil-648b-1-000-trillion-won-south-korea|Samsung Group to unveil ~$648B (1,000 trillion won) South Korea investment in chips and AI]]
 - `2026-06-25` [[2026-06-25-ibm-claims-first-sub-1nm-transistor-a-0-7nm-nanostack-archit|IBM claims first sub-1nm transistor — a 0.7nm "nanostack" architecture]]
 - `2026-06-11` [[2026-06-11-google-in-talks-with-samsung-to-manufacture-next-gen-ai-chip|Google in Talks with Samsung to Manufacture Next-Gen AI Chip]]

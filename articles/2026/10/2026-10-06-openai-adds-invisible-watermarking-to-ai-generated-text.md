@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-10-06_081006_Inbox_Fw Daily AI News Digest - October
   6, 2026.md
-content_hash: 601fd2fac1bb0e924c3ef09529f7ba580f13695736e86bc97b8b42a0ac7c918a
+content_hash: 647531b4ba73b674abb6ee872208f8a3cef37e82e615150690b391184b4f59f2
 normalized_title_hash: 22009c28ab2ebfa4
 canonical_url_hash: ''
 tags: []
@@ -28,7 +28,7 @@ event_name: ''
 
 # OpenAI adds invisible watermarking to AI-generated text
 
-OpenAI is adding an invisible watermark to AI-generated text, according to Mashable. The move arrives as regulators, educators and publishers demand provenance for AI-written content and as OpenAI faces mounting pressure from rogue-agent incidents. If robust against paraphrasing and editing, text watermarking could become the first mainstream provenance control used by millions of ChatGPT users. Products & Tools NEW ENTERPRISE
+OpenAI is adding an invisible watermark to AI-generated text, according to Mashable. The move arrives as regulators, educators and publishers demand provenance for AI-written content and as OpenAI faces mounting pressure from rogue-agent incidents. If robust against paraphrasing and editing, text watermarking could become the first mainstream provenance control used by millions of ChatGPT users. Products & Tools ENTERPRISE
 
 <!-- graph:start -->
 ## Connections

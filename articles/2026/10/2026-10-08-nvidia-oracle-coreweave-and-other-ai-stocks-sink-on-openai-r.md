@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-09-openai-revenue-confusion-hits-oracle-coreweave-and-the-ai-ch
-- 2026-12-03-december-4-2026-the-decoder
 - 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt
+- 2026-10-09-openai-revenue-confusion-hits-oracle-and-the-ai-chip-stack
+- 2026-10-11-openai-s-20b-revenue-gap-still-rattles-the-ai-trade
 - 2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes
-- 2026-12-04-openai-s-revenue-shortfall-hits-neocloud-stocks-as-brockman
 embedding_id: 2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI reported roughly $50 billion annualized revenue; a previously reported $6
 
 **Entities:** [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-09-openai-revenue-confusion-hits-oracle-coreweave-and-the-ai-ch]] · [[2026-12-03-december-4-2026-the-decoder]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes]] · [[2026-12-04-openai-s-revenue-shortfall-hits-neocloud-stocks-as-brockman]]
+**Related:** [[2026-10-09-openai-revenue-confusion-hits-oracle-coreweave-and-the-ai-ch]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-10-09-openai-revenue-confusion-hits-oracle-and-the-ai-chip-stack]] · [[2026-10-11-openai-s-20b-revenue-gap-still-rattles-the-ai-trade]] · [[2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes]]
 <!-- graph:end -->

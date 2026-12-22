@@ -9,7 +9,7 @@ url_canonical: https://www.cmu.edu/news/stories/archives/2026/july/cmu-researche
 url_status: ok
 digest_source: digests\raw\2026-07-10_082135_Inbox_Fw Daily AI News Digest - July
   10, 2026.md
-content_hash: 15353ffd210531ca5a8074114dcc0edfc7c3c16924d41bf2406c24f798528b47
+content_hash: ef48c8dfaf6f7d399e7469e988f17e85e259f66b0d4ce492c61816b0182232f0
 normalized_title_hash: 92cd295a33bf3fb1
 canonical_url_hash: 669c3eb8af3bad00
 tags: []
@@ -31,7 +31,7 @@ event_name: ''
 
 # Carnegie Mellon releases Robot I/O, open-source infrastructure to move AI between robots
 
-CMU released Robot I/O, an open-source Python framework for robot control, data collection, teleoperation, and VLA deployment across single-arm, bimanual, and humanoid platforms. The framework addresses a practical bottleneck: moving robot AI across hardware without rebuilding the stack each time. Academic Research NEW SCIENTIFIC AI
+CMU released Robot I/O, an open-source Python framework for robot control, data collection, teleoperation, and VLA deployment across single-arm, bimanual, and humanoid platforms. The framework addresses a practical bottleneck: moving robot AI across hardware without rebuilding the stack each time. Academic Research SCIENTIFIC AI
 
 <!-- graph:start -->
 ## Connections

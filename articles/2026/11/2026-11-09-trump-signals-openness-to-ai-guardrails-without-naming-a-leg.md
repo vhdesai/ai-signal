@@ -44,7 +44,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard
 - 2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a
-- 2026-11-08-november-9-2026-semafor
+- 2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m
+- 2026-11-01-data-center-concerns-surface-in-midterm-election-discussion
 embedding_id: 2026-11-09-trump-signals-openness-to-ai-guardrails-without-naming-a-leg
 event_name: ''
 ---
@@ -58,5 +59,5 @@ In a CBS interview, President Trump said AI risks can be managed and indicated o
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard]] · [[2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a]] · [[2026-11-08-november-9-2026-semafor]]
+**Related:** [[2026-11-09-trump-says-ai-risks-can-be-managed-signals-openness-to-guard]] · [[2026-11-09-trump-says-his-administration-once-threatened-a-leader-of-a]] · [[2026-10-24-new-cornell-linked-study-examines-political-preferences-in-m]] · [[2026-11-01-data-center-concerns-surface-in-midterm-election-discussion]]
 <!-- graph:end -->

@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-openai-s-gpt-live-1-2-brings-live-video-and-screen-sharing-t
 - 2026-07-08-openai-launches-gpt-live-a-full-duplex-voice-upgrade-for-cha
 - 2026-12-18-chatgpt-voice-gains-live-video-and-screen-sharing-as-skydive
-- 2026-11-21-openai-brings-gpt-live-1-1-to-its-api-with-a-cheaper-standby
 embedding_id: 2026-12-18-openai-makes-video-capable-gpt-live-1-2-the-default-chatgpt
 event_name: ''
 ---
@@ -37,5 +37,5 @@ OpenAI released GPT-Live-1.2, a new version of its full-duplex conversational mo
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-08-openai-launches-gpt-live-a-full-duplex-voice-upgrade-for-cha]] · [[2026-12-18-chatgpt-voice-gains-live-video-and-screen-sharing-as-skydive]] · [[2026-11-21-openai-brings-gpt-live-1-1-to-its-api-with-a-cheaper-standby]]
+**Related:** [[2026-12-18-openai-s-gpt-live-1-2-brings-live-video-and-screen-sharing-t]] · [[2026-07-08-openai-launches-gpt-live-a-full-duplex-voice-upgrade-for-cha]] · [[2026-12-18-chatgpt-voice-gains-live-video-and-screen-sharing-as-skydive]]
 <!-- graph:end -->

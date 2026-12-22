@@ -20,7 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-02-after-research-by-consumer-group-us-pirg-and-a-campaign-by-m
+- 2026-10-19-children-could-mistake-ai-chatbots-for-humans-scientists-war
 - 2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors
 - 2026-12-08-uk-plans-to-extend-online-safety-law-to-standalone-ai-chatbo
 - 2026-05-24-amazon-s-bee-ai-wearable-an-always-listening-personal-assist
@@ -38,5 +38,5 @@ Talking dolls and teddy bears powered by AI chatbots are no longer being allowed
 
 **Entities:** [[Amazon]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-02-after-research-by-consumer-group-us-pirg-and-a-campaign-by-m]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]] · [[2026-12-08-uk-plans-to-extend-online-safety-law-to-standalone-ai-chatbo]] · [[2026-05-24-amazon-s-bee-ai-wearable-an-always-listening-personal-assist]] · [[2026-07-25-wsj-investigation-chatbots-coaxed-into-detailed-weapons-inst]]
+**Related:** [[2026-10-19-children-could-mistake-ai-chatbots-for-humans-scientists-war]] · [[2026-10-28-new-york-restricts-unsafe-ai-chatbot-features-for-minors]] · [[2026-12-08-uk-plans-to-extend-online-safety-law-to-standalone-ai-chatbo]] · [[2026-05-24-amazon-s-bee-ai-wearable-an-always-listening-personal-assist]] · [[2026-07-25-wsj-investigation-chatbots-coaxed-into-detailed-weapons-inst]]
 <!-- graph:end -->

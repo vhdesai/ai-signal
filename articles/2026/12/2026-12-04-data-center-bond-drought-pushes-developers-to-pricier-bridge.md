@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par
 - 2026-10-12-bain-s-bridge-data-centres-seeks-upsized-6-6b-loan-for-malay
 - 2026-07-30-banks-discuss-15-billion-loan-for-anthropic-data-center-back
 - 2026-07-29-spend-now-lease-later-data-center-bridge-financing-demand-su
 - 2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l
-- 2026-12-16-apollo-and-goldman-design-a-tranched-structure-for-nvidia-ch
 embedding_id: 2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge
 event_name: ''
 ---
@@ -42,5 +42,5 @@ bond issuance to finance data center projects has dried up for a couple of month
 
 **Entities:** [[AMD]] · [[Anthropic]] · [[Google]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-12-bain-s-bridge-data-centres-seeks-upsized-6-6b-loan-for-malay]] · [[2026-07-30-banks-discuss-15-billion-loan-for-anthropic-data-center-back]] · [[2026-07-29-spend-now-lease-later-data-center-bridge-financing-demand-su]] · [[2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l]] · [[2026-12-16-apollo-and-goldman-design-a-tranched-structure-for-nvidia-ch]]
+**Related:** [[2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par]] · [[2026-10-12-bain-s-bridge-data-centres-seeks-upsized-6-6b-loan-for-malay]] · [[2026-07-30-banks-discuss-15-billion-loan-for-anthropic-data-center-back]] · [[2026-07-29-spend-now-lease-later-data-center-bridge-financing-demand-su]] · [[2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l]]
 <!-- graph:end -->

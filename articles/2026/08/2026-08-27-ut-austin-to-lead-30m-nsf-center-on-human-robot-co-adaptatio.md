@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-ut-austin-s-kristen-grauman-wins-nsf-and-nih-grants-to-build
+- 2026-09-03-nsf-launches-nairr-operations-center-led-by-uc-san-diego-and
 - 2026-09-04-nsf-launches-nairr-operations-center-led-by-uc-san-diego-and
 - 2026-12-09-ut-austin-s-georgios-pavlakos-wins-nsf-career-award-to-teach
 - 2026-07-09-ut-austin-keeping-humanity-at-the-center-of-ai-in-education
-- 2026-04-12-purdue-university-announced-that-all-undergraduate-students
 embedding_id: 2026-08-27-ut-austin-to-lead-30m-nsf-center-on-human-robot-co-adaptatio
 event_name: ''
 ---
@@ -41,5 +41,5 @@ UT Austin will lead a new five-year, $30 million NSF Science and Technology Cent
 
 **Entities:** [[Amazon]] · [[Google]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-09-ut-austin-s-kristen-grauman-wins-nsf-and-nih-grants-to-build]] · [[2026-09-04-nsf-launches-nairr-operations-center-led-by-uc-san-diego-and]] · [[2026-12-09-ut-austin-s-georgios-pavlakos-wins-nsf-career-award-to-teach]] · [[2026-07-09-ut-austin-keeping-humanity-at-the-center-of-ai-in-education]] · [[2026-04-12-purdue-university-announced-that-all-undergraduate-students]]
+**Related:** [[2026-12-09-ut-austin-s-kristen-grauman-wins-nsf-and-nih-grants-to-build]] · [[2026-09-03-nsf-launches-nairr-operations-center-led-by-uc-san-diego-and]] · [[2026-09-04-nsf-launches-nairr-operations-center-led-by-uc-san-diego-and]] · [[2026-12-09-ut-austin-s-georgios-pavlakos-wins-nsf-career-award-to-teach]] · [[2026-07-09-ut-austin-keeping-humanity-at-the-center-of-ai-in-education]]
 <!-- graph:end -->

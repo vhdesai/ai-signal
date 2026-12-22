@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-04-nvidia-and-aws-publish-complementary-approaches-to-governed
+- 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
+- 2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed
 - 2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r
 - 2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici
-- 2026-08-01-aws-announced-a-preview-of-an-agentic-catalog-experience-in
-- 2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness
 embedding_id: 2026-09-04-aws-details-lifecycle-policies-for-long-running-agent-memory
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AWS published a deployable reference architecture that scores, consolidates, and
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-04-nvidia-and-aws-publish-complementary-approaches-to-governed]] · [[2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]] · [[2026-08-01-aws-announced-a-preview-of-an-agentic-catalog-experience-in]] · [[2026-12-09-apple-researchers-argue-ai-agents-need-persistent-awareness]]
+**Related:** [[2026-09-04-nvidia-and-aws-publish-complementary-approaches-to-governed]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]]
 <!-- graph:end -->

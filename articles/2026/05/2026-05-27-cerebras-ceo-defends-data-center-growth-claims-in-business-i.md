@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-21-cerebras-ceo-andrew-feldman-on-why-he-built-the-world-s-larg
 - 2026-05-27-trending-cerebras-68-ipo-pop-draws-fresh-ark-buying-ceo-warn
+- 2026-10-05-cerebras-rebounds-after-sam-altman-calls-it-a-close-partner
 - 2026-10-10-cerebras-growth-invites-nvidia-comparisons-but-profitability
-- 2026-08-12-cerebras-raises-full-year-guidance-but-shares-fall-14
-- 2026-04-22-meta-is-deploying-new-tracking-software-called-the-model-cap
+- 2026-11-12-cerebras-beats-estimates-lands-microsoft-deal-and-projects-r
 embedding_id: 2026-05-27-cerebras-ceo-defends-data-center-growth-claims-in-business-i
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Cerebras CEO Andrew Feldman addressed criticism of the company's AI data-center 
 
 **Entities:** [[Cerebras]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-21-cerebras-ceo-andrew-feldman-on-why-he-built-the-world-s-larg]] · [[2026-05-27-trending-cerebras-68-ipo-pop-draws-fresh-ark-buying-ceo-warn]] · [[2026-10-10-cerebras-growth-invites-nvidia-comparisons-but-profitability]] · [[2026-08-12-cerebras-raises-full-year-guidance-but-shares-fall-14]] · [[2026-04-22-meta-is-deploying-new-tracking-software-called-the-model-cap]]
+**Related:** [[2026-05-21-cerebras-ceo-andrew-feldman-on-why-he-built-the-world-s-larg]] · [[2026-05-27-trending-cerebras-68-ipo-pop-draws-fresh-ark-buying-ceo-warn]] · [[2026-10-05-cerebras-rebounds-after-sam-altman-calls-it-a-close-partner]] · [[2026-10-10-cerebras-growth-invites-nvidia-comparisons-but-profitability]] · [[2026-11-12-cerebras-beats-estimates-lands-microsoft-deal-and-projects-r]]
 <!-- graph:end -->

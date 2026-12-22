@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-09-openai-claims-10-000-agent-system-produced-navier-stokes-pro
 - 2026-09-08-openai-publishes-agent-generated-proof-of-finite-time-singul
 - 2026-09-11-openai-pulls-caltech-mathathon-sponsorship-amid-navier-stoke
-- 2026-09-12-immature-playground-boasting-mathematicians-uneasy-at-openai
+- 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje
 embedding_id: 2026-09-14-clay-mathematics-institute-navier-stokes-millennium-prize-pr
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The Clay Mathematics Institute stated that the Navier-Stokes existence-and-smoot
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-09-openai-claims-10-000-agent-system-produced-navier-stokes-pro]] · [[2026-09-08-openai-publishes-agent-generated-proof-of-finite-time-singul]] · [[2026-09-11-openai-pulls-caltech-mathathon-sponsorship-amid-navier-stoke]] · [[2026-09-12-immature-playground-boasting-mathematicians-uneasy-at-openai]]
+**Related:** [[2026-09-09-openai-claims-10-000-agent-system-produced-navier-stokes-pro]] · [[2026-09-08-openai-publishes-agent-generated-proof-of-finite-time-singul]] · [[2026-09-11-openai-pulls-caltech-mathathon-sponsorship-amid-navier-stoke]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje]]
 <!-- graph:end -->

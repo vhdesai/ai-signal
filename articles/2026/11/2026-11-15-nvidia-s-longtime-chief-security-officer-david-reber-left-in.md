@@ -23,8 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before
 - 2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur
-- 2026-11-12-jensen-huang-resigns-as-nvidia-ceo-cfo-colette-kress-becomes
-- 2026-11-17-nvidia-s-board-shuts-the-door-on-huang-s-return-as-the-sec-o
+- 2026-11-13-reuters-huang-misled-nvidia-s-top-lawyer-about-his-ties-to-a
 embedding_id: 2026-11-15-nvidia-s-longtime-chief-security-officer-david-reber-left-in
 event_name: ''
 ---
@@ -38,5 +37,5 @@ Nvidia's longtime chief security officer, David Reber, left in August for health
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before]] · [[2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur]] · [[2026-11-12-jensen-huang-resigns-as-nvidia-ceo-cfo-colette-kress-becomes]] · [[2026-11-17-nvidia-s-board-shuts-the-door-on-huang-s-return-as-the-sec-o]]
+**Related:** [[2026-12-18-nvidia-s-board-says-it-consulted-bessent-and-clayton-before]] · [[2026-11-23-huang-s-return-doesn-t-close-nvidia-s-export-control-exposur]] · [[2026-11-13-reuters-huang-misled-nvidia-s-top-lawyer-about-his-ties-to-a]]
 <!-- graph:end -->

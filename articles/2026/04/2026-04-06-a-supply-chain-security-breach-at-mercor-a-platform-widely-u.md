@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre
 - 2026-04-02-breaking-mercor-and-litellm-breach-exposes-4tb-of-data-mar-3
 - 2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar
-- 2026-08-15-defunct-startups-slack-archives-are-becoming-agent-training
+- 2026-12-12-google-reportedly-pauses-work-with-mercor-as-study-maps-labs
 embedding_id: 2026-04-06-a-supply-chain-security-breach-at-mercor-a-platform-widely-u
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A supply chain security breach at Mercor — a platform widely used to source an
 ## Connections
 
 **Entities:** [[Meta]]
-**Related:** [[2026-04-04-mercor-the-10b-ai-startup-serving-anthropic-openai-and-meta]] · [[2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre]] · [[2026-04-02-breaking-mercor-and-litellm-breach-exposes-4tb-of-data-mar-3]] · [[2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar]] · [[2026-08-15-defunct-startups-slack-archives-are-becoming-agent-training]]
+**Related:** [[2026-04-04-mercor-the-10b-ai-startup-serving-anthropic-openai-and-meta]] · [[2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre]] · [[2026-04-02-breaking-mercor-and-litellm-breach-exposes-4tb-of-data-mar-3]] · [[2026-12-12-google-pauses-work-with-mercor-as-a-study-maps-the-labs-shar]] · [[2026-12-12-google-reportedly-pauses-work-with-mercor-as-study-maps-labs]]
 <!-- graph:end -->

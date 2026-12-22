@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and
 - 2026-11-25-anthropic-s-beta-lets-users-on-all-plans-install-artifacts-c
 - 2026-08-07-claude-code-adds-cross-session-messaging-for-parallel-agent
-- 2026-11-12-claude-moves-into-factories-and-google-meet-as-databricks-br
 embedding_id: 2026-12-12-anthropic-tests-merging-chat-and-claude-code-into-a-single-c
 event_name: ''
 ---
@@ -40,5 +39,5 @@ A “Merge Chat and Code” option has surfaced in a beta “New look” section
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-17-anthropic-launches-claude-code-projects-in-beta-for-persiste]] · [[2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and]] · [[2026-11-25-anthropic-s-beta-lets-users-on-all-plans-install-artifacts-c]] · [[2026-08-07-claude-code-adds-cross-session-messaging-for-parallel-agent]] · [[2026-11-12-claude-moves-into-factories-and-google-meet-as-databricks-br]]
+**Related:** [[2026-09-17-anthropic-launches-claude-code-projects-in-beta-for-persiste]] · [[2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and]] · [[2026-11-25-anthropic-s-beta-lets-users-on-all-plans-install-artifacts-c]] · [[2026-08-07-claude-code-adds-cross-session-messaging-for-parallel-agent]]
 <!-- graph:end -->

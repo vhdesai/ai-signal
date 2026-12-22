@@ -2,7 +2,7 @@
 article_id: 2026-05-26-google-i-o-2026-recap-highlights-gemini-3-5-flash-omni-and-a
 title: Google I/O 2026 Recap Highlights Gemini 3.5 Flash, Omni, and Antigravity 2.0
 date: '2026-05-26'
-source: 'Source: MarketBeat / Yahoo Finance'
+source: MarketBeat / Yahoo Finance
 url_original: null
 url_canonical: null
 url_status: missing
@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-05-28-google-continues-gemini-omni-and-gemini-3-5-flash-rollout-fo
 - 2026-05-19-breaking-google-gemini-3-5-flash-gemini-omni-launch-at-googl
 - 2026-05-19-google-i-o-2026-gemini-3-5-flash-and-the-agentic-layer
+- event-google-i-o-2026-google-i-o-2026-overview
 embedding_id: 2026-05-26-google-i-o-2026-recap-highlights-gemini-3-5-flash-omni-and-a
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Coverage of Google I/O 2026 continued into May 26, with analysts highlighting Ge
 ## Connections
 
 **Entities:** [[Google]]
-**Related:** [[2026-05-28-google-continues-gemini-omni-and-gemini-3-5-flash-rollout-fo]] · [[2026-05-19-breaking-google-gemini-3-5-flash-gemini-omni-launch-at-googl]] · [[2026-05-19-google-i-o-2026-gemini-3-5-flash-and-the-agentic-layer]]
+**Related:** [[2026-05-28-google-continues-gemini-omni-and-gemini-3-5-flash-rollout-fo]] · [[2026-05-19-breaking-google-gemini-3-5-flash-gemini-omni-launch-at-googl]] · [[2026-05-19-google-i-o-2026-gemini-3-5-flash-and-the-agentic-layer]] · [[event-google-i-o-2026-google-i-o-2026-overview]]
 <!-- graph:end -->

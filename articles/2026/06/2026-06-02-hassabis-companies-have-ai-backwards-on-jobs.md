@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-14-hassabis-calls-recent-ai-hacks-early-warning-shots
 - 2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body
+- 2026-12-07-at-mit-demis-hassabis-says-ai-s-speed-is-his-biggest-worry
 - 2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d
 - 2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i
-- 2026-05-27-demis-hassabis-today-s-ai-agents-are-a-practice-run-for-agi
-- 2026-05-19-deepmind-ceo-demis-hassabis-at-google-i-o-agi-is-just-a-few
 embedding_id: 2026-06-02-hassabis-companies-have-ai-backwards-on-jobs
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google DeepMind CEO Demis Hassabis argued that firms using AI productivity gains
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body]] · [[2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d]] · [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i]] · [[2026-05-27-demis-hassabis-today-s-ai-agents-are-a-practice-run-for-agi]] · [[2026-05-19-deepmind-ceo-demis-hassabis-at-google-i-o-agi-is-just-a-few]]
+**Related:** [[2026-10-14-hassabis-calls-recent-ai-hacks-early-warning-shots]] · [[2026-08-13-wsj-reports-deepmind-s-hassabis-pitched-an-ai-oversight-body]] · [[2026-12-07-at-mit-demis-hassabis-says-ai-s-speed-is-his-biggest-worry]] · [[2026-08-07-google-restructures-ai-leadership-hassabis-steps-back-jeff-d]] · [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i]]
 <!-- graph:end -->

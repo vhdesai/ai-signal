@@ -20,7 +20,7 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-11-10-november-10-2026-wall-street-journal-3
+canonical_article_id: 2026-11-10-the-ai-financing-squeeze-shows-up-in-results-softbank-s-7-bi
 related_article_ids: []
 embedding_id: 2026-11-10-the-financing-squeeze-shows-up-in-results-softbank-s-7-billi
 event_name: ''
@@ -35,5 +35,5 @@ SoftBank swung to an unexpected quarterly net loss of about $7 billion, includin
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-11-10-november-10-2026-wall-street-journal-3]]
+**Canonical:** [[2026-11-10-the-ai-financing-squeeze-shows-up-in-results-softbank-s-7-bi]]
 <!-- graph:end -->

@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-03-hyperscaler-2026-ai-capex-tracking-700b-combined
 - 2026-07-30-amazon-s-cloud-surge-wins-over-wall-street-despite-higher-ai
+- 2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec
 - 2026-07-31-amazon-s-aws-acceleration-validates-ai-infrastructure-spendi
 - 2026-04-02-source-all-about-lawyer-the-neuron
-- 2026-07-22-alphabet-beats-on-revenue-and-82-cloud-growth-but-205b-capex
 embedding_id: 2026-05-01-big-tech-q1-2026-recap-capex-boom-continues-but-apple-stands
 event_name: ''
 ---
@@ -42,5 +42,5 @@ In a busy earnings week, Meta revenue grew 33%, Alphabet beat across the board, 
 
 **Entities:** [[Apple]] · [[Meta]] · [[Microsoft]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-05-03-hyperscaler-2026-ai-capex-tracking-700b-combined]] · [[2026-07-30-amazon-s-cloud-surge-wins-over-wall-street-despite-higher-ai]] · [[2026-07-31-amazon-s-aws-acceleration-validates-ai-infrastructure-spendi]] · [[2026-04-02-source-all-about-lawyer-the-neuron]] · [[2026-07-22-alphabet-beats-on-revenue-and-82-cloud-growth-but-205b-capex]]
+**Related:** [[2026-05-03-hyperscaler-2026-ai-capex-tracking-700b-combined]] · [[2026-07-30-amazon-s-cloud-surge-wins-over-wall-street-despite-higher-ai]] · [[2026-10-29-microsoft-and-alphabet-earnings-split-the-market-s-ai-scorec]] · [[2026-07-31-amazon-s-aws-acceleration-validates-ai-infrastructure-spendi]] · [[2026-04-02-source-all-about-lawyer-the-neuron]]
 <!-- graph:end -->

@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-06-microsoft-open-sources-unit-test-ai-agent-claims-gains-over
-- 2026-07-07-robovista-modular-visual-question-answering-for-evaluating-v
 - 2026-08-12-liquid-ai-ships-lfm2-5-vl-3b-for-on-device-vision-language
+- 2026-07-07-robovista-modular-visual-question-answering-for-evaluating-v
 - 2026-10-05-chatgpt-adds-visual-advertising-tests-and-measurement-capabi
 - 2026-08-21-deepseek-ships-v4-flash-vision-exp-an-experimental-multimoda
 embedding_id: 2026-06-01-smartbear-adds-vision-ai-to-testcomplete-for-visual-testing
@@ -37,5 +37,5 @@ SmartBear advanced TestComplete with Vision AI for automated testing of visually
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-06-microsoft-open-sources-unit-test-ai-agent-claims-gains-over]] · [[2026-07-07-robovista-modular-visual-question-answering-for-evaluating-v]] · [[2026-08-12-liquid-ai-ships-lfm2-5-vl-3b-for-on-device-vision-language]] · [[2026-10-05-chatgpt-adds-visual-advertising-tests-and-measurement-capabi]] · [[2026-08-21-deepseek-ships-v4-flash-vision-exp-an-experimental-multimoda]]
+**Related:** [[2026-08-06-microsoft-open-sources-unit-test-ai-agent-claims-gains-over]] · [[2026-08-12-liquid-ai-ships-lfm2-5-vl-3b-for-on-device-vision-language]] · [[2026-07-07-robovista-modular-visual-question-answering-for-evaluating-v]] · [[2026-10-05-chatgpt-adds-visual-advertising-tests-and-measurement-capabi]] · [[2026-08-21-deepseek-ships-v4-flash-vision-exp-an-experimental-multimoda]]
 <!-- graph:end -->

@@ -21,7 +21,7 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com
+canonical_article_id: 2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
 related_article_ids: []
 embedding_id: 2026-09-21-amazon-blocks-meta-s-muse-ai-agent-from-shopping-the-amazon
 event_name: ''
@@ -36,5 +36,5 @@ Amazon has blocked Meta's Muse AI agent from placing orders on Amazon.com, citin
 
 **Entities:** [[Amazon]] · [[Meta]] · [[Perplexity]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-amazon-com]]
+**Canonical:** [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]]
 <!-- graph:end -->

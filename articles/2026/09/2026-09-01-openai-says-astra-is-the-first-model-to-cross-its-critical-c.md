@@ -21,7 +21,7 @@ themes:
 - company-storylines
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-01-openai-says-astra-is-its-first-model-to-meet-the-critical-cy
+canonical_article_id: 2026-09-01-openai-says-astra-is-its-first-model-to-reach-critical-cyber
 related_article_ids: []
 embedding_id: 2026-09-01-openai-says-astra-is-the-first-model-to-cross-its-critical-c
 event_name: ''
@@ -36,5 +36,5 @@ OpenAI published its safeguards plan for Astra, disclosing that the model is the
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Canonical:** [[2026-09-01-openai-says-astra-is-its-first-model-to-meet-the-critical-cy]]
+**Canonical:** [[2026-09-01-openai-says-astra-is-its-first-model-to-reach-critical-cyber]]
 <!-- graph:end -->

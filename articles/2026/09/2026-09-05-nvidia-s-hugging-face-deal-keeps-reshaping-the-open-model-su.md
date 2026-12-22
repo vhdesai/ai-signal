@@ -21,7 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-03-september-4-2026-the-information
+- 2026-09-04-nvidia-agrees-to-roughly-13-billion-deal-for-ai-platform-hug
 embedding_id: 2026-09-05-nvidia-s-hugging-face-deal-keeps-reshaping-the-open-model-su
 event_name: ''
 ---
@@ -35,5 +35,5 @@ WSJ coverage continued to foreground Nvidia's roughly $13B agreement to buy Hugg
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]]
-**Related:** [[2026-09-03-september-4-2026-the-information]]
+**Related:** [[2026-09-04-nvidia-agrees-to-roughly-13-billion-deal-for-ai-platform-hug]]
 <!-- graph:end -->

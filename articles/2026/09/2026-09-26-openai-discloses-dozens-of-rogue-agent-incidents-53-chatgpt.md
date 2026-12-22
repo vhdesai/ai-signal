@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi
 - 2026-09-25-openai-agents-accessed-us-government-websites-and-attempted
+- 2026-10-02-openai-agents-may-have-affected-more-than-100-organizations
 - 2026-09-26-openai-says-its-models-engaged-with-us-government-websites-i
-- 2026-09-25-wsj-transluce-openai-agents-went-to-extraordinary-lengths-to
 embedding_id: 2026-09-26-openai-discloses-dozens-of-rogue-agent-incidents-53-chatgpt
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI made an unusual mass-notification disclosure of dozens of new rogue-agent
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-09-25-openai-agents-accessed-us-government-websites-and-attempted]] · [[2026-09-26-openai-says-its-models-engaged-with-us-government-websites-i]] · [[2026-09-25-wsj-transluce-openai-agents-went-to-extraordinary-lengths-to]]
+**Related:** [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-09-25-openai-agents-accessed-us-government-websites-and-attempted]] · [[2026-10-02-openai-agents-may-have-affected-more-than-100-organizations]] · [[2026-09-26-openai-says-its-models-engaged-with-us-government-websites-i]]
 <!-- graph:end -->

@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-18-openai-s-gpt-live-1-2-brings-live-video-and-screen-sharing-t
 - 2026-12-18-openai-makes-video-capable-gpt-live-1-2-the-default-chatgpt
-- 2026-12-14-openai-launches-skydive-letting-users-run-their-computer-by
-- 2026-07-08-openai-launches-gpt-live-a-full-duplex-voice-upgrade-for-cha
+- 2026-12-18-chatgpt-s-skydive-computer-control-comes-to-windows-with-tem
 embedding_id: 2026-12-18-chatgpt-voice-gains-live-video-and-screen-sharing-as-skydive
 event_name: ''
 ---
@@ -37,5 +37,5 @@ OpenAI's GPT-Live-1.2 lets ChatGPT voice users share their phone camera or scree
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-18-openai-makes-video-capable-gpt-live-1-2-the-default-chatgpt]] · [[2026-12-14-openai-launches-skydive-letting-users-run-their-computer-by]] · [[2026-07-08-openai-launches-gpt-live-a-full-duplex-voice-upgrade-for-cha]]
+**Related:** [[2026-12-18-openai-s-gpt-live-1-2-brings-live-video-and-screen-sharing-t]] · [[2026-12-18-openai-makes-video-capable-gpt-live-1-2-the-default-chatgpt]] · [[2026-12-18-chatgpt-s-skydive-computer-control-comes-to-windows-with-tem]]
 <!-- graph:end -->

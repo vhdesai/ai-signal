@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-09-mit-unveils-floatform-swarms-of-tiny-robot-boats-that-self-a
 - 2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou
+- 2026-11-13-mit-copilot-lets-engineers-steer-ai-structural-design-as-it
 - 2026-09-14-mit-s-hardflow-forces-generative-models-to-satisfy-non-negot
 embedding_id: 2026-07-09-mit-s-floatform-swarm-of-small-robotic-boats-self-assembles
 event_name: ''
@@ -35,5 +36,5 @@ MIT CSAIL and Senseable City Lab researchers (labs of Daniela Rus and Carlo Ratt
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-09-mit-unveils-floatform-swarms-of-tiny-robot-boats-that-self-a]] · [[2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou]] · [[2026-09-14-mit-s-hardflow-forces-generative-models-to-satisfy-non-negot]]
+**Related:** [[2026-07-09-mit-unveils-floatform-swarms-of-tiny-robot-boats-that-self-a]] · [[2026-10-22-mit-researchers-report-unscripted-play-behavior-in-autonomou]] · [[2026-11-13-mit-copilot-lets-engineers-steer-ai-structural-design-as-it]] · [[2026-09-14-mit-s-hardflow-forces-generative-models-to-satisfy-non-negot]]
 <!-- graph:end -->

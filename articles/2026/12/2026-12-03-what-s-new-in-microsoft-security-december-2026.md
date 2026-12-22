@@ -20,11 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie
+- 2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi
 - 2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne
+- 2026-10-02-openai-agents-may-have-affected-more-than-100-organizations
 - 2026-06-05-microsoft-identifies-seven-new-attack-vectors-against-ai-age
-- 2026-06-02-turncoat-ai-agents-emerge-as-the-new-inside-hackers
-- 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 embedding_id: 2026-12-03-what-s-new-in-microsoft-security-december-2026
 event_name: ''
 ---
@@ -38,5 +37,5 @@ This month's roundup covers the security agents announced at Ignite. Microsoft a
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-06-05-microsoft-identifies-seven-new-attack-vectors-against-ai-age]] · [[2026-06-02-turncoat-ai-agents-emerge-as-the-new-inside-hackers]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]]
+**Related:** [[2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-10-02-openai-agents-may-have-affected-more-than-100-organizations]] · [[2026-06-05-microsoft-identifies-seven-new-attack-vectors-against-ai-age]]
 <!-- graph:end -->

@@ -35,8 +35,8 @@ related_article_ids:
 - 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
 - 2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs
 - 2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia
-- 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
 - 2026-12-13-c4ads-says-megaspeed-is-just-the-tip-of-the-iceberg-in-ai-ch
+- 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
 embedding_id: 2026-11-13-malaysia-denies-clearing-megaspeed-checks-for-illegal-chip-r
 event_name: ''
 ---
@@ -50,5 +50,5 @@ Malaysia’s trade ministry denied clearing Megaspeed or its Malaysian affiliate
 
 **Entities:** [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Databricks]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]] · [[Palantir]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs]] · [[2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-12-13-c4ads-says-megaspeed-is-just-the-tip-of-the-iceberg-in-ai-ch]]
+**Related:** [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs]] · [[2026-05-21-taiwan-seeks-arrests-over-forged-documents-exporting-nvidia]] · [[2026-12-13-c4ads-says-megaspeed-is-just-the-tip-of-the-iceberg-in-ai-ch]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]]
 <!-- graph:end -->

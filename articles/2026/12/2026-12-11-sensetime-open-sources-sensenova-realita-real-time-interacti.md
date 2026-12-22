@@ -22,9 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-12-sensenova-u1-sensetime-s-neo-unify-native-multimodal-archite
+- 2026-11-03-sensetime-ships-sensenova-6-8-flash-for-office-and-design-ag
+- 2026-12-15-sensetime-releases-sensenova-6-9-flash-which-builds-3d-scene
+- 2026-12-13-open-model-roundup-aleph-alpha-mistral-and-sensetime-ship-ne
 - 2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni
-- 2026-05-08-openai-on-may-7-released-a-new-suite-of-real-time-audio-mode
-- 2026-11-18-sensetime-reports-accelerating-revenue-and-generative-ai-act
 embedding_id: 2026-12-11-sensetime-open-sources-sensenova-realita-real-time-interacti
 event_name: ''
 ---
@@ -37,5 +38,5 @@ SenseTime has open-sourced SenseNova Realita, a real-time interactive digital-hu
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-12-sensenova-u1-sensetime-s-neo-unify-native-multimodal-archite]] · [[2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni]] · [[2026-05-08-openai-on-may-7-released-a-new-suite-of-real-time-audio-mode]] · [[2026-11-18-sensetime-reports-accelerating-revenue-and-generative-ai-act]]
+**Related:** [[2026-05-12-sensenova-u1-sensetime-s-neo-unify-native-multimodal-archite]] · [[2026-11-03-sensetime-ships-sensenova-6-8-flash-for-office-and-design-ag]] · [[2026-12-15-sensetime-releases-sensenova-6-9-flash-which-builds-3d-scene]] · [[2026-12-13-open-model-roundup-aleph-alpha-mistral-and-sensetime-ship-ne]] · [[2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni]]
 <!-- graph:end -->

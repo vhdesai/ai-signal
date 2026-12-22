@@ -29,8 +29,8 @@ related_article_ids:
 - 2026-12-04-openai-s-revenue-shortfall-hits-neocloud-stocks-as-brockman
 - 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt
 - 2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r
-- 2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets
-- 2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target
+- 2026-10-11-openai-s-20b-revenue-gap-still-rattles-the-ai-trade
+- 2026-10-09-openai-revenue-confusion-hits-oracle-and-the-ai-chip-stack
 embedding_id: 2026-12-04-openai-s-revenue-miss-sparks-an-ai-selloff-as-brockman-makes
 event_name: ''
 ---
@@ -44,5 +44,5 @@ After the Wall Street Journal reported OpenAI's annualized revenue was stuck nea
 
 **Entities:** [[Anthropic]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-04-openai-s-revenue-shortfall-hits-neocloud-stocks-as-brockman]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]] · [[2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets]] · [[2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target]]
+**Related:** [[2026-12-04-openai-s-revenue-shortfall-hits-neocloud-stocks-as-brockman]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-10-08-nvidia-oracle-coreweave-and-other-ai-stocks-sink-on-openai-r]] · [[2026-10-11-openai-s-20b-revenue-gap-still-rattles-the-ai-trade]] · [[2026-10-09-openai-revenue-confusion-hits-oracle-and-the-ai-chip-stack]]
 <!-- graph:end -->

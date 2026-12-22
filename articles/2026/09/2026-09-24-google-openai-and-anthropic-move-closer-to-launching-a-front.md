@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-24-google-openai-and-anthropic-advance-a-self-regulatory-standa
+- 2026-09-27-google-openai-and-anthropic-plan-joint-frontier-ai-standards
 - 2026-09-27-google-openai-and-anthropic-disclose-plans-to-co-found-a-fro
 - 2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe
-- 2026-07-02-us-nears-voluntary-standards-for-how-frontier-models-get-rel
 embedding_id: 2026-09-24-google-openai-and-anthropic-move-closer-to-launching-a-front
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The three labs are advancing an industry-led independent standards body — work
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-24-google-openai-and-anthropic-advance-a-self-regulatory-standa]] · [[2026-09-27-google-openai-and-anthropic-disclose-plans-to-co-found-a-fro]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]] · [[2026-07-02-us-nears-voluntary-standards-for-how-frontier-models-get-rel]]
+**Related:** [[2026-09-24-google-openai-and-anthropic-advance-a-self-regulatory-standa]] · [[2026-09-27-google-openai-and-anthropic-plan-joint-frontier-ai-standards]] · [[2026-09-27-google-openai-and-anthropic-disclose-plans-to-co-found-a-fro]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]]
 <!-- graph:end -->

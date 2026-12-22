@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe
+- 2026-10-07-zuckerberg-biohub-u-s-and-google-build-a-virtual-cell
 - 2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro
 - 2026-10-07-zuckerberg-biohub-us-partners-and-google-build-a-virtual-cel
 - 2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele
-- 2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf
 embedding_id: 2026-09-20-uc-san-diego-virtual-cells-built-from-4d-ai-models-and-digit
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Schöneberg lab published two companion papers in Cell describing “virtual
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe]] · [[2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro]] · [[2026-10-07-zuckerberg-biohub-us-partners-and-google-build-a-virtual-cel]] · [[2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele]] · [[2026-10-10-ai-meets-living-cells-in-a-28-6m-bid-to-predict-protein-misf]]
+**Related:** [[2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe]] · [[2026-10-07-zuckerberg-biohub-u-s-and-google-build-a-virtual-cell]] · [[2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro]] · [[2026-10-07-zuckerberg-biohub-us-partners-and-google-build-a-virtual-cel]] · [[2026-12-10-google-deepmind-launches-alphafold-kinome-and-meta-fair-rele]]
 <!-- graph:end -->

@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-21-u-s-senators-open-scrutiny-of-ai-deployment-in-schools
+- 2026-11-09-sen-markey-presses-google-to-offer-ai-free-search-for-school
 - 2026-09-11-senators-from-both-parties-question-openai-over-the-hugging
 - 2026-12-11-education-department-turns-to-an-ai-contractor-to-screen-civ
-- 2026-07-10-senator-markey-unveils-an-ai-accountability-package-of-bills
-- 2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi
+- 2026-12-16-congress-landsman-s-fair-act-proposes-an-fda-style-ai-licens
 embedding_id: 2026-12-11-senator-blumenthal-asks-doj-ftc-and-education-department-to
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Senator Richard Blumenthal asked the Justice Department, the Federal Trade Commi
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-21-u-s-senators-open-scrutiny-of-ai-deployment-in-schools]] · [[2026-09-11-senators-from-both-parties-question-openai-over-the-hugging]] · [[2026-12-11-education-department-turns-to-an-ai-contractor-to-screen-civ]] · [[2026-07-10-senator-markey-unveils-an-ai-accountability-package-of-bills]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]]
+**Related:** [[2026-10-21-u-s-senators-open-scrutiny-of-ai-deployment-in-schools]] · [[2026-11-09-sen-markey-presses-google-to-offer-ai-free-search-for-school]] · [[2026-09-11-senators-from-both-parties-question-openai-over-the-hugging]] · [[2026-12-11-education-department-turns-to-an-ai-contractor-to-screen-civ]] · [[2026-12-16-congress-landsman-s-fair-act-proposes-an-fda-style-ai-licens]]
 <!-- graph:end -->

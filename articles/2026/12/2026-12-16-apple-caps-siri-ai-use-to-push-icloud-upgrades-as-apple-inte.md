@@ -21,14 +21,9 @@ themes:
 - company-storylines
 cross_cutting_topics:
 - china-compete
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba
-- 2026-12-14-apple-expands-siri-ai-in-the-27-3-software-updates-adding-da
-- 2026-08-10-apple-briefly-posts-then-pulls-a-guide-for-connecting-siri-t
-- 2026-07-31-apple-considers-paywalling-heavier-siri-ai-usage-through-icl
-- 2026-08-01-techcrunch-reports-that-apple-is-considering-a-model-in-whic
+dedupe_status: duplicate
+canonical_article_id: 2026-12-16-apple-caps-siri-ai-use-and-pushes-icloud-upgrades-apple-inte
+related_article_ids: []
 embedding_id: 2026-12-16-apple-caps-siri-ai-use-to-push-icloud-upgrades-as-apple-inte
 event_name: ''
 ---
@@ -42,5 +37,5 @@ iOS 27.3 introduces daily usage limits on advanced Siri and Apple Intelligence f
 
 **Entities:** [[Alibaba]] · [[Apple]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-15-apple-intelligence-goes-live-in-mainland-china-with-alibaba]] · [[2026-12-14-apple-expands-siri-ai-in-the-27-3-software-updates-adding-da]] · [[2026-08-10-apple-briefly-posts-then-pulls-a-guide-for-connecting-siri-t]] · [[2026-07-31-apple-considers-paywalling-heavier-siri-ai-usage-through-icl]] · [[2026-08-01-techcrunch-reports-that-apple-is-considering-a-model-in-whic]]
+**Canonical:** [[2026-12-16-apple-caps-siri-ai-use-and-pushes-icloud-upgrades-apple-inte]]
 <!-- graph:end -->

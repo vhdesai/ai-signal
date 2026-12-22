@@ -20,10 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-10-uk-ai-security-institute-publishes-draft-frontier-ai-safety
 - 2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g
+- 2026-12-12-ahead-of-the-miami-g20-vance-tells-ceos-to-share-ai-gains-an
 - 2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res
-- 2026-12-10-uk-ai-security-institute-publishes-first-voluntary-technical
-- 2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro
+- 2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move
 embedding_id: 2026-12-13-uk-prime-minister-burnham-takes-ai-security-institute-draft
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Burnham is pressing for an international agreement in 2027 on keeping AI under h
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]] · [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res]] · [[2026-12-10-uk-ai-security-institute-publishes-first-voluntary-technical]] · [[2026-12-13-the-miami-g20-becomes-a-test-for-ai-rules-as-albanese-confro]]
+**Related:** [[2026-12-10-uk-ai-security-institute-publishes-draft-frontier-ai-safety]] · [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]] · [[2026-12-12-ahead-of-the-miami-g20-vance-tells-ceos-to-share-ai-gains-an]] · [[2026-12-04-king-charles-iii-and-ai-leaders-unveil-10-principles-for-res]] · [[2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move]]
 <!-- graph:end -->

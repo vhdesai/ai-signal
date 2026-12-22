@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-06-embeddinggemma-2-brings-multimodal-retrieval-to-devices
+- 2026-10-07-google-deepmind-launches-embeddinggemma-2-for-multimodal-on
 - 2026-08-20-google-s-gemma-open-models-pass-1-billion-downloads
 embedding_id: 2026-10-06-google-expands-gemma-into-multimodal-on-device-retrieval
 event_name: ''
@@ -36,5 +37,5 @@ Google launched EmbeddingGemma 2, a 740M-parameter multimodal embedding model th
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-06-embeddinggemma-2-brings-multimodal-retrieval-to-devices]] · [[2026-08-20-google-s-gemma-open-models-pass-1-billion-downloads]]
+**Related:** [[2026-10-06-embeddinggemma-2-brings-multimodal-retrieval-to-devices]] · [[2026-10-07-google-deepmind-launches-embeddinggemma-2-for-multimodal-on]] · [[2026-08-20-google-s-gemma-open-models-pass-1-billion-downloads]]
 <!-- graph:end -->

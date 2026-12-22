@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic
 - 2026-12-14-cloudflare-signs-an-8-6b-seven-year-compute-deal-with-an-unn
+- 2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia
 - 2026-05-11-anthropic-signs-1-8b-seven-year-cloud-deal-with-akamai
 embedding_id: 2026-12-15-cloudflare-signs-a-seven-year-8-6b-compute-deal-with-an-unna
 event_name: ''
@@ -36,5 +37,5 @@ About $7.9B of the contract is for CPU compute capacity and the rest for cloud s
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic]] · [[2026-12-14-cloudflare-signs-an-8-6b-seven-year-compute-deal-with-an-unn]] · [[2026-05-11-anthropic-signs-1-8b-seven-year-cloud-deal-with-akamai]]
+**Related:** [[2026-12-14-cloudflare-lands-an-8-6-billion-ai-compute-deal-as-anthropic]] · [[2026-12-14-cloudflare-signs-an-8-6b-seven-year-compute-deal-with-an-unn]] · [[2026-09-02-anthropic-signs-reported-35b-cloud-deal-backed-by-nvidia]] · [[2026-05-11-anthropic-signs-1-8b-seven-year-cloud-deal-with-akamai]]
 <!-- graph:end -->

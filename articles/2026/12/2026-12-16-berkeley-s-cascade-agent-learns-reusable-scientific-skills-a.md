@@ -37,7 +37,7 @@ related_article_ids:
 - 2026-12-16-uc-berkeley-epfl-cascade-agent-learns-reusable-scientific-sk
 - 2026-04-15-research-breakthroughs
 - 2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo
-- 2026-05-20-llm-agents-for-science-multi-agent-systems-automate-experime
+- 2026-05-26-uc-berkeley-bair-posts-work-on-verifier-models-for-agentic-c
 embedding_id: 2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a
 event_name: ''
 ---
@@ -51,5 +51,5 @@ Researchers from UC Berkeley and Lawrence Berkeley National Laboratory describe 
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Arm]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Model Breakthroughs]] · [[M&A Activity]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-16-uc-berkeley-epfl-cascade-agent-learns-reusable-scientific-sk]] · [[2026-04-15-research-breakthroughs]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-05-20-llm-agents-for-science-multi-agent-systems-automate-experime]]
+**Related:** [[2026-12-16-uc-berkeley-epfl-cascade-agent-learns-reusable-scientific-sk]] · [[2026-04-15-research-breakthroughs]] · [[2026-05-26-mit-and-stanford-teams-release-new-benchmarks-on-long-horizo]] · [[2026-05-26-uc-berkeley-bair-posts-work-on-verifier-models-for-agentic-c]]
 <!-- graph:end -->

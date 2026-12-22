@@ -26,7 +26,6 @@ related_article_ids:
 - 2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions
 - 2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl
 - 2026-04-01-openai-has-expanded-chatgpt-s-reach-to-apple-carplay-enablin
-- 2026-09-18-muse-overtakes-chatgpt-as-the-1-free-iphone-app-in-the-us
 embedding_id: 2026-12-08-meta-brings-its-muse-ai-agent-to-apple-carplay-joining-chatg
 event_name: ''
 ---
@@ -40,5 +39,5 @@ Meta’s Muse AI agent is coming to Apple CarPlay, Meta AI chief Alexandr Wang s
 
 **Entities:** [[Apple]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl]] · [[2026-04-01-openai-has-expanded-chatgpt-s-reach-to-apple-carplay-enablin]] · [[2026-09-18-muse-overtakes-chatgpt-as-the-1-free-iphone-app-in-the-us]]
+**Related:** [[2026-09-18-meta-s-muse-assistant-lands-on-mac-with-computer-use-actions]] · [[2026-12-10-apple-homeview-27-3-lets-users-talk-to-chatgpt-gemini-and-cl]] · [[2026-04-01-openai-has-expanded-chatgpt-s-reach-to-apple-carplay-enablin]]
 <!-- graph:end -->

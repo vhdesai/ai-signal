@@ -24,14 +24,9 @@ themes:
 - company-storylines
 - infrastructure-investments
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-10-31-alphabet-amazon-meta-and-microsoft-have-outlined-more-than-7
-- 2026-07-29-meta-s-free-cash-flow-craters-as-it-doubles-down-on-ai-capex
-- 2026-07-29-meta-s-free-cash-flow-craters-91-as-zuckerberg-doubles-down
-- 2026-08-20-meta-s-ai-positioning-lags-alphabet-microsoft-and-amazon-as
-- 2026-07-30-meta-q4-profit-falls-14-free-cash-flow-plunges-91-as-capex-n
+dedupe_status: duplicate
+canonical_article_id: 2026-10-30-cracks-emerge-in-the-ai-spending-boom-as-nasdaq-falls-2-9
+related_article_ids: []
 embedding_id: 2026-10-30-investors-turn-on-ai-capex-as-big-tech-free-cash-flow-goes-n
 event_name: ''
 ---
@@ -45,5 +40,5 @@ Alphabet, Amazon, Meta and Microsoft have outlined more than $740 billion of cap
 
 **Entities:** [[Amazon]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-31-alphabet-amazon-meta-and-microsoft-have-outlined-more-than-7]] · [[2026-07-29-meta-s-free-cash-flow-craters-as-it-doubles-down-on-ai-capex]] · [[2026-07-29-meta-s-free-cash-flow-craters-91-as-zuckerberg-doubles-down]] · [[2026-08-20-meta-s-ai-positioning-lags-alphabet-microsoft-and-amazon-as]] · [[2026-07-30-meta-q4-profit-falls-14-free-cash-flow-plunges-91-as-capex-n]]
+**Canonical:** [[2026-10-30-cracks-emerge-in-the-ai-spending-boom-as-nasdaq-falls-2-9]]
 <!-- graph:end -->

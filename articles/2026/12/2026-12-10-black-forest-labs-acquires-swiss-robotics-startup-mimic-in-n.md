@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal
+- 2026-12-10-black-forest-labs-buys-mimic-robotics-in-a-nine-figure-push
 - 2026-09-23-black-forest-labs-debuts-flux-3-action-an-open-weights-robot
 - 2026-09-24-black-forest-labs-releases-flux-3-action-an-open-robotics-vi
-- 2026-05-10-meta-acquires-humanoid-robotics-startup-assured-robot-intell
 embedding_id: 2026-12-10-black-forest-labs-acquires-swiss-robotics-startup-mimic-in-n
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Black Forest Labs, the German maker of the FLUX image and video models, announce
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-12-10-black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal]] · [[2026-09-23-black-forest-labs-debuts-flux-3-action-an-open-weights-robot]] · [[2026-09-24-black-forest-labs-releases-flux-3-action-an-open-robotics-vi]] · [[2026-05-10-meta-acquires-humanoid-robotics-startup-assured-robot-intell]]
+**Related:** [[2026-12-10-black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal]] · [[2026-12-10-black-forest-labs-buys-mimic-robotics-in-a-nine-figure-push]] · [[2026-09-23-black-forest-labs-debuts-flux-3-action-an-open-weights-robot]] · [[2026-09-24-black-forest-labs-releases-flux-3-action-an-open-robotics-vi]]
 <!-- graph:end -->

@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-04-06-google-deepmind-researchers-published-a-significant-security
 - 2026-08-30-mistral-taps-saudi-arabia-s-humain-data-centres-for-sovereig
 - 2026-09-13-dubai-positions-ai-as-a-central-pillar-of-its-future-city-st
-- 2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs
 embedding_id: 2026-12-09-investigation-details-how-uae-s-presight-supplies-ai-surveil
 event_name: ''
 ---
@@ -39,5 +38,5 @@ The Bureau of Investigative Journalism published an investigation into Presight,
 
 **Entities:** [[Palantir]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-18-military-ai-safeguards-face-scrutiny-over-oversight-and-evid]] · [[2026-04-06-google-deepmind-researchers-published-a-significant-security]] · [[2026-08-30-mistral-taps-saudi-arabia-s-humain-data-centres-for-sovereig]] · [[2026-09-13-dubai-positions-ai-as-a-central-pillar-of-its-future-city-st]] · [[2026-11-24-the-u-s-commerce-department-added-megaspeed-and-alibaba-subs]]
+**Related:** [[2026-11-18-military-ai-safeguards-face-scrutiny-over-oversight-and-evid]] · [[2026-04-06-google-deepmind-researchers-published-a-significant-security]] · [[2026-08-30-mistral-taps-saudi-arabia-s-humain-data-centres-for-sovereig]] · [[2026-09-13-dubai-positions-ai-as-a-central-pillar-of-its-future-city-st]]
 <!-- graph:end -->

@@ -3,14 +3,14 @@ article_id: 2026-05-11-7-hidden-gemini-live-ai-models-revealed-ahead-of-google-i
 title: 7 Hidden Gemini Live AI Models Revealed Ahead of Google I/O
 date: '2026-05-11'
 source: 🔗 Forbes  · 🏢 Google
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.forbes.com/sites/paulmonckton/2026/05/11/7-hidden-gemini-live-ai-models-revealed-ahead-of-google-io-2026/
+url_canonical: https://www.forbes.com/sites/paulmonckton/2026/05/11/7-hidden-gemini-live-ai-models-revealed-ahead-of-google-io-2026/
+url_status: found
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: c27ded6e0ac9d76e05c1b60e02115e0c4d1c9eface7b7905ec05645b942861ca
 normalized_title_hash: 9884c6b39fe17c97
-canonical_url_hash: ''
+canonical_url_hash: 29f567e299058e57
 tags:
 - Trending
 entities:

@@ -21,10 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union
 - 2026-12-08-meta-s-muse-personal-ai-agent-rolls-out-to-adults-in-the-eur
 - 2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and
 - 2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu
-- 2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an
+- 2026-12-16-meta-launches-its-muse-agent-in-india-whatsapp-s-biggest-mar
 embedding_id: 2026-11-23-meta-expands-muse-s-personal-agent-rollout-to-the-uk
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Meta announced UK availability of Muse for adults across mobile apps, the web an
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-08-meta-s-muse-personal-ai-agent-rolls-out-to-adults-in-the-eur]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]] · [[2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu]] · [[2026-09-08-meta-launches-muse-a-consumer-personal-agent-with-payment-an]]
+**Related:** [[2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union]] · [[2026-12-08-meta-s-muse-personal-ai-agent-rolls-out-to-adults-in-the-eur]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]] · [[2026-12-07-meta-launches-its-muse-personal-ai-agent-across-the-eu]] · [[2026-12-16-meta-launches-its-muse-agent-in-india-whatsapp-s-biggest-mar]]
 <!-- graph:end -->

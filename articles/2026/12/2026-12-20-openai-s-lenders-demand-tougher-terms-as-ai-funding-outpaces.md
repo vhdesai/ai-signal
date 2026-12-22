@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-20-ft-openai-s-lenders-demand-tougher-terms-as-doubts-grow-abou
 - 2026-06-10-softbank-faces-more-friction-on-6b-loan-backed-by-openai-sta
 - 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n
 - 2026-12-20-openai-faces-tougher-terms-from-lenders-amid-creditworthines
 - 2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo
-- 2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s
 embedding_id: 2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces
 event_name: ''
 ---
@@ -42,5 +42,5 @@ The Financial Times reports that lenders financing OpenAI's infrastructure are d
 
 **Entities:** [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-06-10-softbank-faces-more-friction-on-6b-loan-backed-by-openai-sta]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n]] · [[2026-12-20-openai-faces-tougher-terms-from-lenders-amid-creditworthines]] · [[2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo]] · [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s]]
+**Related:** [[2026-12-20-ft-openai-s-lenders-demand-tougher-terms-as-doubts-grow-abou]] · [[2026-06-10-softbank-faces-more-friction-on-6b-loan-backed-by-openai-sta]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n]] · [[2026-12-20-openai-faces-tougher-terms-from-lenders-amid-creditworthines]] · [[2026-12-18-coreweave-s-debt-becomes-a-test-for-the-ai-buildout-as-ai-bo]]
 <!-- graph:end -->

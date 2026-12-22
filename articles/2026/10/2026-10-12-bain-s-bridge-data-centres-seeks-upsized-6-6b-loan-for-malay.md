@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge
 - 2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l
 - 2026-07-27-softbank-s-40b-bridge-loan-for-its-openai-stake-draws-21-new
+- 2026-10-29-ai-buildout-financing-shifts-toward-discipline-as-oracle-cap
 embedding_id: 2026-10-12-bain-s-bridge-data-centres-seeks-upsized-6-6b-loan-for-malay
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Bain Capital-owned Bridge Data Centres is reportedly in talks to expand a loan f
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge]] · [[2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l]] · [[2026-07-27-softbank-s-40b-bridge-loan-for-its-openai-stake-draws-21-new]]
+**Related:** [[2026-12-04-data-center-bond-drought-pushes-developers-to-pricier-bridge]] · [[2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l]] · [[2026-07-27-softbank-s-40b-bridge-loan-for-its-openai-stake-draws-21-new]] · [[2026-10-29-ai-buildout-financing-shifts-toward-discipline-as-oracle-cap]]
 <!-- graph:end -->

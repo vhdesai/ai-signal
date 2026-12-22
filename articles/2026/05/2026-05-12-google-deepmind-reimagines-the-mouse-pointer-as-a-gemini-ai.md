@@ -3,14 +3,14 @@ article_id: 2026-05-12-google-deepmind-reimagines-the-mouse-pointer-as-a-gemini-
 title: Google DeepMind reimagines the mouse pointer as a Gemini AI agent
 date: '2026-05-12'
 source: Google DeepMind Blog  · Analytics India Magazine
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://deepmind.google/blog/ai-pointer/
+url_canonical: https://deepmind.google/blog/ai-pointer/
+url_status: found
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 09be976805a6f591dc322ea425d7c6d63ceb2afdccd141560799510de86cc9b1
 normalized_title_hash: 8b2a0fa45a1f88b6
-canonical_url_hash: ''
+canonical_url_hash: 4747a5a762159b7a
 tags:
 - Hot
 - Breaking

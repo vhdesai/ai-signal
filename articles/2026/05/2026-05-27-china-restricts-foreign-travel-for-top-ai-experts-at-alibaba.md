@@ -4,14 +4,14 @@ title: China Restricts Foreign Travel for Top AI Experts at Alibaba, DeepSeek, a
   Other Private Firms Trending
 date: '2026-05-27'
 source: Times Now
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.timesnownews.com/technology-science/china-restricts-foreign-travel-for-top-ai-experts-from-alibaba-deepseek-and-more-article-154411558
+url_canonical: https://www.timesnownews.com/technology-science/china-restricts-foreign-travel-for-top-ai-experts-from-alibaba-deepseek-and-more-article-154411558
+url_status: found
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: e52d72d0242731d20f3b22db83cd22647a7e78efdbec3ce851c17ee3c2d563ea
 normalized_title_hash: 74048dd21c7aac07
-canonical_url_hash: ''
+canonical_url_hash: 2fb8fda736415b81
 tags: []
 entities:
 - Alibaba

@@ -3,14 +3,14 @@ article_id: 2026-05-15-xai-ships-grok-build-agentic-coding-agent-at-300-mo-on-su
 title: xAI Ships Grok Build — Agentic Coding Agent at $300/mo on SuperGrok Heavy
 date: '2026-05-15'
 source: 📰 Android Headlines
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.androidheadlines.com/2026/05/xai-grok-build-agentic-ai-coding-tool-launch-beta.html
+url_canonical: https://www.androidheadlines.com/2026/05/xai-grok-build-agentic-ai-coding-tool-launch-beta.html
+url_status: found
 digest_source: digests\raw\2026-05-16_071157_Inbox_Daily AI News Digest – May 16,
   2026.md
 content_hash: 37cd33a628208d85b1011fad461a3b1681087e45c7432bbe962a4e430b4a09ec
 normalized_title_hash: 9e669fe7e538e149
-canonical_url_hash: ''
+canonical_url_hash: c61647f8bc848d63
 tags: []
 entities:
 - xAI

@@ -24,8 +24,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-27-openai-to-start-showing-ads-on-chatgpt-free-and-go-tiers-in
-- 2026-11-17-november-18-2026-the-information
 - 2026-08-08-openai-acquires-presentation-startup-nextslide
+- 2026-11-18-openai-director-paul-christiano-now-puts-the-risk-of-ai-take
 - 2026-06-14-hot-openai-launches-partner-network-with-150m-investment-tar
 - 2026-08-08-openai-acquires-presentation-startup-nextslide-team-joins-ch
 embedding_id: 2026-04-03-openai-acquired-tbpn-technology-business-programming-network
@@ -41,5 +41,5 @@ OpenAI acquired TBPN (Technology Business Programming Network), a daily live tec
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-08-27-openai-to-start-showing-ads-on-chatgpt-free-and-go-tiers-in]] · [[2026-11-17-november-18-2026-the-information]] · [[2026-08-08-openai-acquires-presentation-startup-nextslide]] · [[2026-06-14-hot-openai-launches-partner-network-with-150m-investment-tar]] · [[2026-08-08-openai-acquires-presentation-startup-nextslide-team-joins-ch]]
+**Related:** [[2026-08-27-openai-to-start-showing-ads-on-chatgpt-free-and-go-tiers-in]] · [[2026-08-08-openai-acquires-presentation-startup-nextslide]] · [[2026-11-18-openai-director-paul-christiano-now-puts-the-risk-of-ai-take]] · [[2026-06-14-hot-openai-launches-partner-network-with-150m-investment-tar]] · [[2026-08-08-openai-acquires-presentation-startup-nextslide-team-joins-ch]]
 <!-- graph:end -->

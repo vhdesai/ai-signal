@@ -24,7 +24,6 @@ related_article_ids:
 - 2026-05-22-four-frontier-labs-four-acquisitions-in-five-days
 - 2026-05-22-mistral-ai-acquires-austrian-physics-ai-startup-emmi-ai-to-e
 - 2026-05-20-mistral-ai-acquires-austrian-physics-ai-startup-emmi-ai-to-l
-- 2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt
 embedding_id: 2026-12-10-factorial-acquires-kenjo-and-agyn-and-launches-factorial-ai
 event_name: ''
 ---
@@ -37,5 +36,5 @@ Spanish HR software unicorn Factorial signed an agreement to acquire Berlin-born
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-05-22-four-frontier-labs-four-acquisitions-in-five-days]] · [[2026-05-22-mistral-ai-acquires-austrian-physics-ai-startup-emmi-ai-to-e]] · [[2026-05-20-mistral-ai-acquires-austrian-physics-ai-startup-emmi-ai-to-l]] · [[2026-12-08-alibaba-forms-enterprise-ai-unit-combining-qwen-office-dingt]]
+**Related:** [[2026-05-22-four-frontier-labs-four-acquisitions-in-five-days]] · [[2026-05-22-mistral-ai-acquires-austrian-physics-ai-startup-emmi-ai-to-e]] · [[2026-05-20-mistral-ai-acquires-austrian-physics-ai-startup-emmi-ai-to-l]]
 <!-- graph:end -->

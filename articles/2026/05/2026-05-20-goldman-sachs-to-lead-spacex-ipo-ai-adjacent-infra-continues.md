@@ -3,14 +3,14 @@ article_id: 2026-05-20-goldman-sachs-to-lead-spacex-ipo-ai-adjacent-infra-contin
 title: Goldman Sachs to lead SpaceX IPO; AI-adjacent infra continues to soak up capital
 date: '2026-05-20'
 source: Yahoo Finance · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-lead-spacex-ipo-131239062.html
+url_canonical: https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-lead-spacex-ipo-131239062.html
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 7882fab525ce7c5fbb72df62d1c967a9a9bc93bcb384e4cd25549dfcc9ba164f
 normalized_title_hash: 1b6d680f6b6c5c8d
-canonical_url_hash: ''
+canonical_url_hash: 81eba2d06eae3d29
 tags:
 - New
 entities:

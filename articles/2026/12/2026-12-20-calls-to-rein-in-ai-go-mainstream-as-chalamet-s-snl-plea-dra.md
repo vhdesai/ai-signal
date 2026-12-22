@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur
+- 2026-12-20-public-alarm-grows-7-in-10-americans-fear-an-ai-caused-crisi
 - 2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o
 - 2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the
 - 2026-12-20-seven-in-10-americans-fear-an-ai-caused-crisis-within-a-year
-- 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 embedding_id: 2026-12-20-calls-to-rein-in-ai-go-mainstream-as-chalamet-s-snl-plea-dra
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Timothée Chalamet used Saturday’s “SNL” to urge those in power to put AI 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur]] · [[2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-12-20-seven-in-10-americans-fear-an-ai-caused-crisis-within-a-year]] · [[2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i]]
+**Related:** [[2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur]] · [[2026-12-20-public-alarm-grows-7-in-10-americans-fear-an-ai-caused-crisi]] · [[2026-12-10-sen-warren-incoming-banking-chair-previews-much-tougher-ai-o]] · [[2026-12-10-warren-previews-far-tougher-ai-oversight-as-hawley-files-the]] · [[2026-12-20-seven-in-10-americans-fear-an-ai-caused-crisis-within-a-year]]
 <!-- graph:end -->

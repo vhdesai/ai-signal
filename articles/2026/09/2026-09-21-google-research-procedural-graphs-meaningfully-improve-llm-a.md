@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-21-google-study-procedural-graphs-meaningfully-improve-llm-agen
 - 2026-05-20-llm-agents-for-science-multi-agent-systems-automate-experime
 - 2026-05-16-a-landmark-multi-institution-paper-by-mit-stanford-cmu-harva
+- 2026-12-20-google-research-s-model-specializer-lets-domain-experts-fine
 - 2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar
-- 2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a
-- 2026-05-16-cmu-benchmark-ai-agents-can-autonomously-exploit-real-browse
 embedding_id: 2026-09-21-google-research-procedural-graphs-meaningfully-improve-llm-a
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google research shows that giving LLM agents procedural graphs — explicit repr
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-20-llm-agents-for-science-multi-agent-systems-automate-experime]] · [[2026-05-16-a-landmark-multi-institution-paper-by-mit-stanford-cmu-harva]] · [[2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar]] · [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a]] · [[2026-05-16-cmu-benchmark-ai-agents-can-autonomously-exploit-real-browse]]
+**Related:** [[2026-09-21-google-study-procedural-graphs-meaningfully-improve-llm-agen]] · [[2026-05-20-llm-agents-for-science-multi-agent-systems-automate-experime]] · [[2026-05-16-a-landmark-multi-institution-paper-by-mit-stanford-cmu-harva]] · [[2026-12-20-google-research-s-model-specializer-lets-domain-experts-fine]] · [[2026-07-07-llm-as-a-verifier-scaling-verification-as-a-new-axis-for-lar]]
 <!-- graph:end -->

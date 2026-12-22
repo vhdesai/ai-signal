@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-07-wafer-a-non-nvidia-inference-provider-fields-acquisition-off
+- 2026-09-07-wafer-a-non-nvidia-inference-provider-receives-acquisition-o
 - 2026-08-24-nvidia-says-groq-racks-will-be-online-this-year-following-20
 - 2026-07-23-inference-chip-startup-etched-doubles-valuation-to-10-3b-in
-- 2026-08-26-openai-says-its-first-custom-inference-chip-beats-nvidia-bla
 embedding_id: 2026-09-07-non-nvidia-inference-provider-wafer-receives-acquisition-off
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Wafer, an inference provider running on non-Nvidia silicon, has received acquisi
 
 **Entities:** [[Cerebras]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-07-wafer-a-non-nvidia-inference-provider-fields-acquisition-off]] · [[2026-08-24-nvidia-says-groq-racks-will-be-online-this-year-following-20]] · [[2026-07-23-inference-chip-startup-etched-doubles-valuation-to-10-3b-in]] · [[2026-08-26-openai-says-its-first-custom-inference-chip-beats-nvidia-bla]]
+**Related:** [[2026-09-07-wafer-a-non-nvidia-inference-provider-fields-acquisition-off]] · [[2026-09-07-wafer-a-non-nvidia-inference-provider-receives-acquisition-o]] · [[2026-08-24-nvidia-says-groq-racks-will-be-online-this-year-following-20]] · [[2026-07-23-inference-chip-startup-etched-doubles-valuation-to-10-3b-in]]
 <!-- graph:end -->

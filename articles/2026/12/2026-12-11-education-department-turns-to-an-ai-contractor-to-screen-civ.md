@@ -22,7 +22,7 @@ related_article_ids:
 - 2026-10-21-u-s-senators-open-scrutiny-of-ai-deployment-in-schools
 - 2026-12-11-senator-blumenthal-asks-doj-ftc-and-education-department-to
 - 2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training
-- 2026-05-12-uw-study-llms-show-significant-racial-gender-and-intersectio
+- 2026-09-02-u-s-government-sides-with-openai-in-copyright-training-data
 embedding_id: 2026-12-11-education-department-turns-to-an-ai-contractor-to-screen-civ
 event_name: ''
 ---
@@ -35,5 +35,5 @@ The US Education Department is outsourcing work previously done by federal lawye
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-21-u-s-senators-open-scrutiny-of-ai-deployment-in-schools]] · [[2026-12-11-senator-blumenthal-asks-doj-ftc-and-education-department-to]] · [[2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training]] · [[2026-05-12-uw-study-llms-show-significant-racial-gender-and-intersectio]]
+**Related:** [[2026-10-21-u-s-senators-open-scrutiny-of-ai-deployment-in-schools]] · [[2026-12-11-senator-blumenthal-asks-doj-ftc-and-education-department-to]] · [[2026-09-03-u-s-government-sides-with-openai-in-new-york-times-training]] · [[2026-09-02-u-s-government-sides-with-openai-in-copyright-training-data]]
 <!-- graph:end -->

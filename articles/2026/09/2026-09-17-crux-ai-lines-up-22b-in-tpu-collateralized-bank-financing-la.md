@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-10-blackstone-s-tpu-spending-surges-into-multiples-of-the-origi
 - 2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba
-- 2026-12-04-december-3-2026-dcd
 - 2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation
+- 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-gpu-backed-lo
 embedding_id: 2026-09-17-crux-ai-lines-up-22b-in-tpu-collateralized-bank-financing-la
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Crux AI, a cloud venture tied to Blackstone and Alphabet, lined up roughly $22 b
 
 **Entities:** [[Google]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-10-blackstone-s-tpu-spending-surges-into-multiples-of-the-origi]] · [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-12-04-december-3-2026-dcd]] · [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]]
+**Related:** [[2026-09-10-blackstone-s-tpu-spending-surges-into-multiples-of-the-origi]] · [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-10-19-tenstorrent-raises-1-5-billion-at-a-6-2-billion-valuation]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-gpu-backed-lo]]
 <!-- graph:end -->

@@ -22,10 +22,7 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
-related_article_ids:
-- 2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss
-- 2026-09-20-amazon-cuts-off-meta-s-muse-agent-from-shopping-on-amazon-co
-- 2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com
+related_article_ids: []
 embedding_id: 2026-09-21-amazon-blocks-meta-s-muse-agent-opening-a-platform-control-f
 event_name: ''
 ---
@@ -40,5 +37,4 @@ Amazon cut off Meta's Muse personal agent from browsing and purchasing on Amazon
 **Entities:** [[Amazon]] · [[Meta]] · [[Perplexity]]
 **Topics:** [[Corporate Moves]]
 **Canonical:** [[2026-09-21-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]]
-**Related:** [[2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss]] · [[2026-09-20-amazon-cuts-off-meta-s-muse-agent-from-shopping-on-amazon-co]] · [[2026-09-22-amazon-blocks-meta-s-muse-agent-from-shopping-on-amazon-com]]
 <!-- graph:end -->

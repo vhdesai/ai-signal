@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a
+- 2026-12-08-amodei-backs-california-bills-that-could-let-regulators-bloc
 - 2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di
 - 2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha
-- 2026-08-06-how-dario-amodei-spread-anthropic-s-religion-and-angered-riv
 embedding_id: 2026-07-28-dario-amodei-says-anthropic-does-not-oppose-open-weights-but
 event_name: ''
 ---
@@ -39,5 +39,5 @@ TechCrunch reports that Anthropic CEO Dario Amodei clarified his position on ope
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a]] · [[2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di]] · [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]] · [[2026-08-06-how-dario-amodei-spread-anthropic-s-religion-and-angered-riv]]
+**Related:** [[2026-07-27-anthropic-clarifies-does-not-oppose-open-weights-but-warns-a]] · [[2026-12-08-amodei-backs-california-bills-that-could-let-regulators-bloc]] · [[2026-12-08-openai-and-anthropic-publish-ai-progress-speedometers-but-di]] · [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]]
 <!-- graph:end -->

@@ -21,8 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-25-openai-astra-and-anthropic-opus-help-crack-long-unsolved-eni
+- 2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod
+- 2026-12-17-gpt-6-3-astra-helps-a-tsinghua-researcher-devise-a-new-theor
 - 2026-12-17-gpt-6-3-astra-helps-a-tsinghua-researcher-find-a-new-theoret
-- 2026-08-31-researcher-achieves-remote-code-execution-against-claude-cod
 embedding_id: 2026-09-25-astra-and-opus-5-5-finish-turing-s-wwii-codebreaking-work
 event_name: ''
 ---
@@ -36,5 +37,5 @@ TechCrunch reports that GPT-6 Astra and Claude Opus 5.5 have completed the resid
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-25-openai-astra-and-anthropic-opus-help-crack-long-unsolved-eni]] · [[2026-12-17-gpt-6-3-astra-helps-a-tsinghua-researcher-find-a-new-theoret]] · [[2026-08-31-researcher-achieves-remote-code-execution-against-claude-cod]]
+**Related:** [[2026-09-25-openai-astra-and-anthropic-opus-help-crack-long-unsolved-eni]] · [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]] · [[2026-12-17-gpt-6-3-astra-helps-a-tsinghua-researcher-devise-a-new-theor]] · [[2026-12-17-gpt-6-3-astra-helps-a-tsinghua-researcher-find-a-new-theoret]]
 <!-- graph:end -->

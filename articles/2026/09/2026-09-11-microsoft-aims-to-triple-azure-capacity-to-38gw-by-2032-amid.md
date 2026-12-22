@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-09-11-microsoft-plans-38-gigawatts-of-data-center-capacity-by-2032
 - 2026-09-11-microsoft-targets-more-than-38-gigawatts-of-data-center-capa
 - 2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20
+- 2026-11-11-microsoft-pledges-to-pay-our-own-way-to-power-its-data-cente
 - 2026-07-21-data-centers-expected-to-use-four-times-more-u-s-electricity
-- 2026-09-10-the-information-spacex-overhauls-data-center-build-out-poten
 embedding_id: 2026-09-11-microsoft-aims-to-triple-azure-capacity-to-38gw-by-2032-amid
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Microsoft plans to more than triple Azure's data-center capacity to over 38 giga
 
 **Entities:** [[Amazon]] · [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-11-microsoft-plans-38-gigawatts-of-data-center-capacity-by-2032]] · [[2026-09-11-microsoft-targets-more-than-38-gigawatts-of-data-center-capa]] · [[2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20]] · [[2026-07-21-data-centers-expected-to-use-four-times-more-u-s-electricity]] · [[2026-09-10-the-information-spacex-overhauls-data-center-build-out-poten]]
+**Related:** [[2026-09-11-microsoft-plans-38-gigawatts-of-data-center-capacity-by-2032]] · [[2026-09-11-microsoft-targets-more-than-38-gigawatts-of-data-center-capa]] · [[2026-09-11-microsoft-targets-38-gigawatts-of-data-center-capacity-by-20]] · [[2026-11-11-microsoft-pledges-to-pay-our-own-way-to-power-its-data-cente]] · [[2026-07-21-data-centers-expected-to-use-four-times-more-u-s-electricity]]
 <!-- graph:end -->

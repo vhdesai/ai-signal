@@ -1,25 +1,28 @@
 ---
 type: entity-hub
 hub: Cohere
-member_count: 38
+member_count: 41
 ---
 
 # Cohere
 
-> Auto-generated entity hub. 38 connected article(s).
+> Auto-generated entity hub. 41 connected article(s).
 
 - `2026-12-09` [[2026-12-09-cohere-releases-open-weight-transcribe-2-0-speech-model-and|Cohere Releases Open-Weight Transcribe 2.0 Speech Model and a 450M Nano Variant]]
 - `2026-12-09` [[2026-12-09-bipartisan-trace-act-would-require-registration-for-adversar|Bipartisan TRACE Act would require registration for adversary-origin AI models and hacking tools]]
-- `2026-12-07` [[2026-12-07-subject-daily-ai-news-digest-december-7-2026|Subject: Daily AI News Digest – December 7, 2026]]
 - `2026-12-07` [[2026-12-07-neurips-2026-opens-in-sydney-with-awards-for-deepmind-s-cata|NeurIPS 2026 opens in Sydney with awards for DeepMind's catastrophic-forgetting paper and NVIDIA's Nemotron-Cascade]]
 - `2026-12-07` [[2026-12-07-mit-news-demis-hassabis-on-what-it-means-to-be-a-scientist-i|MIT News: Demis Hassabis on what it means to be a scientist in a world with AI]]
 - `2026-12-07` [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-450-million-p|Cohere releases open-weight Transcribe 2 and a 450-million-parameter Nano model for consumer devices]]
+- `2026-12-07` [[2026-12-07-cohere-releases-open-weight-transcribe-2-and-a-laptop-sized|Cohere Releases Open-Weight Transcribe 2 and a Laptop-Sized Nano Model]]
 - `2026-11-20` [[2026-11-20-house-report-cursor-maker-exploring-a-phase-out-of-chinese-o|House report: Cursor maker exploring a phase-out of Chinese open-weight models]]
+- `2026-11-09` [[2026-11-09-paris-declaration-governments-and-ai-labs-commit-to-shared-e|Paris Declaration: Governments and AI Labs Commit to Shared Evaluations and Shutdown Mechanisms]]
 - `2026-11-02` [[2026-11-02-new-york-times-sues-brave-alleging-it-scraped-content-and-so|New York Times sues Brave, alleging it scraped content and sold it to AI companies]]
 - `2026-10-30` [[2026-10-30-late-stage-capital-concentrates-on-enterprise-models-inferen|Late-stage capital concentrates on enterprise models, inference chips and applied AI]]
 - `2026-10-29` [[2026-10-29-content-owners-close-the-open-web-to-ai-as-reddit-gates-acce|Content owners close the open web to AI as Reddit gates access and the UK probes Meta]]
+- `2026-10-06` [[2026-10-06-openai-and-anthropic-face-price-pressure-from-large-ai-custo|OpenAI and Anthropic Face Price Pressure From Large AI Customers]]
 - `2026-10-06` [[2026-10-06-nvidia-heads-toward-6t-while-openai-and-anthropic-face-custo|Nvidia heads toward $6T while OpenAI and Anthropic face customer price pressure]]
 - `2026-10-05` [[2026-10-05-microsoft-copilot-in-word-adds-answer-provenance-aws-demonst|Microsoft Copilot in Word adds answer provenance; AWS demonstrates "trust-earned autonomy" in banking]]
+- `2026-10-05` [[2026-10-05-cohere-s-north-2-gives-budget-constrained-agents-memory|Cohere’s North 2 Gives Budget-Constrained Agents Memory]]
 - `2026-10-05` [[2026-10-05-cohere-launches-north-2-with-memory-orchestration-and-cost-c|Cohere launches North 2 with memory, orchestration and cost controls for enterprise agents]]
 - `2026-10-05` [[2026-10-05-cohere-launches-north-2-with-agent-memory-orchestration-and|Cohere launches North 2 with agent memory, orchestration, and cost governance]]
 - `2026-10-04` [[2026-10-04-anthropic-s-ipo-could-generate-a-multibillion-dollar-charity|Anthropic's IPO could generate a multibillion-dollar charity bill for shareholders]]

@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste
 - 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea
 - 2026-09-26-aws-tells-engineers-to-conserve-cpu-capacity-amid-ai-compute
-- 2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google
 embedding_id: 2026-11-06-microsoft-is-ending-its-2023-deal-to-rent-servers-from-oracl
 event_name: ''
 ---
@@ -39,5 +38,5 @@ According to a person familiar with the situation, Microsoft declined to renew t
 
 **Entities:** [[Microsoft]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea]] · [[2026-09-26-aws-tells-engineers-to-conserve-cpu-capacity-amid-ai-compute]] · [[2026-11-06-crusoe-sells-troubled-wyoming-data-center-project-to-google]]
+**Related:** [[2026-11-06-microsoft-drops-oracle-capacity-and-trims-its-neocloud-roste]] · [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-as-neoclouds-hea]] · [[2026-09-26-aws-tells-engineers-to-conserve-cpu-capacity-amid-ai-compute]]
 <!-- graph:end -->

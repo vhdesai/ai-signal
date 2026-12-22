@@ -25,9 +25,14 @@ entities:
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: duplicate
-canonical_article_id: 2026-09-12-fortune-reports-ibm-has-deployed-ai-limb-tracking-at-the-us
-related_article_ids: []
+dedupe_status: canonical
+canonical_article_id: null
+related_article_ids:
+- 2026-09-12-ibm-launches-ai-powered-limb-tracking-at-the-us-open
+- 2026-04-20-model-cadence-tightening-anthropic-openai-and-xai-all-pushed
+- 2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-screening
+- 2026-10-22-connectwise-breach-reportedly-enabled-ai-assisted-intrusion
+- 2026-10-06-subject-daily-ai-news-digest-october-6-2026
 embedding_id: 2026-09-12-ibm-deploys-ai-limb-tracking-at-the-us-open
 event_name: ''
 ---
@@ -41,5 +46,5 @@ IBM has deployed AI limb-tracking at the US Open, scoring every tennis serve to 
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[IBM]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Canonical:** [[2026-09-12-fortune-reports-ibm-has-deployed-ai-limb-tracking-at-the-us]]
+**Related:** [[2026-09-12-ibm-launches-ai-powered-limb-tracking-at-the-us-open]] · [[2026-04-20-model-cadence-tightening-anthropic-openai-and-xai-all-pushed]] · [[2026-09-23-nature-medicine-lessons-from-scaling-a-clinical-ai-screening]] · [[2026-10-22-connectwise-breach-reportedly-enabled-ai-assisted-intrusion]] · [[2026-10-06-subject-daily-ai-news-digest-october-6-2026]]
 <!-- graph:end -->

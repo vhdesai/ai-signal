@@ -25,7 +25,6 @@ related_article_ids:
 - 2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast
 - 2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform
 - 2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia
-- 2026-10-28-nvidia-and-oracle-announce-multi-gigawatt-vera-rubin-expansi
 embedding_id: 2026-12-01-nvidia-teams-with-cerebras-on-split-architecture-inference-a
 event_name: ''
 ---
@@ -39,5 +38,5 @@ In a multiyear collaboration announced at GTC Washington, Nvidia GB300 NVL72 rac
 
 **Entities:** [[Cerebras]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast]] · [[2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform]] · [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia]] · [[2026-10-28-nvidia-and-oracle-announce-multi-gigawatt-vera-rubin-expansi]]
+**Related:** [[2026-12-01-cerebras-and-nvidia-partner-on-split-stage-inference-infrast]] · [[2026-12-01-nvidia-and-spacex-announce-an-orbital-computing-platform]] · [[2026-12-02-aws-unveils-a-faster-trainium3-inference-system-makes-nvidia]]
 <!-- graph:end -->

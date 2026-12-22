@@ -19,13 +19,9 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-11-02-anthropic-s-flashprove-offers-cryptographic-proof-that-an-an
-- 2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov
-- 2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr
-- 2026-06-02-anthropic-research-flags-31-5-prompt-injection-hijack-rate-i
+dedupe_status: duplicate
+canonical_article_id: 2026-11-02-anthropic-releases-flashprove-cryptographic-proofs-that-a-re
+related_article_ids: []
 embedding_id: 2026-11-02-anthropic-s-flashprove-cryptographic-proof-that-an-answer-ca
 event_name: ''
 ---
@@ -39,5 +35,5 @@ Anthropic and academic collaborators released FlashProve, an open-source researc
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-02-anthropic-s-flashprove-offers-cryptographic-proof-that-an-an]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]] · [[2026-06-02-anthropic-research-flags-31-5-prompt-injection-hijack-rate-i]]
+**Canonical:** [[2026-11-02-anthropic-releases-flashprove-cryptographic-proofs-that-a-re]]
 <!-- graph:end -->

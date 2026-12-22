@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-01-december-1-2026-reuters
 - 2026-08-28-xai-faces-child-safety-lawsuits-over-grok-imagery-and-counte
-- 2026-11-23-november-22-2026-wired
 - 2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa
+- 2026-08-07-xai-faces-third-lawsuit-over-alleged-ai-generated-csam
+- 2026-08-15-fourth-plaintiff-joins-federal-class-action-over-grok-genera
 embedding_id: 2026-12-01-new-mexico-sues-xai-and-elon-musk-over-grok-generated-sexual
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Mexico’s Department of Justice filed suit against xAI over Grok’s creation o
 
 **Entities:** [[xAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-01-december-1-2026-reuters]] · [[2026-08-28-xai-faces-child-safety-lawsuits-over-grok-imagery-and-counte]] · [[2026-11-23-november-22-2026-wired]] · [[2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa]]
+**Related:** [[2026-08-28-xai-faces-child-safety-lawsuits-over-grok-imagery-and-counte]] · [[2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa]] · [[2026-08-07-xai-faces-third-lawsuit-over-alleged-ai-generated-csam]] · [[2026-08-15-fourth-plaintiff-joins-federal-class-action-over-grok-genera]]
 <!-- graph:end -->

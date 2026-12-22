@@ -3,14 +3,14 @@ article_id: 2026-05-21-cerebras-ceo-andrew-feldman-on-why-he-built-the-world-s-l
 title: Cerebras CEO Andrew Feldman on why he built the world's largest computer chip
 date: '2026-05-21'
 source: Bloomberg Odd Lots  · Cerebras Systems
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.bloomberg.com/news/articles/2026-05-21/why-cerebras-ceo-andrew-feldman-built-the-world-s-largest-computer-chip
+url_canonical: https://www.bloomberg.com/news/articles/2026-05-21/why-cerebras-ceo-andrew-feldman-built-the-world-s-largest-computer-chip
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 2f0e25109ad6a23e4dbe08d97645d33724738d5288ee58d9b52e53189ceec966
 normalized_title_hash: 79a79344b9c1aec0
-canonical_url_hash: ''
+canonical_url_hash: d90c760ed3bf20d8
 tags:
 - New
 entities:

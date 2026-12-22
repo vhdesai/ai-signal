@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-08-anthropic-bans-using-claude-to-develop-new-ways-to-break-enc
 - 2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us
 - 2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely
 - 2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res
 - 2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an
-- 2026-08-21-anthropic-deploys-claude-mythos-5-in-claude-security-adds-35
 embedding_id: 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Anthropic updated its Usage Policy to prohibit using Claude “to develop novel 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us]] · [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely]] · [[2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res]] · [[2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an]] · [[2026-08-21-anthropic-deploys-claude-mythos-5-in-claude-security-adds-35]]
+**Related:** [[2026-12-08-anthropic-bans-using-claude-to-develop-new-ways-to-break-enc]] · [[2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us]] · [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely]] · [[2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res]] · [[2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an]]
 <!-- graph:end -->

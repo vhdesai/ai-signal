@@ -26,6 +26,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin
+- 2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over
 - 2026-12-10-nscale-weighs-selling-flagship-west-virginia-campus-tied-to
 embedding_id: 2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale
 event_name: ''
@@ -40,5 +41,5 @@ Anthropic agreed to spend roughly $45B over six years to rent about 460 MW at Ns
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin]] · [[2026-12-10-nscale-weighs-selling-flagship-west-virginia-campus-tied-to]]
+**Related:** [[2026-08-26-anthropic-commits-45b-to-nscale-for-six-years-of-vera-rubin]] · [[2026-12-10-nscale-pauses-anthropic-s-45-billion-data-center-campus-over]] · [[2026-12-10-nscale-weighs-selling-flagship-west-virginia-campus-tied-to]]
 <!-- graph:end -->

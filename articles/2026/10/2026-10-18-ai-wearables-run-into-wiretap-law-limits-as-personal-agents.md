@@ -19,7 +19,7 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-10-18-ai-wearables-run-into-wiretap-law-limits-anthropic-asks-outs
+canonical_article_id: 2026-10-18-ai-wearables-hit-wiretap-law-limits-in-12-states
 related_article_ids: []
 embedding_id: 2026-10-18-ai-wearables-run-into-wiretap-law-limits-as-personal-agents
 event_name: ''
@@ -34,5 +34,5 @@ Tech-Insider reported that AI wearables may run into wiretap-law limits in more 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-10-18-ai-wearables-run-into-wiretap-law-limits-anthropic-asks-outs]]
+**Canonical:** [[2026-10-18-ai-wearables-hit-wiretap-law-limits-in-12-states]]
 <!-- graph:end -->

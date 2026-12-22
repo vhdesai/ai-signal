@@ -23,8 +23,8 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-china-alibaba-bytedance-and-tencent-seek-to-cut-memory-contr
 - 2026-05-13-huawei-s-ai-chip-trajectory-tightens-china-s-domestic-stack
-- 2026-09-18-huawei-rotating-chair-majority-of-chinese-ai-training-moves
 embedding_id: 2026-09-21-chinese-chipmaker-hygon-expands-from-data-center-to-robotics
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Hygon Information Technology said it will release Tuesday a new low-power, high-
 
 **Entities:** [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-13-huawei-s-ai-chip-trajectory-tightens-china-s-domestic-stack]] · [[2026-09-18-huawei-rotating-chair-majority-of-chinese-ai-training-moves]]
+**Related:** [[2026-12-17-china-alibaba-bytedance-and-tencent-seek-to-cut-memory-contr]] · [[2026-05-13-huawei-s-ai-chip-trajectory-tightens-china-s-domestic-stack]]
 <!-- graph:end -->

@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-08-apple-unveils-siri-ai-ios-27-and-comprehensive-apple-intelli
+- 2026-12-14-apple-s-ternus-says-apple-isn-t-passive-on-ai-as-2027-roadma
 - 2026-11-01-in-a-wired-interview-summarized-by-techcrunch-new-apple-ceo
 - 2026-09-09-apple-unveils-iphone-duo-and-siri-ai-at-ternus-s-first-event
 - 2026-09-14-apple-ships-siri-ai-and-the-next-generation-of-apple-intelli
-- 2026-11-09-apple-reportedly-targets-more-agent-like-siri-capabilities
 embedding_id: 2026-09-20-apple-s-new-ceo-builds-up-to-unveiling-the-ideal-ai-device-t
 event_name: ''
 ---
@@ -41,5 +41,5 @@ In his first keynote as Apple CEO, John Ternus described the ideal AI device and
 
 **Entities:** [[Apple]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-06-08-apple-unveils-siri-ai-ios-27-and-comprehensive-apple-intelli]] · [[2026-11-01-in-a-wired-interview-summarized-by-techcrunch-new-apple-ceo]] · [[2026-09-09-apple-unveils-iphone-duo-and-siri-ai-at-ternus-s-first-event]] · [[2026-09-14-apple-ships-siri-ai-and-the-next-generation-of-apple-intelli]] · [[2026-11-09-apple-reportedly-targets-more-agent-like-siri-capabilities]]
+**Related:** [[2026-06-08-apple-unveils-siri-ai-ios-27-and-comprehensive-apple-intelli]] · [[2026-12-14-apple-s-ternus-says-apple-isn-t-passive-on-ai-as-2027-roadma]] · [[2026-11-01-in-a-wired-interview-summarized-by-techcrunch-new-apple-ceo]] · [[2026-09-09-apple-unveils-iphone-duo-and-siri-ai-at-ternus-s-first-event]] · [[2026-09-14-apple-ships-siri-ai-and-the-next-generation-of-apple-intelli]]
 <!-- graph:end -->

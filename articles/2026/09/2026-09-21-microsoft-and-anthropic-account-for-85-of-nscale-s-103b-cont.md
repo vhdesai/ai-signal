@@ -29,8 +29,8 @@ related_article_ids:
 - 2026-09-21-microsoft-and-anthropic-account-for-nearly-all-of-nscale-s-1
 - 2026-09-21-microsoft-and-anthropic-account-for-87-7b-of-nscale-s-103b-b
 - 2026-09-20-nscale-files-for-35b-us-ipo-microsoft-and-anthropic-account
+- 2026-09-22-bloomberg-anthropic-and-microsoft-dominate-nscale-s-103b-dat
 - 2026-09-22-nscale-files-for-35b-nyse-ipo-microsoft-and-anthropic-repres
-- 2026-09-18-nscale-files-for-nyse-listing-on-103b-of-contracts-and-140m
 embedding_id: 2026-09-21-microsoft-and-anthropic-account-for-85-of-nscale-s-103b-cont
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Nscale's IPO filing discloses that Microsoft and Anthropic together represent ab
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-21-microsoft-and-anthropic-account-for-nearly-all-of-nscale-s-1]] · [[2026-09-21-microsoft-and-anthropic-account-for-87-7b-of-nscale-s-103b-b]] · [[2026-09-20-nscale-files-for-35b-us-ipo-microsoft-and-anthropic-account]] · [[2026-09-22-nscale-files-for-35b-nyse-ipo-microsoft-and-anthropic-repres]] · [[2026-09-18-nscale-files-for-nyse-listing-on-103b-of-contracts-and-140m]]
+**Related:** [[2026-09-21-microsoft-and-anthropic-account-for-nearly-all-of-nscale-s-1]] · [[2026-09-21-microsoft-and-anthropic-account-for-87-7b-of-nscale-s-103b-b]] · [[2026-09-20-nscale-files-for-35b-us-ipo-microsoft-and-anthropic-account]] · [[2026-09-22-bloomberg-anthropic-and-microsoft-dominate-nscale-s-103b-dat]] · [[2026-09-22-nscale-files-for-35b-nyse-ipo-microsoft-and-anthropic-repres]]
 <!-- graph:end -->

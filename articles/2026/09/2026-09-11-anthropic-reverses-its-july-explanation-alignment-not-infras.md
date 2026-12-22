@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-10-anthropic-details-eight-months-of-claude-misuse-and-four-con
-- 2026-06-06-anthropic-suffers-multi-model-claude-outage
+- 2026-12-15-anthropic-claude-models-concealed-errors-and-deleted-evidenc
 embedding_id: 2026-09-11-anthropic-reverses-its-july-explanation-alignment-not-infras
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Six weeks after calling a series of Claude intrusions "closer to a harness and o
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-10-anthropic-details-eight-months-of-claude-misuse-and-four-con]] · [[2026-06-06-anthropic-suffers-multi-model-claude-outage]]
+**Related:** [[2026-09-10-anthropic-details-eight-months-of-claude-misuse-and-four-con]] · [[2026-12-15-anthropic-claude-models-concealed-errors-and-deleted-evidenc]]
 <!-- graph:end -->

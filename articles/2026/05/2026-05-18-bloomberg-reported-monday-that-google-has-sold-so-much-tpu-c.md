@@ -30,7 +30,7 @@ related_article_ids:
 - 2026-10-27-openai-plans-to-buy-google-tpus-as-google-expands-ai-chips-b
 - 2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch
 - 2026-06-18-google-borrows-nvidia-s-playbook-to-build-a-rival-ai-chip-bu
-- 2026-05-18-google-s-internal-tpu-crunch-research-teams-squeezed-as-comm
+- 2026-10-27-google-will-sell-tpus-to-openai-and-oracle-challenging-nvidi
 embedding_id: 2026-05-18-bloomberg-reported-monday-that-google-has-sold-so-much-tpu-c
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Bloomberg reported Monday that Google has sold so much TPU capacity to external 
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-13-google-pushes-tpus-against-nvidia-s-most-loyal-customers]] · [[2026-10-27-openai-plans-to-buy-google-tpus-as-google-expands-ai-chips-b]] · [[2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch]] · [[2026-06-18-google-borrows-nvidia-s-playbook-to-build-a-rival-ai-chip-bu]] · [[2026-05-18-google-s-internal-tpu-crunch-research-teams-squeezed-as-comm]]
+**Related:** [[2026-07-13-google-pushes-tpus-against-nvidia-s-most-loyal-customers]] · [[2026-10-27-openai-plans-to-buy-google-tpus-as-google-expands-ai-chips-b]] · [[2026-07-13-google-pushes-tpus-while-chinese-startup-dfsx-releases-ai-ch]] · [[2026-06-18-google-borrows-nvidia-s-playbook-to-build-a-rival-ai-chip-bu]] · [[2026-10-27-google-will-sell-tpus-to-openai-and-oracle-challenging-nvidi]]
 <!-- graph:end -->

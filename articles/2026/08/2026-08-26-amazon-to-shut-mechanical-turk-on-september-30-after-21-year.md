@@ -22,7 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-06-products-amazon-winds-down-mechanical-turk-closing-it-to-new
 - 2026-07-05-amazon-will-stop-accepting-new-customers-for-mechanical-turk
-- 2026-07-06-nvidia-s-next-gen-rack-slips-to-2028-amazon-winds-down-mecha
+- 2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a
 embedding_id: 2026-08-26-amazon-to-shut-mechanical-turk-on-september-30-after-21-year
 event_name: ''
 ---
@@ -36,5 +36,5 @@ AWS will close Mechanical Turk, launched in 2005, on September 30, 2026, having 
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-06-products-amazon-winds-down-mechanical-turk-closing-it-to-new]] · [[2026-07-05-amazon-will-stop-accepting-new-customers-for-mechanical-turk]] · [[2026-07-06-nvidia-s-next-gen-rack-slips-to-2028-amazon-winds-down-mecha]]
+**Related:** [[2026-07-06-products-amazon-winds-down-mechanical-turk-closing-it-to-new]] · [[2026-07-05-amazon-will-stop-accepting-new-customers-for-mechanical-turk]] · [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a]]
 <!-- graph:end -->

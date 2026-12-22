@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-19-spacex-reportedly-tried-to-acquire-cognition-ceo-denies-says
 - 2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m
+- 2026-12-14-musk-says-xai-s-unreleased-1-7t-model-is-our-best-model-so-f
 - 2026-09-05-openai-will-reportedly-cut-off-models-for-spacex-owned-curso
 - 2026-08-29-openai-will-reportedly-cut-off-models-for-spacex-owned-curso
-- 2026-05-21-spacex-s-1-reveals-xai-acquisition-grok-s-struggles-and-an-o
 embedding_id: 2026-07-01-spacex-reportedly-showed-investors-a-handset-like-ai-device
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Per a Wall Street Journal report relayed by TechCrunch, SpaceX showed investors 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-08-19-spacex-reportedly-tried-to-acquire-cognition-ceo-denies-says]] · [[2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m]] · [[2026-09-05-openai-will-reportedly-cut-off-models-for-spacex-owned-curso]] · [[2026-08-29-openai-will-reportedly-cut-off-models-for-spacex-owned-curso]] · [[2026-05-21-spacex-s-1-reveals-xai-acquisition-grok-s-struggles-and-an-o]]
+**Related:** [[2026-08-19-spacex-reportedly-tried-to-acquire-cognition-ceo-denies-says]] · [[2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m]] · [[2026-12-14-musk-says-xai-s-unreleased-1-7t-model-is-our-best-model-so-f]] · [[2026-09-05-openai-will-reportedly-cut-off-models-for-spacex-owned-curso]] · [[2026-08-29-openai-will-reportedly-cut-off-models-for-spacex-owned-curso]]
 <!-- graph:end -->

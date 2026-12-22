@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-07-27-nvidia-backs-naver-and-sk-hynix-linked-ai-infrastructure-in
 - 2026-06-08-nvidia-signs-sweeping-south-korea-ai-deals-memory-is-the-con
 - 2026-11-09-nvidia-lets-korean-chips-plug-into-its-rack-systems-and-plan
-- 2026-07-26-samsung-and-sk-anchor-a-950b-korean-ai-build-out-under-a-san
+- 2026-11-09-nvidia-invests-in-korean-ai-startups-point2-motif-rlwrld-and
 embedding_id: 2026-07-24-nvidia-and-south-korea-expand-full-stack-ai-collaboration
 event_name: ''
 ---
@@ -41,5 +41,5 @@ NVIDIA says South Korean President Jae Myung Lee and Korean business and researc
 
 **Entities:** [[NVIDIA]] · [[Samsung]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-07-24-nvidia-and-south-korea-outline-full-stack-ai-collaboration]] · [[2026-07-27-nvidia-backs-naver-and-sk-hynix-linked-ai-infrastructure-in]] · [[2026-06-08-nvidia-signs-sweeping-south-korea-ai-deals-memory-is-the-con]] · [[2026-11-09-nvidia-lets-korean-chips-plug-into-its-rack-systems-and-plan]] · [[2026-07-26-samsung-and-sk-anchor-a-950b-korean-ai-build-out-under-a-san]]
+**Related:** [[2026-07-24-nvidia-and-south-korea-outline-full-stack-ai-collaboration]] · [[2026-07-27-nvidia-backs-naver-and-sk-hynix-linked-ai-infrastructure-in]] · [[2026-06-08-nvidia-signs-sweeping-south-korea-ai-deals-memory-is-the-con]] · [[2026-11-09-nvidia-lets-korean-chips-plug-into-its-rack-systems-and-plan]] · [[2026-11-09-nvidia-invests-in-korean-ai-startups-point2-motif-rlwrld-and]]
 <!-- graph:end -->

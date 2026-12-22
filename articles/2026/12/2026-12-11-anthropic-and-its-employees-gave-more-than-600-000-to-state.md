@@ -23,7 +23,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-22-anthropic-doubles-midterm-spending-to-push-ai-regulation
 - 2026-05-02-sources-cited-by-winbuzzer-claim-anthropic-is-exploring-a-ne
-- 2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha
 - 2026-08-18-anthropic-s-annualized-revenue-tops-65-billion-ahead-of-ipo
 embedding_id: 2026-12-11-anthropic-and-its-employees-gave-more-than-600-000-to-state
 event_name: ''
@@ -38,5 +37,5 @@ Anthropic and its workforce contributed more than $600,000 to state and local po
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-22-anthropic-doubles-midterm-spending-to-push-ai-regulation]] · [[2026-05-02-sources-cited-by-winbuzzer-claim-anthropic-is-exploring-a-ne]] · [[2026-12-08-anthropic-s-amodei-welcomes-california-frontier-ai-bills-tha]] · [[2026-08-18-anthropic-s-annualized-revenue-tops-65-billion-ahead-of-ipo]]
+**Related:** [[2026-07-22-anthropic-doubles-midterm-spending-to-push-ai-regulation]] · [[2026-05-02-sources-cited-by-winbuzzer-claim-anthropic-is-exploring-a-ne]] · [[2026-08-18-anthropic-s-annualized-revenue-tops-65-billion-ahead-of-ipo]]
 <!-- graph:end -->

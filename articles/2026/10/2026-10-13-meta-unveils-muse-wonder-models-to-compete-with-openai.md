@@ -24,6 +24,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-14-meta-muse-wonder-continues-its-rollout-as-meta-s-most-advanc
 - 2026-10-12-meta-introduces-muse-wonder-and-muse-wonder-full
 - 2026-11-06-meta-deploys-specialized-muse-and-meta-ai-models-with-active
 - 2026-10-12-meta-releases-muse-wonder-its-first-frontier-model
@@ -40,5 +41,5 @@ Meta unveiled Muse Wonder, a stronger model family for its Muse assistant, with 
 
 **Entities:** [[Anthropic]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-12-meta-introduces-muse-wonder-and-muse-wonder-full]] · [[2026-11-06-meta-deploys-specialized-muse-and-meta-ai-models-with-active]] · [[2026-10-12-meta-releases-muse-wonder-its-first-frontier-model]]
+**Related:** [[2026-10-14-meta-muse-wonder-continues-its-rollout-as-meta-s-most-advanc]] · [[2026-10-12-meta-introduces-muse-wonder-and-muse-wonder-full]] · [[2026-11-06-meta-deploys-specialized-muse-and-meta-ai-models-with-active]] · [[2026-10-12-meta-releases-muse-wonder-its-first-frontier-model]]
 <!-- graph:end -->

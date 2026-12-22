@@ -22,8 +22,9 @@ themes:
 - model-capabilities
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of
-related_article_ids: []
+canonical_article_id: 2026-12-12-math-war-openai-posts-12-ai-written-preprints-that-undercut
+related_article_ids:
+- 2026-12-12-openai-publishes-12-manuscripts-claiming-proofs-of-the-abc-c
 embedding_id: 2026-12-12-openai-posts-12-manuscripts-claiming-proofs-of-the-extended
 event_name: ''
 ---
@@ -37,5 +38,6 @@ OpenAI added 12 manuscripts and accompanying Lean formalizations to its public o
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Canonical:** [[2026-12-12-openai-posts-12-ai-generated-manuscripts-claiming-proofs-of]]
+**Canonical:** [[2026-12-12-math-war-openai-posts-12-ai-written-preprints-that-undercut]]
+**Related:** [[2026-12-12-openai-publishes-12-manuscripts-claiming-proofs-of-the-abc-c]]
 <!-- graph:end -->

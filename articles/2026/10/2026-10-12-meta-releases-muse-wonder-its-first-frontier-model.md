@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-10-12-meta-releases-muse-wonder-its-first-declared-frontier-model
 - 2026-10-13-meta-unveils-muse-wonder-models-to-compete-with-openai
 - 2026-10-12-meta-introduces-muse-wonder-and-muse-wonder-full
+- 2026-10-14-meta-muse-wonder-continues-its-rollout-as-meta-s-most-advanc
 embedding_id: 2026-10-12-meta-releases-muse-wonder-its-first-frontier-model
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Meta released Muse Wonder, its first frontier model from Meta Superintelligence 
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-12-meta-releases-muse-wonder-its-first-declared-frontier-model]] · [[2026-10-13-meta-unveils-muse-wonder-models-to-compete-with-openai]] · [[2026-10-12-meta-introduces-muse-wonder-and-muse-wonder-full]]
+**Related:** [[2026-10-12-meta-releases-muse-wonder-its-first-declared-frontier-model]] · [[2026-10-13-meta-unveils-muse-wonder-models-to-compete-with-openai]] · [[2026-10-12-meta-introduces-muse-wonder-and-muse-wonder-full]] · [[2026-10-14-meta-muse-wonder-continues-its-rollout-as-meta-s-most-advanc]]
 <!-- graph:end -->

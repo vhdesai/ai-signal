@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-11-17-google-s-torchtpu-takes-aim-at-nvidia-s-cuda-moat
 - 2026-10-20-google-joins-amazon-in-reducing-pytorch-lock-in-to-nvidia
 - 2026-07-13-google-pushes-tpus-against-nvidia-s-most-loyal-customers
-- 2026-10-28-october-27-2026-the-information
+- 2026-05-09-nvidia-releases-cuda-oxide-rust-to-cuda-compiler-backend-for
 embedding_id: 2026-11-17-google-s-open-source-torchtpu-takes-aim-at-nvidia-s-cuda-moa
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Google has open-sourced TorchTPU, a software layer that makes it easier to move 
 
 **Entities:** [[Amazon]] · [[AMD]] · [[Google]] · [[Meta]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-17-google-s-torchtpu-takes-aim-at-nvidia-s-cuda-moat]] · [[2026-10-20-google-joins-amazon-in-reducing-pytorch-lock-in-to-nvidia]] · [[2026-07-13-google-pushes-tpus-against-nvidia-s-most-loyal-customers]] · [[2026-10-28-october-27-2026-the-information]]
+**Related:** [[2026-11-17-google-s-torchtpu-takes-aim-at-nvidia-s-cuda-moat]] · [[2026-10-20-google-joins-amazon-in-reducing-pytorch-lock-in-to-nvidia]] · [[2026-07-13-google-pushes-tpus-against-nvidia-s-most-loyal-customers]] · [[2026-05-09-nvidia-releases-cuda-oxide-rust-to-cuda-compiler-backend-for]]
 <!-- graph:end -->

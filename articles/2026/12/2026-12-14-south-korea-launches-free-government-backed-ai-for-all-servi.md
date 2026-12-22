@@ -21,7 +21,11 @@ themes:
 cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu
-related_article_ids: []
+related_article_ids:
+- 2026-12-14-south-korea-launches-a-free-government-backed-ai-for-all-ser
+- 2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo
+- 2026-07-01-japan-commissions-a-6-1b-sovereign-physical-ai-model-for-10
+- 2026-05-22-south-korea-s-deputy-pm-warns-ai-wealth-must-reach-the-publi
 embedding_id: 2026-12-14-south-korea-launches-free-government-backed-ai-for-all-servi
 event_name: ''
 ---
@@ -36,4 +40,5 @@ The science ministry unveiled the service, which goes live at 10 a.m. Tuesday (l
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
 **Canonical:** [[2026-12-14-south-korea-launches-a-free-national-ai-service-as-meta-s-mu]]
+**Related:** [[2026-12-14-south-korea-launches-a-free-government-backed-ai-for-all-ser]] · [[2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo]] · [[2026-07-01-japan-commissions-a-6-1b-sovereign-physical-ai-model-for-10]] · [[2026-05-22-south-korea-s-deputy-pm-warns-ai-wealth-must-reach-the-publi]]
 <!-- graph:end -->

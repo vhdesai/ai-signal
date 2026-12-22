@@ -21,9 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-14-cmpnd-s-dspy-wsp-lets-a-frontier-model-edit-a-small-model-s
-- 2026-11-02-mit-csail-uses-gpt-6-astra-to-rewrite-qwen-s-weights-directl
+- 2026-11-02-mit-csail-gpt-6-astra-edits-qwen-s-weights-directly-raising
 - 2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-models
-- 2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu
 embedding_id: 2026-11-15-cmpnd-s-mit-licensed-weightspace-optimizer-lets-a-frontier-l
 event_name: ''
 ---
@@ -36,5 +35,5 @@ Cmpnd's MIT-licensed WeightSpace optimizer lets a frontier LLM read a small mode
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-14-cmpnd-s-dspy-wsp-lets-a-frontier-model-edit-a-small-model-s]] · [[2026-11-02-mit-csail-uses-gpt-6-astra-to-rewrite-qwen-s-weights-directl]] · [[2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-models]] · [[2026-08-15-fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aqu]]
+**Related:** [[2026-11-14-cmpnd-s-dspy-wsp-lets-a-frontier-model-edit-a-small-model-s]] · [[2026-11-02-mit-csail-gpt-6-astra-edits-qwen-s-weights-directly-raising]] · [[2026-12-17-mit-csail-s-lars-cuts-the-memory-needed-to-fine-tune-models]]
 <!-- graph:end -->

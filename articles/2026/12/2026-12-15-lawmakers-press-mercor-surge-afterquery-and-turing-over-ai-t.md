@@ -41,10 +41,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la
+- 2026-12-15-chips-and-congress-senators-urge-an-immediate-halt-to-nvidia
 - 2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre
 - 2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp
 - 2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo
-- 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
 embedding_id: 2026-12-15-lawmakers-press-mercor-surge-afterquery-and-turing-over-ai-t
 event_name: ''
 ---
@@ -58,5 +58,5 @@ Reps. Josh Gottheimer and Vince Fong sent a bipartisan letter warning that the d
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[ByteDance]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[IBM]] · [[Meta]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la]] · [[2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]]
+**Related:** [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la]] · [[2026-12-15-chips-and-congress-senators-urge-an-immediate-halt-to-nvidia]] · [[2026-04-23-contractors-sue-mercor-10b-ai-data-labeling-startup-over-bre]] · [[2026-12-10-congress-moves-to-cut-off-chinese-access-to-us-based-ai-comp]] · [[2026-11-29-mercor-plans-an-asia-office-next-year-to-court-chinese-ai-mo]]
 <!-- graph:end -->

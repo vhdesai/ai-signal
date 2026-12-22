@@ -21,7 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-30-google-s-first-suncatcher-tpu-satellite-is-online-and-runnin
+- 2026-10-30-google-s-first-data-center-satellite-is-online-running-gemma
 embedding_id: 2026-10-31-google-s-prototype-space-data-center-carrying-four-tpus-and
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Google's prototype space data center, carrying four TPUs and generating up to 1 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-30-google-s-first-suncatcher-tpu-satellite-is-online-and-runnin]]
+**Related:** [[2026-10-30-google-s-first-data-center-satellite-is-online-running-gemma]]
 <!-- graph:end -->

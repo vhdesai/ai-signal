@@ -2,7 +2,7 @@
 article_id: 2026-05-27-cursor-s-sasha-rush-outlines-roadmap-for-coding-agents-at-co
 title: Cursor's Sasha Rush Outlines Roadmap for Coding Agents at Cornell Summit
 date: '2026-05-27'
-source: 'Source: Cornell Tech'
+source: Cornell Tech
 url_original: null
 url_canonical: null
 url_status: missing
@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-23-cursor-and-replit-push-deeper-agentic-coding-workflows
-- 2026-04-04-cursor-shipped-a-complete-redesign-centering-the-product-aro
 - 2026-05-09-cursor-3-0-launches-agents-window-for-parallel-agentic-code
-- 2026-05-10-cursor-3-0-parallel-agent-coding-ide
+- 2026-04-04-cursor-shipped-a-complete-redesign-centering-the-product-aro
+- 2026-05-18-startuphub-ai-s-2026-ranking-of-the-top-20-coding-agents-con
 embedding_id: 2026-05-27-cursor-s-sasha-rush-outlines-roadmap-for-coding-agents-at-co
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Speaking at Cornell Tech's Frontiers of AI Summit, Cursor's Sasha Rush sketched 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-04-23-cursor-and-replit-push-deeper-agentic-coding-workflows]] · [[2026-04-04-cursor-shipped-a-complete-redesign-centering-the-product-aro]] · [[2026-05-09-cursor-3-0-launches-agents-window-for-parallel-agentic-code]] · [[2026-05-10-cursor-3-0-parallel-agent-coding-ide]]
+**Related:** [[2026-04-23-cursor-and-replit-push-deeper-agentic-coding-workflows]] · [[2026-05-09-cursor-3-0-launches-agents-window-for-parallel-agentic-code]] · [[2026-04-04-cursor-shipped-a-complete-redesign-centering-the-product-aro]] · [[2026-05-18-startuphub-ai-s-2026-ranking-of-the-top-20-coding-agents-con]]
 <!-- graph:end -->

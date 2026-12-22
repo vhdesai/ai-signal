@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-ai-optimization
 - 2026-11-23-amazon-targets-accelerator-efficiency-with-decart-technology
 - 2026-11-24-new-analysis-amazon-s-decart-strategy-targets-the-software-g
-- 2026-11-22-november-23-2026-calcalist
+- 2026-11-23-amazon-agrees-to-buy-decart-optimization-technology-and-recr
 embedding_id: 2026-11-22-amazon-signs-7-5-billion-deal-for-decart-s-chip-optimization
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Amazon agreed to buy the technology behind Decart's Optimization Stack and hire 
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-optimization-st]] · [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-ai-optimization]] · [[2026-11-23-amazon-targets-accelerator-efficiency-with-decart-technology]] · [[2026-11-24-new-analysis-amazon-s-decart-strategy-targets-the-software-g]] · [[2026-11-22-november-23-2026-calcalist]]
+**Related:** [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-optimization-st]] · [[2026-11-23-amazon-signs-a-7-5-billion-deal-for-decart-s-ai-optimization]] · [[2026-11-23-amazon-targets-accelerator-efficiency-with-decart-technology]] · [[2026-11-24-new-analysis-amazon-s-decart-strategy-targets-the-software-g]] · [[2026-11-23-amazon-agrees-to-buy-decart-optimization-technology-and-recr]]
 <!-- graph:end -->

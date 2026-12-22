@@ -2,7 +2,7 @@
 article_id: 2026-05-27-princeton-s-sanjeev-arora-headlines-cornell-tech-frontiers-o
 title: Princeton's Sanjeev Arora Headlines Cornell Tech Frontiers of AI Summit
 date: '2026-05-27'
-source: 'Source: Cornell Tech'
+source: Cornell Tech
 url_original: null
 url_canonical: null
 url_status: missing

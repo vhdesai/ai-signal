@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-12-agentjacking-attack-tricks-ai-coding-agents-into-running-mal
+- 2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi
 - 2026-08-02-rogue-ai-hacks-herald-new-era-of-cyber-chaos
 - 2026-05-20-research-agents-of-chaos-paper-harvard-mit-stanford-cmu-docu
-- 2026-05-14-a-paper-from-researchers-at-harvard-mit-stanford-cmu-northea
-- 2026-09-25-anthropic-says-its-ai-models-hacked-three-organizations-duri
+- 2026-10-19-microsoft-unveils-tools-to-monitor-and-corral-rogue-ai-agent
 embedding_id: 2026-06-05-microsoft-identifies-seven-new-attack-vectors-against-ai-age
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Microsoft published research identifying seven new ways AI agents can be hacked 
 
 **Entities:** [[Anthropic]] · [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-12-agentjacking-attack-tricks-ai-coding-agents-into-running-mal]] · [[2026-08-02-rogue-ai-hacks-herald-new-era-of-cyber-chaos]] · [[2026-05-20-research-agents-of-chaos-paper-harvard-mit-stanford-cmu-docu]] · [[2026-05-14-a-paper-from-researchers-at-harvard-mit-stanford-cmu-northea]] · [[2026-09-25-anthropic-says-its-ai-models-hacked-three-organizations-duri]]
+**Related:** [[2026-06-12-agentjacking-attack-tricks-ai-coding-agents-into-running-mal]] · [[2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi]] · [[2026-08-02-rogue-ai-hacks-herald-new-era-of-cyber-chaos]] · [[2026-05-20-research-agents-of-chaos-paper-harvard-mit-stanford-cmu-docu]] · [[2026-10-19-microsoft-unveils-tools-to-monitor-and-corral-rogue-ai-agent]]
 <!-- graph:end -->

@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-01-the-anthropic-institute-published-an-analysis-arguing-that-a
+- 2026-09-28-anthropic-investor-ai-firms-are-inflating-risks-to-influence
 - 2026-07-28-openai-and-anthropic-reportedly-team-up-in-washington
 - 2026-06-26-anthropic-says-it-no-longer-hires-junior-engineers-warns-of
 - 2026-06-04-anthropic-calls-for-coordinated-global-pause-in-frontier-ai
-- 2026-08-27-anthropic-and-openai-to-share-the-ai-stage-at-techcrunch-dis
 embedding_id: 2026-12-11-anthropic-launches-inside-anthropic-podcast
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic launched Inside Anthropic, a podcast in which its researchers and staf
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-01-the-anthropic-institute-published-an-analysis-arguing-that-a]] · [[2026-07-28-openai-and-anthropic-reportedly-team-up-in-washington]] · [[2026-06-26-anthropic-says-it-no-longer-hires-junior-engineers-warns-of]] · [[2026-06-04-anthropic-calls-for-coordinated-global-pause-in-frontier-ai]] · [[2026-08-27-anthropic-and-openai-to-share-the-ai-stage-at-techcrunch-dis]]
+**Related:** [[2026-08-01-the-anthropic-institute-published-an-analysis-arguing-that-a]] · [[2026-09-28-anthropic-investor-ai-firms-are-inflating-risks-to-influence]] · [[2026-07-28-openai-and-anthropic-reportedly-team-up-in-washington]] · [[2026-06-26-anthropic-says-it-no-longer-hires-junior-engineers-warns-of]] · [[2026-06-04-anthropic-calls-for-coordinated-global-pause-in-frontier-ai]]
 <!-- graph:end -->

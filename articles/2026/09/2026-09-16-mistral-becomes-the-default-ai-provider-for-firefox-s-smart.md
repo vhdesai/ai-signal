@@ -23,7 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-10-mistral-and-cloudera-partner-on-sovereign-enterprise-ai
 - 2026-06-02-airbus-partners-with-mistral-ai-for-sovereign-ai-in-defense
-- 2026-07-21-microsoft-and-mistral-expand-partnership-for-regulated-indus
+- 2026-09-23-mistral-acquires-pimento-to-advance-conversational-ai
+- 2026-09-04-cote-d-ivoire-partners-with-mistral-ai-to-develop-a-national
 embedding_id: 2026-09-16-mistral-becomes-the-default-ai-provider-for-firefox-s-smart
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Mozilla and Mistral announced a partnership making Mistral models the AI backbon
 
 **Entities:** [[Mistral]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-10-mistral-and-cloudera-partner-on-sovereign-enterprise-ai]] · [[2026-06-02-airbus-partners-with-mistral-ai-for-sovereign-ai-in-defense]] · [[2026-07-21-microsoft-and-mistral-expand-partnership-for-regulated-indus]]
+**Related:** [[2026-09-10-mistral-and-cloudera-partner-on-sovereign-enterprise-ai]] · [[2026-06-02-airbus-partners-with-mistral-ai-for-sovereign-ai-in-defense]] · [[2026-09-23-mistral-acquires-pimento-to-advance-conversational-ai]] · [[2026-09-04-cote-d-ivoire-partners-with-mistral-ai-to-develop-a-national]]
 <!-- graph:end -->

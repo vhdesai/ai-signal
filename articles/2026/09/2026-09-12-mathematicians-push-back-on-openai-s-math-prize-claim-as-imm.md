@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-12-immature-playground-boasting-mathematicians-uneasy-at-openai
 - 2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai
 - 2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t
-- 2026-10-18-modern-ghana-carried-criticism-that-openai-s-math-proof-rele
+- 2026-10-18-openai-is-destroying-early-careers-mathematician-warns
 embedding_id: 2026-09-12-mathematicians-push-back-on-openai-s-math-prize-claim-as-imm
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Leading mathematicians are pushing back on OpenAI's claim that GPT-6 Astra solve
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-12-immature-playground-boasting-mathematicians-uneasy-at-openai]] · [[2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-10-18-modern-ghana-carried-criticism-that-openai-s-math-proof-rele]]
+**Related:** [[2026-09-12-immature-playground-boasting-mathematicians-uneasy-at-openai]] · [[2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai]] · [[2026-12-05-openai-posts-ai-generated-manuscripts-claiming-to-disprove-t]] · [[2026-10-18-openai-is-destroying-early-careers-mathematician-warns]]
 <!-- graph:end -->

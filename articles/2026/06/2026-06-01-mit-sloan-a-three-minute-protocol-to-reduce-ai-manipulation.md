@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-05-mit-sloan-the-collision-what-ai-does-to-us
 - 2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c
 - 2026-08-31-three-things-to-know-about-customer-resistance-to-ai
 - 2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability
-- 2026-09-12-forbes-outlines-mitigation-steps-for-severe-ai-risk-scenario
-- 2026-05-16-a-landmark-multi-institution-paper-by-mit-stanford-cmu-harva
+- 2026-10-09-mit-tech-review-we-put-too-much-faith-in-ai-s-ability-to-say
 embedding_id: 2026-06-01-mit-sloan-a-three-minute-protocol-to-reduce-ai-manipulation
 event_name: ''
 ---
@@ -36,5 +36,5 @@ MIT Sloan Management Review published a practical framework for reducing the ris
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-08-31-three-things-to-know-about-customer-resistance-to-ai]] · [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]] · [[2026-09-12-forbes-outlines-mitigation-steps-for-severe-ai-risk-scenario]] · [[2026-05-16-a-landmark-multi-institution-paper-by-mit-stanford-cmu-harva]]
+**Related:** [[2026-10-05-mit-sloan-the-collision-what-ai-does-to-us]] · [[2026-11-30-mit-examines-why-human-ai-teams-underperform-and-how-trust-c]] · [[2026-08-31-three-things-to-know-about-customer-resistance-to-ai]] · [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]] · [[2026-10-09-mit-tech-review-we-put-too-much-faith-in-ai-s-ability-to-say]]
 <!-- graph:end -->

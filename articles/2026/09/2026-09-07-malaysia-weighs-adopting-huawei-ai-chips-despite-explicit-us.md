@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de
+- 2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro
 - 2026-05-13-huawei-s-ai-chip-trajectory-tightens-china-s-domestic-stack
 - 2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an
 - 2026-08-26-huawei-pitches-egypt-on-ascend-powered-ai-data-centers-for-m
-- 2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am
 embedding_id: 2026-09-07-malaysia-weighs-adopting-huawei-ai-chips-despite-explicit-us
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Malaysian government is seriously considering Huawei-made AI accelerators to
 
 **Entities:** [[Huawei]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de]] · [[2026-05-13-huawei-s-ai-chip-trajectory-tightens-china-s-domestic-stack]] · [[2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an]] · [[2026-08-26-huawei-pitches-egypt-on-ascend-powered-ai-data-centers-for-m]] · [[2026-06-01-china-s-ai-chip-strategy-pivots-from-gpus-to-custom-asics-am]]
+**Related:** [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2b-national-ai-project-de]] · [[2026-09-07-malaysia-weighs-huawei-chips-for-rm2-billion-national-ai-pro]] · [[2026-05-13-huawei-s-ai-chip-trajectory-tightens-china-s-domestic-stack]] · [[2026-12-09-malaysia-plans-two-sovereign-ai-systems-one-on-ibm-nvidia-an]] · [[2026-08-26-huawei-pitches-egypt-on-ascend-powered-ai-data-centers-for-m]]
 <!-- graph:end -->

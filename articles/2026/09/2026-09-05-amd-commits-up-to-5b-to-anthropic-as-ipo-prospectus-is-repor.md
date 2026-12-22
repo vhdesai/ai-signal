@@ -25,6 +25,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-05-anthropic-ipo-prospectus-reportedly-days-away-as-amd-commits
+- 2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a
 - 2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp
 - 2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion
 - 2026-08-15-anthropic-ipo-valuation-reportedly-hinges-on-a-190-200-billi
@@ -41,5 +42,5 @@ Anthropic's public listing is reportedly weeks away, with the prospectus expecte
 
 **Entities:** [[AMD]] · [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-09-05-anthropic-ipo-prospectus-reportedly-days-away-as-amd-commits]] · [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp]] · [[2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion]] · [[2026-08-15-anthropic-ipo-valuation-reportedly-hinges-on-a-190-200-billi]]
+**Related:** [[2026-09-05-anthropic-ipo-prospectus-reportedly-days-away-as-amd-commits]] · [[2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a]] · [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp]] · [[2026-11-10-anthropic-s-proposed-ipo-could-raise-about-64-4-billion]] · [[2026-08-15-anthropic-ipo-valuation-reportedly-hinges-on-a-190-200-billi]]
 <!-- graph:end -->

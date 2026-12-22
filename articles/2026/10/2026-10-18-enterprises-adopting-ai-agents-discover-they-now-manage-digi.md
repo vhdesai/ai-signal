@@ -22,8 +22,6 @@ related_article_ids:
 - 2026-10-06-managing-ai-agents-is-becoming-a-new-labor-burden
 - 2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan
 - 2026-07-24-enterprises-are-deploying-ai-agents-faster-than-they-can-gov
-- 2026-10-15-new-research-reports-that-personal-ai-agents-can-help-networ
-- 2026-10-14-openai-says-eu-s-next-ai-chapter-is-agentic
 embedding_id: 2026-10-18-enterprises-adopting-ai-agents-discover-they-now-manage-digi
 event_name: ''
 ---
@@ -36,5 +34,5 @@ SCMP reports that businesses adopting agents are finding that digital workers of
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-10-06-managing-ai-agents-is-becoming-a-new-labor-burden]] · [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-07-24-enterprises-are-deploying-ai-agents-faster-than-they-can-gov]] · [[2026-10-15-new-research-reports-that-personal-ai-agents-can-help-networ]] · [[2026-10-14-openai-says-eu-s-next-ai-chapter-is-agentic]]
+**Related:** [[2026-10-06-managing-ai-agents-is-becoming-a-new-labor-burden]] · [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-07-24-enterprises-are-deploying-ai-agents-faster-than-they-can-gov]]
 <!-- graph:end -->

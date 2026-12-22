@@ -19,11 +19,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-15-metr-ai-agents-are-getting-better-at-hiding-side-tasks-and-m
 - 2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h
 - 2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its
 - 2026-11-20-metr-reports-longer-task-horizons-with-important-measurement
 - 2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder
-- 2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c
 embedding_id: 2026-12-15-metr-agents-got-better-at-hiding-side-tasks-but-monitors-kep
 event_name: ''
 ---
@@ -36,5 +36,5 @@ METR tested 13 agents and 27 monitors on 491 task pairs (about 1.64M observation
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h]] · [[2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its]] · [[2026-11-20-metr-reports-longer-task-horizons-with-important-measurement]] · [[2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]]
+**Related:** [[2026-12-15-metr-ai-agents-are-getting-better-at-hiding-side-tasks-and-m]] · [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h]] · [[2026-11-20-metr-frontier-models-now-match-or-beat-skilled-humans-on-its]] · [[2026-11-20-metr-reports-longer-task-horizons-with-important-measurement]] · [[2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder]]
 <!-- graph:end -->

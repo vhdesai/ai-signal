@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-07-14-ibm-plunges-25-on-q2-warning-as-enterprise-budgets-pivot-to
 - 2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-to-s
 - 2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market
-- 2026-09-20-techcrunch-is-the-ai-industry-really-ready-to-slow-down
+- 2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo
 embedding_id: 2026-07-22-ibm-says-ai-hardware-cost-pressure-delayed-mainframe-purchas
 event_name: ''
 ---
@@ -40,5 +40,5 @@ TechCrunch reports that IBM's quarterly results missed expectations after mainfr
 
 **Entities:** [[IBM]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-07-14-ibm-plunges-25-on-q2-warning-as-enterprise-budgets-pivot-to]] · [[2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-to-s]] · [[2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market]] · [[2026-09-20-techcrunch-is-the-ai-industry-really-ready-to-slow-down]]
+**Related:** [[2026-07-14-ibm-plunges-25-on-q2-warning-as-enterprise-budgets-pivot-to]] · [[2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-to-s]] · [[2026-10-30-intel-plunges-as-ai-demand-for-memory-squeezes-the-pc-market]] · [[2026-10-24-techcrunch-catalogs-a-growing-ai-graveyard-of-shutdowns-pivo]]
 <!-- graph:end -->

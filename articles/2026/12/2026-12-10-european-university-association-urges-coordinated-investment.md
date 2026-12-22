@@ -20,10 +20,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-14-openai-says-eu-s-next-ai-chapter-is-agentic
+- 2026-10-14-google-and-openai-push-agentic-ai-in-europe
 - 2026-07-31-openai-outlines-responsible-ai-practices-for-europe-as-the-e
 - 2026-08-10-academic-ai-researchers-confront-compute-and-talent-asymmetr
-- 2026-09-01-princeton-expands-institutional-support-for-ai-and-data-scie
 embedding_id: 2026-12-10-european-university-association-urges-coordinated-investment
 event_name: ''
 ---
@@ -36,5 +35,5 @@ The EUA warns that leaving AI adoption to individual researchers could concentra
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-14-openai-says-eu-s-next-ai-chapter-is-agentic]] · [[2026-07-31-openai-outlines-responsible-ai-practices-for-europe-as-the-e]] · [[2026-08-10-academic-ai-researchers-confront-compute-and-talent-asymmetr]] · [[2026-09-01-princeton-expands-institutional-support-for-ai-and-data-scie]]
+**Related:** [[2026-10-14-google-and-openai-push-agentic-ai-in-europe]] · [[2026-07-31-openai-outlines-responsible-ai-practices-for-europe-as-the-e]] · [[2026-08-10-academic-ai-researchers-confront-compute-and-talent-asymmetr]]
 <!-- graph:end -->

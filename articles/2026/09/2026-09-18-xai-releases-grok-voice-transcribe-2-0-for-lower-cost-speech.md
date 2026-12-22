@@ -21,8 +21,8 @@ cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-09-18-xai-releases-grok-voice-transcribe-2-0
 related_article_ids:
+- 2026-09-19-xai-ships-grok-voice-transcribe-2-0-claiming-2x-accuracy-at
 - 2026-05-02-xai-has-released-grok-4-3-through-its-api-with-aggressively
-- 2026-07-02-xai-launches-grok-voice-ai-agent-builder
 embedding_id: 2026-09-18-xai-releases-grok-voice-transcribe-2-0-for-lower-cost-speech
 event_name: ''
 ---
@@ -37,5 +37,5 @@ xAI released Grok Voice Transcribe 2.0, claiming twice the accuracy of version 1
 **Entities:** [[Google]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]]
 **Canonical:** [[2026-09-18-xai-releases-grok-voice-transcribe-2-0]]
-**Related:** [[2026-05-02-xai-has-released-grok-4-3-through-its-api-with-aggressively]] · [[2026-07-02-xai-launches-grok-voice-ai-agent-builder]]
+**Related:** [[2026-09-19-xai-ships-grok-voice-transcribe-2-0-claiming-2x-accuracy-at]] · [[2026-05-02-xai-has-released-grok-4-3-through-its-api-with-aggressively]]
 <!-- graph:end -->

@@ -8,7 +8,7 @@ url_canonical: null
 url_status: missing
 digest_source: digests\raw\2026-10-22_100251_Inbox_Fw- Daily AI News Digest – October
   22, 2026.md
-content_hash: 47e4c84bb3768c4319dc7c8a07bd7e9c84f2e5361a85b3dae345e771f85e8115
+content_hash: f2ddb25a3c0cc5abcd0d3e3c3e5eccafc729ce7f6c7188df915d3cfe7fd48087
 normalized_title_hash: 556a1d8bdb2ae1de
 canonical_url_hash: ''
 tags: []
@@ -32,7 +32,7 @@ event_name: ''
 
 # Anthropic opens Claude Duet waitlist preview for proactive task execution
 
-Anthropic announced a U.S. preview waitlist for Claude Duet focused on longer-running, app-connected workflow automation. The design emphasizes background task continuity and user approval on consequential actions, positioning the product as supervised autonomy rather than unrestricted delegation. Near-term impact is likely strongest in professional and SMB productivity use cases. Anthropic (https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclaude.com%2Fresources%2Farticles%2Fclaude-duet&data=05%7C02%7Cvdesai%40microsoft.com%7Cbbb47edc336d48a0171308df304580da%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C639282747202681109%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=90bI%2BvpPsbuq1khXWIMcn6pHV21k0b7drt%2BWW4XH1tI%3D&reserved=0) Infrastructure HOT COMPUTE DEMAND
+Anthropic announced a U.S. preview waitlist for Claude Duet focused on longer-running, app-connected workflow automation. The design emphasizes background task continuity and user approval on consequential actions, positioning the product as supervised autonomy rather than unrestricted delegation. Near-term impact is likely strongest in professional and SMB productivity use cases. Anthropic (https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclaude.com%2Fresources%2Farticles%2Fclaude-duet&data=05%7C02%7Cvdesai%40microsoft.com%7Cbbb47edc336d48a0171308df304580da%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C639282747202681109%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=90bI%2BvpPsbuq1khXWIMcn6pHV21k0b7drt%2BWW4XH1tI%3D&reserved=0) Infrastructure COMPUTE DEMAND
 
 <!-- graph:start -->
 ## Connections

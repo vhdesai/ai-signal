@@ -3,14 +3,14 @@ article_id: 2026-05-14-cline-releases-open-source-agent-runtime-sdk-powering-its
 title: Cline Releases Open-Source Agent Runtime SDK Powering Its CLI and Kanban Tools
 date: '2026-05-14'
 source: MarkTechPost
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.marktechpost.com/2026/05/14/cline-releases-cline-sdk-an-open-source-agent-runtime-now-powering-its-cli-and-kanban-with-ide-extensions-being-migrated/
+url_canonical: https://www.marktechpost.com/2026/05/14/cline-releases-cline-sdk-an-open-source-agent-runtime-now-powering-its-cli-and-kanban-with-ide-extensions-being-migrated/
+url_status: found
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: fcc4efc15fd3c496c418d0d41d257847c7a6e90cb9322a628044e5294d21c005
 normalized_title_hash: dc587988e48d55f3
-canonical_url_hash: ''
+canonical_url_hash: d7423461f3e3b628
 tags: []
 entities: []
 themes:

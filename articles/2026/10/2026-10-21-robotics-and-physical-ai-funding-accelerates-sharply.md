@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-12-09-us-lawmakers-and-experts-warn-china-leads-the-physical-ai-ro
 - 2026-08-29-nvidia-wants-to-run-the-world-s-robots-and-china-is-an-eager
 - 2026-05-20-china-robotics-funding-hits-5-6b-in-2026-matches-all-of-2021
-- 2026-08-24-us-corporate-capex-set-to-grow-three-times-faster-than-europ
+- 2026-11-12-softbank-leads-500m-round-in-agile-robots-at-8-5b-valuation
 embedding_id: 2026-10-21-robotics-and-physical-ai-funding-accelerates-sharply
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Business Insider reports global funding momentum for robotics and physical AI ha
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-18-vcs-poured-47-4b-into-physical-ai-in-the-first-half-of-2026]] · [[2026-12-09-us-lawmakers-and-experts-warn-china-leads-the-physical-ai-ro]] · [[2026-08-29-nvidia-wants-to-run-the-world-s-robots-and-china-is-an-eager]] · [[2026-05-20-china-robotics-funding-hits-5-6b-in-2026-matches-all-of-2021]] · [[2026-08-24-us-corporate-capex-set-to-grow-three-times-faster-than-europ]]
+**Related:** [[2026-08-18-vcs-poured-47-4b-into-physical-ai-in-the-first-half-of-2026]] · [[2026-12-09-us-lawmakers-and-experts-warn-china-leads-the-physical-ai-ro]] · [[2026-08-29-nvidia-wants-to-run-the-world-s-robots-and-china-is-an-eager]] · [[2026-05-20-china-robotics-funding-hits-5-6b-in-2026-matches-all-of-2021]] · [[2026-11-12-softbank-leads-500m-round-in-agile-robots-at-8-5b-valuation]]
 <!-- graph:end -->

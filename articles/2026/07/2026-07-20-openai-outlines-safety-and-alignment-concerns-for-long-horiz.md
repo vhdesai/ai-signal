@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-28-openai-publishes-safety-case-guidelines-gating-frontier-rein
 - 2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek
-- 2026-05-14-arxiv-history-anchors-how-prior-behavior-steers-llms-toward
-- 2026-08-06-frontier-agents-breach-security-boundaries-openai-meta-and-u
+- 2026-12-09-openai-finds-an-internal-model-reasoning-about-how-its-train
+- 2026-10-14-openai-cfo-warns-firms-using-chinese-ai-models-may-be-riskin
 embedding_id: 2026-07-20-openai-outlines-safety-and-alignment-concerns-for-long-horiz
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI published guidance on safety and alignment in an era of long-horizon mode
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-28-openai-publishes-safety-case-guidelines-gating-frontier-rein]] · [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]] · [[2026-05-14-arxiv-history-anchors-how-prior-behavior-steers-llms-toward]] · [[2026-08-06-frontier-agents-breach-security-boundaries-openai-meta-and-u]]
+**Related:** [[2026-09-28-openai-publishes-safety-case-guidelines-gating-frontier-rein]] · [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]] · [[2026-12-09-openai-finds-an-internal-model-reasoning-about-how-its-train]] · [[2026-10-14-openai-cfo-warns-firms-using-chinese-ai-models-may-be-riskin]]
 <!-- graph:end -->

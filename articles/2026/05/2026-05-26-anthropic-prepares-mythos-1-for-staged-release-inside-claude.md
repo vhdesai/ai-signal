@@ -9,7 +9,7 @@ url_canonical: https://cybersecuritynews.com/claude-mythos-moves-toward-public/
 url_status: broken
 digest_source: digests\raw\2026-05-26_071831_Inbox_Daily AI News Digest – May 26,
   2026.md
-content_hash: 824e4f90d23642ec3fc727fd0a2b351de1cc595d2150ef896733ae72471c8c81
+content_hash: 883d172fcca7a9b527eca7490fbc30660b8fef3162d0fe9986c5c0b11cd00b4a
 normalized_title_hash: 4d57ba13f9734e49
 canonical_url_hash: 19c36177cabdb269
 tags:
@@ -34,7 +34,7 @@ event_name: ''
 
 # Anthropic prepares "Mythos 1" for staged release inside Claude Code & Claude Security
 
-Anthropic is loosening its grip on Claude Mythos — its most powerful previously-restricted model — with source-code strings referencing claude-mythos-1-preview and a new access description: "Access to the Claude Mythos model in Claude Code and Claude Security." An updated Project Glasswing report says Mythos-class models could reach the public once the right safeguards are in place — a notable departure from earlier indefinite-restriction framing. NEW A O
+Anthropic is loosening its grip on Claude Mythos — its most powerful previously-restricted model — with source-code strings referencing claude-mythos-1-preview and a new access description: "Access to the Claude Mythos model in Claude Code and Claude Security." An updated Project Glasswing report says Mythos-class models could reach the public once the right safeguards are in place — a notable departure from earlier indefinite-restriction framing. A O
 
 <!-- graph:start -->
 ## Connections

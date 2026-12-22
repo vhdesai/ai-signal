@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-09-12-anthropic-and-openai-now-capture-89-of-ai-startup-revenues
 - 2026-07-07-chinese-ai-models-gain-ground-with-u-s-companies-as-openai-a
 - 2026-10-07-china-s-ai-leaders-prepare-for-public-market-tests
-- 2026-04-16-800b-highest-valuation-offer-anthropic-has-received-2x-its-f
+- 2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027
 embedding_id: 2026-09-18-rhodium-top-chinese-ai-models-generate-10-of-openai-anthropi
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Rhodium Group estimates the seven leading Chinese AI-model developers generated 
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-10-chinese-ai-models-drop-out-of-a-global-top-10-as-rhodium-war]] · [[2026-09-12-anthropic-and-openai-now-capture-89-of-ai-startup-revenues]] · [[2026-07-07-chinese-ai-models-gain-ground-with-u-s-companies-as-openai-a]] · [[2026-10-07-china-s-ai-leaders-prepare-for-public-market-tests]] · [[2026-04-16-800b-highest-valuation-offer-anthropic-has-received-2x-its-f]]
+**Related:** [[2026-12-10-chinese-ai-models-drop-out-of-a-global-top-10-as-rhodium-war]] · [[2026-09-12-anthropic-and-openai-now-capture-89-of-ai-startup-revenues]] · [[2026-07-07-chinese-ai-models-gain-ground-with-u-s-companies-as-openai-a]] · [[2026-10-07-china-s-ai-leaders-prepare-for-public-market-tests]] · [[2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027]]
 <!-- graph:end -->

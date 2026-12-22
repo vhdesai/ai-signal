@@ -24,9 +24,9 @@ cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-08-21-broadcom-backed-vehicle-seeks-up-to-70b-in-debt-for-ai-chip
 related_article_ids:
+- 2026-10-01-exclusive-broadcom-to-lend-anthropic-up-to-42-billion-to-lea
 - 2026-10-01-broadcom-to-lend-anthropic-up-to-42b-to-lease-its-chips-from
 - 2026-08-21-broadcom-backed-vehicle-seeks-up-to-70-billion-in-debt-for-a
-- 2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b
 embedding_id: 2026-08-21-broadcom-seeks-60-80b-in-debt-to-build-ai-chip-capacity-for
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Broadcom is reported to be raising $60–80B — potentially up to ~$100B — th
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
 **Canonical:** [[2026-08-21-broadcom-backed-vehicle-seeks-up-to-70b-in-debt-for-ai-chip]]
-**Related:** [[2026-10-01-broadcom-to-lend-anthropic-up-to-42b-to-lease-its-chips-from]] · [[2026-08-21-broadcom-backed-vehicle-seeks-up-to-70-billion-in-debt-for-a]] · [[2026-12-09-broadcom-lifts-fiscal-2027-ai-chip-revenue-forecast-to-125-b]]
+**Related:** [[2026-10-01-exclusive-broadcom-to-lend-anthropic-up-to-42-billion-to-lea]] · [[2026-10-01-broadcom-to-lend-anthropic-up-to-42b-to-lease-its-chips-from]] · [[2026-08-21-broadcom-backed-vehicle-seeks-up-to-70-billion-in-debt-for-a]]
 <!-- graph:end -->

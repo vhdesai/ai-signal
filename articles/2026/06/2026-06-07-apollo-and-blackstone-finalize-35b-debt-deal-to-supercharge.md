@@ -27,11 +27,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par
+- 2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia
 - 2026-10-31-according-to-the-financial-times-blackstone-the-anchor-inves
 - 2026-05-05-in-a-striking-competitive-synchronicity-anthropic-announced
 - 2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion
-- 2026-06-01-anthropic-raises-record-65b-series-h-at-965b-valuation
-- 2026-08-04-anthropic-signs-a-10b-compute-deal-with-ai-cloud-startup-vol
 embedding_id: 2026-06-07-apollo-and-blackstone-finalize-35b-debt-deal-to-supercharge
 event_name: ''
 ---
@@ -45,5 +45,5 @@ Apollo and Blackstone finalized a $35 billion debt facility for Anthropic — th
 
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[Meta]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-10-31-according-to-the-financial-times-blackstone-the-anchor-inves]] · [[2026-05-05-in-a-striking-competitive-synchronicity-anthropic-announced]] · [[2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion]] · [[2026-06-01-anthropic-raises-record-65b-series-h-at-965b-valuation]] · [[2026-08-04-anthropic-signs-a-10b-compute-deal-with-ai-cloud-startup-vol]]
+**Related:** [[2026-12-16-anthropic-in-talks-for-17b-in-chip-debt-it-will-also-pay-par]] · [[2026-10-29-financing-becomes-the-ai-buildout-s-critical-path-as-nvidia]] · [[2026-10-31-according-to-the-financial-times-blackstone-the-anchor-inves]] · [[2026-05-05-in-a-striking-competitive-synchronicity-anthropic-announced]] · [[2026-05-29-pitchbook-anthropic-tops-openai-with-965b-as-pe-s-2-trillion]]
 <!-- graph:end -->

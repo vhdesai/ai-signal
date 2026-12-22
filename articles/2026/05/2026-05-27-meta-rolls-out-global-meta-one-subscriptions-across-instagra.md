@@ -4,14 +4,14 @@ title: Meta Rolls Out Global "Meta One" Subscriptions Across Instagram, Facebook
   WhatsApp, and Meta AI New
 date: '2026-05-27'
 source: TechCrunch
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://techcrunch.com/2026/05/27/meta-officially-launches-instagram-facebook-and-whatsapp-subscriptions-with-more-to-come-including-ai-plans/
+url_canonical: https://techcrunch.com/2026/05/27/meta-officially-launches-instagram-facebook-and-whatsapp-subscriptions-with-more-to-come-including-ai-plans/
+url_status: found
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: ff77b1643dd78ef7717d93300fe59212e7a32900b855ca52a72abc676a0ac7b3
 normalized_title_hash: 74a9d0ab69413fa5
-canonical_url_hash: ''
+canonical_url_hash: 3de9a29ec1fdf282
 tags: []
 entities:
 - Meta

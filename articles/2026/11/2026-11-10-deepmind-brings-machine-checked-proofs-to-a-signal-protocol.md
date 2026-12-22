@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-09-google-deepmind-s-alphaproof-code-formally-verifies-key-guar
 - 2026-11-10-google-deepmind-s-alphaproof-code-formally-verifies-key-sign
 - 2026-11-10-google-deepmind-s-alphaproof-code-mathematically-proves-the
-- 2026-11-10-deepmind-s-alphaproof-code-formally-verifies-core-security-g
 - 2026-11-10-alphaproof-code-applies-machine-checked-proofs-to-a-bounded
-- 2026-11-10-november-9-2026-wired
+- 2026-11-10-deepmind-s-alphaproof-code-formally-verifies-core-security-g
 embedding_id: 2026-11-10-deepmind-brings-machine-checked-proofs-to-a-signal-protocol
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google DeepMind describes AlphaProof Code agents producing machine-checked Lean 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-10-google-deepmind-s-alphaproof-code-formally-verifies-key-sign]] · [[2026-11-10-google-deepmind-s-alphaproof-code-mathematically-proves-the]] · [[2026-11-10-deepmind-s-alphaproof-code-formally-verifies-core-security-g]] · [[2026-11-10-alphaproof-code-applies-machine-checked-proofs-to-a-bounded]] · [[2026-11-10-november-9-2026-wired]]
+**Related:** [[2026-11-09-google-deepmind-s-alphaproof-code-formally-verifies-key-guar]] · [[2026-11-10-google-deepmind-s-alphaproof-code-formally-verifies-key-sign]] · [[2026-11-10-google-deepmind-s-alphaproof-code-mathematically-proves-the]] · [[2026-11-10-alphaproof-code-applies-machine-checked-proofs-to-a-bounded]] · [[2026-11-10-deepmind-s-alphaproof-code-formally-verifies-core-security-g]]
 <!-- graph:end -->

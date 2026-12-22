@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-04-10-legislators-including-bernie-sanders-and-alexandria-ocasio-c
 - 2026-09-01-microsoft-publishes-its-2026-responsible-ai-transparency-rep
 - 2026-07-27-microsoft-unveils-project-perception-and-an-in-house-mai-cyb
-- 2026-10-05-microsoft-copilot-in-word-adds-answer-provenance-aws-demonst
+- 2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi
 embedding_id: 2026-08-04-microsoft-expands-zero-trust-for-ai-with-new-assessment-and
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Microsoft added a new AI-focused pillar to its Zero Trust Assessment tool and a 
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[event-rsa-conference-2026-rsac-2026-rsa-conference-2026-rsac-2026-zero-trust-for-ai-agents]] · [[2026-04-10-legislators-including-bernie-sanders-and-alexandria-ocasio-c]] · [[2026-09-01-microsoft-publishes-its-2026-responsible-ai-transparency-rep]] · [[2026-07-27-microsoft-unveils-project-perception-and-an-in-house-mai-cyb]] · [[2026-10-05-microsoft-copilot-in-word-adds-answer-provenance-aws-demonst]]
+**Related:** [[event-rsa-conference-2026-rsac-2026-rsa-conference-2026-rsac-2026-zero-trust-for-ai-agents]] · [[2026-04-10-legislators-including-bernie-sanders-and-alexandria-ocasio-c]] · [[2026-09-01-microsoft-publishes-its-2026-responsible-ai-transparency-rep]] · [[2026-07-27-microsoft-unveils-project-perception-and-an-in-house-mai-cyb]] · [[2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi]]
 <!-- graph:end -->

@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 - 2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane
+- 2026-12-12-microsoft-attackers-used-the-artex-ai-framework-to-exploit-a
 - 2026-12-20-carnegie-mellon-takes-networks-offline-after-a-suspected-ai
 - 2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i
-- 2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h
 embedding_id: 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Citing US officials, the New York Times reports that hackers tied to China are s
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-12-20-carnegie-mellon-takes-networks-offline-after-a-suspected-ai]] · [[2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i]] · [[2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h]]
+**Related:** [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-10-22-chinese-ai-agent-reportedly-linked-to-cyberattacks-on-japane]] · [[2026-12-12-microsoft-attackers-used-the-artex-ai-framework-to-exploit-a]] · [[2026-12-20-carnegie-mellon-takes-networks-offline-after-a-suspected-ai]] · [[2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i]]
 <!-- graph:end -->

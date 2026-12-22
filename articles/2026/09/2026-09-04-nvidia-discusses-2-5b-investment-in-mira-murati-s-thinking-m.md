@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-09-03-thinking-machines-lab-discusses-a-raise-at-roughly-a-40b-val
 - 2026-09-04-nvidia-s-equity-portfolio-reaches-99b-as-it-becomes-a-system
 - 2026-07-27-nvidia-s-reported-750b-deal-pipeline-revives-circular-financ
+- 2026-09-04-nvidia-s-investments-grow-to-99-billion-as-chip-giant-become
 embedding_id: 2026-09-04-nvidia-discusses-2-5b-investment-in-mira-murati-s-thinking-m
 event_name: ''
 ---
@@ -40,5 +41,5 @@ The Information reported that Mira Murati's Thinking Machines Lab is in talks to
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-03-thinking-machines-lab-discusses-a-raise-at-roughly-a-40b-val]] · [[2026-09-04-nvidia-s-equity-portfolio-reaches-99b-as-it-becomes-a-system]] · [[2026-07-27-nvidia-s-reported-750b-deal-pipeline-revives-circular-financ]]
+**Related:** [[2026-09-03-thinking-machines-lab-discusses-a-raise-at-roughly-a-40b-val]] · [[2026-09-04-nvidia-s-equity-portfolio-reaches-99b-as-it-becomes-a-system]] · [[2026-07-27-nvidia-s-reported-750b-deal-pipeline-revives-circular-financ]] · [[2026-09-04-nvidia-s-investments-grow-to-99-billion-as-chip-giant-become]]
 <!-- graph:end -->

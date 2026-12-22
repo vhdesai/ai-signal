@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-07-06-anthropic-s-claude-sonnet-5-becomes-generally-available-on-a
 - 2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-up-to-30-cheaper
 - 2026-09-28-anthropic-launches-claude-sonnet-5-5
+- 2026-09-28-anthropic-s-sonnet-5-5-expected-next-week-with-a-focus-on-re
 - 2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-at-unchanged-pri
-- 2026-09-28-anthropic-ships-claude-sonnet-5-5-at-unchanged-pricing
 embedding_id: 2026-06-30-anthropic-launches-claude-sonnet-5-its-most-agentic-sonnet-y
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic unveiled Claude Sonnet 5 on June 30, calling it its most agentic Sonne
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-07-06-anthropic-s-claude-sonnet-5-becomes-generally-available-on-a]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-up-to-30-cheaper]] · [[2026-09-28-anthropic-launches-claude-sonnet-5-5]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-at-unchanged-pri]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-at-unchanged-pricing]]
+**Related:** [[2026-07-06-anthropic-s-claude-sonnet-5-becomes-generally-available-on-a]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-up-to-30-cheaper]] · [[2026-09-28-anthropic-launches-claude-sonnet-5-5]] · [[2026-09-28-anthropic-s-sonnet-5-5-expected-next-week-with-a-focus-on-re]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-at-unchanged-pri]]
 <!-- graph:end -->

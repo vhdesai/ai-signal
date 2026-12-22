@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-04-world-s-first-ai-designed-vaccine-enters-human-trials
 - 2026-05-13-nature-ai-designed-peptide-antibiotics-show-activity-against
+- 2026-10-19-ai-helps-create-ultra-stable-freezer-free-mrna-vaccines
 - 2026-12-08-state-medical-boards-group-says-autonomous-clinical-ai-shoul
-- 2026-09-12-healthcare-ai-progress-remains-constrained-by-the-research-t
 embedding_id: 2026-06-04-world-s-first-ai-designed-vaccine-enters-human-clinical-tria
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A vaccine designed entirely by AI has entered human clinical trials, targeting a
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-04-world-s-first-ai-designed-vaccine-enters-human-trials]] · [[2026-05-13-nature-ai-designed-peptide-antibiotics-show-activity-against]] · [[2026-12-08-state-medical-boards-group-says-autonomous-clinical-ai-shoul]] · [[2026-09-12-healthcare-ai-progress-remains-constrained-by-the-research-t]]
+**Related:** [[2026-06-04-world-s-first-ai-designed-vaccine-enters-human-trials]] · [[2026-05-13-nature-ai-designed-peptide-antibiotics-show-activity-against]] · [[2026-10-19-ai-helps-create-ultra-stable-freezer-free-mrna-vaccines]] · [[2026-12-08-state-medical-boards-group-says-autonomous-clinical-ai-shoul]]
 <!-- graph:end -->

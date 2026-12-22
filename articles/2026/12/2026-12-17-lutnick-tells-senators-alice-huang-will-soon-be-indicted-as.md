@@ -24,6 +24,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-17-lutnick-tells-the-senate-that-alice-huang-will-soon-be-indic
 - 2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c
 - 2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a
 - 2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f
@@ -40,5 +41,5 @@ Opening his Senate Banking Committee testimony on Thursday, Commerce Secretary H
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]]
+**Related:** [[2026-12-17-lutnick-tells-the-senate-that-alice-huang-will-soon-be-indic]] · [[2026-12-17-lutnick-faces-the-senate-on-nvidia-export-enforcement-as-a-c]] · [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-11-30-on-the-eve-of-huang-s-testimony-the-white-house-concedes-a-f]]
 <!-- graph:end -->

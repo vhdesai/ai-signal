@@ -8,7 +8,7 @@ url_canonical: https://www.marktechpost.com/
 url_status: broken
 digest_source: digests\raw\2026-05-25_071611_Inbox_Daily AI News Digest – May 25,
   2026.md
-content_hash: 77ebc405c607e567cf5960aa75da77775b10075357f919f4a34e836b9ef07f63
+content_hash: dad43732d47639f07eae8d3ae4456cf0c9d6bc15c4a0a58af42bd6e5c83affe6
 normalized_title_hash: 6af42ebf94d82070
 canonical_url_hash: df49ec7b07c297a4
 tags: []
@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-24-nvidia-ai-releases-gated-deltanet-2-linear-attention-layer-d
-- 2026-05-24-nvidia-releases-gated-deltanet-2-linear-attention-with-decou
 - 2026-05-22-gated-deltanet-2-nvidia-uw-decouple-erase-write-in-linear-at
+- 2026-05-24-nvidia-releases-gated-deltanet-2-linear-attention-with-decou
 - 2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42
 - 2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo
 embedding_id: 2026-05-24-nvidia-ai-releases-gated-deltanet-2-for-efficient-long-conte
@@ -31,12 +31,12 @@ event_name: ''
 
 # NVIDIA AI Releases Gated DeltaNet-2 for efficient long-context attention
 
-Nvidia Research published Gated DeltaNet-2, a linear-attention layer that decouples the "erase" and "write" operations inside the delta rule. The design targets long-context throughput at sub-softmax cost — relevant for both training efficiency and serving long-context agents at scale. Research Breakthroughs HOT RESEARCH
+Nvidia Research published Gated DeltaNet-2, a linear-attention layer that decouples the "erase" and "write" operations inside the delta rule. The design targets long-context throughput at sub-softmax cost — relevant for both training efficiency and serving long-context agents at scale. Research Breakthroughs
 
 <!-- graph:start -->
 ## Connections
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-24-nvidia-ai-releases-gated-deltanet-2-linear-attention-layer-d]] · [[2026-05-24-nvidia-releases-gated-deltanet-2-linear-attention-with-decou]] · [[2026-05-22-gated-deltanet-2-nvidia-uw-decouple-erase-write-in-linear-at]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]]
+**Related:** [[2026-05-24-nvidia-ai-releases-gated-deltanet-2-linear-attention-layer-d]] · [[2026-05-22-gated-deltanet-2-nvidia-uw-decouple-erase-write-in-linear-at]] · [[2026-05-24-nvidia-releases-gated-deltanet-2-linear-attention-with-decou]] · [[2026-07-02-nvidia-releases-nemotron-labs-twotower-a-diffusion-llm-2-42]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]]
 <!-- graph:end -->

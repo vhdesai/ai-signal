@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-03-openai-pairs-astra-with-daybreak-a-1-billion-cyber-defense-p
 - 2026-09-03-openai-pairs-astra-with-daybreak-a-1b-cyber-defense-program
+- 2026-09-23-openai-extends-free-cyber-defense-access-to-ukraine-for-civi
 - 2026-09-23-openai-extends-daybreak-cyber-defense-program-to-ukraine
 - 2026-08-10-openai-expands-daybreak-cyber-partner-program-to-major-defen
 embedding_id: 2026-09-03-daybreak-for-frontline-defenders-1b-to-protect-essential-ser
@@ -37,5 +38,5 @@ OpenAI announced Daybreak for Frontline Defenders, a $1 billion commitment to ex
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-03-openai-pairs-astra-with-daybreak-a-1-billion-cyber-defense-p]] · [[2026-09-03-openai-pairs-astra-with-daybreak-a-1b-cyber-defense-program]] · [[2026-09-23-openai-extends-daybreak-cyber-defense-program-to-ukraine]] · [[2026-08-10-openai-expands-daybreak-cyber-partner-program-to-major-defen]]
+**Related:** [[2026-09-03-openai-pairs-astra-with-daybreak-a-1-billion-cyber-defense-p]] · [[2026-09-03-openai-pairs-astra-with-daybreak-a-1b-cyber-defense-program]] · [[2026-09-23-openai-extends-free-cyber-defense-access-to-ukraine-for-civi]] · [[2026-09-23-openai-extends-daybreak-cyber-defense-program-to-ukraine]] · [[2026-08-10-openai-expands-daybreak-cyber-partner-program-to-major-defen]]
 <!-- graph:end -->

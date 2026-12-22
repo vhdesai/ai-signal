@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-anthropic-launches-explore-a-beta-hub-for-sharing-and-remixi
+- 2026-12-10-anthropic-launches-claude-explore-for-discovering-and-reusin
 - 2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and
 - 2026-05-18-anthropic-launches-claude-design-for-visual-collaboration
-- 2026-06-19-anthropic-brings-live-shareable-artifacts-to-claude-code
 embedding_id: 2026-12-09-anthropic-launches-claude-explore-to-let-teams-find-and-remi
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic released Claude Explore in beta on Wednesday, a web and desktop page w
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-anthropic-launches-explore-a-beta-hub-for-sharing-and-remixi]] · [[2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and]] · [[2026-05-18-anthropic-launches-claude-design-for-visual-collaboration]] · [[2026-06-19-anthropic-brings-live-shareable-artifacts-to-claude-code]]
+**Related:** [[2026-12-09-anthropic-launches-explore-a-beta-hub-for-sharing-and-remixi]] · [[2026-12-10-anthropic-launches-claude-explore-for-discovering-and-reusin]] · [[2026-11-24-anthropic-lets-claude-artifacts-install-as-desktop-apps-and]] · [[2026-05-18-anthropic-launches-claude-design-for-visual-collaboration]]
 <!-- graph:end -->

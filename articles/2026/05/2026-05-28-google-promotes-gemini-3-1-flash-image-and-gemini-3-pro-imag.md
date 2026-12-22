@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-28-google-promotes-gemini-3-1-flash-image-nano-banana-2-and-pro
 - 2026-12-08-google-launches-nano-banana-3-image-model-in-gemini-and-sear
+- 2026-12-08-google-launches-nano-banana-3-bringing-layer-based-editing-t
 - 2026-07-21-google-ships-three-new-gemini-flash-models-flagship-3-5-pro
 - 2026-05-07-newgemini-3-1-flash-lite-reaches-general-availability
-- 2026-06-30-google-brings-nano-banana-2-lite-and-gemini-omni-flash-to-de
 embedding_id: 2026-05-28-google-promotes-gemini-3-1-flash-image-and-gemini-3-pro-imag
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google moved its native visual models — Gemini 3.1 Flash Image (Nano Banana 2)
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-28-google-promotes-gemini-3-1-flash-image-nano-banana-2-and-pro]] · [[2026-12-08-google-launches-nano-banana-3-image-model-in-gemini-and-sear]] · [[2026-07-21-google-ships-three-new-gemini-flash-models-flagship-3-5-pro]] · [[2026-05-07-newgemini-3-1-flash-lite-reaches-general-availability]] · [[2026-06-30-google-brings-nano-banana-2-lite-and-gemini-omni-flash-to-de]]
+**Related:** [[2026-05-28-google-promotes-gemini-3-1-flash-image-nano-banana-2-and-pro]] · [[2026-12-08-google-launches-nano-banana-3-image-model-in-gemini-and-sear]] · [[2026-12-08-google-launches-nano-banana-3-bringing-layer-based-editing-t]] · [[2026-07-21-google-ships-three-new-gemini-flash-models-flagship-3-5-pro]] · [[2026-05-07-newgemini-3-1-flash-lite-reaches-general-availability]]
 <!-- graph:end -->

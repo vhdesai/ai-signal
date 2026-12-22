@@ -19,8 +19,9 @@ themes:
 - policy-regulation
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-09-05-seattle-times-and-newsday-are-the-latest-publications-to-sue
-related_article_ids: []
+canonical_article_id: 2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-ai-t
+related_article_ids:
+- 2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai
 embedding_id: 2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-alle
 event_name: ''
 ---
@@ -34,5 +35,6 @@ Reuters reported that the Seattle Times and Newsday sued OpenAI and Microsoft, a
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Canonical:** [[2026-09-05-seattle-times-and-newsday-are-the-latest-publications-to-sue]]
+**Canonical:** [[2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-ai-t]]
+**Related:** [[2026-09-04-seattle-times-and-newsday-sue-microsoft-and-openai-over-trai]]
 <!-- graph:end -->

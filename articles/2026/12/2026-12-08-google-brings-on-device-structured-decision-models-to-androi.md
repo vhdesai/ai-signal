@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl
 - 2026-10-06-openai-opens-a-decisions-api-for-structured-model-outputs
+- 2026-12-15-google-releases-gemini-decision-2-which-ties-for-first-on-th
 - 2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha
 - 2026-10-09-openai-s-decisions-api-points-model-platforms-toward-typed-l
-- 2026-12-15-google-and-nvidia-launch-decision-models-that-score-options
 embedding_id: 2026-12-08-google-brings-on-device-structured-decision-models-to-androi
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google released on-device structured decisions, letting developers run single-pa
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl]] · [[2026-10-06-openai-opens-a-decisions-api-for-structured-model-outputs]] · [[2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha]] · [[2026-10-09-openai-s-decisions-api-points-model-platforms-toward-typed-l]] · [[2026-12-15-google-and-nvidia-launch-decision-models-that-score-options]]
+**Related:** [[2026-11-11-google-introduces-a-low-cost-decision-layer-for-agent-workfl]] · [[2026-10-06-openai-opens-a-decisions-api-for-structured-model-outputs]] · [[2026-12-15-google-releases-gemini-decision-2-which-ties-for-first-on-th]] · [[2026-12-15-google-ships-gemini-decision-2-a-frontier-decision-model-tha]] · [[2026-10-09-openai-s-decisions-api-points-model-platforms-toward-typed-l]]
 <!-- graph:end -->

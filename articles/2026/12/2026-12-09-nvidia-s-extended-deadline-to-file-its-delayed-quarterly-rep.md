@@ -21,7 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn
-- 2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s
+- 2026-10-01-nvidia-admits-it-could-trigger-a-credit-risk-shock-that-coll
 embedding_id: 2026-12-09-nvidia-s-extended-deadline-to-file-its-delayed-quarterly-rep
 event_name: ''
 ---
@@ -34,5 +34,5 @@ Nvidia's late-filing notice cited material weaknesses in its procedures, includi
 ## Connections
 
 **Entities:** [[NVIDIA]]
-**Related:** [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]] · [[2026-12-06-on-abc-s-this-week-on-sunday-attorney-general-todd-blanche-s]]
+**Related:** [[2026-12-04-nvidia-delays-its-quarterly-filing-and-admits-material-weakn]] · [[2026-10-01-nvidia-admits-it-could-trigger-a-credit-risk-shock-that-coll]]
 <!-- graph:end -->

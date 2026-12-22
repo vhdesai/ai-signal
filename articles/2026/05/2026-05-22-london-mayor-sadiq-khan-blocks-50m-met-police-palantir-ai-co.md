@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-14-uk-cma-orders-meta-to-let-rival-ai-agents-onto-whatsapp-fran
 - 2026-05-15-uk-hmrc-signs-175m-10-year-ai-fraud-detection-deal-with-quan
+- 2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move
+- 2026-10-05-palantir-ceo-says-businesses-are-unhappy-with-frontier-ai-la
 - 2026-05-21-palantir-sues-pentagon-to-compete-for-dia-ai-analytics-contr
-- 2026-07-28-palantir-faces-growing-european-backlash-over-dependence
-- 2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g
-- 2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight
 embedding_id: 2026-05-22-london-mayor-sadiq-khan-blocks-50m-met-police-palantir-ai-co
 event_name: ''
 ---
@@ -41,5 +41,5 @@ London Mayor Sadiq Khan blocked a £50 million Metropolitan Police contract with
 
 **Entities:** [[Palantir]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]]
-**Related:** [[2026-05-15-uk-hmrc-signs-175m-10-year-ai-fraud-detection-deal-with-quan]] · [[2026-05-21-palantir-sues-pentagon-to-compete-for-dia-ai-analytics-contr]] · [[2026-07-28-palantir-faces-growing-european-backlash-over-dependence]] · [[2026-12-12-uk-prime-minister-burnham-seeks-to-broker-global-ai-safety-g]] · [[2026-12-10-palantir-and-thinking-machines-lab-bring-inkling-open-weight]]
+**Related:** [[2026-12-14-uk-cma-orders-meta-to-let-rival-ai-agents-onto-whatsapp-fran]] · [[2026-05-15-uk-hmrc-signs-175m-10-year-ai-fraud-detection-deal-with-quan]] · [[2026-12-08-uk-pm-burnham-presses-altman-on-safeguards-as-chatbots-move]] · [[2026-10-05-palantir-ceo-says-businesses-are-unhappy-with-frontier-ai-la]] · [[2026-05-21-palantir-sues-pentagon-to-compete-for-dia-ai-analytics-contr]]
 <!-- graph:end -->

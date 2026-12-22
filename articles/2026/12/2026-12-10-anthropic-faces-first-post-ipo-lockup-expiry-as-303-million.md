@@ -22,10 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-anthropic-joins-the-nasdaq-100-today-replacing-coreweave-and
 - 2026-11-18-anthropic-prices-its-ipo-ahead-of-nasdaq-debut
+- 2026-12-14-wall-street-starts-covering-anthropic-bullishly-as-a-303-mil
 - 2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21
 - 2026-11-16-anthropic-ipo-preview-sets-proposed-range-ahead-of-expected
-- 2026-07-09-anthropic-has-soared-to-a-1-2-trillion-valuation-on-secondar
 embedding_id: 2026-12-10-anthropic-faces-first-post-ipo-lockup-expiry-as-303-million
 event_name: ''
 ---
@@ -39,5 +40,5 @@ About 303 million Anthropic shares held by early investors and insiders become e
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-11-18-anthropic-prices-its-ipo-ahead-of-nasdaq-debut]] · [[2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21]] · [[2026-11-16-anthropic-ipo-preview-sets-proposed-range-ahead-of-expected]] · [[2026-07-09-anthropic-has-soared-to-a-1-2-trillion-valuation-on-secondar]]
+**Related:** [[2026-12-21-anthropic-joins-the-nasdaq-100-today-replacing-coreweave-and]] · [[2026-11-18-anthropic-prices-its-ipo-ahead-of-nasdaq-debut]] · [[2026-12-14-wall-street-starts-covering-anthropic-bullishly-as-a-303-mil]] · [[2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21]] · [[2026-11-16-anthropic-ipo-preview-sets-proposed-range-ahead-of-expected]]
 <!-- graph:end -->

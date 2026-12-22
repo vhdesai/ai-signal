@@ -17,10 +17,9 @@ entities: []
 themes:
 - company-storylines
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-05-uc-berkeley-releases-cua-lite-a-unified-platform-for-compute
+dedupe_status: duplicate
+canonical_article_id: 2026-09-06-uc-berkeley-releases-cua-lite-an-open-platform-for-computer
+related_article_ids: []
 embedding_id: 2026-09-06-uc-berkeley-researchers-release-cua-lite-an-open-platform-fo
 event_name: ''
 ---
@@ -33,5 +32,5 @@ UC Berkeley researchers published CUA-Lite, described as a lightweight, open pla
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-05-uc-berkeley-releases-cua-lite-a-unified-platform-for-compute]]
+**Canonical:** [[2026-09-06-uc-berkeley-releases-cua-lite-an-open-platform-for-computer]]
 <!-- graph:end -->

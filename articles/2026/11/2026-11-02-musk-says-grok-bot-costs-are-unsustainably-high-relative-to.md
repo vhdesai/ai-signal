@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-02-musk-throttles-grok-bot-usage-citing-unsustainably-high-serv
 - 2026-10-13-spacexsi-bundles-x-premium-grok-and-cursor-into-one-subscrip
 - 2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr
 - 2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes
-- 2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a
 embedding_id: 2026-11-02-musk-says-grok-bot-costs-are-unsustainably-high-relative-to
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Users complained that their weekly allowances were running out faster than usual
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-13-spacexsi-bundles-x-premium-grok-and-cursor-into-one-subscrip]] · [[2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr]] · [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes]] · [[2026-11-02-agent-compute-gets-rationed-chatgpt-pools-usage-with-codex-a]]
+**Related:** [[2026-11-02-musk-throttles-grok-bot-usage-citing-unsustainably-high-serv]] · [[2026-10-13-spacexsi-bundles-x-premium-grok-and-cursor-into-one-subscrip]] · [[2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr]] · [[2026-12-01-spacex-renames-cursor-to-grok-build-and-ships-a-faster-redes]]
 <!-- graph:end -->

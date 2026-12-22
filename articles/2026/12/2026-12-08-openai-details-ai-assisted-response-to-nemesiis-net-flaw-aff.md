@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-12-08-openai-used-codex-to-coordinate-the-response-to-a-serious-ne
 - 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 - 2026-05-13-openai-publishes-codex-windows-sandbox-architecture-and-tans
+- 2026-12-14-new-ai-hacking-wave-hits-nasa-energy-department-and-80-agenc
 - 2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan
 embedding_id: 2026-12-08-openai-details-ai-assisted-response-to-nemesiis-net-flaw-aff
 event_name: ''
@@ -39,5 +40,5 @@ Searchlight Cyber researcher Adam Kues found a chain of logic flaws in .NET soft
 
 **Entities:** [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-08-openai-used-codex-to-coordinate-the-response-to-a-serious-ne]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-05-13-openai-publishes-codex-windows-sandbox-architecture-and-tans]] · [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]]
+**Related:** [[2026-12-08-openai-used-codex-to-coordinate-the-response-to-a-serious-ne]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-05-13-openai-publishes-codex-windows-sandbox-architecture-and-tans]] · [[2026-12-14-new-ai-hacking-wave-hits-nasa-energy-department-and-80-agenc]] · [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]]
 <!-- graph:end -->

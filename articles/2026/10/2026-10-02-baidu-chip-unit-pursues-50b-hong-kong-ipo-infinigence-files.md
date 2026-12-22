@@ -29,9 +29,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-02-baidu-s-chip-unit-reportedly-pursues-50b-hong-kong-ipo
+- 2026-10-01-baidu-backed-infinigence-ai-plans-hong-kong-ipo
 - 2026-06-28-baidu-s-chip-unit-kunlunxin-targets-a-50b-hong-kong-ipo-and
-- 2026-06-29-baidu-jumps-7-as-chip-arm-kunlunxin-targets-50b-hong-kong-ip
-- 2026-05-03-tencent-and-alibaba-eye-deepseek-funding-round
 embedding_id: 2026-10-02-baidu-chip-unit-pursues-50b-hong-kong-ipo-infinigence-files
 event_name: ''
 ---
@@ -45,5 +45,5 @@ Baidu's chip unit is reportedly pursuing a $50B Hong Kong IPO ("Neocloud backed 
 
 **Entities:** [[Alibaba]] · [[Baidu]] · [[DeepSeek]] · [[Huawei]] · [[Tencent]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-06-28-baidu-s-chip-unit-kunlunxin-targets-a-50b-hong-kong-ipo-and]] · [[2026-06-29-baidu-jumps-7-as-chip-arm-kunlunxin-targets-50b-hong-kong-ip]] · [[2026-05-03-tencent-and-alibaba-eye-deepseek-funding-round]]
+**Related:** [[2026-10-02-baidu-s-chip-unit-reportedly-pursues-50b-hong-kong-ipo]] · [[2026-10-01-baidu-backed-infinigence-ai-plans-hong-kong-ipo]] · [[2026-06-28-baidu-s-chip-unit-kunlunxin-targets-a-50b-hong-kong-ipo-and]]
 <!-- graph:end -->

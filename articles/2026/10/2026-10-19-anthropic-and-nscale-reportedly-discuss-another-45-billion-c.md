@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-19-nscale-anthropic-in-talks-for-45-billion-cloud-computing-dea
+- 2026-09-22-bloomberg-anthropic-and-microsoft-dominate-nscale-s-103b-dat
 embedding_id: 2026-10-19-anthropic-and-nscale-reportedly-discuss-another-45-billion-c
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Bloomberg reports that Anthropic and infrastructure provider Nscale are in talks
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-19-nscale-anthropic-in-talks-for-45-billion-cloud-computing-dea]]
+**Related:** [[2026-10-19-nscale-anthropic-in-talks-for-45-billion-cloud-computing-dea]] · [[2026-09-22-bloomberg-anthropic-and-microsoft-dominate-nscale-s-103b-dat]]
 <!-- graph:end -->

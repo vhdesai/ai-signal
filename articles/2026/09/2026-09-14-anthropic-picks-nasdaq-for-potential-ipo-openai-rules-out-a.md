@@ -24,10 +24,10 @@ cross_cutting_topics: []
 dedupe_status: duplicate
 canonical_article_id: 2026-09-14-anthropic-picks-nasdaq-for-potential-ipo
 related_article_ids:
+- 2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a
 - 2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on
+- 2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027
 - 2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp
-- 2026-09-12-altman-confirms-openai-ipo-pushed-to-2027-nvidia-in-talks-to
-- 2026-09-12-anthropic-in-talks-for-a-record-100b-ipo-at-a-2-trillion-val
 embedding_id: 2026-09-14-anthropic-picks-nasdaq-for-potential-ipo-openai-rules-out-a
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Anthropic selected Nasdaq as its listing venue, targeting a reported mid-October
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
 **Canonical:** [[2026-09-14-anthropic-picks-nasdaq-for-potential-ipo]]
-**Related:** [[2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on]] · [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp]] · [[2026-09-12-altman-confirms-openai-ipo-pushed-to-2027-nvidia-in-talks-to]] · [[2026-09-12-anthropic-in-talks-for-a-record-100b-ipo-at-a-2-trillion-val]]
+**Related:** [[2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a]] · [[2026-06-28-openai-weighs-a-2027-ipo-delay-as-anthropic-overtakes-it-on]] · [[2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027]] · [[2026-11-15-anthropic-heads-into-thursday-s-nasdaq-debut-with-900b-in-sp]]
 <!-- graph:end -->

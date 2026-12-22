@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade
+- 2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again
 - 2026-08-24-wall-street-counts-on-nvidia-to-keep-the-ai-party-going-mark
 - 2026-08-26-nvidia-s-1-5-trillion-earnings-question-the-return-on-invest
-- 2026-07-28-nvidia-briefly-cedes-largest-us-company-crown-to-apple-in-an
 embedding_id: 2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Nvidia has shed roughly $1 trillion in market value since its May 14 high and no
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade]] · [[2026-08-24-wall-street-counts-on-nvidia-to-keep-the-ai-party-going-mark]] · [[2026-08-26-nvidia-s-1-5-trillion-earnings-question-the-return-on-invest]] · [[2026-07-28-nvidia-briefly-cedes-largest-us-company-crown-to-apple-in-an]]
+**Related:** [[2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade]] · [[2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again]] · [[2026-08-24-wall-street-counts-on-nvidia-to-keep-the-ai-party-going-mark]] · [[2026-08-26-nvidia-s-1-5-trillion-earnings-question-the-return-on-invest]]
 <!-- graph:end -->

@@ -21,8 +21,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-03-31-white-house-ai-framework-vs-state-regulations-california-and
-- 2026-06-01-florida-files-first-of-its-kind-lawsuit-against-openai-over
 - 2026-05-28-us-states-continue-to-fill-federal-ai-oversight-vacuum
+- 2026-06-01-florida-files-first-of-its-kind-lawsuit-against-openai-over
 - 2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio
 embedding_id: 2026-10-27-florida-advances-a-broader-state-level-ai-privacy-and-safety
 event_name: ''
@@ -36,5 +36,5 @@ WSJ reporting shows Florida pursuing multi-front policy actions across AI, data 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-03-31-white-house-ai-framework-vs-state-regulations-california-and]] · [[2026-06-01-florida-files-first-of-its-kind-lawsuit-against-openai-over]] · [[2026-05-28-us-states-continue-to-fill-federal-ai-oversight-vacuum]] · [[2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio]]
+**Related:** [[2026-03-31-white-house-ai-framework-vs-state-regulations-california-and]] · [[2026-05-28-us-states-continue-to-fill-federal-ai-oversight-vacuum]] · [[2026-06-01-florida-files-first-of-its-kind-lawsuit-against-openai-over]] · [[2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio]]
 <!-- graph:end -->

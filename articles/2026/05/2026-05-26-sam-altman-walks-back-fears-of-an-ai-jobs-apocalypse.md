@@ -3,14 +3,14 @@ article_id: 2026-05-26-sam-altman-walks-back-fears-of-an-ai-jobs-apocalypse
 title: Sam Altman walks back fears of an AI jobs apocalypse
 date: '2026-05-26'
 source: The News International
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.thenews.com.pk/
+url_canonical: https://www.thenews.com.pk/
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 3920a7e1699d982819562e58bb1a745d863b9964b6cd8950412705f244fe915b
 normalized_title_hash: d8a134e9357c8512
-canonical_url_hash: ''
+canonical_url_hash: 0bab021b945d58c0
 tags: []
 entities:
 - OpenAI

@@ -24,6 +24,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-19-axios-counts-at-least-24-senior-safety-staff-who-have-left-o
 - 2026-12-19-google-deepmind-interpretability-lead-neel-nanda-resigns-urg
 - 2026-09-16-two-more-google-deepmind-researchers-resign-over-ai-safety
 embedding_id: 2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a
@@ -39,5 +40,5 @@ An Axios analysis counts at least 24 people in top safety and ethics roles who h
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-19-google-deepmind-interpretability-lead-neel-nanda-resigns-urg]] · [[2026-09-16-two-more-google-deepmind-researchers-resign-over-ai-safety]]
+**Related:** [[2026-12-19-axios-counts-at-least-24-senior-safety-staff-who-have-left-o]] · [[2026-12-19-google-deepmind-interpretability-lead-neel-nanda-resigns-urg]] · [[2026-09-16-two-more-google-deepmind-researchers-resign-over-ai-safety]]
 <!-- graph:end -->

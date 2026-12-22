@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-28-mit-profile-highlights-machine-listening-advances-for-speech
 - 2026-05-09-mit-technology-review-published-an-in-depth-feature-examinin
 - 2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social
 - 2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des
@@ -36,5 +37,5 @@ MIT News recapped the first showcase of its Music Technology and Computation Gra
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-09-mit-technology-review-published-an-in-depth-feature-examinin]] · [[2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social]] · [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des]] · [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]]
+**Related:** [[2026-10-28-mit-profile-highlights-machine-listening-advances-for-speech]] · [[2026-05-09-mit-technology-review-published-an-in-depth-feature-examinin]] · [[2026-08-28-mit-ai-report-calls-for-alternative-grading-and-more-social]] · [[2026-11-23-mit-presents-a-smaller-locally-run-model-for-analog-chip-des]] · [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]]
 <!-- graph:end -->

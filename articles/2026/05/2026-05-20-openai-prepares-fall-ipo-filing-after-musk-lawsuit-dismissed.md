@@ -3,14 +3,14 @@ article_id: 2026-05-20-openai-prepares-fall-ipo-filing-after-musk-lawsuit-dismis
 title: OpenAI prepares fall IPO filing after Musk lawsuit dismissed
 date: '2026-05-20'
 source: Bloomberg  · OpenAI
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.bloomberg.com/news/articles/2026-05-20/openai-faces-ipo-unknowns-even-after-victory-over-elon-musk
+url_canonical: https://www.bloomberg.com/news/articles/2026-05-20/openai-faces-ipo-unknowns-even-after-victory-over-elon-musk
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: a3e0735807e28eefe03dbce49ddbcd393df60c7fdc688d6efa2fab40ce4d72f3
 normalized_title_hash: 90e57b6ca0fe49be
-canonical_url_hash: ''
+canonical_url_hash: 167a72fa2a39286b
 tags:
 - Breaking
 entities:
@@ -28,6 +28,7 @@ related_article_ids:
 - 2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety
 - 2026-04-13-industry-news
 - 2026-05-18-openai-wins-elon-musk-lawsuit-ipo-path-cleared-but-musk-call
+- 2026-09-13-sam-altman-confirms-openai-will-not-go-public-in-2026
 - 2026-06-26-ai-equities-sell-off-as-openai-reportedly-leans-toward-delay
 embedding_id: 2026-05-20-openai-prepares-fall-ipo-filing-after-musk-lawsuit-dismissed
 event_name: ''
@@ -42,5 +43,5 @@ With Elon Musk's two-year suit dismissed, OpenAI is preparing to file for an IPO
 
 **Entities:** [[Amazon]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]] · [[2026-04-13-industry-news]] · [[2026-05-18-openai-wins-elon-musk-lawsuit-ipo-path-cleared-but-musk-call]] · [[2026-06-26-ai-equities-sell-off-as-openai-reportedly-leans-toward-delay]]
+**Related:** [[2026-09-12-altman-rules-out-an-openai-ipo-this-year-citing-safety]] · [[2026-04-13-industry-news]] · [[2026-05-18-openai-wins-elon-musk-lawsuit-ipo-path-cleared-but-musk-call]] · [[2026-09-13-sam-altman-confirms-openai-will-not-go-public-in-2026]] · [[2026-06-26-ai-equities-sell-off-as-openai-reportedly-leans-toward-delay]]
 <!-- graph:end -->

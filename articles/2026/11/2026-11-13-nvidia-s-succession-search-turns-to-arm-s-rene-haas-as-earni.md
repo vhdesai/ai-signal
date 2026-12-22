@@ -28,7 +28,8 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-11-13-november-13-2026-crypto-briefing-citing-the-financial-times
+- 2026-11-12-after-huang-nvidia-s-role-as-the-ai-economy-s-financier-is-i
+- 2026-11-13-nvidia-board-approaches-arm-ceo-rene-haas-as-employees-push
 - 2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is
 - 2026-11-13-nvidia-s-startup-financing-role-faces-uncertainty-after-huan
 - 2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an
@@ -45,5 +46,5 @@ Nvidia's board has approached Arm CEO Rene Haas as a possible successor, the Fin
 
 **Entities:** [[Arm]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-13-november-13-2026-crypto-briefing-citing-the-financial-times]] · [[2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is]] · [[2026-11-13-nvidia-s-startup-financing-role-faces-uncertainty-after-huan]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]]
+**Related:** [[2026-11-12-after-huang-nvidia-s-role-as-the-ai-economy-s-financier-is-i]] · [[2026-11-13-nvidia-board-approaches-arm-ceo-rene-haas-as-employees-push]] · [[2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is]] · [[2026-11-13-nvidia-s-startup-financing-role-faces-uncertainty-after-huan]] · [[2026-11-14-a-day-after-the-board-accepted-jensen-huang-s-resignation-an]]
 <!-- graph:end -->

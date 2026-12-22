@@ -23,7 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant
+- 2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe
 embedding_id: 2026-09-03-google-ships-gemini-3-8-flash-and-a-restricted-gemini-3-8-fl
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Google DeepMind released Gemini 3.8 Flash with improvements to software engineer
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-09-02-google-launches-gemini-3-8-flash-and-a-cyber-defense-variant]]
+**Related:** [[2026-09-02-google-introduces-gemini-3-8-flash-and-gemini-3-8-flash-cybe]]
 <!-- graph:end -->

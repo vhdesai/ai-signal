@@ -20,8 +20,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa
+- 2026-12-15-20-grok-image-lawsuits-consolidated-in-arkansas-un-flags-ai
 - 2026-11-23-oregon-and-virginia-sue-spacex-and-x-over-grok-sexual-deepfa
-- 2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on
 embedding_id: 2026-11-23-virginia-and-oregon-announce-lawsuits-over-grok-image-genera
 event_name: ''
 ---
@@ -34,5 +34,5 @@ Virginia and Oregon announced coordinated consumer-protection lawsuits against S
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa]] · [[2026-11-23-oregon-and-virginia-sue-spacex-and-x-over-grok-sexual-deepfa]] · [[2026-12-15-federal-panel-assigned-20-lawsuits-from-several-states-to-on]]
+**Related:** [[2026-11-22-oregon-and-virginia-sue-spacex-and-x-corp-over-sexual-deepfa]] · [[2026-12-15-20-grok-image-lawsuits-consolidated-in-arkansas-un-flags-ai]] · [[2026-11-23-oregon-and-virginia-sue-spacex-and-x-over-grok-sexual-deepfa]]
 <!-- graph:end -->

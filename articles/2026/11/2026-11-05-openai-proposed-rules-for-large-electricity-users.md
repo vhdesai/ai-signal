@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-11-02-openai-pledges-to-cut-data-center-power-use-during-grid-emer
 - 2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t
 - 2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co
 - 2026-12-09-openai-publishes-per-query-water-and-energy-estimates-findin
 - 2026-12-09-openai-publishes-per-query-water-and-electricity-figures
-- 2026-07-16-ai-growth-pressures-power-prices-and-pushes-states-to-revisi
 embedding_id: 2026-11-05-openai-proposed-rules-for-large-electricity-users
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI proposed rules for large electricity users. Under them, utilities would m
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t]] · [[2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co]] · [[2026-12-09-openai-publishes-per-query-water-and-energy-estimates-findin]] · [[2026-12-09-openai-publishes-per-query-water-and-electricity-figures]] · [[2026-07-16-ai-growth-pressures-power-prices-and-pushes-states-to-revisi]]
+**Related:** [[2026-11-02-openai-pledges-to-cut-data-center-power-use-during-grid-emer]] · [[2026-11-02-openai-launches-grid-protectors-committing-future-campuses-t]] · [[2026-11-04-post-election-ai-rulebook-takes-shape-as-openai-pitches-a-co]] · [[2026-12-09-openai-publishes-per-query-water-and-energy-estimates-findin]] · [[2026-12-09-openai-publishes-per-query-water-and-electricity-figures]]
 <!-- graph:end -->

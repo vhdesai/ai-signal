@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-10-07-openai-exec-military-ai-keeps-me-up-at-night
+- 2026-10-07-meta-oversight-board-warns-ai-companies-building-their-own-w
 - 2026-09-12-ai-builders-own-warnings-intensify-after-rogue-agent-inciden
 - 2026-08-06-frontier-agents-breach-security-boundaries-openai-meta-and-u
 - 2026-10-11-ai-s-quiet-safety-gatekeepers-step-into-the-spotlight
-- 2026-05-14-enterprise-ai-governance-tools-outpace-policy-marktechpost-m
-- 2026-08-22-frontier-labs-still-have-limited-public-detail-on-rogue-mode
 embedding_id: 2026-10-07-military-ai-worries-and-self-built-watchdogs-keep-frontier-g
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Fortune reports an OpenAI executive said what militaries could do with AI “kee
 
 **Entities:** [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-12-ai-builders-own-warnings-intensify-after-rogue-agent-inciden]] · [[2026-08-06-frontier-agents-breach-security-boundaries-openai-meta-and-u]] · [[2026-10-11-ai-s-quiet-safety-gatekeepers-step-into-the-spotlight]] · [[2026-05-14-enterprise-ai-governance-tools-outpace-policy-marktechpost-m]] · [[2026-08-22-frontier-labs-still-have-limited-public-detail-on-rogue-mode]]
+**Related:** [[2026-10-07-openai-exec-military-ai-keeps-me-up-at-night]] · [[2026-10-07-meta-oversight-board-warns-ai-companies-building-their-own-w]] · [[2026-09-12-ai-builders-own-warnings-intensify-after-rogue-agent-inciden]] · [[2026-08-06-frontier-agents-breach-security-boundaries-openai-meta-and-u]] · [[2026-10-11-ai-s-quiet-safety-gatekeepers-step-into-the-spotlight]]
 <!-- graph:end -->

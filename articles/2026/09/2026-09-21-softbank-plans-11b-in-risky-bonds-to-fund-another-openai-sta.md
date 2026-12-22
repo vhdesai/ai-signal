@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-08-28-softbank-seeks-another-10b-loan-backed-by-its-openai-stake
 - 2026-08-26-softbank-weighs-a-10-20b-bond-sale-to-refinance-its-openai-p
 - 2026-06-10-softbank-faces-more-friction-on-6b-loan-backed-by-openai-sta
+- 2026-09-21-softbank-raises-over-11b-in-junk-bonds-to-fund-openai-bet
 embedding_id: 2026-09-21-softbank-plans-11b-in-risky-bonds-to-fund-another-openai-sta
 event_name: ''
 ---
@@ -37,5 +38,5 @@ SoftBank plans to borrow more than $11B via a risky bond issuance to fund its ne
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-28-softbank-seeks-another-10b-loan-backed-by-its-openai-stake]] · [[2026-08-26-softbank-weighs-a-10-20b-bond-sale-to-refinance-its-openai-p]] · [[2026-06-10-softbank-faces-more-friction-on-6b-loan-backed-by-openai-sta]]
+**Related:** [[2026-08-28-softbank-seeks-another-10b-loan-backed-by-its-openai-stake]] · [[2026-08-26-softbank-weighs-a-10-20b-bond-sale-to-refinance-its-openai-p]] · [[2026-06-10-softbank-faces-more-friction-on-6b-loan-backed-by-openai-sta]] · [[2026-09-21-softbank-raises-over-11b-in-junk-bonds-to-fund-openai-bet]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-05-28-claude-opus-4-8-dynamic-workflows-target-multi-agent-enterpr
 title: Claude Opus 4.8 Dynamic Workflows Target Multi-Agent Enterprise Tasks
 date: '2026-05-28'
-source: 'Source: Unite.AI'
+source: Unite.AI
 url_original: null
 url_canonical: null
 url_status: missing

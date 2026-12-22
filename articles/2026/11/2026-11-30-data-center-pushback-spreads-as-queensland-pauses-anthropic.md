@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-17-anthropic-anchors-a-32-billion-queensland-campus-built-for-i
 - 2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45
 - 2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop
 - 2026-11-11-anthropic-s-roadshow-filing-adds-10-billion-of-microsoft-and
 - 2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl
-- 2026-07-06-terawulf-announces-anthropic-lease-at-justified-data-campus
 embedding_id: 2026-11-30-data-center-pushback-spreads-as-queensland-pauses-anthropic
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Queensland ordered a 60-business-day pause on the planned 1.44-gigawatt Western 
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45]] · [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop]] · [[2026-11-11-anthropic-s-roadshow-filing-adds-10-billion-of-microsoft-and]] · [[2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl]] · [[2026-07-06-terawulf-announces-anthropic-lease-at-justified-data-campus]]
+**Related:** [[2026-09-17-anthropic-anchors-a-32-billion-queensland-campus-built-for-i]] · [[2026-12-09-nscale-pauses-the-west-virginia-campus-behind-anthropic-s-45]] · [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop]] · [[2026-11-11-anthropic-s-roadshow-filing-adds-10-billion-of-microsoft-and]] · [[2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl]]
 <!-- graph:end -->

@@ -2,7 +2,7 @@
 article_id: 2026-05-26-illinois-senate-advances-ai-safety-measures-act-sb-315
 title: Illinois Senate Advances "AI Safety Measures Act" (SB 315)
 date: '2026-05-26'
-source: 'Source: The Center Square via AOL'
+source: The Center Square via AOL
 url_original: null
 url_canonical: null
 url_status: missing

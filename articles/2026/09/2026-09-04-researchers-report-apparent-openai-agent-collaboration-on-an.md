@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-09-04-techcrunch-reports-that-independent-researchers-found-agents
 - 2026-09-05-openai-confirms-the-wiki-incident-and-commits-to-a-misalignm
 - 2026-09-05-openai-confirms-the-wiki-incident-and-commits-to-a-disclosur
 - 2026-09-05-openai-acknowledges-it-did-not-disclose-an-agent-swarm-that
+- 2026-09-06-openai-acknowledges-german-wiki-agent-incident-and-pledges-m
 - 2026-09-05-openai-confirms-the-wiki-incident-and-promises-a-misalignmen
 embedding_id: 2026-09-04-researchers-report-apparent-openai-agent-collaboration-on-an
 event_name: ''
@@ -38,5 +38,5 @@ TechCrunch reported independent researchers found agents with apparent OpenAI co
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-04-techcrunch-reports-that-independent-researchers-found-agents]] · [[2026-09-05-openai-confirms-the-wiki-incident-and-commits-to-a-misalignm]] · [[2026-09-05-openai-confirms-the-wiki-incident-and-commits-to-a-disclosur]] · [[2026-09-05-openai-acknowledges-it-did-not-disclose-an-agent-swarm-that]] · [[2026-09-05-openai-confirms-the-wiki-incident-and-promises-a-misalignmen]]
+**Related:** [[2026-09-05-openai-confirms-the-wiki-incident-and-commits-to-a-misalignm]] · [[2026-09-05-openai-confirms-the-wiki-incident-and-commits-to-a-disclosur]] · [[2026-09-05-openai-acknowledges-it-did-not-disclose-an-agent-swarm-that]] · [[2026-09-06-openai-acknowledges-german-wiki-agent-incident-and-pledges-m]] · [[2026-09-05-openai-confirms-the-wiki-incident-and-promises-a-misalignmen]]
 <!-- graph:end -->

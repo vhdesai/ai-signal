@@ -2,7 +2,7 @@
 article_id: 2026-05-28-anthropic-launches-claude-opus-4-8-with-dynamic-workflows-an
 title: Anthropic Launches Claude Opus 4.8 With Dynamic Workflows and Flat Pricing
 date: '2026-05-28'
-source: 'Source: Unite.AI'
+source: Unite.AI
 url_original: null
 url_canonical: null
 url_status: missing

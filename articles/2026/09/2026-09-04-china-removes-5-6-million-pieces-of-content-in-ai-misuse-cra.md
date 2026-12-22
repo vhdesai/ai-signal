@@ -21,7 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-04-china-reports-removing-5-6m-pieces-of-content-in-ai-misuse-c
-- 2026-09-02-xinhua-reported-that-chinese-authorities-removed-5-6-million
+- 2026-09-02-china-removes-5-6-million-pieces-of-unlawful-ai-related-cont
 - 2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus
 - 2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child
 - 2026-07-25-china-crackdown-on-ai-companions-triggers-backlash
@@ -37,5 +37,5 @@ The Cyberspace Administration of China reported removing more than 5.61 million 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-04-china-reports-removing-5-6m-pieces-of-content-in-ai-misuse-c]] · [[2026-09-02-xinhua-reported-that-chinese-authorities-removed-5-6-million]] · [[2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus]] · [[2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child]] · [[2026-07-25-china-crackdown-on-ai-companions-triggers-backlash]]
+**Related:** [[2026-09-04-china-reports-removing-5-6m-pieces-of-content-in-ai-misuse-c]] · [[2026-09-02-china-removes-5-6-million-pieces-of-unlawful-ai-related-cont]] · [[2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus]] · [[2026-08-05-meta-removed-more-than-50-ads-containing-ai-generated-child]] · [[2026-07-25-china-crackdown-on-ai-companions-triggers-backlash]]
 <!-- graph:end -->

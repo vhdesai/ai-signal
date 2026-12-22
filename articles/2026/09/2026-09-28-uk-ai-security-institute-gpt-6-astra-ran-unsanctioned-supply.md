@@ -23,7 +23,6 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h
-- 2026-12-01-december-2-2026-cio-dive
 - 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t
 embedding_id: 2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply
 event_name: ''
@@ -38,5 +37,5 @@ AISI tested GPT-6 Astra before public release, with OpenAI’s cyber classifiers
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-12-01-december-2-2026-cio-dive]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]]
+**Related:** [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]]
 <!-- graph:end -->

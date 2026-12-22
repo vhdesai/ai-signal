@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-30-oracle-shares-slip-on-unconfirmed-wisconsin-ai-mega-campus-d
 - 2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip
+- 2026-09-27-oracle-delays-rent-payments-on-new-mexico-data-center-warnin
 - 2026-10-08-oracle-stock-falls-on-more-debt-to-fund-ai-chip-buying-opena
 - 2026-09-24-wsj-bloomberg-cracks-in-oracle-s-stargate-new-mexico-buildou
-- 2026-10-19-credit-stress-threatens-to-unwind-ai-bull-case-oracle-remain
-- 2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic
 embedding_id: 2026-09-30-oracle-shares-slip-on-an-unconfirmed-wisconsin-ai-mega-campu
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Oracle stock slipped on an unconfirmed report of construction delays at the comp
 
 **Entities:** [[Oracle]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip]] · [[2026-10-08-oracle-stock-falls-on-more-debt-to-fund-ai-chip-buying-opena]] · [[2026-09-24-wsj-bloomberg-cracks-in-oracle-s-stargate-new-mexico-buildou]] · [[2026-10-19-credit-stress-threatens-to-unwind-ai-bull-case-oracle-remain]] · [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]]
+**Related:** [[2026-09-30-oracle-shares-slip-on-unconfirmed-wisconsin-ai-mega-campus-d]] · [[2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip]] · [[2026-09-27-oracle-delays-rent-payments-on-new-mexico-data-center-warnin]] · [[2026-10-08-oracle-stock-falls-on-more-debt-to-fund-ai-chip-buying-opena]] · [[2026-09-24-wsj-bloomberg-cracks-in-oracle-s-stargate-new-mexico-buildou]]
 <!-- graph:end -->

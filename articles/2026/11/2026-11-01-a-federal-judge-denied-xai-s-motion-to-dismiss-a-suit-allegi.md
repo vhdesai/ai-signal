@@ -24,7 +24,6 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-31-data-center-permitting-becomes-a-binding-constraint-as-xai-s
 - 2026-05-14-xai-sued-over-mobile-gas-turbines-at-mississippi-data-center
-- 2026-05-15-elon-musk-s-xai-is-reportedly-operating-nearly-50-gas-turbin
 embedding_id: 2026-11-01-a-federal-judge-denied-xai-s-motion-to-dismiss-a-suit-allegi
 event_name: ''
 ---
@@ -38,5 +37,5 @@ A federal judge denied xAI's motion to dismiss a suit alleging it ran at least 3
 
 **Entities:** [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-31-data-center-permitting-becomes-a-binding-constraint-as-xai-s]] · [[2026-05-14-xai-sued-over-mobile-gas-turbines-at-mississippi-data-center]] · [[2026-05-15-elon-musk-s-xai-is-reportedly-operating-nearly-50-gas-turbin]]
+**Related:** [[2026-10-31-data-center-permitting-becomes-a-binding-constraint-as-xai-s]] · [[2026-05-14-xai-sued-over-mobile-gas-turbines-at-mississippi-data-center]]
 <!-- graph:end -->

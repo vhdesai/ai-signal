@@ -3,14 +3,14 @@ article_id: 2026-05-26-bnp-paribas-mistral-expand-partnership-for-cyber-focused-
 title: BNP Paribas, Mistral expand partnership for cyber-focused AI defense
 date: '2026-05-26'
 source: Bloomberg
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.bloomberg.com/news/articles/2026-05-26/bnp-paribas-works-with-mistral-to-prep-for-mythos-like-ai-models
+url_canonical: https://www.bloomberg.com/news/articles/2026-05-26/bnp-paribas-works-with-mistral-to-prep-for-mythos-like-ai-models
+url_status: found
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 303dd877d4c832036991526bd38d7cf96418bbc844bede62ee79729358928ca2
 normalized_title_hash: 303bdf4a2be5a81d
-canonical_url_hash: ''
+canonical_url_hash: 00f91f0843fb4303
 tags: []
 entities:
 - Anthropic

@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai
 - 2026-11-22-openrouter-removes-providers-and-revises-zero-retention-elig
-- 2026-11-19-november-19-2026-wsj-pro-cybersecurity
 - 2026-11-22-openrouter-off-boards-three-inference-providers-and-pulls-12
-- 2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said
+- 2026-11-18-ai-speed-patching-is-behind-the-wave-of-outages-at-microsoft
+- 2026-09-03-openai-anthropic-google-and-xai-hit-simultaneous-service-dis
 embedding_id: 2026-11-22-ai-supply-chain-risk-widens-openrouter-drops-three-inference
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenRouter off-boarded three inference providers, removed 125 endpoints from zer
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai]] · [[2026-11-22-openrouter-removes-providers-and-revises-zero-retention-elig]] · [[2026-11-19-november-19-2026-wsj-pro-cybersecurity]] · [[2026-11-22-openrouter-off-boards-three-inference-providers-and-pulls-12]] · [[2026-11-22-on-cbs-s-face-the-nation-microsoft-president-brad-smith-said]]
+**Related:** [[2026-11-22-microsoft-s-brad-smith-warns-of-months-of-outage-risk-as-ai]] · [[2026-11-22-openrouter-removes-providers-and-revises-zero-retention-elig]] · [[2026-11-22-openrouter-off-boards-three-inference-providers-and-pulls-12]] · [[2026-11-18-ai-speed-patching-is-behind-the-wave-of-outages-at-microsoft]] · [[2026-09-03-openai-anthropic-google-and-xai-hit-simultaneous-service-dis]]
 <!-- graph:end -->

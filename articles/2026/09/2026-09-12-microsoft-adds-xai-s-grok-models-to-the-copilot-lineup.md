@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365
+- 2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365-in-mul
 - 2026-05-29-aws-reportedly-in-talks-to-add-spacex-xai-s-grok-to-bedrock
 - 2026-06-29-xai-s-grok-4-5-enters-private-beta-at-spacex-and-tesla-musk
 - 2026-06-28-xai-puts-a-1-5-trillion-parameter-grok-4-5-into-private-beta
@@ -39,5 +40,5 @@ Microsoft announced it is adding Grok models from xAI to Copilot, giving enterpr
 
 **Entities:** [[Microsoft]] · [[xAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365]] · [[2026-05-29-aws-reportedly-in-talks-to-add-spacex-xai-s-grok-to-bedrock]] · [[2026-06-29-xai-s-grok-4-5-enters-private-beta-at-spacex-and-tesla-musk]] · [[2026-06-28-xai-puts-a-1-5-trillion-parameter-grok-4-5-into-private-beta]]
+**Related:** [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365]] · [[2026-09-13-microsoft-rolls-out-grok-across-copilot-in-office-365-in-mul]] · [[2026-05-29-aws-reportedly-in-talks-to-add-spacex-xai-s-grok-to-bedrock]] · [[2026-06-29-xai-s-grok-4-5-enters-private-beta-at-spacex-and-tesla-musk]] · [[2026-06-28-xai-puts-a-1-5-trillion-parameter-grok-4-5-into-private-beta]]
 <!-- graph:end -->

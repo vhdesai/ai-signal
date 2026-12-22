@@ -20,12 +20,10 @@ entities:
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c
 related_article_ids:
 - 2026-09-03-meta-ships-muse-spark-1-3-as-agent-economics-move-to-the-for
-- 2026-09-03-meta-releases-muse-spark-1-3-with-20-fewer-tool-calls-and-25
-- 2026-09-02-meta-releases-muse-spark-1-3-for-coding-and-long-horizon-age
 embedding_id: 2026-09-03-meta-releases-muse-spark-1-3-as-agent-inference-economics-ti
 event_name: ''
 ---
@@ -39,5 +37,6 @@ Meta rolled out Muse Spark 1.3 across Muse Code and its Model API, targeting age
 
 **Entities:** [[Google]] · [[Meta]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-03-meta-ships-muse-spark-1-3-as-agent-economics-move-to-the-for]] · [[2026-09-03-meta-releases-muse-spark-1-3-with-20-fewer-tool-calls-and-25]] · [[2026-09-02-meta-releases-muse-spark-1-3-for-coding-and-long-horizon-age]]
+**Canonical:** [[2026-09-03-meta-ai-releases-muse-spark-1-3-for-more-efficient-agentic-c]]
+**Related:** [[2026-09-03-meta-ships-muse-spark-1-3-as-agent-economics-move-to-the-for]]
 <!-- graph:end -->

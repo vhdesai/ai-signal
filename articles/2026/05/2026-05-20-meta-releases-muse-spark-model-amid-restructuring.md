@@ -3,14 +3,14 @@ article_id: 2026-05-20-meta-releases-muse-spark-model-amid-restructuring
 title: Meta releases Muse Spark model amid restructuring
 date: '2026-05-20'
 source: TechRepublic · Read article
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.techrepublic.com/article/news-meta-ai-spending-job-cuts-may-2026/
+url_canonical: https://www.techrepublic.com/article/news-meta-ai-spending-job-cuts-may-2026/
+url_status: found
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: b2d2306ea3ca409b4b532b7d5a1d52f1ca085a19113d340dbdf574bbb2eef516
 normalized_title_hash: a9a3d06149a67012
-canonical_url_hash: ''
+canonical_url_hash: e6711d033f97237c
 tags:
 - New
 entities:

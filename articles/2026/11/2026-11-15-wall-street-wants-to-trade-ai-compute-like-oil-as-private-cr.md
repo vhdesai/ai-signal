@@ -23,7 +23,6 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-10-09-wall-street-builds-a-new-financial-system-around-nvidia-chip
 - 2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for
 embedding_id: 2026-11-15-wall-street-wants-to-trade-ai-compute-like-oil-as-private-cr
 event_name: ''
@@ -38,5 +37,5 @@ PitchBook reports that a futures contract for GPU computing power, modeled on th
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-09-wall-street-builds-a-new-financial-system-around-nvidia-chip]] · [[2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for]]
+**Related:** [[2026-08-14-pitchbook-analysts-examine-nvidia-s-500b-financing-play-for]]
 <!-- graph:end -->

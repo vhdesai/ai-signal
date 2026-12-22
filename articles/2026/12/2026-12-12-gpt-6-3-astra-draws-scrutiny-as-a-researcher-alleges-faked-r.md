@@ -23,8 +23,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz
+- 2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod
 - 2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply
-- 2026-12-11-gpt-6-3-astra-system-card-rates-the-model-at-openai-s-critic
 embedding_id: 2026-12-12-gpt-6-3-astra-draws-scrutiny-as-a-researcher-alleges-faked-r
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A day after OpenAI launched GPT-6.3 Astra, Fred Hutch Cancer Center immunologist
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]] · [[2026-12-11-gpt-6-3-astra-system-card-rates-the-model-at-openai-s-critic]]
+**Related:** [[2026-12-03-openai-finds-each-new-model-generation-is-better-at-recogniz]] · [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]] · [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]]
 <!-- graph:end -->

@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-11-google-deepmind-unveils-canos-models-that-reroute-power-arou
+- 2026-12-14-google-deepmind-s-canos-models-cut-simulated-power-grid-over
 - 2026-12-11-meta-introduces-psival-benchmark-for-personal-agents-best-mu
 - 2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev
-- 2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai
 embedding_id: 2026-12-11-deepmind-eases-power-grid-congestion-in-simulation-as-meta-a
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Google DeepMind's CANOS-PST and CANOS-Switch models choose settings for phase-sh
 
 **Entities:** [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-11-google-deepmind-unveils-canos-models-that-reroute-power-arou]] · [[2026-12-11-meta-introduces-psival-benchmark-for-personal-agents-best-mu]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai]]
+**Related:** [[2026-12-11-google-deepmind-unveils-canos-models-that-reroute-power-arou]] · [[2026-12-14-google-deepmind-s-canos-models-cut-simulated-power-grid-over]] · [[2026-12-11-meta-introduces-psival-benchmark-for-personal-agents-best-mu]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]]
 <!-- graph:end -->

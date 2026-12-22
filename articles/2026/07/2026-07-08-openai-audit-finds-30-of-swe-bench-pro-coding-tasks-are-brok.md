@@ -8,7 +8,7 @@ url_canonical: https://openai.com/index/separating-signal-from-noise-coding-eval
 url_status: ok
 digest_source: digests\raw\2026-07-09_083415_Inbox_Fw Daily AI News Digest - July
   9, 2026.md
-content_hash: 12c48097a656793c8ab08e55947b321348676ffc75297fd6ff522df0f8729a4c
+content_hash: b73493be353d38c7365c7e061418698978160ac3c98dcb004241668e4c128168
 normalized_title_hash: 5ced05f9e3854571
 canonical_url_hash: a250149fce575e45
 tags: []
@@ -31,7 +31,7 @@ event_name: ''
 
 # OpenAI Audit Finds ~30% of SWE-Bench Pro Coding Tasks Are "Broken"
 
-OpenAI published an audit estimating ~30% of tasks in SWE-Bench Pro — a widely cited agentic-coding benchmark — are flawed, and retracted its own earlier recommendation to adopt it. With frontier pass rates jumping from 23.3% to 80.3% in eight months, the finding is a caution to any leader treating benchmark scores as procurement or release gates. NEW RESEARCH
+OpenAI published an audit estimating ~30% of tasks in SWE-Bench Pro — a widely cited agentic-coding benchmark — are flawed, and retracted its own earlier recommendation to adopt it. With frontier pass rates jumping from 23.3% to 80.3% in eight months, the finding is a caution to any leader treating benchmark scores as procurement or release gates. RESEARCH
 
 <!-- graph:start -->
 ## Connections

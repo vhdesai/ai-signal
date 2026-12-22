@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-08-20-palantir-adds-gemma-4-gemini-3-7-flash-and-grok-4-6-to-aip
 - 2026-04-13-products-tools
 - 2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f
+- 2026-09-27-nvidia-palantir-pitch-to-speed-up-the-ai-build-out-nvidia-fi
 embedding_id: 2026-12-15-palantir-makes-its-agent-sdk-generally-available-and-expands
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Palantir made its Agent SDK and Agent Manager generally available and added GPT-
 
 **Entities:** [[Palantir]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-20-palantir-adds-gemma-4-gemini-3-7-flash-and-grok-4-6-to-aip]] · [[2026-04-13-products-tools]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]]
+**Related:** [[2026-08-20-palantir-adds-gemma-4-gemini-3-7-flash-and-grok-4-6-to-aip]] · [[2026-04-13-products-tools]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-09-27-nvidia-palantir-pitch-to-speed-up-the-ai-build-out-nvidia-fi]]
 <!-- graph:end -->

@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-07-post-mortem-chatgpt-claude-and-grok-all-failed-within-roughl
 - 2026-08-05-global-anthropic-outage-disrupted-claude-chat-api-and-claude
+- 2026-09-03-openai-anthropic-and-xai-suffer-overlapping-chatbot-outages
 embedding_id: 2026-09-03-chatgpt-claude-and-grok-hit-by-overlapping-outages
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Anthropic confirmed a Claude outage beginning around 9:41 AM ET on September 3 w
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-09-07-post-mortem-chatgpt-claude-and-grok-all-failed-within-roughl]] · [[2026-08-05-global-anthropic-outage-disrupted-claude-chat-api-and-claude]]
+**Related:** [[2026-09-07-post-mortem-chatgpt-claude-and-grok-all-failed-within-roughl]] · [[2026-08-05-global-anthropic-outage-disrupted-claude-chat-api-and-claude]] · [[2026-09-03-openai-anthropic-and-xai-suffer-overlapping-chatbot-outages]]
 <!-- graph:end -->

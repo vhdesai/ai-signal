@@ -21,13 +21,9 @@ themes:
 - policy-regulation
 - ma-activity
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-09-27-wsj-some-anthropic-veterans-are-buying-remote-land-in-case-a
-- 2026-09-27-some-early-anthropic-employees-are-reportedly-buying-remote
-- 2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data
-- 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
+dedupe_status: duplicate
+canonical_article_id: 2026-09-27-anthropic-veterans-reportedly-buying-remote-land-in-case-ai
+related_article_ids: []
 embedding_id: 2026-09-27-wsj-anthropic-veterans-quietly-buying-remote-us-parcels-as-p
 event_name: ''
 ---
@@ -41,5 +37,5 @@ The Wall Street Journal reports several of Anthropic's earliest employees have b
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]]
-**Related:** [[2026-09-27-wsj-some-anthropic-veterans-are-buying-remote-land-in-case-a]] · [[2026-09-27-some-early-anthropic-employees-are-reportedly-buying-remote]] · [[2026-08-20-openai-is-gaining-on-anthropic-with-business-users-new-data]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]]
+**Canonical:** [[2026-09-27-anthropic-veterans-reportedly-buying-remote-land-in-case-ai]]
 <!-- graph:end -->

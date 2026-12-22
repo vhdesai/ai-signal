@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-05-22-google-announces-biggest-search-overhaul-in-25-years-ai-driv
 - 2026-11-22-google-s-ai-search-features-slow-its-ad-growth-and-the-pain
 - 2026-07-31-google-search-referrals-to-publishers-fell-34-as-ai-answers
+- 2026-09-29-the-information-google-tests-paying-100-digital-publishers-f
 - 2026-07-27-google-s-ai-search-is-rapidly-becoming-the-default
 embedding_id: 2026-12-10-google-analytics-adds-search-console-report-on-performance-i
 event_name: ''
@@ -39,5 +40,5 @@ Google made Search Console’s generative AI performance metrics available in Go
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-22-google-announces-biggest-search-overhaul-in-25-years-ai-driv]] · [[2026-11-22-google-s-ai-search-features-slow-its-ad-growth-and-the-pain]] · [[2026-07-31-google-search-referrals-to-publishers-fell-34-as-ai-answers]] · [[2026-07-27-google-s-ai-search-is-rapidly-becoming-the-default]]
+**Related:** [[2026-05-22-google-announces-biggest-search-overhaul-in-25-years-ai-driv]] · [[2026-11-22-google-s-ai-search-features-slow-its-ad-growth-and-the-pain]] · [[2026-07-31-google-search-referrals-to-publishers-fell-34-as-ai-answers]] · [[2026-09-29-the-information-google-tests-paying-100-digital-publishers-f]] · [[2026-07-27-google-s-ai-search-is-rapidly-becoming-the-default]]
 <!-- graph:end -->

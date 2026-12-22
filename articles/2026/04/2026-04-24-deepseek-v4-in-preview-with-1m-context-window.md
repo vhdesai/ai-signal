@@ -3,13 +3,13 @@ article_id: 2026-04-24-deepseek-v4-in-preview-with-1m-context-window
 title: DeepSeek V4 in preview with 1M context window
 date: '2026-04-24'
 source: The AI Track
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://theaitrack.com/ai-news-may-2026-in-depth-and-concise/
+url_canonical: https://theaitrack.com/ai-news-may-2026-in-depth-and-concise/
+url_status: found
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: a528c5e96d1225f67609f7fa70c921de58b5257ab59aaed2fe96f515805be993
 normalized_title_hash: b1f179526f7b83c7
-canonical_url_hash: ''
+canonical_url_hash: ab7d7bf3fb0cca77
 tags: []
 entities:
 - DeepSeek

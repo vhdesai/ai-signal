@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-06-18-transformer-co-inventor-noam-shazeer-leaves-google-gemini-fo
 - 2026-06-19-noam-shazeer-co-author-of-the-foundational-2017-attention-is
 - 2026-06-18-noam-shazeer-leaves-google-gemini-for-openai
-- 2026-06-17-daily-ai-news-digest-june-18-2026
-- 2026-08-12-kavukcuoglu-takes-over-google-deepmind-as-hassabis-moves-to
+- 2026-12-14-talent-shuffle-noam-shazeer-reportedly-joins-openai-chatgpt
+- 2026-12-17-ft-sergey-brin-now-decides-which-google-ai-projects-get-chip
 embedding_id: 2026-06-17-noam-shazeer-transformer-co-inventor-and-gemini-co-lead-leav
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Noam Shazeer, VP of Engineering at Google DeepMind and co-lead of the Gemini mod
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]]
-**Related:** [[2026-06-18-transformer-co-inventor-noam-shazeer-leaves-google-gemini-fo]] · [[2026-06-19-noam-shazeer-co-author-of-the-foundational-2017-attention-is]] · [[2026-06-18-noam-shazeer-leaves-google-gemini-for-openai]] · [[2026-06-17-daily-ai-news-digest-june-18-2026]] · [[2026-08-12-kavukcuoglu-takes-over-google-deepmind-as-hassabis-moves-to]]
+**Related:** [[2026-06-18-transformer-co-inventor-noam-shazeer-leaves-google-gemini-fo]] · [[2026-06-19-noam-shazeer-co-author-of-the-foundational-2017-attention-is]] · [[2026-06-18-noam-shazeer-leaves-google-gemini-for-openai]] · [[2026-12-14-talent-shuffle-noam-shazeer-reportedly-joins-openai-chatgpt]] · [[2026-12-17-ft-sergey-brin-now-decides-which-google-ai-projects-get-chip]]
 <!-- graph:end -->

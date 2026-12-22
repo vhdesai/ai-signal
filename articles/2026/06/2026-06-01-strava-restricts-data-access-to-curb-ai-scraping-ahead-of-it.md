@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-14-nvidia-palantir-and-booz-allen-restrict-anthropic-model-use
 - 2026-07-17-patreon-shifts-from-asking-to-blocking-ai-scraper-bots
+- 2026-09-14-exclusive-nvidia-palantir-and-booz-allen-restrict-anthropic
 - 2026-10-09-wall-street-investors-warn-about-ai-concentration-risk-and-p
 - 2026-07-17-patreon-moves-from-asking-ai-bots-not-to-scrape-to-actively
-- 2026-09-26-venturebeat-ai-agents-expose-a-gap-between-data-access-and-s
-- 2026-07-17-ai-commoditization-pressures-proprietary-model-economics
 embedding_id: 2026-06-01-strava-restricts-data-access-to-curb-ai-scraping-ahead-of-it
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Strava announced tighter limits on how third parties can access its activity dat
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-07-17-patreon-shifts-from-asking-to-blocking-ai-scraper-bots]] · [[2026-10-09-wall-street-investors-warn-about-ai-concentration-risk-and-p]] · [[2026-07-17-patreon-moves-from-asking-ai-bots-not-to-scrape-to-actively]] · [[2026-09-26-venturebeat-ai-agents-expose-a-gap-between-data-access-and-s]] · [[2026-07-17-ai-commoditization-pressures-proprietary-model-economics]]
+**Related:** [[2026-09-14-nvidia-palantir-and-booz-allen-restrict-anthropic-model-use]] · [[2026-07-17-patreon-shifts-from-asking-to-blocking-ai-scraper-bots]] · [[2026-09-14-exclusive-nvidia-palantir-and-booz-allen-restrict-anthropic]] · [[2026-10-09-wall-street-investors-warn-about-ai-concentration-risk-and-p]] · [[2026-07-17-patreon-moves-from-asking-ai-bots-not-to-scrape-to-actively]]
 <!-- graph:end -->

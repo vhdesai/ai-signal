@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-09-27-nvidia-palantir-pitch-to-speed-up-the-ai-build-out-nvidia-fi
+- 2026-09-21-thales-unveils-hexaforce-as-european-alternative-to-palantir
 - 2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f
 - 2026-10-12-palantir-and-ondas-launch-regna-ai-for-sovereign-defense-ope
 - 2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio
-- 2026-09-12-nebius-and-palantir-announce-sovereign-ai-partnership-behind
-- 2026-12-11-pentagon-picks-anduril-palantir-and-spacex-as-winners-of-aut
 embedding_id: 2026-12-09-oracle-and-palantir-help-nato-s-diana-accelerator-develop-ai
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Oracle, Palantir, NATO's Defence Innovation Accelerator for the North Atlantic (
 
 **Entities:** [[Oracle]] · [[Palantir]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-10-12-palantir-and-ondas-launch-regna-ai-for-sovereign-defense-ope]] · [[2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio]] · [[2026-09-12-nebius-and-palantir-announce-sovereign-ai-partnership-behind]] · [[2026-12-11-pentagon-picks-anduril-palantir-and-spacex-as-winners-of-aut]]
+**Related:** [[2026-09-27-nvidia-palantir-pitch-to-speed-up-the-ai-build-out-nvidia-fi]] · [[2026-09-21-thales-unveils-hexaforce-as-european-alternative-to-palantir]] · [[2026-04-23-databricks-and-palantir-each-announce-new-enterprise-agent-f]] · [[2026-10-12-palantir-and-ondas-launch-regna-ai-for-sovereign-defense-ope]] · [[2026-05-12-palantir-ceo-alex-karp-meets-zelenskyy-deepens-ai-cooperatio]]
 <!-- graph:end -->

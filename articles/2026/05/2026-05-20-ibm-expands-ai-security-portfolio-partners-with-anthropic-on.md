@@ -4,14 +4,14 @@ title: IBM expands AI security portfolio; partners with Anthropic on Project Gla
   open-source hardening
 date: '2026-05-20'
 source: Zacks  / IBM Newsroom  · IBM / Anthropic
-url_original: null
-url_canonical: null
-url_status: missing
+url_original: https://www.zacks.com/stock/news/2924296/ibm-expands-ai-security-portfolio-will-it-drive-prospects
+url_canonical: https://www.zacks.com/stock/news/2924296/ibm-expands-ai-security-portfolio-will-it-drive-prospects
+url_status: found
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 57cc9aa34f70f258a1c4c248e38986303796e4965fb810e1b409f329e6b0e8d4
 normalized_title_hash: d1a3ba8d8546c6b7
-canonical_url_hash: ''
+canonical_url_hash: bc596aea350bac1e
 tags:
 - New
 entities:

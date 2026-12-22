@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-06-nvidia-details-reshard-for-faster-reinforcement-learning-wei
+- 2026-12-19-nvidia-releases-open-weights-for-cascade-3-a-30b-coding-and
 - 2026-07-09-nvidia-s-iterative-puzzle-compresses-a-120b-hybrid-moe-to-75
 - 2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable
-- 2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo
 embedding_id: 2026-11-07-inference-plumbing-matures-buoyant-open-sources-kinference-a
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Buoyant, the maker of Linkerd, released Kinference, an early-alpha Apache 2.0 co
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-06-nvidia-details-reshard-for-faster-reinforcement-learning-wei]] · [[2026-07-09-nvidia-s-iterative-puzzle-compresses-a-120b-hybrid-moe-to-75]] · [[2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable]] · [[2026-12-07-nvidia-s-nemotron-cascade-wins-a-neurips-best-paper-a-14b-mo]]
+**Related:** [[2026-11-06-nvidia-details-reshard-for-faster-reinforcement-learning-wei]] · [[2026-12-19-nvidia-releases-open-weights-for-cascade-3-a-30b-coding-and]] · [[2026-07-09-nvidia-s-iterative-puzzle-compresses-a-120b-hybrid-moe-to-75]] · [[2026-12-18-meta-s-muse-glimmer-1-5-and-nvidia-s-cascade-3-push-capable]]
 <!-- graph:end -->
