@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: AWS
 url_original: https://aws.amazon.com/blogs/machine-learning/deploy-and-evaluate-models-with-amazon-sagemaker-jumpstart/
 url_canonical: https://aws.amazon.com/blogs/machine-learning/deploy-and-evaluate-models-with-amazon-sagemaker-jumpstart/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 95b39cf17263c46ff46ecee997d0b12bc787134d2e2e613f09f058a27cbc99c3

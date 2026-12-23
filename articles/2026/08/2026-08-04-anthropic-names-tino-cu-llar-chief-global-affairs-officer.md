@@ -5,7 +5,7 @@ date: '2026-08-04'
 source: Anthropic Newsroom · Read article →
 url_original: https://www.anthropic.com/news
 url_canonical: https://www.anthropic.com/news
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 02bf790ebe3322fc4027886c9a7c09f32418e7cd15828fe5ae62574eba5a1c06

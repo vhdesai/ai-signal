@@ -5,7 +5,7 @@ date: '2026-10-02'
 source: MIT Technology Review
 url_original: https://www.technologyreview.com/2026/10/02/llms-dont-reason
 url_canonical: https://www.technologyreview.com/2026/10/02/llms-dont-reason
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: c418540eb4121c501a10e477d30a859dd1f14d6d48c9e4605229eb964a7980e2

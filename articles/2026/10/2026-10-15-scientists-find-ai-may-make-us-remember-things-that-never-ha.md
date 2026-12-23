@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: Washington Post
 url_original: https://www.washingtonpost.com/technology/2026/10/15/ai-false-memory-research/
 url_canonical: https://www.washingtonpost.com/technology/2026/10/15/ai-false-memory-research/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 6bbedb39896366f2963c6f437904d3e30fafded10bc94fb0fa9fb36e29ca48e4

@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: WSJ
 url_original: https://www.wsj.com/tech/morning-risk-report-anthropic-pentagon-security-risk
 url_canonical: https://www.wsj.com/tech/morning-risk-report-anthropic-pentagon-security-risk
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 530744764fd787848dde7ec4fe051241537ab25b549b67a0af1c0cb8e35504e5

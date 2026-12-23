@@ -6,7 +6,7 @@ date: '2026-09-27'
 source: BigGo Finance / AD Hoc News
 url_original: https://finance.biggo.com/oracle-delays-rent-new-mexico-data-center
 url_canonical: https://finance.biggo.com/oracle-delays-rent-new-mexico-data-center
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: f6640a9c4adb36909b33ea5f8576247dd481d5e939f6ee49bc14783dc2bd7a0a

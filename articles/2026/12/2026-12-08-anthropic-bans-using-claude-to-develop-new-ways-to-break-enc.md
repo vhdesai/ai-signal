@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 204882066525b756c293ff2824dd31a87986777fa74172228439f239ff472adc

@@ -6,7 +6,7 @@ date: '2026-09-19'
 source: The Hacker News
 url_original: https://thehackernews.com/2026/09/claude-opus-5-helped-researchers-take.html
 url_canonical: https://thehackernews.com/2026/09/claude-opus-5-helped-researchers-take.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-19_064804_Inbox_ClawPilot - Daily AI News Digest
   - September 19, 2026.md
 content_hash: 5fa98bfec1717f04a59ceeb8210db7784581de45d8237ed0d0c479577d9fe7b3

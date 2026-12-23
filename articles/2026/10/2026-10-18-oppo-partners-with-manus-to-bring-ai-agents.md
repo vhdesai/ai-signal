@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: YugaTech
 url_original: https://www.yugatech.com/news/oppo-partners-with-manus-to-bring-ai-agents/
 url_canonical: https://www.yugatech.com/news/oppo-partners-with-manus-to-bring-ai-agents/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: 0b76fa7a8d4212c3afb2f32e9d20838a76e70da3cf010dd970637a659a10bb9a

@@ -6,7 +6,7 @@ date: '2026-05-21'
 source: Cleveland Clinic Newsroom  · Carnegie Mellon University / Cleveland Clinic
 url_original: https://newsroom.clevelandclinic.org/2026/05/21/carnegie-mellon-university-and-cleveland-clinic-develop-ai-system-to-interpret-cardiac-mri-scans-with-enhanced-accuracy
 url_canonical: https://newsroom.clevelandclinic.org/2026/05/21/carnegie-mellon-university-and-cleveland-clinic-develop-ai-system-to-interpret-cardiac-mri-scans-with-enhanced-accuracy
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 0be4c70c3d9caa95974c518e42e795de2d043470f2991d8a5d1f552973ce1964

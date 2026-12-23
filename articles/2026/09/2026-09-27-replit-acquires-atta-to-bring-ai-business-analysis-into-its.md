@@ -5,7 +5,7 @@ date: '2026-09-27'
 source: waya.media
 url_original: https://waya.media/replit-acquires-atta-ai-business-analysis
 url_canonical: https://waya.media/replit-acquires-atta-ai-business-analysis
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: 566245670356fc3507404e4dbe7661c7451a8770c88e7636c8d120783a67d1ed

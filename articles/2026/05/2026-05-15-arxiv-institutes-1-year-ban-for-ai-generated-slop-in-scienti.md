@@ -5,7 +5,7 @@ date: '2026-05-15'
 source: 📰 The Decoder  · Cornell University arXiv
 url_original: https://the-decoder.com/arxiv-tightens-penalties-for-ai-bungling-in-scientific-papers/
 url_canonical: https://the-decoder.com/arxiv-tightens-penalties-for-ai-bungling-in-scientific-papers/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-16_071157_Inbox_Daily AI News Digest – May 16,
   2026.md
 content_hash: b6fb1851dbbe2170e07cbd36e17e8da86f498b89ae8aa11ee9befc3172f718d5

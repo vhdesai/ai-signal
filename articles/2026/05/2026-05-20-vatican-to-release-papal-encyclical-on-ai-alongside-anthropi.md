@@ -5,7 +5,7 @@ date: '2026-05-20'
 source: National Catholic Reporter · Read article
 url_original: https://www.ncronline.org/vatican/vatican-news/pope-leo-present-his-encyclical-ai-alongside-anthropic-co-founder
 url_canonical: https://www.ncronline.org/vatican/vatican-news/pope-leo-present-his-encyclical-ai-alongside-anthropic-co-founder
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: a66af15022d94c750ca7b7466e6b67a24a7bb9f25a201a65bcf96173b8964f16

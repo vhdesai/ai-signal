@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: Infosecurity Magazine / Security.com
 url_original: https://www.infosecurity-magazine.com/news/aoki-infostealer-ai-coding-assistant/
 url_canonical: https://www.infosecurity-magazine.com/news/aoki-infostealer-ai-coding-assistant/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: b75e13000ee271228dca3752aeae9e013571b50e1ef5575c4cb1611b735488a8

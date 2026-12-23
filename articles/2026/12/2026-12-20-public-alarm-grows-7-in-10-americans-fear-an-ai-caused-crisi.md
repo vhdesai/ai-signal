@@ -6,7 +6,7 @@ date: '2026-12-20'
 source: Washington Post via Yahoo
 url_original: https://www.yahoo.com/news/us/articles/most-americans-fear-ai-cause-110000404.html
 url_canonical: https://www.yahoo.com/news/us/articles/most-americans-fear-ai-cause-110000404.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-20_065012_Inbox_ClawPilot - Daily AI News Digest
   - December 20, 2026.md
 content_hash: 57992ada6ed466779b0c80368946aea07fc65c374930658a925893c9e87f522e

@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: Politico Europe
 url_original: https://www.politico.eu/article/france-emmanuel-macron-calls-for-massive-ai-military-investments-to-prepare-for-new-age-of-war/
 url_canonical: https://www.politico.eu/article/france-emmanuel-macron-calls-for-massive-ai-military-investments-to-prepare-for-new-age-of-war/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 22696bb26e9d1514950b004e627aa697bcbd128b2b665fe671eccdc1e276b809

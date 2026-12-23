@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: PR Newswire
 url_original: https://www.prnewswire.com/news-releases/workday-and-anthropic-announce-new-partnership-to-connect-reasoning-to-the-rules-that-run-the-business-wherever-people-choose-to-work-302000000.html
 url_canonical: https://www.prnewswire.com/news-releases/workday-and-anthropic-announce-new-partnership-to-connect-reasoning-to-the-rules-that-run-the-business-wherever-people-choose-to-work-302000000.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: 68972b3505ae13ccc2ad2f771151a1290db8be83c13908ffd3798ad887c6ecb9

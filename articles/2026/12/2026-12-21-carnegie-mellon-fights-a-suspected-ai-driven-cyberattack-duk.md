@@ -6,7 +6,7 @@ date: '2026-12-21'
 source: WPXI via Yahoo
 url_original: https://www.yahoo.com/news/us/articles/carnegie-mellon-university-dealing-suspected-024019471.html
 url_canonical: https://www.yahoo.com/news/us/articles/carnegie-mellon-university-dealing-suspected-024019471.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: 1f7f7a6a525e01bac77b1143e7aa27bdbadbf22b9e76f901e47922e1052cbf19

@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: AP via Yahoo
 url_original: https://www.yahoo.com/news/us/articles/missouri-governor-declares-state-emergency-124930297.html
 url_canonical: https://www.yahoo.com/news/us/articles/missouri-governor-declares-state-emergency-124930297.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: ee6392400277c81c2eb51783b5a78b9a98570ec96cb55e613eeb994cb39e76da

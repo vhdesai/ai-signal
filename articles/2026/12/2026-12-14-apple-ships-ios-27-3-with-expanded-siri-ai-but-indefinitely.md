@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: The Verge
 url_original: https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability
 url_canonical: https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: abadc0f5e62f98b5b42c8ad670d7808d4182a8bf1e141f4343e422a82ab65c9c

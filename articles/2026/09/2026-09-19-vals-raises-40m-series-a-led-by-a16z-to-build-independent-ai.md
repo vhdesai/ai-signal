@@ -5,7 +5,7 @@ date: '2026-09-19'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/09/19/vals-backed-by-andreessen-horowitz-is-looking-to-become-the-gold-standard-for-ai-benchmarking/
 url_canonical: https://techcrunch.com/2026/09/19/vals-backed-by-andreessen-horowitz-is-looking-to-become-the-gold-standard-for-ai-benchmarking/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-19_064804_Inbox_ClawPilot - Daily AI News Digest
   - September 19, 2026.md
 content_hash: 09c48a1cb17abb29e3f499cfffb6898a8455457d48c3169f9f9622cf30390f43

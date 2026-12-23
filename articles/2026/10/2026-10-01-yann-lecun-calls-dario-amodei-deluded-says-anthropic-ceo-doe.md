@@ -6,7 +6,7 @@ date: '2026-10-01'
 source: Fortune
 url_original: https://fortune.com/2026/10/01/yann-lecun-amodei-deluded-cybersecurity
 url_canonical: https://fortune.com/2026/10/01/yann-lecun-amodei-deluded-cybersecurity
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 9485e86ce59584a689e55c54d123fd1599528284757efd475cbaa819b5368f9f

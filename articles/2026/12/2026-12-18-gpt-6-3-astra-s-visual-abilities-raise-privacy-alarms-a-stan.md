@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: cc24a7fc47e33db32817bdab7aa124788708136ce7dcb4849474f32e9b28c01c

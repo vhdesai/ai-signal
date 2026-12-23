@@ -5,7 +5,7 @@ date: '2026-05-20'
 source: Yahoo Finance · Read article
 url_original: https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-lead-spacex-ipo-131239062.html
 url_canonical: https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-lead-spacex-ipo-131239062.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 7882fab525ce7c5fbb72df62d1c967a9a9bc93bcb384e4cd25549dfcc9ba164f

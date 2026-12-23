@@ -6,7 +6,7 @@ date: '2026-09-22'
 source: Axios
 url_original: https://www.axios.com/2026/09/22/ai-safety-7-trillion-market-domination
 url_canonical: https://www.axios.com/2026/09/22/ai-safety-7-trillion-market-domination
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-22_064820_Inbox_ClawPilot - Daily AI News Digest
   - September 22, 2026.md
 content_hash: 69b988996218d0ee00b1377e52ffc9a07a42f2027f1d5144014a003ae20f8e86

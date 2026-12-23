@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Engadget
 url_original: https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/
 url_canonical: https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: b74ec0db8df2fa9d35a4d6e44efe23da864b0e81298b0c155aaf50f81125f85b

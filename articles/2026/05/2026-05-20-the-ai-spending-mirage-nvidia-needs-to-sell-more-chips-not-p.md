@@ -5,7 +5,7 @@ date: '2026-05-20'
 source: The Motley Fool · Read article
 url_original: https://www.fool.com/investing/2026/05/20/nvidias-earnings-are-hours-away-here-are-3-things/
 url_canonical: https://www.fool.com/investing/2026/05/20/nvidias-earnings-are-hours-away-here-are-3-things/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: d45f912d9f803da33813e8e7cc13d59f00d4386b2fd44ab2de1145db58d0c5c0

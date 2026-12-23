@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: Semafor
 url_original: https://www.yahoo.com/news/politics/articles/bipartisan-proposal-could-block-ai-095749839.html
 url_canonical: https://www.yahoo.com/news/politics/articles/bipartisan-proposal-could-block-ai-095749839.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: 8883dc40ebf3bef099f114b30eddbe4318a82c5ea5c37030b00c9fedd8476396

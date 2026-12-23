@@ -5,7 +5,7 @@ date: '2026-09-14'
 source: Business Insider
 url_original: https://www.businessinsider.com/oracle-layoffs-2026-9
 url_canonical: https://www.businessinsider.com/oracle-layoffs-2026-9
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-14_064823_Inbox_ClawPilot - Daily AI News Digest
   - September 14, 2026.md
 content_hash: f84879ea8e950c2bce20718e584a7e083ac1b2239049bfbfe07ae0102f5e8643

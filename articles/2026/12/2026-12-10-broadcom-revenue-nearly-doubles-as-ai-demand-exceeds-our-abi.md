@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/broadcom-beats-forecasts-lifts-ai-132600963.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/broadcom-beats-forecasts-lifts-ai-132600963.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 97738855298771f7f3f5b8cde6fb30296caa05087e2ad61ee37a64abf9507ced

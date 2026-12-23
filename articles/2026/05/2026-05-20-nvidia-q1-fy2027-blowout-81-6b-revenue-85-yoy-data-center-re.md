@@ -6,7 +6,7 @@ date: '2026-05-20'
 source: CNBC  / The Information  · Nvidia
 url_original: https://www.cnbc.com/2026/05/20/nvidia-nvda-earnings-report-q1-2027.html
 url_canonical: https://www.cnbc.com/2026/05/20/nvidia-nvda-earnings-report-q1-2027.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 4a18f18dfbcd0ae8d2fa204aa609ffc533e255c586b8fece0cdc2f0793c67a74

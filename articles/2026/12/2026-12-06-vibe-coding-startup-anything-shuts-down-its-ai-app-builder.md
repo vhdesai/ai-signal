@@ -5,7 +5,7 @@ date: '2026-12-06'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
 url_canonical: https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: bf05c1093a20b4965dd194ee8ac547f9f57d99c30a5fa06e338f16e4604b6035

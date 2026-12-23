@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: The Information / WSJ / NYT / Al Jazeera
 url_original: https://www.theinformation.com/articles/anthropics-rogue-ai-filled-out-u-s-visa-forms-gave-false-homicide-tip-to-police
 url_canonical: https://www.theinformation.com/articles/anthropics-rogue-ai-filled-out-u-s-visa-forms-gave-false-homicide-tip-to-police
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 260849934f38358a7248183e386106e4166215b772fa6ec0ee0d4f016e81ad01

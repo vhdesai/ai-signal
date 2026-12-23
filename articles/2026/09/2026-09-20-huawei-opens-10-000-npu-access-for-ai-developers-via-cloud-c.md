@@ -5,7 +5,7 @@ date: '2026-09-20'
 source: Tech in Asia
 url_original: https://www.techinasia.com/huawei-opens-10000-npu-access-for-ai-developers
 url_canonical: https://www.techinasia.com/huawei-opens-10000-npu-access-for-ai-developers
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-20_064825_Inbox_ClawPilot - Daily AI News Digest
   - September 20, 2026.md
 content_hash: 486723b8001033006f300e393cf4c02d9e6c662df580371702def20f9c4981ba

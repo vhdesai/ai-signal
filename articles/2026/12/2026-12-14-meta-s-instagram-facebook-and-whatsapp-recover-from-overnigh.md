@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: The Daily Jagran
 url_original: https://www.thedailyjagran.com/world/news/meta-outage-whatsapp-facebook-instagram-service-disruptions-cyberattack-meta-statement-internal-glitch-10339902
 url_canonical: https://www.thedailyjagran.com/world/news/meta-outage-whatsapp-facebook-instagram-service-disruptions-cyberattack-meta-statement-internal-glitch-10339902
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: 1ffd01b2fa7fb189ea206d14920a5ce82d0f24e1308929c2317122d24f2fcaf5

@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-weill-cornell-researchers-lay-out-a-roadmap-to-autonomous-ai
 - 2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro
 - 2026-05-28-business-insider-a-google-researcher-s-quest-to-cure-cancer
 - 2026-05-26-research-uc-san-diego-s-mutationprojector-predicts-cancer-tr
 - 2026-09-11-mit-lincoln-laboratory-s-ai-guide-wins-2026-excellence-in-te
-- 2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera
 embedding_id: 2026-10-07-nih-pioneer-award-funds-ai-scientist-engine-for-cancer-disco
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Bioengineer.org reports an NIH Pioneer Award is funding an “AI scientist engin
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro]] · [[2026-05-28-business-insider-a-google-researcher-s-quest-to-cure-cancer]] · [[2026-05-26-research-uc-san-diego-s-mutationprojector-predicts-cancer-tr]] · [[2026-09-11-mit-lincoln-laboratory-s-ai-guide-wins-2026-excellence-in-te]] · [[2026-12-17-google-org-and-google-deepmind-fund-lab-testing-of-ai-genera]]
+**Related:** [[2026-12-21-weill-cornell-researchers-lay-out-a-roadmap-to-autonomous-ai]] · [[2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro]] · [[2026-05-28-business-insider-a-google-researcher-s-quest-to-cure-cancer]] · [[2026-05-26-research-uc-san-diego-s-mutationprojector-predicts-cancer-tr]] · [[2026-09-11-mit-lincoln-laboratory-s-ai-guide-wins-2026-excellence-in-te]]
 <!-- graph:end -->

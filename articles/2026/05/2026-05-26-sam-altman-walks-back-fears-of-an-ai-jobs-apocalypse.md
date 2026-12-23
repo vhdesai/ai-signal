@@ -5,7 +5,7 @@ date: '2026-05-26'
 source: The News International
 url_original: https://www.thenews.com.pk/
 url_canonical: https://www.thenews.com.pk/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 3920a7e1699d982819562e58bb1a745d863b9964b6cd8950412705f244fe915b

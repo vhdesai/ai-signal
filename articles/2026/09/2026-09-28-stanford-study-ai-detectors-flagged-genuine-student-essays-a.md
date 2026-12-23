@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: The Times of India / Stanford
 url_original: https://timesofindia.indiatimes.com/education/news/stanford-ai-detector-flagged-genuine-essays
 url_canonical: https://timesofindia.indiatimes.com/education/news/stanford-ai-detector-flagged-genuine-essays
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: d98b186e21fdf44dc18d59a2bf9b05a9d873901963a79f54fdb07b74c22b3462

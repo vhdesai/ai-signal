@@ -5,7 +5,7 @@ date: '2026-05-26'
 source: MSN
 url_original: https://www.msn.com/
 url_canonical: https://www.msn.com/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 85116e4bf0bf979e3f31e224da2dd76be12c34b8733ff8c3ad1c4cfd97766ed7

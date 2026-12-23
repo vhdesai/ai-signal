@@ -24,8 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-09-amazon-s-hope-prunes-half-of-a-mixture-of-experts-model-with
 - 2026-05-16-allen-institute-uc-berkeley-emo-architecture-cuts-moe-infere
+- 2026-12-21-amazon-one-or-two-teacher-tokens-per-trajectory-can-match-or
 - 2026-10-12-amazon-science-reports-priming-method-to-alter-model-archite
-- 2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for
 embedding_id: 2026-11-09-amazon-s-hope-prunes-half-of-a-mixture-of-experts-model-by-m
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Amazon researchers introduced HOPE (Higher-Order Pruning of Experts), a second-o
 
 **Entities:** [[Amazon]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-09-amazon-s-hope-prunes-half-of-a-mixture-of-experts-model-with]] · [[2026-05-16-allen-institute-uc-berkeley-emo-architecture-cuts-moe-infere]] · [[2026-10-12-amazon-science-reports-priming-method-to-alter-model-archite]] · [[2026-12-01-amazon-releases-ergo-a-1-1t-parameter-open-weights-model-for]]
+**Related:** [[2026-11-09-amazon-s-hope-prunes-half-of-a-mixture-of-experts-model-with]] · [[2026-05-16-allen-institute-uc-berkeley-emo-architecture-cuts-moe-infere]] · [[2026-12-21-amazon-one-or-two-teacher-tokens-per-trajectory-can-match-or]] · [[2026-10-12-amazon-science-reports-priming-method-to-alter-model-archite]]
 <!-- graph:end -->

@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: 24/7 Wall St. / Reuters
 url_original: https://247wallst.com/investing/nvidia-credit-risk-shock-markets
 url_canonical: https://247wallst.com/investing/nvidia-credit-risk-shock-markets
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 9ba2843dfc3a89c8191e21e09b1dc6de3c83c84de3e409fbf85c5be90a509e12

@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: Reuters
 url_original: https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/
 url_canonical: https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 70543221bfa82bda56d4362742fc12079000a1bdbb12405555b10f9463d8995b

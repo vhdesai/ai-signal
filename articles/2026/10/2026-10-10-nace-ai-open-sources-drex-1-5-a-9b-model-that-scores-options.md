@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/10/nace-ai-open-sources-drex-1-5-a-9b-decision-model-that-scores-options-not-text/
 url_canonical: https://www.marktechpost.com/2026/10/10/nace-ai-open-sources-drex-1-5-a-9b-decision-model-that-scores-options-not-text/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 40b0383189ad89a0b041ccfde151abae696ebddef1f8940dae185b6a5bf4801f

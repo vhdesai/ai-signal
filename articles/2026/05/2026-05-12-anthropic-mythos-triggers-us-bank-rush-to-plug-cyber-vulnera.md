@@ -5,7 +5,7 @@ date: '2026-05-12'
 source: Reuters / U.S. News
 url_original: https://money.usnews.com/investing/news/articles/2026-05-12/anthropics-mythos-sends-us-banks-rushing-to-plug-cyber-holes
 url_canonical: https://money.usnews.com/investing/news/articles/2026-05-12/anthropics-mythos-sends-us-banks-rushing-to-plug-cyber-holes
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 622e3f9c31521d5fc23ed2f2b095aa2c33f0843e51a24ce3f7ab6c7e7d7c787c

@@ -5,7 +5,7 @@ date: '2026-05-20'
 source: Microsoft Tech Community · Read article
 url_original: https://techcommunity.microsoft.com/blog/microsoft-security-blog/hacking-made-easy-patching-made-optional-a-modern-cyber-tragedy/4440267
 url_canonical: https://techcommunity.microsoft.com/blog/microsoft-security-blog/hacking-made-easy-patching-made-optional-a-modern-cyber-tragedy/4440267
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: c1929b0ff45f1c3d8e7b15bfd8ed421521846aaece82f2d24aedc064ab60d778

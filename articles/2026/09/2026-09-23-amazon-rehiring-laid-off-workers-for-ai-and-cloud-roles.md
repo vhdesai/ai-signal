@@ -5,7 +5,7 @@ date: '2026-09-23'
 source: Quartz
 url_original: https://qz.com/amazon-rehiring-laid-off-workers-ai-cloud-roles
 url_canonical: https://qz.com/amazon-rehiring-laid-off-workers-ai-cloud-roles
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-23_064817_Inbox_ClawPilot - Daily AI News Digest
   - September 23, 2026.md
 content_hash: 7f8e85cbd64951fa1b29331b10226f57b8e81ff92ad288b7338bd30889327e2a

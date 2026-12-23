@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: Cornell via Mirage News
 url_original: https://www.miragenews.com/new-yorkers-want-ai-guardrails-empire-state-1794826/
 url_canonical: https://www.miragenews.com/new-yorkers-want-ai-guardrails-empire-state-1794826/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: bba124f53b5409236abc57f40cf96222fecce115d5ef0644db1bdfc56526a48c

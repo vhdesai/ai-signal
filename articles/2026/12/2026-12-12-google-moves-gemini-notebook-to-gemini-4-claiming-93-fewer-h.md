@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: TestingCatalog
 url_original: https://www.testingcatalog.com/gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations/
 url_canonical: https://www.testingcatalog.com/gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 59dcc3bde0c02242ca71479915e428f9033c19addef66ce940417c3e1c638a8c

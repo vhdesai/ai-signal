@@ -5,7 +5,7 @@ date: '2026-12-16'
 source: Superpower Daily
 url_original: https://superpowerdaily.com/posts/databricks-raises-4-billion-at-a-236-billion-valuation-as-revenue-run-rate-hits-8-billion
 url_canonical: https://superpowerdaily.com/posts/databricks-raises-4-billion-at-a-236-billion-valuation-as-revenue-run-rate-hits-8-billion
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 026505736a6c2faaddf35ef79afc9441a706e6838621bf42e33619bfa189f421

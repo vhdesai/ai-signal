@@ -5,7 +5,7 @@ date: '2026-09-27'
 source: Robotics & Automation News
 url_original: https://roboticsandautomationnews.com/2026/09/27/skylark-labs-robots-keep-learning-after-deployment/
 url_canonical: https://roboticsandautomationnews.com/2026/09/27/skylark-labs-robots-keep-learning-after-deployment/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: de371beb09d40989fe77e513c7aec596dec2eae2dba0e6d72cd0baec08ce24a9

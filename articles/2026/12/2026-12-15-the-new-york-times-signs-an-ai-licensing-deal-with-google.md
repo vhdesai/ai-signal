@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: The Verge
 url_original: https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
 url_canonical: https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 65a07d1000de37c4cc18ee7597c9356372b834f72b2bd8f4b25033f625a57cd1

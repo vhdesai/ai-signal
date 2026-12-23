@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: BBC via Yahoo
 url_original: https://www.yahoo.com/news/world/articles/dangerous-ai-incident-could-weeks-075818484.html
 url_canonical: https://www.yahoo.com/news/world/articles/dangerous-ai-incident-could-weeks-075818484.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: e2f07dfe1bdc145e816f198c64fc5d940b3bcba86a6b32458415fcda8d71f49f

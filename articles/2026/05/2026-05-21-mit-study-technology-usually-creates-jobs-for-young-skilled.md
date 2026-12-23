@@ -6,7 +6,7 @@ date: '2026-05-21'
 source: MIT News  · Massachusetts Institute of Technology
 url_original: https://news.mit.edu/topic/artificial-intelligence2
 url_canonical: https://news.mit.edu/topic/artificial-intelligence2
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: b95bf60385c9cb7ce63f83cd527cd83b01691a73ddce8fce22163aad0b9481ae

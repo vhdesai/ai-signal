@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/openai-texas-data-centers-fracking-family-land/
 url_canonical: https://cryptobriefing.com/openai-texas-data-centers-fracking-family-land/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: 27ba081c81da906aa65db5c796441e457e79d32cfc5d225785f8938f4f273639

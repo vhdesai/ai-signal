@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: The Guardian
 url_original: https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence
 url_canonical: https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: efadf87afc1aa03e5a754a54cd7cfe03a80b1f15ce9eb60825a39677bed1930f

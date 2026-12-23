@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: Pandaily
 url_original: https://pandaily.com/capcut-tencent-kuaishou-race-to-build-ai-tools-for-interactive-film-games/
 url_canonical: https://pandaily.com/capcut-tencent-kuaishou-race-to-build-ai-tools-for-interactive-film-games/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: fb81596fb3256cd7a21fa3113e3cf9f7966ee691a45e3779cc4c0b21f5672b67

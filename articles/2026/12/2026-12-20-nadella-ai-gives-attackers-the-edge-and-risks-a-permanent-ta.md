@@ -6,7 +6,7 @@ date: '2026-12-20'
 source: The Decoder
 url_original: https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/
 url_canonical: https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: 216f47159344c72eda7714518919812f8dcd3f646e2920f6b6d8ffa72626b737
@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-20-nadella-warns-ai-risks-a-permanent-tax-on-cyber-defense-and
 - 2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen
+- 2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber
 - 2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax
 - 2026-12-06-satya-nadella-the-next-ai-contest-is-the-cost-to-outcome-fro
 embedding_id: 2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta
@@ -37,5 +38,5 @@ In a LinkedIn post, Satya Nadella said he sees JPMorgan CEO Jamie Dimon's point 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-20-nadella-warns-ai-risks-a-permanent-tax-on-cyber-defense-and]] · [[2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen]] · [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax]] · [[2026-12-06-satya-nadella-the-next-ai-contest-is-the-cost-to-outcome-fro]]
+**Related:** [[2026-12-20-nadella-warns-ai-risks-a-permanent-tax-on-cyber-defense-and]] · [[2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen]] · [[2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber]] · [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax]] · [[2026-12-06-satya-nadella-the-next-ai-contest-is-the-cost-to-outcome-fro]]
 <!-- graph:end -->

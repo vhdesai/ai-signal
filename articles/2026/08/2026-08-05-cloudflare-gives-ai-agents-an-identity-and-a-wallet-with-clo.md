@@ -5,7 +5,7 @@ date: '2026-08-05'
 source: Analytics Insight · Read article →
 url_original: https://www.analyticsinsight.net/press-release/cloudflare-gives-ai-agents-an-identity-and-a-wallet
 url_canonical: https://www.analyticsinsight.net/press-release/cloudflare-gives-ai-agents-an-identity-and-a-wallet
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 80d9d82266caf13bf9c81f6434e06c577563cfe9ad7eeb1e73d638355c54cd68

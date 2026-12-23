@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: 24/7 Wall St. / Global Times / Trending Topics
 url_original: https://247wallst.com/technology-3/2026/10/15/apple-is-reportedly-bringing-ai-to-china-in-december-but-not-the-new-siri/
 url_canonical: https://247wallst.com/technology-3/2026/10/15/apple-is-reportedly-bringing-ai-to-china-in-december-but-not-the-new-siri/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 68eeb5c1702cb319f75962c9eb70ba61e788da8f9155fdf06fa266626a9ae701

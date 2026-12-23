@@ -5,7 +5,7 @@ date: '2026-10-24'
 source: Business Insider
 url_original: https://news.google.com/rss/articles/CBMinwFBVV95cUxPdFNlVTU0NE5fRWsybExVMTkyaU1jUXJENk9LTWM4WjRuSWk0ZkhZOXdDWEl2LW1FaU90V01MWXA2TERsRUVYVU02NzA3SU5Rb0ZUTWp0aUR2RjczTFFra1dkNzBvVUNhSVRLdXBCYXhtOF9lR1c5dGYxNW1MQ05FNEJsUE52WVNmUlkwMG90SmJHd19kdURBcC1pWTdiUDA?oc=5
 url_canonical: https://news.google.com/rss/articles/CBMinwFBVV95cUxPdFNlVTU0NE5fRWsybExVMTkyaU1jUXJENk9LTWM4WjRuSWk0ZkhZOXdDWEl2LW1FaU90V01MWXA2TERsRUVYVU02NzA3SU5Rb0ZUTWp0aUR2RjczTFFra1dkNzBvVUNhSVRLdXBCYXhtOF9lR1c5dGYxNW1MQ05FNEJsUE52WVNmUlkwMG90SmJHd19kdURBcC1pWTdiUDA?oc=5
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-24_064722_Inbox_ClawPilot - Daily AI News Digest
   - October 24, 2026.md
 content_hash: 96f74ea93f0c4b2e5ee5cccb3fa9f550048a95a7cbb6a65097ce52c6701681b5

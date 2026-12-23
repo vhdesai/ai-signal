@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: York Post
 url_original: https://nypost.com/2026/10/18/business/ai-company-databricks-doubling-footprint-at-5-bryant-park/
 url_canonical: https://nypost.com/2026/10/18/business/ai-company-databricks-doubling-footprint-at-5-bryant-park/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: 296cf212777c3dfc0b2beedc6c5675af6d42d0900c756abf9c7542fb6f11ffb1

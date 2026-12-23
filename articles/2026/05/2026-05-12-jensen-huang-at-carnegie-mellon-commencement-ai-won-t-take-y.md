@@ -6,7 +6,7 @@ date: '2026-05-12'
 source: Entrepreneur
 url_original: https://www.entrepreneur.com/business-news/nvidia-ceo-jensen-huang-ai-jobs-message-for-graduates-commencement-speech
 url_canonical: https://www.entrepreneur.com/business-news/nvidia-ceo-jensen-huang-ai-jobs-message-for-graduates-commencement-speech
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 4265f7db3dfddbf01f719775dc519db11ee33d2276d46ea6fd32d7a922a83f9c

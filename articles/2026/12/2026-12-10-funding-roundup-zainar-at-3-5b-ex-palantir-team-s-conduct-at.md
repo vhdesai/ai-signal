@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/zainar-raises-190-million-3-140000852.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/zainar-raises-190-million-3-140000852.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: ec0094b455c6013d0fb25f3e2d83244e623fe38fdebe54f3642edb91a6a54a5d

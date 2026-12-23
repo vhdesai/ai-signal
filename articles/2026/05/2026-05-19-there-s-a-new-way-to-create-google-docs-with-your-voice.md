@@ -5,7 +5,7 @@ date: '2026-05-19'
 source: The Wall Street Journal · Read article
 url_original: https://www.wsj.com/tech/personal-tech/google-docs-live-test-e4473e07
 url_canonical: https://www.wsj.com/tech/personal-tech/google-docs-live-test-e4473e07
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: e2032d9e8ca104381c75c9f6923f2fad7f092f80156615a5ae6ec35d4d8cd7f7

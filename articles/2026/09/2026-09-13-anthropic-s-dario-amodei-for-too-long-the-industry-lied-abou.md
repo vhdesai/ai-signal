@@ -6,7 +6,7 @@ date: '2026-09-13'
 source: CBS News
 url_original: https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-ai-risks-industry-lied
 url_canonical: https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-ai-risks-industry-lied
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-13_064755_Inbox_ClawPilot - Daily AI News Digest
   - September 13, 2026.md
 content_hash: 3dcb529fa42c51d429f6f80b63803121a119f8e73ec9e7080847cf19d1a3d7e0

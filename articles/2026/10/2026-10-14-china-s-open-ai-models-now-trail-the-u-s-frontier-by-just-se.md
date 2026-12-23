@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Startup Fortune
 url_original: https://startupfortune.com/chinas-open-ai-models-now-trail-the-us-frontier-by-just-seven-months/
 url_canonical: https://startupfortune.com/chinas-open-ai-models-now-trail-the-us-frontier-by-just-seven-months/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 4ea7b4a5ad892e2c3256f1932331b22358e998b29cd93c6728c3786df29d12f6

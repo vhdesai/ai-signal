@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/anthropic-auto-model-router-claude-enterprise/
 url_canonical: https://cryptobriefing.com/anthropic-auto-model-router-claude-enterprise/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: ab86a73479279674bce3c7769606d4e647eca758516c36cbcbfcffc27b2e6754

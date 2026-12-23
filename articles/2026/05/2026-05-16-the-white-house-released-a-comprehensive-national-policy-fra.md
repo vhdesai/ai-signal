@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-04-01-the-trump-administration-released-a-comprehensive-national-a
 - 2026-06-11-white-house-ties-state-ai-law-preemption-to-kids-safety-cong
 - 2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio
+- 2026-12-22-white-house-ai-task-force-says-existing-federal-laws-already
 - 2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un
-- 2026-04-13-white-house-national-ai-policy-framework-moves-into-implemen
 embedding_id: 2026-05-16-the-white-house-released-a-comprehensive-national-policy-fra
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The White House released a comprehensive National Policy Framework for AI in Mar
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-04-01-the-trump-administration-released-a-comprehensive-national-a]] · [[2026-06-11-white-house-ties-state-ai-law-preemption-to-kids-safety-cong]] · [[2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio]] · [[2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un]] · [[2026-04-13-white-house-national-ai-policy-framework-moves-into-implemen]]
+**Related:** [[2026-04-01-the-trump-administration-released-a-comprehensive-national-a]] · [[2026-06-11-white-house-ties-state-ai-law-preemption-to-kids-safety-cong]] · [[2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio]] · [[2026-12-22-white-house-ai-task-force-says-existing-federal-laws-already]] · [[2026-09-10-california-enacts-adam-s-law-and-bans-addictive-feeds-for-un]]
 <!-- graph:end -->

@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: The Next Web
 url_original: https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins
 url_canonical: https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: a6f60382a0751b49aa238cd6ad74bb50132e5467edc759e2688459a176d50d3b

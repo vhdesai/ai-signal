@@ -6,7 +6,7 @@ date: '2026-12-19'
 source: Axios via Yahoo
 url_original: https://www.yahoo.com/news/us/articles/ai-chernobyl-inside-safety-brain-150551852.html
 url_canonical: https://www.yahoo.com/news/us/articles/ai-chernobyl-inside-safety-brain-150551852.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-20_065012_Inbox_ClawPilot - Daily AI News Digest
   - December 20, 2026.md
 content_hash: 3abf12ab81dec387039aefe29ab150e9306feb5d8a99e6315ede89d38435677a

@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: AD HOC News / Yahoo Finance
 url_original: https://finance.yahoo.com/news/palantir-technologies-pltr-up-wall-street-upgrades-sovereign-ai-partnership-041500000.html
 url_canonical: https://finance.yahoo.com/news/palantir-technologies-pltr-up-wall-street-upgrades-sovereign-ai-partnership-041500000.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 38b04a94356ebb65340788ad0352662c6159df51bb9072e236f5b9b2770b495f

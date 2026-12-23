@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-28-meta-s-muse-agent-draws-privacy-and-access-backlash-on-multi
 - 2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine
-- 2026-12-14-florida-subpoenas-meta-over-its-muse-ai-agent-s-access-to-pe
-- 2026-09-20-amazon-cuts-off-meta-s-muse-agent-from-shopping-on-amazon-co
-- 2026-10-05-meta-muse-privacy-concerns-extend-to-non-users
+- 2026-12-21-meta-s-muse-network-lets-personal-ai-agents-coordinate-with
+- 2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate
+- 2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages
 embedding_id: 2026-09-30-meta-disputes-report-that-its-muse-agent-read-private-messag
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Meta disputes allegations that Muse accessed private Messages without permission
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-28-meta-s-muse-agent-draws-privacy-and-access-backlash-on-multi]] · [[2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine]] · [[2026-12-14-florida-subpoenas-meta-over-its-muse-ai-agent-s-access-to-pe]] · [[2026-09-20-amazon-cuts-off-meta-s-muse-agent-from-shopping-on-amazon-co]] · [[2026-10-05-meta-muse-privacy-concerns-extend-to-non-users]]
+**Related:** [[2026-09-28-meta-s-muse-agent-draws-privacy-and-access-backlash-on-multi]] · [[2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine]] · [[2026-12-21-meta-s-muse-network-lets-personal-ai-agents-coordinate-with]] · [[2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate]] · [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages]]
 <!-- graph:end -->

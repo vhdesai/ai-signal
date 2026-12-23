@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: Indian Express / Rising Kashmir / Asia Research News
 url_original: https://indianexpress.com/article/education/stanford-elsevier-worlds-top-2-scientists-list-2026-10345678/
 url_canonical: https://indianexpress.com/article/education/stanford-elsevier-worlds-top-2-scientists-list-2026-10345678/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 373f1d65e78484d34426bf9120220282f434d5a893c49d7dacea6e1f97c64a48

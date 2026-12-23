@@ -5,7 +5,7 @@ date: '2026-05-11'
 source: 🔗 OpenAI Blog  · 🏢 OpenAI
 url_original: https://openai.com/index/openai-campus-network-student-club-interest-form/
 url_canonical: https://openai.com/index/openai-campus-network-student-club-interest-form/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: 782b132e82cfeb488d463b5e9e8c27ff4234bc8eb32875d35f1e66e8c64fd432

@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: MIT News
 url_original: https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210
 url_canonical: https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: ded1d2c8237f0414fe8b8718f7ab6a3b841e8d740e336f9b656887f5eda86752

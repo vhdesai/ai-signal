@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: CBS News Atlanta
 url_original: https://www.cbsnews.com/atlanta/news/georgia-takes-unemployment-claims-portal-offline-after-reports-of-cyberattacks-in-other-states/
 url_canonical: https://www.cbsnews.com/atlanta/news/georgia-takes-unemployment-claims-portal-offline-after-reports-of-cyberattacks-in-other-states/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 7916147d0d17d13ed44ac5d4ac4b1d7ff10091d188cdad65d4854b7bdcf7244e

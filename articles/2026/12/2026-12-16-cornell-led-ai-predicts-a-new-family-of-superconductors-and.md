@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: XenoSpectrum
 url_original: https://xenospectrum.com/en/ai-predicts-ptpb3bi-superconductivity/
 url_canonical: https://xenospectrum.com/en/ai-predicts-ptpb3bi-superconductivity/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: ccd7c1fbf9962317ec7c995140e62aa68b16cfe9edeae41082b0c15ca10d3483

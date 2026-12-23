@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: ABC News / Quartz / The Tech Buzz
 url_original: https://abcnews.go.com/Technology/video/anthropic-warns-ai-models-copy-small-devices-000000000
 url_canonical: https://abcnews.go.com/Technology/video/anthropic-warns-ai-models-copy-small-devices-000000000
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: 75c7513fc65c9169bb964cc5c3c003befc65e3c4287da03b3c8c2eb1612e527b

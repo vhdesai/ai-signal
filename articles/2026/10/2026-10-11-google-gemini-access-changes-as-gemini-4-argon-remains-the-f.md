@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: Google / The News International
 url_original: https://blog.google/technology/google-deepmind/gemini-4-argon/
 url_canonical: https://blog.google/technology/google-deepmind/gemini-4-argon/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 051088ab8ca28aa237ce8b670a124bcf4ef189666d428271c2502160db754e88

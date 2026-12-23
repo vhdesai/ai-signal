@@ -5,7 +5,7 @@ date: '2026-05-27'
 source: Bloomberg
 url_original: https://www.bloomberg.com/news/articles/2026-05-27/bytedance-weighs-capex-of-as-much-as-70-billion-in-ai-push
 url_canonical: https://www.bloomberg.com/news/articles/2026-05-27/bytedance-weighs-capex-of-as-much-as-70-billion-in-ai-push
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: 1c42b42f5056fce831566875f5f8f2de3314ff811e3107d5992c1124dec7fca0

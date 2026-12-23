@@ -6,7 +6,7 @@ date: '2026-09-28'
 source: Open Source For You / Pandaily / Techzine
 url_original: https://www.opensourceforu.com/2026/09/huawei-open-sources-openpangu-2-0-ai-stack/
 url_canonical: https://www.opensourceforu.com/2026/09/huawei-open-sources-openpangu-2-0-ai-stack/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 05272498b3c89872bb341731e8d6c2b3b8a9d487f25e3a09ecc3113fe2547909

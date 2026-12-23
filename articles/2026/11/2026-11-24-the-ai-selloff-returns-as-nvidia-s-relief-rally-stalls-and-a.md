@@ -29,9 +29,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8
 - 2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi
+- 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 - 2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen
 - 2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie
-- 2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade
 embedding_id: 2026-11-24-the-ai-selloff-returns-as-nvidia-s-relief-rally-stalls-and-a
 event_name: ''
 ---
@@ -45,5 +45,5 @@ Nvidia fell 5.9% on Tuesday, leaving it more than 10% below where it traded befo
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen]] · [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie]] · [[2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade]]
+**Related:** [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]] · [[2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen]] · [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie]]
 <!-- graph:end -->

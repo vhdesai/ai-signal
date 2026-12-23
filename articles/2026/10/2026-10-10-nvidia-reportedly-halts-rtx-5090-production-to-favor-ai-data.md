@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: Tom’s Hardware / VideoCardz
 url_original: https://www.tomshardware.com/pc-components/gpus/nvidia-reportedly-halts-geforce-rtx-5090-production-ai-data-center-professional-gpus
 url_canonical: https://www.tomshardware.com/pc-components/gpus/nvidia-reportedly-halts-geforce-rtx-5090-production-ai-data-center-professional-gpus
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: b1fb18a1d77f8362d6e1b78a2d17a8997334074b78141eb8092127a2c0d5123c

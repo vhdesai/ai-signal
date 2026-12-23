@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Google / The Next Web
 url_original: https://blog.google/technology/ai/european-scientific-discovery-advanced-ai-compute-frontier-models/
 url_canonical: https://blog.google/technology/ai/european-scientific-discovery-advanced-ai-compute-frontier-models/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 49b79cc3650594e33208108f9e0dafb88550fa8e17c5b6e87362db790d4a11e2

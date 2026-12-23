@@ -5,7 +5,7 @@ date: '2026-05-10'
 source: 🔗 DAIR.AI via LinkedIn  · 🏛 DAIR.AI Research Weekly
 url_original: https://www.linkedin.com/pulse/top-ai-papers-week-dair-ai-z7dke/
 url_canonical: https://www.linkedin.com/pulse/top-ai-papers-week-dair-ai-z7dke/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: 3404fd7aab9f897a70c8b85ef477dcfb6ac3cf56ed744f6facb20e4195a3b504

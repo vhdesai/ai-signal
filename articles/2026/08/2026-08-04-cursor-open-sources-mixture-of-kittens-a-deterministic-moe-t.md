@@ -5,7 +5,7 @@ date: '2026-08-04'
 source: MarkTechPost · Read article →
 url_original: https://www.marktechpost.com/2026/08/04/cursor-open-sources-mixture-of-kittens-mok-a-deterministic-moe-training-megakernel-for-gb300-nvl72-racks/
 url_canonical: https://www.marktechpost.com/2026/08/04/cursor-open-sources-mixture-of-kittens-mok-a-deterministic-moe-training-megakernel-for-gb300-nvl72-racks/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: d0e36ae7126c9fa74024bb630c528fd5487d07d3401c07bbea6098afb5a6bcc4

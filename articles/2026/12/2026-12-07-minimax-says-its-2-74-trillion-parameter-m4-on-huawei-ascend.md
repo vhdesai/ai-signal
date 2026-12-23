@@ -6,7 +6,7 @@ date: '2026-12-07'
 source: Caixin Global
 url_original: https://www.caixinglobal.com/2026-12-07/minimax-designs-new-ai-model-around-chinas-computing-constraints-102512925.html
 url_canonical: https://www.caixinglobal.com/2026-12-07/minimax-designs-new-ai-model-around-chinas-computing-constraints-102512925.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 46155b113a45a68a2acba3fe6d0a9ba07d602788784d00c029c80c8ede2b19d3

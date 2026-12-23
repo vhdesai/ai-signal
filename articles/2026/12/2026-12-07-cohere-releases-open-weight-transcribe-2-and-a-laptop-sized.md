@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/
 url_canonical: https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: f60e92347ac1ca6729cd9498871b732383c9bff63aaba7202c3c124a9b104896

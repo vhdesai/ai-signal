@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-12-14-wall-street-starts-covering-anthropic-bullishly-as-a-303-mil
 - 2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g
 - 2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda
-- 2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie
+- 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 embedding_id: 2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b
 event_name: ''
 ---
@@ -42,5 +42,5 @@ At least 20 Wall Street firms initiated coverage of Anthropic on Monday, all bul
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-14-wall-street-starts-covering-anthropic-bullishly-as-a-303-mil]] · [[2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g]] · [[2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda]] · [[2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie]]
+**Related:** [[2026-12-14-wall-street-starts-covering-anthropic-bullishly-as-a-303-mil]] · [[2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g]] · [[2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda]] · [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]]
 <!-- graph:end -->

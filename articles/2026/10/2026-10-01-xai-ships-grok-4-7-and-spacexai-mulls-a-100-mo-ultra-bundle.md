@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: Basenor / India Today / Digital Today
 url_original: https://basenor.com/grok-4-7-whats-new
 url_canonical: https://basenor.com/grok-4-7-whats-new
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: c5e4fe4bdd14ba6d42388bba2d7736d4f2ef770a5ced0bf420d91fc042013a60

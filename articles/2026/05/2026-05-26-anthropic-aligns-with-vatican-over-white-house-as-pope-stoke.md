@@ -5,7 +5,7 @@ date: '2026-05-26'
 source: The Washington Post
 url_original: https://www.washingtonpost.com/
 url_canonical: https://www.washingtonpost.com/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 23d5ae6b5cbd2c9307135e02299161a0b6f13634d3f4bb245a8a20a7ac78aac7

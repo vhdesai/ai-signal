@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: Reuters
 url_original: https://www.reuters.com/technology/nyc-comptroller-levine-urges-anthropic-pause-us-ipo-2026-10-15/
 url_canonical: https://www.reuters.com/technology/nyc-comptroller-levine-urges-anthropic-pause-us-ipo-2026-10-15/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 37854f7ca59866d94b07dc0921da6007990453bcc8866be25684d0858247f88f

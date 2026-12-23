@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: The Washington Post
 url_original: https://www.msn.com/en-us/technology/tech-companies/senators-will-call-on-lutnick-to-launch-nvidia-chip-export-crackdown/ar-AA2jvPCT
 url_canonical: https://www.msn.com/en-us/technology/tech-companies/senators-will-call-on-lutnick-to-launch-nvidia-chip-export-crackdown/ar-AA2jvPCT
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: d81c3a03ab29b0299d14e89009acd4ef61c58a074c6244fc9c33882697548a8c

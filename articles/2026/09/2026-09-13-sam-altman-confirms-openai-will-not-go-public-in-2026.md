@@ -5,7 +5,7 @@ date: '2026-09-13'
 source: Yahoo Finance / Fortune
 url_original: https://finance.yahoo.com/news/altman-tells-fortune-openai-will-not-go-public-2026
 url_canonical: https://finance.yahoo.com/news/altman-tells-fortune-openai-will-not-go-public-2026
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-13_064755_Inbox_ClawPilot - Daily AI News Digest
   - September 13, 2026.md
 content_hash: b826a3aab63b09f760fc847d9bcc3dc0d083b0540675f4086554c125e6ca68ba

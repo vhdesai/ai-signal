@@ -10,7 +10,7 @@ date: '2026-12-06'
 source: ABC News
 url_original: https://www.msn.com/en-us/news/other/blanche-justice-dept-has-absolutely-no-evidence-huang-nvidia-committed-crime/ar-AA2iYbIY
 url_canonical: https://www.msn.com/en-us/news/other/blanche-justice-dept-has-absolutely-no-evidence-huang-nvidia-committed-crime/ar-AA2iYbIY
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-06_065425_Inbox_ClawPilot - Daily AI News Digest
   - December 6, 2026.md
 content_hash: 99a1811ba91bd3f65c05caeae8aab1ee6146aab5ede8be1f719d550c9167c78f

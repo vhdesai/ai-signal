@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Quantum Zeitgeist / Princeton
 url_original: https://quantumzeitgeist.com/princeton-lab-finds-faster-way-to-design-quantum-materials-with-chemistry/
 url_canonical: https://quantumzeitgeist.com/princeton-lab-finds-faster-way-to-design-quantum-materials-with-chemistry/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 644911c66764069dee3bf8bc13294ee322917624e9b51e94bc8ebc866d9b9610

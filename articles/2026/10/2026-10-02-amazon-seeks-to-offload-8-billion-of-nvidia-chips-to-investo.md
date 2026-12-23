@@ -5,7 +5,7 @@ date: '2026-10-02'
 source: Reuters / Financial Times / Bloomberg
 url_original: https://www.reuters.com/technology/amazon-offload-8-billion-nvidia-chips-investors
 url_canonical: https://www.reuters.com/technology/amazon-offload-8-billion-nvidia-chips-investors
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: 11d9d81a859b3d32c5652a1bef0dcff0854405a382df8841b81850af46b6999a

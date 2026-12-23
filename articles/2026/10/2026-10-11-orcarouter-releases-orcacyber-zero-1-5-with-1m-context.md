@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/11/orcarouter-releases-orcacyber-zero-1-5-cybersecurity-model-with-1m-context/
 url_canonical: https://www.marktechpost.com/2026/10/11/orcarouter-releases-orcacyber-zero-1-5-cybersecurity-model-with-1m-context/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: eb924afe6c5342446b960991cc001cece17af89a590a7872e6126b1905b7520f

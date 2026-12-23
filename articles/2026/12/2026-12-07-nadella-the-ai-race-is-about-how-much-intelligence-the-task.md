@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/markets/stocks/articles/satya-nadella-says-now-much-095022913.html
 url_canonical: https://finance.yahoo.com/markets/stocks/articles/satya-nadella-says-now-much-095022913.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 19d00d9414d843a7e286db4999e31a0977d5712218f4b42e24ab50a1c9693836

@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: Industrial Technology Research Institute
 url_original: https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=18&SiteID=1&MmmID=1036223405425775168&MGID=113101510381807253
 url_canonical: https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=18&SiteID=1&MmmID=1036223405425775168&MGID=113101510381807253
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 231e9139eadea83112efdbc45a0cdbba9edc6ce9356c5b5320b1a36c111f2138

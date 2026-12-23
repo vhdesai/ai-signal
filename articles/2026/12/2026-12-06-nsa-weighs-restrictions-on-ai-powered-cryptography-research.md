@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o
 - 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet
 - 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
-- 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
+- 2026-12-21-meta-sets-end-2027-deadline-for-post-quantum-migration-citin
 embedding_id: 2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Reuters reports the NSA is considering security clearances for sensitive cryptog
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]]
+**Related:** [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-21-meta-sets-end-2027-deadline-for-post-quantum-migration-citin]]
 <!-- graph:end -->

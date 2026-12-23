@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: Fox News
 url_original: https://www.foxnews.com/live-news/ai-news-models-safety-anthropic-12-14-26
 url_canonical: https://www.foxnews.com/live-news/ai-news-models-safety-anthropic-12-14-26
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: a36be9ab41ddf4df0a9ba325f171d291cf6cd221ca9d21aebba628b80ae1f3eb

@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: Tech in Asia
 url_original: https://www.techinasia.com/news/huaweis-ascend-ai-shipments-exceed-1-million-2026
 url_canonical: https://www.techinasia.com/news/huaweis-ascend-ai-shipments-exceed-1-million-2026
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 39971e2fd0cd5d6d09f57d0c94a8682b2fa9cb610dcad41bfd7efccddaaa4fdd

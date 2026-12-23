@@ -5,7 +5,7 @@ date: '2026-05-05'
 source: VentureBeat
 url_original: https://venturebeat.com/technology/openai-turns-its-sold-out-gpt-5-5-party-into-a-monthlong-codex-giveaway-for-8-000-developers
 url_canonical: https://venturebeat.com/technology/openai-turns-its-sold-out-gpt-5-5-party-into-a-monthlong-codex-giveaway-for-8-000-developers
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-05_080124_Inbox_Daily AI News Digest – May 5, 2026.md
 content_hash: 1ef16748397d4805c917708ce1fcaf970644e2c7fa70a45856597b7e1bb0a7ee
 normalized_title_hash: 0372c33e20950b1a

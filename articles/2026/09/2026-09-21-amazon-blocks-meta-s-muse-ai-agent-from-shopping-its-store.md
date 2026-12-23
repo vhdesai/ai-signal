@@ -5,7 +5,7 @@ date: '2026-09-21'
 source: PCMag
 url_original: https://www.pcmag.com/news/amazon-blocks-metas-new-ai-agent-from-shopping-its-store
 url_canonical: https://www.pcmag.com/news/amazon-blocks-metas-new-ai-agent-from-shopping-its-store
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-21_064816_Inbox_ClawPilot - Daily AI News Digest
   - September 21, 2026.md
 content_hash: f6f08d83a8f6f7ca448596d301e43f6eb29a482088fb78c14b641a2940f6c662

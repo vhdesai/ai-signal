@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: News-Medical
 url_original: https://www.news-medical.net/news/20261214/UC-San-Diego-Health-leads-effort-to-ensure-AI-provides-safe-heart-failure-treatments.aspx
 url_canonical: https://www.news-medical.net/news/20261214/UC-San-Diego-Health-leads-effort-to-ensure-AI-provides-safe-heart-failure-treatments.aspx
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: f5a10b61fba2728912ee3c76f120a2dc8c134bca4c405e4e48ad368a9719d905

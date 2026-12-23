@@ -5,7 +5,7 @@ date: '2026-09-23'
 source: TechRepublic
 url_original: https://www.techrepublic.com/article/news-alibaba-zhenwu-v900-qwen-10-trillion-parameters/
 url_canonical: https://www.techrepublic.com/article/news-alibaba-zhenwu-v900-qwen-10-trillion-parameters/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-23_064817_Inbox_ClawPilot - Daily AI News Digest
   - September 23, 2026.md
 content_hash: 4129d6336e36d8b464ac367147696fbeb7cd60b51bb51b4c2e0e2df160cbddf0

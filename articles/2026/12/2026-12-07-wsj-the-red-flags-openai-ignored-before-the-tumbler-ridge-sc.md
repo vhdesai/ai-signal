@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: The Wall Street Journal
 url_original: https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f
 url_canonical: https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: a6b3a151fe8ec404aa84190852b5e763b3b759b8a607444f4a042ded25d86a73

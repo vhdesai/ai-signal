@@ -5,7 +5,7 @@ date: '2026-04-27'
 source: The AI Track
 url_original: https://theaitrack.com/ai-news-may-2026-in-depth-and-concise/
 url_canonical: https://theaitrack.com/ai-news-may-2026-in-depth-and-concise/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: 8e8b0c1cafa8189d1480394a23eaf9e3c17e6960f70edb586e1a330958063d2f
 normalized_title_hash: 8df73da56f52b8d4

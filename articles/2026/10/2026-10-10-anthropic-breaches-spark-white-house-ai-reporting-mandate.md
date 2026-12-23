@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: Axios
 url_original: https://www.axios.com/2026/10/10/anthropic-breaches-white-house-ai-reporting-mandate
 url_canonical: https://www.axios.com/2026/10/10/anthropic-breaches-white-house-ai-reporting-mandate
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 81574305ca46fd7b7755a536baf01eb0ad1d60adf876ae07cfe3d591cd8c6f49

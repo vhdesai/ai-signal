@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 9a4f7098a14ef2088947a4cd5f37b954268199362f9e015ef9999aceaebf4a99

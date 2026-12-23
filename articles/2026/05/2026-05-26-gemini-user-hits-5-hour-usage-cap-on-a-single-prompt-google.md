@@ -5,7 +5,7 @@ date: '2026-05-26'
 source: Android Authority
 url_original: https://www.androidauthority.com/
 url_canonical: https://www.androidauthority.com/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: ef373cd29383e39063922f23421472bab86793309cff598445acbe6f52937c81

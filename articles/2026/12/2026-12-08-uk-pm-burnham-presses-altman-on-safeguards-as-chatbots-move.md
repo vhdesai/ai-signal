@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/uk-pm-burnham-ai-safety-altman/
 url_canonical: https://cryptobriefing.com/uk-pm-burnham-ai-safety-altman/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: cd5240abc8a6fec1faacce49aafcd1e68faee23cafdfe3f3d508f361dfb545ff

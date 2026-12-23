@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: MIT News
 url_original: https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209
 url_canonical: https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 18644ac19bdd24cfa192fa83911da78f485c834a5db650334d2e4649145b39b1

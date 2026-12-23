@@ -5,7 +5,7 @@ date: '2026-09-20'
 source: BleepingComputer
 url_original: https://www.bleepingcomputer.com/news/security/researchers-escape-openai-codex-sandbox-to-run-commands-on-host/
 url_canonical: https://www.bleepingcomputer.com/news/security/researchers-escape-openai-codex-sandbox-to-run-commands-on-host/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-20_064825_Inbox_ClawPilot - Daily AI News Digest
   - September 20, 2026.md
 content_hash: 63a46fd72958c2ca7407e149cf963296c365e7d2ccb53f53ab77a0f70eada2c3

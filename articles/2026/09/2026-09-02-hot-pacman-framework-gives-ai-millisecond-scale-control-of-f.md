@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-02-princeton-and-pppl-s-pacman-framework-makes-fusion-control-d
 - 2026-05-02-human-guided-ai-system-proposed-to-strengthen-advanced-nucle
+- 2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley
 - 2026-12-09-princeton-plasma-physics-lab-uses-ml-to-unlock-a-decade-of-f
 - 2026-11-09-single-ai-model-simulates-the-behavior-of-many-substances-fr
-- 2026-07-24-mit-researcher-works-to-automate-nuclear-plant-operations
 embedding_id: 2026-09-02-hot-pacman-framework-gives-ai-millisecond-scale-control-of-f
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Princeton University and the DOE's Princeton Plasma Physics Laboratory unveiled 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-02-princeton-and-pppl-s-pacman-framework-makes-fusion-control-d]] · [[2026-05-02-human-guided-ai-system-proposed-to-strengthen-advanced-nucle]] · [[2026-12-09-princeton-plasma-physics-lab-uses-ml-to-unlock-a-decade-of-f]] · [[2026-11-09-single-ai-model-simulates-the-behavior-of-many-substances-fr]] · [[2026-07-24-mit-researcher-works-to-automate-nuclear-plant-operations]]
+**Related:** [[2026-09-02-princeton-and-pppl-s-pacman-framework-makes-fusion-control-d]] · [[2026-05-02-human-guided-ai-system-proposed-to-strengthen-advanced-nucle]] · [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley]] · [[2026-12-09-princeton-plasma-physics-lab-uses-ml-to-unlock-a-decade-of-f]] · [[2026-11-09-single-ai-model-simulates-the-behavior-of-many-substances-fr]]
 <!-- graph:end -->

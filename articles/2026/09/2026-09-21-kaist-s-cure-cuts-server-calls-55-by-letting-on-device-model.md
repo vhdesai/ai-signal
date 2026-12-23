@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-02-gigapath-flash-and-gigatime-flash-toward-population-scale-di
+- 2026-12-21-berkeley-s-population-serving-lets-deployed-llms-keep-learni
 - 2026-09-13-princeton-researcher-proposes-the-recurrent-looped-transform
 - 2026-08-25-liquid-ai-open-sources-pipette-a-reproducible-benchmarking-s
 - 2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod
@@ -37,5 +38,5 @@ A KAIST team led by Prof. Jae-Gil Lee developed CURE (Cumulative Knowledge Reuse
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-02-gigapath-flash-and-gigatime-flash-toward-population-scale-di]] · [[2026-09-13-princeton-researcher-proposes-the-recurrent-looped-transform]] · [[2026-08-25-liquid-ai-open-sources-pipette-a-reproducible-benchmarking-s]] · [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]]
+**Related:** [[2026-09-02-gigapath-flash-and-gigatime-flash-toward-population-scale-di]] · [[2026-12-21-berkeley-s-population-serving-lets-deployed-llms-keep-learni]] · [[2026-09-13-princeton-researcher-proposes-the-recurrent-looped-transform]] · [[2026-08-25-liquid-ai-open-sources-pipette-a-reproducible-benchmarking-s]] · [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]]
 <!-- graph:end -->

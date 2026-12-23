@@ -6,7 +6,7 @@ date: '2026-10-10'
 source: XenoSpectrum / UC San Diego
 url_original: https://xenospectrum.com/toyota-research-institute-uc-san-diego-water-separable-battery-binder/
 url_canonical: https://xenospectrum.com/toyota-research-institute-uc-san-diego-water-separable-battery-binder/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: bafa971a6fe1da6152219b77fc7bcd643809e16afeef3eed85714430b38ec77a

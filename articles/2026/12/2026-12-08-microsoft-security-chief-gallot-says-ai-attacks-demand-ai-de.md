@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 - 2026-06-02-turncoat-ai-agents-emerge-as-the-new-inside-hackers
+- 2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber
 - 2026-08-12-ai-agents-alarming-hacking-skills-create-rush-to-spend-on-cy
-- 2026-12-14-new-ai-hacking-wave-hits-nasa-energy-department-and-80-agenc
 embedding_id: 2026-12-08-microsoft-security-chief-gallot-says-ai-attacks-demand-ai-de
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Speaking at the 10th Annual Wells Fargo TMT Summit, Microsoft security EVP Hayet
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-06-02-turncoat-ai-agents-emerge-as-the-new-inside-hackers]] · [[2026-08-12-ai-agents-alarming-hacking-skills-create-rush-to-spend-on-cy]] · [[2026-12-14-new-ai-hacking-wave-hits-nasa-energy-department-and-80-agenc]]
+**Related:** [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-06-02-turncoat-ai-agents-emerge-as-the-new-inside-hackers]] · [[2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber]] · [[2026-08-12-ai-agents-alarming-hacking-skills-create-rush-to-spend-on-cy]]
 <!-- graph:end -->

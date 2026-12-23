@@ -5,7 +5,7 @@ date: '2026-09-06'
 source: Brief IA
 url_original: https://briefia.com/mistral-raises-3-billion-samsung-nvidia-scaleup-fund
 url_canonical: https://briefia.com/mistral-raises-3-billion-samsung-nvidia-scaleup-fund
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-06_064851_Inbox_ClawPilot - Daily AI News Digest
   - September 6, 2026.md
 content_hash: 1214899e8e0c897d58fa611ac8d5b6ef5677aba2d8d46bfd0baaf86e2660fca7

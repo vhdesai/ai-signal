@@ -5,7 +5,7 @@ date: '2026-09-27'
 source: The Decoder / WSJ
 url_original: https://the-decoder.com/some-anthropic-veterans-are-reportedly-buying-remote-land-in-case-ai-goes-awry/
 url_canonical: https://the-decoder.com/some-anthropic-veterans-are-reportedly-buying-remote-land-in-case-ai-goes-awry/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: 64a1ab1d859b951d02e65df6bf88db75f0368ef483fab3de628d635cad863198

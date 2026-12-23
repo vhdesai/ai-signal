@@ -5,7 +5,7 @@ date: '2026-09-13'
 source: NDTV Profit
 url_original: https://www.ndtvprofit.com/technology/microsoft-announces-grok-rollout-to-copilot-across-office-365-apps-in-multi-model-push
 url_canonical: https://www.ndtvprofit.com/technology/microsoft-announces-grok-rollout-to-copilot-across-office-365-apps-in-multi-model-push
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-13_064755_Inbox_ClawPilot - Daily AI News Digest
   - September 13, 2026.md
 content_hash: de768c99a5f0536c7091ac65bfcb7c48d41a4c5825f33cd072fb4cf9718300cb

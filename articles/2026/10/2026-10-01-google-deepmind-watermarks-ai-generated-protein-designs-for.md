@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: Analytics India Magazine / Times of India
 url_original: https://analyticsindiamag.com/deepmind-protein-watermarking-bio-security
 url_canonical: https://analyticsindiamag.com/deepmind-protein-watermarking-bio-security
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 5effac8edb049558e1f7882880177965ed72b0dd29103845f402760e008a0804

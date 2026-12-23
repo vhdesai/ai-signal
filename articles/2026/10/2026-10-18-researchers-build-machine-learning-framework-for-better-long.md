@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: KXAN Austin
 url_original: https://www.kxan.com/news/researchers-create-machine-learning-framework-for-better-long-range-forecasts/
 url_canonical: https://www.kxan.com/news/researchers-create-machine-learning-framework-for-better-long-range-forecasts/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: c4496c5035340456b98b6c08716a4089bb43a680490779c5cbc8ab6af70b4b59

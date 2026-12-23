@@ -6,7 +6,7 @@ date: '2026-09-20'
 source: CBS News
 url_original: https://www.cbsnews.com/news/nvidia-jensen-huang-ai-extinction-doomsday-narratives/
 url_canonical: https://www.cbsnews.com/news/nvidia-jensen-huang-ai-extinction-doomsday-narratives/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-20_064825_Inbox_ClawPilot - Daily AI News Digest
   - September 20, 2026.md
 content_hash: 1441abba8320696fe07486172561de77825d54598d18832d902383e723ade99f

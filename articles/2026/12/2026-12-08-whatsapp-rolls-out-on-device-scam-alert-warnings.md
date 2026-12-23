@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: MacRumors
 url_original: https://www.macrumors.com/2026/12/08/whatsapp-rolls-out-scam-alert-on-device/
 url_canonical: https://www.macrumors.com/2026/12/08/whatsapp-rolls-out-scam-alert-on-device/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: a83bc15ab00e4667800e5431718f9f8153a0b5c14223579f40dc45938ad5267a

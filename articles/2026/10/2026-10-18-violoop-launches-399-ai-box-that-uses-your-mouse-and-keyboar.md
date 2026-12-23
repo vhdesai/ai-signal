@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: Pasquale Pillitteri
 url_original: https://pasqualepillitteri.com/violoop-the-ai-box-that-uses-your-mouse-and-keyboard-launches-at-399/
 url_canonical: https://pasqualepillitteri.com/violoop-the-ai-box-that-uses-your-mouse-and-keyboard-launches-at-399/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: 8eddfd29cccd4d4e3f3a53385b4babc660c2710c2375300c7f6987d05c3b1f84

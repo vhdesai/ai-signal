@@ -6,7 +6,7 @@ date: '2026-09-13'
 source: Firstpost
 url_original: https://www.firstpost.com/tech/google-deepmind-researcher-quits-ai-safety-team-raises-alarm-over-risks-of-rampant-ai-development
 url_canonical: https://www.firstpost.com/tech/google-deepmind-researcher-quits-ai-safety-team-raises-alarm-over-risks-of-rampant-ai-development
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-13_064755_Inbox_ClawPilot - Daily AI News Digest
   - September 13, 2026.md
 content_hash: d6ee082607a09a0bc82e8bfc3239c2fc58cf93d1bcfe303a0e5712cb48d96b3b

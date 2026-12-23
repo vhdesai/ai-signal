@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: Business Standard
 url_original: https://www.business-standard.com/world-news/ai-bust-fears-grab-xi-s-attention-as-china-braces-for-us-spending-fallout-126121300328_1.html
 url_canonical: https://www.business-standard.com/world-news/ai-bust-fears-grab-xi-s-attention-as-china-braces-for-us-spending-fallout-126121300328_1.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: b7c7deaaa3fff976b47a287628fa3f7fcd63b1ebb47725b89e9db36bb5dc3df2

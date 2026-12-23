@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 97529d2768bd43ba396207008a5c5d6b013cdc54dcbba1392f7e1fe756170330

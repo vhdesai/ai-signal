@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: LavX News
 url_original: https://news.lavx.hu/article/ai2-releases-vernier-an-open-ai-model-that-downscales-weather-forecasts-to-100-meter-resolution
 url_canonical: https://news.lavx.hu/article/ai2-releases-vernier-an-open-ai-model-that-downscales-weather-forecasts-to-100-meter-resolution
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 5fa2ee1d4455d08bf36d4dacd8c25ef1373a715a145d9d095e2d72488da8f3a9

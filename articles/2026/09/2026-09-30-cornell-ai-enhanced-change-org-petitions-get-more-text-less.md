@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Cornell Chronicle
 url_original: https://news.cornell.edu/stories/2026/09/ai-enhanced-petitions-change-org
 url_canonical: https://news.cornell.edu/stories/2026/09/ai-enhanced-petitions-change-org
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 3d683f5c15f111de2a035ab448dfd617ff14ada8b93af27ce15c4d627cc2c69d

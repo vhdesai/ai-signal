@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: CNBC / Quartz
 url_original: https://www.cnbc.com/2026/10/15/nvidia-ceo-jensen-huang-urges-us-china-dialogue-on-potentially-dangerous-ai.html
 url_canonical: https://www.cnbc.com/2026/10/15/nvidia-ceo-jensen-huang-urges-us-china-dialogue-on-potentially-dangerous-ai.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 70e098a6ee1aab870d97b2317e5fcfe233e126a7478b682c88eb56ce2d2684a9

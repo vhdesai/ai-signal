@@ -29,6 +29,7 @@ related_article_ids:
 - 2026-09-28-anthropic-ships-claude-sonnet-5-5-at-unchanged-pricing
 - 2026-08-10-anthropic-makes-claude-sonnet-5-introductory-pricing-permane
 - 2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-at-unchanged-pri
+- 2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-unchang
 embedding_id: 2026-09-28-anthropic-launches-claude-sonnet-5-5
 event_name: ''
 ---
@@ -42,5 +43,5 @@ The second model in the Claude 5.5 family holds Sonnet 5 pricing at $2/$10 per m
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Google]] · [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-up-to-30-cheaper]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-at-unchanged-pricing]] · [[2026-08-10-anthropic-makes-claude-sonnet-5-introductory-pricing-permane]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-at-unchanged-pri]]
+**Related:** [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-up-to-30-cheaper]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-at-unchanged-pricing]] · [[2026-08-10-anthropic-makes-claude-sonnet-5-introductory-pricing-permane]] · [[2026-09-28-anthropic-ships-claude-sonnet-5-5-30-faster-at-unchanged-pri]] · [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-unchang]]
 <!-- graph:end -->

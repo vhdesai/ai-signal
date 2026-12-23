@@ -1,13 +1,15 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 657
+member_count: 659
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 657 connected article(s).
+> Auto-generated topic hub. 659 connected article(s).
 
+- `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-13b-hugging-face-deal-as-the|Senators press DOJ on Nvidia's ~$13B Hugging Face deal as the EU takes over the merger review]]
+- `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-21` [[2026-12-21-china-vows-resolute-measures-as-the-house-votes-today-on-the|China vows "resolute measures" as the House votes today on the Senate's AI chip curbs]]
 - `2026-12-18` [[2026-12-18-new-u-s-chip-export-rule-stalls-ooredoo-s-indonesian-data-ce|New U.S. chip-export rule stalls Ooredoo's Indonesian data center acquisition]]

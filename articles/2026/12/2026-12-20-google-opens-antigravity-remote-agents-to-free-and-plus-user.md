@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-21-google-opens-antigravity-remote-agents-to-free-tier-users
+- 2026-12-21-google-brings-its-antigravity-coding-agent-app-to-android-an
 - 2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr
 - 2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use
-- 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
-- 2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open
+- 2026-12-21-google-ships-antigravity-mobile-apps-to-start-monitor-and-ap
 embedding_id: 2026-12-20-google-opens-antigravity-remote-agents-to-free-and-plus-user
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Antigravity 2.42.0 extends Remote Agents to free, Plus and Pro-trial users; sinc
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-21-google-opens-antigravity-remote-agents-to-free-tier-users]] · [[2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr]] · [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use]] · [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]] · [[2026-11-13-google-s-teamwork-multi-agent-system-helps-prove-a-long-open]]
+**Related:** [[2026-12-21-google-opens-antigravity-remote-agents-to-free-tier-users]] · [[2026-12-21-google-brings-its-antigravity-coding-agent-app-to-android-an]] · [[2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr]] · [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use]] · [[2026-12-21-google-ships-antigravity-mobile-apps-to-start-monitor-and-ap]]
 <!-- graph:end -->

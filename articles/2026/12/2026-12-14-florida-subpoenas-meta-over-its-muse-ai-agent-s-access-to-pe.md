@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m
+- 2026-12-21-meta-s-muse-network-lets-personal-ai-agents-coordinate-with
+- 2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages
 - 2026-09-30-meta-disputes-report-that-its-muse-agent-read-private-messag
 - 2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine
-- 2026-10-05-meta-muse-privacy-concerns-extend-to-non-users
-- 2026-09-28-meta-s-muse-agent-draws-privacy-and-access-backlash-on-multi
 embedding_id: 2026-12-14-florida-subpoenas-meta-over-its-muse-ai-agent-s-access-to-pe
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Florida Attorney General James Uthmeier subpoenaed Meta after reports that Muse 
 
 **Entities:** [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m]] · [[2026-09-30-meta-disputes-report-that-its-muse-agent-read-private-messag]] · [[2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine]] · [[2026-10-05-meta-muse-privacy-concerns-extend-to-non-users]] · [[2026-09-28-meta-s-muse-agent-draws-privacy-and-access-backlash-on-multi]]
+**Related:** [[2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m]] · [[2026-12-21-meta-s-muse-network-lets-personal-ai-agents-coordinate-with]] · [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages]] · [[2026-09-30-meta-disputes-report-that-its-muse-agent-read-private-messag]] · [[2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine]]
 <!-- graph:end -->

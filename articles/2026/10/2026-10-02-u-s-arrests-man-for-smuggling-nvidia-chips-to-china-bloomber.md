@@ -6,7 +6,7 @@ date: '2026-10-02'
 source: The Information / Bloomberg
 url_original: https://www.theinformation.com/articles/us-arrests-nvidia-china-smuggling
 url_canonical: https://www.theinformation.com/articles/us-arrests-nvidia-china-smuggling
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: ccebd43ea40b17de501630437102e2066517a04952de52b3d26fef9f82981fe7

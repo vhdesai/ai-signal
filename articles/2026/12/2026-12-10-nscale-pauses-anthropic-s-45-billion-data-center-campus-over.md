@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: The Next Web
 url_original: https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends
 url_canonical: https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: b3cb0c938bafd6a6879e71bb5cb3d34a2b8ab55d35c5afd434f59f1e0dd63b25

@@ -1,15 +1,19 @@
 ---
 type: entity-hub
 hub: AMD
-member_count: 192
+member_count: 196
 ---
 
 # AMD
 
-> Auto-generated entity hub. 192 connected article(s).
+> Auto-generated entity hub. 196 connected article(s).
 
+- `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
+- `2026-12-21` [[2026-12-21-openai-opens-voyager-early-access-program-first-model-gpt-ad|OpenAI opens “Voyager” early-access program; first model GPT-Ada limited to select partners]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-to-give-select-partners-its-unreleas|OpenAI launches Voyager to give select partners its unreleased GPT-Ada model]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-program-giving-select-partners-early|OpenAI launches Voyager program, giving select partners early access to GPT-Ada]]
+- `2026-12-21` [[2026-12-21-congress-sends-the-chip-export-package-to-trump-on-a-331-0-h|Congress sends the chip export package to Trump on a 331-0 House vote as chip stocks fall and China vows countermeasures]]
+- `2026-12-21` [[2026-12-21-congress-sends-ai-chip-export-control-package-to-trump-after|Congress sends AI chip export-control package to Trump after 331-0 House vote; chip stocks slide]]
 - `2026-12-17` [[2026-12-17-nvidia-jumps-about-12-its-best-day-since-november-as-markets|Nvidia jumps about 12%, its best day since November, as markets read the Lutnick hearing as no "smoking gun"]]
 - `2026-12-11` [[2026-12-11-amd-s-moat-project-uses-ai-agents-to-port-cuda-programs-to-r|AMD’s MOAT Project Uses AI Agents to Port CUDA Programs to ROCm, With 127 Ports Completed]]
 - `2026-12-10` [[2026-12-10-amd-puts-fei-fei-li-in-charge-of-amd-research-in-broader-lea|AMD Puts Fei-Fei Li in Charge of AMD Research in Broader Leadership Reshuffle]]

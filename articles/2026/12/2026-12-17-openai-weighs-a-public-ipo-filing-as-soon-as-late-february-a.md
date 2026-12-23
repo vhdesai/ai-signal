@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: Herald Business
 url_original: https://biz.heraldcorp.com/article/10972643
 url_canonical: https://biz.heraldcorp.com/article/10972643
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 072a25e5e86b4e3d16199455edc6e9b0c1465988d8172bf2bb03cfb8f0ec17d0

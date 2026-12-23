@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: MIT Technology Review
 url_original: https://www.technologyreview.com/2026/10/09/ai-refusal-problem/
 url_canonical: https://www.technologyreview.com/2026/10/09/ai-refusal-problem/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: eef992c1a78f1fa175fffe9eff466053cbec3932ac981ebd9facf35aae967389

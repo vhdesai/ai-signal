@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: Yahoo News
 url_original: https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html
 url_canonical: https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: ecb62a1e1484ef4bd2a9c99d51604c2ee9df551abde44c97cfb2728c3948e710

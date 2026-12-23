@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: CIOL
 url_original: https://www.ciol.com/technews-of-the-week/perplexity-35-billion-valuation-nvidia-funding-enterprise-ai-12912177
 url_canonical: https://www.ciol.com/technews-of-the-week/perplexity-35-billion-valuation-nvidia-funding-enterprise-ai-12912177
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 7bbc8ccbb7793aab32df569f1db9c173db461fddcd97b3e3b5080194bb79451c

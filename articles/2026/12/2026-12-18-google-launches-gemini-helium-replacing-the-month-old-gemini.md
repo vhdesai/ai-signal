@@ -5,7 +5,7 @@ date: '2026-12-18'
 source: Google Blog
 url_original: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 url_canonical: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 4f4c1f157b21ef3f198ca235da1440ce27c52e6d99d46b097a6ebe630fe0ba82

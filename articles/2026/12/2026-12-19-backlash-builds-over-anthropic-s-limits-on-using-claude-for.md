@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-12-20-backlash-to-anthropic-s-research-limits-widens-with-nvidia-a
 - 2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear
 - 2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o
-- 2026-12-19-backlash-builds-over-anthropic-s-plan-to-block-pretraining-r
+- 2026-12-21-anthropic-says-its-14-day-speed-limit-worked-and-half-its-ai
 embedding_id: 2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Reaction to Anthropic's plan to block pretraining research in its next Opus mode
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-20-backlash-to-anthropic-s-research-limits-widens-with-nvidia-a]] · [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-12-19-backlash-builds-over-anthropic-s-plan-to-block-pretraining-r]]
+**Related:** [[2026-12-20-backlash-to-anthropic-s-research-limits-widens-with-nvidia-a]] · [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-12-02-anthropic-doubles-down-on-federal-ai-rules-and-details-its-o]] · [[2026-12-21-anthropic-says-its-14-day-speed-limit-worked-and-half-its-ai]]
 <!-- graph:end -->

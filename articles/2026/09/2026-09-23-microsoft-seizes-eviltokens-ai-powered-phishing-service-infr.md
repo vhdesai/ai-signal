@@ -5,7 +5,7 @@ date: '2026-09-23'
 source: SecurityWeek
 url_original: https://www.securityweek.com/ai-powered-phishing-platform-eviltokens-disrupted-by-microsoft/
 url_canonical: https://www.securityweek.com/ai-powered-phishing-platform-eviltokens-disrupted-by-microsoft/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-23_064817_Inbox_ClawPilot - Daily AI News Digest
   - September 23, 2026.md
 content_hash: 0c0fa56658773aad91261cc3fced9a238459448eeb454d2e9fe1651dc5f67f5d

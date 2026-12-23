@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: BigGo Finance
 url_original: https://finance.biggo.com/tencent-workbuddy-10m-mau-china-office-ai
 url_canonical: https://finance.biggo.com/tencent-workbuddy-10m-mau-china-office-ai
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 8f43bcb5d5287933b1f858065d5a45228453ace8e7a015b710a8a047e7e37097

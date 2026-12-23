@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: Pasquale Pillitteri / NDTV / Ynetnews
 url_original: https://pasqualepillitteri.com/grok-bot-launches-its-own-email-address-at-mail-grokbot-com/
 url_canonical: https://pasqualepillitteri.com/grok-bot-launches-its-own-email-address-at-mail-grokbot-com/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 0bcc6ce1636c749e565a68e5c896f7f4487eca083757f7a4f26da9de511a4425

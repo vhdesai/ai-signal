@@ -5,7 +5,7 @@ date: '2026-09-21'
 source: Quartz / Bloomberg
 url_original: https://qz.com/softbank-11-billion-junk-bond-openai
 url_canonical: https://qz.com/softbank-11-billion-junk-bond-openai
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-21_064816_Inbox_ClawPilot - Daily AI News Digest
   - September 21, 2026.md
 content_hash: 8bd9bba9eee060c7b70beab9aa94ef560cedcf5b42be860ada80a001c40eab79

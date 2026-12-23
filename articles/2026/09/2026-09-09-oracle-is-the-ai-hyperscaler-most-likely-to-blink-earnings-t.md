@@ -29,8 +29,8 @@ related_article_ids:
 - 2026-12-13-oracle-and-micron-earnings-test-the-ai-trade-as-the-economy
 - 2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y
 - 2026-09-09-wsj-watch-the-ai-boom-s-weakest-link
+- 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 - 2026-09-24-michael-burry-warns-3t-of-off-balance-sheet-ai-commitments-c
-- 2026-12-12-ai-debt-boom-cools-hyperscaler-bond-sales-slow-and-oracle-de
 embedding_id: 2026-09-09-oracle-is-the-ai-hyperscaler-most-likely-to-blink-earnings-t
 event_name: ''
 ---
@@ -44,5 +44,5 @@ WSJ's Markets A.M. flags Oracle as the financially weakest of the hyperscalers a
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-13-oracle-and-micron-earnings-test-the-ai-trade-as-the-economy]] · [[2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y]] · [[2026-09-09-wsj-watch-the-ai-boom-s-weakest-link]] · [[2026-09-24-michael-burry-warns-3t-of-off-balance-sheet-ai-commitments-c]] · [[2026-12-12-ai-debt-boom-cools-hyperscaler-bond-sales-slow-and-oracle-de]]
+**Related:** [[2026-12-13-oracle-and-micron-earnings-test-the-ai-trade-as-the-economy]] · [[2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y]] · [[2026-09-09-wsj-watch-the-ai-boom-s-weakest-link]] · [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]] · [[2026-09-24-michael-burry-warns-3t-of-off-balance-sheet-ai-commitments-c]]
 <!-- graph:end -->

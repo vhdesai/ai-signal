@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: India Today / Mashable / Yahoo Finance
 url_original: https://www.indiatoday.in/technology/news/story/elon-musk-puts-x-grok-and-cursor-under-single-plan-details-here-2812345-2026-10-13
 url_canonical: https://www.indiatoday.in/technology/news/story/elon-musk-puts-x-grok-and-cursor-under-single-plan-details-here-2812345-2026-10-13
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: 08c98f72ab564c8785e21d3ad743ab43926ca2d80c6296ed7f5da280e8b41c51

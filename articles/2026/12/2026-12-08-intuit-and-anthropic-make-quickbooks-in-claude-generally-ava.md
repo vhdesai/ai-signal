@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: Unite.AI
 url_original: https://www.unite.ai/anthropic-launches-quickbooks-bookkeeping-plugin-for-claude/
 url_canonical: https://www.unite.ai/anthropic-launches-quickbooks-bookkeeping-plugin-for-claude/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 919e3e16618023fd43cd00144038e5588edef94fd43ee155a96d95f9202a6a60

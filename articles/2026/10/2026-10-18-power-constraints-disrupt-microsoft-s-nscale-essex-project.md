@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-19-microsoft-pulls-out-of-nscale-u-k-data-center-deal-over-powe
 - 2026-10-18-microsoft-pulls-out-of-u-k-s-largest-ai-data-center-deal-wit
+- 2026-12-21-nscale-s-west-virginia-data-center-for-anthropic-suffered-a
 - 2026-07-25-one-fallen-power-line-trips-3-1-gw-of-ai-data-centers
-- 2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop
 embedding_id: 2026-10-18-power-constraints-disrupt-microsoft-s-nscale-essex-project
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Microsoft reportedly exited Nscale's Essex project amid power-supply delays. Gri
 
 **Entities:** [[Google]] · [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-19-microsoft-pulls-out-of-nscale-u-k-data-center-deal-over-powe]] · [[2026-10-18-microsoft-pulls-out-of-u-k-s-largest-ai-data-center-deal-wit]] · [[2026-07-25-one-fallen-power-line-trips-3-1-gw-of-ai-data-centers]] · [[2026-12-09-nscale-pauses-work-on-its-45b-anthropic-data-center-and-drop]]
+**Related:** [[2026-10-19-microsoft-pulls-out-of-nscale-u-k-data-center-deal-over-powe]] · [[2026-10-18-microsoft-pulls-out-of-u-k-s-largest-ai-data-center-deal-wit]] · [[2026-12-21-nscale-s-west-virginia-data-center-for-anthropic-suffered-a]] · [[2026-07-25-one-fallen-power-line-trips-3-1-gw-of-ai-data-centers]]
 <!-- graph:end -->

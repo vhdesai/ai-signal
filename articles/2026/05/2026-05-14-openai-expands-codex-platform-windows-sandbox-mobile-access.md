@@ -6,7 +6,7 @@ date: '2026-05-14'
 source: OpenAI Blog  · TechCrunch
 url_original: https://openai.com/news
 url_canonical: https://openai.com/news
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: a889af227921de4dd4227cc3a28384408249a32048712d47e69121d0ddd4b0d1

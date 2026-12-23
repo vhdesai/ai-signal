@@ -5,7 +5,7 @@ date: '2026-05-19'
 source: The Wall Street Journal · Read article
 url_original: https://www.wsj.com/tech/ai/the-american-rebellion-against-ai-is-gaining-steam-94b72529
 url_canonical: https://www.wsj.com/tech/ai/the-american-rebellion-against-ai-is-gaining-steam-94b72529
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 24c2ea493b9bc8c29c0c0500e7b43b14eea021a39b802d88135b159ce130a3f0

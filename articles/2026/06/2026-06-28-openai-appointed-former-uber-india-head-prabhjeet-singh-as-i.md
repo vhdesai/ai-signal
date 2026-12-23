@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-27-openai-names-ex-uber-india-chief-as-its-first-india-managing
+- 2026-12-22-openai-hires-more-senior-communications-staff-from-uber-ahea
 - 2026-12-12-openai-s-asia-pacific-head-kiran-mani-exits-less-than-six-mo
 - 2026-12-10-openai-hires-uber-s-georgie-jeffreys-as-chief-marketing-offi
 - 2026-08-28-openai-hires-meta-s-sandhya-devanathan-to-lead-southeast-asi
-- 2026-08-28-meta-executive-leaves-for-openai-to-oversee-southeast-asia-o
 embedding_id: 2026-06-28-openai-appointed-former-uber-india-head-prabhjeet-singh-as-i
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI appointed former Uber India head Prabhjeet Singh as its most senior India
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-27-openai-names-ex-uber-india-chief-as-its-first-india-managing]] · [[2026-12-12-openai-s-asia-pacific-head-kiran-mani-exits-less-than-six-mo]] · [[2026-12-10-openai-hires-uber-s-georgie-jeffreys-as-chief-marketing-offi]] · [[2026-08-28-openai-hires-meta-s-sandhya-devanathan-to-lead-southeast-asi]] · [[2026-08-28-meta-executive-leaves-for-openai-to-oversee-southeast-asia-o]]
+**Related:** [[2026-06-27-openai-names-ex-uber-india-chief-as-its-first-india-managing]] · [[2026-12-22-openai-hires-more-senior-communications-staff-from-uber-ahea]] · [[2026-12-12-openai-s-asia-pacific-head-kiran-mani-exits-less-than-six-mo]] · [[2026-12-10-openai-hires-uber-s-georgie-jeffreys-as-chief-marketing-offi]] · [[2026-08-28-openai-hires-meta-s-sandhya-devanathan-to-lead-southeast-asi]]
 <!-- graph:end -->

@@ -5,7 +5,7 @@ date: '2026-05-09'
 source: NewsGlobeNow
 url_original: https://www.newsglobenow.com/new348856.html
 url_canonical: https://www.newsglobenow.com/new348856.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-10_071033_Inbox_Daily AI News Digest – May 10,
   2026.md
 content_hash: f8a322af5a015b2fdcb6b89ad814adc21457a405cb0b2a624d1cc1d62a4a4f7f

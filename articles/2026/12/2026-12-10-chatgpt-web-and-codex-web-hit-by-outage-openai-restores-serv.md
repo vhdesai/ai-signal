@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: Notebookcheck
 url_original: https://www.notebookcheck.net/ChatGPT-is-currently-down-for-thousands-of-users.1474004.0.html
 url_canonical: https://www.notebookcheck.net/ChatGPT-is-currently-down-for-thousands-of-users.1474004.0.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 6155b73e7172d9c42d68807060f299d086f3b7c310ba61f9619d79ac742e4add

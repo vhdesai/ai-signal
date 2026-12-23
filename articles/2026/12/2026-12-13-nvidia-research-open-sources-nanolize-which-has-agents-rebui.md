@@ -6,7 +6,7 @@ date: '2026-12-13'
 source: Let’s Data Science
 url_original: https://letsdatascience.com/news/nvidia-research-releases-nanolize-to-rewrite-codebases-with-b4fe9e53
 url_canonical: https://letsdatascience.com/news/nvidia-research-releases-nanolize-to-rewrite-codebases-with-b4fe9e53
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: a5b26ecd3da36ca3e6f103b8e92c57f058ff95cf4edf2b4b427c0f6762ddf3c5

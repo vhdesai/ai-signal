@@ -6,7 +6,7 @@ date: '2026-05-12'
 source: WSJ  · Reuters
 url_original: https://www.wsj.com/tech/meta-offers-rival-ai-chatbots-free-access-to-whatsapp-during-eu-competition-probe-f3c11e5c
 url_canonical: https://www.wsj.com/tech/meta-offers-rival-ai-chatbots-free-access-to-whatsapp-during-eu-competition-probe-f3c11e5c
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 77bd1887a6476ec1f783e33a39614a8daafee223f08c8bd5c03b94ab365a91f6

@@ -6,7 +6,7 @@ date: '2026-12-20'
 source: Seeking Alpha
 url_original: https://seekingalpha.com/news/4684856-openai-faces-tougher-lending-terms-as-creditors-scrutinize-ai-spending-plans-ft
 url_canonical: https://seekingalpha.com/news/4684856-openai-faces-tougher-lending-terms-as-creditors-scrutinize-ai-spending-plans-ft
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-20_065012_Inbox_ClawPilot - Daily AI News Digest
   - December 20, 2026.md
 content_hash: 3f8af5652ba96a129f68d85166a862451fceeb9f39e5f7a94fb786d79b5d47cf

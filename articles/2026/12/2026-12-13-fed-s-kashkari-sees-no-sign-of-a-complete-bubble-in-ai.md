@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: AOL
 url_original: https://www.aol.com/articles/not-crypto-fed-neel-kashkari-052325000.html
 url_canonical: https://www.aol.com/articles/not-crypto-fed-neel-kashkari-052325000.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: 483ef26b770d4a2e952ca60b91290474f13a210385c94b153fdb7eee2a23ed64

@@ -5,7 +5,7 @@ date: '2026-05-18'
 source: Forbes · Read article
 url_original: https://www.forbes.com/sites/janakirammsv/2026/05/18/dell-becomes-openais-on-prem-channel-for-frontier-models/
 url_canonical: https://www.forbes.com/sites/janakirammsv/2026/05/18/dell-becomes-openais-on-prem-channel-for-frontier-models/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: dea9053d826b263359358d629062d9d21fea202cacf5dc9406e093bb3c08a54c

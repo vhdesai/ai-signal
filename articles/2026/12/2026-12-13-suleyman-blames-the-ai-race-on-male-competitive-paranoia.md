@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: The Times of India
 url_original: https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ai-ceo-mustafa-suleyman-blames-ai-race-on-stupid-male-competitive-paranoia-says-real-reason-is-because-they-/articleshow/136701208.cms
 url_canonical: https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ai-ceo-mustafa-suleyman-blames-ai-race-on-stupid-male-competitive-paranoia-says-real-reason-is-because-they-/articleshow/136701208.cms
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: 9025f0f2cb9a93d15df61a35b6c5231bf501a500af00aa9cd0d895b08f489752

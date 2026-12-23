@@ -5,7 +5,7 @@ date: '2026-12-18'
 source: The Verge
 url_original: https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
 url_canonical: https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: bffc19f92426780913712bee3c500ae799f707b87c6e7fef412297072c43fd06

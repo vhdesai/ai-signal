@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/lutnick-delayed-openai-models-release/
 url_canonical: https://cryptobriefing.com/lutnick-delayed-openai-models-release/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: bcb8fe58c31e09bbbd5a7d64f8d8a6afa36954aaa05cbf2c6feb44bccd853623

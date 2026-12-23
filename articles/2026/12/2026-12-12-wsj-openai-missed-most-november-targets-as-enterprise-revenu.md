@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
 url_canonical: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 0e72dc4dfe6215b467b014b27bed92c50f7ac3c4f246214218e945c272f941fd

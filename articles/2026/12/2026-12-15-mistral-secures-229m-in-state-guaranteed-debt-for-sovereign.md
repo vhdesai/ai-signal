@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: The Next Web
 url_original: https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing
 url_canonical: https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 2500a2d037b48f866ea485c6b93966999a102a8fc76f31461092b37f4b49db6d

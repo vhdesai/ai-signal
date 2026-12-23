@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: AIBase
 url_original: https://www.aibase.com/news/tencent-yuanbao-desktop-companion-v28710
 url_canonical: https://www.aibase.com/news/tencent-yuanbao-desktop-companion-v28710
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 3f534768ba076015631cf9179f4196a42f3861a1a7cef188b0a9269c7890f0f6

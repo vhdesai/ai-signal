@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Miami Herald
 url_original: https://www.miamiherald.com/news/business/article318432215.html
 url_canonical: https://www.miamiherald.com/news/business/article318432215.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 165ccd2f268e94ae37b4e6caccdf3eb7219723d7abd31c68bb94f8b537bfb612

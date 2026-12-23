@@ -3,14 +3,14 @@ article_id: 2026-11-09-anthropic-releases-claude-mythos-5-2-and-fable-5-2-cuts-f
 title: Anthropic Releases Claude Mythos 5.2 and Fable 5.2, Cuts Fable Pricing
 date: '2026-11-09'
 source: TechCrunch
-url_original: https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/
-url_canonical: https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/
-url_status: ok
+url_original: null
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-11-10_064950_Inbox_ClawPilot - Daily AI News Digest
   - November 10, 2026.md
 content_hash: cf691edead99565f31f0b9aa1620716da600cccf638596fd37872b388dd45a18
 normalized_title_hash: 7fd6591911e158fa
-canonical_url_hash: 58580c03fbdd2552
+canonical_url_hash: ''
 tags:
 - Hot
 - New

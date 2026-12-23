@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: OpenAI
 url_original: https://openai.com/index/violence-interventions-in-chatgpt/
 url_canonical: https://openai.com/index/violence-interventions-in-chatgpt/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 7ac029167b8a8b8c351abcb35616ab32da806cb766ff6ddf9f0ae2955fab37a3

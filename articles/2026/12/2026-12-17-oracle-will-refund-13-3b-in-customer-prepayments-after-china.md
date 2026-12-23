@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: GuruFocus via Yahoo Finance
 url_original: https://finance.yahoo.com/technology/articles/oracle-cancels-cloud-deals-faces-135000321.html
 url_canonical: https://finance.yahoo.com/technology/articles/oracle-cancels-cloud-deals-faces-135000321.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: f71189c29ba1b92d4d807a308191fa94c97b26e0bc669a5d9016080daf9e1e43

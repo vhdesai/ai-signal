@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: Quartz / MarketBeat
 url_original: https://qz.com/microsoft-best-quarter-since-1998-q3-2026
 url_canonical: https://qz.com/microsoft-best-quarter-since-1998-q3-2026
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 285d425d31c946dbca45f13cecc94e2b78402272465e2b03ddf310f32139158a

@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: Mashable
 url_original: https://www.msn.com/en-us/technology/tech-companies/microsoft-365-s-weekend-outage-is-resolved-now/ar-AA2jr1Wt
 url_canonical: https://www.msn.com/en-us/technology/tech-companies/microsoft-365-s-weekend-outage-is-resolved-now/ar-AA2jr1Wt
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: 44909430aa02bae66f4b718a2ed466242a34054af0f6f1719e56fe70ef1a7212

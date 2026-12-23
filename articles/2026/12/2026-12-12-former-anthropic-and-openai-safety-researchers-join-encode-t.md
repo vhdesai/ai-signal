@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
 url_canonical: https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: bccc407d01b889de0e2935ea5854856f6195a204152aa57647f141b499e7cd5b

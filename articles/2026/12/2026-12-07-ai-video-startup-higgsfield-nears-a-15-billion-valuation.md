@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Bloomberg
 url_original: https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation
 url_canonical: https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: f3d0f00e7b6e465d48e76bf3457defc85315a6768ddcd93be6dd4f9892b76c62

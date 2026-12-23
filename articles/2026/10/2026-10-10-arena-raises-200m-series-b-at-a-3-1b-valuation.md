@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: Wowtale
 url_original: https://en.wowtale.net/arena-raises-200m-series-b-3-1b-valuation/
 url_canonical: https://en.wowtale.net/arena-raises-200m-series-b-3-1b-valuation/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 53cf697424e0398aa17025cd3524cee746a07c9568b94a846390a33cc62e2ff2

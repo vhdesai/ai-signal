@@ -5,7 +5,7 @@ date: '2026-08-04'
 source: MIT News · Read article →
 url_original: https://news.mit.edu/2026/medical-ai-assistance-benefits-vary-based-on-user-expertise-0804
 url_canonical: https://news.mit.edu/2026/medical-ai-assistance-benefits-vary-based-on-user-expertise-0804
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 8abf8b99e5094bf94a3b791da0e7342ee872712f7b54fe464374f6ddb4c056b7

@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: EQS News
 url_original: https://www.eqs-news.com/news/corporate/onlyoffice-10-0-brings-ai-tools-modular-apps-and-stronger-security-to-its-open-source-office-suite/
 url_canonical: https://www.eqs-news.com/news/corporate/onlyoffice-10-0-brings-ai-tools-modular-apps-and-stronger-security-to-its-open-source-office-suite/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 9a8a40edc0e2d23b0575798a00a1745ddee5d14bf75ac96127729916369bf91d

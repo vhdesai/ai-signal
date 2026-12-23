@@ -6,7 +6,7 @@ date: '2026-09-27'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/09/27/google-research-mseb-sound-encoders/
 url_canonical: https://www.marktechpost.com/2026/09/27/google-research-mseb-sound-encoders/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: 87c6100186dab5eb5d990ebc1fa56786cb91ccdcfdbe22f025b5b2fb3bf2d9bd

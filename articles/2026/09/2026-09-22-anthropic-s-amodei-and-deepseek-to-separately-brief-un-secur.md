@@ -6,7 +6,7 @@ date: '2026-09-22'
 source: Bloomberg / Reuters
 url_original: https://www.bloomberg.com/news/articles/2026-09-22/anthropic-ceo-dario-amodei-to-brief-un-security-council-on-ai-risks
 url_canonical: https://www.bloomberg.com/news/articles/2026-09-22/anthropic-ceo-dario-amodei-to-brief-un-security-council-on-ai-risks
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-22_064820_Inbox_ClawPilot - Daily AI News Digest
   - September 22, 2026.md
 content_hash: e17ea9102b9b87c9cfb65cb00aa154e4e501a9979f6320fdb453607fb63cb24c

@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: Ars Technica
 url_original: https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/
 url_canonical: https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 6bb2db5d3fdd4540bafdfb96429e548e20f8803a34e2da79193636190a6c4729

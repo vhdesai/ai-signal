@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: Stanford HAI
 url_original: https://hai.stanford.edu/news/humans-and-ai-engage-meaningful-collaborations
 url_canonical: https://hai.stanford.edu/news/humans-and-ai-engage-meaningful-collaborations
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: 9b1e5145fa9fcdd97007b7b834e7ddbdaf103c6cccf663cf6569d9592e50daa4

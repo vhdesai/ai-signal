@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-12-01-cisa-warns-ai-agent-attack-frameworks-are-hitting-u-s-agenci
 - 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
 - 2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in
-- 2026-11-24-uk-cyber-agency-sees-a-marked-rise-in-ai-driven-attacks-as-p
+- 2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off
 embedding_id: 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
 event_name: ''
 ---
@@ -39,5 +39,5 @@ An FBI public service announcement says threat actors are using ARTEX and simila
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks]] · [[2026-12-01-cisa-warns-ai-agent-attack-frameworks-are-hitting-u-s-agenci]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in]] · [[2026-11-24-uk-cyber-agency-sees-a-marked-rise-in-ai-driven-attacks-as-p]]
+**Related:** [[2026-12-05-fbi-warns-attackers-are-using-artex-and-other-ai-frameworks]] · [[2026-12-01-cisa-warns-ai-agent-attack-frameworks-are-hitting-u-s-agenci]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-12-05-fbi-threat-actors-using-agentic-ai-frameworks-to-automate-in]] · [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off]]
 <!-- graph:end -->

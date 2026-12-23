@@ -6,7 +6,7 @@ date: '2026-05-12'
 source: Reuters / U.S. News
 url_original: https://money.usnews.com/investing/news/articles/2026-05-12/pentagon-deploys-anthropics-mythos-to-patch-cyber-gaps-while-planning-to-ditch-firm
 url_canonical: https://money.usnews.com/investing/news/articles/2026-05-12/pentagon-deploys-anthropics-mythos-to-patch-cyber-gaps-while-planning-to-ditch-firm
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 98f4f8bdbb7bf6ed0fbfa46717c1def69311ea7724ed2e323cccd35d5689de7f

@@ -6,7 +6,7 @@ date: '2026-12-07'
 source: TIME
 url_original: https://www.yahoo.com/news/politics/articles/exclusive-slotkin-calls-pause-advanced-110000140.html
 url_canonical: https://www.yahoo.com/news/politics/articles/exclusive-slotkin-calls-pause-advanced-110000140.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: c16f01b8286bab0a669cabc0098b276a5b275db3ce151c34ce5383c57387b9b1

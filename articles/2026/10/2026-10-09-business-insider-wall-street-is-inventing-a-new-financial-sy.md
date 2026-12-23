@@ -6,7 +6,7 @@ date: '2026-10-09'
 source: Business Insider
 url_original: https://www.businessinsider.com/wall-street-new-financial-system-nvidia-ai-chips-2026-10
 url_canonical: https://www.businessinsider.com/wall-street-new-financial-system-nvidia-ai-chips-2026-10
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: f09472e717f47811a5a506b794fc99c69d50b37610ae4a532c4b78d39fe096ad

@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 367b024e75aca04d8f9b6ea47746ed21d45e1d9c317af4083ea55cd7f9a0f1b9

@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: International Business Times
 url_original: https://mx.ibtimes.com/openai-dots-apple-watch-6776
 url_canonical: https://mx.ibtimes.com/openai-dots-apple-watch-6776
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: c439d43d20210691abd78ce1c4f25f0f2a8086f285245f3dd97cc976b8476cb4

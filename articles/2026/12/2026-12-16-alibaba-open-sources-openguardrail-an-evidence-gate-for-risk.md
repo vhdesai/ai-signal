@@ -5,7 +5,7 @@ date: '2026-12-16'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/
 url_canonical: https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 57c33fbbea93b80edccfd3a243d035f2d8e5982edca00809941fefa59fec1126

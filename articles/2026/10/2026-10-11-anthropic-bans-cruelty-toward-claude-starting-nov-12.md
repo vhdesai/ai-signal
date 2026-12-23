@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/news/anthropic-bans-cruelty-toward-claude-starting-nov-12-151500000.html
 url_canonical: https://finance.yahoo.com/news/anthropic-bans-cruelty-toward-claude-starting-nov-12-151500000.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 4fe8529bce0ebee3e34e04826db3db96fd539bc6554e0578d6781149d7136a71

@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: Engadget
 url_original: https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/
 url_canonical: https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: e8e14f185417a915eac9425e45c6cac0b0cec4fb6f32531bf93bbc15ccdeef2b

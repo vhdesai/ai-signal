@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: CIO Dive via Yahoo Finance
 url_original: https://finance.yahoo.com/technology/articles/tech-bytes-microsoft-software-pricing-120000760.html
 url_canonical: https://finance.yahoo.com/technology/articles/tech-bytes-microsoft-software-pricing-120000760.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: d641d2c0569ecd1062fb12ba7b16fa083fea79ae32dc3693de6765cfba6d942d

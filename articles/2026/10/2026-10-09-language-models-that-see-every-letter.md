@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: Newswise
 url_original: https://www.newswise.com/articles/artificial-intelligence-language-models-that-see-every-letter
 url_canonical: https://www.newswise.com/articles/artificial-intelligence-language-models-that-see-every-letter
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: 722075ec399b3dfa51698cff8fad1c5188f44e49198b5724652abd25f9811051

@@ -5,7 +5,7 @@ date: '2026-08-04'
 source: Machine Learning Mastery · Read article →
 url_original: https://machinelearningmastery.com/measuring-performance-of-transformer-inference/
 url_canonical: https://machinelearningmastery.com/measuring-performance-of-transformer-inference/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: fd68db9d1a10a9d6a60a8d1795a41f680dcd1fad8268de9a97c0f53059db67ad

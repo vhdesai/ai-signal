@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: Tech-Insider
 url_original: https://tech-insider.org/jetbrains-air-eap-hits-5-ides-runs-5-ai-agents-2026/
 url_canonical: https://tech-insider.org/jetbrains-air-eap-hits-5-ides-runs-5-ai-agents-2026/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: 51f57148b8bc4497655207a393991165c5c97a8dc05e940920ea9557a7456ca7

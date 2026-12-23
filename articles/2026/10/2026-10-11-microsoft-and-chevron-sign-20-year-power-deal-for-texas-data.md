@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: EnergyNow
 url_original: https://energynow.com/2026/10/microsoft-and-chevron-sign-20-year-power-deal-for-texas-data-center/
 url_canonical: https://energynow.com/2026/10/microsoft-and-chevron-sign-20-year-power-deal-for-texas-data-center/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: d6afed2e85ba514071c8203ceae0631ae513b25d60c84f3403ea4e3fbf23680d

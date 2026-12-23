@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Refresh Miami
 url_original: https://refreshmiami.com/carnegie-mellon-wynwood-campus
 url_canonical: https://refreshmiami.com/carnegie-mellon-wynwood-campus
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 23a3e523a1b602cb312ecba4e863110f83a0de224269e395f602b781f2fda179

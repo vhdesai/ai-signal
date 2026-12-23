@@ -5,7 +5,7 @@ date: '2026-12-17'
 source: The Next Web
 url_original: https://thenextweb.com/news/donald-trump-lets-amazon-and-microsoft-sign-the-white-house-ai-accord
 url_canonical: https://thenextweb.com/news/donald-trump-lets-amazon-and-microsoft-sign-the-white-house-ai-accord
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: d06cbe1a0bea023515625f202a546c6dd80fb8837c466152db18688c1c7f73a3

@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: Unite.AI
 url_original: https://www.unite.ai/landsman-plans-fair-act-to-license-general-purpose-ai-models/
 url_canonical: https://www.unite.ai/landsman-plans-fair-act-to-license-general-purpose-ai-models/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: e5cdbfacf63e35b55df902d6a814b300a403879816dfba8db54161441c07bef9

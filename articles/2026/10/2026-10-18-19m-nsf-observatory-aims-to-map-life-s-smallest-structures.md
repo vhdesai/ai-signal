@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: Bioengineer.org
 url_original: https://bioengineer.org/19-million-nsf-observatory-aims-to-map-lifes-smallest-structures-for-scientists-nationwide/
 url_canonical: https://bioengineer.org/19-million-nsf-observatory-aims-to-map-lifes-smallest-structures-for-scientists-nationwide/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: e9e80504278bc173a9e398207e3b5a914d544203737c5b44a3376e498a4ab63e

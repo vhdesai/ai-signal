@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/concerned-fed-chair-warns-ais-150000618.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/concerned-fed-chair-warns-ais-150000618.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: 81d971c04de876ba906c1e0053fab7adba22de25f338bb413dc40a8e7f93ca3a

@@ -5,7 +5,7 @@ date: '2026-10-02'
 source: Bloomberg / Stanford
 url_original: https://www.bloomberg.com/news/articles/2026-10-02/stanford-china-ai-talent-pipeline-eclipse-us
 url_canonical: https://www.bloomberg.com/news/articles/2026-10-02/stanford-china-ai-talent-pipeline-eclipse-us
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: 642a313f8d9b952a81568e6d531ee00d09f0c4944559de236053580ddf28735c

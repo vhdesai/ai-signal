@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: The Guardian / Axios / Bloomberg
 url_original: https://www.theguardian.com/technology/2026/oct/09/openai-projected-revenue-less-than-expected
 url_canonical: https://www.theguardian.com/technology/2026/oct/09/openai-projected-revenue-less-than-expected
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: d4612a247ed1f33c57949046d8ff2181e260b1825da2c9d281219040c7d92637

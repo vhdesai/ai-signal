@@ -6,7 +6,7 @@ date: '2026-05-11'
 source: 🔗 Financial Express  · 🏢 Multiple companies
 url_original: https://www.financialexpress.com/life/technology-tech-layoffs-may-2026-cloudflare-xai-to-coinbase-top-firms-announced-major-job-cuts-so-farnbsp-4237715/
 url_canonical: https://www.financialexpress.com/life/technology-tech-layoffs-may-2026-cloudflare-xai-to-coinbase-top-firms-announced-major-job-cuts-so-farnbsp-4237715/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: 711be36b754f62d86b958d2805e50fcc0556588150f821d5b0a33edc228d77ce

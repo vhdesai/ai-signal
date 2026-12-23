@@ -6,7 +6,7 @@ date: '2026-09-07'
 source: TNGlobal
 url_original: https://technode.global/2026/09/07/google-deepmind-picks-16-environmental-ai-projects-across-asia-pacific-for-inaugural-accelerator/
 url_canonical: https://technode.global/2026/09/07/google-deepmind-picks-16-environmental-ai-projects-across-asia-pacific-for-inaugural-accelerator/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-07_064921_Inbox_ClawPilot - Daily AI News Digest
   - September 7, 2026.md
 content_hash: 998dbe3c5562762a96d0c62ab9d2a7d24aa05be3f1ff56cead81079d404f4b58

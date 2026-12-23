@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: IBM / ET Telecom
 url_original: https://www.ibm.com/news/ibm-meity-startup-hub-sign-mou-deep-tech-innovation-india
 url_canonical: https://www.ibm.com/news/ibm-meity-startup-hub-sign-mou-deep-tech-innovation-india
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: 37b6c86772b7ec11ad68eb721c89fa646e59e0c548d9b8f4170912dc29b32b35

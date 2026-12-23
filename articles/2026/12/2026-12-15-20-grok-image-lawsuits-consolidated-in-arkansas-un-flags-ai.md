@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: Times Now
 url_original: https://www.timesnownews.com/technology-science/elon-musk-in-legal-trouble-again-grok-ai-accused-of-creating-sexual-images-20-lawsuits-clubbed-article-156674767
 url_canonical: https://www.timesnownews.com/technology-science/elon-musk-in-legal-trouble-again-grok-ai-accused-of-creating-sexual-images-20-lawsuits-clubbed-article-156674767
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 4e0afe2391ad7278e87889710d6da39966d484cc48a92213ad2c143a44d047a6

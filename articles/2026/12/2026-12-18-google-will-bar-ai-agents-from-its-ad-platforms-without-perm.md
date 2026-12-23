@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: The Decoder
 url_original: https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/
 url_canonical: https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 2a2bc0593101de8ecabab3d3efeb4b508bb919ef9f0afc6da354d8fb3aeaca85

@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: Seoul Economic Daily
 url_original: https://en.sedaily.com/business/2026/12/13/samsung-bets-on-npus-invests-200-million-in-rebellions
 url_canonical: https://en.sedaily.com/business/2026/12/13/samsung-bets-on-npus-invests-200-million-in-rebellions
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: 76150f3f8aecc7eedb807420a842ee9ecfc35e1dcc2d53ced25069af70b735ee

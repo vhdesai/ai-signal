@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: The Next Web
 url_original: https://thenextweb.com/news/muse-for-enterprise-meta-2027-muse-realtime-voice-api
 url_canonical: https://thenextweb.com/news/muse-for-enterprise-meta-2027-muse-realtime-voice-api
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 7d87a3c1339ba9c59523b7380c13e9a2dfdbcfe026be3d96e2375e6706828a90

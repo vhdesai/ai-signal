@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: NBC News / Stocktwits
 url_original: https://www.nbcnews.com/tech/artificial-intelligence/microsoft-ceo-satya-nadella-ai-agents-insider-risk-rcna000000
 url_canonical: https://www.nbcnews.com/tech/artificial-intelligence/microsoft-ceo-satya-nadella-ai-agents-insider-risk-rcna000000
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: e8365b19a8866409afb2b6f00f913a5b4c7ef98795772ab2060d65969cce36dd

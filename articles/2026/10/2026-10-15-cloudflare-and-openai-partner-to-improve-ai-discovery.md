@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: Cloudflare / OpenAI
 url_original: https://blog.cloudflare.com/cloudflare-and-openai-making-ai-discovery-better-for-everyone/
 url_canonical: https://blog.cloudflare.com/cloudflare-and-openai-making-ai-discovery-better-for-everyone/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 906812bd8a823f9e5fc2ff7deba81f5dc75a37c8fc3eb1ed2cbcc1701999d5fe

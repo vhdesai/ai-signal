@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: The Quantum Insider
 url_original: https://thequantuminsider.com/2026/10/13/google-researchers-propose-using-error-records-to-improve-quantum-results-after-computation/
 url_canonical: https://thequantuminsider.com/2026/10/13/google-researchers-propose-using-error-records-to-improve-quantum-results-after-computation/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: 4661d968d08a0431e5e1e1b3bbc47708b379873e05aef6e6159afc70c538b56d
@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-an-ai-refutation-of-the-exponential-time-hypothesis-leaves-c
 - 2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec
 - 2026-10-15-riverlane-and-nvidia-use-ai-to-speed-quantum-decoder-calibra
 - 2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev
 - 2026-11-06-lab-says-an-unreleased-anthropic-model-helped-prove-a-quantu
-- 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet
 embedding_id: 2026-10-13-google-researchers-use-error-records-to-improve-quantum-resu
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google researchers proposed using error records to improve quantum results after
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec]] · [[2026-10-15-riverlane-and-nvidia-use-ai-to-speed-quantum-decoder-calibra]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-11-06-lab-says-an-unreleased-anthropic-model-helped-prove-a-quantu]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]]
+**Related:** [[2026-12-21-an-ai-refutation-of-the-exponential-time-hypothesis-leaves-c]] · [[2026-11-23-deepmind-uses-agent-teams-and-formal-proofs-to-improve-selec]] · [[2026-10-15-riverlane-and-nvidia-use-ai-to-speed-quantum-decoder-calibra]] · [[2026-11-23-deepmind-agent-teams-find-cheaper-quantum-algorithms-with-ev]] · [[2026-11-06-lab-says-an-unreleased-anthropic-model-helped-prove-a-quantu]]
 <!-- graph:end -->

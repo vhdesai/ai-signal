@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: South China Morning Post
 url_original: https://www.scmp.com/news/china/science/article/leading-chinese-mathematicians-unite-behind-use-ai-research
 url_canonical: https://www.scmp.com/news/china/science/article/leading-chinese-mathematicians-unite-behind-use-ai-research
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 5155de5173e42d508c0ae34761b4c8929f8f24b93929ee8b8f22dac4dec2ebd1

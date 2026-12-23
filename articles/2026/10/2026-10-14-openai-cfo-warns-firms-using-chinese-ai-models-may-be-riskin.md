@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Bloomberg
 url_original: https://www.bloomberg.com/news/articles/2026-10-14/openai-cfo-says-firms-using-chinese-ai-models-are-risking-safety
 url_canonical: https://www.bloomberg.com/news/articles/2026-10-14/openai-cfo-says-firms-using-chinese-ai-models-are-risking-safety
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: fc5c1e120a5ef77147765a1dfe87fbe99b2a0dce44566a0906ea78a95b72120b

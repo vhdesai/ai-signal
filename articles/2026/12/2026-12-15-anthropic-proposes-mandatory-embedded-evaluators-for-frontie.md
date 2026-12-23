@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: Anthropic via Crypto Briefing
 url_original: https://www.anthropic.com/news/policy-principles-embedded-evaluators
 url_canonical: https://www.anthropic.com/news/policy-principles-embedded-evaluators
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: a16c373a2013075976576af83bf045ad68310a73cc31f2eec814479eddaac51e

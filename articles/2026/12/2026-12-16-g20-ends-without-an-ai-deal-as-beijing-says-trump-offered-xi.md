@@ -5,7 +5,7 @@ date: '2026-12-16'
 source: NBC News
 url_original: https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870
 url_canonical: https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: c795ee6b77ec7750e4eb452509ea5ccfccdad610733048f63946e2f7d935ca46

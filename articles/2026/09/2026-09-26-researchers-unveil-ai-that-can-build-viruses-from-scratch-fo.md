@@ -6,7 +6,7 @@ date: '2026-09-26'
 source: The Cool Down
 url_original: https://www.thecooldown.com/green-tech/ai-viruses-biology-research/
 url_canonical: https://www.thecooldown.com/green-tech/ai-viruses-biology-research/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-26_064845_Inbox_ClawPilot - Daily AI News Digest
   - September 26, 2026.md
 content_hash: 615fbf6cd72eb00e09adf8c782953cfba978ac188d48f611fa39db109c1e8af0

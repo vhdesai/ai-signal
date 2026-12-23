@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Quartz / New York Times
 url_original: https://qz.com/meta-federal-tax-ai-data-centers-experimental
 url_canonical: https://qz.com/meta-federal-tax-ai-data-centers-experimental
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: c085c2659fc06e8acdd30080a0d2192c2985c84a6b459f7892338d3b6b26f5e7

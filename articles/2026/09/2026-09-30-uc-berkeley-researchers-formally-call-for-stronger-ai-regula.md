@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Daily Cal / UC Berkeley
 url_original: https://www.dailycal.org/2026/09/30/uc-berkeley-ai-regulation-call
 url_canonical: https://www.dailycal.org/2026/09/30/uc-berkeley-ai-regulation-call
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 1688ff8c588163b133c9ac4358b53ac39e905bf1ba6822602872fddbd6c97b7c

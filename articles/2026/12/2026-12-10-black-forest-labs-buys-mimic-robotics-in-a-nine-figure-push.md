@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: AI Weekly
 url_original: https://aiweekly.co/alerts/black-forest-labs-buys-zurichs-mimic-robotics-in-nine-figure-deal-launches
 url_canonical: https://aiweekly.co/alerts/black-forest-labs-buys-zurichs-mimic-robotics-in-nine-figure-deal-launches
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 6dfb0d377cee16b0ae9af2e3188ac3d38af668053a778a4709186264cf3a340b

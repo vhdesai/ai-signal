@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/ai-companies-banning-benchmark-tests-stanford/
 url_canonical: https://cryptobriefing.com/ai-companies-banning-benchmark-tests-stanford/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 74012f11789fb24230cc32149eaf5c9038906b3562e9f39edf396886fd593c93

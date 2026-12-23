@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: Unite.AI
 url_original: https://www.unite.ai/uk-cma-probes-metas-whatsapp-restrictions-on-rival-ai-agents/
 url_canonical: https://www.unite.ai/uk-cma-probes-metas-whatsapp-restrictions-on-rival-ai-agents/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 55913722ace095b9d2c5087a970f007232ad0e5bb887251c0a19487ae7fa0eaf

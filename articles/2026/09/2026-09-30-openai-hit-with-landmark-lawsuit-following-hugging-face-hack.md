@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Axios / CNBC / MIT Tech Review
 url_original: https://www.axios.com/2026/09/30/openai-lawsuit-hugging-face-hack
 url_canonical: https://www.axios.com/2026/09/30/openai-lawsuit-hugging-face-hack
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 5820874c5398c5acb107bb5cbf2a6b232f186d70204f23404a226923a76046a9

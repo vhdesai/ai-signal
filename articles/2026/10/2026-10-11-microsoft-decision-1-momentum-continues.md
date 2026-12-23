@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: Shattered.io / ForkLog
 url_original: https://shattered.io/microsoft-decision-1-9b-qwen-model-launch-explained-2026/
 url_canonical: https://shattered.io/microsoft-decision-1-9b-qwen-model-launch-explained-2026/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 4ea34b0ba7b40500c1ce0b5cba496668dc200d9a17bbdc3657c0daaba8c6409b

@@ -5,7 +5,7 @@ date: '2026-07-10'
 source: 'Source: Android Authority / Bloomberg'
 url_original: https://www.androidauthority.com/meta-launches-muse-spark-1-1-3686333/
 url_canonical: https://www.androidauthority.com/meta-launches-muse-spark-1-1-3686333/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-07-10_060949_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: 74ae844b8f62019491af7248335ac237ccb4eba606dcb57dc0afab8531604b79

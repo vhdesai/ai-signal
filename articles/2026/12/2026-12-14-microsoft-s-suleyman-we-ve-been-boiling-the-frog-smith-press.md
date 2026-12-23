@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: NBC News
 url_original: https://www.nbcnews.com/tech/tech-news/microsoft-ai-chief-suleyman-mustafa-ceo-rcna613903
 url_canonical: https://www.nbcnews.com/tech/tech-news/microsoft-ai-chief-suleyman-mustafa-ceo-rcna613903
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: e02d0e35a97fffea357df3f8d9a957841d91eef5461fd3922effd6cb9f3a8450

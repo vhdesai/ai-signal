@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: Harvard Business Review
 url_original: https://hbr.org/2026/10/team-dynamics-weaken-when-employees-turn-to-ai-instead-of-colleagues
 url_canonical: https://hbr.org/2026/10/team-dynamics-weaken-when-employees-turn-to-ai-instead-of-colleagues
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 248731d029717ada47477b39394cd35b18d2fb34693be9e42ef9a6ae26ea53bd

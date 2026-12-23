@@ -6,7 +6,7 @@ date: '2026-09-21'
 source: United Nations
 url_original: https://www.un.org/en/global-issues/thematic-brief-ai-agents-misalignment-losing-human-control
 url_canonical: https://www.un.org/en/global-issues/thematic-brief-ai-agents-misalignment-losing-human-control
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-21_064816_Inbox_ClawPilot - Daily AI News Digest
   - September 21, 2026.md
 content_hash: 6357e20b18286d5116f7ad990263f0d799afbe0754a7c144938148b770b409b0

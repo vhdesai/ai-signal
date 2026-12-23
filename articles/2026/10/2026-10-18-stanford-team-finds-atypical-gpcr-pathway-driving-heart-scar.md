@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: Bioengineer.org / Stanford
 url_original: https://bioengineer.org/atypical-gpcr-signaling-pathway-drives-heart-scarring-stanford-team-finds/
 url_canonical: https://bioengineer.org/atypical-gpcr-signaling-pathway-drives-heart-scarring-stanford-team-finds/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: a7d0b9a594dc6712115b7fecd8509a08f54530b4d67c67f341979f9149d4d3ab

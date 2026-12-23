@@ -5,7 +5,7 @@ date: '2026-05-26'
 source: arXiv
 url_original: https://arxiv.org/abs/2605.26086
 url_canonical: https://arxiv.org/abs/2605.26086
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 2340f9abdaef4516a34fd39a6a913686a6fab9c880cbc6a802cf8ec62a9040b9

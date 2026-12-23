@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: The Decoder
 url_original: https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/
 url_canonical: https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: dbecf3d3f1c00cd43e584e492fa5922a6f1c30e55f4e67190331cbfaefedc310

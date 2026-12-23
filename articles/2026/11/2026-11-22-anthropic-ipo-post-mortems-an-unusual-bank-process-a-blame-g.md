@@ -23,6 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 - 2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re
 - 2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic
 - 2026-09-18-anthropic-considers-a-pre-ipo-model-release-wall-street-on-e
@@ -40,5 +41,5 @@ Reuters reports that Anthropic, borrowing SpaceX's playbook, held its 22-bank sy
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re]] · [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-09-18-anthropic-considers-a-pre-ipo-model-release-wall-street-on-e]] · [[2026-09-29-anthropic-ipo-prospectus-devotes-80-of-261-pages-to-risk-war]]
+**Related:** [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]] · [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re]] · [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-09-18-anthropic-considers-a-pre-ipo-model-release-wall-street-on-e]] · [[2026-09-29-anthropic-ipo-prospectus-devotes-80-of-261-pages-to-risk-war]]
 <!-- graph:end -->

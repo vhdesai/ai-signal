@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c/
 url_canonical: https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 2efc641f101bb81bb302b8e7ee5ef73fd1737ef9e20fd0552a6b3939099ce16d

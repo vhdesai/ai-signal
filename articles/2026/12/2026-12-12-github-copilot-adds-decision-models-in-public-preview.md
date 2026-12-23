@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: Let’s Data Science
 url_original: https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f
 url_canonical: https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: ec26fcf1e6beb24f67c3a5f3e7bfe85240fc51c371d111599fbaa1c72eb45bcf

@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: Reuters via The Star
 url_original: https://www.thestar.com.my/business/business-news/2026/12/15/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports
 url_canonical: https://www.thestar.com.my/business/business-news/2026/12/15/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 5d86b293952b8bc41bb5d17a6c76ce3097dd9577588fedbc85b8907e24c8e654

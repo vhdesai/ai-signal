@@ -6,7 +6,7 @@ date: '2026-12-19'
 source: The Decoder
 url_original: https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/
 url_canonical: https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: a2fdd8b198c6ebf6f482a0a353304959d899b2254b91dfbce653e1d79c303a82

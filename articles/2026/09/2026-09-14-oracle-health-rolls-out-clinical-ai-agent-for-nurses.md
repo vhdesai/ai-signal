@@ -5,7 +5,7 @@ date: '2026-09-14'
 source: PR Newswire
 url_original: https://www.prnewswire.com/news-releases/oracle-health-clinical-ai-agent-helps-nurses-alleviate-documentation-burden
 url_canonical: https://www.prnewswire.com/news-releases/oracle-health-clinical-ai-agent-helps-nurses-alleviate-documentation-burden
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-14_064823_Inbox_ClawPilot - Daily AI News Digest
   - September 14, 2026.md
 content_hash: 64a50f1ee0686d3f433aec3cadda40c848a222804bd9f8520f6df298bbc419ff

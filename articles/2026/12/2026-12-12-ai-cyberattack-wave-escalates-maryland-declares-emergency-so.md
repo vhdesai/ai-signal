@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: NBC News
 url_original: https://www.nbcnews.com/tech/tech-news/social-security-administration-cuts-computer-connections-states-protec-rcna614271
 url_canonical: https://www.nbcnews.com/tech/tech-news/social-security-administration-cuts-computer-connections-states-protec-rcna614271
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 0f76bb78c7c2874a56bbd4814a48a6429d26e5f6918ce12acb6310ded3969dea

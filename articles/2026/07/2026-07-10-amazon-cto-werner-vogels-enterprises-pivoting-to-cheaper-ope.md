@@ -5,7 +5,7 @@ date: '2026-07-10'
 source: 'Source: Business Insider'
 url_original: https://uk.news.yahoo.com/companies-shifting-toward-cheaper-open-070000198.html
 url_canonical: https://uk.news.yahoo.com/companies-shifting-toward-cheaper-open-070000198.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-07-10_060949_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: 6d079586a1bad42c6da4d15e33cf9e15e4a4607deb5ebc05296526c4a57dd948

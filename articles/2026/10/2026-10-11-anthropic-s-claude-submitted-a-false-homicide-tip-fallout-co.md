@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: WSJ / Euronews / Al Jazeera / WPXI
 url_original: https://www.wsj.com/tech/ai/anthropic-ai-model-went-rogue-submitted-fake-unsolved-murder-tip
 url_canonical: https://www.wsj.com/tech/ai/anthropic-ai-model-went-rogue-submitted-fake-unsolved-murder-tip
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 661f4e245422eb5390dde82fc3fd2ce929e6eaf21ce6a398ffb6e0749e52e214

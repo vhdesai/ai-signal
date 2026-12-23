@@ -6,7 +6,7 @@ date: '2026-10-02'
 source: FWDStart / Condia
 url_original: https://fwdstart.com/replit-acquires-atta-egyptian-tunisian
 url_canonical: https://fwdstart.com/replit-acquires-atta-egyptian-tunisian
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: b7e473fca44acafab45089d7bb51d2bf679f84732639a85b310bd3d925542c2d

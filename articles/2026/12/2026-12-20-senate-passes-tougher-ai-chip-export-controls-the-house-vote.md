@@ -6,7 +6,7 @@ date: '2026-12-20'
 source: Bloomberg
 url_original: https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes
 url_canonical: https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-20_065012_Inbox_ClawPilot - Daily AI News Digest
   - December 20, 2026.md
 content_hash: dbc5e0bbd2717dd89ea9304d3aac31084cbc035024e6336c9ed3f416c9b09726

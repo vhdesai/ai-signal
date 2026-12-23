@@ -6,7 +6,7 @@ date: '2026-09-22'
 source: the-decoder
 url_original: https://the-decoder.com/openai-says-its-internal-model-solved-over-100-long-standing-math-problems-after-just-a-month-of-training/
 url_canonical: https://the-decoder.com/openai-says-its-internal-model-solved-over-100-long-standing-math-problems-after-just-a-month-of-training/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-22_064820_Inbox_ClawPilot - Daily AI News Digest
   - September 22, 2026.md
 content_hash: 2d5623b852bed3016433b77fe439b768b5716e94bbe58a12683af742304ef5a0

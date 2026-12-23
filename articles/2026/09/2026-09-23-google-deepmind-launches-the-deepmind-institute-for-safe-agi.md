@@ -5,7 +5,7 @@ date: '2026-09-23'
 source: The Hacker News
 url_original: https://institute.deepmind.com/essays/introducing-the-deepmind-institute/
 url_canonical: https://institute.deepmind.com/essays/introducing-the-deepmind-institute/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-23_064817_Inbox_ClawPilot - Daily AI News Digest
   - September 23, 2026.md
 content_hash: f39d9f61ccac951fe954c1139341ccfa682ab426382131c40cbd00522cdd0cea

@@ -5,8 +5,8 @@ date: '2026-12-21'
 source: CNBC]; [December 21, 2026] · [Proactive]; [December 21, 2026] · [The Information];
   [December 20, 2026] · [The Next Web
 url_original: null
-url_canonical: https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-21_070601_Inbox_Daily AI News Digest - December
   21, 2026.md
 content_hash: 33c00eef68bc189c68c65eb5108a57469cd2e493981b5a0499ec4d58576d886e
@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g
+- 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 - 2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda
 - 2026-12-20-backlash-to-anthropic-s-research-limits-widens-with-nvidia-a
-- 2026-09-14-anthropic-picks-nasdaq-for-potential-ipo
 embedding_id: 2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Anthropic joined the Nasdaq-100 on Monday, about a month after the largest IPO o
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g]] · [[2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda]] · [[2026-12-20-backlash-to-anthropic-s-research-limits-widens-with-nvidia-a]] · [[2026-09-14-anthropic-picks-nasdaq-for-potential-ipo]]
+**Related:** [[2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g]] · [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]] · [[2026-12-18-anthropic-closes-above-2-trillion-ahead-of-joining-the-nasda]] · [[2026-12-20-backlash-to-anthropic-s-research-limits-widens-with-nvidia-a]]
 <!-- graph:end -->

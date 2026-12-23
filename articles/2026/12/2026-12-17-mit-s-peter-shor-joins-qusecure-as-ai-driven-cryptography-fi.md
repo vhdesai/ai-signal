@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: Business Wire via Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/mit-mathematician-quantum-codebreaking-pioneer-130000282.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/mit-mathematician-quantum-codebreaking-pioneer-130000282.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: e5b12d0170ba601e1798c58501f2ae8d7b4beb3f14a72d1b9704a2991a37e5ca
@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-18-microsoft-moves-its-post-quantum-encryption-deadline-for-cri
+- 2026-12-21-an-ai-refutation-of-the-exponential-time-hypothesis-leaves-c
 - 2026-12-18-microsoft-pulls-its-post-quantum-cryptography-deadline-forwa
 - 2026-11-28-experts-warn-ai-labs-may-be-sitting-on-cryptography-breakthr
-- 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 embedding_id: 2026-12-17-mit-s-peter-shor-joins-qusecure-as-ai-driven-cryptography-fi
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Shor, whose 1994 algorithm showed that quantum computers could break public-key 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-18-microsoft-moves-its-post-quantum-encryption-deadline-for-cri]] · [[2026-12-18-microsoft-pulls-its-post-quantum-cryptography-deadline-forwa]] · [[2026-11-28-experts-warn-ai-labs-may-be-sitting-on-cryptography-breakthr]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]]
+**Related:** [[2026-12-18-microsoft-moves-its-post-quantum-encryption-deadline-for-cri]] · [[2026-12-21-an-ai-refutation-of-the-exponential-time-hypothesis-leaves-c]] · [[2026-12-18-microsoft-pulls-its-post-quantum-cryptography-deadline-forwa]] · [[2026-11-28-experts-warn-ai-labs-may-be-sitting-on-cryptography-breakthr]]
 <!-- graph:end -->

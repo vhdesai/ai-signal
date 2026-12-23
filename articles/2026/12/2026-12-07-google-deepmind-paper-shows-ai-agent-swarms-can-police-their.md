@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/google-deepmind-ai-agents-self-govern/
 url_canonical: https://cryptobriefing.com/google-deepmind-ai-agents-self-govern/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 9afbff7f3e61f73ce9a21178644828991893fa3a539daaf1cbc03ceb4926a366
@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-google-deepmind-details-real-time-security-monitoring-for-ai
 - 2026-12-10-ibm-research-explores-swarms-of-benevolent-ai-agents-to-rein
 - 2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l
 - 2026-05-14-google-deepmind-sketches-redesign-of-the-cursor-for-agentic
-- 2026-12-11-google-deepmind-argues-confidential-computing-can-reconcile
 embedding_id: 2026-12-07-google-deepmind-paper-shows-ai-agent-swarms-can-police-their
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google DeepMind research finds that groups of AI agents can detect fraud, retrac
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-ibm-research-explores-swarms-of-benevolent-ai-agents-to-rein]] · [[2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l]] · [[2026-05-14-google-deepmind-sketches-redesign-of-the-cursor-for-agentic]] · [[2026-12-11-google-deepmind-argues-confidential-computing-can-reconcile]]
+**Related:** [[2026-12-22-google-deepmind-details-real-time-security-monitoring-for-ai]] · [[2026-12-10-ibm-research-explores-swarms-of-benevolent-ai-agents-to-rein]] · [[2026-11-25-ai-agents-now-run-some-of-deepmind-s-gemini-experiments-as-l]] · [[2026-05-14-google-deepmind-sketches-redesign-of-the-cursor-for-agentic]]
 <!-- graph:end -->

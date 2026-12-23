@@ -5,7 +5,7 @@ date: '2026-12-17'
 source: Benzinga via Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/sergey-brin-deciding-ai-projects-134119683.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/sergey-brin-deciding-ai-projects-134119683.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: d1e62389288f5ab36aa3780fa126857e541def04c095e33271e0fd87b3fa1ca9

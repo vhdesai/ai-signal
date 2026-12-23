@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: Infosecurity Magazine
 url_original: https://www.infosecurity-magazine.com/news/ai-firms-data-protection-changes/
 url_canonical: https://www.infosecurity-magazine.com/news/ai-firms-data-protection-changes/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: b52f9fab3c3c4bea61c69947e7ef4aa23808cdd1749526e5d3fa212e8cc6c210

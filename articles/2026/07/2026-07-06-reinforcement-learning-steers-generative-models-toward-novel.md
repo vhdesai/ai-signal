@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials
 - 2026-08-07-cornell-ai-plus-chemistry-expands-the-design-space-for-batte
+- 2026-12-22-mit-uses-reinforcement-learning-to-cut-green-hydrogen-electr
 - 2026-05-11-nature-materials-publishes-peer-reviewed-review-on-memristor
 - 2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan
-- 2026-08-26-mit-s-crysvcd-designs-ai-generated-materials-that-are-actual
 embedding_id: 2026-07-06-reinforcement-learning-steers-generative-models-toward-novel
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Hyunsoo Park and Aron Walsh (Imperial College London) introduce a reinforcement-
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials]] · [[2026-08-07-cornell-ai-plus-chemistry-expands-the-design-space-for-batte]] · [[2026-05-11-nature-materials-publishes-peer-reviewed-review-on-memristor]] · [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]] · [[2026-08-26-mit-s-crysvcd-designs-ai-generated-materials-that-are-actual]]
+**Related:** [[2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials]] · [[2026-08-07-cornell-ai-plus-chemistry-expands-the-design-space-for-batte]] · [[2026-12-22-mit-uses-reinforcement-learning-to-cut-green-hydrogen-electr]] · [[2026-05-11-nature-materials-publishes-peer-reviewed-review-on-memristor]] · [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]]
 <!-- graph:end -->

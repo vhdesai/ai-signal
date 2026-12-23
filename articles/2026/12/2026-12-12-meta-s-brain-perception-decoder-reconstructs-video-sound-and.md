@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: Incrypted
 url_original: https://incrypted.com/en/meta-unveiled-ai-capable-of-recreating-video-sounds-and-speech-from-brain-activity/
 url_canonical: https://incrypted.com/en/meta-unveiled-ai-capable-of-recreating-video-sounds-and-speech-from-brain-activity/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 037403853a6dd2ee8b5964e848f6f27590977021d14a88dd7ea0280a0e250902

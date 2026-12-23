@@ -6,7 +6,7 @@ date: '2026-12-21'
 source: The Next Web
 url_original: https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote
 url_canonical: https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: 9fec6cf2f37c57021d1f42450a33498fcdc32f5251673836b71d796629643792

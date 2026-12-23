@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: Gizmodo / DeepMind
 url_original: https://gizmodo.com/deepmind-hurricane-forecast-model-extra-day-warning
 url_canonical: https://gizmodo.com/deepmind-hurricane-forecast-model-extra-day-warning
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 51f0d2fa295aecc0d999291e2c491653300f3a7fa0149500f94fad09b56c1708

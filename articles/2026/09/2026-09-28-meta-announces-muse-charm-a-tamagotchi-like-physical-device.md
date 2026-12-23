@@ -6,7 +6,7 @@ date: '2026-09-28'
 source: Mashable
 url_original: https://mashable.com/article/meta-muse-charm-tamagotchi-device
 url_canonical: https://mashable.com/article/meta-muse-charm-tamagotchi-device
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 33779d54e61deec4cc223ea9fe1a89bf0c4d071dcdd4dc36468a8f5c9850f4d0

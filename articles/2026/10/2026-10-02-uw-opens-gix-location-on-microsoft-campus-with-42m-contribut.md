@@ -5,7 +5,7 @@ date: '2026-10-02'
 source: Pulse 2.0
 url_original: https://pulse2.com/university-of-washington-gix-microsoft-campus
 url_canonical: https://pulse2.com/university-of-washington-gix-microsoft-campus
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: a511239e161625c10e01fe6deea68310c4acd7515c3acbb091222f9a26889aaf

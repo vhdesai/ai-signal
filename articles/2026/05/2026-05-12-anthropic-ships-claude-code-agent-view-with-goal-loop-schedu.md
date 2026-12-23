@@ -5,7 +5,7 @@ date: '2026-05-12'
 source: The Neuron
 url_original: https://www.theneuron.ai/explainer-articles/everything-that-happened-in-ai-today-tuesday-may-12-2026/
 url_canonical: https://www.theneuron.ai/explainer-articles/everything-that-happened-in-ai-today-tuesday-may-12-2026/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 47fda030d213ba7138c8e4ff5d4c60cfb83f227c019ef1d771663c80688cbf79

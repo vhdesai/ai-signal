@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: WinBuzzer
 url_original: https://winbuzzer.com/2026/12/18/microsoft-365-copilot-subscriber-growth-reportedly-slows-to-15-percent-xcxwbn/
 url_canonical: https://winbuzzer.com/2026/12/18/microsoft-365-copilot-subscriber-growth-reportedly-slows-to-15-percent-xcxwbn/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 48fb73f0564f17275b1d23d1b2a866c8f32af8e982a6049205700264a9468f98

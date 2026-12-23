@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: c9d41369a88345d9aae565918670444ddbe2028b76063ae80b26c03e8d308f5b

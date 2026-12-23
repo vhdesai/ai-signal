@@ -6,7 +6,7 @@ date: '2026-12-21'
 source: The Decoder
 url_original: https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/
 url_canonical: https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: fee749baba1ff0679cc27289fe8e72a3e2ab8da478926d501cbf2e956ec82cdd

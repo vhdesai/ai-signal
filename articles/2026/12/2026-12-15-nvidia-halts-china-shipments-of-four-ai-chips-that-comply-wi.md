@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: Reuters via HuffPost
 url_original: https://www.huffpost.com/entry/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say_n_6b214aefe4b06df78a81e800
 url_canonical: https://www.huffpost.com/entry/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say_n_6b214aefe4b06df78a81e800
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 2e2973f77a309e4983154dc1eeae18af9ee78759fa1f5907bb08419f7c7c3aa2

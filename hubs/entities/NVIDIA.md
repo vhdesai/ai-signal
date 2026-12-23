@@ -1,15 +1,26 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2355
+member_count: 2366
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2355 connected article(s).
+> Auto-generated entity hub. 2366 connected article(s).
 
+- `2026-12-22` [[2026-12-22-reuters-intel-wins-20b-in-chinese-ai-chip-commitments-from-b|Reuters: Intel wins $20B+ in Chinese AI chip commitments from ByteDance, Alibaba and Tencent as Nvidia falters]]
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
+- `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-13b-hugging-face-deal-as-the|Senators press DOJ on Nvidia's ~$13B Hugging Face deal as the EU takes over the merger review]]
+- `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-21` [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as|Scrutiny of Nvidia chip diversion widens across Southeast Asia]]
+- `2026-12-21` [[2026-12-21-nvidia-and-spacexsi-join-the-frontier-model-forum|Nvidia and SpaceXSI join the Frontier Model Forum]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
+- `2026-12-21` [[2026-12-21-house-passes-chip-export-control-package-331-0-sending-it-to|House passes chip export-control package 331–0, sending it to President Trump; China vows countermeasures]]
+- `2026-12-21` [[2026-12-21-congress-sends-the-chip-export-package-to-trump-on-a-331-0-h|Congress sends the chip export package to Trump on a 331-0 House vote as chip stocks fall and China vows countermeasures]]
+- `2026-12-21` [[2026-12-21-congress-sends-ai-chip-export-control-package-to-trump-after|Congress sends AI chip export-control package to Trump after 331-0 House vote; chip stocks slide]]
 - `2026-12-21` [[2026-12-21-china-vows-resolute-measures-as-the-house-votes-today-on-the|China vows "resolute measures" as the House votes today on the Senate's AI chip curbs]]
 - `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re|Anthropic joins the Nasdaq-100 as criticism of its Claude research limits widens]]
 - `2026-12-20` [[2026-12-20-wsj-nvidia-urged-southeast-asian-customers-to-drop-chinese-e|WSJ: Nvidia urged Southeast Asian customers to drop Chinese executives and investors]]

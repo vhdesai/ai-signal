@@ -5,7 +5,7 @@ date: '2026-05-28'
 source: Tatsunori Hashimoto (Stanford) at Cornell Tech Frontiers of AI Symposium
 url_original: https://ct-fais.github.io/
 url_canonical: https://ct-fais.github.io/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: 31056cf4ea212b8d5945260d835d5815267818eff5c46ce84f17fec5f904cf04

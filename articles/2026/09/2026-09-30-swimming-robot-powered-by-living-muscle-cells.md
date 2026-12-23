@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: VnExpress International
 url_original: https://e.vnexpress.net/news/tech/swimming-robot-living-muscle-cells
 url_canonical: https://e.vnexpress.net/news/tech/swimming-robot-living-muscle-cells
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: fdc2c878fcfd81dc39e38dd43927d4e10c44f13ad52e6abe49562d7e32f95cab

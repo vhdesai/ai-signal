@@ -6,7 +6,7 @@ date: '2026-12-07'
 source: The Next Web
 url_original: https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers
 url_canonical: https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 1055a938af046b929bb0b356e5726a9d36b6ded1fa64811dd591bf34cf0683bf

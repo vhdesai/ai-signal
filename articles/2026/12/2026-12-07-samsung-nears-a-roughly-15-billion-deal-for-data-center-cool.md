@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Investor’s Business Daily
 url_original: https://www.msn.com/en-us/technology/tech-companies/samsung-nears-15-billion-acquisition-of-modexus-stock-soars-50/ar-AA2j2xTR
 url_canonical: https://www.msn.com/en-us/technology/tech-companies/samsung-nears-15-billion-acquisition-of-modexus-stock-soars-50/ar-AA2j2xTR
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 800261b74aa2d65dda2e9fa9e52d47ff4a046a88fada5a0fb1d0b53435747787

@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: Tech-Insider
 url_original: https://tech-insider.org/claude-code-plugins-go-official-at-v2-1-302-2026/
 url_canonical: https://tech-insider.org/claude-code-plugins-go-official-at-v2-1-302-2026/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: 7116dd7742c0a1d70c8baccac9fbdc6cd2eebf91b7fc849b6443cd59e253ef92

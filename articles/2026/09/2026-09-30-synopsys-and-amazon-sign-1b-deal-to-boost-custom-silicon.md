@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Pluang / Proactive Investors
 url_original: https://pluang.com/blog/synopsys-amazon-1-billion-custom-silicon
 url_canonical: https://pluang.com/blog/synopsys-amazon-1-billion-custom-silicon
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: a09e6c0d6a8c14a884599c5a6856e48d39f1885906df8c08e4d8b64122b17f7c

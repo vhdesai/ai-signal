@@ -5,7 +5,7 @@ date: '2026-05-12'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/
 url_canonical: https://www.marktechpost.com/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: f5c9aec15b7d7218c8d6a8e5760f2a7763c737b5431ad0e85150fcbf030bfdf4
@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-18-import-ai-457-ai-stuxnet-the-muon-optimizer-and-positive-ali
 - 2026-05-03-mit-researchers-explain-why-llm-scaling-laws-work-the-superp
+- 2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley
 - 2026-05-20-acm-cais-2026-berkeley-and-mit-s-optimize-anything-challenge
 - 2026-04-23-cornell-and-purdue-publish-work-on-energy-efficient-attentio
-- 2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a
 embedding_id: 2026-05-12-tilde-research-introduces-aurora-leverage-aware-optimizer-fi
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Tilde Research released Aurora, a new neural network training optimizer targetin
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-18-import-ai-457-ai-stuxnet-the-muon-optimizer-and-positive-ali]] · [[2026-05-03-mit-researchers-explain-why-llm-scaling-laws-work-the-superp]] · [[2026-05-20-acm-cais-2026-berkeley-and-mit-s-optimize-anything-challenge]] · [[2026-04-23-cornell-and-purdue-publish-work-on-energy-efficient-attentio]] · [[2026-09-11-500k-in-grants-funds-non-transformer-architecture-research-a]]
+**Related:** [[2026-05-18-import-ai-457-ai-stuxnet-the-muon-optimizer-and-positive-ali]] · [[2026-05-03-mit-researchers-explain-why-llm-scaling-laws-work-the-superp]] · [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley]] · [[2026-05-20-acm-cais-2026-berkeley-and-mit-s-optimize-anything-challenge]] · [[2026-04-23-cornell-and-purdue-publish-work-on-energy-efficient-attentio]]
 <!-- graph:end -->

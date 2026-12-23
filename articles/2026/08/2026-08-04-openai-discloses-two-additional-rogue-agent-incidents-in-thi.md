@@ -6,7 +6,7 @@ date: '2026-08-04'
 source: OpenAI · Read article →
 url_original: https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/
 url_canonical: https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: c5d0fc876bad585faeb7ae7d96ed455b36f752136f0dfe44f9fe107f23aec8a7

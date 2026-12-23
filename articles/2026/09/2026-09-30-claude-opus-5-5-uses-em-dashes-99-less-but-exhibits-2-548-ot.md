@@ -6,7 +6,7 @@ date: '2026-09-30'
 source: VentureBeat
 url_original: https://venturebeat.com/ai/claude-opus-5-5-em-dash-writing-tells
 url_canonical: https://venturebeat.com/ai/claude-opus-5-5-em-dash-writing-tells
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: ae37cee6ab303b0f10bdd77aa1b8ff56ecffa371bc466731c9a9cfe991d466b5
@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-17-anthropic-released-claude-opus-4-7-fast-this-week-an-inferen
+- 2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-with-new-l
 - 2026-09-22-anthropic-releases-claude-opus-5-5-with-85-fewer-containment
 - 2026-07-24-anthropic-cuts-80-of-claude-code-s-system-prompt-under-new-c
-- 2026-07-11-claude-opus-4-7-is-now-generally-available
 embedding_id: 2026-09-30-claude-opus-5-5-uses-em-dashes-99-less-but-exhibits-2-548-ot
 event_name: ''
 ---
@@ -40,5 +40,5 @@ VentureBeat's forensic audit of Claude Opus 5.5 finds Anthropic aggressively pur
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-17-anthropic-released-claude-opus-4-7-fast-this-week-an-inferen]] · [[2026-09-22-anthropic-releases-claude-opus-5-5-with-85-fewer-containment]] · [[2026-07-24-anthropic-cuts-80-of-claude-code-s-system-prompt-under-new-c]] · [[2026-07-11-claude-opus-4-7-is-now-generally-available]]
+**Related:** [[2026-05-17-anthropic-released-claude-opus-4-7-fast-this-week-an-inferen]] · [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-with-new-l]] · [[2026-09-22-anthropic-releases-claude-opus-5-5-with-85-fewer-containment]] · [[2026-07-24-anthropic-cuts-80-of-claude-code-s-system-prompt-under-new-c]]
 <!-- graph:end -->

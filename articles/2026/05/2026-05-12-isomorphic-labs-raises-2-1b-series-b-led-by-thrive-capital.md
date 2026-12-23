@@ -5,7 +5,7 @@ date: '2026-05-12'
 source: TMCnet / CNW
 url_original: https://www.tmcnet.com/usubmit/2026/05/12/10381357.htm
 url_canonical: https://www.tmcnet.com/usubmit/2026/05/12/10381357.htm
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: d26abf5c8e5c64ca1a5079dfed87e38d74a600f68347c7eb17201b61a1c53090

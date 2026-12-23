@@ -5,7 +5,7 @@ date: '2026-09-05'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/09/05/seattle-times-and-newsday-are-the-latest-publications-to-sue-openai-and-microsoft/
 url_canonical: https://techcrunch.com/2026/09/05/seattle-times-and-newsday-are-the-latest-publications-to-sue-openai-and-microsoft/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-06_064851_Inbox_ClawPilot - Daily AI News Digest
   - September 6, 2026.md
 content_hash: 76fa9df987ce597d51ee28ce6702a323f515992f8a934a2ee35555892cce4e33

@@ -5,7 +5,7 @@ date: '2026-05-12'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/05/12/musk-mulled-handing-openai-to-his-children-altman-testifies/
 url_canonical: https://techcrunch.com/2026/05/12/musk-mulled-handing-openai-to-his-children-altman-testifies/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: d27be31afb8145eaed2bfc48c394d5e186c50010eb7c82a6ad0c7c6c8f5ae73c

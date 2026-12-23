@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/article/new-york-attorney-general-investigating-nvidia-over-affairs-megaspeed-relationship-173849172.html
 url_canonical: https://finance.yahoo.com/technology/ai/article/new-york-attorney-general-investigating-nvidia-over-affairs-megaspeed-relationship-173849172.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: b498195b5d2648a1770225df8e4d223ef600c3c511b7aacea317c1299a9700f3

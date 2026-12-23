@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: Reuters
 url_original: https://www.msn.com/en-us/money/companies/exclusive-five-us-state-leaders-want-to-delay-anthropics-index-entry-citing-spacex-volatility/ar-AA2j7f9r
 url_canonical: https://www.msn.com/en-us/money/companies/exclusive-five-us-state-leaders-want-to-delay-anthropics-index-entry-citing-spacex-volatility/ar-AA2j7f9r
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 451b41f563b96b720d25ba64c35b23cacf3daf599b6bc5b227e1ba3d32fe6bef

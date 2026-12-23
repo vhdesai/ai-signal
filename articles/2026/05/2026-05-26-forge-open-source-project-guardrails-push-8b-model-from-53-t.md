@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w
 - 2026-05-26-ft-testing-open-source-ai-guardrails-on-meta-and-google-mode
 - 2026-05-31-guardrail-free-open-weight-models-become-dramatically-easier
 - 2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h
 - 2026-08-10-openai-ships-a-less-restricted-cyber-model-for-defenders-und
-- 2026-09-06-stripping-safety-guardrails-from-open-weight-models-is-now-a
 embedding_id: 2026-05-26-forge-open-source-project-guardrails-push-8b-model-from-53-t
 event_name: ''
 ---
@@ -41,5 +41,5 @@ A newly surfaced open-source project, Forge, is drawing strong academic and prac
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-26-ft-testing-open-source-ai-guardrails-on-meta-and-google-mode]] · [[2026-05-31-guardrail-free-open-weight-models-become-dramatically-easier]] · [[2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h]] · [[2026-08-10-openai-ships-a-less-restricted-cyber-model-for-defenders-und]] · [[2026-09-06-stripping-safety-guardrails-from-open-weight-models-is-now-a]]
+**Related:** [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w]] · [[2026-05-26-ft-testing-open-source-ai-guardrails-on-meta-and-google-mode]] · [[2026-05-31-guardrail-free-open-weight-models-become-dramatically-easier]] · [[2026-05-31-de-restricted-open-weight-models-grow-easier-to-obtain-and-h]] · [[2026-08-10-openai-ships-a-less-restricted-cyber-model-for-defenders-und]]
 <!-- graph:end -->

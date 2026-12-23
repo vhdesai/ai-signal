@@ -5,7 +5,7 @@ date: '2026-12-16'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/
 url_canonical: https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 242bc6cc1dae00ea50a6692419d1db76824a3fe75fabc79388f864472b85a84b

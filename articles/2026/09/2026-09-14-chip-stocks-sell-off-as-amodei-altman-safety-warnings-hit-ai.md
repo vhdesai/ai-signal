@@ -5,7 +5,7 @@ date: '2026-09-14'
 source: 24/7 Wall St.
 url_original: https://247wallst.com/investing/2026/09/14/chip-stocks-tumble-as-ai-pacing-call-reaches-beyond-memory/
 url_canonical: https://247wallst.com/investing/2026/09/14/chip-stocks-tumble-as-ai-pacing-call-reaches-beyond-memory/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-14_064823_Inbox_ClawPilot - Daily AI News Digest
   - September 14, 2026.md
 content_hash: 018a3ce1f255d93e7ee2613cbf459c692bab982ecd3526294fa0b2ced7517d27

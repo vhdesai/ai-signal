@@ -5,7 +5,7 @@ date: '2026-12-17'
 source: MIT News
 url_original: https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217
 url_canonical: https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 99673f01be6633685c80e1171567226caec7c33a3a64a857344834c0ff3399c5

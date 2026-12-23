@@ -6,7 +6,7 @@ date: '2026-05-12'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/05/12/potholes-cost-cities-millions-samsara-using-ai-trucks-fix/
 url_canonical: https://techcrunch.com/2026/05/12/potholes-cost-cities-millions-samsara-using-ai-trucks-fix/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 0f1faf51eaacf04f1cb265dbdc700322d0271bf7df20d8900c17c9526b3c652a

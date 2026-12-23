@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: PR Newswire
 url_original: https://www.prnewswire.com/news-releases/institute-of-foundation-models-and-inception42-launch-jais-3-the-worlds-leading-arabic-native-ai-for-speech-writing-and-agents-302000000.html
 url_canonical: https://www.prnewswire.com/news-releases/institute-of-foundation-models-and-inception42-launch-jais-3-the-worlds-leading-arabic-native-ai-for-speech-writing-and-agents-302000000.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 6c402b4a3a4f1064f1a99665aea6415b28850b3af5e0964ab78f431a3f48a700

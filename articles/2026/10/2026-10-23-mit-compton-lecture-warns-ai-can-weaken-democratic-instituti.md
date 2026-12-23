@@ -6,7 +6,7 @@ date: '2026-10-23'
 source: MIT News AI
 url_original: https://news.mit.edu/2026/martha-minow-speaks-on-sustaining-democracy-using-overcoming-ai-1023
 url_canonical: https://news.mit.edu/2026/martha-minow-speaks-on-sustaining-democracy-using-overcoming-ai-1023
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-24_064722_Inbox_ClawPilot - Daily AI News Digest
   - October 24, 2026.md
 content_hash: 74fb1837de39ba5578435a1638bf84268ef4a2cc30fb52148eb686f215b42e3d

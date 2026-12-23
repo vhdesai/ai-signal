@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: Austin American-Statesman / UT Austin
 url_original: https://www.statesman.com/story/news/healthcare/2026/10/13/ut-austin-hospital-ai-health-care/
 url_canonical: https://www.statesman.com/story/news/healthcare/2026/10/13/ut-austin-hospital-ai-health-care/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: aef3fea06caa1a74b98106ad69a564f0863d3890c06d1583289d84469bf1d879

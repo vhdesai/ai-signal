@@ -6,7 +6,7 @@ date: '2026-12-19'
 source: Superpower Daily
 url_original: https://superpowerdaily.com/posts/mark-kelly-proposes-letting-federal-examiners-halt-risky-ai-training-for-72-hours
 url_canonical: https://superpowerdaily.com/posts/mark-kelly-proposes-letting-federal-examiners-halt-risky-ai-training-for-72-hours
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 9dc2d6a188f176999a897872da4c97fd3919077ec55d2ee683f3a4ced74e31cd

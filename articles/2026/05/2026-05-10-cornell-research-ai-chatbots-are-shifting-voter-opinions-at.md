@@ -6,7 +6,7 @@ date: '2026-05-10'
 source: 🔗 Business Insider / Markets  · 🏛 Cornell University
 url_original: https://markets.businessinsider.com/news/stocks/visibility-360-research-reveals-most-campaigns-invisible-to-ai-when-voters-ask-1036134398
 url_canonical: https://markets.businessinsider.com/news/stocks/visibility-360-research-reveals-most-campaigns-invisible-to-ai-when-voters-ask-1036134398
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: 4065b92dd93c6d7b959038b46f343b67ed2ed64aec68fefd47cc9605913cb908

@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: Futurism / BigGo Finance / Mashable
 url_original: https://futurism.com/mark-zuckerberg-launched-meta-muse-safety-concerns
 url_canonical: https://futurism.com/mark-zuckerberg-launched-meta-muse-safety-concerns
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: ee94d0b28664b7588be68dafb17fb516a77835b31f151a91050794b64e553826

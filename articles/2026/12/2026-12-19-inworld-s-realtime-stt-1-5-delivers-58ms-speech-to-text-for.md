@@ -6,7 +6,7 @@ date: '2026-12-19'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/
 url_canonical: https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-20_065012_Inbox_ClawPilot - Daily AI News Digest
   - December 20, 2026.md
 content_hash: 6aed84a8275268cef041b830518657f0fe2ba16eb255dfb98a6fde8a8a8ac0f6

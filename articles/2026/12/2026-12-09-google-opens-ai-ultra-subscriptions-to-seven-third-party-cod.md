@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: Google Blog
 url_original: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
 url_canonical: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 1a28c5d29d9648ed344db88f84101b4698fd011205dd7ae85b7b521f545b2620

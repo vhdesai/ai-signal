@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/andon-labs-ai-startups-no-profit/
 url_canonical: https://cryptobriefing.com/andon-labs-ai-startups-no-profit/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: b1c626eca1c08e82239e9c870c89a7405efb4c851031601eb84dd7135884af7d

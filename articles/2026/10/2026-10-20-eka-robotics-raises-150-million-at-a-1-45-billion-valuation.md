@@ -4,14 +4,14 @@ title: Eka Robotics raises $150 million at a $1.45 billion valuation for its phy
   platform
 date: '2026-10-20'
 source: TechCrunch
-url_original: https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/
-url_canonical: https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/
-url_status: ok
+url_original: null
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-10-20_135158_Inbox_ClawPilot - Daily AI News Digest
   – October 20, 2026.md
 content_hash: 66b6d0aa782adb8340a8d76350b77cf2736bff8d59f98ae78350fcd6e559727e
 normalized_title_hash: e714267b42ab1307
-canonical_url_hash: 5c947a61567ff990
+canonical_url_hash: ''
 tags:
 - Trending
 entities: []

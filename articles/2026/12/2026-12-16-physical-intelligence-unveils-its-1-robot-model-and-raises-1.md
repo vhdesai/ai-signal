@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: Tech Times
 url_original: https://www.techtimes.com/articles/332704/20261217/robot-ai-hits-50-progress-near-seven-minute-tasks-physical-intelligence-1-39-seconds.htm
 url_canonical: https://www.techtimes.com/articles/332704/20261217/robot-ai-hits-50-progress-near-seven-minute-tasks-physical-intelligence-1-39-seconds.htm
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 3efe19cd3ac8ee411514003c196379ba75bd896cb9ec1c298a1f258634df516b

@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: Startup Fortune
 url_original: https://startupfortune.com/virginias-governor-wants-power-to-cut-compute-to-dangerous-ai-models-with-1-million-daily-fines/
 url_canonical: https://startupfortune.com/virginias-governor-wants-power-to-cut-compute-to-dangerous-ai-models-with-1-million-daily-fines/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: fd2709640036e4113a103cf7ebca1aa3e3ec716472fb6c6abe630fbbb362c22f

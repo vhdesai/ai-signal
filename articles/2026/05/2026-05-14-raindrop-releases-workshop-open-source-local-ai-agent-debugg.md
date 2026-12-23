@@ -5,7 +5,7 @@ date: '2026-05-14'
 source: VentureBeat
 url_original: https://venturebeat.com/technology/developers-can-now-debug-and-evaluate-ai-agents-locally-with-raindrops-open-source-tool-workshop
 url_canonical: https://venturebeat.com/technology/developers-can-now-debug-and-evaluate-ai-agents-locally-with-raindrops-open-source-tool-workshop
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: 8305cc174a8d6369d8ad2e68565a955514f85532dea89dee6fedb327b69918b6

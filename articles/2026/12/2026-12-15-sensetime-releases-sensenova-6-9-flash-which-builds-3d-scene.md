@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: TechNode
 url_original: https://technode.com/2026/12/15/sensetime-launches-sensenova-6-9-flash-with-3d-creation-and-code-generated-video/
 url_canonical: https://technode.com/2026/12/15/sensetime-launches-sensenova-6-9-flash-with-3d-creation-and-code-generated-video/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: b8ccbb7a4a370eaec8599b51d7a995694dd80b13c9c4e4c2533f999cfef53a8a

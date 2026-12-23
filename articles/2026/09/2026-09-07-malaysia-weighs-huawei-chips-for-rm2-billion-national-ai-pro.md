@@ -6,7 +6,7 @@ date: '2026-09-07'
 source: Bloomberg
 url_original: https://www.bloomberg.com/news/articles/2026-09-07/malaysia-considers-defying-us-with-huawei-chips-for-ai-projects
 url_canonical: https://www.bloomberg.com/news/articles/2026-09-07/malaysia-considers-defying-us-with-huawei-chips-for-ai-projects
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-07_064921_Inbox_ClawPilot - Daily AI News Digest
   - September 7, 2026.md
 content_hash: f4c8d8e0e8361066cfe04718964ad1c158fcc48489b6be0576bdfbece5cc5684

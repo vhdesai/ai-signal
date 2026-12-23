@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: Barron’s
 url_original: https://www.barrons.com/news/samsung-pays-14-5-billion-for-us-data-centre-cooling-specialist-165c9116
 url_canonical: https://www.barrons.com/news/samsung-pays-14-5-billion-for-us-data-centre-cooling-specialist-165c9116
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 21c3a72c5b668753e9614fb92e215b1193477f1b8d1ab6423bceb50f89f01ddc

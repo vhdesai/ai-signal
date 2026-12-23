@@ -1,14 +1,21 @@
 ---
 type: entity-hub
 hub: Alibaba
-member_count: 596
+member_count: 603
 ---
 
 # Alibaba
 
-> Auto-generated entity hub. 596 connected article(s).
+> Auto-generated entity hub. 603 connected article(s).
 
+- `2026-12-22` [[2026-12-22-reuters-intel-wins-20b-in-chinese-ai-chip-commitments-from-b|Reuters: Intel wins $20B+ in Chinese AI chip commitments from ByteDance, Alibaba and Tencent as Nvidia falters]]
+- `2026-12-22` [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w|New CyberWarBench finds open-weight models can breach some web apps in under five minutes for less than 25 cents]]
+- `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
+- `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-runs-on-huawei-and-alibaba-chips|Moonshot's Kimi K3.2 Flash runs on Huawei and Alibaba chips "without any loss in model quality"]]
+- `2026-12-22` [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-a-low-cost-model-aimed|Moonshot AI launches Kimi K3.2 Flash, a low-cost model aimed squarely at DeepSeek]]
+- `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
 - `2026-12-20` [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe|Senate passes AI chip export-control package; House vote expected today, China vows "resolute measures"]]
 - `2026-12-19` [[2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max|Tencent's WorkBuddy office agent adds Alibaba's Qwen4-Max]]
 - `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]

@@ -13,7 +13,6 @@ normalized_title_hash: e3bc29727d936396
 canonical_url_hash: ''
 tags: []
 entities:
-- Microsoft
 - NVIDIA
 themes:
 - datacenter-infrastructure
@@ -35,7 +34,7 @@ Nvidia reported Q2 FY2027 revenue of $96.2 billion, up 106% YoY, with data cente
 <!-- graph:start -->
 ## Connections
 
-**Entities:** [[Microsoft]] · [[NVIDIA]]
+**Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Infrastructure Investments]]
 **Canonical:** [[2026-08-26-nvidia-beats-on-fiscal-q2-with-96-22b-revenue-shares-still-s]]
 **Related:** [[2026-08-26-nvidia-q2-revenue-doubles-to-96-2b-guides-to-108b-as-ai-cape]]

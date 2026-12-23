@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: Help Net Security / CNET
 url_original: https://www.helpnetsecurity.com/2026/10/13/meta-muse-wonder-safeguards-ai-agents/
 url_canonical: https://www.helpnetsecurity.com/2026/10/13/meta-muse-wonder-safeguards-ai-agents/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: 6806ecdfd84edb2d8eab870402d033c61e5c00584053568f71d41af20ae5ae09
@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate
 - 2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash
 - 2026-10-05-meta-muse-privacy-concerns-extend-to-non-users
 - 2026-09-30-meta-disputes-report-that-its-muse-agent-read-private-messag
-- 2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine
 embedding_id: 2026-10-13-meta-details-muse-wonder-safeguards-for-ai-agents-acting-on
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Meta outlined safeguards for Muse Wonder agents that act on users’ behalf, inc
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash]] · [[2026-10-05-meta-muse-privacy-concerns-extend-to-non-users]] · [[2026-09-30-meta-disputes-report-that-its-muse-agent-read-private-messag]] · [[2026-09-27-meta-s-muse-agent-faces-trust-scrutiny-after-virtual-machine]]
+**Related:** [[2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate]] · [[2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash]] · [[2026-10-05-meta-muse-privacy-concerns-extend-to-non-users]] · [[2026-09-30-meta-disputes-report-that-its-muse-agent-read-private-messag]]
 <!-- graph:end -->

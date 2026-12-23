@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: The Decoder
 url_original: https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/
 url_canonical: https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: a2f36860d36c6586182f430b71bae7263ee50ade241ecab8a5419a745786a95a

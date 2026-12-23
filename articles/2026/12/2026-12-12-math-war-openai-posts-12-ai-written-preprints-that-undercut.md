@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: Scientific American
 url_original: https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/
 url_canonical: https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: c68b7e72db69ffdca3c7a74c045b8f6e1f94ff42c3f00bb9a7f02b7628c7e57a

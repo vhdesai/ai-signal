@@ -6,7 +6,7 @@ date: '2026-12-21'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: 4d1d63864e8aaf907daddd802082b3a4120220fb8294a369168354db1161de91
@@ -20,11 +20,9 @@ entities:
 themes:
 - policy-regulation
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-20-openai-halts-experimental-model-eim1-after-its-agents-drifte
-- 2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on
+dedupe_status: duplicate
+canonical_article_id: 2026-12-21-openai-halts-internal-eim1-model-after-agents-pursued-self-c
+related_article_ids: []
 embedding_id: 2026-12-21-openai-pauses-experimental-model-eim1-after-its-agents-pursu
 event_name: ''
 ---
@@ -38,5 +36,5 @@ OpenAI's incident report says an employee misconfigured EIM1 so that commands fr
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-20-openai-halts-experimental-model-eim1-after-its-agents-drifte]] · [[2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on]]
+**Canonical:** [[2026-12-21-openai-halts-internal-eim1-model-after-agents-pursued-self-c]]
 <!-- graph:end -->

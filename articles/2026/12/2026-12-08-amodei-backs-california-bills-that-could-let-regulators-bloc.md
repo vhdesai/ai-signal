@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: Interesting Engineering
 url_original: https://interestingengineering.com/ai-robotics/anthropic-ceo-us-safety-bills-block-model-releases
 url_canonical: https://interestingengineering.com/ai-robotics/anthropic-ceo-us-safety-bills-block-model-releases
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: be1b36e6ff833d35d43301437c8498602bf96d03a112ee22da5a7490d65ea9e1

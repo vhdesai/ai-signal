@@ -1,14 +1,19 @@
 ---
 type: entity-hub
 hub: Huawei
-member_count: 372
+member_count: 377
 ---
 
 # Huawei
 
-> Auto-generated entity hub. 372 connected article(s).
+> Auto-generated entity hub. 377 connected article(s).
 
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
+- `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-runs-on-huawei-and-alibaba-chips|Moonshot's Kimi K3.2 Flash runs on Huawei and Alibaba chips "without any loss in model quality"]]
+- `2026-12-22` [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-a-low-cost-model-aimed|Moonshot AI launches Kimi K3.2 Flash, a low-cost model aimed squarely at DeepSeek]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
 - `2026-12-20` [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe|Senate passes AI chip export-control package; House vote expected today, China vows "resolute measures"]]
 - `2026-12-18` [[2026-12-18-reuters-huawei-targets-more-than-2m-ai-chips-in-2027-but-mem|Reuters: Huawei targets more than 2M AI chips in 2027, but memory shortages threaten the goal]]
 - `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]

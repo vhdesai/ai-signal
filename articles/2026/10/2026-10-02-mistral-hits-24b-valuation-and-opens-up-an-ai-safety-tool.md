@@ -5,7 +5,7 @@ date: '2026-10-02'
 source: Shattered.io / The Logic / Tech.eu
 url_original: https://shattered.io/mistral-24-billion-valuation
 url_canonical: https://shattered.io/mistral-24-billion-valuation
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: 8b44390ebdb117bbca2111f07e2693e07a06a95b1c80c3465486880df6cd2e05

@@ -6,7 +6,7 @@ date: '2026-05-14'
 source: AI News
 url_original: https://www.artificialintelligence-news.com/news/physical-ai-humanoid-robots-factories/
 url_canonical: https://www.artificialintelligence-news.com/news/physical-ai-humanoid-robots-factories/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: 3bfb71d8e6111f889bfd2ca206ef4fff9b3416e74f3e8809ffc2dfee08c3a15f

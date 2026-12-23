@@ -6,7 +6,7 @@ date: '2026-12-20'
 source: The Decoder
 url_original: https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/
 url_canonical: https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: 4aae2b55b7d4437445632814b9bd81103ecb910fa17bf445ed44c67bd38ae09b

@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: Cryptopolitan
 url_original: https://www.cryptopolitan.com/south-korea-launches-free-national-ai/
 url_canonical: https://www.cryptopolitan.com/south-korea-launches-free-national-ai/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: 929a7ffd01f405a23dfa42a5b2eb060dd1bfa80735b64b2e587a656002a1171e

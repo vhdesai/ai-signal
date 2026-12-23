@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: Discover SWNS
 url_original: https://www.discovermagazine.com/technology/when-ai-chatbots-will-go-rogue-can-be-calculated-by-formula-say-physicists
 url_canonical: https://www.discovermagazine.com/technology/when-ai-chatbots-will-go-rogue-can-be-calculated-by-formula-say-physicists
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: e9cd005dfc488c8f2dff7e2360222704f240ab185e152b436405ceee3ed7fe8e

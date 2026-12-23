@@ -6,7 +6,7 @@ date: '2026-09-30'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/09/30/nvidia-physis-lang-cosmos-3-veo-3-1/
 url_canonical: https://www.marktechpost.com/2026/09/30/nvidia-physis-lang-cosmos-3-veo-3-1/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 3831c66d9d2b5250e296b81359a1605a940481be6657ef2200efb824ab9bc090

@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/
 url_canonical: https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 4e0fea8f053a4c5e943e71a6c36f81bc5cf736fc78ff90c94938e61b16de8196

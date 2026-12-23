@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-11-10-deepmind-brings-machine-checked-proofs-to-a-signal-protocol
 - 2026-04-02-google-deepmind-s-research-division-published-a-notable-pape
 - 2026-12-07-google-deepmind-paper-shows-ai-agent-swarms-can-police-their
+- 2026-12-22-google-deepmind-details-real-time-security-monitoring-for-ai
 embedding_id: 2026-12-11-google-deepmind-argues-confidential-computing-can-reconcile
 event_name: ''
 ---
@@ -38,5 +39,5 @@ In a new essay, Google DeepMind argues that robust oversight of high-stakes AI u
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-23-google-introduces-server-side-memory-to-private-ai-compute]] · [[2026-11-10-deepmind-brings-machine-checked-proofs-to-a-signal-protocol]] · [[2026-04-02-google-deepmind-s-research-division-published-a-notable-pape]] · [[2026-12-07-google-deepmind-paper-shows-ai-agent-swarms-can-police-their]]
+**Related:** [[2026-09-23-google-introduces-server-side-memory-to-private-ai-compute]] · [[2026-11-10-deepmind-brings-machine-checked-proofs-to-a-signal-protocol]] · [[2026-04-02-google-deepmind-s-research-division-published-a-notable-pape]] · [[2026-12-07-google-deepmind-paper-shows-ai-agent-swarms-can-police-their]] · [[2026-12-22-google-deepmind-details-real-time-security-monitoring-for-ai]]
 <!-- graph:end -->

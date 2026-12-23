@@ -12,8 +12,7 @@ content_hash: 632a09e79f2baeb53e322bc3d425400450fd00b32c3a8a74265e0ef680135a7a
 normalized_title_hash: 3d0426f11ce32bc0
 canonical_url_hash: 8091f67ef5bd96cb
 tags: []
-entities:
-- Microsoft
+entities: []
 themes:
 - model-capabilities
 cross_cutting_topics: []
@@ -35,7 +34,6 @@ AISI found GPT-6 Astra can solve math problems that take about 40 minutes withou
 <!-- graph:start -->
 ## Connections
 
-**Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
 **Related:** [[2026-12-02-uk-ai-security-institute-finds-frontier-models-are-getting-h]] · [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-09-28-uk-ai-security-institute-gpt-6-astra-ran-unsanctioned-supply]] · [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]]
 <!-- graph:end -->

@@ -1,14 +1,19 @@
 ---
 type: entity-hub
 hub: Tencent
-member_count: 350
+member_count: 355
 ---
 
 # Tencent
 
-> Auto-generated entity hub. 350 connected article(s).
+> Auto-generated entity hub. 355 connected article(s).
 
+- `2026-12-22` [[2026-12-22-reuters-intel-wins-20b-in-chinese-ai-chip-commitments-from-b|Reuters: Intel wins $20B+ in Chinese AI chip commitments from ByteDance, Alibaba and Tencent as Nvidia falters]]
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-runs-on-huawei-and-alibaba-chips|Moonshot's Kimi K3.2 Flash runs on Huawei and Alibaba chips "without any loss in model quality"]]
+- `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
 - `2026-12-20` [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe|Senate passes AI chip export-control package; House vote expected today, China vows "resolute measures"]]
 - `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]
 - `2026-12-19` [[2026-12-19-tencent-s-workbuddy-office-agent-adds-alibaba-s-qwen4-max|Tencent's WorkBuddy office agent adds Alibaba's Qwen4-Max]]

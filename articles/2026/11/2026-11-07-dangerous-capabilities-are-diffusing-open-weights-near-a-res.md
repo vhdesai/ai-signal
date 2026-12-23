@@ -28,6 +28,7 @@ related_article_ids:
 - 2026-11-07-dangerous-capabilities-diffuse-open-weights-near-a-restricte
 - 2026-11-07-open-weight-deepseek-model-nears-openai-s-restricted-cyber-m
 - 2026-08-04-open-weight-ai-models-narrow-the-capability-gap-while-safety
+- 2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w
 embedding_id: 2026-11-07-dangerous-capabilities-are-diffusing-open-weights-near-a-res
 event_name: ''
 ---
@@ -41,5 +42,5 @@ On Vals AI's CyberOffense benchmark, where agents attack simulated corporate net
 
 **Entities:** [[DeepSeek]] · [[OpenAI]] · [[Tencent]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-11-07-dangerous-capabilities-diffuse-open-weights-near-a-restricte]] · [[2026-11-07-open-weight-deepseek-model-nears-openai-s-restricted-cyber-m]] · [[2026-08-04-open-weight-ai-models-narrow-the-capability-gap-while-safety]]
+**Related:** [[2026-11-07-dangerous-capabilities-diffuse-open-weights-near-a-restricte]] · [[2026-11-07-open-weight-deepseek-model-nears-openai-s-restricted-cyber-m]] · [[2026-08-04-open-weight-ai-models-narrow-the-capability-gap-while-safety]] · [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w]]
 <!-- graph:end -->

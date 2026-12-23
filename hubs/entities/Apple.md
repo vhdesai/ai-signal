@@ -1,14 +1,16 @@
 ---
 type: entity-hub
 hub: Apple
-member_count: 680
+member_count: 682
 ---
 
 # Apple
 
-> Auto-generated entity hub. 680 connected article(s).
+> Auto-generated entity hub. 682 connected article(s).
 
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
 - `2026-12-20` [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op|MIT's Andrew Sutherland: all 48 independent checks pass on OpenAI's Lean proof of weak Birch–Swinnerton-Dyer]]
 - `2026-12-20` [[2026-12-20-apple-job-listing-shows-it-is-building-on-device-siri-ai-age|Apple job listing shows it is building on-device Siri AI agents]]
 - `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]

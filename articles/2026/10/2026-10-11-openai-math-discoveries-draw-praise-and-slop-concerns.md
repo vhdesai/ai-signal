@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: NBC News
 url_original: https://www.nbcnews.com/tech/innovation/openai-math-discoveries-jewels-slop-mathematicians-rcna000000
 url_canonical: https://www.nbcnews.com/tech/innovation/openai-math-discoveries-jewels-slop-mathematicians-rcna000000
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: dd14ab16d1bd436ac6fa97b859b033278edccfe53849f60d1b94578fe47761b3

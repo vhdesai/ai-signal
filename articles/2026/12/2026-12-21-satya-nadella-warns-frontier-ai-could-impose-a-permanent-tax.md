@@ -4,8 +4,8 @@ title: Satya Nadella warns frontier AI could impose a “permanent tax” on cyb
 date: '2026-12-21'
 source: CSO Online
 url_original: null
-url_canonical: https://www.csoonline.com/article/4263798/nadella-warns-ai-could-impose-a-permanent-tax-on-cyber-defense.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-21_060124_Inbox_Daily AI News Digest - December
   21, 2026.md
 content_hash: 0462039918f953b22f08629a6311c24739275813d34b49f33dcf9c03a8614b18
@@ -24,8 +24,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen
+- 2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber
 - 2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta
-- 2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star
 embedding_id: 2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax
 event_name: ''
 ---
@@ -39,5 +39,5 @@ In a Sunday essay, Microsoft CEO Satya Nadella warned that each new frontier mod
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen]] · [[2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta]] · [[2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star]]
+**Related:** [[2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen]] · [[2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber]] · [[2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta]]
 <!-- graph:end -->

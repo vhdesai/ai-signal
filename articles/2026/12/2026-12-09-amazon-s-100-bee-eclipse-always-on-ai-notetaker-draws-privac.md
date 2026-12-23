@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: Engadget
 url_original: https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/
 url_canonical: https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 5dd620641b491f4f6b84ac7a31254b5965cfd521c094c88b19972a209f74cc88

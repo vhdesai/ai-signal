@@ -6,7 +6,7 @@ date: '2026-12-06'
 source: OfficeChai
 url_original: https://officechai.com/ai/anonymous-sender-gives-princeton-mathematicians-a-4-5-million-line-lean-proof-of-resolution-of-singularities-in-positive-characteristic-open-for-60-years/
 url_canonical: https://officechai.com/ai/anonymous-sender-gives-princeton-mathematicians-a-4-5-million-line-lean-proof-of-resolution-of-singularities-in-positive-characteristic-open-for-60-years/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 4f373b57bde1e249d6c4b4a02fabba1ac1d518803f425763389fd608ba81d52f

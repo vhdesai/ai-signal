@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/ibm-aws-launch-transformation-group-130000991.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/ibm-aws-launch-transformation-group-130000991.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 72f9e40e7eca2deb71ff03903317d5caa30f095b7376b3f6070cbdf68187e286

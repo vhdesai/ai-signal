@@ -5,7 +5,7 @@ date: '2026-10-28'
 source: OpenAI
 url_original: https://openai.com/index/legora-agentic-operating-system-for-legal-work/
 url_canonical: https://openai.com/index/legora-agentic-operating-system-for-legal-work/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-28_151945_Inbox_Fw Daily AI News Digest – October
   28, 2026.md
 content_hash: 02eed848178401a38870fd2ab843889e2fc3463aa967e1540b9b31876cb2b096

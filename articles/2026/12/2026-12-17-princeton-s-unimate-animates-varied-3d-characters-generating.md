@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: Superpower Daily
 url_original: https://superpowerdaily.com/posts/princeton-s-animation-ai-generates-200-frames-in-two-seconds-researcher-says
 url_canonical: https://superpowerdaily.com/posts/princeton-s-animation-ai-generates-200-frames-in-two-seconds-researcher-says
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: d4f7c4fd66170132bd1be7ee1ba6b6fd3522155ad777ac59a6f5ccc2555be6d5

@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: The Quantum Insider
 url_original: https://thequantuminsider.com/2026/10/15/riverlane-and-nvidia-use-ai-to-speed-up-quantum-decoder-calibration/
 url_canonical: https://thequantuminsider.com/2026/10/15/riverlane-and-nvidia-use-ai-to-speed-up-quantum-decoder-calibration/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 514638e36886672ce4f5a905d2cf02badda09ca9f56c195081a30b23c7d74e53

@@ -22,7 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-13-google-play-opens-a-private-route-for-ai-built-android-apps
 - 2026-08-20-meta-launches-pocket-a-vibe-coding-app-for-creating-and-shar
-- 2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode
+- 2026-12-21-google-deepmind-adds-real-time-security-oversight-for-agents
 embedding_id: 2026-10-13-google-play-now-supports-private-vibe-coded-android-apps
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Google Play is adding support for private Android apps built with AI, letting us
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-13-google-play-opens-a-private-route-for-ai-built-android-apps]] · [[2026-08-20-meta-launches-pocket-a-vibe-coding-app-for-creating-and-shar]] · [[2026-11-23-google-adds-more-personal-context-to-search-s-ai-mode]]
+**Related:** [[2026-10-13-google-play-opens-a-private-route-for-ai-built-android-apps]] · [[2026-08-20-meta-launches-pocket-a-vibe-coding-app-for-creating-and-shar]] · [[2026-12-21-google-deepmind-adds-real-time-security-oversight-for-agents]]
 <!-- graph:end -->

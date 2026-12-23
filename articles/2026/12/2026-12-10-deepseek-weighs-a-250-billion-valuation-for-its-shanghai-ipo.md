@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: Reuters
 url_original: https://www.msn.com/en-ca/news/other/exclusive-deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-sources-say/ar-AA2jhrKe
 url_canonical: https://www.msn.com/en-ca/news/other/exclusive-deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-sources-say/ar-AA2jhrKe
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: b5cb566baa57e0574d92d0efa92b5c811029fab58e8bd7c4ce34c6650b42acc0

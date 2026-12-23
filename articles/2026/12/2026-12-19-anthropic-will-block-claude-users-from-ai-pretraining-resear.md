@@ -6,7 +6,7 @@ date: '2026-12-19'
 source: The Decoder
 url_original: https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/
 url_canonical: https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 19f42cf70035a3590c33f93fdf98ac0114ab315b88b1405d431fd01c376c5db7
@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear
 - 2026-12-19-backlash-builds-over-anthropic-s-plan-to-block-pretraining-r
+- 2026-12-21-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-its-first
 - 2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for
 - 2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap
-- 2026-07-24-anthropic-cuts-80-of-claude-code-s-system-prompt-under-new-c
 embedding_id: 2026-12-19-anthropic-will-block-claude-users-from-ai-pretraining-resear
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Starting with the next Opus model, Claude will refuse help with pretraining data
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-12-19-backlash-builds-over-anthropic-s-plan-to-block-pretraining-r]] · [[2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for]] · [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap]] · [[2026-07-24-anthropic-cuts-80-of-claude-code-s-system-prompt-under-new-c]]
+**Related:** [[2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-12-19-backlash-builds-over-anthropic-s-plan-to-block-pretraining-r]] · [[2026-12-21-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-its-first]] · [[2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for]] · [[2026-11-28-anthropic-disputes-sabotage-claims-and-explains-research-cap]]
 <!-- graph:end -->

@@ -5,7 +5,7 @@ date: '2026-09-19'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/09/19/spacexai-releases-grok-voice-transcribe-2-0-at-0-10-per-hour/
 url_canonical: https://www.marktechpost.com/2026/09/19/spacexai-releases-grok-voice-transcribe-2-0-at-0-10-per-hour/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-19_064804_Inbox_ClawPilot - Daily AI News Digest
   - September 19, 2026.md
 content_hash: 3e2de57aeaecdf9f9bf1c821733c304997955ec88d3a14b731998ff5280869e3

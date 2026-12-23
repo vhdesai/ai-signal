@@ -6,7 +6,7 @@ date: '2026-12-21'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/openai-anthropic-unreleased-ai-model-deals/
 url_canonical: https://cryptobriefing.com/openai-anthropic-unreleased-ai-model-deals/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: 5dc73fb32c3f4da4e99db71fe0e1440269de02ebe875d5a89b8f3ef1cf0c237b

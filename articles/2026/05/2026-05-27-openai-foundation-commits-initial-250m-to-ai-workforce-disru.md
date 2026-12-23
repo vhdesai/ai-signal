@@ -5,7 +5,7 @@ date: '2026-05-27'
 source: Reuters via Yahoo Finance  / NPR
 url_original: https://finance.yahoo.com/economy/policy/articles/openai-foundation-commits-250-million-150221757.html
 url_canonical: https://finance.yahoo.com/economy/policy/articles/openai-foundation-commits-250-million-150221757.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: c49c5103edc483b5e5ec716ec047162396e2a078f8aece66bded158bf48c641d

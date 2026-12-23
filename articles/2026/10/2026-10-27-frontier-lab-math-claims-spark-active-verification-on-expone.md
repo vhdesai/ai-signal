@@ -5,7 +5,7 @@ date: '2026-10-27'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/
 url_canonical: https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-28_151945_Inbox_Fw Daily AI News Digest – October
   28, 2026.md
 content_hash: d6454b6807c8cc188644788be8e9e9c67e1d8d6e09ef754cec045ce3526d93b8
@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-27-debate-intensifies-over-claims-that-frontier-models-challeng
+- 2026-12-21-quanta-an-ai-disproof-of-the-exponential-time-hypothesis-lea
 - 2026-10-28-openai-and-anthropic-independently-claim-to-disprove-the-exp
 - 2026-10-28-openai-and-anthropic-both-claim-ai-models-disproved-the-expo
-- 2026-09-05-fermat-s-last-theorem-formalised-by-ai-agents-in-just-11-day
-- 2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod
+- 2026-12-21-an-ai-refutation-of-the-exponential-time-hypothesis-leaves-c
 embedding_id: 2026-10-27-frontier-lab-math-claims-spark-active-verification-on-expone
 event_name: ''
 ---
@@ -40,5 +40,5 @@ TechCrunch details ongoing review activity after OpenAI and Anthropic-related ou
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-27-debate-intensifies-over-claims-that-frontier-models-challeng]] · [[2026-10-28-openai-and-anthropic-independently-claim-to-disprove-the-exp]] · [[2026-10-28-openai-and-anthropic-both-claim-ai-models-disproved-the-expo]] · [[2026-09-05-fermat-s-last-theorem-formalised-by-ai-agents-in-just-11-day]] · [[2026-10-24-study-finds-strong-partisan-divergence-between-api-level-mod]]
+**Related:** [[2026-10-27-debate-intensifies-over-claims-that-frontier-models-challeng]] · [[2026-12-21-quanta-an-ai-disproof-of-the-exponential-time-hypothesis-lea]] · [[2026-10-28-openai-and-anthropic-independently-claim-to-disprove-the-exp]] · [[2026-10-28-openai-and-anthropic-both-claim-ai-models-disproved-the-expo]] · [[2026-12-21-an-ai-refutation-of-the-exponential-time-hypothesis-leaves-c]]
 <!-- graph:end -->

@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: Interesting Engineering
 url_original: https://interestingengineering.com/innovation/amazon-1-million-robots-physical-ai
 url_canonical: https://interestingengineering.com/innovation/amazon-1-million-robots-physical-ai
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 56389188766a421476a63414b4157ae054209a1d2f6218c12403bcfbb8045f7c

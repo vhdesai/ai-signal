@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: Windows Report
 url_original: https://windowsreport.com/deepseek-rolls-out-v4-1-flash-1214-with-major-coding-improvements-and-autonomous-computer-use/
 url_canonical: https://windowsreport.com/deepseek-rolls-out-v4-1-flash-1214-with-major-coding-improvements-and-autonomous-computer-use/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: f6b61374bdf593ddc956d85e82dfadc893b8585d6431fdefb59290cc39d09a54

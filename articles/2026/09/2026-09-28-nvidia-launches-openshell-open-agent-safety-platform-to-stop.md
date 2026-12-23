@@ -6,7 +6,7 @@ date: '2026-09-28'
 source: WSJ / CBS News / CNN / NVIDIA Newsroom
 url_original: https://nvidianews.nvidia.com/news/nvidia-launches-open-agent-safety-platform
 url_canonical: https://nvidianews.nvidia.com/news/nvidia-launches-open-agent-safety-platform
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 5f503c34f910e0e93925a93a563a9be59da2cd7061f87897837632629db6925a

@@ -6,7 +6,7 @@ date: '2026-10-01'
 source: The Next Web / GIGAZINE / Semafor / TechNode Global
 url_original: https://thenextweb.com/news/deepseek-open-sources-huawei-chip-tools-cuda-alternative
 url_canonical: https://thenextweb.com/news/deepseek-open-sources-huawei-chip-tools-cuda-alternative
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 40d9d7f2dfe6a36602f18c468ff8d9703da1ffc7152201e833de3b00d012a4c6

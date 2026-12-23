@@ -6,7 +6,7 @@ date: '2026-10-13'
 source: OrcaRouter / fDi Intelligence
 url_original: https://orcarouter.com/mistral-large-4-vs-claude-opus-5-5
 url_canonical: https://orcarouter.com/mistral-large-4-vs-claude-opus-5-5
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: d9aa9dcad71ac2694dbba3a2985e1a97ba2b70bdc3dd9cb09196d7219158440f

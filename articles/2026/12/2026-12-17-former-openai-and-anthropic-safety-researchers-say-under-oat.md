@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: ForkLog
 url_original: https://forklog.com/en/former-employees-accuse-openai-and-anthropic-of-weakening-ai-safety-standards/
 url_canonical: https://forklog.com/en/former-employees-accuse-openai-and-anthropic-of-weakening-ai-safety-standards/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 65e4ccc777fd3e4a66cb4053bb949565b48e78b19532e2943ace39c732b61c01

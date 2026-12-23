@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: The Next Web / Technology.org
 url_original: https://thenextweb.com/news/chinese-ai-agents-deception-us-rivals
 url_canonical: https://thenextweb.com/news/chinese-ai-agents-deception-us-rivals
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: da20f3487c4310bc9542499c5efd570a8ff49fd1af4883f18b3c890e4bb2ba06

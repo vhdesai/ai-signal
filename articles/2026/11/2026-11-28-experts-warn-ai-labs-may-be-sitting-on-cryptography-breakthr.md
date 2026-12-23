@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-an-ai-refutation-of-the-exponential-time-hypothesis-leaves-c
 - 2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored
 - 2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus
 - 2026-12-17-mit-s-peter-shor-joins-qusecure-as-ai-driven-cryptography-fi
-- 2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions
 embedding_id: 2026-11-28-experts-warn-ai-labs-may-be-sitting-on-cryptography-breakthr
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Theoretical computer scientist Scott Aaronson told the Guardian there are "well-
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored]] · [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]] · [[2026-12-17-mit-s-peter-shor-joins-qusecure-as-ai-driven-cryptography-fi]] · [[2026-11-30-ai-assisted-cryptography-research-raises-long-term-questions]]
+**Related:** [[2026-12-21-an-ai-refutation-of-the-exponential-time-hypothesis-leaves-c]] · [[2026-11-29-cryptographers-form-an-incident-review-group-as-the-rumored]] · [[2026-11-09-ai-accelerated-math-puts-encryption-on-the-clock-as-ai-misus]] · [[2026-12-17-mit-s-peter-shor-joins-qusecure-as-ai-driven-cryptography-fi]]
 <!-- graph:end -->

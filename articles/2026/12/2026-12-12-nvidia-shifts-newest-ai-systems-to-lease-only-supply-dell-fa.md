@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: Beinsure
 url_original: https://beinsure.com/news/dell-stock-falls-9-as-nvidia-shifts-to-ai-server-leasing/
 url_canonical: https://beinsure.com/news/dell-stock-falls-9-as-nvidia-shifts-to-ai-server-leasing/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 292ce32a39fbd01443e4b028e3052bfab99cf7be89b68c03689fa0d7a3f09848

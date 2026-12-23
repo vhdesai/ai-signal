@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: Windows Central
 url_original: https://www.windowscentral.com/microsoft/nadella-ai-bros-self-obsessed
 url_canonical: https://www.windowscentral.com/microsoft/nadella-ai-bros-self-obsessed
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: be46a3b5b3aae8e6468dd0b9bfbafdb1d25b6e236bed89e0d3dd98a4e27e3be7

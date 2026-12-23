@@ -1,16 +1,24 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 2251
+member_count: 2259
 ---
 
 # Google
 
-> Auto-generated entity hub. 2251 connected article(s).
+> Auto-generated entity hub. 2259 connected article(s).
 
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-google-deepmind-details-real-time-security-monitoring-for-ai|Google DeepMind details real-time security monitoring for AI agents and launches Antigravity on phones]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
 - `2026-12-21` [[2026-12-21-in-a-since-deleted-post-google-staff-said-ai-answers-are-bre|In a since-deleted post, Google staff said AI answers are breaking the web's 25-year "contract" with search]]
+- `2026-12-21` [[2026-12-21-google-ships-antigravity-mobile-apps-to-start-monitor-and-ap|Google ships Antigravity mobile apps to start, monitor and approve coding agents from a phone]]
 - `2026-12-21` [[2026-12-21-google-opens-antigravity-remote-agents-to-free-tier-users|Google opens Antigravity Remote Agents to free-tier users]]
+- `2026-12-21` [[2026-12-21-google-brings-its-antigravity-coding-agent-app-to-android-an|Google brings its Antigravity coding-agent app to Android and iOS]]
+- `2026-12-21` [[2026-12-21-google-deepmind-adds-real-time-security-oversight-for-agents|Google DeepMind adds real-time security oversight for agents and brings Antigravity to phones]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-topping-th|Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping the Artificial Analysis index with new research safeguards]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-unchang|Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with stricter safeguards]]
 - `2026-12-20` [[2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c|The Information expects the AI-driven software sell-off to continue into 2027]]
 - `2026-12-20` [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op|MIT's Andrew Sutherland: all 48 independent checks pass on OpenAI's Lean proof of weak Birch–Swinnerton-Dyer]]
 - `2026-12-20` [[2026-12-20-google-opens-antigravity-remote-agents-to-free-and-plus-user|Google opens Antigravity Remote Agents to free and Plus users]]

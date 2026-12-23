@@ -6,7 +6,7 @@ date: '2026-09-20'
 source: AWS Machine Learning Blog
 url_original: https://aws.amazon.com/blogs/machine-learning/building-a-traceable-read-only-aws-operations-workbench-with-notiops/
 url_canonical: https://aws.amazon.com/blogs/machine-learning/building-a-traceable-read-only-aws-operations-workbench-with-notiops/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-20_064825_Inbox_ClawPilot - Daily AI News Digest
   - September 20, 2026.md
 content_hash: 69d3f35aa0a195f2916e37117f877c79e2d34549a6c4e58d93eee726d8fbe0c9

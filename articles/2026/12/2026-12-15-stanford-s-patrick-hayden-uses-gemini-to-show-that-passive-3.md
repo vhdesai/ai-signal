@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: Google Blog
 url_original: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
 url_canonical: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 662bcb199e01db4e37e785b268c3158a02783c03c0ac176c1cb818ec80af6ef6

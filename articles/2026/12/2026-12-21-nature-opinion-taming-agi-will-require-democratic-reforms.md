@@ -4,8 +4,8 @@ title: 'Nature opinion: taming AGI will require democratic reforms'
 date: '2026-12-21'
 source: Nature
 url_original: null
-url_canonical: https://www.nature.com/articles/d41586-026-04045-4
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-21_060124_Inbox_Daily AI News Digest - December
   21, 2026.md
 content_hash: 6eb7dc75a36752d917a0f9c08be2d8eb6d56bdadcd9a9acddc00cb9abf91a5d8

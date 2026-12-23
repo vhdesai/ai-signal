@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/news/tsmc-posts-record-profit-amid-extremely-robust-demand-for-ai-chips-134200000.html
 url_canonical: https://finance.yahoo.com/news/tsmc-posts-record-profit-amid-extremely-robust-demand-for-ai-chips-134200000.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 88178e3cb516aa5ba444c9dd8a29469fb6968431609de397744f4b8483238c10

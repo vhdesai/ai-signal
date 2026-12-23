@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: 36Kr / MIT
 url_original: https://36kr.com/p/mit-research-simulating-real-humans-ai-interview-driven-training
 url_canonical: https://36kr.com/p/mit-research-simulating-real-humans-ai-interview-driven-training
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 4eac0c8b9342829b4d66c2f2a3a3e7e227b907b989067040b13703934bc641f1

@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: The Times of India
 url_original: https://timesofindia.indiatimes.com/education/news/meet-noam-shazeer-the-google-engineer-who-helped-create-the-transformer-technology-powering-chatgpt-and-gemini-whose-chatbot-google-once-refused-to-launch-paid-2-7-billion-to-bring-back-and-who-has-now-joined-openai/articleshow/136720804.cms
 url_canonical: https://timesofindia.indiatimes.com/education/news/meet-noam-shazeer-the-google-engineer-who-helped-create-the-transformer-technology-powering-chatgpt-and-gemini-whose-chatbot-google-once-refused-to-launch-paid-2-7-billion-to-bring-back-and-who-has-now-joined-openai/articleshow/136720804.cms
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: 0c6afae8e1a065b74320c085a309285fa78c59e6cc767d2abe07534e7195a8f1

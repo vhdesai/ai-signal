@@ -5,7 +5,7 @@ date: '2026-09-18'
 source: FT / Reuters
 url_original: https://www.ft.com/content/openai-expects-to-burn-280bn-by-2030
 url_canonical: https://www.ft.com/content/openai-expects-to-burn-280bn-by-2030
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-19_064804_Inbox_ClawPilot - Daily AI News Digest
   - September 19, 2026.md
 content_hash: 0b09a88d5d4981b111fe2a057ffc80359376cda1f49e591ff21539be0d18e0ca

@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: SANA
 url_original: https://www.sana.sy/en/apollo-ai-ancient-greek-texts
 url_canonical: https://www.sana.sy/en/apollo-ai-ancient-greek-texts
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 6eb93b6e48de050dd15e1ff5fa358672a4f50468eba7eb6c49fdd9679b299769

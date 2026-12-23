@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: FedScoop
 url_original: https://fedscoop.com/house-passes-bill-codify-ai-research-resource-nairr/
 url_canonical: https://fedscoop.com/house-passes-bill-codify-ai-research-resource-nairr/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 27be4fc82a29c24d1c68f0be1f44c917d8a09005d9558992a9d5c7fd41fedfb9

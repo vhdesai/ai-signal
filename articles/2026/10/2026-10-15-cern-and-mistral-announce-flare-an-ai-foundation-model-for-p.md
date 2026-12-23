@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: CERN / CNA
 url_original: https://home.cern/news/news/computing/cern-and-mistral-join-forces-accelerate-ai-science
 url_canonical: https://home.cern/news/news/computing/cern-and-mistral-join-forces-accelerate-ai-science
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 0166cc8403bbe39a34bd545c175c16ba4cb36f098eed31bb5be51d0acfd8866a

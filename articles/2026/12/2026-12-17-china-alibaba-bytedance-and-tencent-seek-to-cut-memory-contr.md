@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: Let's Data Science
 url_original: https://letsdatascience.com/news/alibaba-bytedance-and-tencent-reportedly-seek-smaller-memory-6dfdad5f
 url_canonical: https://letsdatascience.com/news/alibaba-bytedance-and-tencent-reportedly-seek-smaller-memory-6dfdad5f
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 9172cbd5a2801d13435b7243b0907ac98c546e416e46b731c5f74c94f61b4a21

@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: WSJ
 url_original: https://www.wsj.com/tech/ai/zuckerberg-biohub-doe-nih-biological-data-ai-models
 url_canonical: https://www.wsj.com/tech/ai/zuckerberg-biohub-doe-nih-biological-data-ai-models
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: ffca538a37a6b59a3c5cd2de245e21ec9c65ea3cfea4acb5bf4763e4aeeacee4

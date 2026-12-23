@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: PR Newswire
 url_original: https://www.prnewswire.com/news-releases/new-research-shows-that-personal-ai-agents-can-help-networked-teams-solve-complex-problems-significantly-faster-302000000.html
 url_canonical: https://www.prnewswire.com/news-releases/new-research-shows-that-personal-ai-agents-can-help-networked-teams-solve-complex-problems-significantly-faster-302000000.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 818cff3c5e55f0dc182aeb35ebad2b7ba4ceceba5cafcfc322b9b386aae6060e

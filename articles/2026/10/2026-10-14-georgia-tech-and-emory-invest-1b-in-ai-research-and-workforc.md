@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: CBS News
 url_original: https://www.cbsnews.com/atlanta/news/georgia-tech-emory-invest-more-than-1-billion-in-ai-research-computing-workforce-training/
 url_canonical: https://www.cbsnews.com/atlanta/news/georgia-tech-emory-invest-more-than-1-billion-in-ai-research-computing-workforce-training/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 0cb17ed2493257229153a2c680ef3711690eedc0e513fa63b53f63ec6ac53b8f

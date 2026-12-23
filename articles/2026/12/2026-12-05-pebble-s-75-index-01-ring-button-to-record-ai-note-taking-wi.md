@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-20-vocci-ships-an-ai-meeting-notes-ring-at-249-new-form-factor
 - 2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for
 - 2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for
-- 2026-12-08-nothing-launches-199-ai-note-taking-earbuds-its-first-ai-pro
+- 2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages
 embedding_id: 2026-12-05-pebble-s-75-index-01-ring-button-to-record-ai-note-taking-wi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Pebble's Index 01 ring has only a button, a microphone and an indicator light, w
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-20-vocci-s-ring-adds-a-new-form-factor-to-meeting-note-taking]] · [[2026-09-20-vocci-ships-an-ai-meeting-notes-ring-at-249-new-form-factor]] · [[2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for]] · [[2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for]] · [[2026-12-08-nothing-launches-199-ai-note-taking-earbuds-its-first-ai-pro]]
+**Related:** [[2026-09-20-vocci-s-ring-adds-a-new-form-factor-to-meeting-note-taking]] · [[2026-09-20-vocci-ships-an-ai-meeting-notes-ring-at-249-new-form-factor]] · [[2026-11-17-google-makes-gemini-tasks-free-and-keeps-temporary-chats-for]] · [[2026-12-01-meta-opens-orders-for-the-299-muse-charm-a-pocket-device-for]] · [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages]]
 <!-- graph:end -->

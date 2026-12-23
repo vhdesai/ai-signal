@@ -6,7 +6,7 @@ date: '2026-05-29'
 source: arXiv cs.AI · arXiv cs.AI listings
 url_original: https://arxiv.org/list/cs.AI/recent
 url_canonical: https://arxiv.org/list/cs.AI/recent
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-29_075712_Inbox_Daily AI News Digest –– May 29,
   2026.md
 content_hash: e665f220b65fafa8fb5be767ee42cb37d19119ed4294da564fdee70e5ebd4cdd

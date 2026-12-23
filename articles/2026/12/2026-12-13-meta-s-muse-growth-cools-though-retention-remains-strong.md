@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: OfficeChai
 url_original: https://officechai.com/ai/meta-muses-growth-of-weekly-active-users-has-fallen-from-163-to-1-sensor-tower-data/
 url_canonical: https://officechai.com/ai/meta-muses-growth-of-weekly-active-users-has-fallen-from-163-to-1-sensor-tower-data/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: bd8608f3173bbcfbddcb14a21002704e716522a0dfa36dd90951f9471a6cfc09

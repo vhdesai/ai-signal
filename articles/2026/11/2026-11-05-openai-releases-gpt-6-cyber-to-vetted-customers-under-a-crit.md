@@ -22,6 +22,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-openai-introduces-gpt-6-2-cyber-for-vetted-security-customer
 - 2026-05-10-openai-opens-gpt-5-5-cyber-to-vetted-security-researchers
 - 2026-08-11-openai-ships-gpt-5-6-cyber-behind-a-vetted-daybreak-red-tier
 embedding_id: 2026-11-05-openai-releases-gpt-6-cyber-to-vetted-customers-under-a-crit
@@ -37,5 +38,5 @@ OpenAI gave a handful of approved customers access to GPT-6 Cyber, a model built
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-10-openai-opens-gpt-5-5-cyber-to-vetted-security-researchers]] · [[2026-08-11-openai-ships-gpt-5-6-cyber-behind-a-vetted-daybreak-red-tier]]
+**Related:** [[2026-12-21-openai-introduces-gpt-6-2-cyber-for-vetted-security-customer]] · [[2026-05-10-openai-opens-gpt-5-5-cyber-to-vetted-security-researchers]] · [[2026-08-11-openai-ships-gpt-5-6-cyber-behind-a-vetted-daybreak-red-tier]]
 <!-- graph:end -->

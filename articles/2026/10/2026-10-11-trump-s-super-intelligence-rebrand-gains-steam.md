@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: Business Insider / The Decoder
 url_original: https://www.businessinsider.com/trump-ai-rebrand-super-intelligence-picking-up-steam-2026-10
 url_canonical: https://www.businessinsider.com/trump-ai-rebrand-super-intelligence-picking-up-steam-2026-10
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 3feca2724b2d4b43c1a27a091aeffa4168575e1a22027ca1f8ab7ecf3b75b550

@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Data Center Dynamics
 url_original: https://www.datacenterdynamics.com/en/news/gimlet-cerebras-100mw-wafer-scale
 url_canonical: https://www.datacenterdynamics.com/en/news/gimlet-cerebras-100mw-wafer-scale
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 227e9703a4e3f72ad2241147448720a1a46aeaf98728e58095d7b3b153019752

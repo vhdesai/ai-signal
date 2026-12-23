@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: South China Morning Post
 url_original: https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams
 url_canonical: https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: bcb954aea0f1483a025356a99486bb6a133d4df78c140541cca641cdfb4d9464

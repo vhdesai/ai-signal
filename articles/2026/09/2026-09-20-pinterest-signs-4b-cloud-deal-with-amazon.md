@@ -5,7 +5,7 @@ date: '2026-09-20'
 source: Stocktwits
 url_original: https://stocktwits.com/news-articles/markets/economy/pins-stock-jumps-4b-cloud-deal-amazon
 url_canonical: https://stocktwits.com/news-articles/markets/economy/pins-stock-jumps-4b-cloud-deal-amazon
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-20_064825_Inbox_ClawPilot - Daily AI News Digest
   - September 20, 2026.md
 content_hash: 0326623fce427098c052138aabc6fd0bf79919e8dca19e9bdd766caf8a011409

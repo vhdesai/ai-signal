@@ -5,7 +5,7 @@ date: '2026-05-15'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/05/15/best-ai-agents-for-software-development-ranked-a-benchmark-driven-look-at-the-current-field/
 url_canonical: https://www.marktechpost.com/2026/05/15/best-ai-agents-for-software-development-ranked-a-benchmark-driven-look-at-the-current-field/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: b5959a3d0f81d826f318ae822d25e9c08939b5e7c87a27ba85730994754f9fc8

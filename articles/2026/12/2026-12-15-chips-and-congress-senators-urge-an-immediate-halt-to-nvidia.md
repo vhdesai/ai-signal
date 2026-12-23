@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: The Information
 url_original: https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business
 url_canonical: https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: b4e72b728d748f814f17320c47a7ae5a7ac54ac0d09ba722dfb012e3facdc1e7

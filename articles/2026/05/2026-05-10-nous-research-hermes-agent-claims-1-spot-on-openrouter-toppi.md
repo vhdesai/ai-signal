@@ -6,7 +6,7 @@ date: '2026-05-10'
 source: 🔗 MarkTechPost  · 🏢 Nous Research
 url_original: https://www.marktechpost.com/
 url_canonical: https://www.marktechpost.com/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: 44fffc9affa56be77adba1b5c03367cd428879011b9aaf367bf29034d0614abd

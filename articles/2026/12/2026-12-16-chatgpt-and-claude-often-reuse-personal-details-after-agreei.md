@@ -5,7 +5,7 @@ date: '2026-12-16'
 source: The Decoder
 url_original: https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/
 url_canonical: https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: c0a4b333084ef7bd5ae160cec6ed2a38657ed8f03d63e1ea5d97560acb477e75

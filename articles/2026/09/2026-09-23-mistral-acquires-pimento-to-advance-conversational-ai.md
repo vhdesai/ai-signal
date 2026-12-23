@@ -5,7 +5,7 @@ date: '2026-09-23'
 source: The Cryptonomist
 url_original: https://en.cryptonomist.ch/2026/09/23/mistral-ai-acquisition-pimento/
 url_canonical: https://en.cryptonomist.ch/2026/09/23/mistral-ai-acquisition-pimento/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-23_064817_Inbox_ClawPilot - Daily AI News Digest
   - September 23, 2026.md
 content_hash: 1e27578d85df0c24f488740033190e5ba156224011fc5745dd2fa1bfc8bf4711

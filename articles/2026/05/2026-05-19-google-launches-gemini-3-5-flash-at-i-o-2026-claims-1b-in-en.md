@@ -5,7 +5,7 @@ date: '2026-05-19'
 source: VentureBeat · Read article
 url_original: https://venturebeat.com/technology/google-says-gemini-3-5-flash-can-slash-enterprise-ai-costs-by-more-than-1-billion-a-year
 url_canonical: https://venturebeat.com/technology/google-says-gemini-3-5-flash-can-slash-enterprise-ai-costs-by-more-than-1-billion-a-year
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: c0580baeb081b76135a70ba39c49c18654b36ebc73e8c6aa82ba4b23d0fece66

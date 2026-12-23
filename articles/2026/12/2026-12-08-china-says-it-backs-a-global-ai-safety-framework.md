@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: Euronews
 url_original: https://www.euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety
 url_canonical: https://www.euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 08d36d2bfcebc71fe4a99ec4c2555d8973e02ac0938c1476a88fa26fbdc62c1d

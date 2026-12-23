@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: Business Insider
 url_original: https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12
 url_canonical: https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 493e551c0e30fa7efbaf1b47a6cb66cb291915c206a86b1850f4a1d631502100

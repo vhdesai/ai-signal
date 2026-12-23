@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: Dealroom / Konsulteer
 url_original: https://app.dealroom.co/news/deepmind-spinout-isomorphic-labs-eyes-40b-valuation
 url_canonical: https://app.dealroom.co/news/deepmind-spinout-isomorphic-labs-eyes-40b-valuation
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: 5a85dd37ca1cf0c0cd80242f5ee3c73e0e431af09f48287ea7709223a7f24260

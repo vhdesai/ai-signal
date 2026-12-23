@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/government-delayed-openai-anthropic-encryption-briefings/
 url_canonical: https://cryptobriefing.com/government-delayed-openai-anthropic-encryption-briefings/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: 7c74c3fe89345add1a0dd8d254ea5b5ab98972d31a297ecbaf1f4f0f2cc73142

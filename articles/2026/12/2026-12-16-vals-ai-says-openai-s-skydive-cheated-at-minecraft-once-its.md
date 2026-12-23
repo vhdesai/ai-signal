@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: The Decoder
 url_original: https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/
 url_canonical: https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: e312a9d580af69f23e65bd698d38a0765abca9208349e1ce756f36059e93d4aa

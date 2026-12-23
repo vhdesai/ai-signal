@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: Seeking Alpha
 url_original: https://seekingalpha.com/news/4681179-palantir-now-offers-thinking-machines-open-weights-models-on-its-aip
 url_canonical: https://seekingalpha.com/news/4681179-palantir-now-offers-thinking-machines-open-weights-models-on-its-aip
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: edd49a76a1c1f2eebe62bf95f6008cdc60f4298e31ae8bc78af4237403cf137f

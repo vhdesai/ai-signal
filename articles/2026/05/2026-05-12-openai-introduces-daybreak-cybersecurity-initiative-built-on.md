@@ -6,7 +6,7 @@ date: '2026-05-12'
 source: Forbes  · AI Daily Post
 url_original: https://www.forbes.com/sites/timkeary/2026/05/12/openai-daybreak-goes-head-to-head-with-anthropic-to-redefine-security/
 url_canonical: https://www.forbes.com/sites/timkeary/2026/05/12/openai-daybreak-goes-head-to-head-with-anthropic-to-redefine-security/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: e63bc51461a617c90a4eb5c56536981adcfebd7541ec850bfb1d0784edd8ccd4

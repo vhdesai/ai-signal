@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: The Decoder
 url_original: https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/
 url_canonical: https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 7091bd373fa4293e4f9b6c0f6ec3786e4413e5e6f88d2856122a6cfb0a20831b
@@ -26,10 +26,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-18-microsoft-pulls-its-post-quantum-cryptography-deadline-forwa
+- 2026-12-21-meta-sets-end-2027-deadline-for-post-quantum-migration-citin
 - 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 - 2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research
 - 2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat
-- 2026-12-07-post-quantum-scramble-accelerates-ibm-migration-events-chrom
 embedding_id: 2026-12-18-microsoft-moves-its-post-quantum-encryption-deadline-for-cri
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Azure CTO Mark Russinovich announced the new target, which was 2033 until June, 
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-18-microsoft-pulls-its-post-quantum-cryptography-deadline-forwa]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat]] · [[2026-12-07-post-quantum-scramble-accelerates-ibm-migration-events-chrom]]
+**Related:** [[2026-12-18-microsoft-pulls-its-post-quantum-cryptography-deadline-forwa]] · [[2026-12-21-meta-sets-end-2027-deadline-for-post-quantum-migration-citin]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat]]
 <!-- graph:end -->

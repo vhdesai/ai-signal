@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: PR Newswire
 url_original: https://www.prnewswire.com/news-releases/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil-302959156.html
 url_canonical: https://www.prnewswire.com/news-releases/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil-302959156.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 8ebd09121b2bcad2d172677af4d5483ab5cb3801201bbe13b12b490e09986bd2

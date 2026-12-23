@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: PR Newswire / NetSuite
 url_original: https://www.prnewswire.com/news-releases/netsuite-introduces-free-ai-first-financial-platform-that-helps-startups-go-from-idea-to-ipo-302000000.html
 url_canonical: https://www.prnewswire.com/news-releases/netsuite-introduces-free-ai-first-financial-platform-that-helps-startups-go-from-idea-to-ipo-302000000.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 9d81f2b9912ca8c6a2bce0cce6825f58798edb4e6c4ed8a917c84bdc221533de

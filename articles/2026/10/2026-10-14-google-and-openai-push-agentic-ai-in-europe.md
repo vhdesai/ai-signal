@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: OpenAI / Google
 url_original: https://openai.com/blog/the-eus-next-chapter-in-ai-is-agentic
 url_canonical: https://openai.com/blog/the-eus-next-chapter-in-ai-is-agentic
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: d5c6ae771ac91b096f70f9d537cdbcc1bff2e20730dd86fde1a00a0fc9ef8142

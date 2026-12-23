@@ -6,7 +6,7 @@ date: '2026-10-02'
 source: Geopolitechs / StorageNewsletter
 url_original: https://geopolitechs.org/huawei-ascend-surpasses-nvidia-china
 url_canonical: https://geopolitechs.org/huawei-ascend-surpasses-nvidia-china
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: da5142b7efb38f4177e2f25e1df856d200ca9c73a6f2c3539e06fc3b9d2312bb

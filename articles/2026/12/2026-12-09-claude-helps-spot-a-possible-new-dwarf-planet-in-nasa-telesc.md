@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: The Next Web
 url_original: https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic
 url_canonical: https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: d0e24092449f749035d46291a3333eb32aad69fe6378b8deb330caa0cd62a46a

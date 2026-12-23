@@ -6,7 +6,7 @@ date: '2026-12-10'
 source: Bloomberg
 url_original: https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill
 url_canonical: https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 1e6897e40d77242da3e8d4cc09a97b07967a777a29e763607c4087af9c4e1c2d

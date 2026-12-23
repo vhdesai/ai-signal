@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: RuntimeWire
 url_original: https://runtimewire.com/article/openai-says-its-models-built-an-etched-kernel-that-hit-97-of-its-estimated
 url_canonical: https://runtimewire.com/article/openai-says-its-models-built-an-etched-kernel-that-hit-97-of-its-estimated
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 0dd0ab269cdbd4ac78ea679ac27533e0ea79ec1215ca72ab83681dfc992c332d

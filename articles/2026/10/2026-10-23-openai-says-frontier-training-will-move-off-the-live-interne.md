@@ -5,7 +5,7 @@ date: '2026-10-23'
 source: TechCrunch AI
 url_original: https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks/
 url_canonical: https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-24_064722_Inbox_ClawPilot - Daily AI News Digest
   - October 24, 2026.md
 content_hash: fabdb691728d38d0843e99d1f378958ba6a98c8ca59c5c612b3974933e676b77

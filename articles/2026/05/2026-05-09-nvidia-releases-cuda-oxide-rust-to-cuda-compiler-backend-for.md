@@ -5,7 +5,7 @@ date: '2026-05-09'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/05/09/nvidia-ai-just-released-cuda-oxide-an-experimental-rust-to-cuda-compiler-backend-that-compiles-simt-gpu-kernels-directly-to-ptx/
 url_canonical: https://www.marktechpost.com/2026/05/09/nvidia-ai-just-released-cuda-oxide-an-experimental-rust-to-cuda-compiler-backend-that-compiles-simt-gpu-kernels-directly-to-ptx/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-10_071033_Inbox_Daily AI News Digest – May 10,
   2026.md
 content_hash: 6cabbf71839e18b766185b45bff361d0132d8fee0712f881f8593251095eb95f

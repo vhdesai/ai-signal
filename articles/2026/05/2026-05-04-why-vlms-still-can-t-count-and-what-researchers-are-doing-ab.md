@@ -5,7 +5,7 @@ date: '2026-05-04'
 source: TechXplore
 url_original: https://llm-stats.com/ai-news
 url_canonical: https://llm-stats.com/ai-news
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: 723535474a7ee1ead404ef490571eb6c6fb208979a08dc26da8ef4fe4d4ab1e9
 normalized_title_hash: 3370305bca13bf99

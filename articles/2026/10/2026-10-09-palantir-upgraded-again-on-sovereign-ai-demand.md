@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: TIKR / FXLeaders / Yahoo Finance
 url_original: https://www.tikr.com/news/goldman-sachs-upgrades-palantir-stock-to-buy-on-sovereign-ai-demand
 url_canonical: https://www.tikr.com/news/goldman-sachs-upgrades-palantir-stock-to-buy-on-sovereign-ai-demand
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: 1bcfde0d27b095e30fc3bdbd3233057b3b7e8b0efd696e070fe42a15519c8b6a

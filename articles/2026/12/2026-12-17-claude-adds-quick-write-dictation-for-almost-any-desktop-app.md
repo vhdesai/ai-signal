@@ -5,7 +5,7 @@ date: '2026-12-17'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 41b173250c6665b20cda422e8deea7b672b67a179dbf2d1065d11d55071a2e1c

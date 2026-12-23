@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: NBC News
 url_original: https://www.nbcnews.com/tech/artificial-intelligence/anthropic-wants-outside-input-claudes-values-final-say-rcna000000
 url_canonical: https://www.nbcnews.com/tech/artificial-intelligence/anthropic-wants-outside-input-claudes-values-final-say-rcna000000
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: fa638b26f35f5c1741f8ee37c34d6aabc470d72f0ddcc20aa8f9bb43d312c325

@@ -1,14 +1,19 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1652
+member_count: 1657
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1652 connected article(s).
+> Auto-generated topic hub. 1657 connected article(s).
 
+- `2026-12-22` [[2026-12-22-openai-hires-more-senior-communications-staff-from-uber-ahea|OpenAI hires more senior communications staff from Uber ahead of a possible IPO]]
+- `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-22` [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as|Anthropic sheds nearly $90 billion on its Nasdaq-100 debut as OpenAI prepares for an IPO tightrope]]
+- `2026-12-21` [[2026-12-21-openai-opens-voyager-early-access-program-first-model-gpt-ad|OpenAI opens “Voyager” early-access program; first model GPT-Ada limited to select partners]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-program-giving-select-partners-early|OpenAI launches Voyager program, giving select partners early access to GPT-Ada]]
+- `2026-12-21` [[2026-12-21-anthropic-shares-fall-more-than-11-on-their-first-day-in-the|Anthropic shares fall more than 11% on their first day in the Nasdaq-100]]
 - `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-today-replacing-coreweave-and|Anthropic joins the Nasdaq-100 today, replacing CoreWeave, and dips 2% premarket]]
 - `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g|Anthropic joins the Nasdaq-100 today as OpenAI’s financing gets tougher]]
 - `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re|Anthropic joins the Nasdaq-100 as criticism of its Claude research limits widens]]

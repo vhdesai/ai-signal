@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: The Daily Californian
 url_original: https://www.dailycal.org/news/campus/research-and-ideas/uc-berkeley-haas-3-other-universities-launch-ai-in-education-observatory-with-support-from-google/article_16e0794d-5cc7-4900-bd9f-b7b1d2625938.html
 url_canonical: https://www.dailycal.org/news/campus/research-and-ideas/uc-berkeley-haas-3-other-universities-launch-ai-in-education-observatory-with-support-from-google/article_16e0794d-5cc7-4900-bd9f-b7b1d2625938.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: a0489838f4887310d7c2e3fe29f7471bd317b66f22fac4d1984de0a1f8ae9051

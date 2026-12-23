@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: The Next Web
 url_original: https://thenextweb.com/news/un-rights-chief-ai-regulation-tech-companies
 url_canonical: https://thenextweb.com/news/un-rights-chief-ai-regulation-tech-companies
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 391e753103d22b693c7b2a8598422a8460f2cf91e4976735e76ddb3f67a872f4

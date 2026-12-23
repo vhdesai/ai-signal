@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: Yahoo News Singapore
 url_original: https://sg.news.yahoo.com/startup-releases-50-billion-parameter-physical-general-foundation-model-for-instant-robot-intelligence-090900000.html
 url_canonical: https://sg.news.yahoo.com/startup-releases-50-billion-parameter-physical-general-foundation-model-for-instant-robot-intelligence-090900000.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: 93c8b019cf06d375ddf0c9582a2347575cd317cbf2eac1ad13b62ac2e40ca49f

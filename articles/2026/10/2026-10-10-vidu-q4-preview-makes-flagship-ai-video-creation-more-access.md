@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: AiThority / AIBase
 url_original: https://aithority.com/machine-learning/vidu-launches-q4-preview-making-flagship-ai-video-creation-accessible-to-everyone/
 url_canonical: https://aithority.com/machine-learning/vidu-launches-q4-preview-making-flagship-ai-video-creation-accessible-to-everyone/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 6eec4fb36283671fa360a0eec89ad1ee7407f1c95123837155ec1affcb88ae48

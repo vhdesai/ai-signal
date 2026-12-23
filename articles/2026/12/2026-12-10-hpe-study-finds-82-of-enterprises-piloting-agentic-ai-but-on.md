@@ -6,7 +6,7 @@ date: '2026-12-10'
 source: AiThority
 url_original: https://aithority.com/human-centered-computing/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness/
 url_canonical: https://aithority.com/human-centered-computing/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-10_235959_Generated_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 33a0855a5cb1f1f300f4f1dbe51b998e6160ebc60b87e460bec45090c37704a8

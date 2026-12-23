@@ -5,7 +5,7 @@ date: '2026-05-27'
 source: OpenAI  / Axios
 url_original: https://openai.com/index/election-safeguards-2026/
 url_canonical: https://openai.com/index/election-safeguards-2026/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: c43de54e2fecbcbdaca82eebde9025252ff3dd574c75ad1aaf83544a2a7ec987

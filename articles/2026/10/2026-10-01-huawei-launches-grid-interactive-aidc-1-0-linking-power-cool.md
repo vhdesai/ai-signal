@@ -6,7 +6,7 @@ date: '2026-10-01'
 source: Pandaily
 url_original: https://pandaily.com/huawei-grid-interactive-aidc-1-0
 url_canonical: https://pandaily.com/huawei-grid-interactive-aidc-1-0
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 79ed6d5d20e379b85d8c778ce5d2d5ab544389e0d84c00104c2c41525a98a85e

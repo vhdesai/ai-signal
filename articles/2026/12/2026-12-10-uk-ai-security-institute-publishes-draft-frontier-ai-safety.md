@@ -6,7 +6,7 @@ date: '2026-12-10'
 source: Reuters
 url_original: https://www.msn.com/en-gb/news/other/britain-publishes-draft-ai-safety-standards-before-g20-talks/ar-AA2jgXMS
 url_canonical: https://www.msn.com/en-gb/news/other/britain-publishes-draft-ai-safety-standards-before-g20-talks/ar-AA2jgXMS
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: ce00daa649dfba4fa2ae756f3ca883f65bae97a014325ab21aa12676215a497b

@@ -5,7 +5,7 @@ date: '2026-09-07'
 source: Data Center Dynamics
 url_original: https://www.datacenterdynamics.com/en/news/anthropic-signed-517bn-in-compute-agreements-in-past-11-months/
 url_canonical: https://www.datacenterdynamics.com/en/news/anthropic-signed-517bn-in-compute-agreements-in-past-11-months/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-07_064921_Inbox_ClawPilot - Daily AI News Digest
   - September 7, 2026.md
 content_hash: f17c5ec432e04cc39c612b82064dbb8ecf9a460653f905fcc289f6dc9945fe4e

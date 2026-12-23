@@ -5,7 +5,7 @@ date: '2026-10-23'
 source: MIT News AI
 url_original: https://news.mit.edu/2026/reinforcing-value-of-human-understanding-at-mit-1023
 url_canonical: https://news.mit.edu/2026/reinforcing-value-of-human-understanding-at-mit-1023
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-24_064722_Inbox_ClawPilot - Daily AI News Digest
   - October 24, 2026.md
 content_hash: 96688e267c0b9bb64f5fe300aea3a768442da07a8c2a843df461be032cfd88e7

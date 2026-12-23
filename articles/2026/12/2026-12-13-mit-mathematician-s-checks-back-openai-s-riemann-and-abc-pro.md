@@ -6,7 +6,7 @@ date: '2026-12-13'
 source: The Decoder
 url_original: https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/
 url_canonical: https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: 589ed5973d0ae46fdede142ac24e732caf190012f9178f83f7fbb8dc5108ea96

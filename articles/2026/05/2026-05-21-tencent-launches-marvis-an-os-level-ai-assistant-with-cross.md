@@ -6,7 +6,7 @@ date: '2026-05-21'
 source: AIbase Daily  · Tencent
 url_original: https://www.aibase.com/daily
 url_canonical: https://www.aibase.com/daily
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 7192160712ffa068ece36c7d3ac644defc327efa8533577ed0015fcf70d8ffb0

@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/10/11/tether-evos-latest-research-addresses-one-of-the-biggest-challenges-in-brain-computer-interfaces/
 url_canonical: https://techcrunch.com/2026/10/11/tether-evos-latest-research-addresses-one-of-the-biggest-challenges-in-brain-computer-interfaces/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 7f6c01d0f2fcb4f11427947bd10b3fd6ae0a55da4b5861cd62ddee0908d823c7

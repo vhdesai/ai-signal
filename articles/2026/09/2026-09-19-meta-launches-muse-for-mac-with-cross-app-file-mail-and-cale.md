@@ -5,7 +5,7 @@ date: '2026-09-19'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/09/19/meta-launches-muse-for-mac/
 url_canonical: https://www.marktechpost.com/2026/09/19/meta-launches-muse-for-mac/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-19_064804_Inbox_ClawPilot - Daily AI News Digest
   - September 19, 2026.md
 content_hash: 7f6a9d8df30f835b849c303a6017dad59f93f43b3d8ccfbc670bec96bae1f71f

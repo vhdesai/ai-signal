@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: GuruFocus via Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/anthropic-stock-jumps-massive-15-140035623.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/anthropic-stock-jumps-massive-15-140035623.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 1152292eb975a6496319e1acdabab1eecc6a8f8aee6dcd7a1b0f600e53257a5e

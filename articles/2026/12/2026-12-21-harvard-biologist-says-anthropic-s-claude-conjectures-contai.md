@@ -6,7 +6,7 @@ date: '2026-12-21'
 source: Wccftech
 url_original: https://wccftech.com/harvard-researcher-claims-anthropics-claude-conjectures-are-wasting-everyones-time-after-flagging-critical-errors-within-the-100m-biology-push/
 url_canonical: https://wccftech.com/harvard-researcher-claims-anthropics-claude-conjectures-are-wasting-everyones-time-after-flagging-critical-errors-within-the-100m-biology-push/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: f3beab89e7b5cc93b89e320bd853ff12a53c23b9d9f2a582e607a1869fe5c33a

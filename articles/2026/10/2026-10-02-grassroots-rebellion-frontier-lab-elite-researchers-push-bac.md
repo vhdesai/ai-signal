@@ -5,7 +5,7 @@ date: '2026-10-02'
 source: Axios
 url_original: https://www.axios.com/2026/10/02/ai-grassroots-rebellion-frontier-researchers
 url_canonical: https://www.axios.com/2026/10/02/ai-grassroots-rebellion-frontier-researchers
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: 144f02be488f1b74d384cf5da4ca510b0560605ec6846529aa50dcf2da18543e

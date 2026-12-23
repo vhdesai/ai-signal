@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: ARY News
 url_original: https://arynews.tv/neuroscience-ai-research-human-brain-spoken-words/
 url_canonical: https://arynews.tv/neuroscience-ai-research-human-brain-spoken-words/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 98cd508825f7c9ff581b1a9db03094ad93d36c9a2439da1ab44909d7810e3f62

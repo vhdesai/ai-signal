@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: UC San Diego Today
 url_original: https://today.ucsd.edu/story/uc-san-diego-part-of-department-of-energy-funded-ai-driven-geothermal-energy-project
 url_canonical: https://today.ucsd.edu/story/uc-san-diego-part-of-department-of-energy-funded-ai-driven-geothermal-energy-project
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 17a34ca6ea62935952940b9336896ce8342fab549b82ecc22e3ca8206042b2c4

@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: ABC News
 url_original: https://abcnews.go.com/Technology/openai-fires-3-safety-researchers-dispute-ai-risks/story?id=000000000
 url_canonical: https://abcnews.go.com/Technology/openai-fires-3-safety-researchers-dispute-ai-risks/story?id=000000000
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: 035b8cd63e0c7a51fac4b293fa925c077e819ac9cc2d98803641680ace478fa5

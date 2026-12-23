@@ -6,7 +6,7 @@ source: Eugene Bagdasarian (UMass Amherst) lightning talk at Cornell Tech Fronti
   of AI Summit
 url_original: https://tech.cornell.edu/frontiers-of-ai-summit/frontiers-of-ai-summit-2026-program/
 url_canonical: https://tech.cornell.edu/frontiers-of-ai-summit/frontiers-of-ai-summit-2026-program/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: badff078935a9316094b31e200f3433ddec075c4258ebca8a496c91aa40e3dfa

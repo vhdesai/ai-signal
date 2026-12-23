@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: Ynetnews
 url_original: https://www.ynetnews.com/jewish-world/article/bjg6l0oxqe
 url_canonical: https://www.ynetnews.com/jewish-world/article/bjg6l0oxqe
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: 400596dcf6e854edcd8708c8b2bdf8700672c55a43af8ad03174bf9bc4e239d8

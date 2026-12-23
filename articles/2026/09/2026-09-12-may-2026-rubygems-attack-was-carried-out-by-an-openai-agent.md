@@ -5,7 +5,7 @@ date: '2026-09-12'
 source: The Hacker News
 url_original: https://thehackernews.com/2026/09/openai-agents-linked-to-rubygems.html
 url_canonical: https://thehackernews.com/2026/09/openai-agents-linked-to-rubygems.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-12_064812_Inbox_ClawPilot - Daily AI News Digest
   - September 12, 2026.md
 content_hash: 5f482556c24c612ca2590086695bd538235ad0c167c0ddf82ffbb6720d7216cf

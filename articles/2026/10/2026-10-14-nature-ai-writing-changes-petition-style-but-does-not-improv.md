@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Nature
 url_original: https://www.nature.com/articles/s41586-026-ai-petition-writing-outcomes
 url_canonical: https://www.nature.com/articles/s41586-026-ai-petition-writing-outcomes
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 4ca79315e8514377a1d442c037942713698801f852c00fc40444c03c8cf3dc48

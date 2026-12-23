@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/us-china-ai-safety-talks-stall-miami/
 url_canonical: https://cryptobriefing.com/us-china-ai-safety-talks-stall-miami/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: a333bee9136b7f165d56dc4acf08f3443655fdd412cc2c2bb38ea66bcb7d3a90

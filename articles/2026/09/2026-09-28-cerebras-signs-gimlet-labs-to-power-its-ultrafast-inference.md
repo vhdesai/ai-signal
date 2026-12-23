@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: Reuters / Finimize / Manila Times
 url_original: https://www.reuters.com/technology/cerebras-gimlet-labs-inference-2026-09-28/
 url_canonical: https://www.reuters.com/technology/cerebras-gimlet-labs-inference-2026-09-28/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 71fcc75b1ca1dd17a18f278a4f5e2ce9a778144a6f77d0f5dd6fb7031c4453fc

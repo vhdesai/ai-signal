@@ -6,7 +6,7 @@ date: '2026-09-28'
 source: Fortune / Washington Post / Today
 url_original: https://fortune.com/2026/09/28/anthropic-amodei-trump-dinner-smear-memo
 url_canonical: https://fortune.com/2026/09/28/anthropic-amodei-trump-dinner-smear-memo
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 4d32026c1ed4fca56a26b969f4f574f6f4a1e0ebc4d0d8a4c5713e2b65dac243

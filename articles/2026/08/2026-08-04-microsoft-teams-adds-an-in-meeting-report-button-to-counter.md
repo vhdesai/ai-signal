@@ -5,7 +5,7 @@ date: '2026-08-04'
 source: Windows Latest · Read article →
 url_original: https://www.windowslatest.com/2026/08/04/microsoft-teams-is-fighting-ai-deepfake-meetings-with-a-new-report-button-rolling-out-august-2026/
 url_canonical: https://www.windowslatest.com/2026/08/04/microsoft-teams-is-fighting-ai-deepfake-meetings-with-a-new-report-button-rolling-out-august-2026/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: fe4e4e7cbc96e750940c4f6dede260b1ba9891d38dcc101014c99c1098faef8e

@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/allen-institute-ai-molmo-3-3d-vision/
 url_canonical: https://cryptobriefing.com/allen-institute-ai-molmo-3-3d-vision/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: d830ea658ad50f24199464e6caaac31f87b3d51daa04cb9ebda29e4b79bdca54

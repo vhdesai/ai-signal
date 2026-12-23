@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: Bioengineer.org
 url_original: https://bioengineer.org/ai-passes-the-doctors-exam-how-gpt-4o-and-deepseek-conquered-chinas-toughest-medical-test/
 url_canonical: https://bioengineer.org/ai-passes-the-doctors-exam-how-gpt-4o-and-deepseek-conquered-chinas-toughest-medical-test/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 5caf97e5d6e838a5077dece4ee5bbb731721140415c8bdc5495d9d924afc268c

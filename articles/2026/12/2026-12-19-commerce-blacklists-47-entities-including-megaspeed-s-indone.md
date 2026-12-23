@@ -6,7 +6,7 @@ date: '2026-12-19'
 source: Latin Times
 url_original: https://www.latintimes.com/commerce-adds-47-entities-megaspeed-chip-diversion-603099
 url_canonical: https://www.latintimes.com/commerce-adds-47-entities-megaspeed-chip-diversion-603099
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 1b03cd17987e65e38345fa456161a27de27fb0cc2747d7c34874e0b7da4a2fea

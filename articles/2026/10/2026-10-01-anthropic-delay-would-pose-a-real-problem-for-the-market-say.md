@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: CNBC
 url_original: https://www.cnbc.com/video/2026/10/01/anthropic-ipo-delay-tony-yoseloff
 url_canonical: https://www.cnbc.com/video/2026/10/01/anthropic-ipo-delay-tony-yoseloff
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 464a0637f1eaa3f63c583d6c209029428d5bbe4a06d91198425eddffd5ab9853

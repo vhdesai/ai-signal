@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: WIRED
 url_original: https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/
 url_canonical: https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 1ba183cab5e1682b35be084ca858381e1348dddeacc96f10968b603fe8b5b4f3

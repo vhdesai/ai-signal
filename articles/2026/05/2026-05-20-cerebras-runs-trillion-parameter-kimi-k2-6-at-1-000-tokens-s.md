@@ -6,7 +6,7 @@ date: '2026-05-20'
 source: VentureBeat  · Cerebras Systems
 url_original: https://venturebeat.com/technology/cerebras-says-its-chips-run-a-trillion-parameter-ai-model-nearly-7-times-faster-than-gpu-clouds
 url_canonical: https://venturebeat.com/technology/cerebras-says-its-chips-run-a-trillion-parameter-ai-model-nearly-7-times-faster-than-gpu-clouds
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: dacfa9405b716b4595af01e1a9bb3f3df524e765f4cdec6e7b98217ba6bb19fc

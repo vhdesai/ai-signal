@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: Business Insider
 url_original: https://www.businessinsider.com/ai-agent-wants-money-back-refunds-companies-2026-10
 url_canonical: https://www.businessinsider.com/ai-agent-wants-money-back-refunds-companies-2026-10
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: b4f27009fb0964713bf534209aac3a927a42781f4a65c48e4835fdf0923dca6d

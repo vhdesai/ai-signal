@@ -5,7 +5,7 @@ date: '2026-05-26'
 source: SFGATE / EdSource
 url_original: https://www.sfgate.com/
 url_canonical: https://www.sfgate.com/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 661a74a1e663adb07f94f372015137c81562cc3f575fac243b1bdb93eb084ced

@@ -5,7 +5,7 @@ date: '2026-10-28'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/10/27/vcs-will-make-billions-on-anthropics-ipo-but-amazon-is-set-to-make-much-much-more/
 url_canonical: https://techcrunch.com/2026/10/27/vcs-will-make-billions-on-anthropics-ipo-but-amazon-is-set-to-make-much-much-more/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-28_151945_Inbox_Fw Daily AI News Digest – October
   28, 2026.md
 content_hash: 4efe7feb66037a76b45fb707fe1a62646d71ad6aa20968ea1c87577e0b9675c2

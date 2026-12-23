@@ -5,7 +5,7 @@ date: '2026-12-06'
 source: The Cornell Daily Sun
 url_original: https://www.cornellsun.com/article/2026/12/student-assembly-suspends-eight-representatives-condemns-faculty-senate-for-ai-usage-at-final-meeting-of-semester
 url_canonical: https://www.cornellsun.com/article/2026/12/student-assembly-suspends-eight-representatives-condemns-faculty-senate-for-ai-usage-at-final-meeting-of-semester
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 2f22089784604e8b46d1c81372be397eaef757d4aafbaa774305e346f04605df

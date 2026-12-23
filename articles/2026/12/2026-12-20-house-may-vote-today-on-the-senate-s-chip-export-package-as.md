@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-20-house-votes-today-on-ai-chip-export-bills-after-unanimous-se
 - 2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe
+- 2026-12-21-house-passes-chip-export-control-package-331-0-sending-it-to
 - 2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p
 - 2026-12-21-china-vows-resolute-measures-as-the-house-votes-today-on-the
-- 2026-12-20-senate-passes-tougher-ai-chip-export-controls-the-house-vote
 embedding_id: 2026-12-20-house-may-vote-today-on-the-senate-s-chip-export-package-as
 event_name: ''
 ---
@@ -42,5 +42,5 @@ The Senate unanimously passed S.6088 early Sunday, folding in the AI Overwatch A
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-20-house-votes-today-on-ai-chip-export-bills-after-unanimous-se]] · [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe]] · [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p]] · [[2026-12-21-china-vows-resolute-measures-as-the-house-votes-today-on-the]] · [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-the-house-vote]]
+**Related:** [[2026-12-20-house-votes-today-on-ai-chip-export-bills-after-unanimous-se]] · [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe]] · [[2026-12-21-house-passes-chip-export-control-package-331-0-sending-it-to]] · [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p]] · [[2026-12-21-china-vows-resolute-measures-as-the-house-votes-today-on-the]]
 <!-- graph:end -->

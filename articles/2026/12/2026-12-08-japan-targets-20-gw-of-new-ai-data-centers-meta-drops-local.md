@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: Reuters
 url_original: https://www.msn.com/en-us/money/general/japan-targets-20-gw-of-new-ai-data-centre-capacity-by-2035-under-growth-plan/ar-AA2j6oNw
 url_canonical: https://www.msn.com/en-us/money/general/japan-targets-20-gw-of-new-ai-data-centre-capacity-by-2035-under-growth-plan/ar-AA2j6oNw
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 00d20a404e4d8ae1b3cde7090bd86d172e45d17a71ea8135b9cafafa2e12bd48

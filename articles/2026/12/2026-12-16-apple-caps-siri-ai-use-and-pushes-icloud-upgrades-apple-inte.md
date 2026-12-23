@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: CNBC
 url_original: https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html
 url_canonical: https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 7d3f8be92d34542714f01609c769d9974fcd0011315b783b0727a061c430d8e1

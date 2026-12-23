@@ -6,7 +6,7 @@ date: '2026-12-20'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/
 url_canonical: https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: 1ce5502ce77bd2742e3be3ef581b3882e65325a292b19828ca5ec92461189e24

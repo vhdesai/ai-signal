@@ -5,7 +5,7 @@ date: '2026-05-05'
 source: 'Underlying vote: May 5, 2026'
 url_original: https://www.sgtreport.com/2026/05/google-deepmind-staff-unionize-over-military-contracts-with-israel-and-the-united-states/
 url_canonical: https://www.sgtreport.com/2026/05/google-deepmind-staff-unionize-over-military-contracts-with-israel-and-the-united-states/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-10_071033_Inbox_Daily AI News Digest – May 10,
   2026.md
 content_hash: 3153a992a0c93daa1264913dadabfb98938fb6e74f98149189607ce6b1246f06

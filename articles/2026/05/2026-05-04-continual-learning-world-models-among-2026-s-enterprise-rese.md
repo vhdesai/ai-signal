@@ -5,7 +5,7 @@ date: '2026-05-04'
 source: VentureBeat
 url_original: https://venturebeat.com/technology/four-ai-research-trends-enterprise-teams-should-watch-in-2026
 url_canonical: https://venturebeat.com/technology/four-ai-research-trends-enterprise-teams-should-watch-in-2026
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: 9001a120a47b5efb9347deeb7770c7df15d85db4dd9abfe8fdbdd78a862f2119
 normalized_title_hash: d2ab5ab9c73404a8

@@ -6,7 +6,7 @@ date: '2026-12-13'
 source: India Today
 url_original: https://www.indiatoday.in/technology/news/story/humans-are-no-longer-at-the-center-of-intelligence-warns-top-mathematician-terence-tao-as-ai-takes-over-3060672-2026-12-14
 url_canonical: https://www.indiatoday.in/technology/news/story/humans-are-no-longer-at-the-center-of-intelligence-warns-top-mathematician-terence-tao-as-ai-takes-over-3060672-2026-12-14
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: 731de2141e5a02aeead8681dab3bda7cf21083b515f52f03df61217ad7945d4f

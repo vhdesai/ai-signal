@@ -5,7 +5,7 @@ date: '2026-05-25'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/05/25/the-popes-ai-encyclical-isnt-really-about-ai/
 url_canonical: https://techcrunch.com/2026/05/25/the-popes-ai-encyclical-isnt-really-about-ai/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 9e4a2045b25d7483aa3c0d2ebed9ded61e1903fcb212284fede6ea4fd6c8c7ca

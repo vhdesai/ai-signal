@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/gpt-6-3-astra-operates-microfilm-scanner/
 url_canonical: https://cryptobriefing.com/gpt-6-3-astra-operates-microfilm-scanner/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: 2d23cd92139ca8a285f20280dbec82611e03d23dd503073f7d7b2b4eb4136aab

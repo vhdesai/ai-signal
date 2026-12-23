@@ -29,6 +29,7 @@ related_article_ids:
 - 2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth
 - 2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic
 - 2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex
+- 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 embedding_id: 2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop
 event_name: ''
 ---
@@ -42,5 +43,5 @@ Futures pointed to a strong rebound on Monday after the S&P 500 fell more than 8
 
 **Entities:** [[AMD]] · [[Anthropic]] · [[Apple]] · [[Google]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth]] · [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex]]
+**Related:** [[2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth]] · [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-12-12-the-ai-debt-boom-cools-oracle-default-odds-jump-coreweave-ex]] · [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]]
 <!-- graph:end -->

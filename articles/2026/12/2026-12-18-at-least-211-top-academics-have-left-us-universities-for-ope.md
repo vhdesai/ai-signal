@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: AI Weekly
 url_original: https://aiweekly.co/alerts/211-academics-have-left-universities-for-openai-anthropic-meta
 url_canonical: https://aiweekly.co/alerts/211-academics-have-left-universities-for-openai-anthropic-meta
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: da2e855424db25d2a9e4048455c40f1c6949a03e4a502adf9306d0c2a869f468

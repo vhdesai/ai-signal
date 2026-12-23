@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: Topics
 url_original: https://www.trendingtopics.eu/ai-boom-tech-billionaires-gain-845-billion-in-2026/
 url_canonical: https://www.trendingtopics.eu/ai-boom-tech-billionaires-gain-845-billion-in-2026/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: bd7e3aa36db1f187fe6a8f3fc2774a87197176100da806f9875c6adc77b73ecf

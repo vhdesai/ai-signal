@@ -5,7 +5,7 @@ date: '2026-09-20'
 source: OpenAI
 url_original: https://openai.com/index/gpt-live-1/
 url_canonical: https://openai.com/index/gpt-live-1/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-20_064825_Inbox_ClawPilot - Daily AI News Digest
   - September 20, 2026.md
 content_hash: 6fe41cc2a6c5f54f4e3e5eaf5f710f199c51a41829b41572538036e33a6afaeb

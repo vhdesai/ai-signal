@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: TechCrunch / GeekWire
 url_original: https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/
 url_canonical: https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 2aaaabd05e0046f6d206636331fd3d5653cc2f3fb60826edacf370d02d9ba8a8

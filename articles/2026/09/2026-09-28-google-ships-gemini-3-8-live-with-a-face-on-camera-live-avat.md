@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: Deccan Herald
 url_original: https://www.deccanherald.com/technology/gemini-3-8-live-avatar-google
 url_canonical: https://www.deccanherald.com/technology/gemini-3-8-live-avatar-google
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: eba1053fa556b845d3ed04ac4ec9f8755d9d97fa40b850f7be358d7f493a5300

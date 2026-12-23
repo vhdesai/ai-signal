@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and
+- 2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate
 - 2026-12-19-meta-will-use-summaries-of-muse-chats-to-personalize-faceboo
 - 2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as
-- 2026-07-07-meta-launches-muse-image-drawing-immediate-backlash-over-use
 embedding_id: 2026-11-25-instagram-users-can-chat-with-meta-s-muse-assistant-in-direc
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Instagram users can chat with Meta’s Muse assistant in direct-message threads 
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]] · [[2026-12-19-meta-will-use-summaries-of-muse-chats-to-personalize-faceboo]] · [[2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as]] · [[2026-07-07-meta-launches-muse-image-drawing-immediate-backlash-over-use]]
+**Related:** [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]] · [[2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate]] · [[2026-12-19-meta-will-use-summaries-of-muse-chats-to-personalize-faceboo]] · [[2026-11-24-meta-s-muse-spreads-to-instagram-dms-and-walmart-checkout-as]]
 <!-- graph:end -->

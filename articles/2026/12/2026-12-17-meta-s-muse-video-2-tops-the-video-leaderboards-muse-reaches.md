@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: The Decoder
 url_original: https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/
 url_canonical: https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 4378964509507eb7228427de8a6812b89534c07d909342226199f61186040d0c

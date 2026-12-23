@@ -5,7 +5,7 @@ date: '2026-12-21'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
 url_canonical: https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: 3595dabe99a79a2591c98d4a162f5723ad1c863ecf0e7ece3f1fa3ec0bab7f54

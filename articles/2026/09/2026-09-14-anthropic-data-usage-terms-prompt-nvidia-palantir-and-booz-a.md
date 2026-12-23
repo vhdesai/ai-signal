@@ -6,7 +6,7 @@ date: '2026-09-14'
 source: The Information
 url_original: https://www.theinformation.com/articles/anthropic-data-fears-prompt-nvidia-palantir-and-booz-allen-to-restrict-model-use
 url_canonical: https://www.theinformation.com/articles/anthropic-data-fears-prompt-nvidia-palantir-and-booz-allen-to-restrict-model-use
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-14_064823_Inbox_ClawPilot - Daily AI News Digest
   - September 14, 2026.md
 content_hash: 9e92f6ee803a89e77c7179ff997f8a52664881cf252ae546808687294780032e

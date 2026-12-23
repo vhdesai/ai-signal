@@ -6,7 +6,7 @@ date: '2026-05-14'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/05/14/what-happens-when-ai-starts-building-itself/
 url_canonical: https://techcrunch.com/2026/05/14/what-happens-when-ai-starts-building-itself/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: bbe5b1aca9f3e942943b8ece2052f3c925a828a9cfb374789c36d84019805c32

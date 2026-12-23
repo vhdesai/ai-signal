@@ -15,7 +15,6 @@ tags: []
 entities:
 - Anthropic
 - Google
-- Microsoft
 - OpenAI
 themes:
 - model-capabilities
@@ -36,7 +35,7 @@ More than 200 economists and AI researchers, including 16 Nobel laureates and le
 <!-- graph:start -->
 ## Connections
 
-**Entities:** [[Anthropic]] · [[Google]] · [[Microsoft]] · [[OpenAI]]
+**Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
 **Related:** [[2026-07-13-nobel-laureates-and-ai-researchers-call-for-preparation-for]] · [[2026-07-13-nobel-laureates-and-ai-researchers-warn-on-ai-s-economic-imp]]
 <!-- graph:end -->

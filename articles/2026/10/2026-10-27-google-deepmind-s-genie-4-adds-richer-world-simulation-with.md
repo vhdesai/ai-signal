@@ -6,7 +6,7 @@ date: '2026-10-27'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/
 url_canonical: https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-28_151945_Inbox_Fw Daily AI News Digest – October
   28, 2026.md
 content_hash: 31fd61eca6f7e80e8ab0ad93cb88953a1ee56191bdb9a5b4fefe375fbf4a64c5

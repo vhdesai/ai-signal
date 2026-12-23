@@ -5,7 +5,7 @@ date: '2026-10-28'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/28/flashmap-flow-map-speculative-decoding/
 url_canonical: https://www.marktechpost.com/2026/10/28/flashmap-flow-map-speculative-decoding/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-28_151945_Inbox_Fw Daily AI News Digest – October
   28, 2026.md
 content_hash: f5bfe423153a4919b080a951860c8d857eb3a5596176b7e9b6bf69e52edfa13d

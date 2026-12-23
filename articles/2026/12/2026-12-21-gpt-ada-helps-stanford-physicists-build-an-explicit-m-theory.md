@@ -6,7 +6,7 @@ date: '2026-12-21'
 source: Unite.AI
 url_original: https://www.unite.ai/gpt-ada-helps-physicists-model-cosmic-expansion-and-particle-forces/
 url_canonical: https://www.unite.ai/gpt-ada-helps-physicists-model-cosmic-expansion-and-particle-forces/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: 43c982f699e31c3d2d1b8ddf307dd9c9e1e499e4dd1f2eca58ffbe84a74e29fd

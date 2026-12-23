@@ -5,7 +5,7 @@ date: '2026-12-06'
 source: CNBC
 url_original: https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html
 url_canonical: https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 529267076424667f10683dec2ca0209918a05b06957fa68c144bdb5f02c07b74

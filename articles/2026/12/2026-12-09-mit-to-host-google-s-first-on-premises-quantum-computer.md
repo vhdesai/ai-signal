@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: MIT News
 url_original: https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209
 url_canonical: https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 906b8310dc0d25ae99532899779566796a86f4b10a8a335fef6226aa4f6f6ff6

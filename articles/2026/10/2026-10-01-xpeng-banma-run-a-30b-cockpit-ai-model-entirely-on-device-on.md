@@ -6,7 +6,7 @@ date: '2026-10-01'
 source: Pandaily
 url_original: https://pandaily.com/xpeng-banma-30b-cockpit-on-device-turing-chip
 url_canonical: https://pandaily.com/xpeng-banma-30b-cockpit-on-device-turing-chip
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 6ffa0a080bfb193a66ce95c88e90866b7077c8cb8edff2002989b89cd2a842c1

@@ -5,7 +5,7 @@ date: '2026-05-04'
 source: Invezz
 url_original: https://invezz.com/news/2026/05/04/is-big-techs-725b-ai-splurge-being-funded-by-mass-layoffs/
 url_canonical: https://invezz.com/news/2026/05/04/is-big-techs-725b-ai-splurge-being-funded-by-mass-layoffs/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: 27ec8140bb3dee9fe2013221dae8b63129a38be633e7d3f3b0768a75b68c6a5a
 normalized_title_hash: b97bc9b65a4a1198

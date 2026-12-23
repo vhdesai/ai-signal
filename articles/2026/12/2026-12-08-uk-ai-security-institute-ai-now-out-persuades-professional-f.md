@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/uk-ai-security-institute-ai-persuasion-study/
 url_canonical: https://cryptobriefing.com/uk-ai-security-institute-ai-persuasion-study/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: df4b65a9131eca09c8f1f0beb3c1a3744ec39ec1833d2890cc172d0ce803cb1d

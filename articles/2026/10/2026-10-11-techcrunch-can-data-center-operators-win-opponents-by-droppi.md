@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/10/11/can-the-ai-industry-persuade-data-center-opponents-by-getting-rid-of-ndas/
 url_canonical: https://techcrunch.com/2026/10/11/can-the-ai-industry-persuade-data-center-opponents-by-getting-rid-of-ndas/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: ad20026bdb73ffeac96a2655d1336559822f7caf7fcdb06fab04dd145d520f81

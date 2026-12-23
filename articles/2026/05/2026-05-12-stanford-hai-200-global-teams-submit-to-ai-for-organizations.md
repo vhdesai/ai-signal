@@ -5,7 +5,7 @@ date: '2026-05-12'
 source: Stanford HAI News
 url_original: https://hai.stanford.edu/news
 url_canonical: https://hai.stanford.edu/news
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: b11c77d9419bba29bd5259d9da4a235031fc8d607783e80619bb5418fa6291be

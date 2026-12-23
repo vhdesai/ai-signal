@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/
 url_canonical: https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 681e8a062f4a7f4afc83ef5dbb63004d4e368a02cd7724b1354ad2972528ef10

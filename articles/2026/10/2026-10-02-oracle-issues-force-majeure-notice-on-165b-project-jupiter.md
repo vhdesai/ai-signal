@@ -5,7 +5,7 @@ date: '2026-10-02'
 source: Capacity Global / Stocktwits
 url_original: https://www.capacityglobal.com/article/165bn-project-jupiter-oracle-force-majeure
 url_canonical: https://www.capacityglobal.com/article/165bn-project-jupiter-oracle-force-majeure
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: dbf68d096565094a31d24363296ccbb5f9415f85b1c0439e2be656454a97681e

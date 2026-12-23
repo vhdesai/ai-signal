@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: PYMNTS
 url_original: https://www.pymnts.com/artificial-intelligence-2/2026/anthropic-proposes-ai-safety-bill-giving-us-government-power-to-block-high-risk-models/
 url_canonical: https://www.pymnts.com/artificial-intelligence-2/2026/anthropic-proposes-ai-safety-bill-giving-us-government-power-to-block-high-risk-models/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: 71008558627cea0384c51b7014daef9fde9de3bb72777492fb40876cd99c0fec

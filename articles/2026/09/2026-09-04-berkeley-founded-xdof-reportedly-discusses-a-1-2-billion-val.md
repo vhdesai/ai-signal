@@ -5,7 +5,7 @@ date: '2026-09-04'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/09/04/xdof-just-three-months-out-of-stealth-is-in-talks-for-a-series-b-at-a-1-2b-valuation/
 url_canonical: https://techcrunch.com/2026/09/04/xdof-just-three-months-out-of-stealth-is-in-talks-for-a-series-b-at-a-1-2b-valuation/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-05_064924_Inbox_ClawPilot - Daily AI News Digest
   - September 5, 2026.md
 content_hash: ea85393431ead56d9fdbf103501195badcd5777cdc7ec46ae1ca4f0ece4fe41b

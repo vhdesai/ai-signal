@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: MIT News
 url_original: https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214
 url_canonical: https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 1c32c84ecd0016d89501d1eba79a1d7bdd0a540a1128a7312f84c269ad386c4e

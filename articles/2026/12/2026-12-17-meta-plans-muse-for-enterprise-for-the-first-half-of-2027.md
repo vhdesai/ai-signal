@@ -22,8 +22,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-09-meta-builds-an-enterprise-ai-sales-force-and-courts-accentur
+- 2026-12-21-meta-launches-muse-network-so-personal-ai-assistants-can-coo
 - 2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union
-- 2026-10-10-meta-launched-muse-despite-disturbing-safety-concerns-futuri
 embedding_id: 2026-12-17-meta-plans-muse-for-enterprise-for-the-first-half-of-2027
 event_name: ''
 ---
@@ -37,5 +37,5 @@ An internal memo from Chief Product Officer Chris Cox outlines an enterprise ver
 
 **Entities:** [[IBM]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-meta-builds-an-enterprise-ai-sales-force-and-courts-accentur]] · [[2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union]] · [[2026-10-10-meta-launched-muse-despite-disturbing-safety-concerns-futuri]]
+**Related:** [[2026-11-09-meta-builds-an-enterprise-ai-sales-force-and-courts-accentur]] · [[2026-12-21-meta-launches-muse-network-so-personal-ai-assistants-can-coo]] · [[2026-12-07-meta-brings-its-muse-personal-ai-agent-to-the-european-union]]
 <!-- graph:end -->

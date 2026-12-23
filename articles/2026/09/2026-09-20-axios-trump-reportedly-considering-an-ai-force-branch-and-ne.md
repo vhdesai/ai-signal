@@ -5,7 +5,7 @@ date: '2026-09-20'
 source: Axios
 url_original: https://www.axios.com/2026/09/20/trump-ai-czar-force-space-force
 url_canonical: https://www.axios.com/2026/09/20/trump-ai-czar-force-space-force
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-20_064825_Inbox_ClawPilot - Daily AI News Digest
   - September 20, 2026.md
 content_hash: 6b33fd4d795b03bec1ea19b458eee41acf0735de4fe065e42368c849da13d80e

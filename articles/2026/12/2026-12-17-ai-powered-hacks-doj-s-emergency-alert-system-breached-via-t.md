@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: Engadget
 url_original: https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/
 url_canonical: https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 87811cd2538907ea0399abb89bb8c055f82cf0b30ae9335592b282e28b683324

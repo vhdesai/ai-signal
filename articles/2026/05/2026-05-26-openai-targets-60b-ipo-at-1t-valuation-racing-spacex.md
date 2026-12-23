@@ -5,7 +5,7 @@ date: '2026-05-26'
 source: The Corner
 url_original: https://www.thecorner.eu/
 url_canonical: https://www.thecorner.eu/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: ea5ff3e7281a1445e2b4b8e63b93b0381b3806bde3acc48b3c87192efe049e6f

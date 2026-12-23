@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: South China Morning Post
 url_original: https://www.scmp.com/tech/tech-war/article/anthropic-glm-5-3-hacking
 url_canonical: https://www.scmp.com/tech/tech-war/article/anthropic-glm-5-3-hacking
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: befb0eca6a0da7ce261a63c6c0aa1600bc63d0416eb52c0dfb308b11cd7cfc3a

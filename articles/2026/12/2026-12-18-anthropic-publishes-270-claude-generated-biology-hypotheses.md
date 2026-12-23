@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: International Business Times
 url_original: https://mx.ibtimes.com/anthropic-claude-biology-conjectures-6671
 url_canonical: https://mx.ibtimes.com/anthropic-claude-biology-conjectures-6671
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 8098c39432bf8edcfb4472733f1bb109e960fdef0e9fd9db9ac6e9d5b1406df9

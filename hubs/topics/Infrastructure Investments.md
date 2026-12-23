@@ -1,15 +1,20 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2232
+member_count: 2237
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2232 connected article(s).
+> Auto-generated topic hub. 2237 connected article(s).
 
+- `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-21` [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s|Private lenders grow cautious on the AI buildout as Oracle's data-center bet strains its balance sheet]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-selling-select-partners-access-to-it|OpenAI launches Voyager, selling select partners access to its unreleased GPT-Ada model]]
+- `2026-12-21` [[2026-12-21-nscale-s-west-virginia-data-center-for-anthropic-suffered-a|Nscale’s West Virginia data center for Anthropic suffered a partial structural collapse, FT reports]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-topping-th|Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping the Artificial Analysis index with new research safeguards]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-unchang|Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with stricter safeguards]]
+- `2026-12-21` [[2026-12-21-amazon-and-vistra-plan-12-small-reactors-for-pennsylvania-as|Amazon and Vistra plan 12 small reactors for Pennsylvania as Nscale's Anthropic data center suffers a partial collapse]]
 - `2026-12-20` [[2026-12-20-wsj-nvidia-urged-southeast-asian-customers-to-drop-chinese-e|WSJ: Nvidia urged Southeast Asian customers to drop Chinese executives and investors]]
 - `2026-12-20` [[2026-12-20-semianalysis-inner-mongolia-has-34gw-of-committed-ai-datacen|SemiAnalysis: Inner Mongolia has ~34GW of committed AI datacenter capacity, but only ~4GW delivered]]
 - `2026-12-20` [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces|OpenAI's lenders demand tougher terms as AI funding outpaces the rest of venture]]

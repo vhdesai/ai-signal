@@ -6,7 +6,7 @@ date: '2026-10-09'
 source: FingerLakes1 / Cornell
 url_original: https://www.fingerlakes1.com/2026/10/09/cornell-study-ai-lesson-planner-saved-teachers-time-kannada-translations/
 url_canonical: https://www.fingerlakes1.com/2026/10/09/cornell-study-ai-lesson-planner-saved-teachers-time-kannada-translations/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: b75255bdfed8a1eb157ff69154b2577ac74f334c18a4afceeff40aed8e719f72

@@ -6,7 +6,7 @@ date: '2026-09-30'
 source: LA Times / Mashable / Calcalist / Benzinga
 url_original: https://www.latimes.com/business/story/2026-09-30/anthropic-ipo-existential-risk
 url_canonical: https://www.latimes.com/business/story/2026-09-30/anthropic-ipo-existential-risk
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 1a6772a946d9506949afa53aceeae75f3f8ff07435eab65629b690552a804ae7

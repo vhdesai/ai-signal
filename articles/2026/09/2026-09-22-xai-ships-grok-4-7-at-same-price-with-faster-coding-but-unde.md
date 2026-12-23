@@ -5,7 +5,7 @@ date: '2026-09-22'
 source: Dataconomy
 url_original: https://dataconomy.com/2026/09/22/spacexai-unveils-grok-4-7-with-faster-coding-and-lower-pricing/
 url_canonical: https://dataconomy.com/2026/09/22/spacexai-unveils-grok-4-7-with-faster-coding-and-lower-pricing/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-22_064820_Inbox_ClawPilot - Daily AI News Digest
   - September 22, 2026.md
 content_hash: 95b6d69fb35eb526c998840d982c992f8c925f8d6eedcf0305af09efc3c6d912

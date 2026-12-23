@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: The Hacker News / TechCrunch
 url_original: https://thehackernews.com/2026/10/anthropic-cuts-live-internet-access-for.html
 url_canonical: https://thehackernews.com/2026/10/anthropic-cuts-live-internet-access-for.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: bd0333b32edd4ce26e3a08cdf657d6d9ddc3e7380c675c6eba25de921d9aec4c

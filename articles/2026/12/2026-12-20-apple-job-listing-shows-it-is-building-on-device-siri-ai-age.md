@@ -5,7 +5,7 @@ date: '2026-12-20'
 source: The Daily Star
 url_original: https://www.thedailystar.net/news/technology/news/apple-looking-ai-agent-developers-siri-4365271
 url_canonical: https://www.thedailystar.net/news/technology/news/apple-looking-ai-agent-developers-siri-4365271
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-20_065012_Inbox_ClawPilot - Daily AI News Digest
   - December 20, 2026.md
 content_hash: 79c0e19526888eff9adcd8a897685880d95d010f2f953bcaaf5d8291a8fe95b2

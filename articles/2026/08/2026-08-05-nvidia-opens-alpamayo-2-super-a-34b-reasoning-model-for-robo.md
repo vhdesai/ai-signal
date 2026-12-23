@@ -5,7 +5,7 @@ date: '2026-08-05'
 source: IoT Tech News (NVIDIA Newsroom, Aug 4) · Read article →
 url_original: https://iottechnews.com/news/nvidia-opens-av-reasoning-model-robotaxi-developers/
 url_canonical: https://iottechnews.com/news/nvidia-opens-av-reasoning-model-robotaxi-developers/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: e3ef8a181ef0bf5c9ba4bc95011a812ba53bba8d6da877a08e99786b3b2eb4a8

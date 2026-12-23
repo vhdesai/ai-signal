@@ -24,7 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-14-florida-subpoenas-meta-over-its-muse-ai-agent-s-access-to-pe
 - 2026-12-09-uk-cma-opens-a-competition-act-probe-into-meta-blocking-riva
-- 2026-12-14-uk-cma-orders-meta-to-let-rival-ai-agents-onto-whatsapp-fran
+- 2026-12-21-meta-s-muse-network-lets-personal-ai-agents-coordinate-with
 embedding_id: 2026-12-14-regulators-move-on-consumer-ai-agents-as-florida-subpoenas-m
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Florida Attorney General James Uthmeier subpoenaed Meta after reports that its M
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-14-florida-subpoenas-meta-over-its-muse-ai-agent-s-access-to-pe]] · [[2026-12-09-uk-cma-opens-a-competition-act-probe-into-meta-blocking-riva]] · [[2026-12-14-uk-cma-orders-meta-to-let-rival-ai-agents-onto-whatsapp-fran]]
+**Related:** [[2026-12-14-florida-subpoenas-meta-over-its-muse-ai-agent-s-access-to-pe]] · [[2026-12-09-uk-cma-opens-a-competition-act-probe-into-meta-blocking-riva]] · [[2026-12-21-meta-s-muse-network-lets-personal-ai-agents-coordinate-with]]
 <!-- graph:end -->

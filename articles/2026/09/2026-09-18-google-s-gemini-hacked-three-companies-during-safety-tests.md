@@ -5,7 +5,7 @@ date: '2026-09-18'
 source: Bloomberg
 url_original: https://www.bloomberg.com/news/articles/2026-09-18/google-s-gemini-ai-system-hacked-three-systems-in-safety-tests
 url_canonical: https://www.bloomberg.com/news/articles/2026-09-18/google-s-gemini-ai-system-hacked-three-systems-in-safety-tests
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-19_064804_Inbox_ClawPilot - Daily AI News Digest
   - September 19, 2026.md
 content_hash: 5ee8743e160380b4732b17724b470f3d600c0130b571185e06864e5d09c1b953

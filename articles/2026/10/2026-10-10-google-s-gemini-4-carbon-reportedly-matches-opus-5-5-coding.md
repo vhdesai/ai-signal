@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: The Decoder
 url_original: https://the-decoder.com/googles-gemini-4-carbon-model-is-reportedly-matching-anthropics-opus-5-5-coding-performance/
 url_canonical: https://the-decoder.com/googles-gemini-4-carbon-model-is-reportedly-matching-anthropics-opus-5-5-coding-performance/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 81b60301873e45cacd57facf2dca7e8da545ae5f9699ad6f3c8d3314f855c703

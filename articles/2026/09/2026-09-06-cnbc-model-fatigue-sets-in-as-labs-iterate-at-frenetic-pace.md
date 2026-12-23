@@ -5,7 +5,7 @@ date: '2026-09-06'
 source: CNBC
 url_original: https://www.cnbc.com/2026/09/06/model-fatigue-ai-labs-frenetic-pace.html
 url_canonical: https://www.cnbc.com/2026/09/06/model-fatigue-ai-labs-frenetic-pace.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-06_064851_Inbox_ClawPilot - Daily AI News Digest
   - September 6, 2026.md
 content_hash: 4f6f486aae3db1c7f8e9a926ce885a2860cb81491b74451042b0f67e32bd3180

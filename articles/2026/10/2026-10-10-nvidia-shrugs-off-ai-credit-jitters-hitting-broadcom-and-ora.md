@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: Crypto Briefing / MarketWatch
 url_original: https://cryptobriefing.com/nvidia-shrugs-off-ai-credit-jitters-broadcom-oracle/
 url_canonical: https://cryptobriefing.com/nvidia-shrugs-off-ai-credit-jitters-broadcom-oracle/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: d65b0928ecff7d782664ac7e6d3dfe5a4b881f807934316e6271ae063e496de3

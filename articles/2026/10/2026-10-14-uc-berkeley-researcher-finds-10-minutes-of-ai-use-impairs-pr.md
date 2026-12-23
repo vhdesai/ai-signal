@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Daily Cal
 url_original: https://www.dailycal.org/2026/10/14/uc-berkeley-researcher-discovers-just-10-minutes-of-ai-use-impairs-problem-solving-abilities
 url_canonical: https://www.dailycal.org/2026/10/14/uc-berkeley-researcher-discovers-just-10-minutes-of-ai-use-impairs-problem-solving-abilities
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 8493f912936e4b1610b61bb98766bf62156c5f88b14ced307933de06ccf8a522

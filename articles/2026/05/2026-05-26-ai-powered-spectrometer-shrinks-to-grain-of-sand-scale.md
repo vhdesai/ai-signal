@@ -5,7 +5,7 @@ date: '2026-05-26'
 source: ScienceDaily
 url_original: https://www.sciencedaily.com/releases/2026/05/260525000501.htm
 url_canonical: https://www.sciencedaily.com/releases/2026/05/260525000501.htm
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 985079b5f42a2f53131ab794d4562ff9c57b3ab5317266bd24acaf550fdd2e4e

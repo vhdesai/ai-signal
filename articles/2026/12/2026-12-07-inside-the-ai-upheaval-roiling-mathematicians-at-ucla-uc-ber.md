@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Los Angeles Times
 url_original: https://www.msn.com/en-us/money/general/a-nuclear-weapon-compared-to-a-taser-inside-the-ai-upheaval-roiling-mathematicians/ar-AA2j1qQ5
 url_canonical: https://www.msn.com/en-us/money/general/a-nuclear-weapon-compared-to-a-taser-inside-the-ai-upheaval-roiling-mathematicians/ar-AA2j1qQ5
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 6ead5874b1753cc9e373487963f7fbe205e8ef1e03bb3a4f847d2b7f18366441

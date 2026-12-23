@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: Benzinga via Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/anthropic-stock-jumps-nearly-4-125707510.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/anthropic-stock-jumps-nearly-4-125707510.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 58d5413a64c87fa69285959585bebb26b5bc369640cb69aef43b4a4444fca98a

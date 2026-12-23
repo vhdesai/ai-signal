@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: Fortune
 url_original: https://www.msn.com/en-us/news/other/openai-s-leader-in-waiting-greg-brockman-on-going-public-2027-is-most-likely/ar-AA2j8ZoK
 url_canonical: https://www.msn.com/en-us/news/other/openai-s-leader-in-waiting-greg-brockman-on-going-public-2027-is-most-likely/ar-AA2j8ZoK
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: fa1399eeb5c11f724fc2270448549af3248fab72fa70715456ead172eed0ce42

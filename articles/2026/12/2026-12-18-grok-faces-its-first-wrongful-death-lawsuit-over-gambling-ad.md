@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: Bloomberg via Insurance Journal
 url_original: https://www.insurancejournal.com/news/national/2026/12/18/896405.htm
 url_canonical: https://www.insurancejournal.com/news/national/2026/12/18/896405.htm
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 5b201054b3644ba76612595f6fb4417bd047046c0d0e2fe3be0619e739296ba9

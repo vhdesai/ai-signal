@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: Benzinga / Reuters / Quartz
 url_original: https://www.benzinga.com/news/tencent-oracle-7-billion-ai-chips
 url_canonical: https://www.benzinga.com/news/tencent-oracle-7-billion-ai-chips
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 5eeed96d02a889b46d757ff46858ee70e665ab22e5188a0c482a413460b6cf15

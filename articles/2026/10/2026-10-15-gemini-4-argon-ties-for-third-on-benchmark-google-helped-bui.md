@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: Startup Fortune
 url_original: https://startupfortune.com/gemini-4-argon-ties-for-third-place-on-an-ai-benchmark-google-helped-build/
 url_canonical: https://startupfortune.com/gemini-4-argon-ties-for-third-place-on-an-ai-benchmark-google-helped-build/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 2be3365aff213263c63ce280c771f2881dc8261e6833a4b001bc09c88260760f

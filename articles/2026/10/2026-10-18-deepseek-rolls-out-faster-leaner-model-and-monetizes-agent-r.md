@@ -6,7 +6,7 @@ date: '2026-10-18'
 source: Global Times / ET Enterprise AI / Forkast
 url_original: https://www.globaltimes.cn/page/202610/1340000.shtml
 url_canonical: https://www.globaltimes.cn/page/202610/1340000.shtml
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: 8141bf0175a10f0775f2e229d1d7a397de0d29f18bd3c61f2a5baab0eb7826d9

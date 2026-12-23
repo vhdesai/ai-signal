@@ -5,7 +5,7 @@ date: '2026-09-14'
 source: SiliconANGLE
 url_original: https://siliconangle.com/2026/09/14/nvidia-expands-cuda-q-platform-support-fault-tolerant-quantum-processors/
 url_canonical: https://siliconangle.com/2026/09/14/nvidia-expands-cuda-q-platform-support-fault-tolerant-quantum-processors/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-14_064823_Inbox_ClawPilot - Daily AI News Digest
   - September 14, 2026.md
 content_hash: 745c43d08463ff0b72269c1ad4cdd1f234ac96157e8d02fa825931215d14813d

@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 9ba4855ef676504f98498a21acde787d30bd9928a21404afc2fb54d61f857d60

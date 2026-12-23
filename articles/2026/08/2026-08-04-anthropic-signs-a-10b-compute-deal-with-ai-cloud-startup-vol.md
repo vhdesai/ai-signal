@@ -5,7 +5,7 @@ date: '2026-08-04'
 source: TechCrunch · Read article →
 url_original: https://techcrunch.com/2026/08/04/anthropic-signs-10-billion-deal-with-ai-cloud-startup-volta/
 url_canonical: https://techcrunch.com/2026/08/04/anthropic-signs-10-billion-deal-with-ai-cloud-startup-volta/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 119d620c1c12514ef2a6f938c0e84cd77bf338e4364e6187ec47fce125c81dbb

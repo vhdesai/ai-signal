@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
 url_canonical: https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: cb9e70b779313dc1104854e72c8ad4668cde859440602262e6f7c74c58e65db6

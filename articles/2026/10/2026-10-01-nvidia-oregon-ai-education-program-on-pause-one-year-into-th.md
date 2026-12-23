@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: Oregon Capital Chronicle
 url_original: https://oregoncapitalchronicle.com/2026/10/01/nvidia-oregon-ai-education-pause
 url_canonical: https://oregoncapitalchronicle.com/2026/10/01/nvidia-oregon-ai-education-pause
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 5d5887552a1718d9c99ea71279e6559bd76306a83333bdd6d4c81836a0c463c4

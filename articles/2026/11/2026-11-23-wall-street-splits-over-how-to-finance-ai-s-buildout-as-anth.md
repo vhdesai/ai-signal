@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic
 - 2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk
 - 2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i
-- 2026-11-22-anthropic-ipo-post-mortems-an-unusual-bank-process-a-blame-g
+- 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 embedding_id: 2026-11-23-wall-street-splits-over-how-to-finance-ai-s-buildout-as-anth
 event_name: ''
 ---
@@ -41,5 +41,5 @@ DealBook reports a split among private-credit giants: Ares calls AI chips "one o
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop]] · [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk]] · [[2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i]] · [[2026-11-22-anthropic-ipo-post-mortems-an-unusual-bank-process-a-blame-g]]
+**Related:** [[2026-11-23-stocks-rebound-but-ai-s-financing-math-looks-shakier-anthrop]] · [[2026-12-16-wall-street-gets-creative-on-ai-chip-financing-as-anthropic]] · [[2026-11-23-wsj-wall-street-expects-anthropic-s-debt-to-be-rated-junk]] · [[2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i]] · [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]]
 <!-- graph:end -->

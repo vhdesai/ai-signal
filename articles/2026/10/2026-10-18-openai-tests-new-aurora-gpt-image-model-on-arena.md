@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: TestingCatalog AI News
 url_original: https://www.testingcatalog.com/openai-testing-new-aurora-gpt-image-model-on-arena/
 url_canonical: https://www.testingcatalog.com/openai-testing-new-aurora-gpt-image-model-on-arena/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: 66594649a760314dcd051aeb995481ee74aa478afb86356ec691085dbb58c6a8

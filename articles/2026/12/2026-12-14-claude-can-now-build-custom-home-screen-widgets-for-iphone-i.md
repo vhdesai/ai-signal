@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: Engadget
 url_original: https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/
 url_canonical: https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: f0a97fb7f04579ad43c74839aee8448b69b5f4c2b141352abec390dbc54997f1

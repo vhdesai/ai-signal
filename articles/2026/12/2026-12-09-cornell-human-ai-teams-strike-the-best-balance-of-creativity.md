@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: Phys.org
 url_original: https://phys.org/news/2026-12-human-ai-teams-creativity-variety.html
 url_canonical: https://phys.org/news/2026-12-human-ai-teams-creativity-variety.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 8426639b32c0ce8ec56484f39d68ece27d1011af8e4dadb3e22ca16cc5368382

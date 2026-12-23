@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: The Decoder
 url_original: https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/
 url_canonical: https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 14acb1f4c22dac128d6650122ab863cb4ca178e4ba99be217d9e4ff5a465982d

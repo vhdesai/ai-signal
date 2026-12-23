@@ -5,7 +5,7 @@ date: '2026-05-09'
 source: AIToolly
 url_original: https://aitoolly.com/ai-news/2026-05-09
 url_canonical: https://aitoolly.com/ai-news/2026-05-09
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-10_071033_Inbox_Daily AI News Digest – May 10,
   2026.md
 content_hash: f538cfbfd419eddb8b5443e7c769e9b76252b66cc533362f2fc0879fc7c3975e

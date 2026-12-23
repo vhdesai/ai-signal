@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/openrouter-82-percent-tokens-new-models/
 url_canonical: https://cryptobriefing.com/openrouter-82-percent-tokens-new-models/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: 55f2cd9b3ca1b92b0cdca0e06d39995677b8b0c985e719b8fdbdf17b3d589c87

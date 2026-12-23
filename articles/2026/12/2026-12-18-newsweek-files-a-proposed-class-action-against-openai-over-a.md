@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1058971/newsweek-is-suing-openai-for-alleged-copyright-infringement
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1058971/newsweek-is-suing-openai-for-alleged-copyright-infringement
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: f72e07586f396e07f88208b0e24fd7b91a76c72b85ef13f51afa462cc87fec41

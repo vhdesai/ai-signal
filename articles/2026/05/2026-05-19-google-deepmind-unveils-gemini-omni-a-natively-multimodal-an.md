@@ -5,7 +5,7 @@ date: '2026-05-19'
 source: TechCrunch · Read article
 url_original: https://techcrunch.com/2026/05/19/google-updates-its-gemini-app-to-take-on-chatgpt-and-claude-at-io-2026/
 url_canonical: https://techcrunch.com/2026/05/19/google-updates-its-gemini-app-to-take-on-chatgpt-and-claude-at-io-2026/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: c36f16650b15aa68dbc3a31869c55b763ed2faa101c4a4d88dd0ba6e217310eb

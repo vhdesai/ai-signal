@@ -6,7 +6,7 @@ date: '2026-12-21'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/deepseek-pay-as-you-go-website-app/
 url_canonical: https://cryptobriefing.com/deepseek-pay-as-you-go-website-app/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: 85cd0a75e90b607b4df4227c78ea372f40fb374b772bf814f30902c65276f180
@@ -23,6 +23,7 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-deepseek-reportedly-preparing-its-first-paid-consumer-tier-p
 - 2026-07-12-deepseek-cut-v4-pro-prices-75-but-agentic-token-consumption
 - 2026-11-16-reported-deepseek-consumer-limits-highlight-compute-availabi
 - 2026-05-23-deepseek-makes-its-75-v4-pro-discount-permanent
@@ -39,5 +40,5 @@ According to reports, the website and app would stay free by default, with charg
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-12-deepseek-cut-v4-pro-prices-75-but-agentic-token-consumption]] · [[2026-11-16-reported-deepseek-consumer-limits-highlight-compute-availabi]] · [[2026-05-23-deepseek-makes-its-75-v4-pro-discount-permanent]]
+**Related:** [[2026-12-22-deepseek-reportedly-preparing-its-first-paid-consumer-tier-p]] · [[2026-07-12-deepseek-cut-v4-pro-prices-75-but-agentic-token-consumption]] · [[2026-11-16-reported-deepseek-consumer-limits-highlight-compute-availabi]] · [[2026-05-23-deepseek-makes-its-75-v4-pro-discount-permanent]]
 <!-- graph:end -->

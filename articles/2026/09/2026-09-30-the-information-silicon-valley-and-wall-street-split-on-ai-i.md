@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 - 2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos
 - 2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027
-- 2026-04-02-despite-the-record-raise-openai-s-secondary-market-position
 embedding_id: 2026-09-30-the-information-silicon-valley-and-wall-street-split-on-ai-i
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The Information reports shifting economic forces are driving a widening divide b
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos]] · [[2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027]] · [[2026-04-02-despite-the-record-raise-openai-s-secondary-market-position]]
+**Related:** [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]] · [[2026-11-09-anthropic-presses-ahead-with-its-ipo-roadshow-as-openai-clos]] · [[2026-06-29-openai-is-reportedly-leaning-toward-delaying-its-ipo-to-2027]]
 <!-- graph:end -->

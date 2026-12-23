@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/news/robinhood-agentic-ai-trading-2026-09-30
 url_canonical: https://finance.yahoo.com/news/robinhood-agentic-ai-trading-2026-09-30
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 18f35623b2ba1a32c4642a9d1e2e45926d5b9fd136cb017181f87c5b719d9cab

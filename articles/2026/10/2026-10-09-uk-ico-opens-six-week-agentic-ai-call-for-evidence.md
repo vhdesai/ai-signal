@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: Shattered.io
 url_original: https://shattered.io/uk-ico-agentic-ai-call-for-evidence-2026/
 url_canonical: https://shattered.io/uk-ico-agentic-ai-call-for-evidence-2026/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: 48e17c5b169dc6e55d155668371ce831fe847f5fe21ef124b65d30f42162458a

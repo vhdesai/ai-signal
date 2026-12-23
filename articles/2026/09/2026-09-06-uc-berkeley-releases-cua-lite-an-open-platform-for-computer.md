@@ -5,7 +5,7 @@ date: '2026-09-06'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/09/06/uc-berkeley-cua-lite-computer-use-agents/
 url_canonical: https://www.marktechpost.com/2026/09/06/uc-berkeley-cua-lite-computer-use-agents/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-06_064851_Inbox_ClawPilot - Daily AI News Digest
   - September 6, 2026.md
 content_hash: 355dac8845f466fd28e0b4e714a075d2270121429e362244d47039c5a079dc57

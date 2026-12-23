@@ -6,7 +6,7 @@ date: '2026-12-10'
 source: Blockchain News
 url_original: https://blockchain.news/news/ibm-ai-swarms-rogue-agent-behavior
 url_canonical: https://blockchain.news/news/ibm-ai-swarms-rogue-agent-behavior
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 9e63fdd35917f9a7d49faf8e5e5f4776bdab076203b31a841e702f4f0b9e5b89

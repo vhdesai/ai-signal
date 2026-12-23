@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: Business Standard
 url_original: https://www.business-standard.com/companies/news/tcs-becomes-first-systems-integrator-to-partner-with-mistral-on-crash-ai-126120801273_1.html
 url_canonical: https://www.business-standard.com/companies/news/tcs-becomes-first-systems-integrator-to-partner-with-mistral-on-crash-ai-126120801273_1.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 11670020aee1489f000a4a4e8d2496e5955657d4ceeb810e2357c2d1413460f4

@@ -5,7 +5,7 @@ date: '2026-07-09'
 source: 'Source: FinanceFeeds'
 url_original: https://financefeeds.com/anthropic-appoints-former-fed-chair-ben-bernanke-to-long-term-benefit-trust/
 url_canonical: https://financefeeds.com/anthropic-appoints-former-fed-chair-ben-bernanke-to-long-term-benefit-trust/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-07-10_060949_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: 8cee67b2245c14ecdc6c243c235bd0a95a980f1cc08804481af3827b5c7d647e

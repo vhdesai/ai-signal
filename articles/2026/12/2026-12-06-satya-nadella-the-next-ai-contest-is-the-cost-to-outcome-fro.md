@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-07-nadella-the-ai-race-is-about-how-much-intelligence-the-task
+- 2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber
 - 2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star
 - 2026-06-30-bridgewater-and-thinking-machines-a-fine-tuned-open-model-be
 - 2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta
-- 2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen
 embedding_id: 2026-12-06-satya-nadella-the-next-ai-contest-is-the-cost-to-outcome-fro
 event_name: ''
 ---
@@ -38,5 +38,5 @@ In a Sunday essay titled "The Two Frontiers of Intelligence," Nadella separates 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-07-nadella-the-ai-race-is-about-how-much-intelligence-the-task]] · [[2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star]] · [[2026-06-30-bridgewater-and-thinking-machines-a-fine-tuned-open-model-be]] · [[2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta]] · [[2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen]]
+**Related:** [[2026-12-07-nadella-the-ai-race-is-about-how-much-intelligence-the-task]] · [[2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber]] · [[2026-06-21-analysis-of-satya-nadella-s-june-14-blog-post-reveals-a-star]] · [[2026-06-30-bridgewater-and-thinking-machines-a-fine-tuned-open-model-be]] · [[2026-12-20-nadella-ai-gives-attackers-the-edge-and-risks-a-permanent-ta]]
 <!-- graph:end -->

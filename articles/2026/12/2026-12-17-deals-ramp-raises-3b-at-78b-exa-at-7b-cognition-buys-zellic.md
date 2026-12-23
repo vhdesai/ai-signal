@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/ramp-secures-usd-3-billion-081734434.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/ramp-secures-usd-3-billion-081734434.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: f5fcf8c78c60f6ac5a1212d84548052feba4774ada3f0c6b21e744d066faff8b

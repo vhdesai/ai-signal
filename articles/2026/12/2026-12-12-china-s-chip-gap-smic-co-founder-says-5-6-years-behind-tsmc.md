@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: Mezha
 url_original: https://mezha.net/eng/news/mezha-332bacf1bf748bbe891414a3_smic_co-founder_says/
 url_canonical: https://mezha.net/eng/news/mezha-332bacf1bf748bbe891414a3_smic_co-founder_says/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: abc6c1f6ffeae6573bb336181684193da8d750d133351578ff94763b2679bc4a

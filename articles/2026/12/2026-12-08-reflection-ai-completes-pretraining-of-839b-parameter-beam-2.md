@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-reflection-ai-gates-its-839b-parameter-beam-2-0-base-model-b
 - 2026-10-05-reflection-ai-introduces-beam-a-501b-open-weight-moe-model-f
 - 2026-10-06-nvidia-backed-reflection-ai-launches-beam-to-compete-with-de
 - 2026-10-06-reflection-debuts-beam-the-strongest-open-weight-model-built
 - 2026-10-05-beam-preview-targets-efficient-enterprise-coding-workloads
-- 2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse
 embedding_id: 2026-12-08-reflection-ai-completes-pretraining-of-839b-parameter-beam-2
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Beam 2 is a mixture-of-experts model with 839 billion total and 39 billion activ
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-05-reflection-ai-introduces-beam-a-501b-open-weight-moe-model-f]] · [[2026-10-06-nvidia-backed-reflection-ai-launches-beam-to-compete-with-de]] · [[2026-10-06-reflection-debuts-beam-the-strongest-open-weight-model-built]] · [[2026-10-05-beam-preview-targets-efficient-enterprise-coding-workloads]] · [[2026-10-04-reflection-ai-prepares-open-weight-model-to-challenge-deepse]]
+**Related:** [[2026-12-21-reflection-ai-gates-its-839b-parameter-beam-2-0-base-model-b]] · [[2026-10-05-reflection-ai-introduces-beam-a-501b-open-weight-moe-model-f]] · [[2026-10-06-nvidia-backed-reflection-ai-launches-beam-to-compete-with-de]] · [[2026-10-06-reflection-debuts-beam-the-strongest-open-weight-model-built]] · [[2026-10-05-beam-preview-targets-efficient-enterprise-coding-workloads]]
 <!-- graph:end -->

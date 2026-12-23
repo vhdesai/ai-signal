@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html
 url_canonical: https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 94b5cf06b7429e304df8e67038696330f6be80a3afc3b8c99bd9d11f76e46dba

@@ -6,7 +6,7 @@ date: '2026-10-01'
 source: Nextgov/FCW
 url_original: https://www.nextgov.com/cybersecurity/2026/10/china-linked-hackers-anthropic-employee-ai-experts
 url_canonical: https://www.nextgov.com/cybersecurity/2026/10/china-linked-hackers-anthropic-employee-ai-experts
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 479b9d7fdb12c2ed8a3f598a2a020c15b5045985a6b8c5eb1fbfb75527b779e5

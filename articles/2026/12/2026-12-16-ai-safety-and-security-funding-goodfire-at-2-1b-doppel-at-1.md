@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: Verdict via Yahoo Finance
 url_original: https://finance.yahoo.com/news/goodfire-raises-200m-advance-ai-123024157.html
 url_canonical: https://finance.yahoo.com/news/goodfire-raises-200m-advance-ai-123024157.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 1e4786f9f85e21c2fe8cd560af6b27e84de925b837cfa01458c0947f1cadfa99

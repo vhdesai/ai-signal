@@ -6,7 +6,7 @@ date: '2026-10-01'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/10/01/nvidia-kumo-tabular-foundation-models/
 url_canonical: https://www.marktechpost.com/2026/10/01/nvidia-kumo-tabular-foundation-models/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 3d745d2cdccf57d3080b3728c219c8b842fbc4ad85dc8cd35049ce31cfa18de7

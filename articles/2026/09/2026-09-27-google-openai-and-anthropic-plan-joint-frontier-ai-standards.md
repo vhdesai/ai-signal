@@ -5,7 +5,7 @@ date: '2026-09-27'
 source: BankInfoSecurity / AP News / ABC News
 url_original: https://www.bankinfosecurity.com/google-openai-anthropic-plan-frontier-ai-standards-body
 url_canonical: https://www.bankinfosecurity.com/google-openai-anthropic-plan-frontier-ai-standards-body
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: 5188c977fc6bf788c435d2af867ffbfa56f43de410c2e439061dd4fef8073cb5

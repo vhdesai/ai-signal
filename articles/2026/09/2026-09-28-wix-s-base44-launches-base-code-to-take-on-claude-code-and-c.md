@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: Calcalist / TechCrunch
 url_original: https://www.calcalistech.com/ctechnews/article/base44-base-code
 url_canonical: https://www.calcalistech.com/ctechnews/article/base44-base-code
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 69224135e8cca0e083bf264f996077564ac59b28d1bd499e9aabda153961d602

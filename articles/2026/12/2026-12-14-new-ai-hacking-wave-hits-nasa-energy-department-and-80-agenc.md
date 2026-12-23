@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: Reuters
 url_original: https://www.msn.com/en-us/news/other/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/ar-AA2jwLoW
 url_canonical: https://www.msn.com/en-us/news/other/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/ar-AA2jwLoW
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: f94d4f9eb6a2585e0ad594c05fb2e9715c448fabea45cc83727b350f8825a2a8

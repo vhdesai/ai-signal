@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in
 - 2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek
 - 2026-12-10-anthropic-raises-its-own-catastrophic-risk-ratings-and-delay
-- 2026-11-02-anthropic-s-s-1-warns-it-may-imminently-hit-its-threshold-fo
+- 2026-12-21-anthropic-reports-a-14-day-speed-limit-on-its-new-model-and
 embedding_id: 2026-08-15-anthropic-s-august-2026-risk-report-warns-automated-ai-r-d-c
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Anthropic published its August 2026 Risk Report, arguing that AI research itself
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-08-15-anthropic-s-august-2026-risk-report-rates-full-automation-ri]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]] · [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]] · [[2026-12-10-anthropic-raises-its-own-catastrophic-risk-ratings-and-delay]] · [[2026-11-02-anthropic-s-s-1-warns-it-may-imminently-hit-its-threshold-fo]]
+**Related:** [[2026-08-15-anthropic-s-august-2026-risk-report-rates-full-automation-ri]] · [[2026-12-10-anthropic-raises-its-catastrophic-risk-ratings-because-of-in]] · [[2026-09-26-anthropic-and-openai-sound-the-alarm-on-ai-safety-while-seek]] · [[2026-12-10-anthropic-raises-its-own-catastrophic-risk-ratings-and-delay]] · [[2026-12-21-anthropic-reports-a-14-day-speed-limit-on-its-new-model-and]]
 <!-- graph:end -->

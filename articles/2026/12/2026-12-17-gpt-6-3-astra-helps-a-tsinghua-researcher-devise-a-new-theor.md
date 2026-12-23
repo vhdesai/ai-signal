@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: Topics
 url_original: https://www.trendingtopics.eu/gpt-6-3-attack-bitcoin-elliptic-curves/
 url_canonical: https://www.trendingtopics.eu/gpt-6-3-attack-bitcoin-elliptic-curves/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 8f8168c951e96d82a0258090776d8739bb294fcc794c3097db71d5e139552a5e

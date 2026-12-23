@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: UConn Daily Campus / Yahoo Finance
 url_original: https://dailycampus.com/2026/10/14/meta-debuts-muse-wonder-its-most-advanced-ai-model-yet/
 url_canonical: https://dailycampus.com/2026/10/14/meta-debuts-muse-wonder-its-most-advanced-ai-model-yet/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 054398500710be3ecb2b92fa6faf397f94bc23b44f8c90478c108e00da986cc6

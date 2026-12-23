@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Interesting Engineering
 url_original: https://interestingengineering.com/innovation/nexus-ai-supercomputer-accessible-us-scientists
 url_canonical: https://interestingengineering.com/innovation/nexus-ai-supercomputer-accessible-us-scientists
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 2440e6b1f8152c9ba434a40a17873baa36ab05dbe842d3875d7f0e6213d49b6a

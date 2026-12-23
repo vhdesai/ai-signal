@@ -5,7 +5,7 @@ date: '2026-05-12'
 source: Bloomberg  · eWeek
 url_original: https://www.bloomberg.com/news/articles/2026-05-12/ai-chipmaker-cerebras-is-said-to-guide-ipo-pricing-above-range
 url_canonical: https://www.bloomberg.com/news/articles/2026-05-12/ai-chipmaker-cerebras-is-said-to-guide-ipo-pricing-above-range
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-13_071138_Inbox_Daily AI News Digest – May 13,
   2026.md
 content_hash: 9180cc3111bce4622daff365a3acc51a86a2b0b66779d68fcdea7260ead6eca0

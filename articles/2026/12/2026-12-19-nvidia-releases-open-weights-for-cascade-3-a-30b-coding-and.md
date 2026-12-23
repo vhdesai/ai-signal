@@ -5,7 +5,7 @@ date: '2026-12-19'
 source: Superpower Daily
 url_original: https://superpowerdaily.com/posts/nvidia-releases-cascade-3-coding-ai-with-publicly-accessible-model-weights
 url_canonical: https://superpowerdaily.com/posts/nvidia-releases-cascade-3-coding-ai-with-publicly-accessible-model-weights
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: a38dffec211c920a62e1254c6b539b53eb6ff3f9cb9a727aebfa34e4100e90ff

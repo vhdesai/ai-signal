@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: Benzinga
 url_original: https://www.msn.com/en-us/money/technology/exclusive-china-s-ai-chips-are-2-years-behind-nvidia-but-its-models-trail-the-us-by-just-2-4-months-counterpoint/ar-AA2jwlSn
 url_canonical: https://www.msn.com/en-us/money/technology/exclusive-china-s-ai-chips-are-2-years-behind-nvidia-but-its-models-trail-the-us-by-just-2-4-months-counterpoint/ar-AA2jwlSn
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: bbf58fffade468a7b4fc7da6ca6a6accf989d0085a36e25c1cfd1112c9f4a19c

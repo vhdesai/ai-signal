@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/uk-publisher-bloomsbury-gets-7-110336921.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/uk-publisher-bloomsbury-gets-7-110336921.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: a73b44378df83a350db9e8713085c31b248024d9987082089cd43db3041b7ee3

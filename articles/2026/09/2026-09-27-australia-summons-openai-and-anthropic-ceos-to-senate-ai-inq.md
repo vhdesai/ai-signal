@@ -5,7 +5,7 @@ date: '2026-09-27'
 source: Reuters / Al Jazeera / Bloomberg
 url_original: https://www.reuters.com/technology/openai-anthropic-ceos-called-appear-australian-ai-probe-2026-09-27/
 url_canonical: https://www.reuters.com/technology/openai-anthropic-ceos-called-appear-australian-ai-probe-2026-09-27/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: 8935aea69728247e641962ca64c89f29cd59cf7ccffb364d57f2a0ee12fff2ce

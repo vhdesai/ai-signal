@@ -5,7 +5,7 @@ date: '2026-09-21'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/google-study-procedural-graphs-llm-agent/
 url_canonical: https://cryptobriefing.com/google-study-procedural-graphs-llm-agent/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-21_064816_Inbox_ClawPilot - Daily AI News Digest
   - September 21, 2026.md
 content_hash: 71f6ddb6bafe33153db27a8715a83f5743f8d9e82bacc3d234ca708639a4f04f

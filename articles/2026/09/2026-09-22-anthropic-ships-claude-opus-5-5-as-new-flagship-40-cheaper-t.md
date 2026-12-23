@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-22-anthropic-ships-claude-opus-5-5-at-20-lower-token-price-40-l
+- 2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-with-new-l
 - 2026-07-24-anthropic-ships-claude-opus-5-beating-fable-5-on-most-benchm
 embedding_id: 2026-09-22-anthropic-ships-claude-opus-5-5-as-new-flagship-40-cheaper-t
 event_name: ''
@@ -38,5 +39,5 @@ Anthropic made Opus 5.5 its default flagship at $4 per million input tokens and 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-22-anthropic-ships-claude-opus-5-5-at-20-lower-token-price-40-l]] · [[2026-07-24-anthropic-ships-claude-opus-5-beating-fable-5-on-most-benchm]]
+**Related:** [[2026-09-22-anthropic-ships-claude-opus-5-5-at-20-lower-token-price-40-l]] · [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-with-new-l]] · [[2026-07-24-anthropic-ships-claude-opus-5-beating-fable-5-on-most-benchm]]
 <!-- graph:end -->

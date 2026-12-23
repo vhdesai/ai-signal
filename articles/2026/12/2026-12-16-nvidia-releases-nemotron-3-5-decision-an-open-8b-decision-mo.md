@@ -5,7 +5,7 @@ date: '2026-12-16'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/
 url_canonical: https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: d70d82c23dc76cd9065b4e14da0b4b6bc2c5ef45d1428bc6fa9aadfc58d7b4a4

@@ -14,7 +14,6 @@ normalized_title_hash: 1ca72af7d4d3a733
 canonical_url_hash: 6091ae2f61cd4fdb
 tags: []
 entities:
-- Microsoft
 - NVIDIA
 themes:
 - datacenter-infrastructure
@@ -39,7 +38,7 @@ After roughly 11–12 hours of closed-door testimony on Dec 1 before the House F
 <!-- graph:start -->
 ## Connections
 
-**Entities:** [[Microsoft]] · [[NVIDIA]]
+**Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Global AI Race]]
 **Related:** [[2026-12-03-huang-admits-nvidia-chips-are-being-smuggled-into-china-at-a]] · [[2026-12-03-jensen-huang-acknowledges-nvidia-chips-are-being-smuggled-to]] · [[2026-12-02-lawmakers-say-huang-did-not-recall-basic-facts-in-11-hours-o]] · [[2026-11-12-huang-agrees-to-testify-before-congress-as-democrats-open-pr]]
 <!-- graph:end -->

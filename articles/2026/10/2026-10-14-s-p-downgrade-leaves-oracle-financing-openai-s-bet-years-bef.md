@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Startup Fortune
 url_original: https://startupfortune.com/sp-downgrade-leaves-oracle-financing-openais-bet-years-before-it-pays-off/
 url_canonical: https://startupfortune.com/sp-downgrade-leaves-oracle-financing-openais-bet-years-before-it-pays-off/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: d588e2b2ea3ac21013afe25e622f686c33a895b139fb4d20f386070e0757bd9b

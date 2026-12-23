@@ -5,7 +5,7 @@ date: '2026-09-22'
 source: The Decoder
 url_original: https://the-decoder.com/alibaba-launches-qwen-audio-3-1-with-new-models-and-slashes-ai-audio-prices-by-up-to-95-percent/
 url_canonical: https://the-decoder.com/alibaba-launches-qwen-audio-3-1-with-new-models-and-slashes-ai-audio-prices-by-up-to-95-percent/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-23_064817_Inbox_ClawPilot - Daily AI News Digest
   - September 23, 2026.md
 content_hash: 412cb05760f214aa989a1acaeee91d1c7f4b5b42291eedd5291a85f4651d36ec

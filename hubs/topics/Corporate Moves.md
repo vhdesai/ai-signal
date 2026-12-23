@@ -1,18 +1,37 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 6537
+member_count: 6556
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 6537 connected article(s).
+> Auto-generated topic hub. 6556 connected article(s).
 
+- `2026-12-22` [[2026-12-22-reuters-intel-wins-20b-in-chinese-ai-chip-commitments-from-b|Reuters: Intel wins $20B+ in Chinese AI chip commitments from ByteDance, Alibaba and Tencent as Nvidia falters]]
+- `2026-12-22` [[2026-12-22-openai-hires-more-senior-communications-staff-from-uber-ahea|OpenAI hires more senior communications staff from Uber ahead of a possible IPO]]
+- `2026-12-22` [[2026-12-22-india-overtakes-the-us-as-chatgpt-s-largest-market-as-weekly|India overtakes the US as ChatGPT's largest market as weekly users pass 1.2 billion]]
+- `2026-12-22` [[2026-12-22-google-deepmind-details-real-time-security-monitoring-for-ai|Google DeepMind details real-time security monitoring for AI agents and launches Antigravity on phones]]
+- `2026-12-22` [[2026-12-22-deepseek-reportedly-preparing-its-first-paid-consumer-tier-p|DeepSeek reportedly preparing its first paid consumer tier — pay-as-you-go rather than subscription]]
+- `2026-12-22` [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as|Anthropic sheds nearly $90 billion on its Nasdaq-100 debut as OpenAI prepares for an IPO tightrope]]
+- `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-13b-hugging-face-deal-as-the|Senators press DOJ on Nvidia's ~$13B Hugging Face deal as the EU takes over the merger review]]
+- `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]
 - `2026-12-21` [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s|Private lenders grow cautious on the AI buildout as Oracle's data-center bet strains its balance sheet]]
+- `2026-12-21` [[2026-12-21-openai-introduces-gpt-6-2-cyber-for-vetted-security-customer|OpenAI introduces GPT-6.2 Cyber for vetted security customers]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate|Meta's Muse Network lets users' personal AI agents coordinate plans with each other]]
+- `2026-12-21` [[2026-12-21-meta-s-muse-network-lets-personal-ai-agents-coordinate-with|Meta's Muse Network lets personal AI agents coordinate with each other as a lawsuit says Muse read Signal messages]]
+- `2026-12-21` [[2026-12-21-meta-launches-muse-network-so-personal-ai-assistants-can-coo|Meta launches Muse Network so personal AI assistants can coordinate with each other]]
+- `2026-12-21` [[2026-12-21-liquid-ai-s-dflash2-draft-models-make-lfm3-up-to-4-5x-faster|Liquid AI's DFlash2 draft models make LFM3 up to 4.5x faster on phones and laptops]]
 - `2026-12-21` [[2026-12-21-in-a-since-deleted-post-google-staff-said-ai-answers-are-bre|In a since-deleted post, Google staff said AI answers are breaking the web's 25-year "contract" with search]]
+- `2026-12-21` [[2026-12-21-google-ships-antigravity-mobile-apps-to-start-monitor-and-ap|Google ships Antigravity mobile apps to start, monitor and approve coding agents from a phone]]
+- `2026-12-21` [[2026-12-21-google-brings-its-antigravity-coding-agent-app-to-android-an|Google brings its Antigravity coding-agent app to Android and iOS]]
+- `2026-12-21` [[2026-12-21-google-deepmind-adds-real-time-security-oversight-for-agents|Google DeepMind adds real-time security oversight for agents and brings Antigravity to phones]]
+- `2026-12-21` [[2026-12-21-gpt-ada-arrives-on-amazon-bedrock-in-gated-preview-through-o|GPT-Ada arrives on Amazon Bedrock in gated preview through OpenAI's Voyager program]]
 - `2026-12-21` [[2026-12-21-deepseek-reportedly-plans-pay-as-you-go-charges-for-heavy-us|DeepSeek reportedly plans pay-as-you-go charges for heavy users of its free chatbot]]
+- `2026-12-21` [[2026-12-21-anthropic-shares-fall-on-first-day-in-the-nasdaq-100-as-inde|Anthropic shares fall on first day in the Nasdaq-100 as index-driven buying fades]]
+- `2026-12-21` [[2026-12-21-anthropic-shares-fall-more-than-11-on-their-first-day-in-the|Anthropic shares fall more than 11% on their first day in the Nasdaq-100]]
 - `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-today-replacing-coreweave-and|Anthropic joins the Nasdaq-100 today, replacing CoreWeave, and dips 2% premarket]]
 - `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re|Anthropic joins the Nasdaq-100 as criticism of its Claude research limits widens]]
 - `2026-12-21` [[2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi|Amazon lets an outside AI agent show its listings for the first time through a deal with Instinct]]

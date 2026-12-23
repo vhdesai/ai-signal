@@ -6,7 +6,7 @@ date: '2026-05-19'
 source: UC San Diego Today · Read article
 url_original: https://today.ucsd.edu/story/ai-can-seem-more-human-than-real-humans-in-a-classic-turing-test-study-finds
 url_canonical: https://today.ucsd.edu/story/ai-can-seem-more-human-than-real-humans-in-a-classic-turing-test-study-finds
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 3c69bd918c4586c528968aa64994d5068ce4136b648a436a12dcacefc9fb84b0

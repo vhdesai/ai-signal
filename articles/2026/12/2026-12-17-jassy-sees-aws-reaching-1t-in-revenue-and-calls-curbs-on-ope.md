@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/amazon-sets-1-trillion-revenue-054710246.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/amazon-sets-1-trillion-revenue-054710246.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 51bd05864f13e5b88e86093a4a03958863e8bd2e2047cc3cc2ed2264a99805b6

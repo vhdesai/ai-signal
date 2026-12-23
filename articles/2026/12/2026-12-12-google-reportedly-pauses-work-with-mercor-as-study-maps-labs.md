@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
 url_canonical: https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 2b1dd243f9b312e3187c470eea4358a0828a0eb37c29ae5fc34363931ebcac2f

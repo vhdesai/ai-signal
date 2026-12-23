@@ -5,7 +5,7 @@ date: '2026-05-20'
 source: TechRepublic · Read article
 url_original: https://www.techrepublic.com/article/news-meta-ai-spending-job-cuts-may-2026/
 url_canonical: https://www.techrepublic.com/article/news-meta-ai-spending-job-cuts-may-2026/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 9a580f5e1633dfd3b23f89074bf8759065de2b25b17b0eebbdda93aaed0a924e

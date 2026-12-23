@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: c48fd1186ecc40297cada35781088e7a47d188f04d89c85673245d43e9506e7c

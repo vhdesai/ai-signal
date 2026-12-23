@@ -6,7 +6,7 @@ date: '2026-09-21'
 source: Cybernews
 url_original: https://cybernews.com/security/thales-hexaforce-palantir-nato-alternative/
 url_canonical: https://cybernews.com/security/thales-hexaforce-palantir-nato-alternative/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-21_064816_Inbox_ClawPilot - Daily AI News Digest
   - September 21, 2026.md
 content_hash: 4406451a2d43376eda9fd7d6a013c65c43a2c7696730591658be7aae7f5231f7

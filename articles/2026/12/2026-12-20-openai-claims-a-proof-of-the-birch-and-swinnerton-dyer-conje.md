@@ -6,7 +6,7 @@ date: '2026-12-20'
 source: Scientific American
 url_original: https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/
 url_canonical: https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-20_065012_Inbox_ClawPilot - Daily AI News Digest
   - December 20, 2026.md
 content_hash: 9250241e195fe97e62c754fc499deda8eabf85a22a2d9ac4d6ff6c9fc566c6ff

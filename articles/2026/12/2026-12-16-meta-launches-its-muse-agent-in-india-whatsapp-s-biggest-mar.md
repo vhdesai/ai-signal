@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: Meta Newsroom
 url_original: https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/
 url_canonical: https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 74b84452fef6d8d8b597cac3f31b85e164c342e8b6cdbf5095ebae89388054a9

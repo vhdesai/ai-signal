@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: CNN
 url_original: https://www.msn.com/en-us/news/other/lutnick-tries-to-deflect-blame-for-chips-going-to-china-pointing-finger-at-bessent/ar-AA2jmSuT
 url_canonical: https://www.msn.com/en-us/news/other/lutnick-tries-to-deflect-blame-for-chips-going-to-china-pointing-finger-at-bessent/ar-AA2jmSuT
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 58ee9db85a1744397167a37da8201b1abdd35c1a1260d1922614360304b409f6

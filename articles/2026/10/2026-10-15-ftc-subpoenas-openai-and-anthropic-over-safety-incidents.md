@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: CBS News / Reuters / Axios
 url_original: https://www.reuters.com/technology/us-ftc-subpoenas-openai-anthropic-over-consumer-harms-axios-reports-2026-10-15/
 url_canonical: https://www.reuters.com/technology/us-ftc-subpoenas-openai-anthropic-over-consumer-harms-axios-reports-2026-10-15/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 5699aa11c697b5ceb9784373d7834bb4dba59f45a53f1f1567b0f19ee787ee8c

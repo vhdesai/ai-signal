@@ -5,7 +5,7 @@ date: '2026-12-06'
 source: The New York Times
 url_original: https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
 url_canonical: https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 96e451b60876ca12153b1e7d21d50736e8d650227668f5889d7cd73537ef8ff4

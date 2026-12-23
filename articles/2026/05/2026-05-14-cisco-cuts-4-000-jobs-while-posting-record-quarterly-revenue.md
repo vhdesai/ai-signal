@@ -6,7 +6,7 @@ date: '2026-05-14'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/05/14/cisco-cuts-nearly-4000-jobs-to-spend-more-on-ai-reports-record-quarterly-revenue/
 url_canonical: https://techcrunch.com/2026/05/14/cisco-cuts-nearly-4000-jobs-to-spend-more-on-ai-reports-record-quarterly-revenue/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: 215bb0f63c37ff80500f7acbda893427355292fd9abacfb3036abd9b2ffbfb69

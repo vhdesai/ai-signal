@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Global Times / IDNFinancials
 url_original: https://www.globaltimes.cn/page/202610/1340000.shtml
 url_canonical: https://www.globaltimes.cn/page/202610/1340000.shtml
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: d825471080a499e68f2ac604969404bc205a5d597d7c0d4872e8c54667b440cc

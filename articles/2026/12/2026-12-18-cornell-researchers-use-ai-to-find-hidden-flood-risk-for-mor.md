@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: Cornell Chronicle via Mirage News
 url_original: https://www.miragenews.com/ai-reveals-hidden-flood-risks-in-new-york-city-1797757/
 url_canonical: https://www.miragenews.com/ai-reveals-hidden-flood-risks-in-new-york-city-1797757/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 63681926b1524f4731a6fdddbeb9e07f357b519fcb1ccf38a549694ec0977948

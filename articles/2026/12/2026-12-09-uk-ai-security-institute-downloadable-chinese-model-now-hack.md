@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: The Guardian
 url_original: https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute
 url_canonical: https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 557e8395b2176274d4734f3a83b49bab359b5355c6df0efb8edc7a7272af1cff

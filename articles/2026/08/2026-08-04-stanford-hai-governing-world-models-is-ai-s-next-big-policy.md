@@ -5,7 +5,7 @@ date: '2026-08-04'
 source: Stanford HAI · Read article →
 url_original: https://hai.stanford.edu/news/why-governing-world-models-is-ais-next-big-policy-challenge
 url_canonical: https://hai.stanford.edu/news/why-governing-world-models-is-ais-next-big-policy-challenge
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 514402321c7ca3394145390334911037e0962d713b042bf9b5f14bb7f8f254f3

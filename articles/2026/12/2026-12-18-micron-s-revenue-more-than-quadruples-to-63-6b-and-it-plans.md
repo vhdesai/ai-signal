@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: The Next Web
 url_original: https://thenextweb.com/news/micron-earnings-marcy-new-york-hbm-packaging-plant
 url_canonical: https://thenextweb.com/news/micron-earnings-marcy-new-york-hbm-packaging-plant
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 826c6a5bcb48f82d5df6ddd6f4035a50086a75edb8f9763df644656ec577c6e7

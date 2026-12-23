@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: Forbes
 url_original: https://www.forbes.com/sites/daveywinder/2026/12/09/microsoft-exchange-and-azure-under-active-attack-from-2-zero-days/
 url_canonical: https://www.forbes.com/sites/daveywinder/2026/12/09/microsoft-exchange-and-azure-under-active-attack-from-2-zero-days/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 8a1c9f9afccb8efe4c965111caf4153f62a35e808640f2120b96cd84a34e405e

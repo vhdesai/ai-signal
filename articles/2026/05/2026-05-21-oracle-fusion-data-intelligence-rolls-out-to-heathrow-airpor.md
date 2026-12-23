@@ -6,7 +6,7 @@ date: '2026-05-21'
 source: Oracle News  · Oracle
 url_original: https://www.oracle.com/news/
 url_canonical: https://www.oracle.com/news/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 6ca50a0289c6240875457324bf16472575e65f48ffd6779f022c3e369a4bd163

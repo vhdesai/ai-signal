@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: MarketWatch
 url_original: https://www.marketwatch.com/story/abbvie-partners-with-latent-labs-to-get-access-to-ai-models-agents-for-drug-discovery-9613a515
 url_canonical: https://www.marketwatch.com/story/abbvie-partners-with-latent-labs-to-get-access-to-ai-models-agents-for-drug-discovery-9613a515
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 834503f5f9d098e1b3da30cdf28a530e66312b04e99d3b72fda279856cf8ad10

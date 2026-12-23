@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/musk-spacex-unreleased-1-7t-193546351.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/musk-spacex-unreleased-1-7t-193546351.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: a9c12a07baf4ee61b84f11d61770149dd6c6a9df9f409aea360a21de803bc1ac

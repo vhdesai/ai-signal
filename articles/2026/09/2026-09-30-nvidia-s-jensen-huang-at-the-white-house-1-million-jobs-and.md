@@ -6,7 +6,7 @@ date: '2026-09-30'
 source: Yahoo Finance / Barron's
 url_original: https://finance.yahoo.com/news/nvidia-huang-1-million-jobs-us-economy
 url_canonical: https://finance.yahoo.com/news/nvidia-huang-1-million-jobs-us-economy
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 3675a50833b8a85d7e45073d88a7c20f98952eb00ee1d7d864c33820966e2591

@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: The Next Web
 url_original: https://thenextweb.com/news/warren-jail-time-ai-executives-cfr-speech
 url_canonical: https://thenextweb.com/news/warren-jail-time-ai-executives-cfr-speech
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: aae1b297f9050b0bdfa986de597575ccc18898b15da5276da5a5afdb6b7049be

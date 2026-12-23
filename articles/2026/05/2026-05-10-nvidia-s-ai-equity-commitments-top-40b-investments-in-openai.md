@@ -6,7 +6,7 @@ date: '2026-05-10'
 source: 📅 May 10, 2026
 url_original: https://www.cnbc.com/2026/05/09/nvidia-embraces-ai-investor-topping-40-billion-in-equity-bets-2026.html
 url_canonical: https://www.cnbc.com/2026/05/09/nvidia-embraces-ai-investor-topping-40-billion-in-equity-bets-2026.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: 6f893a6eba0881ddf2644eeac790d478f34bc1728b09fac645ab1d046554b872

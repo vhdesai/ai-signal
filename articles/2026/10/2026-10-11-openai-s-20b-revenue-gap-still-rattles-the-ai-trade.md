@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: TheStreet / Yahoo Finance
 url_original: https://www.thestreet.com/technology/openais-20-billion-revenue-gap-rattles-the-ai-trade
 url_canonical: https://www.thestreet.com/technology/openais-20-billion-revenue-gap-rattles-the-ai-trade
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 9b605b8b07daae485477018f061c18bea7b5915979854b26fac8d441a3c1f90d

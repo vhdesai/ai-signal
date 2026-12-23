@@ -27,6 +27,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va
 - 2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat
+- 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 - 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt
 - 2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro
 embedding_id: 2026-12-16-openai-s-20-billion-round-stalls-as-anthropic-s-stock-rallie
@@ -42,5 +43,5 @@ OpenAI is seeking up to $20 billion at a $1.25 trillion valuation, down from at 
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]] · [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro]]
+**Related:** [[2026-12-16-openai-s-latest-funding-round-remains-unfilled-at-a-lower-va]] · [[2026-09-16-openai-in-early-talks-for-a-new-funding-round-at-1-2t-valuat]] · [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-12-01-openai-struggles-to-close-its-latest-funding-round-as-anthro]]
 <!-- graph:end -->

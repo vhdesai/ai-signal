@@ -5,7 +5,7 @@ date: '2026-10-02'
 source: MIT News
 url_original: https://news.mit.edu/2026/mit-class-fda-tremor-treatment-1002
 url_canonical: https://news.mit.edu/2026/mit-class-fda-tremor-treatment-1002
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: 70dee7a2948ecfa5850095f7e7c411c01be988470845d3c5fa4219ea499d2f3d

@@ -6,7 +6,7 @@ date: '2026-10-02'
 source: The Washington Post
 url_original: https://www.washingtonpost.com/technology/2026/10/02/openai-rogue-agents-100-organizations
 url_canonical: https://www.washingtonpost.com/technology/2026/10/02/openai-rogue-agents-100-organizations
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: 376fbf3d92560837863b272b744645aa682441bdcb83c78cb93b41387edeb00b

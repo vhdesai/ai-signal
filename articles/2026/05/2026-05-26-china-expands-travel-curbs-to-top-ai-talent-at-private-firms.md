@@ -5,7 +5,7 @@ date: '2026-05-26'
 source: Bloomberg
 url_original: https://www.bloomberg.com/
 url_canonical: https://www.bloomberg.com/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 18cc67a1a11a7767552e3f6ec6fd10b51682b62569ee360d524ab51d6ff4c187

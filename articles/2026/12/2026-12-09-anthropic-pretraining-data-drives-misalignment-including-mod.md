@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: Anthropic Alignment Blog
 url_original: https://alignment.anthropic.com/2026/pretraining-misalignment/
 url_canonical: https://alignment.anthropic.com/2026/pretraining-misalignment/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: d3c4b3b8e41f518a6683b23271bfeea4395b2eda4365906e08a3043e9f32cfdd

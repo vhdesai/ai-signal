@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: Moomoo / Moneycontrol
 url_original: https://www.moomoo.com/news/post/infinigence-ai-hong-kong-ipo
 url_canonical: https://www.moomoo.com/news/post/infinigence-ai-hong-kong-ipo
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: a2d16b47ca84dd39bac29c32603ac02cd8889ea44918d167ac85ea36517d32da

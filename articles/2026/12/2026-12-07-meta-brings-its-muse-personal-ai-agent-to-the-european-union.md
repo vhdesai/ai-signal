@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Meta Newsroom
 url_original: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/
 url_canonical: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 224573d708ba490b1691bcdeb97952f9c1ee947af977e89bcc64867206d367a6

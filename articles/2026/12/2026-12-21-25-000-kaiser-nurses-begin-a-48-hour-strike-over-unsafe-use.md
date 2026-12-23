@@ -6,7 +6,7 @@ date: '2026-12-21'
 source: KTVU via MSN
 url_original: https://www.msn.com/en-us/news/other/25k-kaiser-nurses-strike-over-unsafe-use-of-ai/ar-AA2k3Jda
 url_canonical: https://www.msn.com/en-us/news/other/25k-kaiser-nurses-strike-over-unsafe-use-of-ai/ar-AA2k3Jda
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: af5861864b1f4186b1f408f636619dde0c1b834f029f64948571b3d782ec624e

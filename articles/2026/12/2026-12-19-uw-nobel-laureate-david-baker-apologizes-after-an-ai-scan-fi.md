@@ -6,7 +6,7 @@ date: '2026-12-19'
 source: Hoodline
 url_original: https://hoodline.com/2026/12/uw-nobel-winner-david-baker-apologizes-after-ai-flags-suspect-data-in-four-papers/
 url_canonical: https://hoodline.com/2026/12/uw-nobel-winner-david-baker-apologizes-after-ai-flags-suspect-data-in-four-papers/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-20_065012_Inbox_ClawPilot - Daily AI News Digest
   - December 20, 2026.md
 content_hash: 35bb6a6998aa87e2237ed3fe4153605da4f866045e028d16794adff6fcb05376

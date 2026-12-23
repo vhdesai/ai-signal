@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: The Wall Street Journal
 url_original: https://www.msn.com/en-us/money/general/vance-urges-ai-executives-to-share-wealth-with-workers/ar-AA2jqVdX
 url_canonical: https://www.msn.com/en-us/money/general/vance-urges-ai-executives-to-share-wealth-with-workers/ar-AA2jqVdX
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 77730c0e35298a8a6d99120eb3508b3c377d89f5037319f12caa127deefc701d

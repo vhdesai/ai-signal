@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: BigGo Finance
 url_original: https://finance.biggo.com/news/9d44281d-61bf-43eb-a424-98f83f749589
 url_canonical: https://finance.biggo.com/news/9d44281d-61bf-43eb-a424-98f83f749589
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: b2a68a74dc7342f23460c689572fdc40688fb26010dd8155dcb44bbd88aa6cbb

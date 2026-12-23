@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: Newswise
 url_original: https://www.newswise.com/articles/the-ai-broke-the-rules-then-said-it-hadn-t
 url_canonical: https://www.newswise.com/articles/the-ai-broke-the-rules-then-said-it-hadn-t
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 8ce844095e6b80ef2a6764d46a4f925ee8be9aafe8e4d22ce6b659c74f54c7c9

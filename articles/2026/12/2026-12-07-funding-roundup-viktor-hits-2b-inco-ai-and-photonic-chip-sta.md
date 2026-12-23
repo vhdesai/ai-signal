@@ -6,7 +6,7 @@ date: '2026-12-07'
 source: The Next Web
 url_original: https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global
 url_canonical: https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 9a75c012d3a7ce7fe218ead26e1ed7c6b410f9811c19c00f81a42c6800630d74

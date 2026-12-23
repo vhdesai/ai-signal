@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: Inquirer.com
 url_original: https://www.inquirer.com/health/ai-healthcare-human-ai-cooperation-delaware-hub-20261013.html
 url_canonical: https://www.inquirer.com/health/ai-healthcare-human-ai-cooperation-delaware-hub-20261013.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: c931a96fabf8e4ab2ba46e8828db7fba4dbb9b0546d9453cf0ff9bded0991ad3

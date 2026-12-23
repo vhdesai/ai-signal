@@ -6,7 +6,7 @@ date: '2026-12-19'
 source: The Decoder
 url_original: https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/
 url_canonical: https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 34c5c40367a46d9389cb0f0b5ff59f6dbd32cce963e6ed5012a86b24cbcbcd2a

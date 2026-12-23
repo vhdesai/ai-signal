@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-06-20-signal-ceo-warns-users-not-to-treat-ai-chatbots-as-friends
 - 2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability
 - 2026-10-09-mit-tech-review-we-put-too-much-faith-in-ai-s-ability-to-say
-- 2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr
+- 2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai
 embedding_id: 2026-08-17-the-download-dead-robot-friends-and-the-censorship-industria
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT Technology Review's daily newsletter roundup covering companion-robot shutdo
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-08-17-what-happens-when-a-kid-s-robot-best-friend-dies]] · [[2026-06-20-signal-ceo-warns-users-not-to-treat-ai-chatbots-as-friends]] · [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]] · [[2026-10-09-mit-tech-review-we-put-too-much-faith-in-ai-s-ability-to-say]] · [[2026-10-10-nadella-advocates-stronger-ai-containment-and-shutdown-contr]]
+**Related:** [[2026-08-17-what-happens-when-a-kid-s-robot-best-friend-dies]] · [[2026-06-20-signal-ceo-warns-users-not-to-treat-ai-chatbots-as-friends]] · [[2026-10-09-mit-technology-review-we-put-too-much-faith-in-ai-s-ability]] · [[2026-10-09-mit-tech-review-we-put-too-much-faith-in-ai-s-ability-to-say]] · [[2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai]]
 <!-- graph:end -->

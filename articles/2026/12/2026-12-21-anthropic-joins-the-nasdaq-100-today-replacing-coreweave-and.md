@@ -5,7 +5,7 @@ date: '2026-12-21'
 source: Proactive via Yahoo Finance
 url_original: https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html
 url_canonical: https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: b9deac6d46bfa86e46c0ee35908d33286ee4a4ab828748f8e64c494c7548d29f

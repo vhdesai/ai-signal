@@ -6,7 +6,7 @@ date: '2026-05-11'
 source: 🔗 OpenAI Blog  · 🏢 OpenAI
 url_original: https://openai.com/index/openai-launches-the-deployment-company/
 url_canonical: https://openai.com/index/openai-launches-the-deployment-company/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: b06ceb73157d6ff5ece2e1de02638a0b39a39d617cfd63f35b54493e98bfb3d8

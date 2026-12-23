@@ -5,7 +5,7 @@ date: '2026-09-23'
 source: OpenAI
 url_original: https://openai.com/index/openai-extends-cyber-access-to-ukraine/
 url_canonical: https://openai.com/index/openai-extends-cyber-access-to-ukraine/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-23_064817_Inbox_ClawPilot - Daily AI News Digest
   - September 23, 2026.md
 content_hash: dd878acc05f725e29b05bf3bceaeb81f6bf34c0471f583f77d340fede6c20982

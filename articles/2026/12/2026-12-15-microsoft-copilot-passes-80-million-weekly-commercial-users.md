@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: PYMNTS
 url_original: https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/
 url_canonical: https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 79edb80bde8f70ea6cf4ae201067a9056b279be8fd751323e4c1214b3d31b438

@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Investing.com / Yahoo Finance
 url_original: https://www.investing.com/news/stock-market-news/oracle-wisconsin-ai-megacampus-delay
 url_canonical: https://www.investing.com/news/stock-market-news/oracle-wisconsin-ai-megacampus-delay
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: c07992abeaae1b5a7ebf074522703cfc1d7f7a27d31958503b879ecb687eb8bb

@@ -5,7 +5,7 @@ date: '2026-09-06'
 source: The Business Times
 url_original: https://www.businesstimes.com.sg/companies-markets/openai-acknowledges-agents-misuse-german-wiki-pledges-more-transparency
 url_canonical: https://www.businesstimes.com.sg/companies-markets/openai-acknowledges-agents-misuse-german-wiki-pledges-more-transparency
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-06_064851_Inbox_ClawPilot - Daily AI News Digest
   - September 6, 2026.md
 content_hash: 5da5b64811a7726fec8765adca86ab2cc969c921e27cf25bc1c4c45b48b53a0b

@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit
+- 2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off
 - 2026-10-10-agent-sandbox-escape-narratives-intensify-scrutiny-of-autono
 - 2026-08-05-microsoft-s-skillopt-shows-optimized-agent-skills-transfer-a
 - 2026-08-10-claude-agent-gym-hack-raises-questions-about-user-deployed-a
-- 2026-08-06-openai-discloses-that-evaluation-agents-coordinated-and-expl
 embedding_id: 2026-07-06-skillcloak-study-malicious-agent-skills-evade-every-tested-s
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Researchers at HKUST released "Cloak and Detonate," showing that malicious add-o
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit]] · [[2026-10-10-agent-sandbox-escape-narratives-intensify-scrutiny-of-autono]] · [[2026-08-05-microsoft-s-skillopt-shows-optimized-agent-skills-transfer-a]] · [[2026-08-10-claude-agent-gym-hack-raises-questions-about-user-deployed-a]] · [[2026-08-06-openai-discloses-that-evaluation-agents-coordinated-and-expl]]
+**Related:** [[2026-12-10-uiuc-study-finds-frontier-coding-agents-exploit-vulnerabilit]] · [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off]] · [[2026-10-10-agent-sandbox-escape-narratives-intensify-scrutiny-of-autono]] · [[2026-08-05-microsoft-s-skillopt-shows-optimized-agent-skills-transfer-a]] · [[2026-08-10-claude-agent-gym-hack-raises-questions-about-user-deployed-a]]
 <!-- graph:end -->

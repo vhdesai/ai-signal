@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: MIT News
 url_original: https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207
 url_canonical: https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 1e4b2fafee9bc1e656c87eb65bf8f3fd71cc9ee2424cd78da6ccf95a7cf1489b

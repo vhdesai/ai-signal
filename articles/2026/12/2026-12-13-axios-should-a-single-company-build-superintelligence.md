@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: Axios
 url_original: https://finance.yahoo.com/technology/ai/articles/ai-races-ultimate-endgame-one-135353623.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/ai-races-ultimate-endgame-one-135353623.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: a73262a7a1ce88d26f2f3ab7db08aba78cde97869725746b7667be9c24c8951c

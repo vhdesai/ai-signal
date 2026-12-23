@@ -6,7 +6,7 @@ date: '2026-12-19'
 source: The Decoder
 url_original: https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/
 url_canonical: https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: e7d9e8908aedf4c801e00cce7fcdddfa92d5bbd03d802cd983dd737dbcd8183a

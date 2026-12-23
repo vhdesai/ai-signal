@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: Help Net Security
 url_original: https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/
 url_canonical: https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 83689565a2012d5d58c45902739d434d15e362d4fe96afde45ef7863de641889

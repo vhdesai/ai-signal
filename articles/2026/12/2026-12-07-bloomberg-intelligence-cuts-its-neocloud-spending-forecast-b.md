@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Seeking Alpha
 url_original: https://seekingalpha.com/news/4679889-neoclouds-to-spend-40-less-than-previously-forecast-through-2030-bloomberg
 url_canonical: https://seekingalpha.com/news/4679889-neoclouds-to-spend-40-less-than-previously-forecast-through-2030-bloomberg
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 7e430bfe0f8741dd8e851679e4250b3645ab8680c38094baeb3457cd90d24b77

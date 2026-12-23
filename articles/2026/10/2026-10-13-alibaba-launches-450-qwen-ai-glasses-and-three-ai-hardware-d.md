@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: The Next Web / Yahoo Finance / BigGo Finance
 url_original: https://thenextweb.com/news/alibaba-starts-selling-qwen-n1-ai-glasses-in-china-from-450
 url_canonical: https://thenextweb.com/news/alibaba-starts-selling-qwen-n1-ai-glasses-in-china-from-450
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: 59a555cc4a4c5b44c41ae3c26d00c0a119722deb937731c7f5ab065794dd5ee0

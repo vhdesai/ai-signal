@@ -5,7 +5,7 @@ date: '2026-10-02'
 source: Basenor / Stocktwits
 url_original: https://basenor.com/grok-live-xchat
 url_canonical: https://basenor.com/grok-live-xchat
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: ea0e6f55479ba3a7129e69cb03faaade8c8d7998106b92db30c0ae7446b18517

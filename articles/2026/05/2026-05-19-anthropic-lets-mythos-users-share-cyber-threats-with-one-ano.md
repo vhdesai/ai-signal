@@ -5,7 +5,7 @@ date: '2026-05-19'
 source: The Wall Street Journal · Read article
 url_original: https://www.wsj.com/tech/ai/anthropic-lets-mythos-users-share-cyber-threats-with-others-26d17bc6
 url_canonical: https://www.wsj.com/tech/ai/anthropic-lets-mythos-users-share-cyber-threats-with-others-26d17bc6
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 1b74a090e326be8cca8b5f96b30a8b5be256b6909e62d52f7ceccaeb01159b4c

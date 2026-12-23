@@ -6,7 +6,7 @@ date: '2026-09-27'
 source: Technology.org
 url_original: https://www.technology.org/2026/09/27/uw-tiny-robot-jump-height
 url_canonical: https://www.technology.org/2026/09/27/uw-tiny-robot-jump-height
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: a3553d7839df1826894e0a543c53c933c5f4986b32c997d8956a4406c05f7d8e

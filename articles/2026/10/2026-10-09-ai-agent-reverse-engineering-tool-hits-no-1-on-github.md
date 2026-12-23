@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: Startup Fortune
 url_original: https://startupfortune.com/ai-agent-reverse-engineers-any-software-number-one-github/
 url_canonical: https://startupfortune.com/ai-agent-reverse-engineers-any-software-number-one-github/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: 0b31daa04e6e1ed2bdfc512201108ff4a84064489e39f2edf82e07ebb26291f4

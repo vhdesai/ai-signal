@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/
 url_canonical: https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 07cbb7dfe99a03bd8e528673419c46688ac9416097342c033ab24ec5e8dc5c63

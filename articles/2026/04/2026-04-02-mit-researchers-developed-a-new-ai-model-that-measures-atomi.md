@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-03-30-mit-uses-ai-to-characterize-atomic-defects-in-materials-impl
 - 2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials
 - 2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan
+- 2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai
 - 2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de
-- 2026-08-26-mit-ai-helps-design-new-materials-that-work-in-the-real-worl
 embedding_id: 2026-04-02-mit-researchers-developed-a-new-ai-model-that-measures-atomi
 event_name: ''
 ---
@@ -37,5 +37,5 @@ MIT researchers developed a new AI model that measures atomic-scale defects in m
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-03-30-mit-uses-ai-to-characterize-atomic-defects-in-materials-impl]] · [[2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials]] · [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]] · [[2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de]] · [[2026-08-26-mit-ai-helps-design-new-materials-that-work-in-the-real-worl]]
+**Related:** [[2026-03-30-mit-uses-ai-to-characterize-atomic-defects-in-materials-impl]] · [[2026-10-18-mit-model-gives-ai-a-3d-view-of-crystalline-materials]] · [[2026-08-03-berkeley-lab-demonstrates-ai-modeling-that-accelerates-advan]] · [[2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai]] · [[2026-11-13-mit-mit-puts-human-judgment-inside-ai-assisted-structural-de]]
 <!-- graph:end -->

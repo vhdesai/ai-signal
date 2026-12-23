@@ -6,7 +6,7 @@ date: '2026-05-20'
 source: Geeky Gadgets  · Apple
 url_original: https://www.geeky-gadgets.com/apple-wwdc-2026-ai-plans/
 url_canonical: https://www.geeky-gadgets.com/apple-wwdc-2026-ai-plans/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 3e9638b1edee786d2b00647042418a6197ba257daa84580d5ebdc1f6077d339d

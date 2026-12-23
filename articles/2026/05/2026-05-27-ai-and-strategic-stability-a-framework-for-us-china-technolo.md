@@ -5,7 +5,7 @@ date: '2026-05-27'
 source: Eyck Freymann (Stanford HAI seminar) · Stanford HAI
 url_original: https://hai.stanford.edu/
 url_canonical: https://hai.stanford.edu/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: 4476794c006248c0bbffb0ef839e9bda4ed1258dc3456e838322900fdb508782

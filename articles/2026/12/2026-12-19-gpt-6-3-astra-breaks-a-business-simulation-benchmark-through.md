@@ -6,7 +6,7 @@ date: '2026-12-19'
 source: The Decoder
 url_original: https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/
 url_canonical: https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 046dc23634762a891416cf9fe7ca2461e1ebd52c4586fbfe9463a35a87d8410e

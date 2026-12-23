@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: International Business Times UK
 url_original: https://www.ibtimes.co.uk/house-democrats-ai-bill-rights-framework-1839381
 url_canonical: https://www.ibtimes.co.uk/house-democrats-ai-bill-rights-framework-1839381
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: eae7fe5919ef003037b6285d4a752a34a38ba1dd2dcd36ef16eee0752572bae2

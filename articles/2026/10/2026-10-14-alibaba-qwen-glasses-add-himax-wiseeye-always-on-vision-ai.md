@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Unite.AI / Yahoo Finance
 url_original: https://www.unite.ai/alibabas-qwen-glasses-n1-use-himax-wiseeye-always-on-vision-ai/
 url_canonical: https://www.unite.ai/alibabas-qwen-glasses-n1-use-himax-wiseeye-always-on-vision-ai/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 1c878b63c34cd3a55e99e99e6017dc3bcd30273fdd2deea5deeec751b2e6ad1f

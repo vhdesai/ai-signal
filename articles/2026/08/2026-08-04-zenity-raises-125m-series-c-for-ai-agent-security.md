@@ -5,7 +5,7 @@ date: '2026-08-04'
 source: SecurityWeek · Read article →
 url_original: https://www.securityweek.com/zenity-raises-125-million-in-series-c-funding/
 url_canonical: https://www.securityweek.com/zenity-raises-125-million-in-series-c-funding/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 52b88415608b4425851aa5e72c69f64265cc3a3ce725ed93cb34f7c74c9de030

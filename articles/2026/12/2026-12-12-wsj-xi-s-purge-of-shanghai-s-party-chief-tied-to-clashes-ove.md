@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: The Wall Street Journal
 url_original: https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a
 url_canonical: https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 45de68f378bee5866fbb167b8c9d89d667f5a46aa7f0ce58bb3ebc26deeeb604

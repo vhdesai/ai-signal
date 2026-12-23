@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: WSJ / Seeking Alpha / Yahoo Finance
 url_original: https://seekingalpha.com/news/credit-stress-ai-trade-deepens-oracle-coreweave-cds-record-levels
 url_canonical: https://seekingalpha.com/news/credit-stress-ai-trade-deepens-oracle-coreweave-cds-record-levels
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 69358b9d863ab964994b734da813a21af8505c5e5b3706c404d72d88b04bddd3

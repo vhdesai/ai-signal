@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: Blaze Trends
 url_original: https://blazetrends.com/anthropic-closes-above-2-trillion-market-cap-after-six-day-rally/
 url_canonical: https://blazetrends.com/anthropic-closes-above-2-trillion-market-cap-after-six-day-rally/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 6e5d316ab1cfe1046cab243a5e8826946121ba874adf3ebb4e413a566623bd7f

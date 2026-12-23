@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Dezeen
 url_original: https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/
 url_canonical: https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: b0f4aa96fa5a5eacf6402495639f1b3e5d99927805a6ea576e1271453ccffc52

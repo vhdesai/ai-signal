@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: Google Blog
 url_original: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
 url_canonical: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 565170795d870329310e105c6c7032c3d8d5ffc4956d3d3d65dc5147411e22ff

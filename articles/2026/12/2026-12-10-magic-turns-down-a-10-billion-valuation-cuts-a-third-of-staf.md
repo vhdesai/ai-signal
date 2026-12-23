@@ -6,7 +6,7 @@ date: '2026-12-10'
 source: The Next Web
 url_original: https://thenextweb.com/news/magic-alignment-longrun-10bn-valuation-layoffs-steinberger
 url_canonical: https://thenextweb.com/news/magic-alignment-longrun-10bn-valuation-layoffs-steinberger
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 06bb43cb815fbb1a20a0745470822fdff5c679ad3101c4273f8065172b0c8ad7

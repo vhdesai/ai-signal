@@ -6,7 +6,7 @@ date: '2026-10-23'
 source: TechCrunch AI
 url_original: https://techcrunch.com/2026/10/23/hottest-toy-for-christmas-nvidia-ceo-plays-with-adorable-microduck-robots-20000-sell/
 url_canonical: https://techcrunch.com/2026/10/23/hottest-toy-for-christmas-nvidia-ceo-plays-with-adorable-microduck-robots-20000-sell/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-24_064722_Inbox_ClawPilot - Daily AI News Digest
   - October 24, 2026.md
 content_hash: e6f359be14bdc1cfee8ed83f79dce3112548b8bda98a74e7d440c62757d3f451

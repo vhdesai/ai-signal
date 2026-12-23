@@ -5,7 +5,7 @@ date: '2026-07-09'
 source: 'Source: UPI'
 url_original: https://www.upi.com/Top_News/US/2026/07/09/news-organizations-file-sanctions-openai-copyright-infringement/5221783621572/
 url_canonical: https://www.upi.com/Top_News/US/2026/07/09/news-organizations-file-sanctions-openai-copyright-infringement/5221783621572/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-07-10_060949_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: fd298c32c350beddf5739fe5c72128c5c9e0310de1813b9ac12287c17ef79c13

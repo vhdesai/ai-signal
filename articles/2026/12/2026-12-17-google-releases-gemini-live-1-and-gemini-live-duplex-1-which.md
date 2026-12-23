@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: The Decoder
 url_original: https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/
 url_canonical: https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 81752e988a1978b39d055a69dfd5babd56e9b4a37317b54427d63bf4c0562556

@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: MIT News
 url_original: https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208
 url_canonical: https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 8a756501539097ccd3def260aeb9a31df59f49533b58eb07f1462ff954160f5f

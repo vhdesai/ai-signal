@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: The Next Web
 url_original: https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma
 url_canonical: https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: c6e1edafe8510769286cc4be32fb6e113575048654ffe5bb95f919aaaef20146

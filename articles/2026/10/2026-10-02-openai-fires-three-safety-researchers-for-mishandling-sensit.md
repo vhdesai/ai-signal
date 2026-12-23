@@ -5,7 +5,7 @@ date: '2026-10-02'
 source: The Hacker News / BBC / Washington Post
 url_original: https://thehackernews.com/2026/10/openai-parts-ways-three-safety-researchers.html
 url_canonical: https://thehackernews.com/2026/10/openai-parts-ways-three-safety-researchers.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: a888d7450c478ff669ba02d46cb65b8a465516912369418d1a0581d1f0f89571

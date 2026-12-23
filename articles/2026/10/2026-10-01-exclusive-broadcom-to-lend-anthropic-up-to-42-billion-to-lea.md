@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: Reuters / Barron's
 url_original: https://www.reuters.com/technology/ai/broadcom-anthropic-42-billion-chip-lease-financing
 url_canonical: https://www.reuters.com/technology/ai/broadcom-anthropic-42-billion-chip-lease-financing
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 9a0413a3e175ce94e48c882d52969db69937d152b237bd4ab9f56cbc4266d325

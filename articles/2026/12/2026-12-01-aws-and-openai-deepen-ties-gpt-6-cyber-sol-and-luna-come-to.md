@@ -26,6 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-01-openai-brings-gpt-6-cyber-defense-models-to-amazon-bedrock-a
 - 2026-12-01-openai-and-aws-expand-partnership-cyber-models-on-bedrock-25
+- 2026-12-21-openai-s-gpt-6-2-cyber-finds-and-patches-flaws-without-sourc
 - 2026-08-11-openai-s-daybreak-cyber-defense-models-land-on-amazon-bedroc
 - 2026-08-24-openai-brings-the-gpt-5-6-model-family-to-aws-s-kironew
 embedding_id: 2026-12-01-aws-and-openai-deepen-ties-gpt-6-cyber-sol-and-luna-come-to
@@ -41,5 +42,5 @@ Eligible AWS customers can now use OpenAI’s GPT-6 Cyber, GPT-6 Sol and GPT-6 L
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-01-openai-brings-gpt-6-cyber-defense-models-to-amazon-bedrock-a]] · [[2026-12-01-openai-and-aws-expand-partnership-cyber-models-on-bedrock-25]] · [[2026-08-11-openai-s-daybreak-cyber-defense-models-land-on-amazon-bedroc]] · [[2026-08-24-openai-brings-the-gpt-5-6-model-family-to-aws-s-kironew]]
+**Related:** [[2026-12-01-openai-brings-gpt-6-cyber-defense-models-to-amazon-bedrock-a]] · [[2026-12-01-openai-and-aws-expand-partnership-cyber-models-on-bedrock-25]] · [[2026-12-21-openai-s-gpt-6-2-cyber-finds-and-patches-flaws-without-sourc]] · [[2026-08-11-openai-s-daybreak-cyber-defense-models-land-on-amazon-bedroc]] · [[2026-08-24-openai-brings-the-gpt-5-6-model-family-to-aws-s-kironew]]
 <!-- graph:end -->

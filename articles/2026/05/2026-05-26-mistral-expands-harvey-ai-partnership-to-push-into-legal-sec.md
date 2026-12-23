@@ -5,7 +5,7 @@ date: '2026-05-26'
 source: The Wall Street Journal
 url_original: https://www.wsj.com/tech/ai/mistral-ai-takes-aim-at-legal-sector-through-expanded-harvey-ai-partnership-2a8dc703
 url_canonical: https://www.wsj.com/tech/ai/mistral-ai-takes-aim-at-legal-sector-through-expanded-harvey-ai-partnership-2a8dc703
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-26_070739_Inbox_Daily AI News Digest – May 26,
   2026.md
 content_hash: 4f5d49a239c7789804201b960e8c53258a0121db8610a08fa2066776c3d22468

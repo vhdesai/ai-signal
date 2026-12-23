@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: South China Morning Post
 url_original: https://www.scmp.com/tech/tech-trends/article/maxwell-embodied-ai-global-ranking
 url_canonical: https://www.scmp.com/tech/tech-trends/article/maxwell-embodied-ai-global-ranking
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: ddb799af21f023e25d972888a5d4490021a4a4581679cd972d32780dbab62e6d

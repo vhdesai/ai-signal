@@ -6,7 +6,7 @@ date: '2026-10-01'
 source: Tech Xplore
 url_original: https://techxplore.com/news/2026-10-01-surprised-autonomous-systems-unexpected
 url_canonical: https://techxplore.com/news/2026-10-01-surprised-autonomous-systems-unexpected
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 155d16a9d5085814641596d08d8071f84c09292f214ca66769d20ce315264f0f

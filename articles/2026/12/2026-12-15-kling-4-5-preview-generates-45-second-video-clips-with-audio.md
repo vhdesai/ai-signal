@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: The Decoder
 url_original: https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/
 url_canonical: https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: cf4b8b8d23546540a603fbc7d991fa13a361cd40412c536d987a0fff5b3e59c6

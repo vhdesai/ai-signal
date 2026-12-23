@@ -6,7 +6,7 @@ date: '2026-09-28'
 source: BigGo Finance / Beinsure
 url_original: https://finance.biggo.com/alibaba-qianwen-quark-cloud-drive
 url_canonical: https://finance.biggo.com/alibaba-qianwen-quark-cloud-drive
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 256fd6ab8764022dbf96044504f5389072ee1b88e92e4a678c51002b0aa6334c

@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: Futurism
 url_original: https://futurism.com/artificial-intelligence/researchers-ai-evidence-scientific-fraud
 url_canonical: https://futurism.com/artificial-intelligence/researchers-ai-evidence-scientific-fraud
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 168b329924bf27504b5cf743598c5a212e6ec67caf04e1c7b02cd0f94f0921ed

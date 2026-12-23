@@ -6,7 +6,7 @@ date: '2026-12-07'
 source: The Next Web
 url_original: https://thenextweb.com/news/taiwan-us-ai-servers-china-transshipment
 url_canonical: https://thenextweb.com/news/taiwan-us-ai-servers-china-transshipment
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 6f8652870e84ae73a94f2545fbb5272c3cc0a44296ea942f962d35ee7fb5271b

@@ -1,15 +1,19 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 438
+member_count: 442
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 438 connected article(s).
+> Auto-generated entity hub. 442 connected article(s).
 
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as|Anthropic sheds nearly $90 billion on its Nasdaq-100 debut as OpenAI prepares for an IPO tightrope]]
 - `2026-12-21` [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s|Private lenders grow cautious on the AI buildout as Oracle's data-center bet strains its balance sheet]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
+- `2026-12-21` [[2026-12-21-house-passes-chip-export-control-package-331-0-sending-it-to|House passes chip export-control package 331–0, sending it to President Trump; China vows countermeasures]]
 - `2026-12-20` [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo|Stanford finds 1,538 terms-of-service clauses that could block independent AI testing as METR flags blind spots in a perplexity speed limit]]
 - `2026-12-20` [[2026-12-20-openai-faces-tougher-terms-from-lenders-amid-creditworthines|OpenAI faces tougher terms from lenders amid creditworthiness concerns]]
 - `2026-12-19` [[2026-12-19-wise-music-sues-anthropic-for-up-to-414-6m-over-song-lyrics|Wise Music sues Anthropic for up to $414.6M over song lyrics]]

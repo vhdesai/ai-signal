@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: The Verge
 url_original: https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright
 url_canonical: https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 641a74a202abc0a072a5ebcbaee36f5b97bd635e961b5092b39d925584dbbca4

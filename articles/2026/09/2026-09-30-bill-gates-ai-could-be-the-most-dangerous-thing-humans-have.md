@@ -6,7 +6,7 @@ date: '2026-09-30'
 source: Stocktwits / Daily Cal
 url_original: https://stocktwits.com/news-articles/markets/bill-gates-ai-most-dangerous
 url_canonical: https://stocktwits.com/news-articles/markets/bill-gates-ai-most-dangerous
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 9930a4c6b499f7b968226c7e9154bf144b2e41367ad77b9ca5da957dcd1efd2e

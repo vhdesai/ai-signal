@@ -6,7 +6,7 @@ date: '2026-09-30'
 source: Yahoo Finance / Business Insider / Barron's
 url_original: https://finance.yahoo.com/news/google-anthropic-meta-nvidia-openai-xai-white-house-super-intelligence-accord
 url_canonical: https://finance.yahoo.com/news/google-anthropic-meta-nvidia-openai-xai-white-house-super-intelligence-accord
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 738780545d1de1ddf0b8b27f6d17a2b6485c38b5b399abf56a30672f17dca699

@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: PCMag
 url_original: https://uk.pcmag.com/ai/169042/googles-free-gemini-agent-handles-all-your-tasks-in-one-continuous-chat
 url_canonical: https://uk.pcmag.com/ai/169042/googles-free-gemini-agent-handles-all-your-tasks-in-one-continuous-chat
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 8f7efcb7788fb870bf92fb77cef892f7f9b5e5be2ab6e8ae8046d13b1aede70b

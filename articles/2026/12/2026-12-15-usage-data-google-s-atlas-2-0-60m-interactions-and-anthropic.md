@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: Google Blog
 url_original: https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/
 url_canonical: https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 64157187bfe1e881315d0ab4f4e813993130e6dd5a5f8630cc87a86c038616db

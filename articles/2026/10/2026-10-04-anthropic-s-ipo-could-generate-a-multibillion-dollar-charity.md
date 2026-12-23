@@ -40,6 +40,7 @@ related_article_ids:
 - 2026-05-17-microsoft-copilot-ai-intelligence-briefing
 - 2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a
 - 2026-04-04-breaking-today-anthropic-restricts-claude-subscriptions-open
+- 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 embedding_id: 2026-10-04-anthropic-s-ipo-could-generate-a-multibillion-dollar-charity
 event_name: ''
 ---
@@ -53,5 +54,5 @@ The Information reports Anthropic disclosed a non-cash expense of more than $660
 
 **Entities:** [[Amazon]] · [[AMD]] · [[Anthropic]] · [[Cerebras]] · [[Cohere]] · [[Google]] · [[Huawei]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]] · [[Tencent]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-05-17-microsoft-copilot-ai-intelligence-briefing]] · [[2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a]] · [[2026-04-04-breaking-today-anthropic-restricts-claude-subscriptions-open]]
+**Related:** [[2026-05-17-microsoft-copilot-ai-intelligence-briefing]] · [[2026-11-15-anthropic-s-ipo-lands-as-the-embattled-ai-trade-looks-for-a]] · [[2026-04-04-breaking-today-anthropic-restricts-claude-subscriptions-open]] · [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]]
 <!-- graph:end -->

@@ -6,7 +6,7 @@ date: '2026-09-11'
 source: Reuters
 url_original: https://www.reuters.com/technology/artificial-intelligence/nvidia-talks-invest-anthropics-mega-ipo-sources-say-2026-09-11/
 url_canonical: https://www.reuters.com/technology/artificial-intelligence/nvidia-talks-invest-anthropics-mega-ipo-sources-say-2026-09-11/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-12_064812_Inbox_ClawPilot - Daily AI News Digest
   - September 12, 2026.md
 content_hash: ba8c4e12538dec15e6b16511913cd12de0367a8cb275193ec0d9eb6851796596

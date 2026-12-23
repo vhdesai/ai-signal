@@ -5,7 +5,7 @@ date: '2026-05-05'
 source: IBM Newsroom
 url_original: https://newsroom.ibm.com/
 url_canonical: https://newsroom.ibm.com/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-05_080124_Inbox_Daily AI News Digest – May 5, 2026.md
 content_hash: cab2d84128884a88f9f1207bf33cc1f836fd8ea8ce80e6218b9141ac2d974b42
 normalized_title_hash: 52ebe5cacba4fed4

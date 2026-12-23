@@ -6,7 +6,7 @@ date: '2026-12-10'
 source: The Next Web
 url_original: https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury
 url_canonical: https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 7ca47ccc74293b0f8c9254c8180257ffe2fc28fa8405228061309266cb1cede1

@@ -5,7 +5,7 @@ date: '2026-09-27'
 source: WowTale
 url_original: https://en.wowtale.net/deepseek-revenue-1b-shanghai-ipo
 url_canonical: https://en.wowtale.net/deepseek-revenue-1b-shanghai-ipo
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: 57526e40568d015d66eb77038fab4e5ebcb7e8851eef09ed4c7b45ca8b986ad1

@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: Google Blog
 url_original: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
 url_canonical: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 632a365142e413e6acd14e63b59a290fd6832a55db1a9c8b472879d3921d327e

@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: The New York Times
 url_original: https://www.nytimes.com/2026/09/28/technology/anthropic-ai-scientific-discovery.html
 url_canonical: https://www.nytimes.com/2026/09/28/technology/anthropic-ai-scientific-discovery.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: c95e083fcb34ee89dfce299ec3006b2be36b0766efb20abfe15d60d64826a61b

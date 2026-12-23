@@ -6,7 +6,7 @@ date: '2026-09-28'
 source: ZDNET / Fox Business / Moneywise / CNBC
 url_original: https://www.zdnet.com/article/meta-muse-ai-full-disk-access
 url_canonical: https://www.zdnet.com/article/meta-muse-ai-full-disk-access
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 5ee3a976a865f5cbc0f2cc5e6ea9a194a1e531a8676f13cb3e010734a982c28f

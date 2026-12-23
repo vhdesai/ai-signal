@@ -5,7 +5,7 @@ date: '2026-05-04'
 source: Business Wire
 url_original: https://www.businesswire.com/news/home/20260413991413/en/Palantir-Announces-Date-of-First-Quarter-2026-Earnings-Release-and-Webcast
 url_canonical: https://www.businesswire.com/news/home/20260413991413/en/Palantir-Announces-Date-of-First-Quarter-2026-Earnings-Release-and-Webcast
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-05_080124_Inbox_Daily AI News Digest – May 5, 2026.md
 content_hash: c4d613f4c61773160cde2991923327647e84f4d3acf96bfe6ecebf715e437630
 normalized_title_hash: 3fdc6acb41f16063

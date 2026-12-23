@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: GuruFocus via Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/nvidia-wants-first-5-hour-122336622.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/nvidia-wants-first-5-hour-122336622.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: e0fca9ace2f297e5fd9fa8d5eb477be94ccf4a0d1fc95664f18e42fc6cc636ce

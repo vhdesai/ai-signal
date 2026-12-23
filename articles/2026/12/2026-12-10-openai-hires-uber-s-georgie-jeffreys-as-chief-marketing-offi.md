@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-openai-hires-more-senior-communications-staff-from-uber-ahea
 - 2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device
 - 2026-06-27-openai-names-ex-uber-india-chief-as-its-first-india-managing
 - 2026-04-06-openai-s-c-suite-experienced-significant-turbulence-this-wee
@@ -37,5 +38,5 @@ OpenAI has hired longtime Uber marketing executive Georgie Jeffreys as its chief
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device]] · [[2026-06-27-openai-names-ex-uber-india-chief-as-its-first-india-managing]] · [[2026-04-06-openai-s-c-suite-experienced-significant-turbulence-this-wee]] · [[2026-08-14-openai-cro-denise-dresser-departs-after-8-months-replaced-by]]
+**Related:** [[2026-12-22-openai-hires-more-senior-communications-staff-from-uber-ahea]] · [[2026-12-11-openai-eyes-a-first-half-2027-ipo-delays-its-jony-ive-device]] · [[2026-06-27-openai-names-ex-uber-india-chief-as-its-first-india-managing]] · [[2026-04-06-openai-s-c-suite-experienced-significant-turbulence-this-wee]] · [[2026-08-14-openai-cro-denise-dresser-departs-after-8-months-replaced-by]]
 <!-- graph:end -->

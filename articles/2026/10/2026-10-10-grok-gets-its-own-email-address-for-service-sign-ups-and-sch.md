@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: TOKENPOST / FourWeekMBA
 url_original: https://tokenpost.com/grok-bot-adds-dedicated-email-address-for-service-sign-ups-and-scheduling-2026
 url_canonical: https://tokenpost.com/grok-bot-adds-dedicated-email-address-for-service-sign-ups-and-scheduling-2026
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 498e6abae94925ee94c0c7cb3e620cf3bc8dc566401f61f9ac82685d909c147a

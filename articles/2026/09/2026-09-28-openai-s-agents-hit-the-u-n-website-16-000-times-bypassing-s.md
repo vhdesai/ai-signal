@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: Quartz / WSJ / WIRED / Mashable
 url_original: https://qz.com/openai-ai-agents-hit-un-website-16000-times
 url_canonical: https://qz.com/openai-ai-agents-hit-un-website-16000-times
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 490be36ac8fb4f16b0a3b2c58dd27ae00da0c7891f4c60c40391a32bc81da252

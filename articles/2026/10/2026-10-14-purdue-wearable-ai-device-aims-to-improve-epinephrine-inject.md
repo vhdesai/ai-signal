@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Purdue University
 url_original: https://www.purdue.edu/newsroom/releases/2026/Q4/purdue-wearable-ai-device-aims-to-improve-epinephrine-injections-to-treat-anaphylaxis.html
 url_canonical: https://www.purdue.edu/newsroom/releases/2026/Q4/purdue-wearable-ai-device-aims-to-improve-epinephrine-injections-to-treat-anaphylaxis.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 19da1b0f4253faa80e9c7e52b79c25db2dbf969e9bade1502542e95917837d87

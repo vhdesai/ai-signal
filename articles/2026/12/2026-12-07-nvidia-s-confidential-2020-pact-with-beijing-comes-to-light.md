@@ -6,7 +6,7 @@ date: '2026-12-07'
 source: CBS News
 url_original: https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/
 url_canonical: https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: c2f7e82bbac52d02675248b638d6303dab97130b9b28a248346defd11cb28fd2

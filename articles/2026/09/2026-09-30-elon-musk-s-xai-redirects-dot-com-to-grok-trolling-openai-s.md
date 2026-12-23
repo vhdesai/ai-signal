@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Cybernews / Trending Topics / Benzinga
 url_original: https://cybernews.com/news/openai-dots-musk-dot-com-redirect
 url_canonical: https://cybernews.com/news/openai-dots-musk-dot-com-redirect
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 7af18fbcb26d012533c8fac35202732508a97ce1d030ced18a9cb8eea1ff8685

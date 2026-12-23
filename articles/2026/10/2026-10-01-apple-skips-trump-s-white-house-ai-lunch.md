@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: Quartz
 url_original: https://qz.com/apple-skips-trump-white-house-ai-lunch
 url_canonical: https://qz.com/apple-skips-trump-white-house-ai-lunch
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 90c0434bc7aa2114a32fc8d069383c0d30d4ffa999d243e95c0c61f4a996b7b4

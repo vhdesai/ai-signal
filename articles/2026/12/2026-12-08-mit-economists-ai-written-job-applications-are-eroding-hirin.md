@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: explainx.ai
 url_original: https://explainx.ai/blog/ai-job-applications-signal-erosion-entry-level-hiring-zhang-ramani-december-2026
 url_canonical: https://explainx.ai/blog/ai-job-applications-signal-erosion-entry-level-hiring-zhang-ramani-december-2026
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-08_060205_Inbox_Daily AI News Digest - December
   8, 2026.md
 content_hash: 8d775e9c53fb849fbd7e16d87f3b5bfd5468f51f0608b5f65677a6e88e093f44

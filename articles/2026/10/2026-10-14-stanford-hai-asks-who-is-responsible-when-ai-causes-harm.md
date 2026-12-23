@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Stanford HAI
 url_original: https://hai.stanford.edu/news/who-responsible-when-ai-causes-harm
 url_canonical: https://hai.stanford.edu/news/who-responsible-when-ai-causes-harm
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 077f7d9e26eaf6ea635b5b41a705dbe60bf9383c9eacd598e946144afde751e6

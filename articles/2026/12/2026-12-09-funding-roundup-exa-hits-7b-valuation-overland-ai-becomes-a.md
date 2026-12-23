@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: Fortune
 url_original: https://www.msn.com/en-us/money/technology/exclusive-exa-the-search-engine-built-for-ai-agents-raises-500-million-series-d/ar-AA2jbvoN
 url_canonical: https://www.msn.com/en-us/money/technology/exclusive-exa-the-search-engine-built-for-ai-agents-raises-500-million-series-d/ar-AA2jbvoN
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: f902f5ef7b877c645a6902da8c301df5df5705ce927b7cd6167510f62065389c

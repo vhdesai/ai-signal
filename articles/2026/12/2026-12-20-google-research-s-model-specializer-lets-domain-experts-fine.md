@@ -6,7 +6,7 @@ date: '2026-12-20'
 source: MarkTechPost
 url_original: https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/
 url_canonical: https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-20_065012_Inbox_ClawPilot - Daily AI News Digest
   - December 20, 2026.md
 content_hash: 39b07b3dae80345cb2a38b81344b30b542a522e0a94afb0df3ff81c53c80a597

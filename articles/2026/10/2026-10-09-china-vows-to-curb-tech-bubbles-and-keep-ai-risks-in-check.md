@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: The Business Times / Charlotte Observer
 url_original: https://www.businesstimes.com.sg/companies-markets/china-vows-curb-tech-bubbles-keep-ai-risks-check
 url_canonical: https://www.businesstimes.com.sg/companies-markets/china-vows-curb-tech-bubbles-keep-ai-risks-check
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: 78c1e99450a237c9329f6a473299b77a868e03e70a5aec392468d68f87f79ac6

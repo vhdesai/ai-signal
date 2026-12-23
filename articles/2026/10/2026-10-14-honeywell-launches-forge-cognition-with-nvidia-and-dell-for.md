@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Honeywell / Fortune
 url_original: https://www.honeywell.com/us/en/press/2026/10/honeywell-technologies-launches-forge-cognition-with-nvidia-and-dell-technologies
 url_canonical: https://www.honeywell.com/us/en/press/2026/10/honeywell-technologies-launches-forge-cognition-with-nvidia-and-dell-technologies
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 417caaa4b6cd814dda9a81f10cfe855c46726fb94050e9bf3be4e02a7465e4c1

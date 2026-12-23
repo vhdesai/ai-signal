@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w
 - 2026-08-26-z-ai-ships-glm-5-3-flash-320b-moe-1m-context-claimed-chinese
 - 2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search
-- 2026-07-28-microsoft-launches-mai-cyber-1-flash-its-first-cybersecurity
 embedding_id: 2026-12-10-grafana-labs-releases-open-weight-o11y-1-flash-observability
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Grafana Labs released O11y-1 Flash, an open-weight model based on Qwen3.8-27B th
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-26-z-ai-ships-glm-5-3-flash-320b-moe-1m-context-claimed-chinese]] · [[2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search]] · [[2026-07-28-microsoft-launches-mai-cyber-1-flash-its-first-cybersecurity]]
+**Related:** [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w]] · [[2026-08-26-z-ai-ships-glm-5-3-flash-320b-moe-1m-context-claimed-chinese]] · [[2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search]]
 <!-- graph:end -->

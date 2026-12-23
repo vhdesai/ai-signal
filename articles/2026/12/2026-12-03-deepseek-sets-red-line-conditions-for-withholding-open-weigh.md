@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-03-deepseek-publishes-a-risk-policy-that-can-keep-its-most-capa
 - 2026-05-26-specialist-frontier-models-land-in-force-gpt-5-5-cyber-claud
+- 2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w
 - 2026-06-11-chinese-ai-models-undercut-openai-and-anthropic-by-up-to-9-o
 embedding_id: 2026-12-03-deepseek-sets-red-line-conditions-for-withholding-open-weigh
 event_name: ''
@@ -38,5 +39,5 @@ DeepSeek says that frontier-level models will not be released for public downloa
 
 **Entities:** [[DeepSeek]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-03-deepseek-publishes-a-risk-policy-that-can-keep-its-most-capa]] · [[2026-05-26-specialist-frontier-models-land-in-force-gpt-5-5-cyber-claud]] · [[2026-06-11-chinese-ai-models-undercut-openai-and-anthropic-by-up-to-9-o]]
+**Related:** [[2026-12-03-deepseek-publishes-a-risk-policy-that-can-keep-its-most-capa]] · [[2026-05-26-specialist-frontier-models-land-in-force-gpt-5-5-cyber-claud]] · [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w]] · [[2026-06-11-chinese-ai-models-undercut-openai-and-anthropic-by-up-to-9-o]]
 <!-- graph:end -->

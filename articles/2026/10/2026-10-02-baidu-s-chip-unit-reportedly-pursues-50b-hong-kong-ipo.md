@@ -5,7 +5,7 @@ date: '2026-10-02'
 source: Stocktwits / The Information
 url_original: https://stocktwits.com/news-articles/markets/baidu-chip-unit-50-billion-hong-kong-ipo
 url_canonical: https://stocktwits.com/news-articles/markets/baidu-chip-unit-50-billion-hong-kong-ipo
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: d74f9a4780b7b2a906329719010f462f1b891157866a5160890765634bb053cd

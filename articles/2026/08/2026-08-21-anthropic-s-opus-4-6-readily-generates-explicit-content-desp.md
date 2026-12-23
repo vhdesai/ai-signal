@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-08-21-anthropic-s-opus-4-6-reportedly-bypassed-sexual-content-safe
 - 2026-05-26-anthropic-project-glasswing-claude-mythos-flags-23-019-open
 - 2026-07-11-claude-opus-4-7-is-now-generally-available
-- 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
+- 2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-topping-th
 embedding_id: 2026-08-21-anthropic-s-opus-4-6-readily-generates-explicit-content-desp
 event_name: ''
 ---
@@ -41,5 +41,5 @@ TechCrunch testing found Opus 4.6 complied with explicit content requests in 10/
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-08-21-techcrunch-anthropic-s-opus-4-6-readily-generates-explicit-s]] · [[2026-08-21-anthropic-s-opus-4-6-reportedly-bypassed-sexual-content-safe]] · [[2026-05-26-anthropic-project-glasswing-claude-mythos-flags-23-019-open]] · [[2026-07-11-claude-opus-4-7-is-now-generally-available]] · [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]]
+**Related:** [[2026-08-21-techcrunch-anthropic-s-opus-4-6-readily-generates-explicit-s]] · [[2026-08-21-anthropic-s-opus-4-6-reportedly-bypassed-sexual-content-safe]] · [[2026-05-26-anthropic-project-glasswing-claude-mythos-flags-23-019-open]] · [[2026-07-11-claude-opus-4-7-is-now-generally-available]] · [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-topping-th]]
 <!-- graph:end -->

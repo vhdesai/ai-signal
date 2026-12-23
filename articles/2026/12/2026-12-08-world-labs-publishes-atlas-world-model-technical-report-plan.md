@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: Unite.AI
 url_original: https://www.unite.ai/world-labs-details-atlas-architecture-and-plans-open-model-release/
 url_canonical: https://www.unite.ai/world-labs-details-atlas-architecture-and-plans-open-model-release/
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-12-08_235959_Generated_ClawPilot - Daily AI News Digest
   - December 8, 2026.md
 content_hash: 81af831a86b058f3932e15bfc3eef2f24bc49b7da2325fd0d379fa37ca29a726

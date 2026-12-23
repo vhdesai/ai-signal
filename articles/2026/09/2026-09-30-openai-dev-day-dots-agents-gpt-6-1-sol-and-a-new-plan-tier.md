@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Mashable / Axios
 url_original: https://mashable.com/article/openai-dev-day-dots-gpt-6-1-sol
 url_canonical: https://mashable.com/article/openai-dev-day-dots-gpt-6-1-sol
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 306126ba97366a961043bcd3ec35f3518698b5ebb57acd200a118291e3e144b1

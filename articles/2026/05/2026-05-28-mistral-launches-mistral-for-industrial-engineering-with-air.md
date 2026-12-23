@@ -6,7 +6,7 @@ date: '2026-05-28'
 source: The Next Web  / Airbus PR  / EDF
 url_original: https://thenextweb.com/news/mistral-physical-ai-airbus-bmw-industrial-launch
 url_canonical: https://thenextweb.com/news/mistral-physical-ai-airbus-bmw-industrial-launch
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: e80524f1f10a5beeb8f7624ca6be125b16bccc67e6cf86e825b563c56a078ebf

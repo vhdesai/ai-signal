@@ -6,7 +6,7 @@ date: '2026-09-28'
 source: WSJ / Reuters / CNBC / NVIDIA Newsroom
 url_original: https://nvidianews.nvidia.com/news/nvidia-150-billion-share-repurchase-authorization
 url_canonical: https://nvidianews.nvidia.com/news/nvidia-150-billion-share-repurchase-authorization
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 1799affe80b4d2eef4b175f994b56ca562f82028962f8b12277c5559b07eda12

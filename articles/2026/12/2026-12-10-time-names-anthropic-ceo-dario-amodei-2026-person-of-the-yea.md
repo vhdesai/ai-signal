@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: TIME
 url_original: https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/
 url_canonical: https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 0e99c1a9e372abd5294efaef006869be9f5a0e346dc2d5b3440d24aaddae78b4

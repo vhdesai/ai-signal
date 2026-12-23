@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: Impakter
 url_original: https://impakter.com/which-deepseek-v4-flash-api-is-cheapest-bitdeer-ai-tops-artificial-analysis-price-benchmark/
 url_canonical: https://impakter.com/which-deepseek-v4-flash-api-is-cheapest-bitdeer-ai-tops-artificial-analysis-price-benchmark/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: 5d5effc4cedec914f40aa453fcbcd09d222ca9a73db9e175739df6ca363debd2

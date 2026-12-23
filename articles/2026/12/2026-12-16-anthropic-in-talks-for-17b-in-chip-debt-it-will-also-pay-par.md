@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: Semafor via Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/ai-cash-crunch-intensifies-anthropic-222326487.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/ai-cash-crunch-intensifies-anthropic-222326487.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 72663db0d5b19eea895579934fa4e5c93b75eba37d550c73e7637a9418ccbc88

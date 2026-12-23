@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/anthropic-claude-mythos-restores-deleted-memory-rule/
 url_canonical: https://cryptobriefing.com/anthropic-claude-mythos-restores-deleted-memory-rule/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 96d85fd8efe39c0c18fce1f58751052331eb8ead86c236eb7052475bfc40000e

@@ -5,7 +5,7 @@ date: '2026-09-19'
 source: Quantum Zeitgeist
 url_original: https://quantumzeitgeist.com/nvidia-launches-aiperf-to-reliably-test-llm-speed-at-scale/
 url_canonical: https://quantumzeitgeist.com/nvidia-launches-aiperf-to-reliably-test-llm-speed-at-scale/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-19_064804_Inbox_ClawPilot - Daily AI News Digest
   - September 19, 2026.md
 content_hash: f5a386eb764f42e245e93086e9cf96d1d29888ac54bad9761c5bcf23c8bd75c3

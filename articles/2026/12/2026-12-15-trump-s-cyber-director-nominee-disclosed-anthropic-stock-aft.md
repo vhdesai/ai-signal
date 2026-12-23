@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: CNBC
 url_original: https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html
 url_canonical: https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 594a39e97bb3f62695f9419a83656dea0562ed739fcb7aee17aea6a78632a7d1

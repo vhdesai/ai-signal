@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: NPR
 url_original: https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting
 url_canonical: https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: dd18a901ec15366e44f3f518f7ab2c011bc6aa26aa5bb07486cad1b804e7e251

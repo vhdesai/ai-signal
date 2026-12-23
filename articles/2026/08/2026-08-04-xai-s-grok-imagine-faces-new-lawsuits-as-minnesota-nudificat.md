@@ -5,7 +5,7 @@ date: '2026-08-04'
 source: Tech Times · Read article →
 url_original: https://www.techtimes.com/articles/322899/20260804/grok-faces-five-new-lawsuits-minnesota-nudification-ban-takes-effect-after-court-defeat.htm
 url_canonical: https://www.techtimes.com/articles/322899/20260804/grok-faces-five-new-lawsuits-minnesota-nudification-ban-takes-effect-after-court-defeat.htm
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 0110d469d9f0eef4dedb9a098130ad5df1d65d5bb71b3918296a4bd6c634613b

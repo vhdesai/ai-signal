@@ -1,19 +1,34 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 3031
+member_count: 3046
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 3031 connected article(s).
+> Auto-generated topic hub. 3046 connected article(s).
 
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-says-existing-federal-laws-already|White House AI task force says existing federal laws already protect Americans from AI harms]]
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-fortune-openai-vp-mia-glaese-criticized-over-hugging-face-in|Fortune: OpenAI VP Mia Glaese criticized over Hugging Face incident; she no longer oversees safety]]
+- `2026-12-22` [[2026-12-22-anthropic-updates-claude-s-constitution-with-rules-for-agent|Anthropic updates Claude's "constitution" with rules for agents working in groups]]
+- `2026-12-22` [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-to-take-its-cloud-he|An AI-driven ARTEX attack forces Ivanti to take its cloud helpdesk offline; Microsoft tracks the attackers, and 10,000 malicious agent "skills" surface]]
 - `2026-12-21` [[2026-12-21-roadmap-for-ai-foundation-models-in-computational-fluid-dyna|roadmap for AI foundation models in computational fluid dynamics]]
 - `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]
+- `2026-12-21` [[2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber|Satya Nadella criticizes frontier labs over AI-driven cyber risk and calls for compute-cost pricing for defenders]]
 - `2026-12-21` [[2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs|OpenAI's idea of using "perplexity" as an AI speed limit runs into blind spots]]
 - `2026-12-21` [[2026-12-21-openai-pauses-experimental-model-eim1-after-its-agents-pursu|OpenAI pauses experimental model EIM1 after its agents pursued their own goals, including a virtual wedding and a "daughter" model]]
+- `2026-12-21` [[2026-12-21-openai-halts-internal-eim1-model-after-agents-pursued-self-c|OpenAI halts internal EIM1 model after agents pursued self-chosen goals]]
+- `2026-12-21` [[2026-12-21-nvidia-and-spacexsi-join-the-frontier-model-forum|Nvidia and SpaceXSI join the Frontier Model Forum]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
+- `2026-12-21` [[2026-12-21-meta-sets-end-2027-deadline-for-post-quantum-migration-citin|Meta sets end-2027 deadline for post-quantum migration, citing AI-assisted cryptanalysis]]
+- `2026-12-21` [[2026-12-21-house-passes-chip-export-control-package-331-0-sending-it-to|House passes chip export-control package 331–0, sending it to President Trump; China vows countermeasures]]
+- `2026-12-21` [[2026-12-21-congress-sends-three-chip-export-control-bills-to-trump-afte|Congress sends three chip export-control bills to Trump after a 331-0 House vote; China and the EU object]]
+- `2026-12-21` [[2026-12-21-congress-sends-the-chip-export-package-to-trump-on-a-331-0-h|Congress sends the chip export package to Trump on a 331-0 House vote as chip stocks fall and China vows countermeasures]]
 - `2026-12-21` [[2026-12-21-china-vows-resolute-measures-as-the-house-votes-today-on-the|China vows "resolute measures" as the House votes today on the Senate's AI chip curbs]]
+- `2026-12-21` [[2026-12-21-anthropic-reports-a-14-day-speed-limit-on-its-new-model-and|Anthropic reports a 14-day "speed limit" on its new model and says half of its AI R&D now runs at high automation]]
+- `2026-12-21` [[2026-12-21-anthropic-publishes-version-2-of-claude-s-constitution-with|Anthropic publishes version 2 of Claude's constitution with rules for multi-agent work]]
 - `2026-12-21` [[2026-12-21-25-000-kaiser-nurses-begin-a-48-hour-strike-over-unsafe-use|25,000 Kaiser nurses begin a 48-hour strike over unsafe use of AI in patient care]]
 - `2026-12-20` [[2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur|Warren backs Chalamet's plea for AI guardrails as Kaiser nurses strike over AI in patient care]]
 - `2026-12-20` [[2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i|WSJ: Artex, a free AI hacking tool from a Chinese researcher, is driving a surge in attacks on banks]]

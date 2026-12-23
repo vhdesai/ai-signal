@@ -6,7 +6,7 @@ date: '2026-05-11'
 source: 📅 May 11, 2026
 url_original: https://www.digitalinformationworld.com/2026/05/study-firms-often-use-automation-to.html
 url_canonical: https://www.digitalinformationworld.com/2026/05/study-firms-often-use-automation-to.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: f1a9a90fc65ee4311bc209198a33ebc51dfebcf4049fe386e10299fe975560d6

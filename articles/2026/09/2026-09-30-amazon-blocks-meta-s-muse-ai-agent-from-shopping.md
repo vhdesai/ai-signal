@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Mashable
 url_original: https://mashable.com/article/amazon-blocks-meta-muse-ai-shopping
 url_canonical: https://mashable.com/article/amazon-blocks-meta-muse-ai-shopping
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 1f737395be64f4b5b580b5f69d4e7b8b0a530c478683fc72c612dee19cb4274b

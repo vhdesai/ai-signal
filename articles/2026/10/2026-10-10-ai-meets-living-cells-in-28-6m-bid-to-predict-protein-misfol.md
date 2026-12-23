@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: Bioengineer.org
 url_original: https://bioengineer.org/ai-meets-living-cells-in-28-6-million-bid-to-predict-protein-misfolding-before-disease-strikes/
 url_canonical: https://bioengineer.org/ai-meets-living-cells-in-28-6-million-bid-to-predict-protein-misfolding-before-disease-strikes/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 55b5dfeec663f200318a7ba86adfe67faeec49b6865be2d9c199ef232d58e013

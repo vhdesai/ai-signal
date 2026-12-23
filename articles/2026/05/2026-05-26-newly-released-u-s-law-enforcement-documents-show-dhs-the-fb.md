@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th
+- 2026-12-22-white-house-ai-task-force-says-existing-federal-laws-already
+- 2026-12-22-white-house-ai-task-force-memo-says-existing-federal-laws-al
 - 2026-05-02-the-u-s-department-of-defense-has-expanded-its-ai-infrastruc
 - 2026-12-11-trump-signs-memo-directing-federal-agencies-to-use-ai-for-cy
-- 2026-06-29-a-chinese-cybersecurity-company-is-building-offensive-and-de
-- 2026-05-03-2026-u-s-ai-laws-update-federal-litigation-task-force-on-sta
 embedding_id: 2026-05-26-newly-released-u-s-law-enforcement-documents-show-dhs-the-fb
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Newly released U.S. law-enforcement documents show DHS, the FBI, and other feder
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]] · [[2026-05-02-the-u-s-department-of-defense-has-expanded-its-ai-infrastruc]] · [[2026-12-11-trump-signs-memo-directing-federal-agencies-to-use-ai-for-cy]] · [[2026-06-29-a-chinese-cybersecurity-company-is-building-offensive-and-de]] · [[2026-05-03-2026-u-s-ai-laws-update-federal-litigation-task-force-on-sta]]
+**Related:** [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]] · [[2026-12-22-white-house-ai-task-force-says-existing-federal-laws-already]] · [[2026-12-22-white-house-ai-task-force-memo-says-existing-federal-laws-al]] · [[2026-05-02-the-u-s-department-of-defense-has-expanded-its-ai-infrastruc]] · [[2026-12-11-trump-signs-memo-directing-federal-agencies-to-use-ai-for-cy]]
 <!-- graph:end -->

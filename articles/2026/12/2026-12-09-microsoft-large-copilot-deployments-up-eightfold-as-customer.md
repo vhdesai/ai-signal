@@ -5,7 +5,7 @@ date: '2026-12-09'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/microsoft-says-large-copilot-deployments-001339261.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/microsoft-says-large-copilot-deployments-001339261.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 0381584df764b1d5f29a97a14fd28c1c6ab55b7a0c9a36287541180518ee7a76

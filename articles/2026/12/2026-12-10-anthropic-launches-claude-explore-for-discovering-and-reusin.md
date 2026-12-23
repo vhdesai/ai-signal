@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: TechRepublic
 url_original: https://www.techrepublic.com/article/news-claude-explore-shared-artifacts/
 url_canonical: https://www.techrepublic.com/article/news-claude-explore-shared-artifacts/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 7c4ddcede928df6a4632ba8175a8f61efbdb4774f36406306613651b1dc01b77

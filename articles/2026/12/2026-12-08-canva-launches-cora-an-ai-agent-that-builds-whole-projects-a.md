@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: The Verge
 url_original: https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch
 url_canonical: https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: fe78ff8435fe2639a1fd640a320f82e82dc3279240f4f17c13ec1e03e8b0631c

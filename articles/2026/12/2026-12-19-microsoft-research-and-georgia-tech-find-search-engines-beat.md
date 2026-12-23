@@ -6,7 +6,7 @@ date: '2026-12-19'
 source: PhoneWorld
 url_original: https://www.phoneworld.com.pk/study-finds-google-search-is-better-than-ai-chatbots-for-independent-learning/
 url_canonical: https://www.phoneworld.com.pk/study-finds-google-search-is-better-than-ai-chatbots-for-independent-learning/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: fc6e348c1cf475bf1e257d2be016e229932d1c30aad89525871662148c892b4c

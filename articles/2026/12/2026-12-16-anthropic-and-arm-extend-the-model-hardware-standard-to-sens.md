@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: International Business Times
 url_original: https://mx.ibtimes.com/anthropic-arm-ai-robot-fleets-6123
 url_canonical: https://mx.ibtimes.com/anthropic-arm-ai-robot-fleets-6123
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 10af658d301b9bb23be55f6a6230bf1967ea8693d6c5d7e45151108419e41a14

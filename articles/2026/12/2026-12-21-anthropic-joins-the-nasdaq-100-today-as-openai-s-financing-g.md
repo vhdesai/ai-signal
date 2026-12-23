@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re
+- 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 - 2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b
 - 2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21
 embedding_id: 2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g
@@ -38,5 +39,5 @@ Anthropic enters the Nasdaq-100 before Monday’s open, so funds and ETFs that t
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Company Investments]]
-**Related:** [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re]] · [[2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b]] · [[2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21]]
+**Related:** [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re]] · [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]] · [[2026-12-14-anthropic-s-first-lockup-expiry-nears-as-wall-street-turns-b]] · [[2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21]]
 <!-- graph:end -->

@@ -5,7 +5,7 @@ date: '2026-10-13'
 source: IT Brief UK
 url_original: https://itbrief.co.uk/story/oracle-launches-fusion-claw-for-autonomous-business-tasks
 url_canonical: https://itbrief.co.uk/story/oracle-launches-fusion-claw-for-autonomous-business-tasks
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-13_074821_Inbox_Fw Daily AI News Digest - October
   13, 2026.md
 content_hash: 73ead88e980570608a406cbff8b72955d47e2a38140ac47c8453f703b38fbbe4

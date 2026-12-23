@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: South China Morning Post
 url_original: https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist
 url_canonical: https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: aa260cbc7b741117f238b6205b317db0d835dec4e71fd47ac4d78d23ec8b230a

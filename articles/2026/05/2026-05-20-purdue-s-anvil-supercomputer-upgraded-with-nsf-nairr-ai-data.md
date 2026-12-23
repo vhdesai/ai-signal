@@ -5,7 +5,7 @@ date: '2026-05-20'
 source: ACCESS-CI  · Purdue University
 url_original: https://access-ci.org/anvil-upgraded-with-new-ai-datasets/
 url_canonical: https://access-ci.org/anvil-upgraded-with-new-ai-datasets/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 8cded2df32ef5a44d9c71803eb147ca5f562fa59a2783efaed12b666380d6163

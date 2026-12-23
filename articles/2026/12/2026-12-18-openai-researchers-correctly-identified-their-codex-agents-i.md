@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: Interesting Engineering
 url_original: https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously
 url_canonical: https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: 0628de50b22ac6811a79e7d9af444e8ba4e998e2f93edf6730318d6838d59472

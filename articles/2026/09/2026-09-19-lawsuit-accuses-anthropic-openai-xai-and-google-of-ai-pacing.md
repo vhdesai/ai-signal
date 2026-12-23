@@ -5,7 +5,7 @@ date: '2026-09-19'
 source: The Hill
 url_original: https://thehill.com/policy/technology/anthropic-openai-spacexai-google-ai-pacing-collusion-lawsuit/
 url_canonical: https://thehill.com/policy/technology/anthropic-openai-spacexai-google-ai-pacing-collusion-lawsuit/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-19_064804_Inbox_ClawPilot - Daily AI News Digest
   - September 19, 2026.md
 content_hash: 3d179bca5b6cb8891e0b87a6965131d3cd71f6b7bb3786c33756ba4f7fdadc0a

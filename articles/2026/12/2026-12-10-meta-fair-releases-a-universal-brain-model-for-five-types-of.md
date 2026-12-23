@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: The Decoder
 url_original: https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/
 url_canonical: https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: c04296ed9e92d70b14a922309c4d183c7e32b32feda7427d65ed9e0cd8bbc6fe

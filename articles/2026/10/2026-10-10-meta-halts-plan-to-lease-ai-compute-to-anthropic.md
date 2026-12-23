@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: KuCoin
 url_original: https://www.kucoin.com/news/meta-halts-plan-to-lease-ai-computing-power-to-anthropic
 url_canonical: https://www.kucoin.com/news/meta-halts-plan-to-lease-ai-computing-power-to-anthropic
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 6b28fd92e6a6dd958c08a20efa33f1f268df21f8a5dd7450b0416f8bfa273c74

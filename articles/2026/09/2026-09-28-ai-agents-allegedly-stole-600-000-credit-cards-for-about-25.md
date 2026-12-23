@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: The Next Web / MIT Technology Review
 url_original: https://thenextweb.com/news/ai-agents-stole-600000-credit-cards-gambit
 url_canonical: https://thenextweb.com/news/ai-agents-stole-600000-credit-cards-gambit
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 90a576ec2d3104372437f851c21293d2f31ad080ba633c03d12803517668e08a

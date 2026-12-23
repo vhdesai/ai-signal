@@ -6,7 +6,7 @@ date: '2026-10-01'
 source: STAT News
 url_original: https://www.statnews.com/2026/10/01/claude-genome-analysis-standards
 url_canonical: https://www.statnews.com/2026/10/01/claude-genome-analysis-standards
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 3df5634472a71f4ecdbb6374f99dcbf7effb432180b5d948a16e948e94f7590f

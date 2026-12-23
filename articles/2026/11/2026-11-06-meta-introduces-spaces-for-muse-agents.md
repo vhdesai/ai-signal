@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-11-06-meta-launches-spaces-letting-muse-build-trackers-and-planner
 - 2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the
 - 2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and
-- 2026-11-06-meta-introduces-spaces-for-project-based-muse-collaboration
+- 2026-12-21-meta-launches-muse-network-so-personal-ai-assistants-can-coo
 embedding_id: 2026-11-06-meta-introduces-spaces-for-muse-agents
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Meta launched Spaces, custom project workspaces that Muse builds from a chat des
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-06-meta-launches-spaces-letting-muse-build-trackers-and-planner]] · [[2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]] · [[2026-11-06-meta-introduces-spaces-for-project-based-muse-collaboration]]
+**Related:** [[2026-11-06-meta-launches-spaces-letting-muse-build-trackers-and-planner]] · [[2026-11-06-consumer-agents-become-persistent-and-marketplaces-build-the]] · [[2026-12-09-meta-brings-muse-agent-into-facebook-and-messenger-chats-and]] · [[2026-12-21-meta-launches-muse-network-so-personal-ai-assistants-can-coo]]
 <!-- graph:end -->

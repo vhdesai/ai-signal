@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: IDNFinancials / Benzinga / ITP.net
 url_original: https://www.idnfinancials.com/news/53875/nvidia-share-china-ai-market-falls-huawei-gains-ground
 url_canonical: https://www.idnfinancials.com/news/53875/nvidia-share-china-ai-market-falls-huawei-gains-ground
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: cb43a75f3adc6fdedb60a6d121194c474a15787ed98f609e41ecb6c1a2fdb73f

@@ -6,7 +6,7 @@ date: '2026-05-10'
 source: 🔗 Sierra Sun Times / UCSD  · 🏛 UC San Diego
 url_original: https://goldrushcam.com/sierrasuntimes/index.php/news/local-news/77971-university-of-california-san-diego-behavioral-economist-says-missing-information-can-misinform-studies-of-social-media-use-suggest-most-content-is-shared-without-users-ever-clicking-through-to-read-more
 url_canonical: https://goldrushcam.com/sierrasuntimes/index.php/news/local-news/77971-university-of-california-san-diego-behavioral-economist-says-missing-information-can-misinform-studies-of-social-media-use-suggest-most-content-is-shared-without-users-ever-clicking-through-to-read-more
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: eb1881f7fcd2157501a97500d355fb1d62d09b71120363fb2ffa3c9cb9a10898

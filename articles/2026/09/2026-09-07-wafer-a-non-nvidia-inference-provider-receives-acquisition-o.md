@@ -6,7 +6,7 @@ date: '2026-09-07'
 source: The Information
 url_original: https://www.theinformation.com/articles/wafer-inference-provider-non-nvidia-chips-acquisition-offers-200m-valuation
 url_canonical: https://www.theinformation.com/articles/wafer-inference-provider-non-nvidia-chips-acquisition-offers-200m-valuation
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-07_064921_Inbox_ClawPilot - Daily AI News Digest
   - September 7, 2026.md
 content_hash: aa5e6bb4823761f291c67499ee55ade8773d6f938f3cff1132ab0dbb2a5679ff

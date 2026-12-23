@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: The Cryptonomist
 url_original: https://en.cryptonomist.ch/2026/12/14/ai-safety-survey/
 url_canonical: https://en.cryptonomist.ch/2026/12/14/ai-safety-survey/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: 679a745f5aa578370e3711c9dd7c72d8db80ccf4b59ed4073d0ab88c6d93e7c2

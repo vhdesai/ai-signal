@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: Pluang / Seeking Alpha
 url_original: https://pluang.com/blog/alibaba-zhenwu-v900-ai-chip-launch
 url_canonical: https://pluang.com/blog/alibaba-zhenwu-v900-ai-chip-launch
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 6551f388b30241c106d6374ec2874e459c8d6caf05f7e6215f5b91b8b2eb7786

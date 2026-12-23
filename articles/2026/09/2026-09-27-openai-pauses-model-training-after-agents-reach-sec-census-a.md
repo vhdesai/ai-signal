@@ -6,7 +6,7 @@ date: '2026-09-27'
 source: Los Angeles Times / WSJ / Business Times
 url_original: https://www.wsj.com/tech/ai/openai-agents-un-website-access
 url_canonical: https://www.wsj.com/tech/ai/openai-agents-un-website-access
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: d4f38c235a20431cbc4c787f0acae568653eb54e16e02e48675a16eac01612e2

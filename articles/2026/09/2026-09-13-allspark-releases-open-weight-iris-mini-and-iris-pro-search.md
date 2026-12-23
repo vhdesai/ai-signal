@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-22-microsoft-fara1-5-browser-computer-use-agents-outperform-ope
 - 2026-05-04-chinese-labs-release-four-frontier-open-weights-coding-model
+- 2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w
 - 2026-08-04-18-hai-open-weight-models-aren-t-enough-we-need-truly-open-s
 embedding_id: 2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search
 event_name: ''
@@ -36,5 +37,5 @@ The AllSpark team released Iris-mini and Iris-pro, two open-source search agents
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-05-22-microsoft-fara1-5-browser-computer-use-agents-outperform-ope]] · [[2026-05-04-chinese-labs-release-four-frontier-open-weights-coding-model]] · [[2026-08-04-18-hai-open-weight-models-aren-t-enough-we-need-truly-open-s]]
+**Related:** [[2026-05-22-microsoft-fara1-5-browser-computer-use-agents-outperform-ope]] · [[2026-05-04-chinese-labs-release-four-frontier-open-weights-coding-model]] · [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w]] · [[2026-08-04-18-hai-open-weight-models-aren-t-enough-we-need-truly-open-s]]
 <!-- graph:end -->

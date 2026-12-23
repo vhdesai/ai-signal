@@ -1,15 +1,29 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 1001
+member_count: 1015
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 1001 connected article(s).
+> Auto-generated entity hub. 1015 connected article(s).
 
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-openai-s-gpt-6-2-cyber-can-find-and-patch-flaws-in-compiled|OpenAI's GPT-6.2 Cyber can find and patch flaws in compiled software and firmware without source code]]
+- `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-21` [[2026-12-21-openai-s-gpt-6-2-cyber-finds-and-patches-flaws-without-sourc|OpenAI's GPT-6.2 Cyber finds and patches flaws without source code as GPT-Ada reaches Amazon Bedrock]]
+- `2026-12-21` [[2026-12-21-openai-launches-gpt-6-2-cyber-for-exploit-discovery-and-patc|OpenAI launches GPT-6.2 Cyber for exploit discovery and patching through its Daybreak program]]
+- `2026-12-21` [[2026-12-21-openai-introduces-gpt-6-2-cyber-for-vetted-security-customer|OpenAI introduces GPT-6.2 Cyber for vetted security customers]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
+- `2026-12-21` [[2026-12-21-gpt-ada-arrives-on-amazon-bedrock-in-gated-preview-through-o|GPT-Ada arrives on Amazon Bedrock in gated preview through OpenAI's Voyager program]]
+- `2026-12-21` [[2026-12-21-berkeley-s-population-serving-lets-models-learn-from-live-tr|Berkeley's population serving lets models learn from live traffic as Amazon shows two-token distillation can beat dense supervision]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-topping-th|Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping the Artificial Analysis index with new research safeguards]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-unchang|Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with stricter safeguards]]
+- `2026-12-21` [[2026-12-21-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-its-first|Anthropic launches Claude Opus 5.6 and Sonnet 5.6, its first models that block help with AI pretraining research]]
+- `2026-12-21` [[2026-12-21-amazon-one-or-two-teacher-tokens-per-trajectory-can-match-or|Amazon: one or two teacher tokens per trajectory can match or beat dense on-policy distillation]]
 - `2026-12-21` [[2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi|Amazon lets an outside AI agent show its listings for the first time through a deal with Instinct]]
+- `2026-12-21` [[2026-12-21-amazon-and-vistra-plan-12-small-reactors-for-pennsylvania-as|Amazon and Vistra plan 12 small reactors for Pennsylvania as Nscale's Anthropic data center suffers a partial collapse]]
 - `2026-12-20` [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo|Stanford finds 1,538 terms-of-service clauses that could block independent AI testing as METR flags blind spots in a perplexity speed limit]]
 - `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
 - `2026-12-18` [[2026-12-18-mistral-5-nano-and-flash-built-with-nvidia-are-now-the-top-o|Mistral 5 Nano and Flash, built with Nvidia, are now the top open models from outside China]]

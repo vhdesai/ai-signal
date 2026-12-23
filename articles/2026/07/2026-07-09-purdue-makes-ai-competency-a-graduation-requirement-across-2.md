@@ -5,7 +5,7 @@ date: '2026-07-09'
 source: 'Source: Newsmax'
 url_original: https://www.newsmax.com/us/purdue-ai-degree/2026/07/09/id/1262307/
 url_canonical: https://www.newsmax.com/us/purdue-ai-degree/2026/07/09/id/1262307/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-07-10_060949_Inbox_Daily AI News Digest - July 10,
   2026.md
 content_hash: 8ca9caeb1c4a6be249b99f80b672859860939d13fa965a3cd2d7e68ee9ce146a

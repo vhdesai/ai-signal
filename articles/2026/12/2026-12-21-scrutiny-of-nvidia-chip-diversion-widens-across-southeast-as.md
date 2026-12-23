@@ -4,8 +4,8 @@ title: Scrutiny of Nvidia chip diversion widens across Southeast Asia
 date: '2026-12-21'
 source: WinBuzzer · December 21, 2026 · CNA
 url_original: null
-url_canonical: https://www.channelnewsasia.com/asia/nvidia-halts-chip-shipments-southeast-asia-6584351
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-21_060124_Inbox_Daily AI News Digest - December
   21, 2026.md
 content_hash: abfc34db20d1e9ca7f3940f5841466ae03d754e2ef17730d566681e42e7f600e

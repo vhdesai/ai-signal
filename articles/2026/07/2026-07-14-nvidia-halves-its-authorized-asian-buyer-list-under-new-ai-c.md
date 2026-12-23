@@ -14,7 +14,6 @@ normalized_title_hash: b0557965f7edddf7
 canonical_url_hash: ''
 tags: []
 entities:
-- Microsoft
 - NVIDIA
 themes:
 - datacenter-infrastructure
@@ -35,7 +34,7 @@ Nvidia reportedly cut its approved AI-chip customers in Asia by more than half a
 <!-- graph:start -->
 ## Connections
 
-**Entities:** [[Microsoft]] · [[NVIDIA]]
+**Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Global AI Race]]
 **Canonical:** [[2026-07-14-nvidia-halves-its-authorized-asian-buyer-list-under-a-new-ai]]
 <!-- graph:end -->

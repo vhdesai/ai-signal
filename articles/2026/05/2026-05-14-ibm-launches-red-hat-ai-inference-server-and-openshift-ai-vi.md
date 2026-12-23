@@ -5,7 +5,7 @@ date: '2026-05-14'
 source: Yahoo Finance / IBM Newsroom
 url_original: https://finance.yahoo.com/sectors/technology/articles/ibms-advanced-ai-virtualization-offerings-162000258.html
 url_canonical: https://finance.yahoo.com/sectors/technology/articles/ibms-advanced-ai-virtualization-offerings-162000258.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: ba21ec8d8e50045ef00746f43c8c050100c824ece473ba067f928693ec669514

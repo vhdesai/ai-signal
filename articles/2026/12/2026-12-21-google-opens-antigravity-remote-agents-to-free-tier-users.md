@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr
 - 2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use
 - 2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav
+- 2026-12-21-google-brings-its-antigravity-coding-agent-app-to-android-an
 embedding_id: 2026-12-21-google-opens-antigravity-remote-agents-to-free-tier-users
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Google opened Antigravity’s Remote Agents, which run coding agents in Google-h
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-12-20-google-opens-antigravity-remote-agents-to-free-and-plus-user]] · [[2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr]] · [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use]] · [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]]
+**Related:** [[2026-12-20-google-opens-antigravity-remote-agents-to-free-and-plus-user]] · [[2026-12-20-developers-drift-from-grok-back-to-claude-inside-spacex-s-gr]] · [[2026-12-05-google-s-antigravity-coding-tool-passes-5-million-weekly-use]] · [[2026-12-06-google-s-gemini-4-revival-enterprise-adoption-grows-antigrav]] · [[2026-12-21-google-brings-its-antigravity-coding-agent-app-to-android-an]]
 <!-- graph:end -->

@@ -5,7 +5,7 @@ date: '2026-10-27'
 source: OpenAI
 url_original: https://openai.com/index/retell-ai/
 url_canonical: https://openai.com/index/retell-ai/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-28_151945_Inbox_Fw Daily AI News Digest – October
   28, 2026.md
 content_hash: 154e0ba89b66464ecd9f0d3fb54ae4273249c618bac0b4ce5cdd09b5946d371e

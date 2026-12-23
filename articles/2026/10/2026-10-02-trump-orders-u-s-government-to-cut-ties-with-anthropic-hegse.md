@@ -6,7 +6,7 @@ date: '2026-10-02'
 source: ABC News / Reuters / Qz
 url_original: https://abcnews.go.com/Politics/trump-cuts-anthropic-ties-hegseth-supply-chain
 url_canonical: https://abcnews.go.com/Politics/trump-cuts-anthropic-ties-hegseth-supply-chain
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: 6d609062872b3424af5cf7d9512a6d2c04e7883beb2e27c364a73e85c798289d

@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: iThinkDifferent
 url_original: https://www.ithinkdiff.com/john-ternus-siri-ai-not-passive-on-ai/
 url_canonical: https://www.ithinkdiff.com/john-ternus-siri-ai-not-passive-on-ai/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: 0b85c360b10651857ad21c35b40f10dd1673db7a1071b45e1709f82b751a68a9

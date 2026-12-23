@@ -5,7 +5,7 @@ date: '2026-05-15'
 source: Bloomberg
 url_original: https://www.bloomberg.com/news/articles/2026-05-15/openai-may-raise-more-money-as-compute-crunch-deepens-cfo-says
 url_canonical: https://www.bloomberg.com/news/articles/2026-05-15/openai-may-raise-more-money-as-compute-crunch-deepens-cfo-says
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: 4193f888bf36d2ffa8937179943ab212b289693f053a2c1a4365b51646be7ace

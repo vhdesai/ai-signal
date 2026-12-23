@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: Global South Opportunities / Stanford
 url_original: https://www.globalsouthopportunities.com/stanford-university-predoctoral-research-fellowships-2026/
 url_canonical: https://www.globalsouthopportunities.com/stanford-university-predoctoral-research-fellowships-2026/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: 5267186ae3caa9ae8d5c0e86b4b20219519b292fae5f2be11b8bb7d24fc1d748

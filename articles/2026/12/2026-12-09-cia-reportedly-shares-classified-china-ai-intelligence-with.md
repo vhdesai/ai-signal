@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: The Next Web
 url_original: https://thenextweb.com/news/cia-china-ai-intelligence-us-labs-gravely-concerned
 url_canonical: https://thenextweb.com/news/cia-china-ai-intelligence-us-labs-gravely-concerned
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 60d45f9242645ea046a6eb6d55cd62fba3ea0d1026e5d6ced5427d16cf25f03d

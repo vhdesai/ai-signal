@@ -5,7 +5,7 @@ date: '2026-10-18'
 source: Modern Ghana
 url_original: https://www.modernghana.com/news/1420000/openai-is-destroying-early-careers-mathematician.html
 url_canonical: https://www.modernghana.com/news/1420000/openai-is-destroying-early-careers-mathematician.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-18_122834_Inbox_ClawPilot - Daily AI News Digest
   - October 18, 2026.md
 content_hash: a102a2dec4939be5e6df31035425500c4cc1dedf89ad4698ee15bf5a320daf22

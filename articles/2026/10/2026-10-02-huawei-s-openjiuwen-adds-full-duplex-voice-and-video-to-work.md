@@ -6,7 +6,7 @@ date: '2026-10-02'
 source: Pandaily / Geopolitechs
 url_original: https://pandaily.com/huawei-openjiuwen-workswarm-ascend
 url_canonical: https://pandaily.com/huawei-openjiuwen-workswarm-ascend
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-02_064908_Inbox_ClawPilot - Daily AI News Digest
   – October 2, 2026.md
 content_hash: bce9addbea4245995e878f39189119d0d8ae78ae85be90234c00ab5bf607104e

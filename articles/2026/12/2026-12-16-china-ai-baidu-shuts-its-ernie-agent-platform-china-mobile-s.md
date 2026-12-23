@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: Caixin Global
 url_original: https://www.caixinglobal.com/2026-12-16/china-mobile-shortlists-huawei-partners-for-4-billion-ai-hardware-order-102516144.html
 url_canonical: https://www.caixinglobal.com/2026-12-16/china-mobile-shortlists-huawei-partners-for-4-billion-ai-hardware-order-102516144.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: e5de3c4c8779b06414dd0a1dbc52264d088c7b84112ce06df032aaf8d7031b62

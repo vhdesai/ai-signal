@@ -5,7 +5,7 @@ date: '2026-10-23'
 source: OpenAI Blog
 url_original: https://openai.com/index/scaling-storage-one-billion-users-part-two
 url_canonical: https://openai.com/index/scaling-storage-one-billion-users-part-two
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-24_064722_Inbox_ClawPilot - Daily AI News Digest
   - October 24, 2026.md
 content_hash: beac9a8d6873631d23b240720853297ee435b358fa6ddb4bf5e061f2b38d75a5

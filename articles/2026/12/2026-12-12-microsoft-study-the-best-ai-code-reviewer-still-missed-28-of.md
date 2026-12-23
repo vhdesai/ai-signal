@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: Benzinga
 url_original: https://www.msn.com/en-us/technology/artificial-intelligence/can-ai-be-trusted-to-catch-coding-bugs-microsoft-study-finds-the-best-tool-still-missed-28/ar-AA2jq2ha
 url_canonical: https://www.msn.com/en-us/technology/artificial-intelligence/can-ai-be-trusted-to-catch-coding-bugs-microsoft-study-finds-the-best-tool-still-missed-28/ar-AA2jq2ha
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: c9320d98844126b2379b6f15a298198f5c4a2a92218db5424bcdc7e2949087d7

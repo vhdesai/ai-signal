@@ -5,7 +5,7 @@ date: '2026-05-04'
 source: CNBC / Techmeme
 url_original: https://llm-stats.com/ai-news
 url_canonical: https://llm-stats.com/ai-news
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: 40fcabad31722913b0d94b16187d8c80c15fcbf55dfd17f506379dc182bd86f8
 normalized_title_hash: b9b836ffbab2830d

@@ -5,7 +5,7 @@ date: '2026-09-07'
 source: Reuters
 url_original: https://www.reuters.com/technology/openai-has-sent-eu-incident-report-hijacked-german-website-commission-says-2026-09-07/
 url_canonical: https://www.reuters.com/technology/openai-has-sent-eu-incident-report-hijacked-german-website-commission-says-2026-09-07/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-07_064921_Inbox_ClawPilot - Daily AI News Digest
   - September 7, 2026.md
 content_hash: 1fa1124c607a0e6364aa3df13e10b3ef17e7ca4226adea7a83077f2629786121

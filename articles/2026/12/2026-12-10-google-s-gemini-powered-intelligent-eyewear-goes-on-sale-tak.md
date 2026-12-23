@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: CNN
 url_original: https://www.cnn.com/2026/12/10/tech/googles-ai-smart-glasses
 url_canonical: https://www.cnn.com/2026/12/10/tech/googles-ai-smart-glasses
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 535e23a32f2201090b878b5349e7746dba1eb4747044b7a717c7e74cc19e1d55

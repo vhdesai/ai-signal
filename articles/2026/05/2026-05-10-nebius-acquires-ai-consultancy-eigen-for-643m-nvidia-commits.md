@@ -6,7 +6,7 @@ date: '2026-05-10'
 source: 🔗 Yahoo Finance / Simply Wall St  · 🏢 Nebius / Eigen / NVIDIA
 url_original: https://finance.yahoo.com/markets/stocks/articles/nebius-group-recasts-ai-future-080857365.html
 url_canonical: https://finance.yahoo.com/markets/stocks/articles/nebius-group-recasts-ai-future-080857365.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: afa0ed9e9d8c22035131847a8fa87452054153635a6a327a881f50b043b425c9

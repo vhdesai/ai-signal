@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: Nextgov/FCW
 url_original: https://www.nextgov.com/artificial-intelligence/2026/12/lawmakers-signal-aim-greater-frontier-ai-model-evaluation-funding-next-year/417878/
 url_canonical: https://www.nextgov.com/artificial-intelligence/2026/12/lawmakers-signal-aim-greater-frontier-ai-model-evaluation-funding-next-year/417878/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: dda6be0164017fe316aa6254d0fde57eedfed316e4212aff6fb0b843c4e81db1

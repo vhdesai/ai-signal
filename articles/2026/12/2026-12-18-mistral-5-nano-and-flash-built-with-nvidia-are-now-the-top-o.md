@@ -6,7 +6,7 @@ date: '2026-12-18'
 source: The Decoder
 url_original: https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/
 url_canonical: https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-18_065008_Inbox_ClawPilot - Daily AI News Digest
   - December 18, 2026.md
 content_hash: 5c31b1400bcba6a21048bd55c6405b9de2346a1de16d29e0569a1ad34409c392

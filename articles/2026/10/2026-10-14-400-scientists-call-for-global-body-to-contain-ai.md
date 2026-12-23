@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Technology.org
 url_original: https://www.technology.org/2026/10/14/400-scientists-call-for-global-body-to-contain-ai/
 url_canonical: https://www.technology.org/2026/10/14/400-scientists-call-for-global-body-to-contain-ai/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: cb64ec0c983e652cdb31693e143c2675c0db3ec72d8368bf2ee33c52ddf1ed50

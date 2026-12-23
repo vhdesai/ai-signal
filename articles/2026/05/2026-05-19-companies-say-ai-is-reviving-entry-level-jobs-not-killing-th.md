@@ -5,7 +5,7 @@ date: '2026-05-19'
 source: The Wall Street Journal · Read article
 url_original: https://www.wsj.com/lifestyle/careers/ai-entry-level-jobs-graduates-595cee28
 url_canonical: https://www.wsj.com/lifestyle/careers/ai-entry-level-jobs-graduates-595cee28
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 2cf53ccd362a555e3f26cae311ce6dd89219fbe1040b360124d7d5ac5871ec3a

@@ -5,7 +5,7 @@ date: '2026-12-08'
 source: Startup Fortune
 url_original: https://startupfortune.com/alibabas-happywan-makes-45-second-ai-videos-in-one-pass-but-keeps-its-weights-closed/
 url_canonical: https://startupfortune.com/alibabas-happywan-makes-45-second-ai-videos-in-one-pass-but-keeps-its-weights-closed/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: bab07ffcc43034ee32c0719dd9483492e93a7b2325564afb0c08a1b3ca512b3a

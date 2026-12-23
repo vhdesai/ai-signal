@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: Business Insider
 url_original: https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12
 url_canonical: https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: a4f36d70c096ae95af0934bac00a11690625d11e8a921e3215b2e49ea047beae

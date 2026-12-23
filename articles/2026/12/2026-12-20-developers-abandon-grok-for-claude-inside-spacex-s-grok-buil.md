@@ -5,7 +5,7 @@ date: '2026-12-20'
 source: AI Weekly
 url_original: https://aiweekly.co/alerts/groks-share-in-grok-build-falls-to-19-as-devs-pick-claude
 url_canonical: https://aiweekly.co/alerts/groks-share-in-grok-build-falls-to-19-as-devs-pick-claude
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-21_064910_Inbox_ClawPilot - Daily AI News Digest
   - December 21, 2026.md
 content_hash: 53579b1bd902f5ca3742189b8337f05ea9a3370b8132015895aa0e355e0f1d30

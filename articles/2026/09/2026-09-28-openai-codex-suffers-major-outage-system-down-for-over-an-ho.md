@@ -5,7 +5,7 @@ date: '2026-09-28'
 source: KuCoin
 url_original: https://www.kucoin.com/news/openai-codex-outage-2026-09-28
 url_canonical: https://www.kucoin.com/news/openai-codex-outage-2026-09-28
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-28_064919_Inbox_ClawPilot - Daily AI News Digest
   – September 28, 2026.md
 content_hash: 910fa5e7eb5f1949c5ac88547a5664c9be6e496193e736dd1a23f4ab7662a7cf

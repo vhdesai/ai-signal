@@ -6,7 +6,7 @@ date: '2026-05-14'
 source: TechCrunch
 url_original: https://techcrunch.com/
 url_canonical: https://techcrunch.com/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: ffa97a13b2adb5d810959522c780c643eb61ba589dede0a7dd19f88c88647a2e

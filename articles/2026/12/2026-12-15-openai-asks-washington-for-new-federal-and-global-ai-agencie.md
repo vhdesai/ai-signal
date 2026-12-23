@@ -6,7 +6,7 @@ date: '2026-12-15'
 source: Axios via Yahoo/Newsmax
 url_original: https://www.yahoo.com/news/politics/articles/openai-chiefs-pitch-federal-ai-120617908.html
 url_canonical: https://www.yahoo.com/news/politics/articles/openai-chiefs-pitch-federal-ai-120617908.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 0d221213509a9d2a97842c9306f655325a28ff6fd6de354fe76f31e8cad98d1c

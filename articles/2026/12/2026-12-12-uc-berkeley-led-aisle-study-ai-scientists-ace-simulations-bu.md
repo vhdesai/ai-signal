@@ -6,7 +6,7 @@ date: '2026-12-12'
 source: Crypto Briefing
 url_original: https://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/
 url_canonical: https://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: c61f5823316310a5690d232078b8c43d7b99a73ae6dec9d8e1048ebe899afce7

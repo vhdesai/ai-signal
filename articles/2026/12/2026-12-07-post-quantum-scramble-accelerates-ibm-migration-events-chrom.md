@@ -6,7 +6,7 @@ date: '2026-12-07'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/ibm-accelerates-efforts-help-businesses-120000028.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/ibm-accelerates-efforts-help-businesses-120000028.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 3d74df5dac69ba3ce8918e2a65de54057d0646e5b9f4f9b7a1b5e9437c953aea
@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-12-18-microsoft-moves-its-post-quantum-encryption-deadline-for-cri
 - 2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat
 - 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
-- 2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan
+- 2026-12-21-meta-sets-end-2027-deadline-for-post-quantum-migration-citin
 embedding_id: 2026-12-07-post-quantum-scramble-accelerates-ibm-migration-events-chrom
 event_name: ''
 ---
@@ -42,5 +42,5 @@ IBM announced a new event series to help enterprises and governments speed their
 
 **Entities:** [[Google]] · [[IBM]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]]
-**Related:** [[2026-12-18-microsoft-pulls-its-post-quantum-cryptography-deadline-forwa]] · [[2026-12-18-microsoft-moves-its-post-quantum-encryption-deadline-for-cri]] · [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-01-anthropic-publishes-its-ai-found-quantum-attack-on-post-quan]]
+**Related:** [[2026-12-18-microsoft-pulls-its-post-quantum-cryptography-deadline-forwa]] · [[2026-12-18-microsoft-moves-its-post-quantum-encryption-deadline-for-cri]] · [[2026-12-03-nsa-and-eight-tech-giants-urge-immediate-post-quantum-migrat]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-21-meta-sets-end-2027-deadline-for-post-quantum-migration-citin]]
 <!-- graph:end -->

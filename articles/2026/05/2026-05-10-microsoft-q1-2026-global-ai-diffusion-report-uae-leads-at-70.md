@@ -6,7 +6,7 @@ date: '2026-05-10'
 source: 🔗 Microsoft / Multiple outlets  · 🏢 Microsoft
 url_original: https://www.microsoft.com/
 url_canonical: https://www.microsoft.com/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-11_071130_Inbox_Daily AI News Digest – May 11,
   2026.md
 content_hash: 4c8e3fe2c453948ae7c0e48350b7c601fda86dae62dcf979dc31b5d5cf6f1fa5

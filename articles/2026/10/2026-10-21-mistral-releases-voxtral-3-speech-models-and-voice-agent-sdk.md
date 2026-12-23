@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-mistral-releases-the-voxtral-3-1-audio-model-family-in-publi
 - 2026-03-28-mistral-released-voxtral-tts-an-open-source-text-to-speech-m
 - 2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open
 - 2026-05-27-mistral-ships-medium-3-5-and-codestral-25-08-pushes-vibe-cod
-- 2026-11-30-mistral-releases-clipstral-for-shared-image-video-and-text-r
 embedding_id: 2026-10-21-mistral-releases-voxtral-3-speech-models-and-voice-agent-sdk
 event_name: ''
 ---
@@ -38,5 +38,5 @@ MarkTechPost reports Mistral launched Voxtral 3 with transcription, text-to-spee
 
 **Entities:** [[Mistral]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-03-28-mistral-released-voxtral-tts-an-open-source-text-to-speech-m]] · [[2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open]] · [[2026-05-27-mistral-ships-medium-3-5-and-codestral-25-08-pushes-vibe-cod]] · [[2026-11-30-mistral-releases-clipstral-for-shared-image-video-and-text-r]]
+**Related:** [[2026-12-21-mistral-releases-the-voxtral-3-1-audio-model-family-in-publi]] · [[2026-03-28-mistral-released-voxtral-tts-an-open-source-text-to-speech-m]] · [[2026-12-01-mistral-details-voxtral-transcribe-3-speech-models-and-open]] · [[2026-05-27-mistral-ships-medium-3-5-and-codestral-25-08-pushes-vibe-cod]]
 <!-- graph:end -->

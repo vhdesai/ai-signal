@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: Root Nation
 url_original: https://root-nation.com/en/news-en/it-news-en/en-uc-berkeley-professor-valency/
 url_canonical: https://root-nation.com/en/news-en/it-news-en/en-uc-berkeley-professor-valency/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 3e792307b873c0928bc3d5f8c5d4c84dafbb1e50bf4353157586d44370b0088b

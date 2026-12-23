@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Google / Unite.AI
 url_original: https://blog.google/outreach-initiatives/google-org/17-organizations-using-ai-to-accelerate-scientific-breakthroughs/
 url_canonical: https://blog.google/outreach-initiatives/google-org/17-organizations-using-ai-to-accelerate-scientific-breakthroughs/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: 016800795378f983bbb486e9c47c71f881616e71fa400dd213d77bbb3d5cfb3c

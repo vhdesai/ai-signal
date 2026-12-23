@@ -5,7 +5,7 @@ date: '2026-09-26'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/09/26/meta-connect-smart-glasses-everywhere/
 url_canonical: https://techcrunch.com/2026/09/26/meta-connect-smart-glasses-everywhere/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-26_064845_Inbox_ClawPilot - Daily AI News Digest
   - September 26, 2026.md
 content_hash: fbf9bd31ba41356b26b8ecd9b0e229686804bccc0cffe6fe58d0281ccf634c98

@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/irregular-raises-200m-more-tripling-140000009.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/irregular-raises-200m-more-tripling-140000009.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: e4274948aaa261be2f52f72573788f7c47880f8fcf40f2406322205f2771e6b3

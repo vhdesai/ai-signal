@@ -6,7 +6,7 @@ date: '2026-12-07'
 source: The Next Web
 url_original: https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits
 url_canonical: https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 34b3fdbbbb1a9044cc8abc927dbd005c363a9cbc0dd8f6ef80c1eeb6dbc1e553

@@ -5,7 +5,7 @@ date: '2026-09-07'
 source: Photonics Spectra
 url_original: https://www.photonics.com/Articles/Stanford_Researchers_Boost_AI_Memory_Capacity/a71300
 url_canonical: https://www.photonics.com/Articles/Stanford_Researchers_Boost_AI_Memory_Capacity/a71300
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-07_064921_Inbox_ClawPilot - Daily AI News Digest
   - September 7, 2026.md
 content_hash: 59a611a4e1e41120b759c2cd657981e01dfe6407b7408c3104c7b14b65553ce0

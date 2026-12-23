@@ -5,7 +5,7 @@ date: '2026-10-28'
 source: MIT News
 url_original: https://news.mit.edu/2026/making-machines-that-can-listen-paris-smaragdis-1028
 url_canonical: https://news.mit.edu/2026/making-machines-that-can-listen-paris-smaragdis-1028
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-28_151945_Inbox_Fw Daily AI News Digest – October
   28, 2026.md
 content_hash: d20be1accd4c6985d2208cf9a025f31eb2a77ef2bdfaab1bf650698561146dc2

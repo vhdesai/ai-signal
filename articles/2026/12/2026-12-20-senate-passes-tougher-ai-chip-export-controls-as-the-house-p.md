@@ -25,7 +25,7 @@ canonical_article_id: 2026-12-20-senate-passes-ai-chip-export-control-package-ho
 related_article_ids:
 - 2026-12-20-senate-passes-tougher-ai-chip-export-controls-the-house-vote
 - 2026-12-20-house-may-vote-today-on-the-senate-s-chip-export-package-as
-- 2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim
+- 2026-12-21-house-passes-chip-export-control-package-331-0-sending-it-to
 embedding_id: 2026-12-20-senate-passes-tougher-ai-chip-export-controls-as-the-house-p
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Senate on Sunday approved legislation to further restrict China's access to 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
 **Canonical:** [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe]]
-**Related:** [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-the-house-vote]] · [[2026-12-20-house-may-vote-today-on-the-senate-s-chip-export-package-as]] · [[2026-12-14-chip-export-pressure-builds-before-lutnick-s-thursday-testim]]
+**Related:** [[2026-12-20-senate-passes-tougher-ai-chip-export-controls-the-house-vote]] · [[2026-12-20-house-may-vote-today-on-the-senate-s-chip-export-package-as]] · [[2026-12-21-house-passes-chip-export-control-package-331-0-sending-it-to]]
 <!-- graph:end -->

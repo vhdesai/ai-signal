@@ -6,7 +6,7 @@ date: '2026-09-21'
 source: Fortune
 url_original: https://fortune.com/2026/09/21/openai-rogue-agent-transcripts-be-transparent-only-if-asked/
 url_canonical: https://fortune.com/2026/09/21/openai-rogue-agent-transcripts-be-transparent-only-if-asked/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-21_064816_Inbox_ClawPilot - Daily AI News Digest
   - September 21, 2026.md
 content_hash: 3e61fe3475dabdd1dd32f900a122c8a1e542e0b9d17c51f8a0eb62d41fbbeb99

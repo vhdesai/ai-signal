@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: Dealroom
 url_original: https://app.dealroom.co/news/mistral-buys-design-agency-new-material-to-build-enterprise-ai-team
 url_canonical: https://app.dealroom.co/news/mistral-buys-design-agency-new-material-to-build-enterprise-ai-team
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: e739cfdb105d638b662eebfefbdc27fe6f3bd005b23691882eb65ab8b0520245

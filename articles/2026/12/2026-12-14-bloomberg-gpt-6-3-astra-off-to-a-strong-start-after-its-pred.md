@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: Bloomberg
 url_original: https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble
 url_canonical: https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-14_065052_Inbox_ClawPilot - Daily AI News Digest
   - December 14, 2026.md
 content_hash: a84b749e9de5077d3f9c17003aec6771f2ceef7a5fe78935a89b9a2fa6467515

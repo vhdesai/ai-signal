@@ -6,7 +6,7 @@ date: '2026-12-07'
 source: The Next Web
 url_original: https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash
 url_canonical: https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: 6bff9308dab58951e55052965863c9438aa447b04b557ee4e21c74b9e7c93a75

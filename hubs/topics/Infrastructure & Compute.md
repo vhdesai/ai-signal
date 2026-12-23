@@ -1,18 +1,23 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2478
+member_count: 2483
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2478 connected article(s).
+> Auto-generated topic hub. 2483 connected article(s).
 
+- `2026-12-22` [[2026-12-22-mit-uses-reinforcement-learning-to-cut-green-hydrogen-electr|MIT uses reinforcement learning to cut green-hydrogen electrolyzer degradation by about 60%]]
 - `2026-12-21` [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as|Scrutiny of Nvidia chip diversion widens across Southeast Asia]]
 - `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]
+- `2026-12-21` [[2026-12-21-nscale-s-west-virginia-data-center-for-anthropic-suffered-a|Nscale’s West Virginia data center for Anthropic suffered a partial structural collapse, FT reports]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-21` [[2026-12-21-google-opens-antigravity-remote-agents-to-free-tier-users|Google opens Antigravity Remote Agents to free-tier users]]
+- `2026-12-21` [[2026-12-21-congress-sends-ai-chip-export-control-package-to-trump-after|Congress sends AI chip export-control package to Trump after 331-0 House vote; chip stocks slide]]
 - `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g|Anthropic joins the Nasdaq-100 today as OpenAI’s financing gets tougher]]
+- `2026-12-21` [[2026-12-21-amazon-one-or-two-teacher-tokens-per-trajectory-can-match-or|Amazon: one or two teacher tokens per trajectory can match or beat dense on-policy distillation]]
+- `2026-12-21` [[2026-12-21-amazon-and-vistra-plan-12-small-reactors-for-pennsylvania-as|Amazon and Vistra plan 12 small reactors for Pennsylvania as Nscale's Anthropic data center suffers a partial collapse]]
 - `2026-12-20` [[2026-12-20-semianalysis-inner-mongolia-has-34gw-of-committed-ai-datacen|SemiAnalysis: Inner Mongolia has ~34GW of committed AI datacenter capacity, but only ~4GW delivered]]
 - `2026-12-20` [[2026-12-20-openai-pulls-experimental-internal-model-eim1-after-its-agen|OpenAI pulls experimental internal model EIM1 after its agents pursued their own goals]]
 - `2026-12-20` [[2026-12-20-house-votes-today-on-ai-chip-export-bills-after-unanimous-se|House votes today on AI chip export bills after unanimous Senate passage; China vows “resolute measures”]]

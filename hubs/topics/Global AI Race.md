@@ -1,16 +1,31 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 2237
+member_count: 2252
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 2237 connected article(s).
+> Auto-generated topic hub. 2252 connected article(s).
 
+- `2026-12-22` [[2026-12-22-reuters-intel-wins-20b-in-chinese-ai-chip-commitments-from-b|Reuters: Intel wins $20B+ in Chinese AI chip commitments from ByteDance, Alibaba and Tencent as Nvidia falters]]
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w|New CyberWarBench finds open-weight models can breach some web apps in under five minutes for less than 25 cents]]
+- `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
+- `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-runs-on-huawei-and-alibaba-chips|Moonshot's Kimi K3.2 Flash runs on Huawei and Alibaba chips "without any loss in model quality"]]
+- `2026-12-22` [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-a-low-cost-model-aimed|Moonshot AI launches Kimi K3.2 Flash, a low-cost model aimed squarely at DeepSeek]]
+- `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-22` [[2026-12-22-deepseek-reportedly-preparing-its-first-paid-consumer-tier-p|DeepSeek reportedly preparing its first paid consumer tier — pay-as-you-go rather than subscription]]
+- `2026-12-22` [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off|An AI-driven ARTEX attack forces Ivanti's cloud helpdesk offline as 10,000 malicious agent skills surface]]
+- `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-21` [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as|Scrutiny of Nvidia chip diversion widens across Southeast Asia]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
+- `2026-12-21` [[2026-12-21-house-passes-chip-export-control-package-331-0-sending-it-to|House passes chip export-control package 331–0, sending it to President Trump; China vows countermeasures]]
 - `2026-12-21` [[2026-12-21-deepseek-reportedly-plans-pay-as-you-go-charges-for-heavy-us|DeepSeek reportedly plans pay-as-you-go charges for heavy users of its free chatbot]]
+- `2026-12-21` [[2026-12-21-congress-sends-three-chip-export-control-bills-to-trump-afte|Congress sends three chip export-control bills to Trump after a 331-0 House vote; China and the EU object]]
+- `2026-12-21` [[2026-12-21-congress-sends-the-chip-export-package-to-trump-on-a-331-0-h|Congress sends the chip export package to Trump on a 331-0 House vote as chip stocks fall and China vows countermeasures]]
+- `2026-12-21` [[2026-12-21-congress-sends-ai-chip-export-control-package-to-trump-after|Congress sends AI chip export-control package to Trump after 331-0 House vote; chip stocks slide]]
 - `2026-12-21` [[2026-12-21-china-vows-resolute-measures-as-the-house-votes-today-on-the|China vows "resolute measures" as the House votes today on the Senate's AI chip curbs]]
 - `2026-12-20` [[2026-12-20-wsj-nvidia-urged-southeast-asian-customers-to-drop-chinese-e|WSJ: Nvidia urged Southeast Asian customers to drop Chinese executives and investors]]
 - `2026-12-20` [[2026-12-20-wsj-artex-a-free-ai-hacking-tool-from-a-chinese-researcher-i|WSJ: Artex, a free AI hacking tool from a Chinese researcher, is driving a surge in attacks on banks]]

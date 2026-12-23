@@ -5,7 +5,7 @@ date: '2026-05-09'
 source: LinkedIn Pulse / Sentosa Exponential
 url_original: https://www.linkedin.com/pulse/biggest-tech-ipo-2026-why-wall-street-hhjhe/
 url_canonical: https://www.linkedin.com/pulse/biggest-tech-ipo-2026-why-wall-street-hhjhe/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-10_071033_Inbox_Daily AI News Digest – May 10,
   2026.md
 content_hash: 4138e79a67cb6b52e6575869dab6468178d72f711981da883024e13ff21274f4

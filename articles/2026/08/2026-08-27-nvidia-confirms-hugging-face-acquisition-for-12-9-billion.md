@@ -13,7 +13,6 @@ normalized_title_hash: a44fdca653f86b48
 canonical_url_hash: ''
 tags: []
 entities:
-- Microsoft
 - NVIDIA
 themes:
 - datacenter-infrastructure
@@ -38,7 +37,7 @@ Nvidia acquires the repository hosting 1M+ open-source AI models. Follow-on cove
 <!-- graph:start -->
 ## Connections
 
-**Entities:** [[Microsoft]] · [[NVIDIA]]
+**Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[M&A Activity]]
 **Canonical:** [[2026-08-27-nvidia-agrees-to-buy-hugging-face-for-a-reported-12-9-billio]]
 **Related:** [[2026-09-04-nvidia-agrees-to-buy-hugging-face-taking-control-of-a-key-op]] · [[2026-09-04-nvidia-agrees-to-buy-hugging-face-for-12-93b-taking-control]] · [[2026-09-03-nvidia-agrees-to-acquire-hugging-face-for-nearly-13-billion]]

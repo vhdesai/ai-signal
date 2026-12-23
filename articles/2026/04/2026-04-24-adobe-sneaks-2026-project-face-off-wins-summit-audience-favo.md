@@ -5,7 +5,7 @@ date: '2026-04-24'
 source: The Letter Two
 url_original: https://thelettertwo.com/2026/04/24/ai-economy-adobe-sneaks-2026-ai-prototypes-marketers/
 url_canonical: https://thelettertwo.com/2026/04/24/ai-economy-adobe-sneaks-2026-ai-prototypes-marketers/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-04_081038_Inbox_Daily AI News Digest – May 4, 2026.md
 content_hash: b42ec3abe1e2733c05f94fdc2c9681b4c9fb03f5a5d9e876a850ec8054182432
 normalized_title_hash: e4c5f34e355f4503

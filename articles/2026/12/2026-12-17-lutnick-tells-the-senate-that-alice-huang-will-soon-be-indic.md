@@ -6,7 +6,7 @@ date: '2026-12-17'
 source: AP via KCCI
 url_original: https://www.kcci.com/article/commerce-secretary-lutnick-testimony-senate-nvidia/74731215
 url_canonical: https://www.kcci.com/article/commerce-secretary-lutnick-testimony-senate-nvidia/74731215
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 83e9dcea44c3020782b717946488f0e1b8339ebd345a3570f9a826b49a145a9b

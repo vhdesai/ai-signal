@@ -6,7 +6,7 @@ date: '2026-09-27'
 source: The Times of India / Cornell
 url_original: https://timesofindia.indiatimes.com/education/news/cornell-ai-public-trust-universities-report
 url_canonical: https://timesofindia.indiatimes.com/education/news/cornell-ai-public-trust-universities-report
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: 9fe3993a801089a2799335566697e78d79ca1742f2a3b861033630cd0105501c

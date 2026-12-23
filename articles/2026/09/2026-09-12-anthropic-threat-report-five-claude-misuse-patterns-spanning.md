@@ -6,7 +6,7 @@ date: '2026-09-12'
 source: Axios
 url_original: https://www.axios.com/2026/09/12/anthropic-report-claude-exploited-war-spying-repression
 url_canonical: https://www.axios.com/2026/09/12/anthropic-report-claude-exploited-war-spying-repression
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-12_064812_Inbox_ClawPilot - Daily AI News Digest
   - September 12, 2026.md
 content_hash: 750de19dae5bc3b55d8de7b28dfa2663ddc0ffac1f0fc506e08468a44bc97ba7

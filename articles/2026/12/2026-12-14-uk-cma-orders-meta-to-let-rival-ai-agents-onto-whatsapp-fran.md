@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: Engadget
 url_original: https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/
 url_canonical: https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 44ab142067d392b6623f63f2af180780bd5a6199daead32f493614a76f4c94a4

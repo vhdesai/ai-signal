@@ -5,7 +5,7 @@ date: '2026-10-10'
 source: CyberSecurityNews
 url_original: https://cybersecuritynews.com/rea-tool-connects-claude-code-cursor-ghidra-ida-pro/
 url_canonical: https://cybersecuritynews.com/rea-tool-connects-claude-code-cursor-ghidra-ida-pro/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-10_064751_Inbox_ClawPilot - Daily AI News Digest
   - October 10, 2026.md
 content_hash: 1456c3b4d9ce0f28193190618fd96fb9a04ec82db4f7352e4dfa9548c2275fe5

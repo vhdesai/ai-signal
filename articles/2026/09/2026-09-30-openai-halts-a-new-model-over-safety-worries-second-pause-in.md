@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: WSJ
 url_original: https://www.wsj.com/tech/ai/openai-halts-new-model-safety
 url_canonical: https://www.wsj.com/tech/ai/openai-halts-new-model-safety
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: f72128de113c93112d63d4b0fbdfda7a79234932d00cc7c97f31ba7113748412

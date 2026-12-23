@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: International Business Times
 url_original: https://www.ibtimes.com/chinese-military-sought-nvidia-ai-chips-3810942
 url_canonical: https://www.ibtimes.com/chinese-military-sought-nvidia-ai-chips-3810942
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 9a927645555e1a1331c28d938bc47b8fb04aa746e68cf16833c15f807c98a153

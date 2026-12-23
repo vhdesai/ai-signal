@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/
 url_canonical: https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: cc03c7f6f9538041a219d27c5718b4ba254db91fa3b9844af9df7aadcb8768b4

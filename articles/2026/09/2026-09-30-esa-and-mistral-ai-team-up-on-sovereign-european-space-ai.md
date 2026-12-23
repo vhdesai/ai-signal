@@ -5,7 +5,7 @@ date: '2026-09-30'
 source: Quantum Zeitgeist / The Next Web
 url_original: https://quantumzeitgeist.com/esa-mistral-european-space-tech
 url_canonical: https://quantumzeitgeist.com/esa-mistral-european-space-tech
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: 24bcaf74b1e7ba5bdfb533e794e9d8e34cc9d9ca5b905b3faeebc1c805d12f55

@@ -5,7 +5,7 @@ date: '2026-12-19'
 source: The Decoder
 url_original: https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/
 url_canonical: https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-19_065018_Inbox_ClawPilot - Daily AI News Digest
   - December 19, 2026.md
 content_hash: c98d81a94e5f0d210f4a9c89ec79ded9577e91a1633650f75229b256ebfda32a

@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: International Business Times
 url_original: https://www.ibtimes.com/ai-neuralese-communication-human-oversight-concerns-3810665
 url_canonical: https://www.ibtimes.com/ai-neuralese-communication-human-oversight-concerns-3810665
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 1c47754b05bf2fae5553dbbce16f5db7d69ed528368acf51d72959b7baf05185

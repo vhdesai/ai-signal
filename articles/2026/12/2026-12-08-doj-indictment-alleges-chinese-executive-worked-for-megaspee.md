@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: The Verge
 url_original: https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
 url_canonical: https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 1c80f0ba94d63d5eddb436074f04af7cf5aecb6f1f8260c1479f617def83bfb5

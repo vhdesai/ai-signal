@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: Investing.com via Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/cerebras-shares-jump-8-susquehanna-143617499.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/cerebras-shares-jump-8-susquehanna-143617499.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 03d8fc2518875e797c39030d2fb644ae0cd93713ca0f731e4caf877ac82507b2

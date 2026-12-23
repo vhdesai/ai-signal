@@ -6,7 +6,7 @@ date: '2026-09-30'
 source: VentureBeat
 url_original: https://venturebeat.com/ai/zoominfo-acquires-doubleoai-agents-gtm
 url_canonical: https://venturebeat.com/ai/zoominfo-acquires-doubleoai-agents-gtm
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: eff7178f65de2b74c5517fba179334b1e8a008f17ae7af60139275e2d3db170b

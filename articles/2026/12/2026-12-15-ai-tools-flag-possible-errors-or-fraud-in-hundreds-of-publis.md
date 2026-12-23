@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: The New York Times
 url_original: https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html
 url_canonical: https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-15_065403_Inbox_ClawPilot - Daily AI News Digest
   - December 15, 2026.md
 content_hash: 3dde070899f28fa76c312846c447e47d20377909d027b68c5231227331a16156

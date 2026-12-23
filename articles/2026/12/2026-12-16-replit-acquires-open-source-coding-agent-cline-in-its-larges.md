@@ -5,7 +5,7 @@ date: '2026-12-16'
 source: Unite.AI
 url_original: https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/
 url_canonical: https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-17_065124_Inbox_ClawPilot - Daily AI News Digest
   - December 17, 2026.md
 content_hash: 43e8ebb7f8139efd5db70a251852471bdef46809b88544698f5f317e05e59b61

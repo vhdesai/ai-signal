@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-10-17-anthropic-report-says-ai-heavy-workflows-are-changing-hiring
 - 2026-06-26-anthropic-says-it-no-longer-hires-junior-engineers-warns-of
 - 2026-10-17-anthropic-reports-a-shift-in-hiring-and-coordination-demands
-- 2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs
+- 2026-12-21-anthropic-reports-a-14-day-speed-limit-on-its-new-model-and
 embedding_id: 2026-10-18-anthropic-says-junior-hiring-has-fallen-as-ai-agents-log-6x
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Anthropic says junior roles among new technical hires fell from 27% to 9% since 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-17-anthropic-report-says-ai-heavy-workflows-are-changing-hiring]] · [[2026-06-26-anthropic-says-it-no-longer-hires-junior-engineers-warns-of]] · [[2026-10-17-anthropic-reports-a-shift-in-hiring-and-coordination-demands]] · [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]]
+**Related:** [[2026-10-17-anthropic-report-says-ai-heavy-workflows-are-changing-hiring]] · [[2026-06-26-anthropic-says-it-no-longer-hires-junior-engineers-warns-of]] · [[2026-10-17-anthropic-reports-a-shift-in-hiring-and-coordination-demands]] · [[2026-12-21-anthropic-reports-a-14-day-speed-limit-on-its-new-model-and]]
 <!-- graph:end -->

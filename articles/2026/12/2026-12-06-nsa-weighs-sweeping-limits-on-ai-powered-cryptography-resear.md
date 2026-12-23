@@ -5,7 +5,7 @@ date: '2026-12-06'
 source: Reuters
 url_original: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
 url_canonical: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 740f9c5137e281420548380878f0b9551e42018662270f7c2f3f364b804b9dc1

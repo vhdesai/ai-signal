@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: Unite.AI
 url_original: https://www.unite.ai/openai-plans-binary-scanning-service-to-find-and-fix-device-flaws/
 url_canonical: https://www.unite.ai/openai-plans-binary-scanning-service-to-find-and-fix-device-flaws/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: b338860d91ee725fa09becead0e4bfc60db931a2217c837fc99ee9e6bfddc03a
@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-openai-s-gpt-6-2-cyber-can-find-and-patch-flaws-in-compiled
+- 2026-12-21-openai-launches-gpt-6-2-cyber-for-exploit-discovery-and-patc
 - 2026-06-23-openai-launches-gpt-5-5-cyber-and-patch-the-planet-bug-bount
-- 2026-11-05-openai-releases-gpt-6-cyber-to-vetted-customers-under-a-crit
-- 2026-08-11-openai-ships-gpt-5-6-cyber-behind-a-vetted-daybreak-red-tier
-- 2026-06-22-openai-launches-gpt-5-5-cyber-and-patch-the-planet-initiativ
+- 2026-12-21-openai-introduces-gpt-6-2-cyber-for-vetted-security-customer
 embedding_id: 2026-12-08-openai-plans-a-paid-binary-scanning-service-to-find-and-fix
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI said it plans to offer companies a service that uses GPT-6.2 Cyber to fin
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-06-23-openai-launches-gpt-5-5-cyber-and-patch-the-planet-bug-bount]] · [[2026-11-05-openai-releases-gpt-6-cyber-to-vetted-customers-under-a-crit]] · [[2026-08-11-openai-ships-gpt-5-6-cyber-behind-a-vetted-daybreak-red-tier]] · [[2026-06-22-openai-launches-gpt-5-5-cyber-and-patch-the-planet-initiativ]]
+**Related:** [[2026-12-22-openai-s-gpt-6-2-cyber-can-find-and-patch-flaws-in-compiled]] · [[2026-12-21-openai-launches-gpt-6-2-cyber-for-exploit-discovery-and-patc]] · [[2026-06-23-openai-launches-gpt-5-5-cyber-and-patch-the-planet-bug-bount]] · [[2026-12-21-openai-introduces-gpt-6-2-cyber-for-vetted-security-customer]]
 <!-- graph:end -->

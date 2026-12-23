@@ -6,7 +6,7 @@ date: '2026-09-30'
 source: Morningstar / CoreWeave
 url_original: https://www.morningstar.com/news/pr-newswire/20260930/coreweave-vera-rubin-nvl72-production-cognition
 url_canonical: https://www.morningstar.com/news/pr-newswire/20260930/coreweave-vera-rubin-nvl72-production-cognition
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-30_065011_Inbox_ClawPilot - Daily AI News Digest
   – September 30, 2026.md
 content_hash: fcf9a6f9eed0aba25967ed18d8e26b86cc5514e0c0bbbd63f23a6c9ce1c19660

@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: Axios / Dealroom / Gulf Business
 url_original: https://www.axios.com/2026/10/01/google-gemini-4-argon-release
 url_canonical: https://www.axios.com/2026/10/01/google-gemini-4-argon-release
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 320a9c285a6138542a267800d76f6b8212900a5f2e1a5abc164b562905e648ae

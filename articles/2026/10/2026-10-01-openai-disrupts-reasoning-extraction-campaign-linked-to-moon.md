@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: The Hacker News
 url_original: https://thehackernews.com/2026/10/openai-disrupts-reasoning-extraction-moonshot.html
 url_canonical: https://thehackernews.com/2026/10/openai-disrupts-reasoning-extraction-moonshot.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 4627b87507f9dd5507017663856dc6977e5bca8efa48a0f855f107251a2ea6e5

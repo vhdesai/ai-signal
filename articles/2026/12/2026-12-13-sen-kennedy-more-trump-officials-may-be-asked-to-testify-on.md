@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: NBC News
 url_original: https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201
 url_canonical: https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: 227a4e3dff0ee36be8219c86babda3b13af666887dd55dcbb824811d3665ce73

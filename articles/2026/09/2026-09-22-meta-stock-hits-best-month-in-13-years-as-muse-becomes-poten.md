@@ -6,7 +6,7 @@ date: '2026-09-22'
 source: MarketWatch
 url_original: https://www.marketwatch.com/story/meta-stock-best-month-13-years-muse-ai
 url_canonical: https://www.marketwatch.com/story/meta-stock-best-month-13-years-muse-ai
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-22_064820_Inbox_ClawPilot - Daily AI News Digest
   - September 22, 2026.md
 content_hash: 8bc934a0c4d8a24767a14a3cac64c199814c21b5ba2c06fb813182ea1ee99087

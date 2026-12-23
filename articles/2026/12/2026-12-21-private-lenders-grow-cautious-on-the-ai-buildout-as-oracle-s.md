@@ -6,8 +6,8 @@ date: '2026-12-21'
 source: DealBook]; [December 21, 2026] · [Business Insider]; [December 21, 2026] ·
   [CIO Dive]; [December 21, 2026] · [PitchBook
 url_original: null
-url_canonical: https://thecoolingreport.com/intel/pimco-oracle-14-billion-data-center-debt.html
-url_status: repaired
+url_canonical: null
+url_status: missing
 digest_source: digests\raw\2026-12-21_070601_Inbox_Daily AI News Digest - December
   21, 2026.md
 content_hash: 0cb183a75248901bc926a4cd30c6e12ebb0e1b2fc1e6cff196218d453a2ec7f6

@@ -5,7 +5,7 @@ date: '2026-05-14'
 source: xAI News
 url_original: https://x.ai/news
 url_canonical: https://x.ai/news
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-15_071134_Inbox_Daily AI News Digest – May 15,
   2026.md
 content_hash: e2dd71666e239aa592f8c5ac9660ece720ab2c003109de6e87837830ab590768

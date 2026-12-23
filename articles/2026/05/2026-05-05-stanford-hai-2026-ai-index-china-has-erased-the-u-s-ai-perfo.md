@@ -5,7 +5,7 @@ date: '2026-05-05'
 source: Stanford HAI
 url_original: https://iblnews.org/story/china-has-erased-the-ai-performance-gap-with-the-u-s-said-the-stanford-hai-report
 url_canonical: https://iblnews.org/story/china-has-erased-the-ai-performance-gap-with-the-u-s-said-the-stanford-hai-report
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-05_080124_Inbox_Daily AI News Digest – May 5, 2026.md
 content_hash: 14f1a7e25d5932ba3b679e1bc374dc98911f5d7f7b8607dcabbc12cba3ce6dd4
 normalized_title_hash: b3f3c8e93f66bcc3

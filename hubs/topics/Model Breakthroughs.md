@@ -1,23 +1,52 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 4514
+member_count: 4543
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 4514 connected article(s).
+> Auto-generated topic hub. 4543 connected article(s).
 
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-says-existing-federal-laws-al|White House AI task force memo says existing federal laws already protect Americans from AI harms]]
+- `2026-12-22` [[2026-12-22-openai-s-gpt-6-2-cyber-can-find-and-patch-flaws-in-compiled|OpenAI's GPT-6.2 Cyber can find and patch flaws in compiled software and firmware without source code]]
+- `2026-12-22` [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w|New CyberWarBench finds open-weight models can breach some web apps in under five minutes for less than 25 cents]]
+- `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
+- `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-runs-on-huawei-and-alibaba-chips|Moonshot's Kimi K3.2 Flash runs on Huawei and Alibaba chips "without any loss in model quality"]]
+- `2026-12-22` [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-a-low-cost-model-aimed|Moonshot AI launches Kimi K3.2 Flash, a low-cost model aimed squarely at DeepSeek]]
+- `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-22` [[2026-12-22-mit-ai-controller-cuts-wear-on-green-hydrogen-electrolyzers|MIT AI controller cuts wear on green-hydrogen electrolyzers by about 60%]]
+- `2026-12-22` [[2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai|Cornell finds minor errors such as broken links can push AI agents into unsafe behavior; MIT uses AI to reduce wear on hydrogen equipment]]
+- `2026-12-22` [[2026-12-22-berkeley-projection-healing-lets-neural-networks-repair-radi|Berkeley "Projection Healing" lets neural networks repair radiation damage while they run]]
+- `2026-12-22` [[2026-12-22-anthropic-reports-on-its-first-ai-speed-limit-agents-now-do|Anthropic reports on its first AI "speed limit": agents now do much of its AI research, and the FT says it expects self-improving AI by mid-2027]]
+- `2026-12-22` [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off|An AI-driven ARTEX attack forces Ivanti's cloud helpdesk offline as 10,000 malicious agent skills surface]]
 - `2026-12-21` [[2026-12-21-roadmap-for-ai-foundation-models-in-computational-fluid-dyna|roadmap for AI foundation models in computational fluid dynamics]]
+- `2026-12-21` [[2026-12-21-weill-cornell-researchers-lay-out-a-roadmap-to-autonomous-ai|Weill Cornell researchers lay out a roadmap to autonomous AI cancer labs]]
 - `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]
+- `2026-12-21` [[2026-12-21-reflection-ai-gates-its-839b-parameter-beam-2-0-base-model-b|Reflection AI gates its 839B-parameter Beam 2.0 Base model behind a Trusted Access Program]]
+- `2026-12-21` [[2026-12-21-quanta-the-refutation-of-the-exponential-time-hypothesis-lea|Quanta: the refutation of the "exponential time hypothesis" leaves computer scientists reeling]]
+- `2026-12-21` [[2026-12-21-quanta-an-ai-disproof-of-the-exponential-time-hypothesis-lea|Quanta: an AI disproof of the Exponential Time Hypothesis leaves complexity theorists reeling]]
+- `2026-12-21` [[2026-12-21-openai-s-gpt-6-2-cyber-finds-and-patches-flaws-without-sourc|OpenAI's GPT-6.2 Cyber finds and patches flaws without source code as GPT-Ada reaches Amazon Bedrock]]
+- `2026-12-21` [[2026-12-21-openai-opens-voyager-early-access-program-first-model-gpt-ad|OpenAI opens “Voyager” early-access program; first model GPT-Ada limited to select partners]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-selling-select-partners-access-to-it|OpenAI launches Voyager, selling select partners access to its unreleased GPT-Ada model]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-to-give-select-partners-its-unreleas|OpenAI launches Voyager to give select partners its unreleased GPT-Ada model]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-program-giving-select-partners-early|OpenAI launches Voyager program, giving select partners early access to GPT-Ada]]
+- `2026-12-21` [[2026-12-21-openai-launches-gpt-6-2-cyber-for-exploit-discovery-and-patc|OpenAI launches GPT-6.2 Cyber for exploit discovery and patching through its Daybreak program]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-mistral-releases-the-voxtral-3-1-audio-model-family-in-publi|Mistral releases the Voxtral 3.1 audio model family in public preview]]
 - `2026-12-21` [[2026-12-21-harvard-biologist-says-anthropic-s-claude-conjectures-contai|Harvard biologist says Anthropic's Claude Conjectures contain "critical biological errors"]]
 - `2026-12-21` [[2026-12-21-gpt-ada-helps-physicists-build-an-m-theory-model-of-cosmic-a|GPT-Ada helps physicists build an M-theory model of cosmic acceleration as MIT's checks of OpenAI's BSD proofs all pass]]
 - `2026-12-21` [[2026-12-21-gpt-ada-helps-stanford-physicists-build-an-explicit-m-theory|GPT-Ada helps Stanford physicists build an explicit M-theory model of cosmic acceleration]]
 - `2026-12-21` [[2026-12-21-carnegie-mellon-fights-a-suspected-ai-driven-cyberattack-duk|Carnegie Mellon fights a suspected AI-driven cyberattack; Duke also hit by outages]]
+- `2026-12-21` [[2026-12-21-berkeley-s-population-serving-lets-models-learn-from-live-tr|Berkeley's population serving lets models learn from live traffic as Amazon shows two-token distillation can beat dense supervision]]
+- `2026-12-21` [[2026-12-21-berkeley-s-population-serving-lets-deployed-llms-keep-learni|Berkeley's "population serving" lets deployed LLMs keep learning from the compute already spent answering requests]]
+- `2026-12-21` [[2026-12-21-berkeley-ai-research-proposes-population-serving-so-deployed|Berkeley AI Research proposes "population serving" so deployed models can keep learning from live traffic]]
+- `2026-12-21` [[2026-12-21-anthropic-says-its-14-day-speed-limit-worked-and-half-its-ai|Anthropic says its 14-day speed limit worked and half its AI research is now highly automated, as critics call the pause hollow]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-topping-th|Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping the Artificial Analysis index with new research safeguards]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-with-new-l|Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with new limits on using Claude to build rival models]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-unchang|Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with stricter safeguards]]
+- `2026-12-21` [[2026-12-21-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-its-first|Anthropic launches Claude Opus 5.6 and Sonnet 5.6, its first models that block help with AI pretraining research]]
+- `2026-12-21` [[2026-12-21-an-ai-refutation-of-the-exponential-time-hypothesis-leaves-c|An AI refutation of the Exponential Time Hypothesis leaves computer scientists reeling as Meta speeds its post-quantum shift]]
 - `2026-12-20` [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-res|Stanford finds 1,538 terms-of-service clauses that could restrict independent AI testing]]
 - `2026-12-20` [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo|Stanford finds 1,538 terms-of-service clauses that could block independent AI testing as METR flags blind spots in a perplexity speed limit]]
 - `2026-12-20` [[2026-12-20-prime-intellect-s-intellect-4-a-284b-open-weight-agent-model|Prime Intellect's INTELLECT-4: a 284B open-weight agent model, MIT-licensed]]

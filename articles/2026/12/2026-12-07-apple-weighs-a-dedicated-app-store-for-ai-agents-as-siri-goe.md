@@ -5,7 +5,7 @@ date: '2026-12-07'
 source: 9to5Mac
 url_original: https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/
 url_canonical: https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-07_072852_Inbox_Fw Daily AI News Digest - December
   7, 2026.md
 content_hash: 87eaeb9afcf0e2c3930c0c0e0cc44cbca6320381da8ce83ec072fb10cb0b17a7

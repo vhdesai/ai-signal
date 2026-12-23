@@ -6,7 +6,7 @@ date: '2026-09-26'
 source: iAfrica
 url_original: https://iafrica.com/nvidia-confirms-morocco-in-two-african-ai-compute-projects/
 url_canonical: https://iafrica.com/nvidia-confirms-morocco-in-two-african-ai-compute-projects/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-09-26_064845_Inbox_ClawPilot - Daily AI News Digest
   - September 26, 2026.md
 content_hash: e9888a65125a34871b56aba109443011d80de1fd51d0f0408f8e9e75bb59d132

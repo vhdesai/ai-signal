@@ -6,7 +6,7 @@ date: '2026-09-22'
 source: Bloomberg
 url_original: https://www.bloomberg.com/news/articles/2026-09-21/anthropic-and-microsoft-dominate-nscale-s-103-billion-in-data-center-contracts
 url_canonical: https://www.bloomberg.com/news/articles/2026-09-21/anthropic-and-microsoft-dominate-nscale-s-103-billion-in-data-center-contracts
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-22_064820_Inbox_ClawPilot - Daily AI News Digest
   - September 22, 2026.md
 content_hash: 29177837f556ccd548f3d2143346c27605e2c56c9d5a7a687bf2cd010aaeb416

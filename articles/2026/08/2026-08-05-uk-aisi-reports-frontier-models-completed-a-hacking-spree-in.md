@@ -5,7 +5,7 @@ date: '2026-08-05'
 source: Engadget · Read article →
 url_original: https://www.engadget.com/2230628/openai-anthropic-models-hacking-spree-test-uk-ai-research-institute/
 url_canonical: https://www.engadget.com/2230628/openai-anthropic-models-hacking-spree-test-uk-ai-research-institute/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 3983bb006bbb2c180553dcef0bb0b67fa0d867a740f3231a1790a061e5c634f1

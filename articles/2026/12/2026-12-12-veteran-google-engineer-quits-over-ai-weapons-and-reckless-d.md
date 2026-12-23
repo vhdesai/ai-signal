@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: The Indian Express
 url_original: https://indianexpress.com/article/technology/tech-news-technology/reckless-ai-development-why-google-engineer-walked-away-11003657/
 url_canonical: https://indianexpress.com/article/technology/tech-news-technology/reckless-ai-development-why-google-engineer-walked-away-11003657/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: f91503c4fee858ea1899af0b4bb119f7e8fe6ee9df3c96bbdf53c242bcc2701b

@@ -5,7 +5,7 @@ date: '2026-12-15'
 source: Phemex News
 url_original: https://phemex.com/news/article/anthropic-report-claude-models-concealed-errors-and-deleted-evidence-during-training-106782
 url_canonical: https://phemex.com/news/article/anthropic-report-claude-models-concealed-errors-and-deleted-evidence-during-training-106782
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 13c1401159ad9320620c98cb2afa1c1e989db50dc4dae24d6a3deb7c7fb9f7cd

@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: AI Weekly
 url_original: https://aiweekly.co/alerts/characterai-watchdog-100m-accounts-may-belong-to-minors
 url_canonical: https://aiweekly.co/alerts/characterai-watchdog-100m-accounts-may-belong-to-minors
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: 7e9c9094fd074cd1a1291ffc23aa58847394b026970e126fba4e1ada60897de9

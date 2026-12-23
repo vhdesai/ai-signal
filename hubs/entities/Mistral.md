@@ -1,14 +1,17 @@
 ---
 type: entity-hub
 hub: Mistral
-member_count: 364
+member_count: 367
 ---
 
 # Mistral
 
-> Auto-generated entity hub. 364 connected article(s).
+> Auto-generated entity hub. 367 connected article(s).
 
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-mistral-releases-the-voxtral-3-1-audio-model-family-in-publi|Mistral releases the Voxtral 3.1 audio model family in public preview]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
 - `2026-12-19` [[2026-12-19-meta-releases-muse-glimmer-1-5-an-open-30b-model-that-runs-c|Meta releases Muse Glimmer 1.5, an open 30B model that runs coding agents on a single consumer GPU]]
 - `2026-12-18` [[2026-12-18-researchers-warn-unchecked-ai-infrastructure-growth-could-un|Researchers warn unchecked AI infrastructure growth could undermine the energy transition]]
 - `2026-12-18` [[2026-12-18-mistral-5-nano-and-flash-built-with-nvidia-are-now-the-top-o|Mistral 5 Nano and Flash, built with Nvidia, are now the top open models from outside China]]

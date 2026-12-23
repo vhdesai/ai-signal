@@ -5,7 +5,7 @@ date: '2026-10-27'
 source: TechCrunch
 url_original: https://techcrunch.com/2026/10/27/bank-of-america-kindly-asks-that-you-dont-share-your-banking-password-with-your-ai-assistant/
 url_canonical: https://techcrunch.com/2026/10/27/bank-of-america-kindly-asks-that-you-dont-share-your-banking-password-with-your-ai-assistant/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-28_151945_Inbox_Fw Daily AI News Digest – October
   28, 2026.md
 content_hash: eb36ed00d0cc294b7c1af179d3229ba2c2d0c7d12bdfe7ef2c4b483c951afa0e

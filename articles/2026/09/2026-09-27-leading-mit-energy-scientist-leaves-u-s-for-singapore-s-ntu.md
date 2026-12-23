@@ -5,7 +5,7 @@ date: '2026-09-27'
 source: VnExpress International
 url_original: https://e.vnexpress.net/news/business/leading-mit-energy-scientist-leave-us-for-ntu
 url_canonical: https://e.vnexpress.net/news/business/leading-mit-energy-scientist-leave-us-for-ntu
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-27_065156_Inbox_ClawPilot - Daily AI News Digest
   - September 27, 2026.md
 content_hash: 3b8514c70f0af9f4f25a9aada42dcf224d56dae3d6f5db902fd62a783621b5e8

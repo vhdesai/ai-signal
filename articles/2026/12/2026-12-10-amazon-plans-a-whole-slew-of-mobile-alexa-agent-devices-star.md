@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: The Verge
 url_original: https://www.theverge.com/tech/1053575/amazon-for-sure-has-its-own-agentic-ai-gadgets-coming-next-year
 url_canonical: https://www.theverge.com/tech/1053575/amazon-for-sure-has-its-own-agentic-ai-gadgets-coming-next-year
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 24c7c17806e6a3a6c77394dbbb4b4e15f83545871f8dead12aba18e32a521f04

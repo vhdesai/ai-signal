@@ -6,7 +6,7 @@ date: '2026-12-08'
 source: Microsoft On the Issues
 url_original: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
 url_canonical: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-08_082309_Inbox_Fw Daily AI News Digest - December
   8, 2026.md
 content_hash: a215d0c9e1418a66f20459c2439a4ee9043b689805f987621d31f2fb603cac22

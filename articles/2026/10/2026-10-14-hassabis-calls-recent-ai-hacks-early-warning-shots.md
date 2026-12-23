@@ -5,7 +5,7 @@ date: '2026-10-14'
 source: Reuters / Cybernews
 url_original: https://www.reuters.com/technology/google-deepminds-hassabis-calls-ai-hacks-early-warning-shots-2026-10-14/
 url_canonical: https://www.reuters.com/technology/google-deepminds-hassabis-calls-ai-hacks-early-warning-shots-2026-10-14/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-14_064738_Inbox_ClawPilot - Daily AI News Digest
   – October 14, 2026.md
 content_hash: f4b1ab85f51dd46223414f0b93797b64652c876b4507134746a006c645f3fbd4

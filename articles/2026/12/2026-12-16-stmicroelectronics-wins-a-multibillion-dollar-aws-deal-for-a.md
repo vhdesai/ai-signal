@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: GuruFocus via Yahoo Finance
 url_original: https://finance.yahoo.com/technology/ai/articles/stmicroelectronics-wins-multibillion-dollar-amazon-132834417.html
 url_canonical: https://finance.yahoo.com/technology/ai/articles/stmicroelectronics-wins-multibillion-dollar-amazon-132834417.html
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-16_065528_Inbox_ClawPilot - Daily AI News Digest
   - December 16, 2026.md
 content_hash: 89251ebc59a07ab39778e4b0d6711e243771d90c0ae7814ec86b876e8ba17c2d

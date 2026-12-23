@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: Business Insider
 url_original: https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12
 url_canonical: https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: 396c67f347f0fe732ad36a3ea9bcc7db667e92bf0985ba280eacf064c9fc14e2

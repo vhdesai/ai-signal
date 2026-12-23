@@ -5,7 +5,7 @@ date: '2026-09-12'
 source: Fortune
 url_original: https://fortune.com/2026/09/12/ibm-us-open-limb-tracking-ai-tennis-serve
 url_canonical: https://fortune.com/2026/09/12/ibm-us-open-limb-tracking-ai-tennis-serve
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-09-12_064812_Inbox_ClawPilot - Daily AI News Digest
   - September 12, 2026.md
 content_hash: c1b43f93933e564ce335dd268809e5b5eac749bc56141d5e4f92b1443ce2a8ca

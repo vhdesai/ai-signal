@@ -5,7 +5,7 @@ date: '2026-05-28'
 source: John Langford (Microsoft Research) at Cornell Tech Frontiers of AI Symposium
 url_original: https://ct-fais.github.io/
 url_canonical: https://ct-fais.github.io/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-05-28_071047_Inbox_Daily AI News Digest – May 28,
   2026.md
 content_hash: 05e5ed8c37ea09f1eb93404cbd16918522a15066c412997c84dc76c6d724207a

@@ -5,7 +5,7 @@ date: '2026-05-20'
 source: Bloomberg  · OpenAI
 url_original: https://www.bloomberg.com/news/articles/2026-05-20/openai-faces-ipo-unknowns-even-after-victory-over-elon-musk
 url_canonical: https://www.bloomberg.com/news/articles/2026-05-20/openai-faces-ipo-unknowns-even-after-victory-over-elon-musk
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: a3e0735807e28eefe03dbce49ddbcd393df60c7fdc688d6efa2fab40ce4d72f3

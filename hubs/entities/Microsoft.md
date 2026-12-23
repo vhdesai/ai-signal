@@ -1,15 +1,25 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1408
+member_count: 1411
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1408 connected article(s).
+> Auto-generated entity hub. 1411 connected article(s).
 
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off|An AI-driven ARTEX attack forces Ivanti's cloud helpdesk offline as 10,000 malicious agent skills surface]]
+- `2026-12-22` [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-to-take-its-cloud-he|An AI-driven ARTEX attack forces Ivanti to take its cloud helpdesk offline; Microsoft tracks the attackers, and 10,000 malicious agent "skills" surface]]
 - `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]
+- `2026-12-21` [[2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber|Satya Nadella criticizes frontier labs over AI-driven cyber risk and calls for compute-cost pricing for defenders]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
+- `2026-12-21` [[2026-12-21-meta-sets-end-2027-deadline-for-post-quantum-migration-citin|Meta sets end-2027 deadline for post-quantum migration, citing AI-assisted cryptanalysis]]
+- `2026-12-21` [[2026-12-21-house-passes-chip-export-control-package-331-0-sending-it-to|House passes chip export-control package 331–0, sending it to President Trump; China vows countermeasures]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-topping-th|Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping the Artificial Analysis index with new research safeguards]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-unchang|Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with stricter safeguards]]
+- `2026-12-21` [[2026-12-21-an-ai-refutation-of-the-exponential-time-hypothesis-leaves-c|An AI refutation of the Exponential Time Hypothesis leaves computer scientists reeling as Meta speeds its post-quantum shift]]
 - `2026-12-20` [[2026-12-20-nadella-warns-ai-risks-a-permanent-tax-on-cyber-defense-and|Nadella warns AI risks a permanent tax on cyber defense and urges labs to arm defenders at cost]]
 - `2026-12-20` [[2026-12-20-nadella-calls-for-at-cost-frontier-ai-access-for-cyber-defen|Nadella calls for at-cost frontier AI access for cyber defenders]]
 - `2026-12-20` [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op|MIT's Andrew Sutherland: all 48 independent checks pass on OpenAI's Lean proof of weak Birch–Swinnerton-Dyer]]
@@ -168,9 +178,7 @@ member_count: 1408
 - `2026-12-03` [[2026-12-03-microsoft-releases-mai-transcribe-2-5|Microsoft releases MAI-Transcribe 2.5]]
 - `2026-12-03` [[2026-12-03-microsoft-releases-mai-transcribe-2-5-65-languages-10-000-te|Microsoft releases MAI Transcribe 2.5: 65 languages, 10,000-term biasing, $0.10 per audio hour]]
 - `2026-12-03` [[2026-12-03-mit-students-call-for-an-ai-freeze-in-a-student-newspaper-op|MIT students call for an "AI freeze" in a student newspaper op-ed]]
-- `2026-12-02` [[2026-12-02-uk-ai-security-institute-frontier-models-are-becoming-harder|UK AI Security Institute: frontier models are becoming harder to monitor]]
 - `2026-12-02` [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5|UC Berkeley's FrontierCS 2 benchmark: best agent reproduces 58% of published CS contributions]]
-- `2026-12-02` [[2026-12-02-lawmakers-say-jensen-huang-acknowledged-some-nvidia-chips-we|Lawmakers say Jensen Huang acknowledged some Nvidia chips were diverted to China]]
 - `2026-12-02` [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t|AI-powered hacking accelerates: OpenAI's newest models beat the UK's toughest cyber range as attackers use AI frameworks in the wild]]
 - `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-open-model-family-and-launches-mo|Nvidia previews Nemotron 4 open model family and launches Model Risk Bench]]
 - `2026-12-01` [[2026-12-01-nvidia-previews-nemotron-4-and-expands-its-enterprise-open-m|Nvidia previews Nemotron 4 and expands its enterprise open-model portfolio]]
@@ -687,8 +695,6 @@ member_count: 1408
 - `2026-08-28` [[2026-08-28-cerebras-expands-ai-inference-infrastructure-across-europe-a|Cerebras Expands AI-Inference Infrastructure Across Europe and Canada]]
 - `2026-08-27` [[2026-08-27-over-100-companies-including-openai-anthropic-google-and-mic|Over 100 companies, including OpenAI, Anthropic, Google and Microsoft, call for coordinated defense against AI-enabled attacks]]
 - `2026-08-27` [[2026-08-27-openai-anthropic-google-microsoft-and-100-firms-call-for-joi|OpenAI, Anthropic, Google, Microsoft and 100+ Firms Call for Joint Defense Against AI Cyberattacks]]
-- `2026-08-27` [[2026-08-27-openai-begins-showing-ads-on-chatgpt-in-india|OpenAI Begins Showing Ads on ChatGPT in India]]
-- `2026-08-27` [[2026-08-27-nvidia-confirms-hugging-face-acquisition-for-12-9-billion|Nvidia Confirms Hugging Face Acquisition for $12.9 Billion]]
 - `2026-08-27` [[2026-08-27-more-than-100-companies-call-for-coordinated-defense-against|More Than 100 Companies Call for Coordinated Defense Against AI-Enabled Cyberattacks]]
 - `2026-08-27` [[2026-08-27-microsoft-cracks-down-on-employee-ai-tokenmaxxing|Microsoft cracks down on employee AI “tokenmaxxing”]]
 - `2026-08-27` [[2026-08-27-anthropic-signs-45b-six-year-compute-deal-with-nscale|Anthropic signs ~$45B, six-year compute deal with Nscale]]
@@ -697,7 +703,6 @@ member_count: 1408
 - `2026-08-27` [[2026-08-27-100-companies-call-for-rogue-ai-defense-continued|100+ Companies Call for Rogue AI Defense (Continued)]]
 - `2026-08-27` [[2026-08-27-100-companies-call-for-coordinated-defense-against-rogue-ai|100+ Companies Call for Coordinated Defense Against Rogue AI]]
 - `2026-08-26` [[2026-08-26-nvidia-s-1-5-trillion-earnings-question-the-return-on-invest|Nvidia’s $1.5 Trillion Earnings Question: The Return-on-Investment Dilemma]]
-- `2026-08-26` [[2026-08-26-nvidia-posts-record-96-2b-quarter-guides-to-70-revenue-growt|Nvidia Posts Record $96.2B Quarter, Guides to ~70% Revenue Growth for FY2028]]
 - `2026-08-26` [[2026-08-26-moonshot-ai-in-cloud-revenue-share-talks-with-microsoft-amaz|Moonshot AI in cloud revenue-share talks with Microsoft, Amazon and Google]]
 - `2026-08-26` [[2026-08-26-moonshot-ai-reportedly-in-revenue-share-talks-to-host-kimi-k|Moonshot AI Reportedly in Revenue-Share Talks to Host Kimi K3 on US Clouds]]
 - `2026-08-26` [[2026-08-26-microsoft-and-humain-to-bring-allam-arabic-models-into-found|Microsoft and HUMAIN to bring ALLAM Arabic models into Foundry and Copilot]]
@@ -901,7 +906,6 @@ member_count: 1408
 - `2026-07-15` [[2026-07-15-microsoft-reportedly-trains-sales-teams-to-compete-more-dire|Microsoft reportedly trains sales teams to compete more directly against OpenAI and Anthropic]]
 - `2026-07-15` [[2026-07-15-microsoft-patches-record-570-vulnerabilities-citing-ai-assis|Microsoft patches record 570 vulnerabilities, citing AI-assisted discovery]]
 - `2026-07-14` [[2026-07-14-security-concern-grok-build-xai-uploads-entire-git-repositor|Security concern: Grok Build (xAI) uploads entire Git repositories to xAI storage]]
-- `2026-07-14` [[2026-07-14-nvidia-halves-its-authorized-asian-buyer-list-under-new-ai-c|Nvidia halves its authorized Asian buyer list under new AI-chip compliance whitelist]]
 - `2026-07-14` [[2026-07-14-microsoft-opens-dataverse-to-copilot-claude-and-cursor-codin|Microsoft opens Dataverse to Copilot, Claude, and Cursor coding agents]]
 - `2026-07-14` [[2026-07-14-chatgpt-returns-to-whatsapp-in-the-eu-after-brussels-forces|ChatGPT returns to WhatsApp in the EU after Brussels forces Meta to reopen]]
 - `2026-07-13` [[2026-07-13-z-ai-zhipu-founder-publishes-the-great-wave-has-arrived-memo|Z.ai (Zhipu) founder publishes "The Great Wave Has Arrived" memo, reaffirms open frontier AI and GLM-5.2]]
@@ -914,7 +918,6 @@ member_count: 1408
 - `2026-07-13` [[2026-07-13-nadella-warns-enterprises-they-may-be-paying-for-ai-twice|Nadella warns enterprises they may be paying for AI twice]]
 - `2026-07-13` [[2026-07-13-nadella-warns-enterprises-of-a-proprietary-model-trojan-hors|Nadella warns enterprises of a proprietary-model Trojan-horse risk]]
 - `2026-07-13` [[2026-07-13-microsoft-anthropic-strategy|MICROSOFT ANTHROPIC STRATEGY]]
-- `2026-07-13` [[2026-07-13-economists-and-ai-researchers-warn-that-labor-disruption-may|Economists and AI researchers warn that labor disruption may outpace institutions]]
 - `2026-07-13` [[2026-07-13-ai-data-center-buildout-emerges-as-a-fresh-inflation-threat|AI data‑center buildout emerges as a fresh inflation threat, complicating the Fed]]
 - `2026-07-12` [[2026-07-12-welcome-to-the-era-of-the-forever-layoff|Welcome to the era of the forever layoff]]
 - `2026-07-10` [[2026-07-10-openai-says-gpt-5-6-is-the-preferred-model-for-microsoft-cop|OpenAI says GPT-5.6 is the preferred model for Microsoft Copilot 365 amid breakup chatter]]

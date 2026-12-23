@@ -21,9 +21,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-21-weill-cornell-researchers-lay-out-a-roadmap-to-autonomous-ai
 - 2026-05-27-how-ai-is-transforming-scientific-discovery-stanford-hai-syn
 - 2026-08-06-stanford-and-arc-institute-use-ai-to-design-viable-bacteriop
-- 2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate
 embedding_id: 2026-12-02-nature-journals-bengio-on-decision-relevant-uncertainty-luna
 event_name: ''
 ---
@@ -36,5 +36,5 @@ A Nature Machine Intelligence paper co-authored by Yoshua Bengio presents a meth
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-27-how-ai-is-transforming-scientific-discovery-stanford-hai-syn]] · [[2026-08-06-stanford-and-arc-institute-use-ai-to-design-viable-bacteriop]] · [[2026-04-04-a-paper-published-in-nature-machine-intelligence-demonstrate]]
+**Related:** [[2026-12-21-weill-cornell-researchers-lay-out-a-roadmap-to-autonomous-ai]] · [[2026-05-27-how-ai-is-transforming-scientific-discovery-stanford-hai-syn]] · [[2026-08-06-stanford-and-arc-institute-use-ai-to-design-viable-bacteriop]]
 <!-- graph:end -->

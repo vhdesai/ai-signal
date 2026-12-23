@@ -9,7 +9,7 @@ date: '2026-11-24'
 source: Read source → | Reuters follow-up
 url_original: https://www.reuters.com/business/us-blacklist-megaspeed-chip-firm-linked-nvidia-scandal-source-says-2026-11-23/
 url_canonical: https://www.reuters.com/business/us-blacklist-megaspeed-chip-firm-linked-nvidia-scandal-source-says-2026-11-23/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-11-24_060057_Inbox_Daily AI News Digest - November
   24, 2026.md
 content_hash: e3aa1a45b94de4e8b780d7277b06c16cb29c792c017cacac9cde5128b5a61028

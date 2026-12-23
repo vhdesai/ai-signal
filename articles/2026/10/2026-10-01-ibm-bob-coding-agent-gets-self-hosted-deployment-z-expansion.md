@@ -5,7 +5,7 @@ date: '2026-10-01'
 source: 24/7 Wall St. / IBM
 url_original: https://247wallst.com/ibm-bob-coding-agent-self-hosted
 url_canonical: https://247wallst.com/ibm-bob-coding-agent-self-hosted
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-01_064915_Inbox_ClawPilot - Daily AI News Digest
   - October 1, 2026.md
 content_hash: 98e0cc3f199030b26548a6633ac675f309b5fa2477bf5809f6b646363d7159d1

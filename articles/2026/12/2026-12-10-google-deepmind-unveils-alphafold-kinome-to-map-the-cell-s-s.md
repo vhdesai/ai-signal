@@ -5,7 +5,7 @@ date: '2026-12-10'
 source: Google DeepMind Blog
 url_original: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
 url_canonical: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-10_065108_Inbox_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: c8fb36f1d2edc46f32586e3a82e217a529c4b072c57d50cb8cc95cdba4d816bf

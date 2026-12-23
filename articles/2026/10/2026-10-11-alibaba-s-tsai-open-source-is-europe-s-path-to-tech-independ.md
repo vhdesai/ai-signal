@@ -5,7 +5,7 @@ date: '2026-10-11'
 source: SCMP / Dealroom
 url_original: https://www.scmp.com/tech/big-tech/article/alibaba-chairman-says-open-source-ai-approach-could-be-blueprint-europe
 url_canonical: https://www.scmp.com/tech/big-tech/article/alibaba-chairman-says-open-source-ai-approach-could-be-blueprint-europe
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-11_100903_Inbox_ClawPilot - Daily AI News Digest
   - October 11, 2026.md
 content_hash: 69505e6d1a7c8390a851b8e172e029fe1a654fac97b2cfdc45b3667c9af1ef34

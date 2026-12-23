@@ -6,7 +6,7 @@ date: '2026-05-20'
 source: CIO Dive · Read article
 url_original: https://www.ciodive.com/topic/ai-regulation/
 url_canonical: https://www.ciodive.com/topic/ai-regulation/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-20_081545_Inbox_Daily AI News Digest –– May 20,
   2026.md
 content_hash: 537bbf3e27e8dc284acb2881d24645351b9a144f4d39a8c869131ab64541b8d4

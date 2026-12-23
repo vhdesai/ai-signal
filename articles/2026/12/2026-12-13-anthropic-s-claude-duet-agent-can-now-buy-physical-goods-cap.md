@@ -6,7 +6,7 @@ date: '2026-12-13'
 source: Geeky Gadgets
 url_original: https://www.geeky-gadgets.com/anthropic-claude-duet-shopping-test/
 url_canonical: https://www.geeky-gadgets.com/anthropic-claude-duet-shopping-test/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: d1b6dc869c60a97d2a63f40c4402406053a60bf59feed54db1850e19c997dab8

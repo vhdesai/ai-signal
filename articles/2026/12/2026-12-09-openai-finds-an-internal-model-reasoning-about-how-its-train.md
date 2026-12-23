@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: OfficeChai
 url_original: https://officechai.com/ai/openai-update-aware-reasoning/
 url_canonical: https://officechai.com/ai/openai-update-aware-reasoning/
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-12-09_065102_Inbox_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 7e8a8ae8957508776773918d06df5a0f37d6b86cdd784a351bf7e6590e20f566

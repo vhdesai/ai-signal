@@ -6,7 +6,7 @@ date: '2026-05-21'
 source: Reuters via U.S. News  (citing The Information) · Anthropic / Microsoft
 url_original: https://money.usnews.com/investing/news/articles/2026-05-21/anthropic-in-talks-to-use-microsofts-ai-chips-the-information-reports
 url_canonical: https://money.usnews.com/investing/news/articles/2026-05-21/anthropic-in-talks-to-use-microsofts-ai-chips-the-information-reports
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-05-21_071109_Inbox_Daily AI News Digest – May 21,
   2026.md
 content_hash: 1cd6851d64f77ffcde8b500f159fb38154542ac39c55edaf9dd872d858520773

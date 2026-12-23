@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: The Futurum Group
 url_original: https://futurumgroup.com/insights/microsoft-turns-dynamics-365-into-an-ambient-crm-layer/
 url_canonical: https://futurumgroup.com/insights/microsoft-turns-dynamics-365-into-an-ambient-crm-layer/
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: b1bb4e5ea0bef071757c58b35008319929c2dee6669bb054723753ce85c627c1

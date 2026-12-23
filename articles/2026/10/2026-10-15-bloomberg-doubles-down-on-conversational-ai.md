@@ -5,7 +5,7 @@ date: '2026-10-15'
 source: WSJ
 url_original: https://www.wsj.com/business/media/bloomberg-doubles-down-on-conversational-ai
 url_canonical: https://www.wsj.com/business/media/bloomberg-doubles-down-on-conversational-ai
-url_status: found
+url_status: broken
 digest_source: digests\raw\2026-10-15_064721_Inbox_ClawPilot - Daily AI News Digest
   – October 15, 2026.md
 content_hash: 818a26d85c9b5fefb68424ff3cc92540aa81b2ad614737b8bc5a7f4d97c79df1

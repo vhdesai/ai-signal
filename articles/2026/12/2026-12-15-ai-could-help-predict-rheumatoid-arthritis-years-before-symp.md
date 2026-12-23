@@ -21,6 +21,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-06-23-openai-details-how-gpt-5-helped-an-immunologist-crack-a-thre
 - 2026-10-13-mit-reprograms-nk-immune-cells-to-target-cancer-and-autoimmu
+- 2026-12-21-weill-cornell-researchers-lay-out-a-roadmap-to-autonomous-ai
 embedding_id: 2026-12-15-ai-could-help-predict-rheumatoid-arthritis-years-before-symp
 event_name: ''
 ---
@@ -33,5 +34,5 @@ A University of Colorado Anschutz review in Nature Reviews Rheumatology describe
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-23-openai-details-how-gpt-5-helped-an-immunologist-crack-a-thre]] · [[2026-10-13-mit-reprograms-nk-immune-cells-to-target-cancer-and-autoimmu]]
+**Related:** [[2026-06-23-openai-details-how-gpt-5-helped-an-immunologist-crack-a-thre]] · [[2026-10-13-mit-reprograms-nk-immune-cells-to-target-cancer-and-autoimmu]] · [[2026-12-21-weill-cornell-researchers-lay-out-a-roadmap-to-autonomous-ai]]
 <!-- graph:end -->

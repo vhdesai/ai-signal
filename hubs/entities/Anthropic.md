@@ -1,22 +1,43 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 3156
+member_count: 3177
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 3156 connected article(s).
+> Auto-generated entity hub. 3177 connected article(s).
 
+- `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w|New CyberWarBench finds open-weight models can breach some web apps in under five minutes for less than 25 cents]]
+- `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-22` [[2026-12-22-anthropic-updates-claude-s-constitution-with-rules-for-agent|Anthropic updates Claude's "constitution" with rules for agents working in groups]]
+- `2026-12-22` [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as|Anthropic sheds nearly $90 billion on its Nasdaq-100 debut as OpenAI prepares for an IPO tightrope]]
+- `2026-12-22` [[2026-12-22-anthropic-reports-on-its-first-ai-speed-limit-agents-now-do|Anthropic reports on its first AI "speed limit": agents now do much of its AI research, and the FT says it expects self-improving AI by mid-2027]]
+- `2026-12-21` [[2026-12-21-quanta-an-ai-disproof-of-the-exponential-time-hypothesis-lea|Quanta: an AI disproof of the Exponential Time Hypothesis leaves complexity theorists reeling]]
 - `2026-12-21` [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s|Private lenders grow cautious on the AI buildout as Oracle's data-center bet strains its balance sheet]]
 - `2026-12-21` [[2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs|OpenAI's idea of using "perplexity" as an AI speed limit runs into blind spots]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-selling-select-partners-access-to-it|OpenAI launches Voyager, selling select partners access to its unreleased GPT-Ada model]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-to-give-select-partners-its-unreleas|OpenAI launches Voyager to give select partners its unreleased GPT-Ada model]]
+- `2026-12-21` [[2026-12-21-nscale-s-west-virginia-data-center-for-anthropic-suffered-a|Nscale’s West Virginia data center for Anthropic suffered a partial structural collapse, FT reports]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
+- `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
+- `2026-12-21` [[2026-12-21-meta-sets-end-2027-deadline-for-post-quantum-migration-citin|Meta sets end-2027 deadline for post-quantum migration, citing AI-assisted cryptanalysis]]
 - `2026-12-21` [[2026-12-21-harvard-biologist-says-anthropic-s-claude-conjectures-contai|Harvard biologist says Anthropic's Claude Conjectures contain "critical biological errors"]]
+- `2026-12-21` [[2026-12-21-anthropic-shares-fall-on-first-day-in-the-nasdaq-100-as-inde|Anthropic shares fall on first day in the Nasdaq-100 as index-driven buying fades]]
+- `2026-12-21` [[2026-12-21-anthropic-shares-fall-more-than-11-on-their-first-day-in-the|Anthropic shares fall more than 11% on their first day in the Nasdaq-100]]
+- `2026-12-21` [[2026-12-21-anthropic-says-its-14-day-speed-limit-worked-and-half-its-ai|Anthropic says its 14-day speed limit worked and half its AI research is now highly automated, as critics call the pause hollow]]
+- `2026-12-21` [[2026-12-21-anthropic-reports-a-14-day-speed-limit-on-its-new-model-and|Anthropic reports a 14-day "speed limit" on its new model and says half of its AI R&D now runs at high automation]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-topping-th|Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping the Artificial Analysis index with new research safeguards]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-with-new-l|Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with new limits on using Claude to build rival models]]
+- `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-unchang|Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with stricter safeguards]]
+- `2026-12-21` [[2026-12-21-anthropic-publishes-version-2-of-claude-s-constitution-with|Anthropic publishes version 2 of Claude's constitution with rules for multi-agent work]]
+- `2026-12-21` [[2026-12-21-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-its-first|Anthropic launches Claude Opus 5.6 and Sonnet 5.6, its first models that block help with AI pretraining research]]
 - `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-today-replacing-coreweave-and|Anthropic joins the Nasdaq-100 today, replacing CoreWeave, and dips 2% premarket]]
 - `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-today-as-openai-s-financing-g|Anthropic joins the Nasdaq-100 today as OpenAI’s financing gets tougher]]
 - `2026-12-21` [[2026-12-21-anthropic-joins-the-nasdaq-100-as-criticism-of-its-claude-re|Anthropic joins the Nasdaq-100 as criticism of its Claude research limits widens]]
+- `2026-12-21` [[2026-12-21-an-ai-refutation-of-the-exponential-time-hypothesis-leaves-c|An AI refutation of the Exponential Time Hypothesis leaves computer scientists reeling as Meta speeds its post-quantum shift]]
+- `2026-12-21` [[2026-12-21-amazon-and-vistra-plan-12-small-reactors-for-pennsylvania-as|Amazon and Vistra plan 12 small reactors for Pennsylvania as Nscale's Anthropic data center suffers a partial collapse]]
 - `2026-12-20` [[2026-12-20-warren-backs-chalamet-s-plea-for-ai-guardrails-as-kaiser-nur|Warren backs Chalamet's plea for AI guardrails as Kaiser nurses strike over AI in patient care]]
 - `2026-12-20` [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo|Stanford finds 1,538 terms-of-service clauses that could block independent AI testing as METR flags blind spots in a perplexity speed limit]]
 - `2026-12-20` [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op|MIT's Andrew Sutherland: all 48 independent checks pass on OpenAI's Lean proof of weak Birch–Swinnerton-Dyer]]

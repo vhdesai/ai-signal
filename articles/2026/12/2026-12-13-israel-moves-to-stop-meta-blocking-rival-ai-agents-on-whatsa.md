@@ -5,7 +5,7 @@ date: '2026-12-13'
 source: CTech
 url_original: https://www.calcalistech.com/ctechnews/article/hyldxy3lql
 url_canonical: https://www.calcalistech.com/ctechnews/article/hyldxy3lql
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-13_064934_Inbox_ClawPilot - Daily AI News Digest
   - December 13, 2026.md
 content_hash: 3b1137cee524c5b645b1ef6ca469dc648f5aa59e2ae6d166aabd9abd60936b73

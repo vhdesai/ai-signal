@@ -5,7 +5,7 @@ date: '2026-12-12'
 source: Barron’s
 url_original: https://www.msn.com/en-us/money/top-stocks/anthropic-and-4-other-stocks-are-joining-the-nasdaq-100-and-these-5-are-leaving/ar-AA2jmXxl
 url_canonical: https://www.msn.com/en-us/money/top-stocks/anthropic-and-4-other-stocks-are-joining-the-nasdaq-100-and-these-5-are-leaving/ar-AA2jmXxl
-url_status: found
+url_status: ok
 digest_source: digests\raw\2026-12-12_214646_Inbox_ClawPilot - Daily AI News Digest
   - December 12, 2026.md
 content_hash: ccbc1316deb20c8fd7d0d57b26652210e351d1ad5a66b52933e356d87c3ffdb6
@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-12-11-anthropic-to-join-the-nasdaq-100-on-december-21-in-annual-re
 - 2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21
 - 2026-12-21-anthropic-joins-the-nasdaq-100-today-replacing-coreweave-and
-- 2026-12-10-anthropic-faces-first-post-ipo-lockup-expiry-as-303-million
-- 2026-09-14-anthropic-picks-nasdaq-for-potential-ipo
+- 2026-12-21-anthropic-shares-fall-on-first-day-in-the-nasdaq-100-as-inde
+- 2026-12-21-anthropic-shares-fall-more-than-11-on-their-first-day-in-the
 embedding_id: 2026-12-12-anthropic-joins-the-nasdaq-100-as-coreweave-is-dropped
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Nasdaq announced that Anthropic and four other companies will join the Nasdaq-10
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-11-anthropic-to-join-the-nasdaq-100-on-december-21-in-annual-re]] · [[2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21]] · [[2026-12-21-anthropic-joins-the-nasdaq-100-today-replacing-coreweave-and]] · [[2026-12-10-anthropic-faces-first-post-ipo-lockup-expiry-as-303-million]] · [[2026-09-14-anthropic-picks-nasdaq-for-potential-ipo]]
+**Related:** [[2026-12-11-anthropic-to-join-the-nasdaq-100-on-december-21-in-annual-re]] · [[2026-12-03-anthropic-will-join-the-nasdaq-100-on-december-21]] · [[2026-12-21-anthropic-joins-the-nasdaq-100-today-replacing-coreweave-and]] · [[2026-12-21-anthropic-shares-fall-on-first-day-in-the-nasdaq-100-as-inde]] · [[2026-12-21-anthropic-shares-fall-more-than-11-on-their-first-day-in-the]]
 <!-- graph:end -->
