@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-14-openai-moves-safety-review-from-release-gate-to-training-gat
+- 2026-12-22-openai-makes-safety-cases-mandatory-for-all-inference-resear
+- 2026-12-22-openai-now-requires-an-approved-safety-case-for-every-infere
 - 2026-07-20-openai-outlines-safety-and-alignment-concerns-for-long-horiz
-- 2026-08-22-openai-asks-california-to-strengthen-its-ai-safety-bill
-- 2026-08-18-openai-pauses-frontier-rl-runs-over-critical-cyber-capabilit
 embedding_id: 2026-09-28-openai-publishes-safety-case-guidelines-gating-frontier-rein
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI published initial guidelines arguing that structured safety documentation
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-14-openai-moves-safety-review-from-release-gate-to-training-gat]] · [[2026-07-20-openai-outlines-safety-and-alignment-concerns-for-long-horiz]] · [[2026-08-22-openai-asks-california-to-strengthen-its-ai-safety-bill]] · [[2026-08-18-openai-pauses-frontier-rl-runs-over-critical-cyber-capabilit]]
+**Related:** [[2026-09-14-openai-moves-safety-review-from-release-gate-to-training-gat]] · [[2026-12-22-openai-makes-safety-cases-mandatory-for-all-inference-resear]] · [[2026-12-22-openai-now-requires-an-approved-safety-case-for-every-infere]] · [[2026-07-20-openai-outlines-safety-and-alignment-concerns-for-long-horiz]]
 <!-- graph:end -->

@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-24-kimi-k3-1-pro-launches
+- 2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-1m-context-at-0-30-1-20
 - 2026-07-16-moonshot-ai-releases-kimi-k3-a-2-8t-parameter-open-moe-model
 - 2026-07-17-moonshot-ai-releases-kimi-k3-an-open-weight-model-that-tops
 embedding_id: 2026-10-23-moonshot-ai-releases-kimi-k3-1-pro-with-1m-token-context
@@ -36,5 +37,5 @@ MarkTechPost reports Moonshot AI launched Kimi K3.1 Pro with published long-cont
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-24-kimi-k3-1-pro-launches]] · [[2026-07-16-moonshot-ai-releases-kimi-k3-a-2-8t-parameter-open-moe-model]] · [[2026-07-17-moonshot-ai-releases-kimi-k3-an-open-weight-model-that-tops]]
+**Related:** [[2026-10-24-kimi-k3-1-pro-launches]] · [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-1m-context-at-0-30-1-20]] · [[2026-07-16-moonshot-ai-releases-kimi-k3-a-2-8t-parameter-open-moe-model]] · [[2026-07-17-moonshot-ai-releases-kimi-k3-an-open-weight-model-that-tops]]
 <!-- graph:end -->

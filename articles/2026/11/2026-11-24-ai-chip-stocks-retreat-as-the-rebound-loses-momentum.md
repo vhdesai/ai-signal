@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-07-28-nvidia-briefly-cedes-largest-us-company-crown-to-apple-in-an
 - 2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade
 - 2026-09-14-chip-and-memory-stocks-sell-off-as-coordinated-safety-warnin
+- 2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa
 embedding_id: 2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum
 event_name: ''
 ---
@@ -39,5 +40,5 @@ Yahoo Finance reports that NVIDIA fell 6% on Tuesday after the previous session�
 
 **Entities:** [[AMD]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen]] · [[2026-07-28-nvidia-briefly-cedes-largest-us-company-crown-to-apple-in-an]] · [[2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade]] · [[2026-09-14-chip-and-memory-stocks-sell-off-as-coordinated-safety-warnin]]
+**Related:** [[2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen]] · [[2026-07-28-nvidia-briefly-cedes-largest-us-company-crown-to-apple-in-an]] · [[2026-11-20-nvidia-s-sharp-selloff-adds-pressure-to-the-ai-trade]] · [[2026-09-14-chip-and-memory-stocks-sell-off-as-coordinated-safety-warnin]] · [[2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa]]
 <!-- graph:end -->

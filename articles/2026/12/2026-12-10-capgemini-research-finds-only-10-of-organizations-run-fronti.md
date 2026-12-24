@@ -6,7 +6,7 @@ date: '2026-12-10'
 source: AI News
 url_original: https://www.artificialintelligence-news.com/news/capgemini-anthropic-openai-frontier-ai-cyber-defence/
 url_canonical: https://www.artificialintelligence-news.com/news/capgemini-anthropic-openai-frontier-ai-cyber-defence/
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-12-10_235959_Generated_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: fbcf9f8519fdb5496b63375aefbc842842f90c1c04b4f5e2d5f74b235390a701

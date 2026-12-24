@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res
 - 2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur
 - 2026-04-30-breakingopenai-restricts-access-to-cyber-model-after-dissing
+- 2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight
 - 2026-07-30-anthropic-says-its-models-breached-three-companies-during-cy
-- 2026-08-10-openai-ships-a-less-restricted-cyber-model-for-defenders-und
 embedding_id: 2026-07-24-ai-guardrails-are-impeding-legitimate-offensive-security-res
 event_name: ''
 ---
@@ -42,5 +42,5 @@ TechCrunch reports that cybersecurity researchers say OpenAI and Anthropic guard
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-04-30-breakingopenai-restricts-access-to-cyber-model-after-dissing]] · [[2026-07-30-anthropic-says-its-models-breached-three-companies-during-cy]] · [[2026-08-10-openai-ships-a-less-restricted-cyber-model-for-defenders-und]]
+**Related:** [[2026-06-10-anthropic-walks-back-policy-that-could-have-sabotaged-ai-res]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]] · [[2026-04-30-breakingopenai-restricts-access-to-cyber-model-after-dissing]] · [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-07-30-anthropic-says-its-models-breached-three-companies-during-cy]]
 <!-- graph:end -->

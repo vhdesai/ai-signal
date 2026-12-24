@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders
+- 2026-12-22-openai-upgrades-chatgpt-for-financial-services-with-gpt-6-3
 - 2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul
 - 2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag
-- 2026-09-22-openai-s-gpt-6-astra-overtakes-anthropic-s-claude-opus-5-in
 embedding_id: 2026-12-14-bloomberg-gpt-6-3-astra-off-to-a-strong-start-after-its-pred
 event_name: ''
 ---
@@ -39,5 +39,5 @@ OpenAI’s new flagship has delivered strong benchmark results and early-user pr
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders]] · [[2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul]] · [[2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag]] · [[2026-09-22-openai-s-gpt-6-astra-overtakes-anthropic-s-claude-opus-5-in]]
+**Related:** [[2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders]] · [[2026-12-22-openai-upgrades-chatgpt-for-financial-services-with-gpt-6-3]] · [[2026-09-04-benchmarks-split-on-gpt-6-astra-but-arc-agi-3-efficiency-pul]] · [[2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag]]
 <!-- graph:end -->

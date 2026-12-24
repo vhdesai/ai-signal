@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-ai-answers-squeeze-google-s-ad-machine-as-ceos-tell-dealbook
 - 2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv
 - 2026-12-17-ftc-and-justice-department-warn-that-reverse-acquihires-can
 - 2026-09-26-dealbook-ai-efficiency-meets-the-billable-hour-law-firms-fac
 - 2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer
-- 2026-10-28-nvidia-faces-doj-questions-on-hugging-face-as-a-counterintel
 embedding_id: 2026-05-28-dealbook-google-employee-charged-in-polymarket-insider-tradi
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A Google employee, Michele Spagnuolo, was charged by the CFTC after making more 
 
 **Entities:** [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv]] · [[2026-12-17-ftc-and-justice-department-warn-that-reverse-acquihires-can]] · [[2026-09-26-dealbook-ai-efficiency-meets-the-billable-hour-law-firms-fac]] · [[2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer]] · [[2026-10-28-nvidia-faces-doj-questions-on-hugging-face-as-a-counterintel]]
+**Related:** [[2026-12-22-ai-answers-squeeze-google-s-ad-machine-as-ceos-tell-dealbook]] · [[2026-12-17-google-pays-a-record-1-billion-to-settle-ftc-children-s-priv]] · [[2026-12-17-ftc-and-justice-department-warn-that-reverse-acquihires-can]] · [[2026-09-26-dealbook-ai-efficiency-meets-the-billable-hour-law-firms-fac]] · [[2026-12-16-google-pays-a-record-1-billion-ftc-settlement-and-will-offer]]
 <!-- graph:end -->

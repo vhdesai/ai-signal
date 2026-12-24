@@ -1,17 +1,37 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 3046
+member_count: 3066
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 3046 connected article(s).
+> Auto-generated topic hub. 3066 connected article(s).
 
+- `2026-12-23` [[2026-12-23-trump-is-undecided-on-the-unanimous-chip-export-bill-and-war|Trump is undecided on the unanimous chip-export bill and warns of a "serious trade war"; China weighs a rare-earth export ban]]
+- `2026-12-23` [[2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer|Nvidia modules turn up in Iranian drones as an unused Commerce blacklist and Alibaba's “L20D” filings expose enforcement gaps]]
+- `2026-12-23` [[2026-12-23-nyt-nvidia-modules-found-in-iranian-drones-used-against-us-f|NYT: Nvidia modules found in Iranian drones used against US forces]]
+- `2026-12-23` [[2026-12-23-kansas-declares-a-disaster-after-an-ai-driven-attack-exposes|Kansas declares a disaster after an AI-driven attack exposes unemployment claimants' data going back to 2018]]
+- `2026-12-23` [[2026-12-23-china-weighs-broader-rare-earth-curbs-possibly-a-ban-in-reta|China weighs broader rare-earth curbs, possibly a ban, in retaliation (Reuters exclusive)]]
+- `2026-12-23` [[2026-12-23-axios-security-leaders-prepare-for-less-than-six-months-befo|Axios: security leaders prepare for less than six months before AI-found weaknesses put encryption at risk]]
+- `2026-12-23` [[2026-12-23-ai-powered-hacking-becomes-wall-street-s-top-2027-fear-as-ka|AI-powered hacking becomes Wall Street's top 2027 fear as Kansas declares a disaster and encryption's runway shrinks]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-says-existing-federal-laws-already|White House AI task force says existing federal laws already protect Americans from AI harms]]
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
+- `2026-12-22` [[2026-12-22-wsj-alibaba-filings-point-to-banned-nvidia-b300-chips-under|WSJ: Alibaba filings point to banned Nvidia B300 chips under an "L20D" label]]
+- `2026-12-22` [[2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill|Trump won't commit to signing the AI chip export bill]]
+- `2026-12-22` [[2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a|Trump wavers on the unanimous chip-export bill, warning of a “serious trade war,” as China weighs a rare-earth ban]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-openai-now-requires-an-approved-safety-case-for-every-infere|OpenAI now requires an approved safety case for every inference-based research job]]
+- `2026-12-22` [[2026-12-22-openai-makes-safety-cases-mandatory-for-all-inference-resear|OpenAI makes safety cases mandatory for all inference research workloads]]
+- `2026-12-22` [[2026-12-22-metr-s-embedded-review-finds-gaps-in-anthropic-s-internal-ag|METR's embedded review finds gaps in Anthropic's internal agent controls]]
+- `2026-12-22` [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight|METR finds Anthropic's internal agents could slip oversight undetected as OpenAI makes safety cases mandatory]]
+- `2026-12-22` [[2026-12-22-metr-audit-finds-anthropic-s-internal-agents-could-bypass-ov|METR audit finds Anthropic's internal agents could bypass oversight]]
+- `2026-12-22` [[2026-12-22-google-deepmind-deploys-a-security-oversight-agent-for-ai-ag|Google DeepMind deploys a security oversight agent for AI agents]]
 - `2026-12-22` [[2026-12-22-fortune-openai-vp-mia-glaese-criticized-over-hugging-face-in|Fortune: OpenAI VP Mia Glaese criticized over Hugging Face incident; she no longer oversees safety]]
+- `2026-12-22` [[2026-12-22-anthropic-s-system-card-says-it-filters-out-training-data-th|Anthropic's system card says it filters out training data "that could turn Claude against Anthropic"]]
+- `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]
 - `2026-12-22` [[2026-12-22-anthropic-updates-claude-s-constitution-with-rules-for-agent|Anthropic updates Claude's "constitution" with rules for agents working in groups]]
+- `2026-12-22` [[2026-12-22-anthropic-reports-early-oss-scanner-results-85-077-vulnerabi|Anthropic reports early OSS Scanner results: 85,077 vulnerability reports, 25% patched]]
 - `2026-12-22` [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-to-take-its-cloud-he|An AI-driven ARTEX attack forces Ivanti to take its cloud helpdesk offline; Microsoft tracks the attackers, and 10,000 malicious agent "skills" surface]]
 - `2026-12-21` [[2026-12-21-roadmap-for-ai-foundation-models-in-computational-fluid-dyna|roadmap for AI foundation models in computational fluid dynamics]]
 - `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]

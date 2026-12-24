@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-08-14-ukraine-says-an-nvidia-chip-was-found-inside-a-russian-cruis
 - 2026-05-22-curated-executive-briefing-on-the-most-significant-developme
 - 2026-04-20-model-cadence-tightening-anthropic-openai-and-xai-all-pushed
-- 2026-05-17-hardware-geopolitics-trump-and-xi-discuss-ai-guardrails-nvid
+- 2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer
 embedding_id: 2026-08-14-ukraine-says-nvidia-chip-found-inside-a-russian-cruise-missi
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Ukrainian officials report recovering an Nvidia chip from a Russian cruise missi
 **Entities:** [[Anthropic]] · [[DeepSeek]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Global AI Race]]
 **Canonical:** [[2026-08-14-ukraine-says-nvidia-chip-found-in-russian-cruise-missile]]
-**Related:** [[2026-08-14-ukraine-says-an-nvidia-chip-was-found-inside-a-russian-cruis]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]] · [[2026-04-20-model-cadence-tightening-anthropic-openai-and-xai-all-pushed]] · [[2026-05-17-hardware-geopolitics-trump-and-xi-discuss-ai-guardrails-nvid]]
+**Related:** [[2026-08-14-ukraine-says-an-nvidia-chip-was-found-inside-a-russian-cruis]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]] · [[2026-04-20-model-cadence-tightening-anthropic-openai-and-xai-all-pushed]] · [[2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer]]
 <!-- graph:end -->

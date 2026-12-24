@@ -6,7 +6,7 @@ date: '2026-12-01'
 source: EurekAlert
 url_original: https://www.eurekalert.org/news-releases/browse/all/12?view=summaries&date=12/01/2026
 url_canonical: https://www.eurekalert.org/news-releases/browse/all/12?view=summaries&date=12/01/2026
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-02_060401_Inbox_Daily AI News Digest - December
   2, 2026.md
 content_hash: 93fb570bc37773d3efefcc3062a271a9c969602d5526a9492971f3973ec00c34

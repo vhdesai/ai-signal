@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-16-ai-work-slop-gets-a-harvard-label-and-a-citadel-shaped-real
 - 2026-12-09-citadel-securities-and-ramp-data-suggest-ai-s-jevons-paradox
+- 2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst
 - 2026-07-30-aschenbrenner-s-situational-awareness-ai-fund-forced-to-sell
 - 2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-to-s
-- 2026-10-20-amazon-s-ai-buildout-is-draining-cash
 embedding_id: 2026-05-17-citadel-s-ken-griffin-fairly-depressed-watching-ai-agents-re
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Speaking at Stanford GSB's Leadership Forum, Citadel founder Ken Griffin — unt
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-16-ai-work-slop-gets-a-harvard-label-and-a-citadel-shaped-real]] · [[2026-12-09-citadel-securities-and-ramp-data-suggest-ai-s-jevons-paradox]] · [[2026-07-30-aschenbrenner-s-situational-awareness-ai-fund-forced-to-sell]] · [[2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-to-s]] · [[2026-10-20-amazon-s-ai-buildout-is-draining-cash]]
+**Related:** [[2026-05-16-ai-work-slop-gets-a-harvard-label-and-a-citadel-shaped-real]] · [[2026-12-09-citadel-securities-and-ramp-data-suggest-ai-s-jevons-paradox]] · [[2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst]] · [[2026-07-30-aschenbrenner-s-situational-awareness-ai-fund-forced-to-sell]] · [[2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-to-s]]
 <!-- graph:end -->

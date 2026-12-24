@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-05-05-april-global-vc-funding-hits-56b-100-yoy-growth-driven-by-ai
 - 2026-09-19-pitchbook-ai-s-safety-slowdown-spooks-the-market-and-slows-i
 - 2026-09-22-wsj-cybersecurity-is-getting-white-hot-investor-interest-cye
-- 2026-08-10-half-of-ai-s-record-407b-in-h1-2026-funding-went-to-openai-a
+- 2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors
 embedding_id: 2026-09-23-wsj-pro-cyber-startups-on-pace-to-more-than-double-2024-fund
 event_name: ''
 ---
@@ -39,5 +39,5 @@ WSJ Pro reports cybersecurity startups are on pace for more than double 2024's f
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-07-17-cybersecurity-m-a-heads-for-record-year-as-ai-security-start]] · [[2026-05-05-april-global-vc-funding-hits-56b-100-yoy-growth-driven-by-ai]] · [[2026-09-19-pitchbook-ai-s-safety-slowdown-spooks-the-market-and-slows-i]] · [[2026-09-22-wsj-cybersecurity-is-getting-white-hot-investor-interest-cye]] · [[2026-08-10-half-of-ai-s-record-407b-in-h1-2026-funding-went-to-openai-a]]
+**Related:** [[2026-07-17-cybersecurity-m-a-heads-for-record-year-as-ai-security-start]] · [[2026-05-05-april-global-vc-funding-hits-56b-100-yoy-growth-driven-by-ai]] · [[2026-09-19-pitchbook-ai-s-safety-slowdown-spooks-the-market-and-slows-i]] · [[2026-09-22-wsj-cybersecurity-is-getting-white-hot-investor-interest-cye]] · [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors]]
 <!-- graph:end -->

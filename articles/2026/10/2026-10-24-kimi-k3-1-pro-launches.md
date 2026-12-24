@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-23-moonshot-ai-releases-kimi-k3-1-pro-with-1m-token-context
+- 2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-1m-context-at-0-30-1-20
 - 2026-07-16-moonshot-ai-releases-kimi-k3-a-2-8t-parameter-open-moe-model
 - 2026-07-17-moonshot-ai-releases-kimi-k3-an-open-weight-model-that-tops
 - 2026-07-29-moonshot-ai-opens-kimi-k3-weights-the-largest-open-weight-mo
@@ -37,5 +38,5 @@ Moonshot announces Kimi K3.1 Pro with 1M-token context, app/API access now, and 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-10-23-moonshot-ai-releases-kimi-k3-1-pro-with-1m-token-context]] · [[2026-07-16-moonshot-ai-releases-kimi-k3-a-2-8t-parameter-open-moe-model]] · [[2026-07-17-moonshot-ai-releases-kimi-k3-an-open-weight-model-that-tops]] · [[2026-07-29-moonshot-ai-opens-kimi-k3-weights-the-largest-open-weight-mo]]
+**Related:** [[2026-10-23-moonshot-ai-releases-kimi-k3-1-pro-with-1m-token-context]] · [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-1m-context-at-0-30-1-20]] · [[2026-07-16-moonshot-ai-releases-kimi-k3-a-2-8t-parameter-open-moe-model]] · [[2026-07-17-moonshot-ai-releases-kimi-k3-an-open-weight-model-that-tops]] · [[2026-07-29-moonshot-ai-opens-kimi-k3-weights-the-largest-open-weight-mo]]
 <!-- graph:end -->

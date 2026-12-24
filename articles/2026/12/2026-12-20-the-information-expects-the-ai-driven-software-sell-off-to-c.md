@@ -22,9 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-ai-answers-squeeze-google-s-ad-machine-as-ceos-tell-dealbook
 - 2026-12-21-in-a-since-deleted-post-google-staff-said-ai-answers-are-bre
 - 2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str
-- 2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s
+- 2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors
 embedding_id: 2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c
 event_name: ''
 ---
@@ -38,5 +39,5 @@ The Information predicts that the sell-off in enterprise software driven by fear
 
 **Entities:** [[Adobe]] · [[Google]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-21-in-a-since-deleted-post-google-staff-said-ai-answers-are-bre]] · [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str]] · [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s]]
+**Related:** [[2026-12-22-ai-answers-squeeze-google-s-ad-machine-as-ceos-tell-dealbook]] · [[2026-12-21-in-a-since-deleted-post-google-staff-said-ai-answers-are-bre]] · [[2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str]] · [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors]]
 <!-- graph:end -->

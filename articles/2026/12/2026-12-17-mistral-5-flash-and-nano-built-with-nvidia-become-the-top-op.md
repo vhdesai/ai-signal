@@ -28,6 +28,7 @@ related_article_ids:
 - 2026-12-18-mistral-5-nano-and-flash-built-with-nvidia-are-now-the-top-o
 - 2026-12-17-mistral-ships-open-weight-mistral-nano-and-flash-5-pretraine
 - 2026-12-17-mistral-releases-mistral-5-nano-and-flash-open-weight-models
+- 2026-12-22-mistral-launches-an-open-science-team-as-berkeley-physicists
 embedding_id: 2026-12-17-mistral-5-flash-and-nano-built-with-nvidia-become-the-top-op
 event_name: ''
 ---
@@ -41,5 +42,5 @@ Mistral released open-weight previews of two mixture-of-experts models pretraine
 
 **Entities:** [[DeepSeek]] · [[Mistral]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-18-mistral-5-nano-and-flash-built-with-nvidia-are-now-the-top-o]] · [[2026-12-17-mistral-ships-open-weight-mistral-nano-and-flash-5-pretraine]] · [[2026-12-17-mistral-releases-mistral-5-nano-and-flash-open-weight-models]]
+**Related:** [[2026-12-18-mistral-5-nano-and-flash-built-with-nvidia-are-now-the-top-o]] · [[2026-12-17-mistral-ships-open-weight-mistral-nano-and-flash-5-pretraine]] · [[2026-12-17-mistral-releases-mistral-5-nano-and-flash-open-weight-models]] · [[2026-12-22-mistral-launches-an-open-science-team-as-berkeley-physicists]]
 <!-- graph:end -->

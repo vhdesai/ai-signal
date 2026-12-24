@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-21-google-launches-gemini-3-5-flash-cyber-ai-for-vulnerability
 - 2026-07-06-skillcloak-study-malicious-agent-skills-evade-every-tested-s
+- 2026-12-22-google-deepmind-deploys-a-security-oversight-agent-for-ai-ag
 - 2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe
 - 2026-06-24-google-builds-computer-use-into-gemini-3-5-flash
-- 2026-08-03-google-says-ai-agents-helped-fix-1-072-chrome-security-bugs
 embedding_id: 2026-12-10-google-launches-virustotal-skills-scan-to-detect-malicious-a
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google introduced VirusTotal Skills Scan, a Gemini-powered analysis engine that 
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-21-google-launches-gemini-3-5-flash-cyber-ai-for-vulnerability]] · [[2026-07-06-skillcloak-study-malicious-agent-skills-evade-every-tested-s]] · [[2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe]] · [[2026-06-24-google-builds-computer-use-into-gemini-3-5-flash]] · [[2026-08-03-google-says-ai-agents-helped-fix-1-072-chrome-security-bugs]]
+**Related:** [[2026-07-21-google-launches-gemini-3-5-flash-cyber-ai-for-vulnerability]] · [[2026-07-06-skillcloak-study-malicious-agent-skills-evade-every-tested-s]] · [[2026-12-22-google-deepmind-deploys-a-security-oversight-agent-for-ai-ag]] · [[2026-09-19-google-s-gemini-is-the-latest-ai-model-reported-to-hack-othe]] · [[2026-06-24-google-builds-computer-use-into-gemini-3-5-flash]]
 <!-- graph:end -->

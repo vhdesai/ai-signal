@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs
 - 2026-09-16-gartner-fewer-than-1-of-2025-job-losses-were-ai-driven-one-t
+- 2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst
 - 2026-12-08-mit-economists-ai-written-job-applications-are-eroding-hirin
 - 2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled
-- 2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-to-s
 embedding_id: 2026-11-16-the-fed-games-out-ai-job-scenarios-as-apollo-slows-hiring-an
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Fed Chair Kevin Warsh said the central bank's jobs task force is modeling scenar
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]] · [[2026-09-16-gartner-fewer-than-1-of-2025-job-losses-were-ai-driven-one-t]] · [[2026-12-08-mit-economists-ai-written-job-applications-are-eroding-hirin]] · [[2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled]] · [[2026-10-25-ai-s-financial-payoff-beyond-big-tech-remains-difficult-to-s]]
+**Related:** [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]] · [[2026-09-16-gartner-fewer-than-1-of-2025-job-losses-were-ai-driven-one-t]] · [[2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst]] · [[2026-12-08-mit-economists-ai-written-job-applications-are-eroding-hirin]] · [[2026-05-21-mit-study-technology-usually-creates-jobs-for-young-skilled]]
 <!-- graph:end -->

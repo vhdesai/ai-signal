@@ -1,14 +1,16 @@
 ---
 type: entity-hub
 hub: Baidu
-member_count: 224
+member_count: 226
 ---
 
 # Baidu
 
-> Auto-generated entity hub. 224 connected article(s).
+> Auto-generated entity hub. 226 connected article(s).
 
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
 - `2026-12-20` [[2026-12-20-senate-passes-ai-chip-export-control-package-house-vote-expe|Senate passes AI chip export-control package; House vote expected today, China vows "resolute measures"]]

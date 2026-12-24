@@ -1,14 +1,20 @@
 ---
 type: entity-hub
 hub: Mistral
-member_count: 367
+member_count: 373
 ---
 
 # Mistral
 
-> Auto-generated entity hub. 367 connected article(s).
+> Auto-generated entity hub. 373 connected article(s).
 
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-mistral-launches-an-open-science-team-as-berkeley-physicists|Mistral launches an open-science team as Berkeley physicists use Claude to halve a dark-matter detector's cost]]
+- `2026-12-22` [[2026-12-22-mistral-launches-mistral-discovery-an-open-science-research|Mistral launches Mistral Discovery, an open-science research team]]
+- `2026-12-22` [[2026-12-22-mistral-launches-mistral-discovery-open-science-team|Mistral launches Mistral Discovery open-science team]]
+- `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
+- `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-21` [[2026-12-21-mistral-releases-the-voxtral-3-1-audio-model-family-in-publi|Mistral releases the Voxtral 3.1 audio model family in public preview]]
 - `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]

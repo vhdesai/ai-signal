@@ -27,8 +27,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce
 - 2026-05-27-snowflake-jumps-35-as-it-shows-immunity-to-the-saas-pocalyps
+- 2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra
 - 2026-09-26-ppc-land-chatgpt-loses-20-points-of-us-ai-prompt-share-to-ge
-- 2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini
 embedding_id: 2026-12-02-salesforce-brings-its-crm-into-chatgpt-with-chatgptforce-but
 event_name: ''
 ---
@@ -42,5 +42,5 @@ A beta Salesforce plugin brings sales, marketing and revenue workflows into Chat
 
 **Entities:** [[OpenAI]] · [[Salesforce]] · [[Snowflake]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce]] · [[2026-05-27-snowflake-jumps-35-as-it-shows-immunity-to-the-saas-pocalyps]] · [[2026-09-26-ppc-land-chatgpt-loses-20-points-of-us-ai-prompt-share-to-ge]] · [[2026-05-06-newopenai-opens-chatgpt-ads-to-small-businesses-with-no-mini]]
+**Related:** [[2026-12-02-openai-and-salesforce-expand-partnership-with-chatgptforce]] · [[2026-05-27-snowflake-jumps-35-as-it-shows-immunity-to-the-saas-pocalyps]] · [[2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra]] · [[2026-09-26-ppc-land-chatgpt-loses-20-points-of-us-ai-prompt-share-to-ge]]
 <!-- graph:end -->

@@ -25,9 +25,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-11-oracle-expands-restructuring-by-another-700m-as-ai-data-cent
 - 2026-04-02-oracle-began-notifying-thousands-of-employees-across-the-u-s
+- 2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst
+- 2026-12-23-oracle-reportedly-weighs-cutting-more-than-41-000-jobs-as-it
 - 2026-04-06-oracle-is-reportedly-planning-layoffs-of-between-20-000-and
-- 2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y
-- 2026-06-22-oracle-discloses-21-000-job-cuts-over-12-months-citing-ai-ad
 embedding_id: 2026-09-12-oracle-reportedly-weighing-further-job-cuts-as-ai-data-cente
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Oracle is reported to be considering additional workforce reductions as accelera
 
 **Entities:** [[Oracle]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-11-oracle-expands-restructuring-by-another-700m-as-ai-data-cent]] · [[2026-04-02-oracle-began-notifying-thousands-of-employees-across-the-u-s]] · [[2026-04-06-oracle-is-reportedly-planning-layoffs-of-between-20-000-and]] · [[2026-07-11-oracle-s-ai-capex-and-debt-load-weigh-on-the-stock-down-29-y]] · [[2026-06-22-oracle-discloses-21-000-job-cuts-over-12-months-citing-ai-ad]]
+**Related:** [[2026-09-11-oracle-expands-restructuring-by-another-700m-as-ai-data-cent]] · [[2026-04-02-oracle-began-notifying-thousands-of-employees-across-the-u-s]] · [[2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst]] · [[2026-12-23-oracle-reportedly-weighs-cutting-more-than-41-000-jobs-as-it]] · [[2026-04-06-oracle-is-reportedly-planning-layoffs-of-between-20-000-and]]
 <!-- graph:end -->

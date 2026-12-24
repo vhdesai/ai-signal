@@ -1,17 +1,31 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2366
+member_count: 2380
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2366 connected article(s).
+> Auto-generated entity hub. 2380 connected article(s).
 
+- `2026-12-23` [[2026-12-23-s-p-cuts-nvidia-s-credit-rating-as-huang-names-an-emergency|S&P cuts Nvidia's credit rating as Huang names an emergency succession team; SpaceX reportedly plans $250B of 2027 chip purchases]]
+- `2026-12-23` [[2026-12-23-s-p-cuts-nvidia-to-aa-as-huang-unveils-an-interim-chief-oper|S&P cuts Nvidia to AA- as Huang unveils an “interim chief operating team” and a rent-not-sell chip plan]]
+- `2026-12-23` [[2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer|Nvidia modules turn up in Iranian drones as an unused Commerce blacklist and Alibaba's “L20D” filings expose enforcement gaps]]
+- `2026-12-23` [[2026-12-23-nyt-nvidia-modules-found-in-iranian-drones-used-against-us-f|NYT: Nvidia modules found in Iranian drones used against US forces]]
+- `2026-12-23` [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors|AI took 71% of 2026's disclosed venture dollars as investors chase the next trillion-dollar startup]]
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
+- `2026-12-22` [[2026-12-22-wsj-alibaba-filings-point-to-banned-nvidia-b300-chips-under|WSJ: Alibaba filings point to banned Nvidia B300 chips under an "L20D" label]]
+- `2026-12-22` [[2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill|Trump won't commit to signing the AI chip export bill]]
+- `2026-12-22` [[2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a|Trump wavers on the unanimous chip-export bill, warning of a “serious trade war,” as China weighs a rare-earth ban]]
+- `2026-12-22` [[2026-12-22-spacex-becomes-nvidia-s-biggest-customer-as-ratings-agencies|SpaceX becomes Nvidia's biggest customer as ratings agencies split over its $44 billion chip financing]]
+- `2026-12-22` [[2026-12-22-s-p-downgrades-nvidia-to-aa-as-chip-stocks-slide-on-export-b|S&P downgrades Nvidia to AA- as chip stocks slide on export-bill fallout]]
 - `2026-12-22` [[2026-12-22-reuters-intel-wins-20b-in-chinese-ai-chip-commitments-from-b|Reuters: Intel wins $20B+ in Chinese AI chip commitments from ByteDance, Alibaba and Tencent as Nvidia falters]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
 - `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
+- `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
 - `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-22` [[2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa|Chip stocks slide on export-bill risk; S&P cuts Nvidia to AA]]
+- `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]
 - `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-13b-hugging-face-deal-as-the|Senators press DOJ on Nvidia's ~$13B Hugging Face deal as the EU takes over the merger review]]
 - `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-21` [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as|Scrutiny of Nvidia chip diversion widens across Southeast Asia]]

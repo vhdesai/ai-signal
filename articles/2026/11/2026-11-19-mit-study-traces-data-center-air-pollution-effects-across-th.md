@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-08-mit-researchers-link-data-center-air-pollution-to-about-650
+- 2026-12-22-mit-links-650-us-deaths-in-2023-to-air-pollution-from-data-c
 - 2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met
+- 2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr
 - 2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
-- 2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th
-- 2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss
 embedding_id: 2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th
 event_name: ''
 ---
@@ -40,5 +40,5 @@ MIT researchers modeled how data-center electricity demand changes generation ac
 
 **Entities:** [[AMD]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-08-mit-researchers-link-data-center-air-pollution-to-about-650]] · [[2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met]] · [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-09-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]] · [[2026-12-09-mit-uses-satellites-to-measure-an-ai-data-center-s-nox-emiss]]
+**Related:** [[2026-12-08-mit-researchers-link-data-center-air-pollution-to-about-650]] · [[2026-12-22-mit-links-650-us-deaths-in-2023-to-air-pollution-from-data-c]] · [[2026-11-19-ai-s-power-bill-comes-due-data-centers-drive-grid-growth-met]] · [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr]] · [[2026-12-08-mit-measures-an-ai-data-center-s-pollution-from-space-for-th]]
 <!-- graph:end -->

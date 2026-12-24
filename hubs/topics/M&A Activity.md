@@ -1,13 +1,15 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 659
+member_count: 661
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 659 connected article(s).
+> Auto-generated topic hub. 661 connected article(s).
 
+- `2026-12-23` [[2026-12-23-sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigmen|SAP enters exclusive talks to buy AI planning startup Pigment for about $3 billion]]
+- `2026-12-23` [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors|AI took 71% of 2026's disclosed venture dollars as investors chase the next trillion-dollar startup]]
 - `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-13b-hugging-face-deal-as-the|Senators press DOJ on Nvidia's ~$13B Hugging Face deal as the EU takes over the merger review]]
 - `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]

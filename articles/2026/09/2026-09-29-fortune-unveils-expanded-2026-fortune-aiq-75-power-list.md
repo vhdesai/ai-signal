@@ -22,9 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors
 - 2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel
 - 2026-05-22-curated-executive-briefing-on-the-most-significant-developme
-- 2026-04-28-big-tech-ai-earnings-week-opens-wall-street-demands-measurab
 embedding_id: 2026-09-29-fortune-unveils-expanded-2026-fortune-aiq-75-power-list
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The second annual ranking of Fortune 500 companies generating measurable busines
 
 **Entities:** [[Amazon]] · [[Microsoft]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]] · [[2026-04-28-big-tech-ai-earnings-week-opens-wall-street-demands-measurab]]
+**Related:** [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors]] · [[2026-05-21-magnificent-seven-q1-2026-earnings-nvidia-rounds-out-ai-fuel]] · [[2026-05-22-curated-executive-briefing-on-the-most-significant-developme]]
 <!-- graph:end -->

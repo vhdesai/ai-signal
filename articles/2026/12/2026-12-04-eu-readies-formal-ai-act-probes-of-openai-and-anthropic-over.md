@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob
 - 2026-08-03-eu-ai-act-enforcement-powers-go-live-targeting-openai-anthro
 - 2026-09-30-ftc-opens-probe-of-openai-anthropic-and-other-ai-labs
-- 2026-12-11-openai-and-anthropic-file-replies-to-eu-ai-office-requests-f
+- 2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight
 embedding_id: 2026-12-04-eu-readies-formal-ai-act-probes-of-openai-and-anthropic-over
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The European Commission plans to open formal proceedings against OpenAI and Anth
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob]] · [[2026-08-03-eu-ai-act-enforcement-powers-go-live-targeting-openai-anthro]] · [[2026-09-30-ftc-opens-probe-of-openai-anthropic-and-other-ai-labs]] · [[2026-12-11-openai-and-anthropic-file-replies-to-eu-ai-office-requests-f]]
+**Related:** [[2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob]] · [[2026-08-03-eu-ai-act-enforcement-powers-go-live-targeting-openai-anthro]] · [[2026-09-30-ftc-opens-probe-of-openai-anthropic-and-other-ai-labs]] · [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]]
 <!-- graph:end -->

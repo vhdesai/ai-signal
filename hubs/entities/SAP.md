@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: SAP
-member_count: 27
+member_count: 30
 ---
 
 # SAP
 
-> Auto-generated entity hub. 27 connected article(s).
+> Auto-generated entity hub. 30 connected article(s).
 
+- `2026-12-23` [[2026-12-23-sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigmen|SAP enters exclusive talks to buy AI planning startup Pigment for about $3 billion]]
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
+- `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
 - `2026-12-15` [[2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-for-a|Nvidia releases Nemotron 3.5 Decision, an open 8B model for agent decisions]]
 - `2026-12-15` [[2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-decision-mo|NVIDIA releases Nemotron 3.5 Decision, an open 8B decision model for AI agents]]
 - `2026-12-09` [[2026-12-09-hercules-raises-41-million-series-a-to-challenge-salesforce|Hercules Raises $41 Million Series A to Challenge Salesforce and SAP With AI-Built Software]]

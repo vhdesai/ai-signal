@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-07-27-nvidia-s-reported-750b-deal-pipeline-revives-circular-financ
 - 2026-05-18-nvidia-has-committed-more-than-40b-to-equity-investments-in
 - 2026-05-09-hot-nvidia-commits-40-billion-to-equity-ai-deals-in-2026-bef
+- 2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors
 - 2026-10-07-nvidia-s-100b-dealmaking-engine-moves-toward-robots-self-dri
 embedding_id: 2026-11-18-nvidia-turns-disciplined-and-selective-on-the-investments-th
 event_name: ''
@@ -39,5 +40,5 @@ Kress told analysts Nvidia is rigorously evaluating future investments, commitme
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-07-27-nvidia-s-reported-750b-deal-pipeline-revives-circular-financ]] · [[2026-05-18-nvidia-has-committed-more-than-40b-to-equity-investments-in]] · [[2026-05-09-hot-nvidia-commits-40-billion-to-equity-ai-deals-in-2026-bef]] · [[2026-10-07-nvidia-s-100b-dealmaking-engine-moves-toward-robots-self-dri]]
+**Related:** [[2026-07-27-nvidia-s-reported-750b-deal-pipeline-revives-circular-financ]] · [[2026-05-18-nvidia-has-committed-more-than-40b-to-equity-investments-in]] · [[2026-05-09-hot-nvidia-commits-40-billion-to-equity-ai-deals-in-2026-bef]] · [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors]] · [[2026-10-07-nvidia-s-100b-dealmaking-engine-moves-toward-robots-self-dri]]
 <!-- graph:end -->

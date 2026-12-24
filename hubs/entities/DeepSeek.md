@@ -1,17 +1,20 @@
 ---
 type: entity-hub
 hub: DeepSeek
-member_count: 715
+member_count: 718
 ---
 
 # DeepSeek
 
-> Auto-generated entity hub. 715 connected article(s).
+> Auto-generated entity hub. 718 connected article(s).
 
+- `2026-12-23` [[2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer|Nvidia modules turn up in Iranian drones as an unused Commerce blacklist and Alibaba's “L20D” filings expose enforcement gaps]]
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w|New CyberWarBench finds open-weight models can breach some web apps in under five minutes for less than 25 cents]]
 - `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
 - `2026-12-22` [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-a-low-cost-model-aimed|Moonshot AI launches Kimi K3.2 Flash, a low-cost model aimed squarely at DeepSeek]]
 - `2026-12-22` [[2026-12-22-deepseek-reportedly-preparing-its-first-paid-consumer-tier-p|DeepSeek reportedly preparing its first paid consumer tier — pay-as-you-go rather than subscription]]
+- `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]
 - `2026-12-22` [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off|An AI-driven ARTEX attack forces Ivanti's cloud helpdesk offline as 10,000 malicious agent skills surface]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]

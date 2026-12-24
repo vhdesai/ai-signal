@@ -26,7 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod
 - 2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders
-- 2026-12-11-microsoft-s-upcoming-mai-code-2-1-matches-gpt-6-2-astra-on-a
+- 2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra
 embedding_id: 2026-12-11-openai-releases-gpt-6-3-astra-adding-native-audio-and-motion
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI's new flagship targets coding, professional work and visual design, and f
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]] · [[2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders]] · [[2026-12-11-microsoft-s-upcoming-mai-code-2-1-matches-gpt-6-2-astra-on-a]]
+**Related:** [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]] · [[2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders]] · [[2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra]]
 <!-- graph:end -->

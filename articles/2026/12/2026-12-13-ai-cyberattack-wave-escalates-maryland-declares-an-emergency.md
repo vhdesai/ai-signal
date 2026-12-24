@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-12-12-ai-cyberattack-wave-escalates-maryland-declares-emergency-so
 - 2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks
 - 2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a
+- 2026-12-23-kansas-declares-a-disaster-after-an-ai-driven-attack-exposes
 - 2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s
-- 2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h
 embedding_id: 2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Maryland Governor Wes Moore became the first governor to declare a state of emer
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-12-ai-cyberattack-wave-escalates-maryland-declares-emergency-so]] · [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a]] · [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]] · [[2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h]]
+**Related:** [[2026-12-12-ai-cyberattack-wave-escalates-maryland-declares-emergency-so]] · [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a]] · [[2026-12-23-kansas-declares-a-disaster-after-an-ai-driven-attack-exposes]] · [[2026-12-10-ai-powered-attacks-hit-unemployment-systems-in-at-least-17-s]]
 <!-- graph:end -->

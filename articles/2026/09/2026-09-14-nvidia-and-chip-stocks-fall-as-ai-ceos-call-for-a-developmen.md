@@ -30,7 +30,7 @@ related_article_ids:
 - 2026-11-09-nvidia-shares-fall-about-5-before-monday-s-open-as-investors
 - 2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8
 - 2026-07-28-nvidia-briefly-cedes-largest-us-company-crown-to-apple-in-an
-- 2026-09-13-ai-stock-weakness-collides-with-oil-shock-and-rate-concerns
+- 2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa
 embedding_id: 2026-09-14-nvidia-and-chip-stocks-fall-as-ai-ceos-call-for-a-developmen
 event_name: ''
 ---
@@ -44,5 +44,5 @@ Nvidia fell roughly 2% pre-market Monday, with Broadcom down 3%, Intel 5%, and M
 
 **Entities:** [[Anthropic]] · [[Intel]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Company Investments]]
-**Related:** [[2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum]] · [[2026-11-09-nvidia-shares-fall-about-5-before-monday-s-open-as-investors]] · [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8]] · [[2026-07-28-nvidia-briefly-cedes-largest-us-company-crown-to-apple-in-an]] · [[2026-09-13-ai-stock-weakness-collides-with-oil-shock-and-rate-concerns]]
+**Related:** [[2026-11-24-ai-chip-stocks-retreat-as-the-rebound-loses-momentum]] · [[2026-11-09-nvidia-shares-fall-about-5-before-monday-s-open-as-investors]] · [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8]] · [[2026-07-28-nvidia-briefly-cedes-largest-us-company-crown-to-apple-in-an]] · [[2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa]]
 <!-- graph:end -->

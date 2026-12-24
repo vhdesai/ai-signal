@@ -29,8 +29,8 @@ related_article_ids:
 - 2026-09-13-tom-s-hardware-chinese-military-researchers-built-16-air-def
 - 2026-07-06-beijing-weighs-restricting-overseas-access-to-advanced-chine
 - 2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports
+- 2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer
 - 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
-- 2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f
 embedding_id: 2026-12-10-us-air-force-restricts-platform-one-after-ai-firm-finds-chin
 event_name: ''
 ---
@@ -44,5 +44,5 @@ The US Air Force has restricted access to Platform One, its flagship software de
 
 **Entities:** [[Alibaba]] · [[Baidu]] · [[Huawei]] · [[Tencent]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-09-13-tom-s-hardware-chinese-military-researchers-built-16-air-def]] · [[2026-07-06-beijing-weighs-restricting-overseas-access-to-advanced-chine]] · [[2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-11-11-us-moves-to-close-china-s-remote-ai-chip-access-as-chinese-f]]
+**Related:** [[2026-09-13-tom-s-hardware-chinese-military-researchers-built-16-air-def]] · [[2026-07-06-beijing-weighs-restricting-overseas-access-to-advanced-chine]] · [[2026-12-09-senator-cotton-flags-us-data-center-loophole-as-wsj-reports]] · [[2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]]
 <!-- graph:end -->

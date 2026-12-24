@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-14-openai-reportedly-preparing-legal-action-against-apple-over
+- 2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra
 - 2026-04-01-openai-has-expanded-chatgpt-s-reach-to-apple-carplay-enablin
 - 2026-08-21-chatgpt-gains-a-messages-integration-on-macos
-- 2026-07-12-apple-escalates-trade-secret-suit-against-openai-next-siri-t
 embedding_id: 2026-09-24-openai-tells-court-the-apple-intelligence-chatgpt-integratio
 event_name: ''
 ---
@@ -41,5 +41,5 @@ In court filings, OpenAI said the 2024 deal placing ChatGPT inside Apple Intelli
 
 **Entities:** [[Apple]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-14-openai-reportedly-preparing-legal-action-against-apple-over]] · [[2026-04-01-openai-has-expanded-chatgpt-s-reach-to-apple-carplay-enablin]] · [[2026-08-21-chatgpt-gains-a-messages-integration-on-macos]] · [[2026-07-12-apple-escalates-trade-secret-suit-against-openai-next-siri-t]]
+**Related:** [[2026-05-14-openai-reportedly-preparing-legal-action-against-apple-over]] · [[2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra]] · [[2026-04-01-openai-has-expanded-chatgpt-s-reach-to-apple-carplay-enablin]] · [[2026-08-21-chatgpt-gains-a-messages-integration-on-macos]]
 <!-- graph:end -->

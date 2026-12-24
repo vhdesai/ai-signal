@@ -1,23 +1,42 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 6556
+member_count: 6575
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 6556 connected article(s).
+> Auto-generated topic hub. 6575 connected article(s).
 
+- `2026-12-23` [[2026-12-23-sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigmen|SAP enters exclusive talks to buy AI planning startup Pigment for about $3 billion]]
+- `2026-12-23` [[2026-12-23-s-p-cuts-nvidia-s-credit-rating-as-huang-names-an-emergency|S&P cuts Nvidia's credit rating as Huang names an emergency succession team; SpaceX reportedly plans $250B of 2027 chip purchases]]
+- `2026-12-23` [[2026-12-23-s-p-cuts-nvidia-to-aa-as-huang-unveils-an-interim-chief-oper|S&P cuts Nvidia to AA- as Huang unveils an “interim chief operating team” and a rent-not-sell chip plan]]
+- `2026-12-23` [[2026-12-23-oracle-reportedly-weighs-cutting-more-than-41-000-jobs-as-it|Oracle reportedly weighs cutting more than 41,000 jobs as it pours money into AI]]
+- `2026-12-23` [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors|AI took 71% of 2026's disclosed venture dollars as investors chase the next trillion-dollar startup]]
+- `2026-12-22` [[2026-12-22-spacex-becomes-nvidia-s-biggest-customer-as-ratings-agencies|SpaceX becomes Nvidia's biggest customer as ratings agencies split over its $44 billion chip financing]]
+- `2026-12-22` [[2026-12-22-s-p-downgrades-nvidia-to-aa-as-chip-stocks-slide-on-export-b|S&P downgrades Nvidia to AA- as chip stocks slide on export-bill fallout]]
 - `2026-12-22` [[2026-12-22-reuters-intel-wins-20b-in-chinese-ai-chip-commitments-from-b|Reuters: Intel wins $20B+ in Chinese AI chip commitments from ByteDance, Alibaba and Tencent as Nvidia falters]]
+- `2026-12-22` [[2026-12-22-openai-upgrades-chatgpt-for-financial-services-with-gpt-6-3|OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra]]
+- `2026-12-22` [[2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra|OpenAI moves ChatGPT for Financial Services to GPT-6.3 Astra as Cognition puts Devin on iPhone and iPad]]
 - `2026-12-22` [[2026-12-22-openai-hires-more-senior-communications-staff-from-uber-ahea|OpenAI hires more senior communications staff from Uber ahead of a possible IPO]]
+- `2026-12-22` [[2026-12-22-mistral-launches-mistral-discovery-an-open-science-research|Mistral launches Mistral Discovery, an open-science research team]]
+- `2026-12-22` [[2026-12-22-microsoft-brings-claude-opus-5-6-and-sonnet-5-6-into-microso|Microsoft brings Claude Opus 5.6 and Sonnet 5.6 into Microsoft 365 Copilot a day after launch]]
+- `2026-12-22` [[2026-12-22-microsoft-adds-claude-opus-5-6-and-sonnet-5-6-to-microsoft-c|Microsoft adds Claude Opus 5.6 and Sonnet 5.6 to Microsoft Copilot]]
 - `2026-12-22` [[2026-12-22-india-overtakes-the-us-as-chatgpt-s-largest-market-as-weekly|India overtakes the US as ChatGPT's largest market as weekly users pass 1.2 billion]]
 - `2026-12-22` [[2026-12-22-google-deepmind-details-real-time-security-monitoring-for-ai|Google DeepMind details real-time security monitoring for AI agents and launches Antigravity on phones]]
 - `2026-12-22` [[2026-12-22-deepseek-reportedly-preparing-its-first-paid-consumer-tier-p|DeepSeek reportedly preparing its first paid consumer tier — pay-as-you-go rather than subscription]]
+- `2026-12-22` [[2026-12-22-databricks-makes-its-ai-functions-async-api-generally-availa|Databricks makes its AI Functions async API generally available]]
+- `2026-12-22` [[2026-12-22-cognition-brings-its-devin-coding-agent-to-iphone-and-ipad-c|Cognition brings its Devin coding agent to iPhone and iPad; ChatGPT for Financial Services moves to GPT-6.3 Astra]]
+- `2026-12-22` [[2026-12-22-cognition-brings-its-devin-coding-agent-to-iphone-and-ipad|Cognition brings its Devin coding agent to iPhone and iPad]]
+- `2026-12-22` [[2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa|Chip stocks slide on export-bill risk; S&P cuts Nvidia to AA]]
 - `2026-12-22` [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as|Anthropic sheds nearly $90 billion on its Nasdaq-100 debut as OpenAI prepares for an IPO tightrope]]
+- `2026-12-22` [[2026-12-22-anthropic-shares-fall-7-17-in-the-wider-ai-selloff|Anthropic shares fall 7.17% in the wider AI selloff]]
+- `2026-12-22` [[2026-12-22-ai-answers-squeeze-google-s-ad-machine-as-ceos-tell-dealbook|AI answers squeeze Google's ad machine as CEOs tell DealBook they've swapped search for AI]]
 - `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-13b-hugging-face-deal-as-the|Senators press DOJ on Nvidia's ~$13B Hugging Face deal as the EU takes over the merger review]]
 - `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]
 - `2026-12-21` [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s|Private lenders grow cautious on the AI buildout as Oracle's data-center bet strains its balance sheet]]
+- `2026-12-21` [[2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst|Oracle eyes a sub-100,000 workforce as banks shrink analyst classes and the Big Four train staff with AI role-play]]
 - `2026-12-21` [[2026-12-21-openai-introduces-gpt-6-2-cyber-for-vetted-security-customer|OpenAI introduces GPT-6.2 Cyber for vetted security customers]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-21` [[2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate|Meta's Muse Network lets users' personal AI agents coordinate plans with each other]]

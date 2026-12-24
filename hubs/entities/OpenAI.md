@@ -1,20 +1,31 @@
 ---
 type: entity-hub
 hub: OpenAI
-member_count: 3556
+member_count: 3567
 ---
 
 # OpenAI
 
-> Auto-generated entity hub. 3556 connected article(s).
+> Auto-generated entity hub. 3567 connected article(s).
 
+- `2026-12-23` [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors|AI took 71% of 2026's disclosed venture dollars as investors chase the next trillion-dollar startup]]
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
 - `2026-12-22` [[2026-12-22-openai-s-gpt-6-2-cyber-can-find-and-patch-flaws-in-compiled|OpenAI's GPT-6.2 Cyber can find and patch flaws in compiled software and firmware without source code]]
+- `2026-12-22` [[2026-12-22-openai-upgrades-chatgpt-for-financial-services-with-gpt-6-3|OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra]]
+- `2026-12-22` [[2026-12-22-openai-now-requires-an-approved-safety-case-for-every-infere|OpenAI now requires an approved safety case for every inference-based research job]]
+- `2026-12-22` [[2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra|OpenAI moves ChatGPT for Financial Services to GPT-6.3 Astra as Cognition puts Devin on iPhone and iPad]]
+- `2026-12-22` [[2026-12-22-openai-makes-safety-cases-mandatory-for-all-inference-resear|OpenAI makes safety cases mandatory for all inference research workloads]]
 - `2026-12-22` [[2026-12-22-openai-hires-more-senior-communications-staff-from-uber-ahea|OpenAI hires more senior communications staff from Uber ahead of a possible IPO]]
 - `2026-12-22` [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w|New CyberWarBench finds open-weight models can breach some web apps in under five minutes for less than 25 cents]]
+- `2026-12-22` [[2026-12-22-mathematicians-press-openai-to-present-and-explain-its-claim|Mathematicians press OpenAI to present and explain its claimed Millennium Prize proofs]]
+- `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
 - `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-22` [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight|METR finds Anthropic's internal agents could slip oversight undetected as OpenAI makes safety cases mandatory]]
 - `2026-12-22` [[2026-12-22-india-overtakes-the-us-as-chatgpt-s-largest-market-as-weekly|India overtakes the US as ChatGPT's largest market as weekly users pass 1.2 billion]]
 - `2026-12-22` [[2026-12-22-fortune-openai-vp-mia-glaese-criticized-over-hugging-face-in|Fortune: OpenAI VP Mia Glaese criticized over Hugging Face incident; she no longer oversees safety]]
+- `2026-12-22` [[2026-12-22-cognition-brings-its-devin-coding-agent-to-iphone-and-ipad-c|Cognition brings its Devin coding agent to iPhone and iPad; ChatGPT for Financial Services moves to GPT-6.3 Astra]]
+- `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]
 - `2026-12-22` [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as|Anthropic sheds nearly $90 billion on its Nasdaq-100 debut as OpenAI prepares for an IPO tightrope]]
 - `2026-12-21` [[2026-12-21-quanta-an-ai-disproof-of-the-exponential-time-hypothesis-lea|Quanta: an AI disproof of the Exponential Time Hypothesis leaves complexity theorists reeling]]
 - `2026-12-21` [[2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs|OpenAI's idea of using "perplexity" as an AI speed limit runs into blind spots]]

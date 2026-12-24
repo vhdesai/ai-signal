@@ -8,7 +8,7 @@ member_count: 2483
 
 > Auto-generated topic hub. 2483 connected article(s).
 
-- `2026-12-22` [[2026-12-22-mit-uses-reinforcement-learning-to-cut-green-hydrogen-electr|MIT uses reinforcement learning to cut green-hydrogen electrolyzer degradation by about 60%]]
+- `2026-12-22` [[2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad|US chip-export bill: Trump noncommittal as China weighs broader rare-earth curbs]]
 - `2026-12-21` [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as|Scrutiny of Nvidia chip diversion widens across Southeast Asia]]
 - `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]
 - `2026-12-21` [[2026-12-21-nscale-s-west-virginia-data-center-for-anthropic-suffered-a|Nscale’s West Virginia data center for Anthropic suffered a partial structural collapse, FT reports]]

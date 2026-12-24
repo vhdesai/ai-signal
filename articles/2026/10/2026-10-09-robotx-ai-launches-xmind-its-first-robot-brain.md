@@ -5,7 +5,7 @@ date: '2026-10-09'
 source: AiThority
 url_original: https://aithority.com/robots/robotx-ai-launches-its-first-robot-brain-xmind-ahead-of-techcrunch-disrupt-2026/
 url_canonical: https://aithority.com/robots/robotx-ai-launches-its-first-robot-brain-xmind-ahead-of-techcrunch-disrupt-2026/
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-10-09_064735_Inbox_ClawPilot - Daily AI News Digest
   - October 9, 2026.md
 content_hash: b59e16179b4efd3e5b96c99762ef9b74f16e1c74e9ff117d71647c76f726f7b8

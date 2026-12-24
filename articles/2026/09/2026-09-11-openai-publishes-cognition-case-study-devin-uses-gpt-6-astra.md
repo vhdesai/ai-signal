@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-11-cognition-raises-2b-at-a-48b-valuation-as-agentic-coding-tak
 - 2026-09-14-openai-publishes-perplexity-case-study-astra-now-trusted-wit
-- 2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation
-- 2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate
+- 2026-12-22-cognition-brings-its-devin-coding-agent-to-iphone-and-ipad-c
+- 2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra
 embedding_id: 2026-09-11-openai-publishes-cognition-case-study-devin-uses-gpt-6-astra
 event_name: ''
 ---
@@ -38,5 +38,5 @@ OpenAI published a customer story with Cognition detailing how Devin uses GPT-6 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-11-cognition-raises-2b-at-a-48b-valuation-as-agentic-coding-tak]] · [[2026-09-14-openai-publishes-perplexity-case-study-astra-now-trusted-wit]] · [[2026-05-27-cognition-ai-devin-raises-1b-at-25b-pre-money-valuation]] · [[2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate]]
+**Related:** [[2026-09-11-cognition-raises-2b-at-a-48b-valuation-as-agentic-coding-tak]] · [[2026-09-14-openai-publishes-perplexity-case-study-astra-now-trusted-wit]] · [[2026-12-22-cognition-brings-its-devin-coding-agent-to-iphone-and-ipad-c]] · [[2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra]]
 <!-- graph:end -->

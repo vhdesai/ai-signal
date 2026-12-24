@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-10-nvidia-shrugs-off-ai-credit-jitters-hitting-broadcom-and-ora
 - 2026-10-09-business-insider-wall-street-is-inventing-a-new-financial-sy
+- 2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa
 - 2026-05-14-nvidia-heads-into-q1-earnings-with-chip-stocks-at-fresh-high
 - 2026-12-04-nvidia-delays-its-quarterly-filing-discloses-material-weakne
 embedding_id: 2026-10-01-nvidia-admits-it-could-trigger-a-credit-risk-shock-that-coll
@@ -39,5 +40,5 @@ event_name: ''
 
 **Entities:** [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-10-nvidia-shrugs-off-ai-credit-jitters-hitting-broadcom-and-ora]] · [[2026-10-09-business-insider-wall-street-is-inventing-a-new-financial-sy]] · [[2026-05-14-nvidia-heads-into-q1-earnings-with-chip-stocks-at-fresh-high]] · [[2026-12-04-nvidia-delays-its-quarterly-filing-discloses-material-weakne]]
+**Related:** [[2026-10-10-nvidia-shrugs-off-ai-credit-jitters-hitting-broadcom-and-ora]] · [[2026-10-09-business-insider-wall-street-is-inventing-a-new-financial-sy]] · [[2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa]] · [[2026-05-14-nvidia-heads-into-q1-earnings-with-chip-stocks-at-fresh-high]] · [[2026-12-04-nvidia-delays-its-quarterly-filing-discloses-material-weakne]]
 <!-- graph:end -->

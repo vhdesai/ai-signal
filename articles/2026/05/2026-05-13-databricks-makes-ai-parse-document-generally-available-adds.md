@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-08-07-databricks-adds-ai-search-sql-function-and-natural-language
 - 2026-08-27-cohere-releases-parse-5-a-2-3b-vision-language-model-for-ent
 - 2026-08-03-databricks-makes-variant-generally-available-for-semi-struct
-- 2026-07-22-oracle-and-databricks-add-ai-native-enterprise-workflow-buil
+- 2026-12-22-databricks-makes-its-ai-functions-async-api-generally-availa
 embedding_id: 2026-05-13-databricks-makes-ai-parse-document-generally-available-adds
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Databricks made ai_parse_document — its function for extracting structured con
 
 **Entities:** [[Databricks]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-05-15-databricks-made-its-ai-parse-document-function-generally-ava]] · [[2026-08-07-databricks-adds-ai-search-sql-function-and-natural-language]] · [[2026-08-27-cohere-releases-parse-5-a-2-3b-vision-language-model-for-ent]] · [[2026-08-03-databricks-makes-variant-generally-available-for-semi-struct]] · [[2026-07-22-oracle-and-databricks-add-ai-native-enterprise-workflow-buil]]
+**Related:** [[2026-05-15-databricks-made-its-ai-parse-document-function-generally-ava]] · [[2026-08-07-databricks-adds-ai-search-sql-function-and-natural-language]] · [[2026-08-27-cohere-releases-parse-5-a-2-3b-vision-language-model-for-ent]] · [[2026-08-03-databricks-makes-variant-generally-available-for-semi-struct]] · [[2026-12-22-databricks-makes-its-ai-functions-async-api-generally-availa]]
 <!-- graph:end -->

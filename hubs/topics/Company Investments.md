@@ -1,15 +1,18 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1657
+member_count: 1660
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1657 connected article(s).
+> Auto-generated topic hub. 1660 connected article(s).
 
+- `2026-12-23` [[2026-12-23-sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigmen|SAP enters exclusive talks to buy AI planning startup Pigment for about $3 billion]]
+- `2026-12-22` [[2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra|OpenAI moves ChatGPT for Financial Services to GPT-6.3 Astra as Cognition puts Devin on iPhone and iPad]]
 - `2026-12-22` [[2026-12-22-openai-hires-more-senior-communications-staff-from-uber-ahea|OpenAI hires more senior communications staff from Uber ahead of a possible IPO]]
 - `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-22` [[2026-12-22-cognition-brings-its-devin-coding-agent-to-iphone-and-ipad|Cognition brings its Devin coding agent to iPhone and iPad]]
 - `2026-12-22` [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as|Anthropic sheds nearly $90 billion on its Nasdaq-100 debut as OpenAI prepares for an IPO tightrope]]
 - `2026-12-21` [[2026-12-21-openai-opens-voyager-early-access-program-first-model-gpt-ad|OpenAI opens “Voyager” early-access program; first model GPT-Ada limited to select partners]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-program-giving-select-partners-early|OpenAI launches Voyager program, giving select partners early access to GPT-Ada]]

@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-16-in-a-viral-story-generating-1-300-hacker-news-points-anthrop
 - 2026-12-05-bitcoin-has-halved-in-a-month-as-ai-driven-encryption-fears
+- 2026-12-23-claude-s-review-of-bitcoin-s-quantum-resistance-plans-sends
 - 2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co
 - 2026-07-14-softbank-says-ai-could-require-5t-a-year-by-2040-reflection
-- 2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred
 embedding_id: 2026-05-14-ai-recovers-11-year-old-bitcoin-wallet-worth-400k-via-3-5-tr
 event_name: ''
 ---
@@ -38,5 +38,5 @@ An AI system successfully recovered an 11-year-old Bitcoin wallet containing app
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-16-in-a-viral-story-generating-1-300-hacker-news-points-anthrop]] · [[2026-12-05-bitcoin-has-halved-in-a-month-as-ai-driven-encryption-fears]] · [[2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co]] · [[2026-07-14-softbank-says-ai-could-require-5t-a-year-by-2040-reflection]] · [[2026-08-12-researchers-recover-encrypted-reasoning-traces-and-live-cred]]
+**Related:** [[2026-05-16-in-a-viral-story-generating-1-300-hacker-news-points-anthrop]] · [[2026-12-05-bitcoin-has-halved-in-a-month-as-ai-driven-encryption-fears]] · [[2026-12-23-claude-s-review-of-bitcoin-s-quantum-resistance-plans-sends]] · [[2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co]] · [[2026-07-14-softbank-says-ai-could-require-5t-a-year-by-2040-reflection]]
 <!-- graph:end -->

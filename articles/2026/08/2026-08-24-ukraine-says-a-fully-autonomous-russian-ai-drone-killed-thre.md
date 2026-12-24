@@ -24,7 +24,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-14-ukraine-says-an-nvidia-chip-was-found-inside-a-russian-cruis
-- 2026-09-26-former-ukrainian-defense-minister-fedorov-pitches-a-private
+- 2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer
+- 2026-12-23-nyt-nvidia-modules-found-in-iranian-drones-used-against-us-f
 embedding_id: 2026-08-24-ukraine-says-a-fully-autonomous-russian-ai-drone-killed-thre
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Ukrainian officials told the New York Times that an AI-guided, fully autonomous 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-14-ukraine-says-an-nvidia-chip-was-found-inside-a-russian-cruis]] · [[2026-09-26-former-ukrainian-defense-minister-fedorov-pitches-a-private]]
+**Related:** [[2026-08-14-ukraine-says-an-nvidia-chip-was-found-inside-a-russian-cruis]] · [[2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer]] · [[2026-12-23-nyt-nvidia-modules-found-in-iranian-drones-used-against-us-f]]
 <!-- graph:end -->

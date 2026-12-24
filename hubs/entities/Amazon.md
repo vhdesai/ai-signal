@@ -1,16 +1,17 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 1015
+member_count: 1016
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 1015 connected article(s).
+> Auto-generated entity hub. 1016 connected article(s).
 
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
 - `2026-12-22` [[2026-12-22-openai-s-gpt-6-2-cyber-can-find-and-patch-flaws-in-compiled|OpenAI's GPT-6.2 Cyber can find and patch flaws in compiled software and firmware without source code]]
 - `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-21` [[2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst|Oracle eyes a sub-100,000 workforce as banks shrink analyst classes and the Big Four train staff with AI role-play]]
 - `2026-12-21` [[2026-12-21-openai-s-gpt-6-2-cyber-finds-and-patches-flaws-without-sourc|OpenAI's GPT-6.2 Cyber finds and patches flaws without source code as GPT-Ada reaches Amazon Bedrock]]
 - `2026-12-21` [[2026-12-21-openai-launches-gpt-6-2-cyber-for-exploit-discovery-and-patc|OpenAI launches GPT-6.2 Cyber for exploit discovery and patching through its Daybreak program]]
 - `2026-12-21` [[2026-12-21-openai-introduces-gpt-6-2-cyber-for-vetted-security-customer|OpenAI introduces GPT-6.2 Cyber for vetted security customers]]

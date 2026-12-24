@@ -23,11 +23,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-axios-security-leaders-prepare-for-less-than-six-months-befo
 - 2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research
 - 2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet
 - 2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en
 - 2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a
-- 2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o
 embedding_id: 2026-12-14-axios-government-review-delayed-openai-s-and-anthropic-s-enc
 event_name: ''
 ---
@@ -41,5 +41,5 @@ US officials spent roughly six to seven weeks studying the labs’ discoveries o
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a]] · [[2026-12-06-nsa-weighs-broad-curbs-on-ai-code-breaking-research-google-o]]
+**Related:** [[2026-12-23-axios-security-leaders-prepare-for-less-than-six-months-befo]] · [[2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research]] · [[2026-12-05-openai-and-anthropic-confirm-ai-found-weaknesses-in-internet]] · [[2026-12-04-ft-confidential-openai-and-anthropic-research-set-off-the-en]] · [[2026-12-12-cryptographer-backlash-grows-about-200-experts-sign-letter-a]]
 <!-- graph:end -->

@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: ByteDance
-member_count: 134
+member_count: 135
 ---
 
 # ByteDance
 
-> Auto-generated entity hub. 134 connected article(s).
+> Auto-generated entity hub. 135 connected article(s).
 
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-reuters-intel-wins-20b-in-chinese-ai-chip-commitments-from-b|Reuters: Intel wins $20B+ in Chinese AI chip commitments from ByteDance, Alibaba and Tencent as Nvidia falters]]
 - `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-20` [[2026-12-20-wsj-nvidia-urged-southeast-asian-customers-to-drop-chinese-e|WSJ: Nvidia urged Southeast Asian customers to drop Chinese executives and investors]]

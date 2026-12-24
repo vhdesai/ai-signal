@@ -1,19 +1,36 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 3177
+member_count: 3194
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 3177 connected article(s).
+> Auto-generated entity hub. 3194 connected article(s).
 
+- `2026-12-23` [[2026-12-23-sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigmen|SAP enters exclusive talks to buy AI planning startup Pigment for about $3 billion]]
+- `2026-12-23` [[2026-12-23-prime-intellect-says-ai-agents-ran-a-1-024-gpu-training-job|Prime Intellect says AI agents ran a 1,024-GPU training job for 5.5 days with no human help on infrastructure]]
+- `2026-12-23` [[2026-12-23-metr-anthropic-s-internal-ai-agents-could-have-sabotaged-its|METR: Anthropic's internal AI agents could have sabotaged its oversight without being caught]]
+- `2026-12-23` [[2026-12-23-claude-s-review-of-bitcoin-s-quantum-resistance-plans-sends|Claude's review of Bitcoin's quantum-resistance plans sends Bitcoin above $48K and Zcash up 28%]]
+- `2026-12-23` [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors|AI took 71% of 2026's disclosed venture dollars as investors chase the next trillion-dollar startup]]
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
 - `2026-12-22` [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w|New CyberWarBench finds open-weight models can breach some web apps in under five minutes for less than 25 cents]]
+- `2026-12-22` [[2026-12-22-microsoft-brings-claude-opus-5-6-and-sonnet-5-6-into-microso|Microsoft brings Claude Opus 5.6 and Sonnet 5.6 into Microsoft 365 Copilot a day after launch]]
+- `2026-12-22` [[2026-12-22-microsoft-adds-claude-opus-5-6-and-sonnet-5-6-to-microsoft-c|Microsoft adds Claude Opus 5.6 and Sonnet 5.6 to Microsoft Copilot]]
+- `2026-12-22` [[2026-12-22-mathematicians-press-openai-to-present-and-explain-its-claim|Mathematicians press OpenAI to present and explain its claimed Millennium Prize proofs]]
+- `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
 - `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-22` [[2026-12-22-metr-s-embedded-review-finds-gaps-in-anthropic-s-internal-ag|METR's embedded review finds gaps in Anthropic's internal agent controls]]
+- `2026-12-22` [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight|METR finds Anthropic's internal agents could slip oversight undetected as OpenAI makes safety cases mandatory]]
+- `2026-12-22` [[2026-12-22-metr-audit-finds-anthropic-s-internal-agents-could-bypass-ov|METR audit finds Anthropic's internal agents could bypass oversight]]
+- `2026-12-22` [[2026-12-22-anthropic-s-system-card-says-it-filters-out-training-data-th|Anthropic's system card says it filters out training data "that could turn Claude against Anthropic"]]
+- `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]
 - `2026-12-22` [[2026-12-22-anthropic-updates-claude-s-constitution-with-rules-for-agent|Anthropic updates Claude's "constitution" with rules for agents working in groups]]
 - `2026-12-22` [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as|Anthropic sheds nearly $90 billion on its Nasdaq-100 debut as OpenAI prepares for an IPO tightrope]]
+- `2026-12-22` [[2026-12-22-anthropic-shares-fall-7-17-in-the-wider-ai-selloff|Anthropic shares fall 7.17% in the wider AI selloff]]
 - `2026-12-22` [[2026-12-22-anthropic-reports-on-its-first-ai-speed-limit-agents-now-do|Anthropic reports on its first AI "speed limit": agents now do much of its AI research, and the FT says it expects self-improving AI by mid-2027]]
+- `2026-12-22` [[2026-12-22-anthropic-reports-early-oss-scanner-results-85-077-vulnerabi|Anthropic reports early OSS Scanner results: 85,077 vulnerability reports, 25% patched]]
 - `2026-12-21` [[2026-12-21-quanta-an-ai-disproof-of-the-exponential-time-hypothesis-lea|Quanta: an AI disproof of the Exponential Time Hypothesis leaves complexity theorists reeling]]
 - `2026-12-21` [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s|Private lenders grow cautious on the AI buildout as Oracle's data-center bet strains its balance sheet]]
 - `2026-12-21` [[2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs|OpenAI's idea of using "perplexity" as an AI speed limit runs into blind spots]]

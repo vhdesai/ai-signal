@@ -25,9 +25,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
-- 2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-a-low-cost-model-aimed
+- 2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-1m-context-at-0-30-1-20
+- 2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi
 - 2026-07-17-moonshot-ai-releases-kimi-k3-an-open-weight-model-that-tops
-- 2026-09-07-china-s-moonshot-and-z-ai-bring-ai-model-subscriptions-to-al
 embedding_id: 2026-12-22-moonshot-s-kimi-k3-2-flash-runs-on-huawei-and-alibaba-chips
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Moonshot's first lightweight model has a 1M-token context window and is aimed at
 
 **Entities:** [[Alibaba]] · [[Huawei]] · [[Tencent]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-a-low-cost-model-aimed]] · [[2026-07-17-moonshot-ai-releases-kimi-k3-an-open-weight-model-that-tops]] · [[2026-09-07-china-s-moonshot-and-z-ai-bring-ai-model-subscriptions-to-al]]
+**Related:** [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-1m-context-at-0-30-1-20]] · [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi]] · [[2026-07-17-moonshot-ai-releases-kimi-k3-an-open-weight-model-that-tops]]
 <!-- graph:end -->

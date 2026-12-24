@@ -22,10 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-microsoft-adds-claude-opus-5-6-and-sonnet-5-6-to-microsoft-c
+- 2026-12-22-microsoft-brings-claude-opus-5-6-and-sonnet-5-6-into-microso
 - 2026-05-12-anthropic-claude-opus-4-7-now-available-broadly-including-on
 - 2026-06-26-italy-opens-antitrust-probe-into-microsoft-365-price-hike-ti
 - 2026-05-15-breaking-microsoft-revoking-claude-code-licenses-pivoting-to
-- 2026-08-03-anthropic-to-enable-in-country-claude-inference-in-india-via
 embedding_id: 2026-12-09-microsoft-co-authored-paper-says-south-african-copilot-queri
 event_name: ''
 ---
@@ -39,5 +40,5 @@ A white paper co-written by Microsoft, law firm Bowmans and others says Microsof
 
 **Entities:** [[Anthropic]] · [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-12-anthropic-claude-opus-4-7-now-available-broadly-including-on]] · [[2026-06-26-italy-opens-antitrust-probe-into-microsoft-365-price-hike-ti]] · [[2026-05-15-breaking-microsoft-revoking-claude-code-licenses-pivoting-to]] · [[2026-08-03-anthropic-to-enable-in-country-claude-inference-in-india-via]]
+**Related:** [[2026-12-22-microsoft-adds-claude-opus-5-6-and-sonnet-5-6-to-microsoft-c]] · [[2026-12-22-microsoft-brings-claude-opus-5-6-and-sonnet-5-6-into-microso]] · [[2026-05-12-anthropic-claude-opus-4-7-now-available-broadly-including-on]] · [[2026-06-26-italy-opens-antitrust-probe-into-microsoft-365-price-hike-ti]] · [[2026-05-15-breaking-microsoft-revoking-claude-code-licenses-pivoting-to]]
 <!-- graph:end -->

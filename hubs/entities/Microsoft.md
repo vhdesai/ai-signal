@@ -1,14 +1,20 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1411
+member_count: 1417
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1411 connected article(s).
+> Auto-generated entity hub. 1417 connected article(s).
 
+- `2026-12-23` [[2026-12-23-axios-security-leaders-prepare-for-less-than-six-months-befo|Axios: security leaders prepare for less than six months before AI-found weaknesses put encryption at risk]]
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-microsoft-brings-claude-opus-5-6-and-sonnet-5-6-into-microso|Microsoft brings Claude Opus 5.6 and Sonnet 5.6 into Microsoft 365 Copilot a day after launch]]
+- `2026-12-22` [[2026-12-22-microsoft-adds-claude-opus-5-6-and-sonnet-5-6-to-microsoft-c|Microsoft adds Claude Opus 5.6 and Sonnet 5.6 to Microsoft Copilot]]
+- `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
+- `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]
 - `2026-12-22` [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off|An AI-driven ARTEX attack forces Ivanti's cloud helpdesk offline as 10,000 malicious agent skills surface]]
 - `2026-12-22` [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-to-take-its-cloud-he|An AI-driven ARTEX attack forces Ivanti to take its cloud helpdesk offline; Microsoft tracks the attackers, and 10,000 malicious agent "skills" surface]]
 - `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]

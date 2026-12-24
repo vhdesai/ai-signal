@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n
-- 2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment
+- 2026-12-22-spacex-becomes-nvidia-s-biggest-customer-as-ratings-agencies
 embedding_id: 2026-11-09-gpu-loan-market-sours-as-lenders-shop-data-center-debt-at-di
 event_name: ''
 ---
@@ -35,5 +35,5 @@ Some lenders are shopping whole portfolios of data-center loans at steep discoun
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n]] · [[2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment]]
+**Related:** [[2026-11-08-ai-s-capital-appetite-meets-a-tiring-market-300-billion-of-n]] · [[2026-12-22-spacex-becomes-nvidia-s-biggest-customer-as-ratings-agencies]]
 <!-- graph:end -->

@@ -1,14 +1,16 @@
 ---
 type: entity-hub
 hub: AMD
-member_count: 196
+member_count: 198
 ---
 
 # AMD
 
-> Auto-generated entity hub. 196 connected article(s).
+> Auto-generated entity hub. 198 connected article(s).
 
+- `2026-12-22` [[2026-12-22-s-p-downgrades-nvidia-to-aa-as-chip-stocks-slide-on-export-b|S&P downgrades Nvidia to AA- as chip stocks slide on export-bill fallout]]
 - `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
+- `2026-12-22` [[2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa|Chip stocks slide on export-bill risk; S&P cuts Nvidia to AA]]
 - `2026-12-21` [[2026-12-21-openai-opens-voyager-early-access-program-first-model-gpt-ad|OpenAI opens “Voyager” early-access program; first model GPT-Ada limited to select partners]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-to-give-select-partners-its-unreleas|OpenAI launches Voyager to give select partners its unreleased GPT-Ada model]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-program-giving-select-partners-early|OpenAI launches Voyager program, giving select partners early access to GPT-Ada]]

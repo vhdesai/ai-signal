@@ -27,7 +27,10 @@ cross_cutting_topics:
 - china-compete
 dedupe_status: duplicate
 canonical_article_id: 2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-a-low-cost-model-aimed
-related_article_ids: []
+related_article_ids:
+- 2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-1m-context-at-0-30-1-20
+- 2026-07-16-moonshot-ai-releases-kimi-k3-a-2-8t-parameter-open-moe-model
+- 2026-12-22-moonshot-s-kimi-k3-2-flash-runs-on-huawei-and-alibaba-chips
 embedding_id: 2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi
 event_name: ''
 ---
@@ -42,4 +45,5 @@ Moonshot AI launched Kimi K3.2 Flash, its first small model built for speed and 
 **Entities:** [[Alibaba]] · [[AMD]] · [[DeepSeek]] · [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
 **Canonical:** [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-a-low-cost-model-aimed]]
+**Related:** [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-1m-context-at-0-30-1-20]] · [[2026-07-16-moonshot-ai-releases-kimi-k3-a-2-8t-parameter-open-moe-model]] · [[2026-12-22-moonshot-s-kimi-k3-2-flash-runs-on-huawei-and-alibaba-chips]]
 <!-- graph:end -->

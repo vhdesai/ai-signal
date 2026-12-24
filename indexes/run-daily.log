@@ -1,61 +1,61 @@
 
 Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
-Loading weights:  46%|████▌     | 92/199 [00:00<00:00, 911.51it/s]
-Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1893.94it/s]
+Loading weights:  23%|██▎       | 45/199 [00:00<00:00, 442.16it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1615.36it/s]
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 {
   "command": "run-daily",
   "stages": {
     "ingest": {
-      "digests_total": 1903,
+      "digests_total": 1909,
       "digests_changed": 7,
       "changed": [
-        "news\\2026-12-21_000000_Publication-Sources.md",
         "news\\2026-12-22_000000_Publication-Sources.md",
-        "news\\2026-12-22_060140_Inbox_Daily AI News Digest - December 22, 2026.md",
-        "news\\2026-12-22_061655_Inbox_Daily AI News Digest - December 22, 2026.md",
-        "news\\2026-12-22_065026_Inbox_ClawPilot - Daily AI News Digest - December 22, 2026.md",
-        "news\\2026-12-22_070302_Final-Daily-AI-News-Digest.md",
-        "news\\2026-12-22_070545_Inbox_Daily AI News Digest - December 22, 2026.md"
+        "news\\2026-12-23_000000_Publication-Sources.md",
+        "news\\2026-12-23_060042_Inbox_Daily AI News Digest - December 23, 2026.md",
+        "news\\2026-12-23_061659_Inbox_Daily AI News Digest - December 23, 2026.md",
+        "news\\2026-12-23_064932_Inbox_ClawPilot - Daily AI News Digest - December 23, 2026.md",
+        "news\\2026-12-23_070603_Final-Daily-AI-News-Digest.md",
+        "news\\2026-12-23_070854_Inbox_Daily AI News Digest - December 23, 2026.md"
       ]
     },
     "split": {
-      "digests_parsed": 1903,
-      "articles_written": 19198,
+      "digests_parsed": 1909,
+      "articles_written": 19271,
       "events_parsed": 144,
       "event_articles_written": 75,
-      "skipped_publication_sources": 108,
-      "skipped_thin_articles": 5106
+      "skipped_publication_sources": 109,
+      "skipped_thin_articles": 5107
     },
     "index": {
-      "articles_indexed": 13981,
+      "articles_indexed": 14036,
       "embeddings": {
         "enabled": true,
-        "added": 68,
-        "total": 13981,
-        "md_rewritten": 13976
+        "added": 55,
+        "total": 14036,
+        "md_rewritten": 14031
       }
     },
     "dedupe": {
-      "articles": 13981,
+      "articles": 14036,
       "exact_duplicates": 5,
-      "canonical": 10407,
-      "semantic_duplicates": 3569,
-      "related_links": 42491
+      "canonical": 10453,
+      "semantic_duplicates": 3578,
+      "related_links": 42701
     },
     "build-graph": {
       "status": "ok",
-      "articles_linked": 13981,
-      "wikilinks_emitted": 94843,
+      "articles_linked": 14036,
+      "wikilinks_emitted": 95254,
       "entity_hubs": 34,
       "topic_hubs": 8,
       "hubs_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\hubs"
     },
     "validate-urls": {
-      "checked": 7375,
-      "ok": 4694,
-      "broken": 2681,
-      "missing": 6581,
+      "checked": 7401,
+      "ok": 4696,
+      "broken": 2705,
+      "missing": 6610,
       "skipped": 25
     },
     "repair-urls": {
@@ -66,23 +66,23 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       "reverted": 0,
       "deferred": 0,
       "terminated": "completed",
-      "elapsed_s": 185.0,
+      "elapsed_s": 202.7,
       "max_workers": 10
     },
     "build-site-daily": {
-      "pages": 362,
-      "articles": 13981,
-      "canonical": 10407,
+      "pages": 363,
+      "articles": 14036,
+      "canonical": 10453,
       "site_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\site",
       "mode": "incremental",
-      "changed_articles": 1554,
-      "written_files": 211,
-      "elapsed_s": 14.3
+      "changed_articles": 91,
+      "written_files": 83,
+      "elapsed_s": 15.94
     },
     "publish": {
       "status": "dry-run",
       "note": "site/ generated locally; no remote publish configured"
     }
   },
-  "run_log": "indexes\\runs\\run-20261222T233824+0000-012f1e.json"
+  "run_log": "indexes\\runs\\run-20261223T223333+0000-1010d2.json"
 }

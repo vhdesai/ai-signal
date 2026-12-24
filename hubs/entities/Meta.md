@@ -1,15 +1,19 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1274
+member_count: 1278
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1274 connected article(s).
+> Auto-generated entity hub. 1278 connected article(s).
 
+- `2026-12-23` [[2026-12-23-prime-intellect-s-agents-run-a-1-024-gpu-pretraining-job-for|Prime Intellect's agents run a 1,024-GPU pretraining job for INTELLECT-5-mini as Epoch finds laptop-size open models trail the frontier]]
+- `2026-12-23` [[2026-12-23-epoch-ai-open-models-small-enough-to-run-on-a-laptop-trail-t|Epoch AI: open models small enough to run on a laptop trail the frontier by about 11 months, and the gap is widening]]
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
 - `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-21` [[2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate|Meta's Muse Network lets users' personal AI agents coordinate plans with each other]]
 - `2026-12-21` [[2026-12-21-meta-s-muse-network-lets-personal-ai-agents-coordinate-with|Meta's Muse Network lets personal AI agents coordinate with each other as a lawsuit says Muse read Signal messages]]

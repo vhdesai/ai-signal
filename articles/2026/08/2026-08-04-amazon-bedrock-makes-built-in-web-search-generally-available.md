@@ -5,7 +5,7 @@ date: '2026-08-04'
 source: Unite.AI · Read article →
 url_original: https://www.unite.ai/amazon-bedrock-gets-built-in-web-search-for-grounded-model-responses/
 url_canonical: https://www.unite.ai/amazon-bedrock-gets-built-in-web-search-for-grounded-model-responses/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-08-05_061101_Inbox_Daily AI News Digest - August 5,
   2026.md
 content_hash: 3a0823b55b23e393f9ff954bd1fb768ad49a12c3a3fd5515eb02ee2c7ad3fb0e

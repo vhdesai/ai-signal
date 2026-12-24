@@ -1,15 +1,22 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2237
+member_count: 2244
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2237 connected article(s).
+> Auto-generated topic hub. 2244 connected article(s).
 
+- `2026-12-23` [[2026-12-23-s-p-cuts-nvidia-s-credit-rating-as-huang-names-an-emergency|S&P cuts Nvidia's credit rating as Huang names an emergency succession team; SpaceX reportedly plans $250B of 2027 chip purchases]]
+- `2026-12-23` [[2026-12-23-oracle-reportedly-weighs-cutting-more-than-41-000-jobs-as-it|Oracle reportedly weighs cutting more than 41,000 jobs as it pours money into AI]]
+- `2026-12-22` [[2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill|Trump won't commit to signing the AI chip export bill]]
+- `2026-12-22` [[2026-12-22-spacex-becomes-nvidia-s-biggest-customer-as-ratings-agencies|SpaceX becomes Nvidia's biggest customer as ratings agencies split over its $44 billion chip financing]]
+- `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
+- `2026-12-22` [[2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa|Chip stocks slide on export-bill risk; S&P cuts Nvidia to AA]]
 - `2026-12-21` [[2026-12-21-senators-press-doj-on-nvidia-s-hugging-face-deal-as-intel-li|Senators press DOJ on Nvidia's Hugging Face deal as Intel lines up $20 billion in Chinese chip commitments]]
 - `2026-12-21` [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s|Private lenders grow cautious on the AI buildout as Oracle's data-center bet strains its balance sheet]]
+- `2026-12-21` [[2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst|Oracle eyes a sub-100,000 workforce as banks shrink analyst classes and the Big Four train staff with AI role-play]]
 - `2026-12-21` [[2026-12-21-openai-launches-voyager-selling-select-partners-access-to-it|OpenAI launches Voyager, selling select partners access to its unreleased GPT-Ada model]]
 - `2026-12-21` [[2026-12-21-nscale-s-west-virginia-data-center-for-anthropic-suffered-a|Nscale’s West Virginia data center for Anthropic suffered a partial structural collapse, FT reports]]
 - `2026-12-21` [[2026-12-21-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-topping-th|Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping the Artificial Analysis index with new research safeguards]]

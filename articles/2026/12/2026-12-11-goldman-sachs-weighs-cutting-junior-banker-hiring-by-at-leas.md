@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-23-study-finds-90-of-executives-report-no-ai-productivity-gain
+- 2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst
 - 2026-05-18-a-gartner-study-found-that-while-80-of-companies-surveyed-ha
 - 2026-07-28-visa-cuts-2-600-jobs-7-of-workforce-citing-ai-efficiency
 embedding_id: 2026-12-11-goldman-sachs-weighs-cutting-junior-banker-hiring-by-at-leas
@@ -35,5 +36,5 @@ Goldman Sachs executives have discussed reducing annual junior recruitment for i
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-23-study-finds-90-of-executives-report-no-ai-productivity-gain]] · [[2026-05-18-a-gartner-study-found-that-while-80-of-companies-surveyed-ha]] · [[2026-07-28-visa-cuts-2-600-jobs-7-of-workforce-citing-ai-efficiency]]
+**Related:** [[2026-08-23-study-finds-90-of-executives-report-no-ai-productivity-gain]] · [[2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst]] · [[2026-05-18-a-gartner-study-found-that-while-80-of-companies-surveyed-ha]] · [[2026-07-28-visa-cuts-2-600-jobs-7-of-workforce-citing-ai-efficiency]]
 <!-- graph:end -->

@@ -1,13 +1,15 @@
 ---
 type: entity-hub
 hub: Samsung
-member_count: 116
+member_count: 118
 ---
 
 # Samsung
 
-> Auto-generated entity hub. 116 connected article(s).
+> Auto-generated entity hub. 118 connected article(s).
 
+- `2026-12-22` [[2026-12-22-mistral-launches-an-open-science-team-as-berkeley-physicists|Mistral launches an open-science team as Berkeley physicists use Claude to halve a dark-matter detector's cost]]
+- `2026-12-22` [[2026-12-22-mistral-launches-mistral-discovery-open-science-team|Mistral launches Mistral Discovery open-science team]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an|China’s AI giants try to shrink memory deals with Samsung and SK Hynix as US chip curbs bite]]
 - `2026-12-17` [[2026-12-17-china-alibaba-bytedance-and-tencent-seek-to-cut-memory-contr|China: Alibaba, ByteDance and Tencent seek to cut memory contracts; Hygon unveils a challenger to Nvidia's GB300]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-as-apple-commit|China's AI giants try to shrink memory deals as Apple commits $8.5 billion to US-made Micron memory]]

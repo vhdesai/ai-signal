@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-17-enterprises-leash-ai-spending-as-salesforce-caps-employee-to
+- 2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst
 - 2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces
 - 2026-09-28-meta-pushes-to-monetize-ai-spending-through-business-custome
 embedding_id: 2026-11-18-enterprises-put-a-leash-on-ai-spend-as-chief-ai-officers-str
@@ -39,5 +40,5 @@ Salesforce told employees they will face monthly AI spending caps of $100 to $1,
 
 **Entities:** [[IBM]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-17-enterprises-leash-ai-spending-as-salesforce-caps-employee-to]] · [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces]] · [[2026-09-28-meta-pushes-to-monetize-ai-spending-through-business-custome]]
+**Related:** [[2026-11-17-enterprises-leash-ai-spending-as-salesforce-caps-employee-to]] · [[2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst]] · [[2026-12-20-openai-s-lenders-demand-tougher-terms-as-ai-funding-outpaces]] · [[2026-09-28-meta-pushes-to-monetize-ai-spending-through-business-custome]]
 <!-- graph:end -->

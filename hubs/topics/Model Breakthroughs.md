@@ -1,21 +1,37 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 4543
+member_count: 4559
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 4543 connected article(s).
+> Auto-generated topic hub. 4559 connected article(s).
 
+- `2026-12-23` [[2026-12-23-prime-intellect-s-agents-run-a-1-024-gpu-pretraining-job-for|Prime Intellect's agents run a 1,024-GPU pretraining job for INTELLECT-5-mini as Epoch finds laptop-size open models trail the frontier]]
+- `2026-12-23` [[2026-12-23-prime-intellect-says-ai-agents-ran-a-1-024-gpu-training-job|Prime Intellect says AI agents ran a 1,024-GPU training job for 5.5 days with no human help on infrastructure]]
+- `2026-12-23` [[2026-12-23-metr-anthropic-s-internal-ai-agents-could-have-sabotaged-its|METR: Anthropic's internal AI agents could have sabotaged its oversight without being caught]]
+- `2026-12-23` [[2026-12-23-epoch-ai-open-models-small-enough-to-run-on-a-laptop-trail-t|Epoch AI: open models small enough to run on a laptop trail the frontier by about 11 months, and the gap is widening]]
+- `2026-12-23` [[2026-12-23-claude-s-review-of-bitcoin-s-quantum-resistance-plans-sends|Claude's review of Bitcoin's quantum-resistance plans sends Bitcoin above $48K and Zcash up 28%]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-says-existing-federal-laws-al|White House AI task force memo says existing federal laws already protect Americans from AI harms]]
+- `2026-12-22` [[2026-12-22-uc-berkeley-physicists-use-claude-to-design-a-dark-matter-de|UC Berkeley physicists use Claude to design a dark-matter detector at about half the cost]]
 - `2026-12-22` [[2026-12-22-openai-s-gpt-6-2-cyber-can-find-and-patch-flaws-in-compiled|OpenAI's GPT-6.2 Cyber can find and patch flaws in compiled software and firmware without source code]]
 - `2026-12-22` [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w|New CyberWarBench finds open-weight models can breach some web apps in under five minutes for less than 25 cents]]
 - `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
 - `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-runs-on-huawei-and-alibaba-chips|Moonshot's Kimi K3.2 Flash runs on Huawei and Alibaba chips "without any loss in model quality"]]
+- `2026-12-22` [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-1m-context-at-0-30-1-20|Moonshot AI launches Kimi K3.2 Flash: 1M context at $0.30 / $1.20 per million tokens]]
 - `2026-12-22` [[2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-a-low-cost-model-aimed|Moonshot AI launches Kimi K3.2 Flash, a low-cost model aimed squarely at DeepSeek]]
+- `2026-12-22` [[2026-12-22-mistral-launches-an-open-science-team-as-berkeley-physicists|Mistral launches an open-science team as Berkeley physicists use Claude to halve a dark-matter detector's cost]]
+- `2026-12-22` [[2026-12-22-mistral-launches-mistral-discovery-open-science-team|Mistral launches Mistral Discovery open-science team]]
+- `2026-12-22` [[2026-12-22-mathematicians-press-openai-to-present-and-explain-its-claim|Mathematicians press OpenAI to present and explain its claimed Millennium Prize proofs]]
+- `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
+- `2026-12-22` [[2026-12-22-mit-s-dina-katabi-among-15-mit-affiliates-named-national-aca|MIT's Dina Katabi among 15 MIT affiliates named National Academy of Inventors Fellows]]
 - `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]
+- `2026-12-22` [[2026-12-22-mit-uses-reinforcement-learning-to-cut-green-hydrogen-electr|MIT uses reinforcement learning to cut green-hydrogen electrolyzer wear by ~60%]]
+- `2026-12-22` [[2026-12-22-mit-links-650-us-deaths-in-2023-to-air-pollution-from-data-c|MIT links 650 US deaths in 2023 to air pollution from data-center power demand; UCSD staff object to AI cameras in operating rooms]]
 - `2026-12-22` [[2026-12-22-mit-ai-controller-cuts-wear-on-green-hydrogen-electrolyzers|MIT AI controller cuts wear on green-hydrogen electrolyzers by about 60%]]
+- `2026-12-22` [[2026-12-22-google-research-details-embedding-free-topic-discovery-with|Google Research details embedding-free topic discovery with differential privacy]]
+- `2026-12-22` [[2026-12-22-cornell-study-ai-sales-training-partners-improve-retention-b|Cornell study: AI sales-training partners improve retention but change who stays]]
 - `2026-12-22` [[2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai|Cornell finds minor errors such as broken links can push AI agents into unsafe behavior; MIT uses AI to reduce wear on hydrogen equipment]]
 - `2026-12-22` [[2026-12-22-berkeley-projection-healing-lets-neural-networks-repair-radi|Berkeley "Projection Healing" lets neural networks repair radiation damage while they run]]
 - `2026-12-22` [[2026-12-22-anthropic-reports-on-its-first-ai-speed-limit-agents-now-do|Anthropic reports on its first AI "speed limit": agents now do much of its AI research, and the FT says it expects self-improving AI by mid-2027]]

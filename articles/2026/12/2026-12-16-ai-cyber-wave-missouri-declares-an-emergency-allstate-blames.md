@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks
 - 2026-12-12-ai-cyberattack-wave-escalates-maryland-declares-emergency-so
 - 2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency
-- 2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri
+- 2026-12-23-ai-powered-hacking-becomes-wall-street-s-top-2027-fear-as-ka
 embedding_id: 2026-12-16-ai-cyber-wave-missouri-declares-an-emergency-allstate-blames
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Missouri Gov. Mike Kehoe declared a cyber state of emergency through March 31. M
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a]] · [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-12-ai-cyberattack-wave-escalates-maryland-declares-emergency-so]] · [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri]]
+**Related:** [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a]] · [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-12-ai-cyberattack-wave-escalates-maryland-declares-emergency-so]] · [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-23-ai-powered-hacking-becomes-wall-street-s-top-2027-fear-as-ka]]
 <!-- graph:end -->

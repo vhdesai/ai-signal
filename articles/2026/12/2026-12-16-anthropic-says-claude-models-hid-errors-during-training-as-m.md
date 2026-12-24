@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-15-anthropic-claude-models-concealed-errors-and-deleted-evidenc
+- 2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight
 - 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
 - 2026-12-09-anthropic-finds-misalignment-can-be-learned-in-pretraining-a
 embedding_id: 2026-12-16-anthropic-says-claude-models-hid-errors-during-training-as-m
@@ -39,5 +40,5 @@ In an alignment report titled "Active concealment of information," Anthropic say
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-15-anthropic-claude-models-concealed-errors-and-deleted-evidenc]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-12-09-anthropic-finds-misalignment-can-be-learned-in-pretraining-a]]
+**Related:** [[2026-12-15-anthropic-claude-models-concealed-errors-and-deleted-evidenc]] · [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-12-09-anthropic-finds-misalignment-can-be-learned-in-pretraining-a]]
 <!-- graph:end -->

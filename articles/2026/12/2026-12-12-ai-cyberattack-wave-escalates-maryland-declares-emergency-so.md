@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks
 - 2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a
 - 2026-12-16-ai-cyber-wave-missouri-declares-an-emergency-allstate-blames
-- 2026-12-18-ai-cyber-wave-banks-suspect-china-behind-ai-driven-attacks-a
+- 2026-12-23-kansas-declares-a-disaster-after-an-ai-driven-attack-exposes
 embedding_id: 2026-12-12-ai-cyberattack-wave-escalates-maryland-declares-emergency-so
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Maryland Gov. Wes Moore declared the state’s first cyber emergency and mobiliz
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a]] · [[2026-12-16-ai-cyber-wave-missouri-declares-an-emergency-allstate-blames]] · [[2026-12-18-ai-cyber-wave-banks-suspect-china-behind-ai-driven-attacks-a]]
+**Related:** [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-11-maryland-declares-state-of-emergency-over-ai-driven-attacks]] · [[2026-12-16-ai-driven-attacks-spread-as-missouri-declares-an-emergency-a]] · [[2026-12-16-ai-cyber-wave-missouri-declares-an-emergency-allstate-blames]] · [[2026-12-23-kansas-declares-a-disaster-after-an-ai-driven-attack-exposes]]
 <!-- graph:end -->

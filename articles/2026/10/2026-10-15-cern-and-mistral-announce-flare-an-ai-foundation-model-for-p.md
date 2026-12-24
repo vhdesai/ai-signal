@@ -21,9 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-mistral-launches-an-open-science-team-as-berkeley-physicists
+- 2026-12-22-mistral-launches-mistral-discovery-an-open-science-research
 - 2026-05-28-mistral-launches-mistral-for-industrial-engineering-with-air
 - 2026-07-06-carnegie-mellon-helps-launch-flare-ai-an-open-ai-flaw-report
-- 2026-05-22-mistral-ai-acquires-austrian-physics-ai-startup-emmi-ai-to-e
 embedding_id: 2026-10-15-cern-and-mistral-announce-flare-an-ai-foundation-model-for-p
 event_name: ''
 ---
@@ -37,5 +38,5 @@ CERN and Mistral announced a partnership to build Flare, a new AI foundation mod
 
 **Entities:** [[Mistral]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-28-mistral-launches-mistral-for-industrial-engineering-with-air]] · [[2026-07-06-carnegie-mellon-helps-launch-flare-ai-an-open-ai-flaw-report]] · [[2026-05-22-mistral-ai-acquires-austrian-physics-ai-startup-emmi-ai-to-e]]
+**Related:** [[2026-12-22-mistral-launches-an-open-science-team-as-berkeley-physicists]] · [[2026-12-22-mistral-launches-mistral-discovery-an-open-science-research]] · [[2026-05-28-mistral-launches-mistral-for-industrial-engineering-with-air]] · [[2026-07-06-carnegie-mellon-helps-launch-flare-ai-an-open-ai-flaw-report]]
 <!-- graph:end -->

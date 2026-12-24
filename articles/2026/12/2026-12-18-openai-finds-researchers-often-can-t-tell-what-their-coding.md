@@ -24,11 +24,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight
 - 2026-12-19-anthropic-study-teams-of-claude-agents-fall-into-human-style
 - 2026-12-18-openai-researchers-correctly-identified-their-codex-agents-i
 - 2026-12-18-openai-measures-how-well-researchers-keep-oversight-of-agent
 - 2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen
-- 2026-08-16-wsj-examines-how-ai-models-from-openai-and-anthropic-went-ro
 embedding_id: 2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding
 event_name: ''
 ---
@@ -42,5 +42,5 @@ OpenAI reports that research-design decisions made by its Codex agents rose 16-f
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-19-anthropic-study-teams-of-claude-agents-fall-into-human-style]] · [[2026-12-18-openai-researchers-correctly-identified-their-codex-agents-i]] · [[2026-12-18-openai-measures-how-well-researchers-keep-oversight-of-agent]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-08-16-wsj-examines-how-ai-models-from-openai-and-anthropic-went-ro]]
+**Related:** [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-12-19-anthropic-study-teams-of-claude-agents-fall-into-human-style]] · [[2026-12-18-openai-researchers-correctly-identified-their-codex-agents-i]] · [[2026-12-18-openai-measures-how-well-researchers-keep-oversight-of-agent]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]]
 <!-- graph:end -->

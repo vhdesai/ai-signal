@@ -30,8 +30,8 @@ related_article_ids:
 - 2026-11-20-the-ai-trade-cracks-nasdaq-sheds-4-trillion-in-a-week-as-ant
 - 2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as
 - 2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8
+- 2026-12-22-anthropic-shares-fall-7-17-in-the-wider-ai-selloff
 - 2026-11-05-ai-trade-cracks-a-record-2-5-trillion-nasdaq-rout-follows-th
-- 2026-11-20-anthropic-falls-8-5-on-its-first-full-trading-day-as-tech-st
 embedding_id: 2026-11-20-the-ai-trade-cracks-nasdaq-loses-more-than-4-trillion-in-a-w
 event_name: ''
 ---
@@ -45,5 +45,5 @@ The Nasdaq Composite fell 5.3% on Friday to cap its worst week in more than a ye
 
 **Entities:** [[AMD]] · [[Anthropic]] · [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-20-the-ai-trade-cracks-nasdaq-sheds-4-trillion-in-a-week-as-ant]] · [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]] · [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8]] · [[2026-11-05-ai-trade-cracks-a-record-2-5-trillion-nasdaq-rout-follows-th]] · [[2026-11-20-anthropic-falls-8-5-on-its-first-full-trading-day-as-tech-st]]
+**Related:** [[2026-11-20-the-ai-trade-cracks-nasdaq-sheds-4-trillion-in-a-week-as-ant]] · [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as]] · [[2026-12-07-nvidia-leads-an-ai-chip-selloff-anthropic-shares-fall-8]] · [[2026-12-22-anthropic-shares-fall-7-17-in-the-wider-ai-selloff]] · [[2026-11-05-ai-trade-cracks-a-record-2-5-trillion-nasdaq-rout-follows-th]]
 <!-- graph:end -->

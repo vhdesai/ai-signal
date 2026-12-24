@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod
 - 2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag
 - 2026-12-14-bloomberg-gpt-6-3-astra-off-to-a-strong-start-after-its-pred
+- 2026-12-22-openai-upgrades-chatgpt-for-financial-services-with-gpt-6-3
 embedding_id: 2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders
 event_name: ''
 ---
@@ -40,5 +41,5 @@ OpenAI released GPT-6.3 Astra, its new flagship model for ChatGPT, Codex and the
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate]] · [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]] · [[2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag]] · [[2026-12-14-bloomberg-gpt-6-3-astra-off-to-a-strong-start-after-its-pred]]
+**Related:** [[2026-12-11-openai-releases-gpt-6-3-astra-which-its-own-system-card-rate]] · [[2026-12-12-openai-s-gpt-6-3-astra-adds-24-hour-persistent-reasoning-cod]] · [[2026-09-03-hot-breaking-openai-launches-gpt-6-astra-a-computer-use-flag]] · [[2026-12-14-bloomberg-gpt-6-3-astra-off-to-a-strong-start-after-its-pred]] · [[2026-12-22-openai-upgrades-chatgpt-for-financial-services-with-gpt-6-3]]
 <!-- graph:end -->

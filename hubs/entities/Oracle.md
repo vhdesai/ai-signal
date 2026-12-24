@@ -1,16 +1,21 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 442
+member_count: 447
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 442 connected article(s).
+> Auto-generated entity hub. 447 connected article(s).
 
+- `2026-12-23` [[2026-12-23-oracle-reportedly-weighs-cutting-more-than-41-000-jobs-as-it|Oracle reportedly weighs cutting more than 41,000 jobs as it pours money into AI]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
+- `2026-12-22` [[2026-12-22-databricks-makes-its-ai-functions-async-api-generally-availa|Databricks makes its AI Functions async API generally available]]
+- `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]
 - `2026-12-22` [[2026-12-22-anthropic-sheds-nearly-90-billion-on-its-nasdaq-100-debut-as|Anthropic sheds nearly $90 billion on its Nasdaq-100 debut as OpenAI prepares for an IPO tightrope]]
 - `2026-12-21` [[2026-12-21-private-lenders-grow-cautious-on-the-ai-buildout-as-oracle-s|Private lenders grow cautious on the AI buildout as Oracle's data-center bet strains its balance sheet]]
+- `2026-12-21` [[2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst|Oracle eyes a sub-100,000 workforce as banks shrink analyst classes and the Big Four train staff with AI role-play]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
 - `2026-12-21` [[2026-12-21-house-passes-chip-export-control-package-331-0-sending-it-to|House passes chip export-control package 331–0, sending it to President Trump; China vows countermeasures]]

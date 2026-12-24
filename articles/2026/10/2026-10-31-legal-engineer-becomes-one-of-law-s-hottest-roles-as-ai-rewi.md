@@ -23,6 +23,7 @@ related_article_ids:
 - 2026-08-07-legal-ai-firm-harvey-reportedly-raising-500m-at-15-5b-valuat
 - 2026-09-09-harvey-raises-550m-at-15-5b-valuation-for-legal-ai
 - 2026-09-26-dealbook-ai-efficiency-meets-the-billable-hour-law-firms-fac
+- 2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst
 embedding_id: 2026-10-31-legal-engineer-becomes-one-of-law-s-hottest-roles-as-ai-rewi
 event_name: ''
 ---
@@ -35,5 +36,5 @@ DealBook reports that Legora has built a team of about 200 legal engineers since
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-07-legal-ai-firm-harvey-reportedly-raising-500m-at-15-5b-valuat]] · [[2026-09-09-harvey-raises-550m-at-15-5b-valuation-for-legal-ai]] · [[2026-09-26-dealbook-ai-efficiency-meets-the-billable-hour-law-firms-fac]]
+**Related:** [[2026-08-07-legal-ai-firm-harvey-reportedly-raising-500m-at-15-5b-valuat]] · [[2026-09-09-harvey-raises-550m-at-15-5b-valuation-for-legal-ai]] · [[2026-09-26-dealbook-ai-efficiency-meets-the-billable-hour-law-firms-fac]] · [[2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst]]
 <!-- graph:end -->

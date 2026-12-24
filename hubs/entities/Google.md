@@ -1,15 +1,21 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 2259
+member_count: 2265
 ---
 
 # Google
 
-> Auto-generated entity hub. 2259 connected article(s).
+> Auto-generated entity hub. 2265 connected article(s).
 
+- `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
+- `2026-12-22` [[2026-12-22-google-research-details-embedding-free-topic-discovery-with|Google Research details embedding-free topic discovery with differential privacy]]
 - `2026-12-22` [[2026-12-22-google-deepmind-details-real-time-security-monitoring-for-ai|Google DeepMind details real-time security monitoring for AI agents and launches Antigravity on phones]]
+- `2026-12-22` [[2026-12-22-google-deepmind-deploys-a-security-oversight-agent-for-ai-ag|Google DeepMind deploys a security oversight agent for AI agents]]
+- `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]
+- `2026-12-22` [[2026-12-22-ai-answers-squeeze-google-s-ad-machine-as-ceos-tell-dealbook|AI answers squeeze Google's ad machine as CEOs tell DealBook they've swapped search for AI]]
 - `2026-12-21` [[2026-12-21-nature-opinion-taming-agi-will-require-democratic-reforms|Nature opinion: taming AGI will require democratic reforms]]
 - `2026-12-21` [[2026-12-21-meta-sued-over-claims-its-muse-ai-agent-read-signal-messages|Meta sued over claims its Muse AI agent read Signal messages through Android notifications]]
 - `2026-12-21` [[2026-12-21-in-a-since-deleted-post-google-staff-said-ai-answers-are-bre|In a since-deleted post, Google staff said AI answers are breaking the web's 25-year "contract" with search]]

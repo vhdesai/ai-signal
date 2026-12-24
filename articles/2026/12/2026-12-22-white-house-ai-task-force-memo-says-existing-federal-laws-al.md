@@ -18,12 +18,10 @@ entities: []
 themes:
 - model-capabilities
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
+dedupe_status: duplicate
+canonical_article_id: 2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a
 related_article_ids:
 - 2026-12-22-white-house-ai-task-force-says-existing-federal-laws-already
-- 2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio
-- 2026-11-09-trump-says-he-doesn-t-mind-guardrails-as-anthropic-backed-sa
 embedding_id: 2026-12-22-white-house-ai-task-force-memo-says-existing-federal-laws-al
 event_name: ''
 ---
@@ -36,5 +34,6 @@ A 19-page legal memo from the White House Super Intelligence Force, prepared by 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-22-white-house-ai-task-force-says-existing-federal-laws-already]] · [[2026-06-11-white-house-pushes-to-block-state-ai-laws-by-tying-preemptio]] · [[2026-11-09-trump-says-he-doesn-t-mind-guardrails-as-anthropic-backed-sa]]
+**Canonical:** [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a]]
+**Related:** [[2026-12-22-white-house-ai-task-force-says-existing-federal-laws-already]]
 <!-- graph:end -->

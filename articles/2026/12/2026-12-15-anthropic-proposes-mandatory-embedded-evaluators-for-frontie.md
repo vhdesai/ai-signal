@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-06-openai-and-anthropic-back-mandatory-ai-breach-disclosure-law
+- 2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight
 - 2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob
 - 2026-09-21-anthropic-publishes-measurable-metrics-for-the-pace-of-front
 embedding_id: 2026-12-15-anthropic-proposes-mandatory-embedded-evaluators-for-frontie
@@ -38,5 +39,5 @@ Anthropic is asking lawmakers to pass laws in 2027 requiring Independent Verific
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-06-openai-and-anthropic-back-mandatory-ai-breach-disclosure-law]] · [[2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob]] · [[2026-09-21-anthropic-publishes-measurable-metrics-for-the-pace-of-front]]
+**Related:** [[2026-10-06-openai-and-anthropic-back-mandatory-ai-breach-disclosure-law]] · [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob]] · [[2026-09-21-anthropic-publishes-measurable-metrics-for-the-pace-of-front]]
 <!-- graph:end -->

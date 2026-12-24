@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-15-gartner-sees-ai-adding-jobs-on-net-by-2030-but-junior-and-yo
+- 2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst
 - 2026-05-16-anthropic-cfo-more-than-90-of-code-at-anthropic-now-written
 - 2026-10-02-cio-dive-dev-speed-up-but-code-reviews-are-eating-the-gains
 - 2026-07-09-jensen-huang-says-his-software-engineers-prefer-building-age
-- 2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud
 embedding_id: 2026-11-15-ciq-president-bjorn-hovland-told-business-insider-that-ai-no
 event_name: ''
 ---
@@ -38,5 +38,5 @@ CIQ president Bjorn Hovland told Business Insider that AI now writes more than 9
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Corporate Moves]]
-**Related:** [[2026-11-15-gartner-sees-ai-adding-jobs-on-net-by-2030-but-junior-and-yo]] · [[2026-05-16-anthropic-cfo-more-than-90-of-code-at-anthropic-now-written]] · [[2026-10-02-cio-dive-dev-speed-up-but-code-reviews-are-eating-the-gains]] · [[2026-07-09-jensen-huang-says-his-software-engineers-prefer-building-age]] · [[2026-11-24-huang-s-job-may-be-harder-now-rival-in-house-chips-neocloud]]
+**Related:** [[2026-11-15-gartner-sees-ai-adding-jobs-on-net-by-2030-but-junior-and-yo]] · [[2026-12-21-oracle-eyes-a-sub-100-000-workforce-as-banks-shrink-analyst]] · [[2026-05-16-anthropic-cfo-more-than-90-of-code-at-anthropic-now-written]] · [[2026-10-02-cio-dive-dev-speed-up-but-code-reviews-are-eating-the-gains]] · [[2026-07-09-jensen-huang-says-his-software-engineers-prefer-building-age]]
 <!-- graph:end -->
