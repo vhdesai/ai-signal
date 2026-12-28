@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-24-new-york-extends-its-pause-on-large-data-centers-through-202
 - 2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up
+- 2026-12-26-softbank-s-500-billion-ohio-campus-faces-a-financing-test-as
+- 2026-12-24-new-york-enacts-tough-data-center-law-extending-hyperscale-m
 - 2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam
-- 2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli
-- 2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba
-- 2026-07-13-white-house-reportedly-seeks-utility-and-data-center-pledge
 embedding_id: 2026-12-03-everyone-wants-big-tech-to-pay-its-own-electric-bill-as-goog
 event_name: ''
 ---
@@ -40,5 +40,5 @@ A federal permitting bill headed to President Trump's desk would make data cente
 
 **Entities:** [[Google]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up]] · [[2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam]] · [[2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli]] · [[2026-12-03-contract-backed-gpu-financing-stays-open-coreweave-s-meta-ba]] · [[2026-07-13-white-house-reportedly-seeks-utility-and-data-center-pledge]]
+**Related:** [[2026-12-24-new-york-extends-its-pause-on-large-data-centers-through-202]] · [[2026-09-17-house-votes-417-3-to-make-data-centers-pay-their-own-grid-up]] · [[2026-12-26-softbank-s-500-billion-ohio-campus-faces-a-financing-test-as]] · [[2026-12-24-new-york-enacts-tough-data-center-law-extending-hyperscale-m]] · [[2026-07-23-openai-unveils-project-camellia-a-30b-3-2-gw-data-center-cam]]
 <!-- graph:end -->

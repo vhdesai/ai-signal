@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-15-best-ai-agents-for-software-development-new-benchmark-driven
+- 2026-12-25-new-agent-benchmarks-deepmind-s-multiverse-tops-out-at-70-an
 - 2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c
 - 2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti
 embedding_id: 2026-12-20-field-guide-the-leading-ai-agent-frameworks-of-2026-compared
@@ -36,5 +37,5 @@ MarkTechPost compares 10 agent frameworks, including LangGraph, the OpenAI Agent
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-15-best-ai-agents-for-software-development-new-benchmark-driven]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]] · [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]]
+**Related:** [[2026-05-15-best-ai-agents-for-software-development-new-benchmark-driven]] · [[2026-12-25-new-agent-benchmarks-deepmind-s-multiverse-tops-out-at-70-an]] · [[2026-12-06-meta-fair-open-sources-mini-frontier-lab-the-best-ai-agent-c]] · [[2026-10-18-google-open-sources-harness-for-recursive-agent-harness-opti]]
 <!-- graph:end -->

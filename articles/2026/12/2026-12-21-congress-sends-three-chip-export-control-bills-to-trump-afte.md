@@ -23,8 +23,8 @@ dedupe_status: duplicate
 canonical_article_id: 2026-12-21-congress-sends-the-chip-export-package-to-trump-on-a-331-0-h
 related_article_ids:
 - 2026-12-21-congress-sends-ai-chip-export-control-package-to-trump-after
+- 2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th
 - 2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen
-- 2026-12-20-house-may-vote-today-on-the-senate-s-chip-export-package-as
 embedding_id: 2026-12-21-congress-sends-three-chip-export-control-bills-to-trump-afte
 event_name: ''
 ---
@@ -38,5 +38,5 @@ The package (the AI OVERWATCH Act, MATCH Act and Chip Security Act) gives Congre
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
 **Canonical:** [[2026-12-21-congress-sends-the-chip-export-package-to-trump-on-a-331-0-h]]
-**Related:** [[2026-12-21-congress-sends-ai-chip-export-control-package-to-trump-after]] · [[2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen]] · [[2026-12-20-house-may-vote-today-on-the-senate-s-chip-export-package-as]]
+**Related:** [[2026-12-21-congress-sends-ai-chip-export-control-package-to-trump-after]] · [[2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th]] · [[2026-12-09-congress-folds-three-ai-chip-export-control-bills-into-defen]]
 <!-- graph:end -->

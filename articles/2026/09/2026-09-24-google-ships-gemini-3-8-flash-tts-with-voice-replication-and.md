@@ -5,7 +5,7 @@ date: '2026-09-24'
 source: Android Authority
 url_original: https://www.androidauthority.com/gemini-3-8-flash-text-to-speech-rolling-out-3714915/
 url_canonical: https://www.androidauthority.com/gemini-3-8-flash-text-to-speech-rolling-out-3714915/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-09-24_070124_Inbox_Daily AI News Digest - September
   24, 2026.md
 content_hash: 64bb04eecf2eeee326c1d8e073b2b1bb5f94bdf70e36f864b1b6ad9c9959802a

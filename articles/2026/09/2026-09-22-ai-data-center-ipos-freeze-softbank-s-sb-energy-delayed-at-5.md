@@ -24,8 +24,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-25-softbank-pauses-the-ipo-of-sb-energy-the-builder-of-openai-s
 - 2026-08-14-nvidia-weighs-3b-stake-in-sb-energy-ohio-backstop-cut-to-und
-- 2026-08-15-nvidia-in-talks-to-invest-3-billion-in-sb-energy-for-openai
+- 2026-12-26-softbank-s-500b-ohio-campus-faces-a-financing-test-after-the
 embedding_id: 2026-09-22-ai-data-center-ipos-freeze-softbank-s-sb-energy-delayed-at-5
 event_name: ''
 ---
@@ -39,5 +40,5 @@ SB Energy — the SoftBank subsidiary proposing the largest data-center project 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Corporate Moves]] · [[Company Investments]]
-**Related:** [[2026-08-14-nvidia-weighs-3b-stake-in-sb-energy-ohio-backstop-cut-to-und]] · [[2026-08-15-nvidia-in-talks-to-invest-3-billion-in-sb-energy-for-openai]]
+**Related:** [[2026-12-25-softbank-pauses-the-ipo-of-sb-energy-the-builder-of-openai-s]] · [[2026-08-14-nvidia-weighs-3b-stake-in-sb-energy-ohio-backstop-cut-to-und]] · [[2026-12-26-softbank-s-500b-ohio-campus-faces-a-financing-test-after-the]]
 <!-- graph:end -->

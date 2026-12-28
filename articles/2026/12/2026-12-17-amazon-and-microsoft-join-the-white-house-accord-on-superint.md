@@ -29,6 +29,7 @@ related_article_ids:
 - 2026-12-17-microsoft-and-amazon-join-the-white-house-accord-on-super-in
 - 2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house
 - 2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet
+- 2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke
 - 2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa
 embedding_id: 2026-12-17-amazon-and-microsoft-join-the-white-house-accord-on-superint
 event_name: ''
@@ -43,5 +44,5 @@ Amazon and Microsoft signed the voluntary White House Accord on Superintelligenc
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-17-microsoft-and-amazon-join-the-white-house-accord-on-super-in]] · [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house]] · [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet]] · [[2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa]]
+**Related:** [[2026-12-17-microsoft-and-amazon-join-the-white-house-accord-on-super-in]] · [[2026-12-16-microsoft-and-amazon-join-the-white-house-ai-accord-as-house]] · [[2026-12-16-microsoft-and-amazon-join-the-white-house-voluntary-ai-safet]] · [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke]] · [[2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa]]
 <!-- graph:end -->

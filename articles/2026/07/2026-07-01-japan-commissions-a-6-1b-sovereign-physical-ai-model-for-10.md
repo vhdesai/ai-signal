@@ -23,11 +23,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-25-japan-selects-sakana-ai-for-up-to-22-billion-in-state-r-d-fu
+- 2026-12-26-ai-drove-a-record-410-billion-in-venture-mega-rounds-in-2026
 - 2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo
 - 2026-04-04-microsoft-announced-a-10-billion-ai-infrastructure-commitmen
 - 2026-12-08-japan-targets-20-gw-of-new-ai-data-centers-meta-drops-local
-- 2026-05-20-china-robotics-funding-hits-5-6b-in-2026-matches-all-of-2021
-- 2026-06-29-south-korea-commits-1t-to-memory-fabs-ai-data-centers-and-hu
 embedding_id: 2026-07-01-japan-commissions-a-6-1b-sovereign-physical-ai-model-for-10
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Japan's government formally commissioned a national "physical AI" foundation mod
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo]] · [[2026-04-04-microsoft-announced-a-10-billion-ai-infrastructure-commitmen]] · [[2026-12-08-japan-targets-20-gw-of-new-ai-data-centers-meta-drops-local]] · [[2026-05-20-china-robotics-funding-hits-5-6b-in-2026-matches-all-of-2021]] · [[2026-06-29-south-korea-commits-1t-to-memory-fabs-ai-data-centers-and-hu]]
+**Related:** [[2026-12-25-japan-selects-sakana-ai-for-up-to-22-billion-in-state-r-d-fu]] · [[2026-12-26-ai-drove-a-record-410-billion-in-venture-mega-rounds-in-2026]] · [[2026-11-01-south-korea-proposes-expanded-ai-investment-and-sovereign-mo]] · [[2026-04-04-microsoft-announced-a-10-billion-ai-infrastructure-commitmen]] · [[2026-12-08-japan-targets-20-gw-of-new-ai-data-centers-meta-drops-local]]
 <!-- graph:end -->

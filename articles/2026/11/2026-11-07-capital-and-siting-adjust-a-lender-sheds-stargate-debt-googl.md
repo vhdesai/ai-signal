@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-07-google-s-energy-chief-dismisses-orbital-data-centers-as-prot
 - 2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l
+- 2026-12-23-tiny-neoclouds-borrow-at-up-to-15-to-buy-gpus-as-local-fight
 - 2026-11-01-google-energy-executive-says-data-centers-in-space-could-cos
 - 2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip
-- 2026-07-30-banks-discuss-15-billion-loan-for-anthropic-data-center-back
 embedding_id: 2026-11-07-capital-and-siting-adjust-a-lender-sheds-stargate-debt-googl
 event_name: ''
 ---
@@ -42,5 +42,5 @@ The Information reports a Dutch bank is trying to quickly offload about $500 mil
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-07-google-s-energy-chief-dismisses-orbital-data-centers-as-prot]] · [[2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l]] · [[2026-11-01-google-energy-executive-says-data-centers-in-space-could-cos]] · [[2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip]] · [[2026-07-30-banks-discuss-15-billion-loan-for-anthropic-data-center-back]]
+**Related:** [[2026-11-07-google-s-energy-chief-dismisses-orbital-data-centers-as-prot]] · [[2026-11-07-lender-moves-to-sell-half-a-billion-dollars-of-data-center-l]] · [[2026-12-23-tiny-neoclouds-borrow-at-up-to-15-to-buy-gpus-as-local-fight]] · [[2026-11-01-google-energy-executive-says-data-centers-in-space-could-cos]] · [[2026-11-07-dutch-bank-moves-to-shed-stargate-loans-as-the-ai-trade-whip]]
 <!-- graph:end -->

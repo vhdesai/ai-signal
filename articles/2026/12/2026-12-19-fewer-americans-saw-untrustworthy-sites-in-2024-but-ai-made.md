@@ -27,10 +27,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-19-stanford-and-ut-austin-study-fewer-americans-visit-untrustwo
+- 2026-12-24-science-study-leading-chatbots-abandon-safe-medical-advice-i
 - 2026-12-19-ai-reading-of-routine-ecgs-flags-early-death-risk-in-acute-m
 - 2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17
 - 2026-04-11-princeton-s-center-for-information-technology-policy-publish
-- 2026-07-29-rutgers-study-nearly-6-in-10-new-jersey-adults-want-ai-menta
 embedding_id: 2026-12-19-fewer-americans-saw-untrustworthy-sites-in-2024-but-ai-made
 event_name: ''
 ---
@@ -44,5 +44,5 @@ A preregistered Nature Communications study pairing browsing logs and surveys fr
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]] · [[Tencent]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-19-stanford-and-ut-austin-study-fewer-americans-visit-untrustwo]] · [[2026-12-19-ai-reading-of-routine-ecgs-flags-early-death-risk-in-acute-m]] · [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17]] · [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]] · [[2026-07-29-rutgers-study-nearly-6-in-10-new-jersey-adults-want-ai-menta]]
+**Related:** [[2026-12-19-stanford-and-ut-austin-study-fewer-americans-visit-untrustwo]] · [[2026-12-24-science-study-leading-chatbots-abandon-safe-medical-advice-i]] · [[2026-12-19-ai-reading-of-routine-ecgs-flags-early-death-risk-in-acute-m]] · [[2026-12-18-more-diverse-data-lifts-ai-diagnosis-of-rare-diseases-by-17]] · [[2026-04-11-princeton-s-center-for-information-technology-policy-publish]]
 <!-- graph:end -->

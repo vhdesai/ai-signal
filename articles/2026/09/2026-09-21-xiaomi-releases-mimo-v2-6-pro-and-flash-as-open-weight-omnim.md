@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-09-21-xiaomi-s-mimo-v2-6-pro-becomes-the-top-scoring-open-weights
 - 2026-09-22-xiaomi-s-mimo-v2-6-pro-tops-open-model-benchmarks-trained-fo
 - 2026-09-22-xiaomi-s-mimo-v2-6-pro-tops-open-model-leaderboards-on-a-2-6
-- 2026-04-11-minimax-officially-open-sourced-minimax-m2-7-on-hugging-face
+- 2026-12-25-ant-group-open-sources-ling-3-3-flash-a-560b-multimodal-moe
 embedding_id: 2026-09-21-xiaomi-releases-mimo-v2-6-pro-and-flash-as-open-weight-omnim
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Xiaomi published the MiMo-V2.6 series on Hugging Face under an MIT license: an o
 
 **Entities:** [[Anthropic]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-09-21-xiaomi-s-mimo-v2-6-pro-takes-the-top-open-weight-slot-on-the]] · [[2026-09-21-xiaomi-s-mimo-v2-6-pro-becomes-the-top-scoring-open-weights]] · [[2026-09-22-xiaomi-s-mimo-v2-6-pro-tops-open-model-benchmarks-trained-fo]] · [[2026-09-22-xiaomi-s-mimo-v2-6-pro-tops-open-model-leaderboards-on-a-2-6]] · [[2026-04-11-minimax-officially-open-sourced-minimax-m2-7-on-hugging-face]]
+**Related:** [[2026-09-21-xiaomi-s-mimo-v2-6-pro-takes-the-top-open-weight-slot-on-the]] · [[2026-09-21-xiaomi-s-mimo-v2-6-pro-becomes-the-top-scoring-open-weights]] · [[2026-09-22-xiaomi-s-mimo-v2-6-pro-tops-open-model-benchmarks-trained-fo]] · [[2026-09-22-xiaomi-s-mimo-v2-6-pro-tops-open-model-leaderboards-on-a-2-6]] · [[2026-12-25-ant-group-open-sources-ling-3-3-flash-a-560b-multimodal-moe]]
 <!-- graph:end -->

@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Samsung
-member_count: 118
+member_count: 121
 ---
 
 # Samsung
 
-> Auto-generated entity hub. 118 connected article(s).
+> Auto-generated entity hub. 121 connected article(s).
 
+- `2026-12-27` [[2026-12-27-sk-hynix-starts-hbm4e-mass-production-as-the-samsung-rivalry|SK hynix starts HBM4E mass production as the Samsung rivalry intensifies]]
+- `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-industry-s-firs|SK hynix begins mass production of HBM4E, the industry's first next-generation AI memory to reach volume]]
+- `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-first-next-gene|SK hynix begins mass production of HBM4E, the first next-generation AI memory to reach volume]]
 - `2026-12-22` [[2026-12-22-mistral-launches-an-open-science-team-as-berkeley-physicists|Mistral launches an open-science team as Berkeley physicists use Claude to halve a dark-matter detector's cost]]
 - `2026-12-22` [[2026-12-22-mistral-launches-mistral-discovery-open-science-team|Mistral launches Mistral Discovery open-science team]]
 - `2026-12-17` [[2026-12-17-china-s-ai-giants-try-to-shrink-memory-deals-with-samsung-an|China’s AI giants try to shrink memory deals with Samsung and SK Hynix as US chip curbs bite]]

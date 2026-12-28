@@ -24,6 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-03-cyber-startup-horizon3-ai-raises-250-million-water-plants-ha
+- 2026-12-23-microsoft-an-ai-agent-attack-campaign-against-financial-inst
 - 2026-09-24-altman-and-amodei-brief-un-security-council-openai-expands-u
 - 2026-09-23-openai-extends-cyber-access-to-ukraine-for-civilian-defense
 embedding_id: 2026-09-24-openai-to-supply-ukraine-s-cyber-teams-with-models-and-1b-in
@@ -39,5 +40,5 @@ Under a partnership announced Wednesday, Ukrainian officials will get access to 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-08-03-cyber-startup-horizon3-ai-raises-250-million-water-plants-ha]] · [[2026-09-24-altman-and-amodei-brief-un-security-council-openai-expands-u]] · [[2026-09-23-openai-extends-cyber-access-to-ukraine-for-civilian-defense]]
+**Related:** [[2026-08-03-cyber-startup-horizon3-ai-raises-250-million-water-plants-ha]] · [[2026-12-23-microsoft-an-ai-agent-attack-campaign-against-financial-inst]] · [[2026-09-24-altman-and-amodei-brief-un-security-council-openai-expands-u]] · [[2026-09-23-openai-extends-cyber-access-to-ukraine-for-civilian-defense]]
 <!-- graph:end -->

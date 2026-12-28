@@ -42,8 +42,8 @@ related_article_ids:
 - 2026-04-02-baidu-s-apollo-go-robotaxi-fleet-suffered-a-suspected-system
 - 2026-04-04-iran-s-irgc-issued-a-warning-targeting-18-major-u-s
 - 2026-04-02-iran-s-islamic-revolutionary-guard-corps-declared-18-america
-- 2026-04-02-breaking-baidu-robotaxi-operations-suspended-in-wuhan-apr-1
-- 2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer
+- 2026-12-25-iran-s-revolutionary-guards-threaten-us-ai-infrastructure-in
+- 2026-12-25-iran-s-revolutionary-guard-threatens-to-turn-us-ai-infrastru
 embedding_id: 2026-04-01-iran-s-irgc-declared-18-american-and-gulf-technology-compani
 event_name: ''
 ---
@@ -57,5 +57,5 @@ Baidu Apollo Go Robotaxi Fleet Freezes City-Wide Across Wuhan — Passengers Str
 
 **Entities:** [[Amazon]] · [[Apple]] · [[Baidu]] · [[Google]] · [[IBM]] · [[Intel]] · [[Meta]] · [[Microsoft]] · [[NVIDIA]] · [[Oracle]] · [[Palantir]] · [[Tesla]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-04-02-baidu-s-apollo-go-robotaxi-fleet-suffered-a-suspected-system]] · [[2026-04-04-iran-s-irgc-issued-a-warning-targeting-18-major-u-s]] · [[2026-04-02-iran-s-islamic-revolutionary-guard-corps-declared-18-america]] · [[2026-04-02-breaking-baidu-robotaxi-operations-suspended-in-wuhan-apr-1]] · [[2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer]]
+**Related:** [[2026-04-02-baidu-s-apollo-go-robotaxi-fleet-suffered-a-suspected-system]] · [[2026-04-04-iran-s-irgc-issued-a-warning-targeting-18-major-u-s]] · [[2026-04-02-iran-s-islamic-revolutionary-guard-corps-declared-18-america]] · [[2026-12-25-iran-s-revolutionary-guards-threaten-us-ai-infrastructure-in]] · [[2026-12-25-iran-s-revolutionary-guard-threatens-to-turn-us-ai-infrastru]]
 <!-- graph:end -->

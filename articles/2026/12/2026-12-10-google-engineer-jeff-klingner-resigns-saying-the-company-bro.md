@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-08-16-jeff-dean-s-last-day-at-google-an-hour-by-hour-breakdown
 - 2026-09-13-google-deepmind-safety-researcher-quits-warns-of-terrifying
 - 2026-09-12-another-anthropic-researcher-resigns-citing-ai-extinction-ri
+- 2026-12-25-2026-was-the-year-of-ai-pace-quitting-as-at-least-16-researc
 embedding_id: 2026-12-10-google-engineer-jeff-klingner-resigns-saying-the-company-bro
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday, sa
 
 **Entities:** [[Anthropic]] · [[Google]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-12-veteran-google-engineer-quits-over-ai-weapons-and-reckless-d]] · [[2026-08-16-jeff-dean-s-last-day-at-google-an-hour-by-hour-breakdown]] · [[2026-09-13-google-deepmind-safety-researcher-quits-warns-of-terrifying]] · [[2026-09-12-another-anthropic-researcher-resigns-citing-ai-extinction-ri]]
+**Related:** [[2026-12-12-veteran-google-engineer-quits-over-ai-weapons-and-reckless-d]] · [[2026-08-16-jeff-dean-s-last-day-at-google-an-hour-by-hour-breakdown]] · [[2026-09-13-google-deepmind-safety-researcher-quits-warns-of-terrifying]] · [[2026-09-12-another-anthropic-researcher-resigns-citing-ai-extinction-ri]] · [[2026-12-25-2026-was-the-year-of-ai-pace-quitting-as-at-least-16-researc]]
 <!-- graph:end -->

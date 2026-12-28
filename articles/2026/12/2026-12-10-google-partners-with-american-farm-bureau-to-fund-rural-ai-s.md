@@ -6,7 +6,7 @@ date: '2026-12-10'
 source: DTN Progressive Farmer
 url_original: https://www.dtnpf.com/agriculture/web/ag/news/article/2026/12/10/google-announces-tech-artificial
 url_canonical: https://www.dtnpf.com/agriculture/web/ag/news/article/2026/12/10/google-announces-tech-artificial
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-12-10_235959_Generated_ClawPilot - Daily AI News Digest
   - December 10, 2026.md
 content_hash: 87593af6e859a1e2a006d55eabaf35ab241a539d617163443bc4ef819e23664d

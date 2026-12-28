@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
 - 2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette
+- 2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r
 embedding_id: 2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res
 event_name: ''
 ---
@@ -35,5 +36,5 @@ Mathematicians criticized Anthropic after it updated Claude's usage policy on Tu
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]] · [[2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette]]
+**Related:** [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]] · [[2026-12-12-more-than-200-academics-and-industry-leaders-sign-open-lette]] · [[2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r]]
 <!-- graph:end -->

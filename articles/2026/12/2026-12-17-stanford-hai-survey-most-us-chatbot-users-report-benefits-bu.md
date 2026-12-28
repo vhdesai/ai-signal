@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as
 - 2026-04-01-a-new-stanford-study-published-this-week-outlines-specific-d
+- 2026-12-24-science-study-leading-chatbots-abandon-safe-medical-advice-i
+- 2026-12-26-study-finds-ai-chatbots-abandon-safe-medical-advice-when-pat
 - 2026-07-29-rutgers-study-nearly-6-in-10-new-jersey-adults-want-ai-menta
-- 2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos
-- 2026-09-14-oecd-links-heavy-ai-use-in-schoolwork-to-sharp-learning-decl
 embedding_id: 2026-12-17-stanford-hai-survey-most-us-chatbot-users-report-benefits-bu
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A survey of 1,853 current chatbot users, with co-authors from UC Berkeley, CMU a
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as]] · [[2026-04-01-a-new-stanford-study-published-this-week-outlines-specific-d]] · [[2026-07-29-rutgers-study-nearly-6-in-10-new-jersey-adults-want-ai-menta]] · [[2026-05-20-research-stanford-hai-2026-ai-index-report-us-china-gap-clos]] · [[2026-09-14-oecd-links-heavy-ai-use-in-schoolwork-to-sharp-learning-decl]]
+**Related:** [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as]] · [[2026-04-01-a-new-stanford-study-published-this-week-outlines-specific-d]] · [[2026-12-24-science-study-leading-chatbots-abandon-safe-medical-advice-i]] · [[2026-12-26-study-finds-ai-chatbots-abandon-safe-medical-advice-when-pat]] · [[2026-07-29-rutgers-study-nearly-6-in-10-new-jersey-adults-want-ai-menta]]
 <!-- graph:end -->

@@ -19,10 +19,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke
 - 2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi
 - 2026-06-22-trump-administration-plans-pre-release-ai-model-testing-unde
 - 2026-07-01-u-s-nears-voluntary-framework-with-ai-companies-for-releasin
-- 2026-08-19-white-house-ai-model-testing-framework-leaves-companies-with
 embedding_id: 2026-09-09-white-house-trusted-partner-ai-whitelist-causes-confusion-in
 event_name: ''
 ---
@@ -35,5 +35,5 @@ The Trump administration's "trusted partner" program — banks, cybersecurity fi
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]] · [[2026-06-22-trump-administration-plans-pre-release-ai-model-testing-unde]] · [[2026-07-01-u-s-nears-voluntary-framework-with-ai-companies-for-releasin]] · [[2026-08-19-white-house-ai-model-testing-framework-leaves-companies-with]]
+**Related:** [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke]] · [[2026-08-03-white-house-to-host-ai-companies-tuesday-to-review-ai-oversi]] · [[2026-06-22-trump-administration-plans-pre-release-ai-model-testing-unde]] · [[2026-07-01-u-s-nears-voluntary-framework-with-ai-companies-for-releasin]]
 <!-- graph:end -->

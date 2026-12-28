@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-23-prime-intellect-says-ai-agents-ran-a-1-024-gpu-training-job
+- 2026-12-24-epoch-ai-laptop-sized-open-models-trail-the-frontier-by-abou
 - 2026-12-20-prime-intellect-releases-intellect-4-a-284-billion-parameter
 - 2026-08-23-prime-intellect-publishes-nanogpt-speedrun-frontier-153-auto
 embedding_id: 2026-12-23-prime-intellect-s-agents-run-a-1-024-gpu-pretraining-job-for
@@ -38,5 +39,5 @@ Prime Intellect says an AI agent monitored a 1,024-GPU cluster and handled failu
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-23-prime-intellect-says-ai-agents-ran-a-1-024-gpu-training-job]] · [[2026-12-20-prime-intellect-releases-intellect-4-a-284-billion-parameter]] · [[2026-08-23-prime-intellect-publishes-nanogpt-speedrun-frontier-153-auto]]
+**Related:** [[2026-12-23-prime-intellect-says-ai-agents-ran-a-1-024-gpu-training-job]] · [[2026-12-24-epoch-ai-laptop-sized-open-models-trail-the-frontier-by-abou]] · [[2026-12-20-prime-intellect-releases-intellect-4-a-284-billion-parameter]] · [[2026-08-23-prime-intellect-publishes-nanogpt-speedrun-frontier-153-auto]]
 <!-- graph:end -->

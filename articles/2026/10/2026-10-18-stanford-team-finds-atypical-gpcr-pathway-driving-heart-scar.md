@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-10-georgia-tech-researchers-use-ai-on-cardiac-ct-scans-to-spot
 - 2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro
+- 2026-12-26-stanford-researcher-says-claude-opus-silently-cut-protein-da
 - 2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases
 - 2026-07-10-stanford-s-biomni-shows-biomedical-agents-executing-end-to-e
-- 2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-the-cell-s-s
 embedding_id: 2026-10-18-stanford-team-finds-atypical-gpcr-pathway-driving-heart-scar
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Bioengineer.org reports a Stanford team identified an atypical GPCR signaling pa
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-georgia-tech-researchers-use-ai-on-cardiac-ct-scans-to-spot]] · [[2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro]] · [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases]] · [[2026-07-10-stanford-s-biomni-shows-biomedical-agents-executing-end-to-e]] · [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-the-cell-s-s]]
+**Related:** [[2026-12-10-georgia-tech-researchers-use-ai-on-cardiac-ct-scans-to-spot]] · [[2026-10-10-ai-and-living-cell-project-targets-earlier-prediction-of-pro]] · [[2026-12-26-stanford-researcher-says-claude-opus-silently-cut-protein-da]] · [[2026-12-10-google-deepmind-unveils-alphafold-kinome-to-map-how-kinases]] · [[2026-07-10-stanford-s-biomni-shows-biomedical-agents-executing-end-to-e]]
 <!-- graph:end -->

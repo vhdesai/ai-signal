@@ -7,7 +7,7 @@ source: Nature Machine Intelligence; December 1, 2026 · Nature Methods; Decembe
   2026 · Nature
 url_original: https://www.nature.com/subjects/artificial-intelligence/research
 url_canonical: https://www.nature.com/subjects/artificial-intelligence/research
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-02_060401_Inbox_Daily AI News Digest - December
   2, 2026.md
 content_hash: ad5a73c60718d754650a26e8b7e4a01709b14d7d30aff6f6fc26899d4575664b

@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomputer
 - 2026-11-07-texas-becomes-the-proving-ground-for-post-midterm-data-cente
 - 2026-11-12-spacex-plans-more-than-74-billion-in-texas-arizona-data-cent
+- 2026-12-26-outgoing-state-officials-rush-ai-data-center-approvals-befor
 embedding_id: 2026-11-18-texas-clears-spacex-s-1-456gw-supercomputer-power-plant-as-a
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Texas regulators approved an air permit for SpaceX's 1.456-gigawatt gas plant to
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-11-17-texas-clears-spacex-s-1-456-gigawatt-supercomputer-power-pla]] · [[2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomputer]] · [[2026-11-07-texas-becomes-the-proving-ground-for-post-midterm-data-cente]] · [[2026-11-12-spacex-plans-more-than-74-billion-in-texas-arizona-data-cent]]
+**Related:** [[2026-11-17-texas-clears-spacex-s-1-456-gigawatt-supercomputer-power-pla]] · [[2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomputer]] · [[2026-11-07-texas-becomes-the-proving-ground-for-post-midterm-data-cente]] · [[2026-11-12-spacex-plans-more-than-74-billion-in-texas-arizona-data-cent]] · [[2026-12-26-outgoing-state-officials-rush-ai-data-center-approvals-befor]]
 <!-- graph:end -->

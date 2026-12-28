@@ -28,8 +28,8 @@ related_article_ids:
 - 2026-12-22-an-ai-driven-artex-attack-forces-ivanti-to-take-its-cloud-he
 - 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 - 2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic
+- 2026-12-23-attackers-own-chats-reveal-a-30-ai-run-campaign-as-cloudflar
 - 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
-- 2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d
 embedding_id: 2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Ivanti shut down its entire cloud-hosted IT service management platform after at
 
 **Entities:** [[DeepSeek]] · [[Microsoft]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-to-take-its-cloud-he]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-11-06-autonomous-attack-tooling-spreads-as-labs-widen-access-for-d]]
+**Related:** [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-to-take-its-cloud-he]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-12-11-microsoft-warns-attackers-are-using-artex-and-other-agentic]] · [[2026-12-23-attackers-own-chats-reveal-a-30-ai-run-campaign-as-cloudflar]] · [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]]
 <!-- graph:end -->

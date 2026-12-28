@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-05-01-google-research-catalyzing-scientific-impact-through-global
 - 2026-07-28-microsoft-publishes-an-fy26-retrospective-from-ai-experiment
 - 2026-07-12-academic-and-official-research-blogs-were-quiet-during-the-s
-- 2026-06-15-new-peer-reviewed-agentic-ai-review-articles-published-sprin
+- 2026-12-23-google-research-chief-yossi-matias-universities-and-journals
 embedding_id: 2026-12-15-google-research-publishes-its-2026-year-in-review
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Google Research posted "Asking bold questions, accelerating breakthroughs," its 
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-14-google-outlines-research-applications-across-science-and-hea]] · [[2026-05-01-google-research-catalyzing-scientific-impact-through-global]] · [[2026-07-28-microsoft-publishes-an-fy26-retrospective-from-ai-experiment]] · [[2026-07-12-academic-and-official-research-blogs-were-quiet-during-the-s]] · [[2026-06-15-new-peer-reviewed-agentic-ai-review-articles-published-sprin]]
+**Related:** [[2026-10-14-google-outlines-research-applications-across-science-and-hea]] · [[2026-05-01-google-research-catalyzing-scientific-impact-through-global]] · [[2026-07-28-microsoft-publishes-an-fy26-retrospective-from-ai-experiment]] · [[2026-07-12-academic-and-official-research-blogs-were-quiet-during-the-s]] · [[2026-12-23-google-research-chief-yossi-matias-universities-and-journals]]
 <!-- graph:end -->

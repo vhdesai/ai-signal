@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones
 - 2026-12-13-first-field-tests-of-gpt-6-3-astra-runs-a-microfilm-scanner
 - 2026-12-12-independent-evals-put-gpt-6-3-astra-first-but-its-gains-are
-- 2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders
+- 2026-12-27-musk-s-chart-puts-the-best-grok-4-8-candidate-at-56-8-behind
 embedding_id: 2026-12-12-ai2-releases-open-molmo-3-vision-models-as-independent-tests
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The Allen Institute for AI released Molmo 3, open 4-billion- and 8-billion-param
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-12-ai2-releases-molmo-3-open-vision-models-with-3d-spatial-unde]] · [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones]] · [[2026-12-13-first-field-tests-of-gpt-6-3-astra-runs-a-microfilm-scanner]] · [[2026-12-12-independent-evals-put-gpt-6-3-astra-first-but-its-gains-are]] · [[2026-12-11-openai-launches-gpt-6-3-astra-with-native-audio-video-unders]]
+**Related:** [[2026-12-12-ai2-releases-molmo-3-open-vision-models-with-3d-spatial-unde]] · [[2026-12-03-google-s-medgemma-2-brings-open-health-ai-offline-to-phones]] · [[2026-12-13-first-field-tests-of-gpt-6-3-astra-runs-a-microfilm-scanner]] · [[2026-12-12-independent-evals-put-gpt-6-3-astra-first-but-its-gains-are]] · [[2026-12-27-musk-s-chart-puts-the-best-grok-4-8-candidate-at-56-8-behind]]
 <!-- graph:end -->

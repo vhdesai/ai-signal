@@ -1,13 +1,23 @@
 ---
 type: entity-hub
 hub: xAI
-member_count: 535
+member_count: 545
 ---
 
 # xAI
 
-> Auto-generated entity hub. 535 connected article(s).
+> Auto-generated entity hub. 545 connected article(s).
 
+- `2026-12-27` [[2026-12-27-musk-s-chart-puts-the-best-grok-4-8-candidate-at-56-8-behind|Musk's chart puts the best Grok 4.8 candidate at 56.8, behind Gemini 4 Neon, as a 72.9M open model draws attention]]
+- `2026-12-27` [[2026-12-27-musk-posts-a-chart-putting-xai-s-best-grok-4-8-candidate-at|Musk posts a chart putting xAI's best Grok 4.8 candidate at 56.8, just behind Google's Gemini 4 Neon]]
+- `2026-12-26` [[2026-12-26-wsj-north-korean-hackers-used-gemini-chatgpt-claude-and-grok|WSJ: North Korean hackers used Gemini, ChatGPT, Claude and Grok in a $400M+ crypto-theft scheme]]
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-musk-grok-4-8-will-run-on-a-1-8t-parameter-looped-model-beta|Musk: Grok 4.8 will run on a 1.8T-parameter "looped" model, beta shortly after Christmas]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-25` [[2026-12-25-north-korean-hackers-used-gemini-chatgpt-claude-and-grok-to|North Korean hackers used Gemini, ChatGPT, Claude and Grok to run a face-stealing crypto-theft scheme]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-23` [[2026-12-23-report-spacex-lines-up-roughly-250b-of-nvidia-chips-for-2027|Report: SpaceX lines up roughly $250B of Nvidia chips for 2027 at preferential pricing]]
 - `2026-12-23` [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors|AI took 71% of 2026's disclosed venture dollars as investors chase the next trillion-dollar startup]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]

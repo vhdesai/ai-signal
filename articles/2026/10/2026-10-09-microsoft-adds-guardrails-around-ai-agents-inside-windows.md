@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-09-microsoft-turns-dynamics-365-into-ambient-crm-and-adds-stron
+- 2026-12-27-microsoft-research-s-boundary-moves-agent-permission-checks
 - 2026-10-19-microsoft-unveils-tools-to-monitor-and-corral-rogue-ai-agent
 - 2026-10-09-google-unifies-fragmented-agents-while-microsoft-turns-windo
 - 2026-10-19-microsoft-xnode-and-sumsub-add-control-planes-for-rogue-agen
-- 2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie
 embedding_id: 2026-10-09-microsoft-adds-guardrails-around-ai-agents-inside-windows
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Computer Weekly, Techgenyz and Times Square Chronicles report Microsoft is addin
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-10-09-microsoft-turns-dynamics-365-into-ambient-crm-and-adds-stron]] · [[2026-10-19-microsoft-unveils-tools-to-monitor-and-corral-rogue-ai-agent]] · [[2026-10-09-google-unifies-fragmented-agents-while-microsoft-turns-windo]] · [[2026-10-19-microsoft-xnode-and-sumsub-add-control-planes-for-rogue-agen]] · [[2026-10-19-microsoft-says-ai-agents-are-like-insider-threats-as-frontie]]
+**Related:** [[2026-10-09-microsoft-turns-dynamics-365-into-ambient-crm-and-adds-stron]] · [[2026-12-27-microsoft-research-s-boundary-moves-agent-permission-checks]] · [[2026-10-19-microsoft-unveils-tools-to-monitor-and-corral-rogue-ai-agent]] · [[2026-10-09-google-unifies-fragmented-agents-while-microsoft-turns-windo]] · [[2026-10-19-microsoft-xnode-and-sumsub-add-control-planes-for-rogue-agen]]
 <!-- graph:end -->

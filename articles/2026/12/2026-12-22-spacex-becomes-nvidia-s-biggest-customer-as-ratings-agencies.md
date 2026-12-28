@@ -23,6 +23,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-report-spacex-lines-up-roughly-250b-of-nvidia-chips-for-2027
 - 2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m
 - 2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment
 - 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
@@ -39,5 +40,5 @@ Kroll Bond Rating Agency warned that if SpaceX went bankrupt, holders of the saf
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m]] · [[2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment]] · [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]]
+**Related:** [[2026-12-23-report-spacex-lines-up-roughly-250b-of-nvidia-chips-for-2027]] · [[2026-10-01-the-information-spacex-s-ai-unit-is-now-selling-compute-to-m]] · [[2026-10-25-spacex-reports-a-roughly-40-billion-gpu-financing-commitment]] · [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]]
 <!-- graph:end -->

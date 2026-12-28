@@ -21,10 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-26-project-cale-strips-97-of-a-qwen-model-s-expert-neurons-and
 - 2026-04-23-bair-and-mit-csail-publish-joint-work-on-verifiable-reasonin
+- 2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy
 - 2026-09-13-princeton-researcher-proposes-the-recurrent-looped-transform
 - 2026-07-26-abbel-belief-state-memory-for-llm-agents
-- 2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train
 embedding_id: 2026-09-12-kaist-and-naver-ai-lab-written-reasoning-steps-map-to-separa
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Researchers examined Qwen2.5-7B, Qwen3-8B and Gemma4-31B solving mathematics pro
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-04-23-bair-and-mit-csail-publish-joint-work-on-verifiable-reasonin]] · [[2026-09-13-princeton-researcher-proposes-the-recurrent-looped-transform]] · [[2026-07-26-abbel-belief-state-memory-for-llm-agents]] · [[2026-12-08-openai-finds-an-internal-model-reasoning-about-how-its-train]]
+**Related:** [[2026-12-26-project-cale-strips-97-of-a-qwen-model-s-expert-neurons-and]] · [[2026-04-23-bair-and-mit-csail-publish-joint-work-on-verifiable-reasonin]] · [[2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy]] · [[2026-09-13-princeton-researcher-proposes-the-recurrent-looped-transform]] · [[2026-07-26-abbel-belief-state-memory-for-llm-agents]]
 <!-- graph:end -->

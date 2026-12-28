@@ -34,7 +34,7 @@ related_article_ids:
 - 2026-12-22-mathematicians-press-openai-to-present-and-explain-its-claim
 - 2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th
 - 2026-12-22-mit-links-650-us-deaths-in-2023-to-air-pollution-from-data-c
-- 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje
+- 2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy
 embedding_id: 2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr
 event_name: ''
 ---
@@ -48,5 +48,5 @@ University of Illinois mathematician Deniz Genlik invited Sam Altman to present 
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[SAP]]
 **Topics:** [[Model Breakthroughs]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-22-mathematicians-press-openai-to-present-and-explain-its-claim]] · [[2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th]] · [[2026-12-22-mit-links-650-us-deaths-in-2023-to-air-pollution-from-data-c]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje]]
+**Related:** [[2026-12-22-mathematicians-press-openai-to-present-and-explain-its-claim]] · [[2026-11-19-mit-study-traces-data-center-air-pollution-effects-across-th]] · [[2026-12-22-mit-links-650-us-deaths-in-2023-to-air-pollution-from-data-c]] · [[2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy]]
 <!-- graph:end -->

@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-22-mit-uses-reinforcement-learning-to-cut-green-hydrogen-electr
 - 2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley
+- 2026-12-24-reinforcement-learning-controller-paired-with-a-physics-info
 - 2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai
 - 2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am
 embedding_id: 2026-12-22-mit-ai-controller-cuts-wear-on-green-hydrogen-electrolyzers
@@ -36,5 +37,5 @@ MIT engineers, with Georgia Tech's Paul Kohl, built an AI controller that decide
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-22-mit-uses-reinforcement-learning-to-cut-green-hydrogen-electr]] · [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley]] · [[2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai]] · [[2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am]]
+**Related:** [[2026-12-22-mit-uses-reinforcement-learning-to-cut-green-hydrogen-electr]] · [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley]] · [[2026-12-24-reinforcement-learning-controller-paired-with-a-physics-info]] · [[2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai]] · [[2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am]]
 <!-- graph:end -->

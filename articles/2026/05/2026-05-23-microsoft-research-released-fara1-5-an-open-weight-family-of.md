@@ -26,8 +26,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-22-microsoft-fara1-5-browser-computer-use-agents-outperform-ope
+- 2026-12-24-ant-group-s-inclusionai-releases-agent-venus-two-open-weight
 - 2026-05-24-microsoft-research-open-sources-webwright-nearly-doubling-ba
-- 2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search
 embedding_id: 2026-05-23-microsoft-research-released-fara1-5-an-open-weight-family-of
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Microsoft Research released Fara1.5, an open-weight family of browser computer-u
 
 **Entities:** [[Microsoft]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-05-22-microsoft-fara1-5-browser-computer-use-agents-outperform-ope]] · [[2026-05-24-microsoft-research-open-sources-webwright-nearly-doubling-ba]] · [[2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search]]
+**Related:** [[2026-05-22-microsoft-fara1-5-browser-computer-use-agents-outperform-ope]] · [[2026-12-24-ant-group-s-inclusionai-releases-agent-venus-two-open-weight]] · [[2026-05-24-microsoft-research-open-sources-webwright-nearly-doubling-ba]]
 <!-- graph:end -->

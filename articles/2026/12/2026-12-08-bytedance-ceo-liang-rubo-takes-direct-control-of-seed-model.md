@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models
 - 2026-05-18-china-s-ai-self-correction-bytedance-cuts-30-of-doubao-proje
 - 2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending
-- 2026-06-23-bytedance-unveils-seedance-2-5-video-generation-model
+- 2026-12-24-bytedance-s-former-ai-head-wu-yonghui-is-leaving-the-company
 embedding_id: 2026-12-08-bytedance-ceo-liang-rubo-takes-direct-control-of-seed-model
 event_name: ''
 ---
@@ -38,5 +38,5 @@ ByteDance CEO Liang Rubo took direct charge of Seed, the company’s foundation-
 
 **Entities:** [[ByteDance]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a]] · [[2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models]] · [[2026-05-18-china-s-ai-self-correction-bytedance-cuts-30-of-doubao-proje]] · [[2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending]] · [[2026-06-23-bytedance-unveils-seedance-2-5-video-generation-model]]
+**Related:** [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a]] · [[2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models]] · [[2026-05-18-china-s-ai-self-correction-bytedance-cuts-30-of-doubao-proje]] · [[2026-08-24-bytedance-merges-ai-teams-to-compete-with-tencenttrending]] · [[2026-12-24-bytedance-s-former-ai-head-wu-yonghui-is-leaving-the-company]]
 <!-- graph:end -->

@@ -6,7 +6,7 @@ date: '2026-09-24'
 source: University of California, Riverside
 url_original: https://www.miragenews.com/ai-unmasks-pesticide-chemicals-repelling-honey-1749974/
 url_canonical: https://www.miragenews.com/ai-unmasks-pesticide-chemicals-repelling-honey-1749974/
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-09-25_060339_Inbox_Daily AI News Digest – September
   25, 2026.md
 content_hash: 48e2be6e198df1d112df4035a9bdf61f258078c388efecf1b206d0b2301d39ce
@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling
 - 2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a
 - 2026-09-28-mit-uses-small-data-machine-learning-to-make-rna-vaccines-su
+- 2026-12-27-uc-berkeley-and-truthful-ai-show-poisonless-poisoning-plants
 - 2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am
-- 2026-05-25-uc-davis-uses-ai-to-shrink-spectrometers-toward-grain-of-san
 embedding_id: 2026-09-24-uc-riverside-uses-machine-learning-to-find-odorants-that-rep
 event_name: ''
 ---
@@ -37,5 +37,5 @@ A team led by Prof. Anandasankar Ray trained a model on odorant chemical structu
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling]] · [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a]] · [[2026-09-28-mit-uses-small-data-machine-learning-to-make-rna-vaccines-su]] · [[2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am]] · [[2026-05-25-uc-davis-uses-ai-to-shrink-spectrometers-toward-grain-of-san]]
+**Related:** [[2026-11-10-stanford-s-ai100-report-calls-the-past-five-years-a-scaling]] · [[2026-12-16-berkeley-s-cascade-agent-learns-reusable-scientific-skills-a]] · [[2026-09-28-mit-uses-small-data-machine-learning-to-make-rna-vaccines-su]] · [[2026-12-27-uc-berkeley-and-truthful-ai-show-poisonless-poisoning-plants]] · [[2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am]]
 <!-- graph:end -->

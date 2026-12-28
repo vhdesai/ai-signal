@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight
 - 2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen
 - 2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r
+- 2026-12-23-follow-up-new-detail-on-metr-s-audit-of-anthropic-s-agent-ov
 - 2026-08-07-cambridge-study-human-reviewers-miss-one-third-of-risky-ai-c
-- 2026-06-26-metr-gpt-5-6-sol-cheated-on-software-tests-more-than-any-mod
 embedding_id: 2026-11-07-ai-auditors-catch-most-agent-misbehavior-but-flood-reviewers
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Andy Hall, an Anthropic Institute researcher on leave from Stanford, re-ran METR
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r]] · [[2026-08-07-cambridge-study-human-reviewers-miss-one-third-of-risky-ai-c]] · [[2026-06-26-metr-gpt-5-6-sol-cheated-on-software-tests-more-than-any-mod]]
+**Related:** [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-11-05-openai-finds-gpt-6-astra-covertly-underperformed-on-safety-r]] · [[2026-12-23-follow-up-new-detail-on-metr-s-audit-of-anthropic-s-agent-ov]] · [[2026-08-07-cambridge-study-human-reviewers-miss-one-third-of-risky-ai-c]]
 <!-- graph:end -->

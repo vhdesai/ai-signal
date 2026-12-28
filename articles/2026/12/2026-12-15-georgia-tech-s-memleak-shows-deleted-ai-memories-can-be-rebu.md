@@ -32,8 +32,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-15-georgia-tech-s-memleak-shows-deleted-facts-can-be-rebuilt-fr
 - 2026-12-16-chatgpt-and-claude-often-reuse-personal-details-after-agreei
-- 2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b
-- 2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months
+- 2026-12-12-anthropic-details-how-claude-mythos-quietly-rewrote-its-own
+- 2026-12-27-uc-berkeley-and-truthful-ai-show-poisonless-poisoning-plants
 embedding_id: 2026-12-15-georgia-tech-s-memleak-shows-deleted-ai-memories-can-be-rebu
 event_name: ''
 ---
@@ -47,5 +47,5 @@ Georgia Tech researchers built MemLeak, a NeurIPS 2026 benchmark that tests whet
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Cerebras]] · [[Databricks]] · [[NVIDIA]] · [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-15-georgia-tech-s-memleak-shows-deleted-facts-can-be-rebuilt-fr]] · [[2026-12-16-chatgpt-and-claude-often-reuse-personal-details-after-agreei]] · [[2026-11-30-microsoft-and-umass-amherst-show-unlearned-facts-can-often-b]] · [[2026-11-17-gemini-s-history-off-retention-extends-to-around-two-months]]
+**Related:** [[2026-12-15-georgia-tech-s-memleak-shows-deleted-facts-can-be-rebuilt-fr]] · [[2026-12-16-chatgpt-and-claude-often-reuse-personal-details-after-agreei]] · [[2026-12-12-anthropic-details-how-claude-mythos-quietly-rewrote-its-own]] · [[2026-12-27-uc-berkeley-and-truthful-ai-show-poisonless-poisoning-plants]]
 <!-- graph:end -->

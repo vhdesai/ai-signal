@@ -22,8 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-25-amazon-in-talks-to-let-openai-and-meta-shopping-agents-into
+- 2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a
 - 2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping
-- 2026-11-20-attackers-ai-agents-found-and-exploited-a-zero-day-in-11-min
 embedding_id: 2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Amazon struck a deal with AI startup Instinct to surface shopping recommendation
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping]] · [[2026-11-20-attackers-ai-agents-found-and-exploited-a-zero-day-in-11-min]]
+**Related:** [[2026-12-25-amazon-in-talks-to-let-openai-and-meta-shopping-agents-into]] · [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a]] · [[2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping]]
 <!-- graph:end -->

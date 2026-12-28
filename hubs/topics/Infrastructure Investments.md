@@ -1,15 +1,32 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2244
+member_count: 2261
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2244 connected article(s).
+> Auto-generated topic hub. 2261 connected article(s).
 
+- `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-industry-s-firs|SK hynix begins mass production of HBM4E, the industry's first next-generation AI memory to reach volume]]
+- `2026-12-26` [[2026-12-26-softbank-s-500b-ohio-campus-faces-a-financing-test-after-the|SoftBank's $500B Ohio campus faces a financing test after the SB Energy IPO pause]]
+- `2026-12-26` [[2026-12-26-softbank-s-500-billion-ohio-campus-faces-a-financing-test-as|SoftBank's $500 billion Ohio campus faces a financing test as outgoing officials rush data-center approvals]]
+- `2026-12-26` [[2026-12-26-outgoing-state-officials-rush-ai-data-center-approvals-befor|Outgoing state officials rush AI data-center approvals before moratorium-minded governors take office]]
+- `2026-12-26` [[2026-12-26-oracle-names-ilya-sutskever-s-safe-superintelligence-among-n|Oracle names Ilya Sutskever's Safe Superintelligence among new AI labs running on its cloud]]
+- `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]
+- `2026-12-25` [[2026-12-25-us-chip-export-bill-awaits-signature-beijing-threatens-count|US chip export bill awaits signature; Beijing threatens countermeasures]]
+- `2026-12-25` [[2026-12-25-trump-says-he-will-sign-bill-tightening-china-s-access-to-ai|Trump says he will sign bill tightening China's access to AI chips]]
+- `2026-12-25` [[2026-12-25-softbank-pauses-the-ipo-of-sb-energy-the-builder-of-openai-s|SoftBank pauses the IPO of SB Energy, the builder of OpenAI's $500 billion Ohio data-center campus]]
+- `2026-12-25` [[2026-12-25-iran-s-revolutionary-guards-threaten-us-ai-infrastructure-in|Iran's Revolutionary Guards threaten US AI infrastructure in the Gulf if strikes resume]]
+- `2026-12-25` [[2026-12-25-iran-s-revolutionary-guard-threatens-to-turn-us-ai-infrastru|Iran's Revolutionary Guard threatens to turn US AI infrastructure in the Gulf “into ashes” if strikes resume]]
+- `2026-12-24` [[2026-12-24-new-york-extends-its-pause-on-large-data-centers-through-202|New York extends its pause on large data centers through 2027 and makes big projects pay $1 million per megawatt]]
+- `2026-12-24` [[2026-12-24-new-york-enacts-tough-data-center-law-extending-hyperscale-m|New York enacts tough data-center law, extending hyperscale moratorium through 2027]]
+- `2026-12-24` [[2026-12-24-new-york-enacts-the-nation-s-strictest-data-center-law|New York enacts the nation's strictest data center law]]
+- `2026-12-23` [[2026-12-23-tiny-neoclouds-borrow-at-up-to-15-to-buy-gpus-as-local-fight|Tiny neoclouds borrow at up to 15% to buy GPUs as local fights push data-center developers toward Canada]]
 - `2026-12-23` [[2026-12-23-s-p-cuts-nvidia-s-credit-rating-as-huang-names-an-emergency|S&P cuts Nvidia's credit rating as Huang names an emergency succession team; SpaceX reportedly plans $250B of 2027 chip purchases]]
 - `2026-12-23` [[2026-12-23-oracle-reportedly-weighs-cutting-more-than-41-000-jobs-as-it|Oracle reportedly weighs cutting more than 41,000 jobs as it pours money into AI]]
+- `2026-12-23` [[2026-12-23-openai-faces-at-least-90-billion-in-2027-compute-bills-as-re|OpenAI faces at least $90 billion in 2027 compute bills as revenue growth stalls ahead of a planned IPO]]
+- `2026-12-23` [[2026-12-23-attackers-own-chats-reveal-a-30-ai-run-campaign-as-cloudflar|Attackers' own chats reveal a $30 AI-run campaign as Cloudflare's response calls jump 3,000% and Palo Alto buys Terra]]
 - `2026-12-22` [[2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill|Trump won't commit to signing the AI chip export bill]]
 - `2026-12-22` [[2026-12-22-spacex-becomes-nvidia-s-biggest-customer-as-ratings-agencies|SpaceX becomes Nvidia's biggest customer as ratings agencies split over its $44 billion chip financing]]
 - `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]

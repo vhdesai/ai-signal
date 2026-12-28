@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-04-17-anthropic-launches-claude-design-cpo-exits-figma-board
 - 2026-05-28-mistral-introduces-search-toolkit-and-vibe-gets-to-work
+- 2026-12-26-mistral-s-vibe-harness-update-lifts-its-small-models-11-poin
 - 2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder
 - 2026-05-27-mistral-ships-medium-3-5-and-codestral-25-08-pushes-vibe-cod
-- 2026-03-24-google-labs-march-18-update-transformed-stitch-from-a-simple
 embedding_id: 2026-07-07-figma-acqui-hires-the-team-behind-vibe-coding-app-bud-former
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Figma acqui-hired the team behind Bud (formerly Orchids), a Y Combinator-backed 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]]
-**Related:** [[2026-04-17-anthropic-launches-claude-design-cpo-exits-figma-board]] · [[2026-05-28-mistral-introduces-search-toolkit-and-vibe-gets-to-work]] · [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder]] · [[2026-05-27-mistral-ships-medium-3-5-and-codestral-25-08-pushes-vibe-cod]] · [[2026-03-24-google-labs-march-18-update-transformed-stitch-from-a-simple]]
+**Related:** [[2026-04-17-anthropic-launches-claude-design-cpo-exits-figma-board]] · [[2026-05-28-mistral-introduces-search-toolkit-and-vibe-gets-to-work]] · [[2026-12-26-mistral-s-vibe-harness-update-lifts-its-small-models-11-poin]] · [[2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder]] · [[2026-05-27-mistral-ships-medium-3-5-and-codestral-25-08-pushes-vibe-cod]]
 <!-- graph:end -->

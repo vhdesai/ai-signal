@@ -22,7 +22,9 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-palo-alto-networks-to-acquire-terra-security-for-ai-driven-p
 - 2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl
+- 2026-12-23-palo-alto-networks-to-acquire-terra-security-to-counter-ai-d
 - 2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across
 embedding_id: 2026-11-04-agent-security-consolidates-palo-alto-networks-in-talks-to-b
 event_name: ''
@@ -36,5 +38,5 @@ Palo Alto Networks is in talks to buy Clutch Security, a three-year-old Israeli 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl]] · [[2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across]]
+**Related:** [[2026-12-23-palo-alto-networks-to-acquire-terra-security-for-ai-driven-p]] · [[2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl]] · [[2026-12-23-palo-alto-networks-to-acquire-terra-security-to-counter-ai-d]] · [[2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across]]
 <!-- graph:end -->

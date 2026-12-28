@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-01-amazon-s-rufus-ai-shopping-assistant-has-begun-incorporating
+- 2026-12-25-amazon-in-talks-to-let-openai-and-meta-shopping-agents-into
 - 2026-05-28-meta-and-amazon-move-to-monetize-ai-assistants-more-directly
+- 2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a
 - 2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res
-- 2026-05-26-openai-expands-chatgpt-advertising-toward-smaller-marketers
-- 2026-05-18-amazon-alexa-can-now-generate-full-length-ai-podcast-episode
 embedding_id: 2026-06-22-amazon-pushes-conversational-ai-ads-onto-the-open-internet
 event_name: ''
 ---
@@ -39,5 +39,5 @@ ADWEEK reported that Amazon is extending conversational AI advertising formats b
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-04-01-amazon-s-rufus-ai-shopping-assistant-has-begun-incorporating]] · [[2026-05-28-meta-and-amazon-move-to-monetize-ai-assistants-more-directly]] · [[2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res]] · [[2026-05-26-openai-expands-chatgpt-advertising-toward-smaller-marketers]] · [[2026-05-18-amazon-alexa-can-now-generate-full-length-ai-podcast-episode]]
+**Related:** [[2026-04-01-amazon-s-rufus-ai-shopping-assistant-has-begun-incorporating]] · [[2026-12-25-amazon-in-talks-to-let-openai-and-meta-shopping-agents-into]] · [[2026-05-28-meta-and-amazon-move-to-monetize-ai-assistants-more-directly]] · [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a]] · [[2026-05-05-amazon-weighs-hybrid-mode-ai-commentary-in-retail-search-res]]
 <!-- graph:end -->

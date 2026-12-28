@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-26-musk-claims-xai-has-finished-training-grok-v9-medium-at-1-5t
+- 2026-12-27-musk-s-chart-puts-the-best-grok-4-8-candidate-at-56-8-behind
 - 2026-06-29-xai-s-grok-4-5-enters-private-beta-at-spacex-and-tesla-musk
 - 2026-06-28-xai-puts-a-1-5-trillion-parameter-grok-4-5-into-private-beta
 - 2026-05-18-hot-xai-s-grok-v9-completes-training-at-1-5-trillion-paramet
-- 2026-07-08-spacex-xai-launches-grok-4-5-at-roughly-half-the-price-of-ri
 embedding_id: 2026-12-14-musk-says-xai-s-unreleased-1-7t-model-is-our-best-model-so-f
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Elon Musk said the unreleased 1.7-trillion-parameter model beats the company's 2
 
 **Entities:** [[xAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-26-musk-claims-xai-has-finished-training-grok-v9-medium-at-1-5t]] · [[2026-06-29-xai-s-grok-4-5-enters-private-beta-at-spacex-and-tesla-musk]] · [[2026-06-28-xai-puts-a-1-5-trillion-parameter-grok-4-5-into-private-beta]] · [[2026-05-18-hot-xai-s-grok-v9-completes-training-at-1-5-trillion-paramet]] · [[2026-07-08-spacex-xai-launches-grok-4-5-at-roughly-half-the-price-of-ri]]
+**Related:** [[2026-05-26-musk-claims-xai-has-finished-training-grok-v9-medium-at-1-5t]] · [[2026-12-27-musk-s-chart-puts-the-best-grok-4-8-candidate-at-56-8-behind]] · [[2026-06-29-xai-s-grok-4-5-enters-private-beta-at-spacex-and-tesla-musk]] · [[2026-06-28-xai-puts-a-1-5-trillion-parameter-grok-4-5-into-private-beta]] · [[2026-05-18-hot-xai-s-grok-v9-completes-training-at-1-5-trillion-paramet]]
 <!-- graph:end -->

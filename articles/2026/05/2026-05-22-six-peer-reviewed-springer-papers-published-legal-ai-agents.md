@@ -6,7 +6,7 @@ date: '2026-05-22'
 source: Springer Machine Learning / AI Journals
 url_original: https://link.springer.com/subjects/machine-learning
 url_canonical: https://link.springer.com/subjects/machine-learning
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-05-23_071330_Inbox_Daily AI News Digest – May 23,
   2026.md
 content_hash: 60c24a01d25e3cdc13f4a6cc6b115ad6853f381b48898f49b4696d4012ec795b
@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-05-28-springer-nature-cluster-of-applied-ai-papers-in-energy-cyber
 - 2026-05-24-systematic-review-of-ai-powered-erp-systems-published-in-spr
 - 2026-03-31-arxiv-cs-ai-337-new-papers-on-march-31-agentic-rl-llm-monito
-- 2026-05-13-a-peer-reviewed-open-access-study-published-today-in-softwar
+- 2026-12-23-google-research-chief-yossi-matias-universities-and-journals
 embedding_id: 2026-05-22-six-peer-reviewed-springer-papers-published-legal-ai-agents
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Springer published six peer-reviewed papers in the 24-hour window covering appli
 
 **Entities:** [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]]
-**Related:** [[2026-06-15-new-peer-reviewed-agentic-ai-review-articles-published-sprin]] · [[2026-05-28-springer-nature-cluster-of-applied-ai-papers-in-energy-cyber]] · [[2026-05-24-systematic-review-of-ai-powered-erp-systems-published-in-spr]] · [[2026-03-31-arxiv-cs-ai-337-new-papers-on-march-31-agentic-rl-llm-monito]] · [[2026-05-13-a-peer-reviewed-open-access-study-published-today-in-softwar]]
+**Related:** [[2026-06-15-new-peer-reviewed-agentic-ai-review-articles-published-sprin]] · [[2026-05-28-springer-nature-cluster-of-applied-ai-papers-in-energy-cyber]] · [[2026-05-24-systematic-review-of-ai-powered-erp-systems-published-in-spr]] · [[2026-03-31-arxiv-cs-ai-337-new-papers-on-march-31-agentic-rl-llm-monito]] · [[2026-12-23-google-research-chief-yossi-matias-universities-and-journals]]
 <!-- graph:end -->

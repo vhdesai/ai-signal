@@ -1,17 +1,45 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 2265
+member_count: 2293
 ---
 
 # Google
 
-> Auto-generated entity hub. 2265 connected article(s).
+> Auto-generated entity hub. 2293 connected article(s).
 
+- `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-industry-s-firs|SK hynix begins mass production of HBM4E, the industry's first next-generation AI memory to reach volume]]
+- `2026-12-27` [[2026-12-27-musk-posts-a-chart-putting-xai-s-best-grok-4-8-candidate-at|Musk posts a chart putting xAI's best Grok 4.8 candidate at 56.8, just behind Google's Gemini 4 Neon]]
+- `2026-12-26` [[2026-12-26-study-finds-ai-chatbots-abandon-safe-medical-advice-when-pat|Study finds AI chatbots abandon safe medical advice when patients push back]]
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-north-korean-facestealer-operators-used-us-frontier-ai-tools|North Korean "FaceStealer" operators used US frontier AI tools to steal faces, files and crypto]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-25` [[2026-12-25-techcrunch-2026-was-the-year-ai-pace-quitting-became-a-thing|TechCrunch: 2026 was the year AI “pace-quitting” became a thing]]
+- `2026-12-25` [[2026-12-25-north-korean-hackers-used-gemini-chatgpt-claude-and-grok-to|North Korean hackers used Gemini, ChatGPT, Claude and Grok to run a face-stealing crypto-theft scheme]]
+- `2026-12-25` [[2026-12-25-new-agent-benchmarks-deepmind-s-multiverse-tops-out-at-70-an|New agent benchmarks: DeepMind's MultiVerse tops out at 70% and Omni-CoWork finds agents finish just 4% of meeting-to-file tasks]]
+- `2026-12-25` [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow|India consults on mandatory pre-release safety tests for powerful AI models]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-25` [[2026-12-25-2026-was-the-year-of-ai-pace-quitting-as-at-least-16-researc|2026 was the year of AI “pace-quitting” as at least 16 researchers left frontier labs over the speed of development]]
+- `2026-12-25` [[2026-12-25-2026-was-the-year-ai-pace-quitting-became-a-thing|2026 was the year AI "pace-quitting" became a thing]]
+- `2026-12-24` [[2026-12-24-reinforcement-learning-controller-paired-with-a-physics-info|reinforcement-learning controller paired with a physics-informed neural network ran 200-hour tests, cutting degradation by about 60% while keeping hydrogen output comparable. It makes a decision every 15 minutes to match Texas grid price updates, and often holds a low standby current instead of shutting down. The paper appears in Nature Chemical Engineering; Ju Li led the work, and the authors include Pulkit Agrawal and Georgia Tech's Paul Kohl.]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-24` [[2026-12-24-weill-cornell-harvard-study-in-science-chatbots-abandon-safe|Weill Cornell–Harvard study in Science: chatbots abandon safe medical advice under patient pushback]]
+- `2026-12-24` [[2026-12-24-google-opens-gemini-helium-for-cyber-to-approved-defenders-a|Google opens Gemini Helium for cyber to approved defenders at about half the cost of Gemini Neon]]
+- `2026-12-24` [[2026-12-24-bytedance-s-former-ai-head-wu-yonghui-is-leaving-the-company|ByteDance's former AI head Wu Yonghui is leaving the company]]
+- `2026-12-24` [[2026-12-24-altman-proposes-a-federal-agency-that-could-cap-how-smart-ai|Altman proposes a federal agency that could cap how smart AI gets as the White House builds up the Frontier Model Forum]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul|Unredacted filing alleges Meta staff knew its AI answers pull traffic from publishers]]
+- `2026-12-23` [[2026-12-23-report-spacex-lines-up-roughly-250b-of-nvidia-chips-for-2027|Report: SpaceX lines up roughly $250B of Nvidia chips for 2027 at preferential pricing]]
+- `2026-12-23` [[2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r|Mathematicians push back on Anthropic as Claude 5.6 blocks routine math, a boycott letter targets “Leanslop” and an audit flags 3,916 Lean errors]]
+- `2026-12-23` [[2026-12-23-google-opens-a-cybersecurity-edition-of-gemini-helium-to-app|Google opens a cybersecurity edition of Gemini Helium to approved partners]]
+- `2026-12-23` [[2026-12-23-google-research-multi-agent-system-turns-raw-nmr-spectra-int|Google Research multi-agent system turns raw NMR spectra into molecular structures]]
+- `2026-12-23` [[2026-12-23-google-research-chief-yossi-matias-universities-and-journals|Google Research chief Yossi Matias: universities and journals must adapt to AI-speed science]]
+- `2026-12-23` [[2026-12-23-cornell-and-berkeley-study-estimates-128-000-ai-hallucinated|Cornell and Berkeley study estimates 128,000 AI-hallucinated citations in 2025 papers, with peer review missing nearly half]]
+- `2026-12-23` [[2026-12-23-agent-teams-beat-solo-agents-google-s-nmr-system-solves-19-o|Agent teams beat solo agents: Google's NMR system solves 19 of 20 structures and Microsoft's Agensh 1.5 cuts coding costs]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
 - `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
 - `2026-12-22` [[2026-12-22-google-research-details-embedding-free-topic-discovery-with|Google Research details embedding-free topic discovery with differential privacy]]
+- `2026-12-22` [[2026-12-22-google-deepmind-explains-how-it-rebuilt-gemini-post-training|Google DeepMind explains how it rebuilt Gemini post-training to close agentic-coding gaps]]
 - `2026-12-22` [[2026-12-22-google-deepmind-details-real-time-security-monitoring-for-ai|Google DeepMind details real-time security monitoring for AI agents and launches Antigravity on phones]]
 - `2026-12-22` [[2026-12-22-google-deepmind-deploys-a-security-oversight-agent-for-ai-ag|Google DeepMind deploys a security oversight agent for AI agents]]
 - `2026-12-22` [[2026-12-22-anthropic-s-oss-scanner-has-driven-21-337-open-source-fixes|Anthropic's OSS Scanner has driven 21,337 open-source fixes]]

@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-13-baidu-create-2026-dumate-miaoda-and-daily-active-agents-as-t
+- 2026-12-24-things-opens-to-chatgpt-and-claude-through-mcp-as-baidu-s-du
 - 2026-08-31-baidu-cloud-reportedly-separates-its-ai-agent-and-maas-busin
 - 2026-05-28-tencent-expands-workbuddy-and-enterprise-ai-solutions-global
-- 2026-06-07-baidu-restructures-core-business-unit-in-ai-driven-reorganiz
 embedding_id: 2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one
 event_name: ''
 ---
@@ -39,5 +39,5 @@ At its Agent Summit in Guangzhou, Baidu introduced a five-tier framework that gr
 
 **Entities:** [[Baidu]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-05-13-baidu-create-2026-dumate-miaoda-and-daily-active-agents-as-t]] · [[2026-08-31-baidu-cloud-reportedly-separates-its-ai-agent-and-maas-busin]] · [[2026-05-28-tencent-expands-workbuddy-and-enterprise-ai-solutions-global]] · [[2026-06-07-baidu-restructures-core-business-unit-in-ai-driven-reorganiz]]
+**Related:** [[2026-05-13-baidu-create-2026-dumate-miaoda-and-daily-active-agents-as-t]] · [[2026-12-24-things-opens-to-chatgpt-and-claude-through-mcp-as-baidu-s-du]] · [[2026-08-31-baidu-cloud-reportedly-separates-its-ai-agent-and-maas-busin]] · [[2026-05-28-tencent-expands-workbuddy-and-enterprise-ai-solutions-global]]
 <!-- graph:end -->

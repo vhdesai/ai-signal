@@ -23,7 +23,7 @@ related_article_ids:
 - 2026-08-04-microsoft-teams-adds-a-report-button-to-flag-ai-deepfake-mee
 - 2026-08-04-microsoft-teams-adds-an-in-meeting-report-button-to-counter
 - 2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak
-- 2026-08-04-microsoft-adds-an-in-meeting-report-button-to-teams-to-count
+- 2026-12-23-attackers-own-chats-reveal-a-30-ai-run-campaign-as-cloudflar
 embedding_id: 2026-05-15-deepfake-voice-scam-snares-cushman-wakefield
 event_name: ''
 ---
@@ -35,5 +35,5 @@ A deepfake voice-cloning attack successfully targeted real-estate giant Cushman 
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white]] · [[2026-08-04-microsoft-teams-adds-a-report-button-to-flag-ai-deepfake-mee]] · [[2026-08-04-microsoft-teams-adds-an-in-meeting-report-button-to-counter]] · [[2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak]] · [[2026-08-04-microsoft-adds-an-in-meeting-report-button-to-teams-to-count]]
+**Related:** [[2026-11-20-ai-deepfakes-and-hacking-tools-hit-enterprises-as-the-white]] · [[2026-08-04-microsoft-teams-adds-a-report-button-to-flag-ai-deepfake-mee]] · [[2026-08-04-microsoft-teams-adds-an-in-meeting-report-button-to-counter]] · [[2026-11-12-free-chinese-models-a-fireworks-key-leak-and-ai-made-deepfak]] · [[2026-12-23-attackers-own-chats-reveal-a-30-ai-run-campaign-as-cloudflar]]
 <!-- graph:end -->

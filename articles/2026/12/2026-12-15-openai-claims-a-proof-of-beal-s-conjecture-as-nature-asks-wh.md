@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-15-openai-posts-a-model-generated-proof-of-beal-s-conjecture-wi
 - 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank
+- 2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy
 - 2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth
 embedding_id: 2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh
 event_name: ''
@@ -38,5 +39,5 @@ OpenAI added four manuscripts from an unreleased internal model to its public ma
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-15-openai-posts-a-model-generated-proof-of-beal-s-conjecture-wi]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth]]
+**Related:** [[2026-12-15-openai-posts-a-model-generated-proof-of-beal-s-conjecture-wi]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy]] · [[2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth]]
 <!-- graph:end -->

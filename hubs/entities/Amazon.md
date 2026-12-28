@@ -1,13 +1,23 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 1016
+member_count: 1026
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 1016 connected article(s).
+> Auto-generated entity hub. 1026 connected article(s).
 
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-25` [[2026-12-25-iran-s-revolutionary-guards-threaten-us-ai-infrastructure-in|Iran's Revolutionary Guards threaten US AI infrastructure in the Gulf if strikes resume]]
+- `2026-12-25` [[2026-12-25-iran-s-revolutionary-guard-threatens-to-turn-us-ai-infrastru|Iran's Revolutionary Guard threatens to turn US AI infrastructure in the Gulf “into ashes” if strikes resume]]
+- `2026-12-25` [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a|Amazon reportedly in talks to let OpenAI and Meta shopping agents onto its marketplace]]
+- `2026-12-25` [[2026-12-25-amazon-in-talks-to-let-openai-and-meta-shopping-agents-into|Amazon in talks to let OpenAI and Meta shopping agents into its store after a year of blocking outside bots]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul|Unredacted filing alleges Meta staff knew its AI answers pull traffic from publishers]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
 - `2026-12-22` [[2026-12-22-openai-s-gpt-6-2-cyber-can-find-and-patch-flaws-in-compiled|OpenAI's GPT-6.2 Cyber can find and patch flaws in compiled software and firmware without source code]]
 - `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]

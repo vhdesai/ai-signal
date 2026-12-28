@@ -22,6 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-10-13-microsoft-s-split-personality-retrosynthetic-ai-targets-chem
+- 2026-12-23-google-research-multi-agent-system-turns-raw-nmr-spectra-int
 - 2026-07-06-reinforcement-learning-steers-generative-models-toward-novel
 embedding_id: 2026-10-13-microsoft-s-split-personality-retrosynthetic-ai-is-a-fast-le
 event_name: ''
@@ -36,5 +37,5 @@ Chemistry World covered Microsoft's split-personality retrosynthetic AI, a model
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-13-microsoft-s-split-personality-retrosynthetic-ai-targets-chem]] · [[2026-07-06-reinforcement-learning-steers-generative-models-toward-novel]]
+**Related:** [[2026-10-13-microsoft-s-split-personality-retrosynthetic-ai-targets-chem]] · [[2026-12-23-google-research-multi-agent-system-turns-raw-nmr-spectra-int]] · [[2026-07-06-reinforcement-learning-steers-generative-models-toward-novel]]
 <!-- graph:end -->

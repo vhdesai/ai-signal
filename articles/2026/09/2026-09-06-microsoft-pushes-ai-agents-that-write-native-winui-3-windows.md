@@ -24,9 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-07-microsoft-rolls-out-ai-native-winui-3-app-generation-for-win
 - 2026-09-07-microsoft-s-project-zenith-brings-ai-generated-native-winui
+- 2026-12-22-microsoft-says-ai-agents-wrote-most-of-the-rebuilt-windows-1
 - 2026-10-09-microsoft-adds-guardrails-around-ai-agents-inside-windows
 - event-microsoft-build-2026-preview-microsoft-build-2026-preview-strategic-implications
-- 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
 embedding_id: 2026-09-06-microsoft-pushes-ai-agents-that-write-native-winui-3-windows
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Microsoft is combining AI agents with quick-start guides so developers can stand
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-07-microsoft-rolls-out-ai-native-winui-3-app-generation-for-win]] · [[2026-09-07-microsoft-s-project-zenith-brings-ai-generated-native-winui]] · [[2026-10-09-microsoft-adds-guardrails-around-ai-agents-inside-windows]] · [[event-microsoft-build-2026-preview-microsoft-build-2026-preview-strategic-implications]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]]
+**Related:** [[2026-09-07-microsoft-rolls-out-ai-native-winui-3-app-generation-for-win]] · [[2026-09-07-microsoft-s-project-zenith-brings-ai-generated-native-winui]] · [[2026-12-22-microsoft-says-ai-agents-wrote-most-of-the-rebuilt-windows-1]] · [[2026-10-09-microsoft-adds-guardrails-around-ai-agents-inside-windows]] · [[event-microsoft-build-2026-preview-microsoft-build-2026-preview-strategic-implications]]
 <!-- graph:end -->

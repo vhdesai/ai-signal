@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-24-ant-group-s-inclusionai-releases-agent-venus-two-open-weight
 - 2026-09-30-coreweave-delivers-nvidia-vera-rubin-nvl72-at-production-sca
 - 2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search
 - 2026-07-20-coreweave-s-gpu-expansion-highlights-infrastructure-arms-rac
 - 2026-04-10-coreweave-has-signed-a-multiyear-deal-with-anthropic-coverin
-- 2026-09-30-coreweave-ships-nvidia-vera-rubin-nvl72-at-production-scale
 embedding_id: 2026-06-29-coreweave-debuts-aria-research-agent-as-weights-biases-weave
 event_name: ''
 ---
@@ -40,5 +40,5 @@ AI-cloud operator CoreWeave debuted ARIA (AI Research and Iteration Agent), embe
 
 **Entities:** [[Samsung]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-09-30-coreweave-delivers-nvidia-vera-rubin-nvl72-at-production-sca]] · [[2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search]] · [[2026-07-20-coreweave-s-gpu-expansion-highlights-infrastructure-arms-rac]] · [[2026-04-10-coreweave-has-signed-a-multiyear-deal-with-anthropic-coverin]] · [[2026-09-30-coreweave-ships-nvidia-vera-rubin-nvl72-at-production-scale]]
+**Related:** [[2026-12-24-ant-group-s-inclusionai-releases-agent-venus-two-open-weight]] · [[2026-09-30-coreweave-delivers-nvidia-vera-rubin-nvl72-at-production-sca]] · [[2026-09-13-allspark-releases-open-weight-iris-mini-and-iris-pro-search]] · [[2026-07-20-coreweave-s-gpu-expansion-highlights-infrastructure-arms-rac]] · [[2026-04-10-coreweave-has-signed-a-multiyear-deal-with-anthropic-coverin]]
 <!-- graph:end -->

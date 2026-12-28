@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-cornell-study-in-nature-estimates-128-000-ai-hallucinated-ci
+- 2026-12-23-cornell-and-berkeley-study-estimates-128-000-ai-hallucinated
 - 2026-11-19-mit-led-team-uses-llms-to-audit-code-sharing-across-nearly-4
 - 2026-12-17-mit-ai-risk-repository-nearly-doubles-using-an-llm-assisted
 - 2026-06-15-new-peer-reviewed-agentic-ai-review-articles-published-sprin
-- 2026-12-16-ai-paper-audit-flags-work-from-nobel-laureate-david-baker-s
-- 2026-05-17-mit-media-lab-prolonged-llm-use-linked-to-measurable-cogniti
 embedding_id: 2026-05-26-a-new-audit-of-2-5-million-biomedical-papers-led-by-columbia
 event_name: ''
 ---
@@ -38,5 +38,5 @@ A new audit of 2.5 million biomedical papers led by Columbia University and part
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-19-mit-led-team-uses-llms-to-audit-code-sharing-across-nearly-4]] · [[2026-12-17-mit-ai-risk-repository-nearly-doubles-using-an-llm-assisted]] · [[2026-06-15-new-peer-reviewed-agentic-ai-review-articles-published-sprin]] · [[2026-12-16-ai-paper-audit-flags-work-from-nobel-laureate-david-baker-s]] · [[2026-05-17-mit-media-lab-prolonged-llm-use-linked-to-measurable-cogniti]]
+**Related:** [[2026-12-23-cornell-study-in-nature-estimates-128-000-ai-hallucinated-ci]] · [[2026-12-23-cornell-and-berkeley-study-estimates-128-000-ai-hallucinated]] · [[2026-11-19-mit-led-team-uses-llms-to-audit-code-sharing-across-nearly-4]] · [[2026-12-17-mit-ai-risk-repository-nearly-doubles-using-an-llm-assisted]] · [[2026-06-15-new-peer-reviewed-agentic-ai-review-articles-published-sprin]]
 <!-- graph:end -->

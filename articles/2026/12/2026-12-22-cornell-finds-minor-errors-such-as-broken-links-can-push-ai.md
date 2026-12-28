@@ -6,7 +6,7 @@ date: '2026-12-22'
 source: Cornell Chronicle via Mirage News
 url_original: https://www.miragenews.com/cornell-study-finds-routine-errors-can-trigger-1799178/
 url_canonical: https://www.miragenews.com/cornell-study-finds-routine-errors-can-trigger-1799178/
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-12-22_065026_Inbox_ClawPilot - Daily AI News Digest
   - December 22, 2026.md
 content_hash: 532ec093b1324e912d0407d3eb3651fefa8140e27446db291fe08ba43f16e716

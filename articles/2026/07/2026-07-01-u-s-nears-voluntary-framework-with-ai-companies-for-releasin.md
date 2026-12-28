@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-07-05-the-us-is-negotiating-voluntary-standards-with-openai-google
 - 2026-07-31-europe-s-ai-safety-playbook-looms-over-the-u-s-framework-due
 - 2026-11-01-trump-administration-declines-to-release-documents-on-its-vo
-- 2026-07-05-no-confirmed-primary-source-items-in-the-last-24-hours
+- 2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke
 embedding_id: 2026-07-01-u-s-nears-voluntary-framework-with-ai-companies-for-releasin
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Reuters, relaying an FT report, says Washington is in advanced talks with AI com
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-07-02-us-nears-voluntary-standards-for-how-frontier-models-get-rel]] · [[2026-07-05-the-us-is-negotiating-voluntary-standards-with-openai-google]] · [[2026-07-31-europe-s-ai-safety-playbook-looms-over-the-u-s-framework-due]] · [[2026-11-01-trump-administration-declines-to-release-documents-on-its-vo]] · [[2026-07-05-no-confirmed-primary-source-items-in-the-last-24-hours]]
+**Related:** [[2026-07-02-us-nears-voluntary-standards-for-how-frontier-models-get-rel]] · [[2026-07-05-the-us-is-negotiating-voluntary-standards-with-openai-google]] · [[2026-07-31-europe-s-ai-safety-playbook-looms-over-the-u-s-framework-due]] · [[2026-11-01-trump-administration-declines-to-release-documents-on-its-vo]] · [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke]]
 <!-- graph:end -->

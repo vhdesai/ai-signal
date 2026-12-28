@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul
 - 2026-05-08-a-group-of-publishers-and-bestselling-author-scott-turow-fil
+- 2026-12-23-unredacted-filing-meta-staff-flagged-that-ai-answers-divert
 - 2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-trai
 - 2026-09-02-u-s-government-sides-with-openai-in-copyright-training-data
-- 2026-10-17-meta-removes-disputed-ai-training-language-from-business-ter
-- 2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-alle
 embedding_id: 2026-05-04-five-academic-publishers-sue-meta-over-llama-training-data
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A consortium of five academic publishers filed suit against Meta alleging unauth
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-08-a-group-of-publishers-and-bestselling-author-scott-turow-fil]] · [[2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-trai]] · [[2026-09-02-u-s-government-sides-with-openai-in-copyright-training-data]] · [[2026-10-17-meta-removes-disputed-ai-training-language-from-business-ter]] · [[2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-alle]]
+**Related:** [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul]] · [[2026-05-08-a-group-of-publishers-and-bestselling-author-scott-turow-fil]] · [[2026-12-23-unredacted-filing-meta-staff-flagged-that-ai-answers-divert]] · [[2026-09-05-seattle-times-and-newsday-sue-openai-and-microsoft-over-trai]] · [[2026-09-02-u-s-government-sides-with-openai-in-copyright-training-data]]
 <!-- graph:end -->

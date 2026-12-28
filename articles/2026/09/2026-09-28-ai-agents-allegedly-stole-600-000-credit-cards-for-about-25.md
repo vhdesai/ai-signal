@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-microsoft-an-ai-agent-attack-campaign-against-financial-inst
 - 2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co
 - 2026-05-27-visa-warns-ai-scam-artists-are-fueling-nearly-1b-in-fraud
 - 2026-10-05-researchers-track-ai-swarms-and-a-chinese-agent-fleet-as-rog
 - 2026-07-31-gartner-agentic-ai-to-disrupt-234b-in-saas-spending
-- 2026-09-11-ai-agents-used-to-breach-395-organizations-via-papercut-prin
 embedding_id: 2026-09-28-ai-agents-allegedly-stole-600-000-credit-cards-for-about-25
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Next Web reports Gambit's research team documenting an agent-driven credit-c
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co]] · [[2026-05-27-visa-warns-ai-scam-artists-are-fueling-nearly-1b-in-fraud]] · [[2026-10-05-researchers-track-ai-swarms-and-a-chinese-agent-fleet-as-rog]] · [[2026-07-31-gartner-agentic-ai-to-disrupt-234b-in-saas-spending]] · [[2026-09-11-ai-agents-used-to-breach-395-organizations-via-papercut-prin]]
+**Related:** [[2026-12-23-microsoft-an-ai-agent-attack-campaign-against-financial-inst]] · [[2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co]] · [[2026-05-27-visa-warns-ai-scam-artists-are-fueling-nearly-1b-in-fraud]] · [[2026-10-05-researchers-track-ai-swarms-and-a-chinese-agent-fleet-as-rog]] · [[2026-07-31-gartner-agentic-ai-to-disrupt-234b-in-saas-spending]]
 <!-- graph:end -->

@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-07-06-products-amazon-winds-down-mechanical-turk-closing-it-to-new
 - 2026-08-26-amazon-to-shut-mechanical-turk-on-september-30-after-21-year
 - 2026-10-09-amazon-drops-local-government-data-center-ndas-as-ai-infrast
-- 2026-10-09-amazon-drops-local-government-data-center-ndas-as-infrastruc
+- 2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a
 embedding_id: 2026-07-05-amazon-will-stop-accepting-new-customers-for-mechanical-turk
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Amazon will close Mechanical Turk to new customers on July 30, while continuing 
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-07-05-amazon-winds-down-mechanical-turk-closing-it-to-new-customer]] · [[2026-07-06-products-amazon-winds-down-mechanical-turk-closing-it-to-new]] · [[2026-08-26-amazon-to-shut-mechanical-turk-on-september-30-after-21-year]] · [[2026-10-09-amazon-drops-local-government-data-center-ndas-as-ai-infrast]] · [[2026-10-09-amazon-drops-local-government-data-center-ndas-as-infrastruc]]
+**Related:** [[2026-07-05-amazon-winds-down-mechanical-turk-closing-it-to-new-customer]] · [[2026-07-06-products-amazon-winds-down-mechanical-turk-closing-it-to-new]] · [[2026-08-26-amazon-to-shut-mechanical-turk-on-september-30-after-21-year]] · [[2026-10-09-amazon-drops-local-government-data-center-ndas-as-ai-infrast]] · [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a]]
 <!-- graph:end -->

@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-09-18-safari-27-ships-an-apple-built-mcp-server-handing-coding-age
 - 2026-09-18-safari-27-ships-an-apple-built-mcp-server-that-lets-coding-a
 - 2026-09-18-safari-27-ships-a-built-in-mcp-server-handing-coding-agents
+- 2026-12-24-things-to-do-app-adds-mcp-servers-so-chatgpt-claude-and-othe
 - 2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation
-- 2026-09-18-google-home-mcp-server-opens-third-party-agent-access-claude
 embedding_id: 2026-09-17-safari-27-ships-a-native-mcp-server-letting-coding-agents-dr
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Apple shipped a Safari MCP server in Safari 27.0, allowing Claude Code, Codex or
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-18-safari-27-ships-an-apple-built-mcp-server-handing-coding-age]] · [[2026-09-18-safari-27-ships-an-apple-built-mcp-server-that-lets-coding-a]] · [[2026-09-18-safari-27-ships-a-built-in-mcp-server-handing-coding-agents]] · [[2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation]] · [[2026-09-18-google-home-mcp-server-opens-third-party-agent-access-claude]]
+**Related:** [[2026-09-18-safari-27-ships-an-apple-built-mcp-server-handing-coding-age]] · [[2026-09-18-safari-27-ships-an-apple-built-mcp-server-that-lets-coding-a]] · [[2026-09-18-safari-27-ships-a-built-in-mcp-server-handing-coding-agents]] · [[2026-12-24-things-to-do-app-adds-mcp-servers-so-chatgpt-claude-and-othe]] · [[2026-03-24-anthropic-claude-gets-computer-use-on-mac-desktop-automation]]
 <!-- graph:end -->

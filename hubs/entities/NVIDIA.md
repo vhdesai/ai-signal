@@ -1,18 +1,44 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2380
+member_count: 2407
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2380 connected article(s).
+> Auto-generated entity hub. 2407 connected article(s).
 
+- `2026-12-27` [[2026-12-27-sk-hynix-starts-hbm4e-mass-production-as-the-samsung-rivalry|SK hynix starts HBM4E mass production as the Samsung rivalry intensifies]]
+- `2026-12-27` [[2026-12-27-minimax-says-its-m4-model-designed-a-55nm-ai-accelerator-usi|MiniMax says its M4 model designed a 55nm AI accelerator using only Chinese chip-design software]]
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-softbank-s-500b-ohio-campus-faces-a-financing-test-after-the|SoftBank's $500B Ohio campus faces a financing test after the SB Energy IPO pause]]
+- `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-26` [[2026-12-26-agents-clone-audacity-and-zotero-without-source-code-in-prog|Agents clone Audacity and Zotero without source code in ProgramBench Pro as Nvidia's nano-code2video builds 3D scenes]]
+- `2026-12-25` [[2026-12-25-trump-says-he-will-sign-bill-tightening-china-s-access-to-ai|Trump says he will sign bill tightening China's access to AI chips]]
+- `2026-12-25` [[2026-12-25-softbank-pauses-the-ipo-of-sb-energy-the-builder-of-openai-s|SoftBank pauses the IPO of SB Energy, the builder of OpenAI's $500 billion Ohio data-center campus]]
+- `2026-12-25` [[2026-12-25-iran-s-revolutionary-guards-threaten-us-ai-infrastructure-in|Iran's Revolutionary Guards threaten US AI infrastructure in the Gulf if strikes resume]]
+- `2026-12-25` [[2026-12-25-iran-s-revolutionary-guard-threatens-to-turn-us-ai-infrastru|Iran's Revolutionary Guard threatens to turn US AI infrastructure in the Gulf “into ashes” if strikes resume]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-24` [[2026-12-24-reinforcement-learning-controller-paired-with-a-physics-info|reinforcement-learning controller paired with a physics-informed neural network ran 200-hour tests, cutting degradation by about 60% while keeping hydrogen output comparable. It makes a decision every 15 minutes to match Texas grid price updates, and often holds a low standby current instead of shutting down. The paper appears in Nature Chemical Engineering; Ju Li led the work, and the authors include Pulkit Agrawal and Georgia Tech's Paul Kohl.]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-24` [[2026-12-24-weill-cornell-harvard-study-in-science-chatbots-abandon-safe|Weill Cornell–Harvard study in Science: chatbots abandon safe medical advice under patient pushback]]
+- `2026-12-24` [[2026-12-24-wsj-year-in-review-how-2026-became-the-year-of-ai-discomfort|WSJ year-in-review: how 2026 became "the year of AI discomfort"]]
+- `2026-12-24` [[2026-12-24-us-extends-its-china-trade-truce-to-july-as-trump-s-chip-bil|US extends its China trade truce to July as Trump's chip-bill decision nears and a senator presses Nvidia over Megaspeed]]
+- `2026-12-24` [[2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz|Trump says he will sign the AI chip Export Controls Modernization Act; China vows countermeasures]]
+- `2026-12-24` [[2026-12-24-singapore-will-charge-megaspeed-the-nvidia-customer-at-the-c|Singapore will charge Megaspeed, the Nvidia customer at the center of the chip-diversion scandal, on December 28]]
+- `2026-12-24` [[2026-12-24-open-weight-wave-tencent-s-hy4-1-flash-zhipu-s-754b-glm-5-4|Open-weight wave: Tencent's Hy4.1 Flash, Zhipu's 754B GLM-5.4, SenseTime's Decision 4B and Nvidia's looped Dory2.0]]
+- `2026-12-24` [[2026-12-24-nvidia-rises-on-report-that-spacex-could-buy-about-250-billi|Nvidia rises on report that SpaceX could buy about $250 billion of its chips in 2027]]
+- `2026-12-24` [[2026-12-24-altman-proposes-a-federal-agency-that-could-cap-how-smart-ai|Altman proposes a federal agency that could cap how smart AI gets as the White House builds up the Frontier Model Forum]]
 - `2026-12-23` [[2026-12-23-s-p-cuts-nvidia-s-credit-rating-as-huang-names-an-emergency|S&P cuts Nvidia's credit rating as Huang names an emergency succession team; SpaceX reportedly plans $250B of 2027 chip purchases]]
 - `2026-12-23` [[2026-12-23-s-p-cuts-nvidia-to-aa-as-huang-unveils-an-interim-chief-oper|S&P cuts Nvidia to AA- as Huang unveils an “interim chief operating team” and a rent-not-sell chip plan]]
+- `2026-12-23` [[2026-12-23-report-spacex-lines-up-roughly-250b-of-nvidia-chips-for-2027|Report: SpaceX lines up roughly $250B of Nvidia chips for 2027 at preferential pricing]]
 - `2026-12-23` [[2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer|Nvidia modules turn up in Iranian drones as an unused Commerce blacklist and Alibaba's “L20D” filings expose enforcement gaps]]
 - `2026-12-23` [[2026-12-23-nyt-nvidia-modules-found-in-iranian-drones-used-against-us-f|NYT: Nvidia modules found in Iranian drones used against US forces]]
+- `2026-12-23` [[2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r|Mathematicians push back on Anthropic as Claude 5.6 blocks routine math, a boycott letter targets “Leanslop” and an audit flags 3,916 Lean errors]]
+- `2026-12-23` [[2026-12-23-china-weighs-broader-rare-earth-export-curbs-in-standoff-ove|China weighs broader rare-earth export curbs in standoff over US AI-chip bill]]
 - `2026-12-23` [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors|AI took 71% of 2026's disclosed venture dollars as investors chase the next trillion-dollar startup]]
+- `2026-12-23` [[2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin|AI chip export bill: Trump faces a January 1 deadline as China readies a rare-earth response]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-wsj-alibaba-filings-point-to-banned-nvidia-b300-chips-under|WSJ: Alibaba filings point to banned Nvidia B300 chips under an "L20D" label]]
 - `2026-12-22` [[2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill|Trump won't commit to signing the AI chip export bill]]
@@ -21,6 +47,7 @@ member_count: 2380
 - `2026-12-22` [[2026-12-22-s-p-downgrades-nvidia-to-aa-as-chip-stocks-slide-on-export-b|S&P downgrades Nvidia to AA- as chip stocks slide on export-bill fallout]]
 - `2026-12-22` [[2026-12-22-reuters-intel-wins-20b-in-chinese-ai-chip-commitments-from-b|Reuters: Intel wins $20B+ in Chinese AI chip commitments from ByteDance, Alibaba and Tencent as Nvidia falters]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-nvidia-releases-dory2-0-4b-an-open-looped-model-that-trades|Nvidia releases Dory2.0 4B, an open looped model that trades compute for accuracy]]
 - `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
 - `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
 - `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]

@@ -24,7 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-21-memtrapbench-retrieved-memory-can-actively-degrade-llm-reaso
 - 2026-07-21-openai-says-its-pre-release-models-breached-hugging-face-dur
+- 2026-12-25-ant-group-s-inclusionai-releases-ling-3-3-flash-under-mit-li
 - 2026-08-01-supabase-releases-an-open-benchmark-for-claude-code-codex-an
+- 2026-12-25-ant-group-open-sources-ling-3-3-flash-a-560b-multimodal-moe
 embedding_id: 2026-12-09-hugging-face-releases-recall-eval-benchmark-for-testing-codi
 event_name: ''
 ---
@@ -37,5 +39,5 @@ Hugging Face released recall-eval, a dataset for measuring how well memory tools
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-08-21-memtrapbench-retrieved-memory-can-actively-degrade-llm-reaso]] · [[2026-07-21-openai-says-its-pre-release-models-breached-hugging-face-dur]] · [[2026-08-01-supabase-releases-an-open-benchmark-for-claude-code-codex-an]]
+**Related:** [[2026-08-21-memtrapbench-retrieved-memory-can-actively-degrade-llm-reaso]] · [[2026-07-21-openai-says-its-pre-release-models-breached-hugging-face-dur]] · [[2026-12-25-ant-group-s-inclusionai-releases-ling-3-3-flash-under-mit-li]] · [[2026-08-01-supabase-releases-an-open-benchmark-for-claude-code-codex-an]] · [[2026-12-25-ant-group-open-sources-ling-3-3-flash-a-560b-multimodal-moe]]
 <!-- graph:end -->

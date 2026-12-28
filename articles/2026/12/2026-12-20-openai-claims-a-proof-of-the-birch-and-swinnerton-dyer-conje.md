@@ -25,7 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-20-openai-s-birch-and-swinnerton-dyer-result-passes-an-independ
 - 2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op
-- 2026-12-13-mit-mathematician-s-checks-back-openai-s-riemann-and-abc-pro
+- 2026-12-27-openai-says-its-ai-has-proved-the-stronger-form-of-the-birch
+- 2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy
 embedding_id: 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje
 event_name: ''
 ---
@@ -39,5 +40,5 @@ On Saturday night OpenAI posted a nearly 1,000-page natural-language proof and a
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-20-openai-s-birch-and-swinnerton-dyer-result-passes-an-independ]] · [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op]] · [[2026-12-13-mit-mathematician-s-checks-back-openai-s-riemann-and-abc-pro]]
+**Related:** [[2026-12-20-openai-s-birch-and-swinnerton-dyer-result-passes-an-independ]] · [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op]] · [[2026-12-27-openai-says-its-ai-has-proved-the-stronger-form-of-the-birch]] · [[2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy]]
 <!-- graph:end -->

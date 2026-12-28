@@ -33,10 +33,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-04-02-iran-s-islamic-revolutionary-guard-corps-declared-18-america
+- 2026-12-25-iran-s-revolutionary-guard-threatens-to-turn-us-ai-infrastru
 - 2026-04-04-iran-s-irgc-issued-a-warning-targeting-18-major-u-s
 - 2026-04-02-breaking-irgc-threatens-18-ai-technology-firms-apr-1-iran-s
-- 2026-08-12-autonomous-ai-agents-breach-taiwan-s-nuclear-regulator-in-a
-- 2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th
+- 2026-12-25-iran-s-revolutionary-guards-threaten-us-ai-infrastructure-in
 embedding_id: 2026-04-06-google-deepmind-researchers-published-a-significant-security
 event_name: ''
 ---
@@ -50,5 +50,5 @@ Iran's IRGC Threatens 17 US Tech Firms; OpenAI Stargate UAE Data Center Named as
 
 **Entities:** [[Google]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-04-02-iran-s-islamic-revolutionary-guard-corps-declared-18-america]] · [[2026-04-04-iran-s-irgc-issued-a-warning-targeting-18-major-u-s]] · [[2026-04-02-breaking-irgc-threatens-18-ai-technology-firms-apr-1-iran-s]] · [[2026-08-12-autonomous-ai-agents-breach-taiwan-s-nuclear-regulator-in-a]] · [[2026-12-08-nsa-says-it-is-collaborating-with-ai-labs-against-foreign-th]]
+**Related:** [[2026-04-02-iran-s-islamic-revolutionary-guard-corps-declared-18-america]] · [[2026-12-25-iran-s-revolutionary-guard-threatens-to-turn-us-ai-infrastru]] · [[2026-04-04-iran-s-irgc-issued-a-warning-targeting-18-major-u-s]] · [[2026-04-02-breaking-irgc-threatens-18-ai-technology-firms-apr-1-iran-s]] · [[2026-12-25-iran-s-revolutionary-guards-threaten-us-ai-infrastructure-in]]
 <!-- graph:end -->

@@ -24,9 +24,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank
+- 2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy
+- 2026-12-27-openai-says-its-ai-has-proved-the-stronger-form-of-the-birch
 - 2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op
-- 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje
-- 2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh
 embedding_id: 2026-12-19-openai-posts-a-claimed-proof-of-the-rank-part-of-the-birch-s
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI released a four-manuscript set, credited to an internal model, claiming t
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]]
+**Related:** [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank]] · [[2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy]] · [[2026-12-27-openai-says-its-ai-has-proved-the-stronger-form-of-the-birch]] · [[2026-12-20-mit-s-andrew-sutherland-all-48-independent-checks-pass-on-op]]
 <!-- graph:end -->

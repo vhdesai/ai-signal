@@ -26,7 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score
 - 2026-12-18-google-launches-gemini-helium-replacing-the-month-old-gemini
-- 2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f
+- 2026-12-23-google-opens-a-cybersecurity-edition-of-gemini-helium-to-app
 embedding_id: 2026-12-18-google-launches-gemini-helium-a-cheaper-token-efficient-fron
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google introduced Gemini Helium, which it says matches Gemini Hydrogen's top int
 
 **Entities:** [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]]
-**Related:** [[2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score]] · [[2026-12-18-google-launches-gemini-helium-replacing-the-month-old-gemini]] · [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]]
+**Related:** [[2026-12-18-google-launches-gemini-helium-matching-hydrogen-s-top-score]] · [[2026-12-18-google-launches-gemini-helium-replacing-the-month-old-gemini]] · [[2026-12-23-google-opens-a-cybersecurity-edition-of-gemini-helium-to-app]]
 <!-- graph:end -->

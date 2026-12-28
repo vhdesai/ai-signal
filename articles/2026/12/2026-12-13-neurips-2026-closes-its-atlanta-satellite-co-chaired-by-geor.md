@@ -19,6 +19,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-georgia-tech-recaps-hosting-the-atlanta-site-of-neurips-2026
 - 2026-12-10-neurips-2026-best-papers-headline-the-georgia-tech-chaired-a
 embedding_id: 2026-12-13-neurips-2026-closes-its-atlanta-satellite-co-chaired-by-geor
 event_name: ''
@@ -32,5 +33,5 @@ The Atlanta satellite of NeurIPS 2026 wrapped on December 13 after five days of 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-neurips-2026-best-papers-headline-the-georgia-tech-chaired-a]]
+**Related:** [[2026-12-23-georgia-tech-recaps-hosting-the-atlanta-site-of-neurips-2026]] · [[2026-12-10-neurips-2026-best-papers-headline-the-georgia-tech-chaired-a]]
 <!-- graph:end -->

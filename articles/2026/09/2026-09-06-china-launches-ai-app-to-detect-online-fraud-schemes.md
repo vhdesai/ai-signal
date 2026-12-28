@@ -23,8 +23,8 @@ related_article_ids:
 - 2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus
 - 2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h
 - 2026-06-01-china-deploys-ai-to-predict-citizens-who-could-pose-politica
+- 2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-50-chinese
 - 2026-12-18-ai-cyber-wave-banks-suspect-china-behind-ai-driven-attacks-a
-- 2026-10-06-hackers-use-chinese-ai-tool-to-hit-south-korean-banks
 embedding_id: 2026-09-06-china-launches-ai-app-to-detect-online-fraud-schemes
 event_name: ''
 ---
@@ -37,5 +37,5 @@ VOI.ID reported that China launched an AI application aimed at detecting online 
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus]] · [[2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h]] · [[2026-06-01-china-deploys-ai-to-predict-citizens-who-could-pose-politica]] · [[2026-12-18-ai-cyber-wave-banks-suspect-china-behind-ai-driven-attacks-a]] · [[2026-10-06-hackers-use-chinese-ai-tool-to-hit-south-korean-banks]]
+**Related:** [[2026-12-11-chinese-ai-industry-pushes-back-on-proposed-us-know-your-cus]] · [[2026-09-16-chinese-hackers-for-hire-professionalize-using-ai-to-parse-h]] · [[2026-06-01-china-deploys-ai-to-predict-citizens-who-could-pose-politica]] · [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-50-chinese]] · [[2026-12-18-ai-cyber-wave-banks-suspect-china-behind-ai-driven-attacks-a]]
 <!-- graph:end -->

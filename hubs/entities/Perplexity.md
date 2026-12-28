@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Perplexity
-member_count: 120
+member_count: 121
 ---
 
 # Perplexity
 
-> Auto-generated entity hub. 120 connected article(s).
+> Auto-generated entity hub. 121 connected article(s).
 
+- `2026-12-25` [[2026-12-25-amazon-in-talks-to-let-openai-and-meta-shopping-agents-into|Amazon in talks to let OpenAI and Meta shopping agents into its store after a year of blocking outside bots]]
 - `2026-12-18` [[2026-12-18-perplexity-launches-a-coding-agent-that-can-switch-ai-models|Perplexity launches a coding agent that can switch AI models mid-task]]
 - `2026-12-17` [[2026-12-17-perplexity-open-sources-hydra-1-flash-a-321b-multi-agent-res|Perplexity open-sources Hydra 1 Flash, a 321B multi-agent research model, and adds a security decision model]]
 - `2026-12-15` [[2026-12-15-allstate-tells-the-sec-its-major-outage-was-caused-by-ai-dri|Allstate tells the SEC its major outage was caused by AI-driven cyberattacks]]

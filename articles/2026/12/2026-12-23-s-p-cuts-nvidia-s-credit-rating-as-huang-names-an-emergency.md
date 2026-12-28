@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-23-s-p-cuts-nvidia-to-aa-as-huang-unveils-an-interim-chief-oper
 - 2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa
+- 2026-12-23-report-spacex-lines-up-roughly-250b-of-nvidia-chips-for-2027
 - 2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi
-- 2026-09-18-jensen-huang-nvidia-chip-sales-to-double-in-2027
 embedding_id: 2026-12-23-s-p-cuts-nvidia-s-credit-rating-as-huang-names-an-emergency
 event_name: ''
 ---
@@ -40,5 +40,5 @@ S&P lowered Nvidia from AA to AA- with a negative outlook, citing internal-contr
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Related:** [[2026-12-23-s-p-cuts-nvidia-to-aa-as-huang-unveils-an-interim-chief-oper]] · [[2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]] · [[2026-09-18-jensen-huang-nvidia-chip-sales-to-double-in-2027]]
+**Related:** [[2026-12-23-s-p-cuts-nvidia-to-aa-as-huang-unveils-an-interim-chief-oper]] · [[2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa]] · [[2026-12-23-report-spacex-lines-up-roughly-250b-of-nvidia-chips-for-2027]] · [[2026-12-15-nvidia-erases-its-post-huang-gains-as-reports-detail-the-whi]]
 <!-- graph:end -->

@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-24-things-to-do-app-adds-mcp-servers-so-chatgpt-claude-and-othe
 - 2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory
 - 2026-09-15-meta-ships-whatsapp-business-mcp-server-claude-cursor-codex
 - 2026-07-20-model-context-protocol-update-aims-to-make-agent-integration
 - 2026-10-28-openai-and-servicenow-pair-available-mcp-integration-with-pl
-- 2026-05-27-openai-ships-codex-0-134-0-with-search-mcp-and-cli-improveme
 embedding_id: 2026-10-06-tempo-mcp-server-lets-leaders-ask-ai-where-time-and-budget-w
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Tempo launched an MCP server that lets engineering and PMO leaders query time, b
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory]] · [[2026-09-15-meta-ships-whatsapp-business-mcp-server-claude-cursor-codex]] · [[2026-07-20-model-context-protocol-update-aims-to-make-agent-integration]] · [[2026-10-28-openai-and-servicenow-pair-available-mcp-integration-with-pl]] · [[2026-05-27-openai-ships-codex-0-134-0-with-search-mcp-and-cli-improveme]]
+**Related:** [[2026-12-24-things-to-do-app-adds-mcp-servers-so-chatgpt-claude-and-othe]] · [[2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory]] · [[2026-09-15-meta-ships-whatsapp-business-mcp-server-claude-cursor-codex]] · [[2026-07-20-model-context-protocol-update-aims-to-make-agent-integration]] · [[2026-10-28-openai-and-servicenow-pair-available-mcp-integration-with-pl]]
 <!-- graph:end -->

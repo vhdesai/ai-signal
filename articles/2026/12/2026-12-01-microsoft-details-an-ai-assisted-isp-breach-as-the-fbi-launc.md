@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
+- 2026-12-23-microsoft-analyzes-hundreds-of-exposed-attacker-servers-runn
 - 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t
 - 2026-10-22-connectwise-breach-reportedly-enabled-ai-assisted-intrusion
 - 2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso
-- 2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off
 embedding_id: 2026-12-01-microsoft-details-an-ai-assisted-isp-breach-as-the-fbi-launc
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Microsoft Threat Intelligence describes attackers using the AI-assisted CyberStr
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-10-22-connectwise-breach-reportedly-enabled-ai-assisted-intrusion]] · [[2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso]] · [[2026-12-22-an-ai-driven-artex-attack-forces-ivanti-s-cloud-helpdesk-off]]
+**Related:** [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-23-microsoft-analyzes-hundreds-of-exposed-attacker-servers-runn]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-10-22-connectwise-breach-reportedly-enabled-ai-assisted-intrusion]] · [[2026-12-04-ai-powered-attacks-spread-doordash-and-the-american-bar-asso]]
 <!-- graph:end -->

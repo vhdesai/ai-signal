@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-24-epoch-ai-laptop-sized-open-models-trail-the-frontier-by-abou
 - 2026-10-14-china-s-open-ai-models-now-trail-the-u-s-frontier-by-just-se
 - 2026-12-23-prime-intellect-s-agents-run-a-1-024-gpu-pretraining-job-for
 - 2026-05-03-stanford-hai-2026-ai-index-capability-acceleration-not-plate
-- 2026-05-24-stanford-hai-publishes-the-2026-ai-index-capability-is-not-p
 embedding_id: 2026-12-23-epoch-ai-open-models-small-enough-to-run-on-a-laptop-trail-t
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The best open models under 40B parameters that fit on a 48GB MacBook Pro reach f
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-14-china-s-open-ai-models-now-trail-the-u-s-frontier-by-just-se]] · [[2026-12-23-prime-intellect-s-agents-run-a-1-024-gpu-pretraining-job-for]] · [[2026-05-03-stanford-hai-2026-ai-index-capability-acceleration-not-plate]] · [[2026-05-24-stanford-hai-publishes-the-2026-ai-index-capability-is-not-p]]
+**Related:** [[2026-12-24-epoch-ai-laptop-sized-open-models-trail-the-frontier-by-abou]] · [[2026-10-14-china-s-open-ai-models-now-trail-the-u-s-frontier-by-just-se]] · [[2026-12-23-prime-intellect-s-agents-run-a-1-024-gpu-pretraining-job-for]] · [[2026-05-03-stanford-hai-2026-ai-index-capability-acceleration-not-plate]]
 <!-- graph:end -->

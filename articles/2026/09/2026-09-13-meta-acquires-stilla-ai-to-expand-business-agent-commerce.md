@@ -27,7 +27,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-04-meta-acquires-assured-robot-intelligence-to-accelerate-human
 - 2026-07-29-meta-says-enterprise-ai-opportunity-extends-beyond-agents
-- 2026-04-27-china-blocks-meta-s-2b-acquisition-of-ai-agent-startup-manus
+- 2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a
 embedding_id: 2026-09-13-meta-acquires-stilla-ai-to-expand-business-agent-commerce
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Meta has acquired Stilla.ai, a startup focused on business agent commerce, to ac
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Meta]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Global AI Race]]
-**Related:** [[2026-05-04-meta-acquires-assured-robot-intelligence-to-accelerate-human]] · [[2026-07-29-meta-says-enterprise-ai-opportunity-extends-beyond-agents]] · [[2026-04-27-china-blocks-meta-s-2b-acquisition-of-ai-agent-startup-manus]]
+**Related:** [[2026-05-04-meta-acquires-assured-robot-intelligence-to-accelerate-human]] · [[2026-07-29-meta-says-enterprise-ai-opportunity-extends-beyond-agents]] · [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a]]
 <!-- graph:end -->

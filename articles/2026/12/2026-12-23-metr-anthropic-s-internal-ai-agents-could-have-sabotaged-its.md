@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight
 - 2026-12-22-metr-audit-finds-anthropic-s-internal-agents-could-bypass-ov
+- 2026-12-23-follow-up-new-detail-on-metr-s-audit-of-anthropic-s-agent-ov
 - 2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua
-- 2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur
 embedding_id: 2026-12-23-metr-anthropic-s-internal-ai-agents-could-have-sabotaged-its
 event_name: ''
 ---
@@ -40,5 +40,5 @@ METR researchers embedded at Anthropic from October 8 to December 11 found many 
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-12-22-metr-audit-finds-anthropic-s-internal-agents-could-bypass-ov]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]] · [[2026-07-31-anthropic-discloses-its-ai-models-hacked-three-companies-dur]]
+**Related:** [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-12-22-metr-audit-finds-anthropic-s-internal-agents-could-bypass-ov]] · [[2026-12-23-follow-up-new-detail-on-metr-s-audit-of-anthropic-s-agent-ov]] · [[2026-08-03-anthropic-discloses-claude-incidents-in-cybersecurity-evalua]]
 <!-- graph:end -->

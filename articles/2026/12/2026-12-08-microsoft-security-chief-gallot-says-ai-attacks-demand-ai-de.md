@@ -21,10 +21,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-microsoft-an-ai-agent-attack-campaign-against-financial-inst
+- 2026-12-23-attackers-own-chats-reveal-a-30-ai-run-campaign-as-cloudflar
 - 2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d
-- 2026-06-02-turncoat-ai-agents-emerge-as-the-new-inside-hackers
-- 2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber
-- 2026-08-12-ai-agents-alarming-hacking-skills-create-rush-to-spend-on-cy
+- 2026-12-23-microsoft-analyzes-hundreds-of-exposed-attacker-servers-runn
 embedding_id: 2026-12-08-microsoft-security-chief-gallot-says-ai-attacks-demand-ai-de
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Speaking at the 10th Annual Wells Fargo TMT Summit, Microsoft security EVP Hayet
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-06-02-turncoat-ai-agents-emerge-as-the-new-inside-hackers]] · [[2026-12-21-satya-nadella-criticizes-frontier-labs-over-ai-driven-cyber]] · [[2026-08-12-ai-agents-alarming-hacking-skills-create-rush-to-spend-on-cy]]
+**Related:** [[2026-12-23-microsoft-an-ai-agent-attack-campaign-against-financial-inst]] · [[2026-12-23-attackers-own-chats-reveal-a-30-ai-run-campaign-as-cloudflar]] · [[2026-12-08-microsoft-s-ai-agents-find-225-new-windows-flaws-as-openai-d]] · [[2026-12-23-microsoft-analyzes-hundreds-of-exposed-attacker-servers-runn]]
 <!-- graph:end -->

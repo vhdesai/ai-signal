@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp
 - 2026-12-18-mathematicians-push-back-on-anthropic-s-levent-alp-ge-who-bl
 - 2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th
-- 2026-12-18-anthropic-mathematician-levent-alp-ge-apologizes-to-mathemat
+- 2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r
 embedding_id: 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Anthropic mathematician Levent Alpöge released a proof of the 167-year-old Riem
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp]] · [[2026-12-18-mathematicians-push-back-on-anthropic-s-levent-alp-ge-who-bl]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-12-18-anthropic-mathematician-levent-alp-ge-apologizes-to-mathemat]]
+**Related:** [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-veri]] · [[2026-11-20-anthropic-mathematician-releases-a-lean-verified-riemann-hyp]] · [[2026-12-18-mathematicians-push-back-on-anthropic-s-levent-alp-ge-who-bl]] · [[2026-12-12-openai-posts-12-ai-written-manuscripts-claiming-proofs-of-th]] · [[2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r]]
 <!-- graph:end -->

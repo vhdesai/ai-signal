@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-09-microsoft-pushes-agentic-processes-in-dynamics-365-and-ties
+- 2026-12-26-dynamics-365-agents-and-mcp-tools-move-to-usage-based-copilo
 - 2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off
 - 2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory
 - 2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app
-- 2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we
 embedding_id: 2026-12-10-microsoft-puts-copilot-chat-inside-dynamics-365-finance-and
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Microsoft released a public preview of an in-app Copilot chat experience in Dyna
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-09-microsoft-pushes-agentic-processes-in-dynamics-365-and-ties]] · [[2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off]] · [[2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]] · [[2026-12-04-microsoft-opens-copilot-code-to-windows-insiders-and-adds-we]]
+**Related:** [[2026-12-09-microsoft-pushes-agentic-processes-in-dynamics-365-and-ties]] · [[2026-12-26-dynamics-365-agents-and-mcp-tools-move-to-usage-based-copilo]] · [[2026-05-16-microsoft-copilot-paywall-goes-live-today-for-unlicensed-off]] · [[2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]]
 <!-- graph:end -->

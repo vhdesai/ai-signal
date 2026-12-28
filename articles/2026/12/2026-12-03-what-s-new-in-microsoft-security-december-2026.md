@@ -22,8 +22,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi
 - 2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne
+- 2026-12-23-microsoft-analyzes-hundreds-of-exposed-attacker-servers-runn
 - 2026-10-02-openai-agents-may-have-affected-more-than-100-organizations
-- 2026-06-05-microsoft-identifies-seven-new-attack-vectors-against-ai-age
 embedding_id: 2026-12-03-what-s-new-in-microsoft-security-december-2026
 event_name: ''
 ---
@@ -37,5 +37,5 @@ This month's roundup covers the security agents announced at Ignite. Microsoft a
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-10-02-openai-agents-may-have-affected-more-than-100-organizations]] · [[2026-06-05-microsoft-identifies-seven-new-attack-vectors-against-ai-age]]
+**Related:** [[2026-12-08-microsoft-s-hyenas-agents-find-225-unknown-windows-vulnerabi]] · [[2026-12-08-microsoft-s-hyenas-ai-agents-uncovered-225-new-windows-vulne]] · [[2026-12-23-microsoft-analyzes-hundreds-of-exposed-attacker-servers-runn]] · [[2026-10-02-openai-agents-may-have-affected-more-than-100-organizations]]
 <!-- graph:end -->

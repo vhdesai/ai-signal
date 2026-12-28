@@ -22,7 +22,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-01-microsoft-agent-365-launches-as-dedicated-enterprise-ai-agen
-- 2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app
+- 2026-12-26-dynamics-365-agents-and-mcp-tools-move-to-usage-based-copilo
 embedding_id: 2026-12-09-microsoft-pushes-agentic-processes-in-dynamics-365-and-ties
 event_name: ''
 ---
@@ -36,5 +36,5 @@ Microsoft outlined its next wave of Dynamics 365 capabilities, positioning Copil
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-01-microsoft-agent-365-launches-as-dedicated-enterprise-ai-agen]] · [[2026-09-25-microsoft-packages-business-ai-into-a-single-copilot-app]]
+**Related:** [[2026-05-01-microsoft-agent-365-launches-as-dedicated-enterprise-ai-agen]] · [[2026-12-26-dynamics-365-agents-and-mcp-tools-move-to-usage-based-copilo]]
 <!-- graph:end -->

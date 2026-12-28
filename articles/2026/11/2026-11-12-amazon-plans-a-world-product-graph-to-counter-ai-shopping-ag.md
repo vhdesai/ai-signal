@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-11-01-ai-shopping-agents-emerge-as-a-potential-rival-to-amazon-s-e
 - 2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans
 - 2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd
-- 2026-11-06-amazon-lets-shoppers-text-alexa-to-search-compare-and-buy
+- 2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a
 embedding_id: 2026-11-12-amazon-plans-a-world-product-graph-to-counter-ai-shopping-ag
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Amazon is building World Product Graph, an effort to collect data on virtually e
 
 **Entities:** [[Amazon]] · [[Google]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-11-13-amazon-s-internal-world-product-graph-plan-aims-to-own-produ]] · [[2026-11-01-ai-shopping-agents-emerge-as-a-potential-rival-to-amazon-s-e]] · [[2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans]] · [[2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd]] · [[2026-11-06-amazon-lets-shoppers-text-alexa-to-search-compare-and-buy]]
+**Related:** [[2026-11-13-amazon-s-internal-world-product-graph-plan-aims-to-own-produ]] · [[2026-11-01-ai-shopping-agents-emerge-as-a-potential-rival-to-amazon-s-e]] · [[2026-11-12-agents-start-spending-money-and-making-calls-as-amazon-plans]] · [[2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd]] · [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a]]
 <!-- graph:end -->

@@ -1,13 +1,23 @@
 ---
 type: entity-hub
 hub: Alibaba
-member_count: 607
+member_count: 617
 ---
 
 # Alibaba
 
-> Auto-generated entity hub. 607 connected article(s).
+> Auto-generated entity hub. 617 connected article(s).
 
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-project-cale-strips-97-of-a-qwen-model-s-expert-neurons-and|Project Cale strips 97% of a Qwen model's expert neurons and keeps a working reasoning core as BAAI releases BrainToken]]
+- `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-26` [[2026-12-26-alibaba-s-happyshrimp-2-0-music-model-copies-a-singer-s-voic|Alibaba's HappyShrimp 2.0 music model copies a singer's voice and accent from reference recordings]]
+- `2026-12-25` [[2026-12-25-omni-cowork-benchmark-frontier-agents-complete-only-4-of-rea|Omni-CoWork benchmark: frontier agents complete only 4% of real meeting-to-file editing tasks]]
+- `2026-12-25` [[2026-12-25-new-agent-benchmarks-deepmind-s-multiverse-tops-out-at-70-an|New agent benchmarks: DeepMind's MultiVerse tops out at 70% and Omni-CoWork finds agents finish just 4% of meeting-to-file tasks]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul|Unredacted filing alleges Meta staff knew its AI answers pull traffic from publishers]]
 - `2026-12-23` [[2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer|Nvidia modules turn up in Iranian drones as an unused Commerce blacklist and Alibaba's “L20D” filings expose enforcement gaps]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-wsj-alibaba-filings-point-to-banned-nvidia-b300-chips-under|WSJ: Alibaba filings point to banned Nvidia B300 chips under an "L20D" label]]

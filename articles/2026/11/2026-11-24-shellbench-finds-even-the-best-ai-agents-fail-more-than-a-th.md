@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-24-shellbench-tests-model-and-harness-choices-on-messy-everyday
+- 2026-12-25-new-agent-benchmarks-deepmind-s-multiverse-tops-out-at-70-an
 - 2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h
 - 2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t
 - 2026-09-20-new-robotics-safety-benchmark-gpt-6-astra-and-claude-fable-b
-- 2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding
 embedding_id: 2026-11-24-shellbench-finds-even-the-best-ai-agents-fail-more-than-a-th
 event_name: ''
 ---
@@ -37,5 +37,5 @@ ShellBench, built by researchers including UC Berkeley, Hugging Face, Red Hat, P
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-24-shellbench-tests-model-and-harness-choices-on-messy-everyday]] · [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-09-20-new-robotics-safety-benchmark-gpt-6-astra-and-claude-fable-b]] · [[2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding]]
+**Related:** [[2026-11-24-shellbench-tests-model-and-harness-choices-on-messy-everyday]] · [[2026-12-25-new-agent-benchmarks-deepmind-s-multiverse-tops-out-at-70-an]] · [[2026-12-01-uk-ai-security-institute-openai-s-gpt-6-2-astra-solved-its-h]] · [[2026-12-02-ai-powered-hacking-accelerates-openai-s-newest-models-beat-t]] · [[2026-09-20-new-robotics-safety-benchmark-gpt-6-astra-and-claude-fable-b]]
 <!-- graph:end -->

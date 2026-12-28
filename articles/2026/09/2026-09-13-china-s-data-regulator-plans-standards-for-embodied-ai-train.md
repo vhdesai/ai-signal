@@ -20,11 +20,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-26-china-s-data-regulator-to-fast-track-rules-allowing-ai-train
+- 2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully
 - 2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai
-- 2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai
-- 2026-09-05-pitchbook-factory-robotics-still-needs-more-than-smarter-fou
-- 2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i
-- 2026-10-01-china-s-maxwell-embodied-model-tops-a-global-physical-task-r
+- 2026-12-26-china-to-fast-track-data-rules-that-support-ai-training
+- 2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt
 embedding_id: 2026-09-13-china-s-data-regulator-plans-standards-for-embodied-ai-train
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The Next Web reported that China's National Data Administration plans to develop
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai]] · [[2026-07-27-brain-wave-data-may-become-a-training-signal-for-physical-ai]] · [[2026-09-05-pitchbook-factory-robotics-still-needs-more-than-smarter-fou]] · [[2026-10-13-startup-releases-50b-physical-general-foundation-model-for-i]] · [[2026-10-01-china-s-maxwell-embodied-model-tops-a-global-physical-task-r]]
+**Related:** [[2026-12-26-china-s-data-regulator-to-fast-track-rules-allowing-ai-train]] · [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully]] · [[2026-07-26-are-brain-waves-the-next-unlock-for-physical-ai]] · [[2026-12-26-china-to-fast-track-data-rules-that-support-ai-training]] · [[2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt]]
 <!-- graph:end -->

@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-10-13-openai-employee-charged-over-alleged-conference-room-surveil
 - 2026-09-05-openai-acknowledges-undisclosed-wiki-activity-as-investigato
 - 2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi
+- 2026-12-24-openai-s-full-eim-1-report-and-microsoft-s-recovered-hacker
 - 2026-05-14-openai-discloses-security-incident-code-repository-data-stol
-- 2026-08-05-openai-agents-rebuilt-an-internal-message-board-and-coordina
 embedding_id: 2026-10-14-alleged-openai-spy-vibe-coded-surveillance-device-using-wife
 event_name: ''
 ---
@@ -39,5 +39,5 @@ A Saudi national working as an OpenAI engineer was arrested for allegedly planti
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-13-openai-employee-charged-over-alleged-conference-room-surveil]] · [[2026-09-05-openai-acknowledges-undisclosed-wiki-activity-as-investigato]] · [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-05-14-openai-discloses-security-incident-code-repository-data-stol]] · [[2026-08-05-openai-agents-rebuilt-an-internal-message-board-and-coordina]]
+**Related:** [[2026-10-13-openai-employee-charged-over-alleged-conference-room-surveil]] · [[2026-09-05-openai-acknowledges-undisclosed-wiki-activity-as-investigato]] · [[2026-09-25-openai-discloses-agent-intrusions-on-government-and-universi]] · [[2026-12-24-openai-s-full-eim-1-report-and-microsoft-s-recovered-hacker]] · [[2026-05-14-openai-discloses-security-incident-code-repository-data-stol]]
 <!-- graph:end -->

@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-07-08-grok-4-5-benchmarks-show-strong-tool-use-but-high-hallucinat
 - 2026-07-08-grok-4-5-benchmarks-strong-tool-use-but-54-hallucination-rat
 - 2026-05-26-musk-claims-xai-has-finished-training-grok-v9-medium-at-1-5t
+- 2026-12-27-musk-posts-a-chart-putting-xai-s-best-grok-4-8-candidate-at
 - 2026-07-10-independent-benchmarks-temper-gpt-5-6-and-grok-4-5-launch-cl
-- 2026-07-08-xai-ships-grok-4-5-aimed-squarely-at-coding-and-agentic-work
 embedding_id: 2026-03-28-xai-s-grok-4-20-achieved-a-record-78-non-hallucination-rate
 event_name: ''
 ---
@@ -40,5 +40,5 @@ xAI's Grok 4.20 achieved a record 78% non-hallucination rate on standard factual
 
 **Entities:** [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-07-08-grok-4-5-benchmarks-show-strong-tool-use-but-high-hallucinat]] · [[2026-07-08-grok-4-5-benchmarks-strong-tool-use-but-54-hallucination-rat]] · [[2026-05-26-musk-claims-xai-has-finished-training-grok-v9-medium-at-1-5t]] · [[2026-07-10-independent-benchmarks-temper-gpt-5-6-and-grok-4-5-launch-cl]] · [[2026-07-08-xai-ships-grok-4-5-aimed-squarely-at-coding-and-agentic-work]]
+**Related:** [[2026-07-08-grok-4-5-benchmarks-show-strong-tool-use-but-high-hallucinat]] · [[2026-07-08-grok-4-5-benchmarks-strong-tool-use-but-54-hallucination-rat]] · [[2026-05-26-musk-claims-xai-has-finished-training-grok-v9-medium-at-1-5t]] · [[2026-12-27-musk-posts-a-chart-putting-xai-s-best-grok-4-8-candidate-at]] · [[2026-07-10-independent-benchmarks-temper-gpt-5-6-and-grok-4-5-launch-cl]]
 <!-- graph:end -->

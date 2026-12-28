@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr
 - 2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje
-- 2026-12-19-openai-posts-a-claimed-proof-of-the-rank-part-of-the-birch-s
-- 2026-09-11-openai-pulls-caltech-mathathon-sponsorship-amid-navier-stoke
+- 2026-12-27-openai-says-its-ai-has-proved-the-stronger-form-of-the-birch
+- 2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy
 embedding_id: 2026-12-22-mathematicians-press-openai-to-present-and-explain-its-claim
 event_name: ''
 ---
@@ -40,5 +40,5 @@ University of Illinois mathematician Deniz Genlik invited Sam Altman, offering t
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje]] · [[2026-12-19-openai-posts-a-claimed-proof-of-the-rank-part-of-the-birch-s]] · [[2026-09-11-openai-pulls-caltech-mathathon-sponsorship-amid-navier-stoke]]
+**Related:** [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr]] · [[2026-12-20-openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-conje]] · [[2026-12-27-openai-says-its-ai-has-proved-the-stronger-form-of-the-birch]] · [[2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy]]
 <!-- graph:end -->

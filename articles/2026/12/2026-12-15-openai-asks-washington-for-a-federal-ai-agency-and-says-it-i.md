@@ -28,6 +28,7 @@ related_article_ids:
 - 2026-12-15-openai-asks-washington-for-new-federal-and-global-ai-agencie
 - 2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt
 - 2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins
+- 2026-12-24-altman-proposes-a-federal-agency-that-could-cap-how-smart-ai
 - 2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor
 embedding_id: 2026-12-15-openai-asks-washington-for-a-federal-ai-agency-and-says-it-i
 event_name: ''
@@ -42,5 +43,5 @@ Sam Altman and Greg Brockman were set to visit Washington on Tuesday to urge Con
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-15-openai-asks-washington-for-new-federal-and-global-ai-agencie]] · [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt]] · [[2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]]
+**Related:** [[2026-12-15-openai-asks-washington-for-new-federal-and-global-ai-agencie]] · [[2026-12-14-washington-weighs-new-powers-over-frontier-models-as-encrypt]] · [[2026-12-15-openai-pitches-a-federal-ai-agency-with-power-to-cap-and-ins]] · [[2026-12-24-altman-proposes-a-federal-agency-that-could-cap-how-smart-ai]] · [[2026-11-30-openai-joins-anthropic-s-call-to-pace-ai-but-offers-no-enfor]]
 <!-- graph:end -->

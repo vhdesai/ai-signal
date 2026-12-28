@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-25-apple-and-microsoft-raise-hardware-prices-as-ai-demand-drive
+- 2026-12-26-microsoft-raises-the-copilot-credit-capacity-pack-list-price
 - 2026-08-22-nvidia-customers-reportedly-warned-about-ai-related-price-hi
 - 2026-04-22-reuters-analysis-published-today-examines-how-apple-s-tightl
-- 2026-07-13-ai-data-center-buildout-emerges-as-a-fresh-inflation-threat
 embedding_id: 2026-12-17-microsoft-s-single-on-prem-price-starts-march-1-and-gartner
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Starting March 1, 2027, Microsoft will charge one starting price for on-premises
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-06-25-apple-and-microsoft-raise-hardware-prices-as-ai-demand-drive]] · [[2026-08-22-nvidia-customers-reportedly-warned-about-ai-related-price-hi]] · [[2026-04-22-reuters-analysis-published-today-examines-how-apple-s-tightl]] · [[2026-07-13-ai-data-center-buildout-emerges-as-a-fresh-inflation-threat]]
+**Related:** [[2026-06-25-apple-and-microsoft-raise-hardware-prices-as-ai-demand-drive]] · [[2026-12-26-microsoft-raises-the-copilot-credit-capacity-pack-list-price]] · [[2026-08-22-nvidia-customers-reportedly-warned-about-ai-related-price-hi]] · [[2026-04-22-reuters-analysis-published-today-examines-how-apple-s-tightl]]
 <!-- graph:end -->

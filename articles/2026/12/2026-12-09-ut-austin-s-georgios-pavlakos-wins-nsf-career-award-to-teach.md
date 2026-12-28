@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: UT Austin Computer Science
 url_original: https://www.cs.utexas.edu/news/2026/teaching-ai-laws-physics-georgios-pavlakos-wins-nsf-career-award
 url_canonical: https://www.cs.utexas.edu/news/2026/teaching-ai-laws-physics-georgios-pavlakos-wins-nsf-career-award
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-09_235959_Generated_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 3418aaf9804b5b19440fae025db2ea7e1eaf068da74b7526c29984229ac6787f

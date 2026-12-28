@@ -29,7 +29,7 @@ related_article_ids:
 - 2026-07-08-meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strateg
 - 2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa
 - 2026-08-16-why-people-aren-t-buying-mark-zuckerberg-s-ai-future-and-whe
-- 2026-08-14-ai-glasses-land-meta-oakley-and-ray-ban-in-german-court
+- 2026-12-24-dutch-court-halts-meta-smart-glasses-sales-as-an-unredacted
 embedding_id: 2026-08-16-meta-ai-glasses-face-continued-backlash-despite-instagram-cr
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Meta's AI glasses remain controversial despite head of Instagram Adam Mosseri's 
 
 **Entities:** [[Google]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-03-mark-zuckerberg-opposed-a-national-ai-regulator-in-a-private]] · [[2026-07-08-meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strateg]] · [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa]] · [[2026-08-16-why-people-aren-t-buying-mark-zuckerberg-s-ai-future-and-whe]] · [[2026-08-14-ai-glasses-land-meta-oakley-and-ray-ban-in-german-court]]
+**Related:** [[2026-09-03-mark-zuckerberg-opposed-a-national-ai-regulator-in-a-private]] · [[2026-07-08-meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strateg]] · [[2026-12-10-consumer-ai-goes-physical-google-s-gemini-eyewear-goes-on-sa]] · [[2026-08-16-why-people-aren-t-buying-mark-zuckerberg-s-ai-future-and-whe]] · [[2026-12-24-dutch-court-halts-meta-smart-glasses-sales-as-an-unredacted]]
 <!-- graph:end -->

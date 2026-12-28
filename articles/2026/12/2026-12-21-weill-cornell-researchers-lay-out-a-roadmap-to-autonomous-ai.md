@@ -5,7 +5,7 @@ date: '2026-12-21'
 source: Nature Cancer
 url_original: https://www.nature.com/articles/s43018-026-01310-3.pdf
 url_canonical: https://www.nature.com/articles/s43018-026-01310-3.pdf
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-22_060140_Inbox_Daily AI News Digest - December
   22, 2026.md
 content_hash: 5ad69eefdd790d182d01a7e405aa7cb092d2767afb0bb6591448a84d4dc3a12a

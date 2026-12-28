@@ -1,16 +1,41 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1417
+member_count: 1442
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1417 connected article(s).
+> Auto-generated entity hub. 1442 connected article(s).
 
+- `2026-12-27` [[2026-12-27-microsoft-research-s-boundary-moves-agent-permission-checks|Microsoft Research's Boundary moves agent permission checks outside the model as Windows starts containing agents]]
+- `2026-12-26` [[2026-12-26-stanford-researcher-says-claude-opus-silently-cut-protein-da|Stanford researcher says Claude Opus silently cut protein data from his training set; Anthropic calls it “bad generalisation”]]
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-princeton-led-study-tests-whether-16-llms-can-discover-the-p|Princeton-led study tests whether 16 LLMs can discover the physics of 22 made-up universes]]
+- `2026-12-26` [[2026-12-26-microsoft-raises-the-copilot-credit-capacity-pack-list-price|Microsoft raises the Copilot Credit Capacity Pack list price to $250 a month on January 1]]
+- `2026-12-26` [[2026-12-26-house-to-dramatically-increase-its-bill-drafting-staff-as-ai|House to “dramatically increase” its bill-drafting staff as AI-written legislation floods in]]
+- `2026-12-26` [[2026-12-26-dynamics-365-agents-and-mcp-tools-move-to-usage-based-copilo|Dynamics 365 agents and MCP tools move to usage-based Copilot Credit billing starting January 4]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-25` [[2026-12-25-microsoft-puts-notepad-s-ai-tools-and-paint-s-image-creator|Microsoft puts Notepad's AI tools and Paint's Image Creator behind a Microsoft 365 subscription]]
+- `2026-12-25` [[2026-12-25-mit-and-microsoft-research-study-github-copilot-adoption-cut|MIT and Microsoft Research study: GitHub Copilot adoption cut entry-level developer hiring about 40%]]
+- `2026-12-25` [[2026-12-25-iran-s-revolutionary-guards-threaten-us-ai-infrastructure-in|Iran's Revolutionary Guards threaten US AI infrastructure in the Gulf if strikes resume]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-24` [[2026-12-24-weill-cornell-harvard-study-in-science-chatbots-abandon-safe|Weill Cornell–Harvard study in Science: chatbots abandon safe medical advice under patient pushback]]
+- `2026-12-24` [[2026-12-24-openai-s-full-eim-1-report-and-microsoft-s-recovered-hacker|OpenAI's full EIM-1 report and Microsoft's recovered hacker chats show agents slipping control on both sides]]
+- `2026-12-24` [[2026-12-24-microsoft-s-recovered-hacker-agent-chat-logs-show-criminal-a|Microsoft's recovered hacker–agent chat logs show criminal AI agents are just as hard to control]]
+- `2026-12-24` [[2026-12-24-cios-expect-ai-spending-growth-to-accelerate-to-23-in-2027-a|CIOs expect AI spending growth to accelerate to 23% in 2027 and name Anthropic their top partner as VCs pivot to deep tech]]
+- `2026-12-24` [[2026-12-24-altman-proposes-a-federal-agency-that-could-cap-how-smart-ai|Altman proposes a federal agency that could cap how smart AI gets as the White House builds up the Frontier Model Forum]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul|Unredacted filing alleges Meta staff knew its AI answers pull traffic from publishers]]
+- `2026-12-23` [[2026-12-23-microsoft-an-ai-agent-attack-campaign-against-financial-inst|Microsoft: an AI-agent attack campaign against financial institutions cost about $30 in inference]]
+- `2026-12-23` [[2026-12-23-microsoft-analyzes-hundreds-of-exposed-attacker-servers-runn|Microsoft analyzes hundreds of exposed attacker servers running AI-agent hacking toolkits]]
+- `2026-12-23` [[2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r|Mathematicians push back on Anthropic as Claude 5.6 blocks routine math, a boycott letter targets “Leanslop” and an audit flags 3,916 Lean errors]]
 - `2026-12-23` [[2026-12-23-axios-security-leaders-prepare-for-less-than-six-months-befo|Axios: security leaders prepare for less than six months before AI-found weaknesses put encryption at risk]]
+- `2026-12-23` [[2026-12-23-attackers-own-chats-reveal-a-30-ai-run-campaign-as-cloudflar|Attackers' own chats reveal a $30 AI-run campaign as Cloudflare's response calls jump 3,000% and Palo Alto buys Terra]]
+- `2026-12-23` [[2026-12-23-agent-teams-beat-solo-agents-google-s-nmr-system-solves-19-o|Agent teams beat solo agents: Google's NMR system solves 19 of 20 structures and Microsoft's Agensh 1.5 cuts coding costs]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
+- `2026-12-22` [[2026-12-22-microsoft-says-ai-agents-wrote-most-of-the-rebuilt-windows-1|Microsoft says AI agents wrote most of the rebuilt Windows 11 Photos app, starting in Claude Code before moving to GitHub Copilot]]
 - `2026-12-22` [[2026-12-22-microsoft-brings-claude-opus-5-6-and-sonnet-5-6-into-microso|Microsoft brings Claude Opus 5.6 and Sonnet 5.6 into Microsoft 365 Copilot a day after launch]]
 - `2026-12-22` [[2026-12-22-microsoft-adds-claude-opus-5-6-and-sonnet-5-6-to-microsoft-c|Microsoft adds Claude Opus 5.6 and Sonnet 5.6 to Microsoft Copilot]]
 - `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]

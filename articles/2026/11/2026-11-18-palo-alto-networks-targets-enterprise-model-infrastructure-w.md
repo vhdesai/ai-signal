@@ -24,8 +24,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-19-palo-alto-networks-buys-applied-compute-for-4-5-billion-as-s
 - 2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing
+- 2026-12-23-palo-alto-networks-to-acquire-terra-security-for-ai-driven-p
 - 2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl
-- 2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut
+- 2026-12-23-palo-alto-networks-to-acquire-terra-security-to-counter-ai-d
 embedding_id: 2026-11-18-palo-alto-networks-targets-enterprise-model-infrastructure-w
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Palo Alto Networks agreed to acquire Applied Compute in an all-stock transaction
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-11-19-palo-alto-networks-buys-applied-compute-for-4-5-billion-as-s]] · [[2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing]] · [[2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl]] · [[2026-12-07-the-ai-compute-market-splits-neocloud-spending-forecast-cut]]
+**Related:** [[2026-11-19-palo-alto-networks-buys-applied-compute-for-4-5-billion-as-s]] · [[2026-09-04-ai-compute-provider-nscale-seeks-3-5b-in-pre-ipo-financing]] · [[2026-12-23-palo-alto-networks-to-acquire-terra-security-for-ai-driven-p]] · [[2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl]] · [[2026-12-23-palo-alto-networks-to-acquire-terra-security-to-counter-ai-d]]
 <!-- graph:end -->

@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-11-21-together-ai-discloses-exposure-of-stored-prompt-samples
 - 2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across
 - 2026-07-29-openai-rogue-test-agent-used-exposed-credentials-across-four
-- 2026-09-08-google-attackers-built-and-ran-a-credential-harvesting-campa
+- 2026-12-24-openai-s-full-eim-1-report-and-microsoft-s-recovered-hacker
 embedding_id: 2026-11-21-together-ai-says-an-ai-coding-agent-leaked-a-credential-that
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Together AI disclosed that an AI coding agent working on its public GitHub repos
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-20-1password-and-openai-collaborate-to-reduce-coding-agent-cred]] · [[2026-11-21-together-ai-discloses-exposure-of-stored-prompt-samples]] · [[2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across]] · [[2026-07-29-openai-rogue-test-agent-used-exposed-credentials-across-four]] · [[2026-09-08-google-attackers-built-and-ran-a-credential-harvesting-campa]]
+**Related:** [[2026-05-20-1password-and-openai-collaborate-to-reduce-coding-agent-cred]] · [[2026-11-21-together-ai-discloses-exposure-of-stored-prompt-samples]] · [[2026-07-09-venturebeat-research-69-of-enterprises-share-api-keys-across]] · [[2026-07-29-openai-rogue-test-agent-used-exposed-credentials-across-four]] · [[2026-12-24-openai-s-full-eim-1-report-and-microsoft-s-recovered-hacker]]
 <!-- graph:end -->

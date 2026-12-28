@@ -1,13 +1,23 @@
 ---
 type: entity-hub
 hub: Tencent
-member_count: 357
+member_count: 367
 ---
 
 # Tencent
 
-> Auto-generated entity hub. 357 connected article(s).
+> Auto-generated entity hub. 367 connected article(s).
 
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-25` [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow|India consults on mandatory pre-release safety tests for powerful AI models]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-24` [[2026-12-24-tencent-releases-hy4-1-flash-as-open-weights|Tencent releases Hy4.1 flash as open weights]]
+- `2026-12-24` [[2026-12-24-open-weight-wave-tencent-s-hy4-1-flash-zhipu-s-754b-glm-5-4|Open-weight wave: Tencent's Hy4.1 Flash, Zhipu's 754B GLM-5.4, SenseTime's Decision 4B and Nvidia's looped Dory2.0]]
+- `2026-12-24` [[2026-12-24-bytedance-s-former-ai-chief-wu-yonghui-exits-as-tencent-reor|ByteDance's former AI chief Wu Yonghui exits as Tencent reorganizes Hunyuan and shuts down its QClaw agent]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul|Unredacted filing alleges Meta staff knew its AI answers pull traffic from publishers]]
+- `2026-12-23` [[2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r|Mathematicians push back on Anthropic as Claude 5.6 blocks routine math, a boycott letter targets “Leanslop” and an audit flags 3,916 Lean errors]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-reuters-intel-wins-20b-in-chinese-ai-chip-commitments-from-b|Reuters: Intel wins $20B+ in Chinese AI chip commitments from ByteDance, Alibaba and Tencent as Nvidia falters]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]

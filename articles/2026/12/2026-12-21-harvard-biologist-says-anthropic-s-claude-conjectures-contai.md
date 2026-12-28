@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-18-anthropic-publishes-270-claude-generated-biology-hypotheses
 - 2026-12-17-anthropic-launches-claude-conjectures-an-open-biology-catalo
+- 2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic
 - 2026-12-17-anthropic-publishes-claude-conjectures-and-offers-up-to-100
 embedding_id: 2026-12-21-harvard-biologist-says-anthropic-s-claude-conjectures-contai
 event_name: ''
@@ -38,5 +39,5 @@ A Harvard researcher says the catalog of 270 Claude-generated biology hypotheses
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-18-anthropic-publishes-270-claude-generated-biology-hypotheses]] · [[2026-12-17-anthropic-launches-claude-conjectures-an-open-biology-catalo]] · [[2026-12-17-anthropic-publishes-claude-conjectures-and-offers-up-to-100]]
+**Related:** [[2026-12-18-anthropic-publishes-270-claude-generated-biology-hypotheses]] · [[2026-12-17-anthropic-launches-claude-conjectures-an-open-biology-catalo]] · [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic]] · [[2026-12-17-anthropic-publishes-claude-conjectures-and-offers-up-to-100]]
 <!-- graph:end -->

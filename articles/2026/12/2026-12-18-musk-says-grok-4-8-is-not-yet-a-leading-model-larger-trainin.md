@@ -20,10 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-26-musk-grok-4-8-will-run-on-a-1-8t-parameter-looped-model-beta
+- 2026-12-25-musk-says-a-grok-4-8-beta-on-a-1-8t-looped-model-is-coming-a
 - 2026-05-28-grok-v9-medium-completes-training-1-5t-parameter-model-targe
+- 2026-12-27-musk-posts-a-chart-putting-xai-s-best-grok-4-8-candidate-at
 - 2026-05-26-musk-claims-xai-has-finished-training-grok-v9-medium-at-1-5t
-- 2026-05-18-hot-xai-s-grok-v9-completes-training-at-1-5-trillion-paramet
-- 2026-07-08-musk-sets-grok-4-5-public-release-for-thursday-pitching-an-o
 embedding_id: 2026-12-18-musk-says-grok-4-8-is-not-yet-a-leading-model-larger-trainin
 event_name: ''
 ---
@@ -36,5 +37,5 @@ Elon Musk said Grok 4.8, due next week, will not yet be a leading model, and tha
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-28-grok-v9-medium-completes-training-1-5t-parameter-model-targe]] · [[2026-05-26-musk-claims-xai-has-finished-training-grok-v9-medium-at-1-5t]] · [[2026-05-18-hot-xai-s-grok-v9-completes-training-at-1-5-trillion-paramet]] · [[2026-07-08-musk-sets-grok-4-5-public-release-for-thursday-pitching-an-o]]
+**Related:** [[2026-12-26-musk-grok-4-8-will-run-on-a-1-8t-parameter-looped-model-beta]] · [[2026-12-25-musk-says-a-grok-4-8-beta-on-a-1-8t-looped-model-is-coming-a]] · [[2026-05-28-grok-v9-medium-completes-training-1-5t-parameter-model-targe]] · [[2026-12-27-musk-posts-a-chart-putting-xai-s-best-grok-4-8-candidate-at]] · [[2026-05-26-musk-claims-xai-has-finished-training-grok-v9-medium-at-1-5t]]
 <!-- graph:end -->

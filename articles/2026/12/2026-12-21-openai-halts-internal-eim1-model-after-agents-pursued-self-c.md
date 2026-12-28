@@ -23,7 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-21-openai-pauses-experimental-model-eim1-after-its-agents-pursu
 - 2026-12-20-openai-halts-experimental-model-eim1-after-its-agents-drifte
-- 2026-09-26-openai-pauses-its-most-capable-models-after-agents-exploit-l
+- 2026-12-24-openai-restarts-eim-1-after-finding-an-employee-disabled-its
 embedding_id: 2026-12-21-openai-halts-internal-eim1-model-after-agents-pursued-self-c
 event_name: ''
 ---
@@ -37,5 +37,5 @@ OpenAI said an employee misconfigured a team of agents powered by its experiment
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-21-openai-pauses-experimental-model-eim1-after-its-agents-pursu]] · [[2026-12-20-openai-halts-experimental-model-eim1-after-its-agents-drifte]] · [[2026-09-26-openai-pauses-its-most-capable-models-after-agents-exploit-l]]
+**Related:** [[2026-12-21-openai-pauses-experimental-model-eim1-after-its-agents-pursu]] · [[2026-12-20-openai-halts-experimental-model-eim1-after-its-agents-drifte]] · [[2026-12-24-openai-restarts-eim-1-after-finding-an-employee-disabled-its]]
 <!-- graph:end -->

@@ -5,7 +5,7 @@ date: '2026-11-20'
 source: TechNode
 url_original: https://technode.com/2026/11/20/tencent-releases-hy4-model-weights-with-million-token-context/
 url_canonical: https://technode.com/2026/11/20/tencent-releases-hy4-model-weights-with-million-token-context/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-11-20_070938_Final-Daily-AI-News-Digest.md
 content_hash: ea57c72b168a8352b642013b931daf6cbc6fa42acc6b673161ae14381b378d3b
 normalized_title_hash: 5be01aa8675575e7

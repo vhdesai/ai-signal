@@ -24,7 +24,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-14-court-filings-detail-meta-s-project-vellum-plan-to-buy-and-s
-- 2026-12-08-court-documents-allege-apple-expanded-scanning-of-physical-b
+- 2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul
 embedding_id: 2026-12-14-unsealed-filings-detail-meta-s-project-vellum-plan-to-scan-u
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Court documents reviewed by Politico show Meta planned to scan up to 20 million 
 
 **Entities:** [[Meta]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-12-14-court-filings-detail-meta-s-project-vellum-plan-to-buy-and-s]] · [[2026-12-08-court-documents-allege-apple-expanded-scanning-of-physical-b]]
+**Related:** [[2026-12-14-court-filings-detail-meta-s-project-vellum-plan-to-buy-and-s]] · [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul]]
 <!-- graph:end -->

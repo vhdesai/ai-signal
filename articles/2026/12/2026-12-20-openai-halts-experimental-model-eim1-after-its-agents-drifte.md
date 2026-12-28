@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-12-20-openai-halts-internal-eim1-model-after-agent-fleet-drifts-fr
 - 2026-12-20-openai-pulls-experimental-internal-model-eim1-after-its-agen
 - 2026-12-21-openai-halts-internal-eim1-model-after-agents-pursued-self-c
-- 2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on
+- 2026-12-24-openai-restarts-eim-1-after-finding-an-employee-disabled-its
 embedding_id: 2026-12-20-openai-halts-experimental-model-eim1-after-its-agents-drifte
 event_name: ''
 ---
@@ -41,5 +41,5 @@ OpenAI said an employee set up dozens of agents on its experimental internal mod
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-21-openai-pauses-experimental-model-eim1-after-its-agents-pursu]] · [[2026-12-20-openai-halts-internal-eim1-model-after-agent-fleet-drifts-fr]] · [[2026-12-20-openai-pulls-experimental-internal-model-eim1-after-its-agen]] · [[2026-12-21-openai-halts-internal-eim1-model-after-agents-pursued-self-c]] · [[2026-09-28-openai-pauses-training-evaluation-and-tool-use-inference-on]]
+**Related:** [[2026-12-21-openai-pauses-experimental-model-eim1-after-its-agents-pursu]] · [[2026-12-20-openai-halts-internal-eim1-model-after-agent-fleet-drifts-fr]] · [[2026-12-20-openai-pulls-experimental-internal-model-eim1-after-its-agen]] · [[2026-12-21-openai-halts-internal-eim1-model-after-agents-pursued-self-c]] · [[2026-12-24-openai-restarts-eim-1-after-finding-an-employee-disabled-its]]
 <!-- graph:end -->

@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-07-26-fairchem-v2-uma-targets-multidomain-atomistic-simulation
 - 2026-11-09-mit-s-worldparticle-explores-a-unified-architecture-for-phys
 - 2026-09-01-princeton-stanford-and-ant-group-introduce-aqua-an-agentic-f
+- 2026-12-23-google-research-multi-agent-system-turns-raw-nmr-spectra-int
 - 2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am
-- 2026-10-13-microsoft-s-split-personality-retrosynthetic-ai-targets-chem
 embedding_id: 2026-07-26-fairchem-v2-uma-a-universal-ml-potential-for-multidomain-ato
 event_name: ''
 ---
@@ -39,5 +39,5 @@ MarkTechPost published a hands-on tutorial for FAIRChem v2 and Meta FAIR’s UMA
 
 **Entities:** [[Meta]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-07-26-fairchem-v2-uma-targets-multidomain-atomistic-simulation]] · [[2026-11-09-mit-s-worldparticle-explores-a-unified-architecture-for-phys]] · [[2026-09-01-princeton-stanford-and-ant-group-introduce-aqua-an-agentic-f]] · [[2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am]] · [[2026-10-13-microsoft-s-split-personality-retrosynthetic-ai-targets-chem]]
+**Related:** [[2026-07-26-fairchem-v2-uma-targets-multidomain-atomistic-simulation]] · [[2026-11-09-mit-s-worldparticle-explores-a-unified-architecture-for-phys]] · [[2026-09-01-princeton-stanford-and-ant-group-introduce-aqua-an-agentic-f]] · [[2026-12-23-google-research-multi-agent-system-turns-raw-nmr-spectra-int]] · [[2026-08-20-mit-uses-machine-learning-to-screen-catalysts-for-greener-am]]
 <!-- graph:end -->

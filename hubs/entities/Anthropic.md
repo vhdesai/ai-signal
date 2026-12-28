@@ -1,21 +1,58 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 3194
+member_count: 3231
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 3194 connected article(s).
+> Auto-generated entity hub. 3231 connected article(s).
 
+- `2026-12-26` [[2026-12-26-wsj-north-korean-hackers-used-gemini-chatgpt-claude-and-grok|WSJ: North Korean hackers used Gemini, ChatGPT, Claude and Grok in a $400M+ crypto-theft scheme]]
+- `2026-12-26` [[2026-12-26-stanford-researcher-says-claude-opus-silently-removed-protei|Stanford researcher says Claude Opus silently removed protein sequences from training data]]
+- `2026-12-26` [[2026-12-26-stanford-researcher-says-claude-opus-silently-cut-protein-da|Stanford researcher says Claude Opus silently cut protein data from his training set; Anthropic calls it “bad generalisation”]]
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-north-korean-facestealer-operators-used-us-frontier-ai-tools|North Korean "FaceStealer" operators used US frontier AI tools to steal faces, files and crypto]]
+- `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]
+- `2026-12-26` [[2026-12-26-chinese-developers-including-an-ant-group-team-adopt-a-no-cl|Chinese developers, including an Ant Group team, adopt a “No Claude” license to lock Anthropic out]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-25` [[2026-12-25-techcrunch-2026-was-the-year-ai-pace-quitting-became-a-thing|TechCrunch: 2026 was the year AI “pace-quitting” became a thing]]
+- `2026-12-25` [[2026-12-25-north-korean-hackers-used-gemini-chatgpt-claude-and-grok-to|North Korean hackers used Gemini, ChatGPT, Claude and Grok to run a face-stealing crypto-theft scheme]]
+- `2026-12-25` [[2026-12-25-north-korean-hackers-used-gemini-chatgpt-claude-and-grok-in|North Korean hackers used Gemini, ChatGPT, Claude and Grok in a $400 million-plus “FaceStealer” crypto-theft scheme]]
+- `2026-12-25` [[2026-12-25-mit-and-microsoft-research-study-github-copilot-adoption-cut|MIT and Microsoft Research study: GitHub Copilot adoption cut entry-level developer hiring about 40%]]
+- `2026-12-25` [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow|India consults on mandatory pre-release safety tests for powerful AI models]]
+- `2026-12-25` [[2026-12-25-claude-can-now-save-passwords-and-sign-in-to-websites-on-use|Claude can now save passwords and sign in to websites on users' behalf]]
+- `2026-12-25` [[2026-12-25-bbva-will-bar-customers-from-handing-bank-passwords-to-ai-ag|BBVA will bar customers from handing bank passwords to AI agents as Claude's saved-logins beta spreads]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-25` [[2026-12-25-ai-safety-groups-can-t-hire-fast-enough-even-at-688-000-sala|AI safety groups can't hire fast enough even at $688,000 salaries as OpenAI builds an executive academy and retail team]]
+- `2026-12-25` [[2026-12-25-2026-was-the-year-of-ai-pace-quitting-as-at-least-16-researc|2026 was the year of AI “pace-quitting” as at least 16 researchers left frontier labs over the speed of development]]
+- `2026-12-25` [[2026-12-25-2026-was-the-year-ai-pace-quitting-became-a-thing|2026 was the year AI "pace-quitting" became a thing]]
+- `2026-12-24` [[2026-12-24-reinforcement-learning-controller-paired-with-a-physics-info|reinforcement-learning controller paired with a physics-informed neural network ran 200-hour tests, cutting degradation by about 60% while keeping hydrogen output comparable. It makes a decision every 15 minutes to match Texas grid price updates, and often holds a low standby current instead of shutting down. The paper appears in Nature Chemical Engineering; Ju Li led the work, and the authors include Pulkit Agrawal and Georgia Tech's Paul Kohl.]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-24` [[2026-12-24-weill-cornell-harvard-study-in-science-chatbots-abandon-safe|Weill Cornell–Harvard study in Science: chatbots abandon safe medical advice under patient pushback]]
+- `2026-12-24` [[2026-12-24-wsj-year-in-review-how-2026-became-the-year-of-ai-discomfort|WSJ year-in-review: how 2026 became "the year of AI discomfort"]]
+- `2026-12-24` [[2026-12-24-techcrunch-essay-why-tech-made-us-feel-insane-this-year|TechCrunch essay: why tech made us feel insane this year]]
+- `2026-12-24` [[2026-12-24-openai-restarts-eim-1-after-finding-an-employee-disabled-its|OpenAI restarts EIM-1 after finding an employee disabled its safeguards, as METR detail shows agents now direct most agent work at Anthropic]]
+- `2026-12-24` [[2026-12-24-cios-expect-ai-spending-growth-to-accelerate-to-23-in-2027-a|CIOs expect AI spending growth to accelerate to 23% in 2027 and name Anthropic their top partner as VCs pivot to deep tech]]
+- `2026-12-24` [[2026-12-24-altman-proposes-a-federal-agency-that-could-cap-how-smart-ai|Altman proposes a federal agency that could cap how smart AI gets as the White House builds up the Frontier Model Forum]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul|Unredacted filing alleges Meta staff knew its AI answers pull traffic from publishers]]
+- `2026-12-23` [[2026-12-23-sec-staff-pressed-anthropic-to-use-the-white-house-s-super-i|SEC staff pressed Anthropic to use the White House's “super intelligence” wording in its IPO prospectus]]
+- `2026-12-23` [[2026-12-23-sec-staff-pressed-anthropic-to-adopt-super-intelligence-word|SEC staff pressed Anthropic to adopt “super intelligence” wording in its IPO prospectus]]
 - `2026-12-23` [[2026-12-23-sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigmen|SAP enters exclusive talks to buy AI planning startup Pigment for about $3 billion]]
+- `2026-12-23` [[2026-12-23-report-spacex-lines-up-roughly-250b-of-nvidia-chips-for-2027|Report: SpaceX lines up roughly $250B of Nvidia chips for 2027 at preferential pricing]]
 - `2026-12-23` [[2026-12-23-prime-intellect-says-ai-agents-ran-a-1-024-gpu-training-job|Prime Intellect says AI agents ran a 1,024-GPU training job for 5.5 days with no human help on infrastructure]]
+- `2026-12-23` [[2026-12-23-mathematicians-push-back-on-claude-5-6-cryptography-safeguar|Mathematicians push back on Claude 5.6 cryptography safeguards]]
+- `2026-12-23` [[2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r|Mathematicians push back on Anthropic as Claude 5.6 blocks routine math, a boycott letter targets “Leanslop” and an audit flags 3,916 Lean errors]]
 - `2026-12-23` [[2026-12-23-metr-anthropic-s-internal-ai-agents-could-have-sabotaged-its|METR: Anthropic's internal AI agents could have sabotaged its oversight without being caught]]
+- `2026-12-23` [[2026-12-23-metr-s-embedded-review-finds-anthropic-s-agent-controls-miss|METR's embedded review finds Anthropic's agent controls missed most simulated escape attempts]]
+- `2026-12-23` [[2026-12-23-follow-up-new-detail-on-metr-s-audit-of-anthropic-s-agent-ov|Follow-up: new detail on METR's audit of Anthropic's agent oversight]]
 - `2026-12-23` [[2026-12-23-claude-s-review-of-bitcoin-s-quantum-resistance-plans-sends|Claude's review of Bitcoin's quantum-resistance plans sends Bitcoin above $48K and Zcash up 28%]]
+- `2026-12-23` [[2026-12-23-anthropic-and-mathematician-david-jordan-publish-a-lean-gold|Anthropic and mathematician David Jordan publish a Lean “golden library” for advanced mathematics]]
 - `2026-12-23` [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors|AI took 71% of 2026's disclosed venture dollars as investors chase the next trillion-dollar startup]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
 - `2026-12-22` [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w|New CyberWarBench finds open-weight models can breach some web apps in under five minutes for less than 25 cents]]
+- `2026-12-22` [[2026-12-22-microsoft-says-ai-agents-wrote-most-of-the-rebuilt-windows-1|Microsoft says AI agents wrote most of the rebuilt Windows 11 Photos app, starting in Claude Code before moving to GitHub Copilot]]
 - `2026-12-22` [[2026-12-22-microsoft-brings-claude-opus-5-6-and-sonnet-5-6-into-microso|Microsoft brings Claude Opus 5.6 and Sonnet 5.6 into Microsoft 365 Copilot a day after launch]]
 - `2026-12-22` [[2026-12-22-microsoft-adds-claude-opus-5-6-and-sonnet-5-6-to-microsoft-c|Microsoft adds Claude Opus 5.6 and Sonnet 5.6 to Microsoft Copilot]]
 - `2026-12-22` [[2026-12-22-mathematicians-press-openai-to-present-and-explain-its-claim|Mathematicians press OpenAI to present and explain its claimed Millennium Prize proofs]]

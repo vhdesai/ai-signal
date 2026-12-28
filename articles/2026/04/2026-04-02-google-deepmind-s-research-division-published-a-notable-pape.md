@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-12-11-google-deepmind-argues-confidential-computing-can-reconcile
 - 2026-06-02-deepmind-anthropic-and-meta-expand-research-into-machine-con
 - 2026-12-07-google-deepmind-paper-shows-ai-agent-swarms-can-police-their
+- 2026-12-23-google-research-chief-yossi-matias-universities-and-journals
 - 2026-08-27-google-moves-its-90-person-ai-responsibility-team-out-of-dee
-- 2026-04-06-research-from-uc-berkeley-found-that-large-ai-models-when-pl
 embedding_id: 2026-04-02-google-deepmind-s-research-division-published-a-notable-pape
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Google DeepMind's research division published a notable paper arguing that while
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-11-google-deepmind-argues-confidential-computing-can-reconcile]] · [[2026-06-02-deepmind-anthropic-and-meta-expand-research-into-machine-con]] · [[2026-12-07-google-deepmind-paper-shows-ai-agent-swarms-can-police-their]] · [[2026-08-27-google-moves-its-90-person-ai-responsibility-team-out-of-dee]] · [[2026-04-06-research-from-uc-berkeley-found-that-large-ai-models-when-pl]]
+**Related:** [[2026-12-11-google-deepmind-argues-confidential-computing-can-reconcile]] · [[2026-06-02-deepmind-anthropic-and-meta-expand-research-into-machine-con]] · [[2026-12-07-google-deepmind-paper-shows-ai-agent-swarms-can-police-their]] · [[2026-12-23-google-research-chief-yossi-matias-universities-and-journals]] · [[2026-08-27-google-moves-its-90-person-ai-responsibility-team-out-of-dee]]
 <!-- graph:end -->

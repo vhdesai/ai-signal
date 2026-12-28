@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-scientific-american-mathematicians-reflect-on-a-year-of-ai-c
 - 2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai
 - 2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie
 - 2026-09-12-25-fields-medalists-declare-a-severe-misalignment-between-ai
 - 2026-09-12-twenty-five-fields-medalists-declare-severe-misalignment-bet
-- 2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on
 embedding_id: 2026-08-01-fields-medal-mathematician-joins-openai-citing-ai-existentia
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Jacob Tsimerman, a Fields Medal-caliber mathematician widely regarded as one of 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai]] · [[2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie]] · [[2026-09-12-25-fields-medalists-declare-a-severe-misalignment-between-ai]] · [[2026-09-12-twenty-five-fields-medalists-declare-severe-misalignment-bet]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on]]
+**Related:** [[2026-12-23-scientific-american-mathematicians-reflect-on-a-year-of-ai-c]] · [[2026-09-11-25-fields-medalists-sign-open-letter-against-ai-labs-openai]] · [[2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie]] · [[2026-09-12-25-fields-medalists-declare-a-severe-misalignment-between-ai]] · [[2026-09-12-twenty-five-fields-medalists-declare-severe-misalignment-bet]]
 <!-- graph:end -->

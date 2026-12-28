@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-05-01-survey-9-in-10-u-s-and-european-policy-experts-say-ai-govern
 - 2026-12-20-public-alarm-grows-7-in-10-americans-fear-an-ai-caused-crisi
 - 2026-10-05-quinnipiac-poll-77-of-americans-want-ai-development-slowed-o
-- 2026-12-09-pew-americans-have-soured-sharply-on-ai-in-2026
+- 2026-12-26-yougov-poll-western-public-opinion-on-ai-defined-by-distrust
 embedding_id: 2026-10-07-reuters-ipsos-poll-finds-most-u-s-voters-say-leaders-are-not
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Reuters reported that most U.S. voters say President Trump and Congress are not 
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-01-survey-9-in-10-u-s-and-european-policy-experts-say-ai-govern]] · [[2026-12-20-public-alarm-grows-7-in-10-americans-fear-an-ai-caused-crisi]] · [[2026-10-05-quinnipiac-poll-77-of-americans-want-ai-development-slowed-o]] · [[2026-12-09-pew-americans-have-soured-sharply-on-ai-in-2026]]
+**Related:** [[2026-05-01-survey-9-in-10-u-s-and-european-policy-experts-say-ai-govern]] · [[2026-12-20-public-alarm-grows-7-in-10-americans-fear-an-ai-caused-crisi]] · [[2026-10-05-quinnipiac-poll-77-of-americans-want-ai-development-slowed-o]] · [[2026-12-26-yougov-poll-western-public-opinion-on-ai-defined-by-distrust]]
 <!-- graph:end -->

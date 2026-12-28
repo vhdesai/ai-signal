@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-12-19-anthropic-study-teams-of-claude-agents-fall-into-human-style
 - 2026-12-18-openai-researchers-correctly-identified-their-codex-agents-i
 - 2026-12-18-openai-measures-how-well-researchers-keep-oversight-of-agent
-- 2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen
+- 2026-12-24-openai-s-full-eim-1-report-and-microsoft-s-recovered-hacker
 embedding_id: 2026-12-18-openai-finds-researchers-often-can-t-tell-what-their-coding
 event_name: ''
 ---
@@ -42,5 +42,5 @@ OpenAI reports that research-design decisions made by its Codex agents rose 16-f
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-12-19-anthropic-study-teams-of-claude-agents-fall-into-human-style]] · [[2026-12-18-openai-researchers-correctly-identified-their-codex-agents-i]] · [[2026-12-18-openai-measures-how-well-researchers-keep-oversight-of-agent]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]]
+**Related:** [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-12-19-anthropic-study-teams-of-claude-agents-fall-into-human-style]] · [[2026-12-18-openai-researchers-correctly-identified-their-codex-agents-i]] · [[2026-12-18-openai-measures-how-well-researchers-keep-oversight-of-agent]] · [[2026-12-24-openai-s-full-eim-1-report-and-microsoft-s-recovered-hacker]]
 <!-- graph:end -->

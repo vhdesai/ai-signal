@@ -24,7 +24,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a
 - 2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad
-- 2026-12-23-china-weighs-broader-rare-earth-curbs-possibly-a-ban-in-reta
+- 2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th
+- 2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin
 embedding_id: 2026-12-23-trump-is-undecided-on-the-unanimous-chip-export-bill-and-war
 event_name: ''
 ---
@@ -37,5 +38,5 @@ Trump told POLITICO he hasn't read the Export Controls Modernization Act, which 
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a]] · [[2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad]] · [[2026-12-23-china-weighs-broader-rare-earth-curbs-possibly-a-ban-in-reta]]
+**Related:** [[2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a]] · [[2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad]] · [[2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th]] · [[2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin]]
 <!-- graph:end -->

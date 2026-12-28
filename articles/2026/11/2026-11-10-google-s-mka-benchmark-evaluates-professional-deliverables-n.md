@@ -21,6 +21,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-10-google-s-multimodal-knowledge-agent-benchmark-grades-profess
+- 2026-12-25-new-agent-benchmarks-deepmind-s-multiverse-tops-out-at-70-an
 - 2026-05-05-per-the-stanford-ai-index-agentic-ai-benchmarks-saw-the-most
 - 2026-04-23-georgia-tech-and-ut-austin-release-open-benchmark-for-multi
 - 2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5
@@ -37,5 +38,5 @@ The Multimodal Knowledge Agent benchmark tests agents on 200 private tasks acros
 
 **Entities:** [[Google]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-10-google-s-multimodal-knowledge-agent-benchmark-grades-profess]] · [[2026-05-05-per-the-stanford-ai-index-agentic-ai-benchmarks-saw-the-most]] · [[2026-04-23-georgia-tech-and-ut-austin-release-open-benchmark-for-multi]] · [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]]
+**Related:** [[2026-11-10-google-s-multimodal-knowledge-agent-benchmark-grades-profess]] · [[2026-12-25-new-agent-benchmarks-deepmind-s-multiverse-tops-out-at-70-an]] · [[2026-05-05-per-the-stanford-ai-index-agentic-ai-benchmarks-saw-the-most]] · [[2026-04-23-georgia-tech-and-ut-austin-release-open-benchmark-for-multi]] · [[2026-12-02-uc-berkeley-s-frontiercs-2-benchmark-best-agent-reproduces-5]]
 <!-- graph:end -->

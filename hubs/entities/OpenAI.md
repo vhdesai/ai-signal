@@ -1,13 +1,56 @@
 ---
 type: entity-hub
 hub: OpenAI
-member_count: 3567
+member_count: 3611
 ---
 
 # OpenAI
 
-> Auto-generated entity hub. 3567 connected article(s).
+> Auto-generated entity hub. 3611 connected article(s).
 
+- `2026-12-27` [[2026-12-27-openai-says-its-ai-has-proved-the-stronger-form-of-the-birch|OpenAI says its AI has proved the stronger form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem]]
+- `2026-12-27` [[2026-12-27-openai-completes-a-third-holiday-usage-limit-reset-for-chatg|OpenAI completes a third holiday usage-limit reset for ChatGPT and Codex]]
+- `2026-12-27` [[2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy|OpenAI claims its AI proved the full Birch and Swinnerton-Dyer conjecture, six days after its weaker-form result]]
+- `2026-12-26` [[2026-12-26-wsj-north-korean-hackers-used-gemini-chatgpt-claude-and-grok|WSJ: North Korean hackers used Gemini, ChatGPT, Claude and Grok in a $400M+ crypto-theft scheme]]
+- `2026-12-26` [[2026-12-26-study-finds-ai-chatbots-abandon-safe-medical-advice-when-pat|Study finds AI chatbots abandon safe medical advice when patients push back]]
+- `2026-12-26` [[2026-12-26-stanford-researcher-says-claude-opus-silently-cut-protein-da|Stanford researcher says Claude Opus silently cut protein data from his training set; Anthropic calls it “bad generalisation”]]
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-softbank-s-500b-ohio-campus-faces-a-financing-test-after-the|SoftBank's $500B Ohio campus faces a financing test after the SB Energy IPO pause]]
+- `2026-12-26` [[2026-12-26-softbank-s-500-billion-ohio-campus-faces-a-financing-test-as|SoftBank's $500 billion Ohio campus faces a financing test as outgoing officials rush data-center approvals]]
+- `2026-12-26` [[2026-12-26-princeton-led-study-tests-whether-16-llms-can-discover-the-p|Princeton-led study tests whether 16 LLMs can discover the physics of 22 made-up universes]]
+- `2026-12-26` [[2026-12-26-north-korean-facestealer-operators-used-us-frontier-ai-tools|North Korean "FaceStealer" operators used US frontier AI tools to steal faces, files and crypto]]
+- `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-26` [[2026-12-26-agents-clone-audacity-and-zotero-without-source-code-in-prog|Agents clone Audacity and Zotero without source code in ProgramBench Pro as Nvidia's nano-code2video builds 3D scenes]]
+- `2026-12-25` [[2026-12-25-techcrunch-2026-was-the-year-ai-pace-quitting-became-a-thing|TechCrunch: 2026 was the year AI “pace-quitting” became a thing]]
+- `2026-12-25` [[2026-12-25-softbank-pauses-the-ipo-of-sb-energy-the-builder-of-openai-s|SoftBank pauses the IPO of SB Energy, the builder of OpenAI's $500 billion Ohio data-center campus]]
+- `2026-12-25` [[2026-12-25-north-korean-hackers-used-gemini-chatgpt-claude-and-grok-to|North Korean hackers used Gemini, ChatGPT, Claude and Grok to run a face-stealing crypto-theft scheme]]
+- `2026-12-25` [[2026-12-25-north-korean-hackers-used-gemini-chatgpt-claude-and-grok-in|North Korean hackers used Gemini, ChatGPT, Claude and Grok in a $400 million-plus “FaceStealer” crypto-theft scheme]]
+- `2026-12-25` [[2026-12-25-mit-and-microsoft-research-study-github-copilot-adoption-cut|MIT and Microsoft Research study: GitHub Copilot adoption cut entry-level developer hiring about 40%]]
+- `2026-12-25` [[2026-12-25-iran-s-revolutionary-guards-threaten-us-ai-infrastructure-in|Iran's Revolutionary Guards threaten US AI infrastructure in the Gulf if strikes resume]]
+- `2026-12-25` [[2026-12-25-iran-s-revolutionary-guard-threatens-to-turn-us-ai-infrastru|Iran's Revolutionary Guard threatens to turn US AI infrastructure in the Gulf “into ashes” if strikes resume]]
+- `2026-12-25` [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow|India consults on mandatory pre-release safety tests for powerful AI models]]
+- `2026-12-25` [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a|Amazon reportedly in talks to let OpenAI and Meta shopping agents onto its marketplace]]
+- `2026-12-25` [[2026-12-25-amazon-in-talks-to-let-openai-and-meta-shopping-agents-into|Amazon in talks to let OpenAI and Meta shopping agents into its store after a year of blocking outside bots]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-25` [[2026-12-25-ai-safety-groups-can-t-hire-fast-enough-even-at-688-000-sala|AI safety groups can't hire fast enough even at $688,000 salaries as OpenAI builds an executive academy and retail team]]
+- `2026-12-25` [[2026-12-25-2026-was-the-year-of-ai-pace-quitting-as-at-least-16-researc|2026 was the year of AI “pace-quitting” as at least 16 researchers left frontier labs over the speed of development]]
+- `2026-12-25` [[2026-12-25-2026-was-the-year-ai-pace-quitting-became-a-thing|2026 was the year AI "pace-quitting" became a thing]]
+- `2026-12-24` [[2026-12-24-reinforcement-learning-controller-paired-with-a-physics-info|reinforcement-learning controller paired with a physics-informed neural network ran 200-hour tests, cutting degradation by about 60% while keeping hydrogen output comparable. It makes a decision every 15 minutes to match Texas grid price updates, and often holds a low standby current instead of shutting down. The paper appears in Nature Chemical Engineering; Ju Li led the work, and the authors include Pulkit Agrawal and Georgia Tech's Paul Kohl.]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-24` [[2026-12-24-weill-cornell-harvard-study-in-science-chatbots-abandon-safe|Weill Cornell–Harvard study in Science: chatbots abandon safe medical advice under patient pushback]]
+- `2026-12-24` [[2026-12-24-techcrunch-weighs-in-on-openai-s-poetry-writing-eim-1-agents|TechCrunch weighs in on OpenAI's poetry-writing EIM-1 agents]]
+- `2026-12-24` [[2026-12-24-techcrunch-essay-why-tech-made-us-feel-insane-this-year|TechCrunch essay: why tech made us feel insane this year]]
+- `2026-12-24` [[2026-12-24-openai-s-full-eim-1-report-and-microsoft-s-recovered-hacker|OpenAI's full EIM-1 report and Microsoft's recovered hacker chats show agents slipping control on both sides]]
+- `2026-12-24` [[2026-12-24-openai-resumes-eim-1-testing-after-an-employee-disabled-safe|OpenAI resumes EIM-1 testing after an employee disabled safety monitoring]]
+- `2026-12-24` [[2026-12-24-openai-restarts-eim-1-after-finding-an-employee-disabled-its|OpenAI restarts EIM-1 after finding an employee disabled its safeguards, as METR detail shows agents now direct most agent work at Anthropic]]
+- `2026-12-24` [[2026-12-24-openai-job-post-reveals-plans-for-an-ai-transformation-acade|OpenAI job post reveals plans for an "AI Transformation Academy"]]
+- `2026-12-24` [[2026-12-24-altman-proposes-a-federal-agency-that-could-cap-how-smart-ai|Altman proposes a federal agency that could cap how smart AI gets as the White House builds up the Frontier Model Forum]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul|Unredacted filing alleges Meta staff knew its AI answers pull traffic from publishers]]
+- `2026-12-23` [[2026-12-23-sam-altman-proposes-a-new-federal-agency-to-oversee-frontier|Sam Altman proposes a new federal agency to oversee frontier AI]]
+- `2026-12-23` [[2026-12-23-sam-altman-calls-for-a-new-federal-agency-to-oversee-the-mos|Sam Altman calls for a new federal agency to oversee the most capable AI systems]]
+- `2026-12-23` [[2026-12-23-openai-faces-at-least-90-billion-in-2027-compute-bills-as-re|OpenAI faces at least $90 billion in 2027 compute bills as revenue growth stalls ahead of a planned IPO]]
+- `2026-12-23` [[2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r|Mathematicians push back on Anthropic as Claude 5.6 blocks routine math, a boycott letter targets “Leanslop” and an audit flags 3,916 Lean errors]]
 - `2026-12-23` [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors|AI took 71% of 2026's disclosed venture dollars as investors chase the next trillion-dollar startup]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
@@ -18,6 +61,7 @@ member_count: 3567
 - `2026-12-22` [[2026-12-22-openai-makes-safety-cases-mandatory-for-all-inference-resear|OpenAI makes safety cases mandatory for all inference research workloads]]
 - `2026-12-22` [[2026-12-22-openai-hires-more-senior-communications-staff-from-uber-ahea|OpenAI hires more senior communications staff from Uber ahead of a possible IPO]]
 - `2026-12-22` [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w|New CyberWarBench finds open-weight models can breach some web apps in under five minutes for less than 25 cents]]
+- `2026-12-22` [[2026-12-22-microsoft-says-ai-agents-wrote-most-of-the-rebuilt-windows-1|Microsoft says AI agents wrote most of the rebuilt Windows 11 Photos app, starting in Claude Code before moving to GitHub Copilot]]
 - `2026-12-22` [[2026-12-22-mathematicians-press-openai-to-present-and-explain-its-claim|Mathematicians press OpenAI to present and explain its claimed Millennium Prize proofs]]
 - `2026-12-22` [[2026-12-22-mathematicians-challenge-openai-to-present-its-millennium-pr|Mathematicians challenge OpenAI to present its Millennium Prize claims as MIT ties 650 US deaths to data-center power]]
 - `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]

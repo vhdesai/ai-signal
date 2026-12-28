@@ -1,14 +1,31 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1278
+member_count: 1295
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1278 connected article(s).
+> Auto-generated entity hub. 1295 connected article(s).
 
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-25` [[2026-12-25-meta-spends-somewhere-north-of-100-million-a-year-licensing|Meta spends “somewhere north of $100 million” a year licensing news for AI, a court filing shows]]
+- `2026-12-25` [[2026-12-25-mit-and-microsoft-research-study-github-copilot-adoption-cut|MIT and Microsoft Research study: GitHub Copilot adoption cut entry-level developer hiring about 40%]]
+- `2026-12-25` [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow|India consults on mandatory pre-release safety tests for powerful AI models]]
+- `2026-12-25` [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a|Amazon reportedly in talks to let OpenAI and Meta shopping agents onto its marketplace]]
+- `2026-12-25` [[2026-12-25-amazon-in-talks-to-let-openai-and-meta-shopping-agents-into|Amazon in talks to let OpenAI and Meta shopping agents into its store after a year of blocking outside bots]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-24` [[2026-12-24-reinforcement-learning-controller-paired-with-a-physics-info|reinforcement-learning controller paired with a physics-informed neural network ran 200-hour tests, cutting degradation by about 60% while keeping hydrogen output comparable. It makes a decision every 15 minutes to match Texas grid price updates, and often holds a low standby current instead of shutting down. The paper appears in Nature Chemical Engineering; Ju Li led the work, and the authors include Pulkit Agrawal and Georgia Tech's Paul Kohl.]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-24` [[2026-12-24-weill-cornell-harvard-study-in-science-chatbots-abandon-safe|Weill Cornell–Harvard study in Science: chatbots abandon safe medical advice under patient pushback]]
+- `2026-12-24` [[2026-12-24-epoch-ai-laptop-sized-open-models-trail-the-frontier-by-abou|Epoch AI: laptop-sized open models trail the frontier by about 11 months, and the gap is widening]]
+- `2026-12-24` [[2026-12-24-dutch-court-halts-meta-smart-glasses-sales-as-an-unredacted|Dutch court halts Meta smart-glasses sales as an unredacted filing shows Meta staff knew AI answers divert publisher traffic]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-meta-staff-flagged-that-ai-answers-divert|Unredacted filing: Meta staff flagged that AI answers divert traffic from publishers]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul|Unredacted filing alleges Meta staff knew its AI answers pull traffic from publishers]]
 - `2026-12-23` [[2026-12-23-prime-intellect-s-agents-run-a-1-024-gpu-pretraining-job-for|Prime Intellect's agents run a 1,024-GPU pretraining job for INTELLECT-5-mini as Epoch finds laptop-size open models trail the frontier]]
+- `2026-12-23` [[2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r|Mathematicians push back on Anthropic as Claude 5.6 blocks routine math, a boycott letter targets “Leanslop” and an audit flags 3,916 Lean errors]]
 - `2026-12-23` [[2026-12-23-epoch-ai-open-models-small-enough-to-run-on-a-laptop-trail-t|Epoch AI: open models small enough to run on a laptop trail the frontier by about 11 months, and the gap is widening]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]

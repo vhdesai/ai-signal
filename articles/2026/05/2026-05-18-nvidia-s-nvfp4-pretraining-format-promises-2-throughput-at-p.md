@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-06-26-nvidia-ships-a-nemotron-3-ultra-nvfp4-checkpoint-that-runs-o
+- 2026-12-22-nvidia-releases-dory2-0-4b-an-open-looped-model-that-trades
 - 2026-12-16-nvidia-s-causal-pdd-distills-real-time-long-streaming-video
 - 2026-06-16-nvidia-blackwell-sweeps-mlperf-training-v6-0-benchmark
 - 2026-08-09-race-to-full-duplex-nvidia-and-bytedance-ship-competing-real
-- 2026-11-16-nvidia-reports-vera-rubin-training-results-agentic-inference
 embedding_id: 2026-05-18-nvidia-s-nvfp4-pretraining-format-promises-2-throughput-at-p
 event_name: ''
 ---
@@ -39,5 +39,5 @@ NVIDIA published results for NVFP4, a 4-bit floating-point format designed for f
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-06-26-nvidia-ships-a-nemotron-3-ultra-nvfp4-checkpoint-that-runs-o]] · [[2026-12-16-nvidia-s-causal-pdd-distills-real-time-long-streaming-video]] · [[2026-06-16-nvidia-blackwell-sweeps-mlperf-training-v6-0-benchmark]] · [[2026-08-09-race-to-full-duplex-nvidia-and-bytedance-ship-competing-real]] · [[2026-11-16-nvidia-reports-vera-rubin-training-results-agentic-inference]]
+**Related:** [[2026-06-26-nvidia-ships-a-nemotron-3-ultra-nvfp4-checkpoint-that-runs-o]] · [[2026-12-22-nvidia-releases-dory2-0-4b-an-open-looped-model-that-trades]] · [[2026-12-16-nvidia-s-causal-pdd-distills-real-time-long-streaming-video]] · [[2026-06-16-nvidia-blackwell-sweeps-mlperf-training-v6-0-benchmark]] · [[2026-08-09-race-to-full-duplex-nvidia-and-bytedance-ship-competing-real]]
 <!-- graph:end -->

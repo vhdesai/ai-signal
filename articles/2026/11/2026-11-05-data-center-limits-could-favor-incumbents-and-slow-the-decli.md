@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow
+- 2026-12-26-outgoing-state-officials-rush-ai-data-center-approvals-befor
 - 2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi
 - 2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomputer
-- 2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue
 embedding_id: 2026-11-05-data-center-limits-could-favor-incumbents-and-slow-the-decli
 event_name: ''
 ---
@@ -36,5 +36,5 @@ With Democrats winning Congress and governorships in states such as Texas, Ohio 
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]] · [[2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomputer]] · [[2026-11-01-opposition-to-data-centers-becomes-a-midterm-election-issue]]
+**Related:** [[2026-08-22-governors-who-championed-data-centers-are-now-moving-to-slow]] · [[2026-12-26-outgoing-state-officials-rush-ai-data-center-approvals-befor]] · [[2026-11-06-democrats-line-up-an-ai-agenda-power-costs-pre-release-testi]] · [[2026-11-07-spacex-appears-to-be-building-a-multigigawatt-supercomputer]]
 <!-- graph:end -->

@@ -1,17 +1,49 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 6575
+member_count: 6607
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 6575 connected article(s).
+> Auto-generated topic hub. 6607 connected article(s).
 
+- `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-industry-s-firs|SK hynix begins mass production of HBM4E, the industry's first next-generation AI memory to reach volume]]
+- `2026-12-27` [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-50-chinese|AI-assisted hackers breach settlement accounts at 50+ Chinese payment firms]]
+- `2026-12-26` [[2026-12-26-oracle-names-ilya-sutskever-s-safe-superintelligence-among-n|Oracle names Ilya Sutskever's Safe Superintelligence among new AI labs running on its cloud]]
+- `2026-12-26` [[2026-12-26-north-korean-facestealer-operators-used-us-frontier-ai-tools|North Korean "FaceStealer" operators used US frontier AI tools to steal faces, files and crypto]]
+- `2026-12-26` [[2026-12-26-mistral-s-vibe-harness-update-lifts-its-small-models-11-poin|Mistral's Vibe harness update lifts its small models 11 points on a coding-agent index without new weights]]
+- `2026-12-26` [[2026-12-26-mistral-s-vibe-agent-harness-update-lifts-its-small-models-o|Mistral's Vibe agent-harness update lifts its small models on an independent coding-agent index without new weights]]
+- `2026-12-26` [[2026-12-26-microsoft-raises-the-copilot-credit-capacity-pack-list-price|Microsoft raises the Copilot Credit Capacity Pack list price to $250 a month on January 1]]
+- `2026-12-26` [[2026-12-26-dynamics-365-agents-and-mcp-tools-move-to-usage-based-copilo|Dynamics 365 agents and MCP tools move to usage-based Copilot Credit billing starting January 4]]
+- `2026-12-26` [[2026-12-26-ai-drove-a-record-410-billion-in-venture-mega-rounds-in-2026|AI drove a record $410 billion in venture mega-rounds in 2026 as Japan picks Sakana AI for up to ¥22 billion]]
+- `2026-12-25` [[2026-12-25-techcrunch-2026-was-the-year-ai-pace-quitting-became-a-thing|TechCrunch: 2026 was the year AI “pace-quitting” became a thing]]
+- `2026-12-25` [[2026-12-25-microsoft-puts-notepad-s-ai-tools-and-paint-s-image-creator|Microsoft puts Notepad's AI tools and Paint's Image Creator behind a Microsoft 365 subscription]]
+- `2026-12-25` [[2026-12-25-japan-selects-sakana-ai-for-up-to-22-billion-in-state-r-d-fu|Japan selects Sakana AI for up to ¥22 billion in state R&D funding]]
+- `2026-12-25` [[2026-12-25-claude-can-now-save-passwords-and-sign-in-to-websites-on-use|Claude can now save passwords and sign in to websites on users' behalf]]
+- `2026-12-25` [[2026-12-25-bbva-will-bar-customers-from-handing-bank-passwords-to-ai-ag|BBVA will bar customers from handing bank passwords to AI agents as Claude's saved-logins beta spreads]]
+- `2026-12-25` [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a|Amazon reportedly in talks to let OpenAI and Meta shopping agents onto its marketplace]]
+- `2026-12-25` [[2026-12-25-amazon-in-talks-to-let-openai-and-meta-shopping-agents-into|Amazon in talks to let OpenAI and Meta shopping agents into its store after a year of blocking outside bots]]
+- `2026-12-25` [[2026-12-25-2026-was-the-year-of-ai-pace-quitting-as-at-least-16-researc|2026 was the year of AI “pace-quitting” as at least 16 researchers left frontier labs over the speed of development]]
+- `2026-12-25` [[2026-12-25-2026-was-the-year-ai-pace-quitting-became-a-thing|2026 was the year AI "pace-quitting" became a thing]]
+- `2026-12-24` [[2026-12-24-wsj-year-in-review-how-2026-became-the-year-of-ai-discomfort|WSJ year-in-review: how 2026 became "the year of AI discomfort"]]
+- `2026-12-24` [[2026-12-24-things-to-do-app-adds-mcp-servers-so-chatgpt-claude-and-othe|Things to-do app adds MCP servers so ChatGPT, Claude and other agents can manage tasks]]
+- `2026-12-24` [[2026-12-24-things-opens-to-chatgpt-and-claude-through-mcp-as-baidu-s-du|Things opens to ChatGPT and Claude through MCP as Baidu's DuMate agent platform passes 7,000 businesses]]
+- `2026-12-24` [[2026-12-24-techcrunch-essay-why-tech-made-us-feel-insane-this-year|TechCrunch essay: why tech made us feel insane this year]]
+- `2026-12-24` [[2026-12-24-openai-job-post-reveals-plans-for-an-ai-transformation-acade|OpenAI job post reveals plans for an "AI Transformation Academy"]]
+- `2026-12-24` [[2026-12-24-nvidia-rises-on-report-that-spacex-could-buy-about-250-billi|Nvidia rises on report that SpaceX could buy about $250 billion of its chips in 2027]]
+- `2026-12-24` [[2026-12-24-bytedance-s-former-ai-head-wu-yonghui-is-leaving-the-company|ByteDance's former AI head Wu Yonghui is leaving the company]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-meta-staff-flagged-that-ai-answers-divert|Unredacted filing: Meta staff flagged that AI answers divert traffic from publishers]]
+- `2026-12-23` [[2026-12-23-sec-staff-pressed-anthropic-to-adopt-super-intelligence-word|SEC staff pressed Anthropic to adopt “super intelligence” wording in its IPO prospectus]]
 - `2026-12-23` [[2026-12-23-sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigmen|SAP enters exclusive talks to buy AI planning startup Pigment for about $3 billion]]
 - `2026-12-23` [[2026-12-23-s-p-cuts-nvidia-s-credit-rating-as-huang-names-an-emergency|S&P cuts Nvidia's credit rating as Huang names an emergency succession team; SpaceX reportedly plans $250B of 2027 chip purchases]]
 - `2026-12-23` [[2026-12-23-s-p-cuts-nvidia-to-aa-as-huang-unveils-an-interim-chief-oper|S&P cuts Nvidia to AA- as Huang unveils an “interim chief operating team” and a rent-not-sell chip plan]]
+- `2026-12-23` [[2026-12-23-report-spacex-lines-up-roughly-250b-of-nvidia-chips-for-2027|Report: SpaceX lines up roughly $250B of Nvidia chips for 2027 at preferential pricing]]
+- `2026-12-23` [[2026-12-23-palo-alto-networks-to-acquire-terra-security-to-counter-ai-d|Palo Alto Networks to acquire Terra Security to counter AI-driven attacks]]
+- `2026-12-23` [[2026-12-23-palo-alto-networks-to-acquire-terra-security-for-ai-driven-p|Palo Alto Networks to acquire Terra Security for AI-driven penetration testing]]
 - `2026-12-23` [[2026-12-23-oracle-reportedly-weighs-cutting-more-than-41-000-jobs-as-it|Oracle reportedly weighs cutting more than 41,000 jobs as it pours money into AI]]
+- `2026-12-23` [[2026-12-23-cloudflare-reports-a-3-000-jump-in-incident-response-calls-a|Cloudflare reports a 3,000% jump in incident-response calls as AI-driven hacking accelerates]]
+- `2026-12-23` [[2026-12-23-cloudflare-reports-a-3-000-jump-in-emergency-cyberattack-cal|Cloudflare reports a 3,000% jump in emergency cyberattack calls as AI hacking takes off]]
 - `2026-12-23` [[2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors|AI took 71% of 2026's disclosed venture dollars as investors chase the next trillion-dollar startup]]
 - `2026-12-22` [[2026-12-22-spacex-becomes-nvidia-s-biggest-customer-as-ratings-agencies|SpaceX becomes Nvidia's biggest customer as ratings agencies split over its $44 billion chip financing]]
 - `2026-12-22` [[2026-12-22-s-p-downgrades-nvidia-to-aa-as-chip-stocks-slide-on-export-b|S&P downgrades Nvidia to AA- as chip stocks slide on export-bill fallout]]

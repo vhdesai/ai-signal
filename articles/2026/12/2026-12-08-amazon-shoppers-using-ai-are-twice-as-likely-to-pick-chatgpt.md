@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-11-06-amazon-lets-shoppers-text-alexa-to-search-compare-and-buy
 - 2026-11-13-agents-get-wallets-and-phones-chatgpt-can-buy-for-you-gemini
 - 2026-05-28-meta-and-amazon-move-to-monetize-ai-assistants-more-directly
+- 2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a
 embedding_id: 2026-12-08-amazon-shoppers-using-ai-are-twice-as-likely-to-pick-chatgpt
 event_name: ''
 ---
@@ -40,5 +41,5 @@ Amazon shoppers who use AI tools are about twice as likely to use OpenAI’s Cha
 
 **Entities:** [[Amazon]] · [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd]] · [[2026-11-06-amazon-lets-shoppers-text-alexa-to-search-compare-and-buy]] · [[2026-11-13-agents-get-wallets-and-phones-chatgpt-can-buy-for-you-gemini]] · [[2026-05-28-meta-and-amazon-move-to-monetize-ai-assistants-more-directly]]
+**Related:** [[2026-05-15-amazon-rolled-out-a-new-ai-powered-shopping-assistant-embedd]] · [[2026-11-06-amazon-lets-shoppers-text-alexa-to-search-compare-and-buy]] · [[2026-11-13-agents-get-wallets-and-phones-chatgpt-can-buy-for-you-gemini]] · [[2026-05-28-meta-and-amazon-move-to-monetize-ai-assistants-more-directly]] · [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a]]
 <!-- graph:end -->

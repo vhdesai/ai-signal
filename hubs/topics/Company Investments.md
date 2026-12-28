@@ -1,14 +1,24 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1660
+member_count: 1670
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1660 connected article(s).
+> Auto-generated topic hub. 1670 connected article(s).
 
+- `2026-12-26` [[2026-12-26-softbank-s-500b-ohio-campus-faces-a-financing-test-after-the|SoftBank's $500B Ohio campus faces a financing test after the SB Energy IPO pause]]
+- `2026-12-26` [[2026-12-26-softbank-s-500-billion-ohio-campus-faces-a-financing-test-as|SoftBank's $500 billion Ohio campus faces a financing test as outgoing officials rush data-center approvals]]
+- `2026-12-26` [[2026-12-26-ai-drove-a-record-410-billion-in-venture-mega-rounds-in-2026|AI drove a record $410 billion in venture mega-rounds in 2026 as Japan picks Sakana AI for up to ¥22 billion]]
+- `2026-12-25` [[2026-12-25-softbank-pauses-the-ipo-of-sb-energy-the-builder-of-openai-s|SoftBank pauses the IPO of SB Energy, the builder of OpenAI's $500 billion Ohio data-center campus]]
+- `2026-12-25` [[2026-12-25-mit-and-microsoft-research-study-github-copilot-adoption-cut|MIT and Microsoft Research study: GitHub Copilot adoption cut entry-level developer hiring about 40%]]
+- `2026-12-25` [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow|India consults on mandatory pre-release safety tests for powerful AI models]]
+- `2026-12-23` [[2026-12-23-sec-staff-pressed-anthropic-to-use-the-white-house-s-super-i|SEC staff pressed Anthropic to use the White House's “super intelligence” wording in its IPO prospectus]]
+- `2026-12-23` [[2026-12-23-sec-staff-pressed-anthropic-to-adopt-super-intelligence-word|SEC staff pressed Anthropic to adopt “super intelligence” wording in its IPO prospectus]]
 - `2026-12-23` [[2026-12-23-sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigmen|SAP enters exclusive talks to buy AI planning startup Pigment for about $3 billion]]
+- `2026-12-23` [[2026-12-23-palo-alto-networks-to-acquire-terra-security-for-ai-driven-p|Palo Alto Networks to acquire Terra Security for AI-driven penetration testing]]
+- `2026-12-23` [[2026-12-23-openai-faces-at-least-90-billion-in-2027-compute-bills-as-re|OpenAI faces at least $90 billion in 2027 compute bills as revenue growth stalls ahead of a planned IPO]]
 - `2026-12-22` [[2026-12-22-openai-moves-chatgpt-for-financial-services-to-gpt-6-3-astra|OpenAI moves ChatGPT for Financial Services to GPT-6.3 Astra as Cognition puts Devin on iPhone and iPad]]
 - `2026-12-22` [[2026-12-22-openai-hires-more-senior-communications-staff-from-uber-ahea|OpenAI hires more senior communications staff from Uber ahead of a possible IPO]]
 - `2026-12-22` [[2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley|MIT's AI controller cuts electrolyzer wear by 60% as Berkeley's Projection Healing repairs radiation damage in neural nets]]

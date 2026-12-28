@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-09-25-openai-launches-mentalhealthbench-for-ai-mental-health-safet
 - 2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai
 - 2026-06-30-openai-introduces-genebench-pro-for-ai-agents-in-computation
-- 2026-07-29-rutgers-study-nearly-6-in-10-new-jersey-adults-want-ai-menta
+- 2026-12-25-new-agent-benchmarks-deepmind-s-multiverse-tops-out-at-70-an
 embedding_id: 2026-09-23-openai-publishes-mentalhealthbench-an-open-clinical-safety-b
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Co-authored with more than 80 licensed psychologists and psychiatrists across 22
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-23-openai-publishes-mentalhealthbench-for-evaluating-ai-in-ment]] · [[2026-09-25-openai-launches-mentalhealthbench-for-ai-mental-health-safet]] · [[2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai]] · [[2026-06-30-openai-introduces-genebench-pro-for-ai-agents-in-computation]] · [[2026-07-29-rutgers-study-nearly-6-in-10-new-jersey-adults-want-ai-menta]]
+**Related:** [[2026-09-23-openai-publishes-mentalhealthbench-for-evaluating-ai-in-ment]] · [[2026-09-25-openai-launches-mentalhealthbench-for-ai-mental-health-safet]] · [[2026-05-07-meta-ai-releases-neuralbench-largest-open-benchmark-for-brai]] · [[2026-06-30-openai-introduces-genebench-pro-for-ai-agents-in-computation]] · [[2026-12-25-new-agent-benchmarks-deepmind-s-multiverse-tops-out-at-70-an]]
 <!-- graph:end -->

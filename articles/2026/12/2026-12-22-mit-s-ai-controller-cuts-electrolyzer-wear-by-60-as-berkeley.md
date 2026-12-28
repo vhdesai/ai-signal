@@ -33,6 +33,7 @@ related_article_ids:
 - 2026-12-22-mit-uses-reinforcement-learning-to-cut-green-hydrogen-electr
 - 2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai
 - 2026-12-22-berkeley-projection-healing-lets-neural-networks-repair-radi
+- 2026-12-24-reinforcement-learning-controller-paired-with-a-physics-info
 embedding_id: 2026-12-22-mit-s-ai-controller-cuts-electrolyzer-wear-by-60-as-berkeley
 event_name: ''
 ---
@@ -46,5 +47,5 @@ MIT engineers built an AI controller that schedules a hydrogen electrolyzer arou
 
 **Entities:** [[Amazon]] · [[Anthropic]] · [[Intel]] · [[Meta]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-22-mit-ai-controller-cuts-wear-on-green-hydrogen-electrolyzers]] · [[2026-12-22-mit-uses-reinforcement-learning-to-cut-green-hydrogen-electr]] · [[2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai]] · [[2026-12-22-berkeley-projection-healing-lets-neural-networks-repair-radi]]
+**Related:** [[2026-12-22-mit-ai-controller-cuts-wear-on-green-hydrogen-electrolyzers]] · [[2026-12-22-mit-uses-reinforcement-learning-to-cut-green-hydrogen-electr]] · [[2026-12-22-cornell-finds-minor-errors-such-as-broken-links-can-push-ai]] · [[2026-12-22-berkeley-projection-healing-lets-neural-networks-repair-radi]] · [[2026-12-24-reinforcement-learning-controller-paired-with-a-physics-info]]
 <!-- graph:end -->

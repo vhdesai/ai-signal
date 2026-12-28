@@ -29,6 +29,7 @@ related_article_ids:
 - 2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as
 - 2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr
 - 2026-05-13-cmu-and-mit-top-2026-u-s-ai-university-rankings-penn-launche
+- 2026-12-25-2026-was-the-year-ai-pace-quitting-became-a-thing
 embedding_id: 2026-12-18-at-least-211-top-academics-have-left-us-universities-for-ope
 event_name: ''
 ---
@@ -42,5 +43,5 @@ A San Francisco Standard investigation documents what one former college preside
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie]] · [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as]] · [[2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr]] · [[2026-05-13-cmu-and-mit-top-2026-u-s-ai-university-rankings-penn-launche]]
+**Related:** [[2026-12-17-sf-standard-at-least-211-top-academics-have-left-universitie]] · [[2026-12-17-at-least-211-leading-academics-have-left-for-ai-companies-as]] · [[2026-05-14-mit-reports-20-drop-in-incoming-graduate-students-amid-ai-dr]] · [[2026-05-13-cmu-and-mit-top-2026-u-s-ai-university-rankings-penn-launche]] · [[2026-12-25-2026-was-the-year-ai-pace-quitting-became-a-thing]]
 <!-- graph:end -->

@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-11-orcarouter-releases-orcacyber-zero-1-5-with-1m-token-context
 - 2026-08-14-z-ai-glm-5-3-all-gains-from-post-training-no-new-base
+- 2026-12-27-independent-developer-releases-superintelligence-1-a-72-9m-p
 embedding_id: 2026-10-11-orcarouter-releases-orcacyber-zero-1-5-with-1m-context
 event_name: ''
 ---
@@ -34,5 +35,5 @@ OrcaRouter released OrcaCyber Zero 1.5, a cybersecurity-focused model with a one
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-11-orcarouter-releases-orcacyber-zero-1-5-with-1m-token-context]] · [[2026-08-14-z-ai-glm-5-3-all-gains-from-post-training-no-new-base]]
+**Related:** [[2026-10-11-orcarouter-releases-orcacyber-zero-1-5-with-1m-token-context]] · [[2026-08-14-z-ai-glm-5-3-all-gains-from-post-training-no-new-base]] · [[2026-12-27-independent-developer-releases-superintelligence-1-a-72-9m-p]]
 <!-- graph:end -->

@@ -1,13 +1,21 @@
 ---
 type: entity-hub
 hub: Mistral
-member_count: 373
+member_count: 381
 ---
 
 # Mistral
 
-> Auto-generated entity hub. 373 connected article(s).
+> Auto-generated entity hub. 381 connected article(s).
 
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-princeton-led-study-tests-whether-16-llms-can-discover-the-p|Princeton-led study tests whether 16 LLMs can discover the physics of 22 made-up universes]]
+- `2026-12-26` [[2026-12-26-mistral-s-vibe-harness-update-lifts-its-small-models-11-poin|Mistral's Vibe harness update lifts its small models 11 points on a coding-agent index without new weights]]
+- `2026-12-26` [[2026-12-26-mistral-s-vibe-agent-harness-update-lifts-its-small-models-o|Mistral's Vibe agent-harness update lifts its small models on an independent coding-agent index without new weights]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul|Unredacted filing alleges Meta staff knew its AI answers pull traffic from publishers]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-report-anthropic-expects-self-improving-ai-as-early-as-mid-2|Report: Anthropic expects self-improving AI as early as mid-2027]]
 - `2026-12-22` [[2026-12-22-mistral-launches-an-open-science-team-as-berkeley-physicists|Mistral launches an open-science team as Berkeley physicists use Claude to halve a dark-matter detector's cost]]

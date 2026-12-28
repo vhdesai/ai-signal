@@ -29,9 +29,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-19-governancereported-proposalsaltman-outlines-competing-endgam
 - 2026-10-19-safety-governancealtman-outlines-three-possible-endgames-for
+- 2026-12-24-altman-proposes-a-federal-agency-that-could-cap-how-smart-ai
 - 2026-09-03-hot-altman-raises-the-stakes-on-government-scrutiny-of-front
-- 2026-07-28-sam-altman-says-he-is-ready-to-consider-pacing-ai-developmen
-- 2026-10-04-sam-altman-says-society-should-accept-some-ai-harms-to-prese
+- 2026-12-24-sam-altman-proposes-a-federal-agency-that-could-cap-frontier
 embedding_id: 2026-10-19-altman-outlines-competing-endgames-for-governing-frontier-ai
 event_name: ''
 ---
@@ -45,5 +45,5 @@ The Information reports that Sam Altman described three industry proposals for s
 
 **Entities:** [[Amazon]] · [[DeepSeek]] · [[Huawei]] · [[Microsoft]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-10-19-governancereported-proposalsaltman-outlines-competing-endgam]] · [[2026-10-19-safety-governancealtman-outlines-three-possible-endgames-for]] · [[2026-09-03-hot-altman-raises-the-stakes-on-government-scrutiny-of-front]] · [[2026-07-28-sam-altman-says-he-is-ready-to-consider-pacing-ai-developmen]] · [[2026-10-04-sam-altman-says-society-should-accept-some-ai-harms-to-prese]]
+**Related:** [[2026-10-19-governancereported-proposalsaltman-outlines-competing-endgam]] · [[2026-10-19-safety-governancealtman-outlines-three-possible-endgames-for]] · [[2026-12-24-altman-proposes-a-federal-agency-that-could-cap-how-smart-ai]] · [[2026-09-03-hot-altman-raises-the-stakes-on-government-scrutiny-of-front]] · [[2026-12-24-sam-altman-proposes-a-federal-agency-that-could-cap-frontier]]
 <!-- graph:end -->

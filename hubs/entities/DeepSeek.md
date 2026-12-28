@@ -1,13 +1,21 @@
 ---
 type: entity-hub
 hub: DeepSeek
-member_count: 718
+member_count: 726
 ---
 
 # DeepSeek
 
-> Auto-generated entity hub. 718 connected article(s).
+> Auto-generated entity hub. 726 connected article(s).
 
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-25` [[2026-12-25-omni-cowork-benchmark-frontier-agents-complete-only-4-of-rea|Omni-CoWork benchmark: frontier agents complete only 4% of real meeting-to-file editing tasks]]
+- `2026-12-25` [[2026-12-25-musk-says-a-grok-4-8-beta-on-a-1-8t-looped-model-is-coming-a|Musk says a Grok 4.8 beta on a 1.8T looped model is coming after Christmas as Ant opens its Agent-Venus models]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-24` [[2026-12-24-ant-group-s-inclusionai-releases-agent-venus-two-open-weight|Ant Group's inclusionAI releases Agent-Venus, two open-weight agent models for tools, browsers and desktops]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul|Unredacted filing alleges Meta staff knew its AI answers pull traffic from publishers]]
 - `2026-12-23` [[2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer|Nvidia modules turn up in Iranian drones as an unused Commerce blacklist and Alibaba's “L20D” filings expose enforcement gaps]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-new-cyberwarbench-finds-open-weight-models-can-breach-some-w|New CyberWarBench finds open-weight models can breach some web apps in under five minutes for less than 25 cents]]

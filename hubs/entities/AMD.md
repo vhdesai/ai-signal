@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: AMD
-member_count: 198
+member_count: 199
 ---
 
 # AMD
 
-> Auto-generated entity hub. 198 connected article(s).
+> Auto-generated entity hub. 199 connected article(s).
 
+- `2026-12-23` [[2026-12-23-china-weighs-broader-rare-earth-export-curbs-in-standoff-ove|China weighs broader rare-earth export curbs in standoff over US AI-chip bill]]
 - `2026-12-22` [[2026-12-22-s-p-downgrades-nvidia-to-aa-as-chip-stocks-slide-on-export-b|S&P downgrades Nvidia to AA- as chip stocks slide on export-bill fallout]]
 - `2026-12-22` [[2026-12-22-moonshot-s-kimi-k3-2-flash-targets-deepseek-on-price-and-chi|Moonshot's Kimi K3.2 Flash targets DeepSeek on price and Chinese chips as Reflection gates its 839B Beam 2.0 Base]]
 - `2026-12-22` [[2026-12-22-chip-stocks-slide-on-export-bill-risk-s-p-cuts-nvidia-to-aa|Chip stocks slide on export-bill risk; S&P cuts Nvidia to AA]]

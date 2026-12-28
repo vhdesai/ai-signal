@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: Nature
 url_original: https://www.nature.com/articles/d41586-026-04079-8
 url_canonical: https://www.nature.com/articles/d41586-026-04079-8
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-15_060300_Inbox_Daily AI News Digest - December
   15, 2026.md
 content_hash: 5463979768e8061537fdb53f701a11dd62df5dc87943d3e6702ba4cdddcdf517
@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut
 - 2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh
+- 2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy
 - 2026-05-22-openai-published-research-showing-that-one-of-its-ai-models
 embedding_id: 2026-12-14-nature-openai-s-maths-claims-stun-researchers-and-asks-wheth
 event_name: ''
@@ -38,5 +39,5 @@ A Nature news story describes researchers' reaction to OpenAI's latest papers, w
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]] · [[2026-05-22-openai-published-research-showing-that-one-of-its-ai-models]]
+**Related:** [[2026-10-06-openai-publishes-ai-generated-mathematics-for-external-scrut]] · [[2026-12-15-openai-claims-a-proof-of-beal-s-conjecture-as-nature-asks-wh]] · [[2026-12-27-openai-claims-its-ai-proved-the-full-birch-and-swinnerton-dy]] · [[2026-05-22-openai-published-research-showing-that-one-of-its-ai-models]]
 <!-- graph:end -->

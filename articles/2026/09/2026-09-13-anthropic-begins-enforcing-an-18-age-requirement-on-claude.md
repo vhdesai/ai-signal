@@ -45,8 +45,8 @@ related_article_ids:
 - 2026-09-17-anthropic-claude-is-taking-an-extraordinarily-active-role-in
 - 2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely
 - 2026-08-31-anthropic-forcibly-signs-out-claude-users-after-infostealer
+- 2026-12-25-claude-can-now-save-passwords-and-sign-in-to-websites-on-use
 - 2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us
-- 2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph
 embedding_id: 2026-09-13-anthropic-begins-enforcing-an-18-age-requirement-on-claude
 event_name: ''
 ---
@@ -60,5 +60,5 @@ Anthropic confirmed Claude is “only available to people over 18 years” and h
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Policy & Regulation]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-09-17-anthropic-claude-is-taking-an-extraordinarily-active-role-in]] · [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely]] · [[2026-08-31-anthropic-forcibly-signs-out-claude-users-after-infostealer]] · [[2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us]] · [[2026-12-08-anthropic-bans-using-claude-to-break-widely-used-cryptograph]]
+**Related:** [[2026-09-17-anthropic-claude-is-taking-an-extraordinarily-active-role-in]] · [[2026-12-08-anthropic-bars-claude-from-developing-new-attacks-on-widely]] · [[2026-08-31-anthropic-forcibly-signs-out-claude-users-after-infostealer]] · [[2026-12-25-claude-can-now-save-passwords-and-sign-in-to-websites-on-use]] · [[2026-12-08-anthropic-bans-using-claude-to-research-attacks-on-widely-us]]
 <!-- graph:end -->

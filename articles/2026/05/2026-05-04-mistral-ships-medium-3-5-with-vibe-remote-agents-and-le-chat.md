@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-05-10-mistral-medium-3-5-128b-enterprise-open-weight-model-with-re
 - 2026-05-09-mistral-released-medium-3-5-128b-dense-256k-context-window-7
 - 2026-05-02-mistral-has-shipped-medium-3-5-a-128-billion-parameter-dense
-- 2026-05-27-mistral-ships-medium-3-5-and-codestral-25-08-pushes-vibe-cod
+- 2026-12-26-mistral-s-vibe-agent-harness-update-lifts-its-small-models-o
 embedding_id: 2026-05-04-mistral-ships-medium-3-5-with-vibe-remote-agents-and-le-chat
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Mistral released Medium 3.5 — a 128B dense model with a 256k context window, 7
 
 **Entities:** [[Mistral]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-05-02-newmistral-ships-medium-3-5-with-vibe-remote-agents-and-le-c]] · [[2026-05-10-mistral-medium-3-5-128b-enterprise-open-weight-model-with-re]] · [[2026-05-09-mistral-released-medium-3-5-128b-dense-256k-context-window-7]] · [[2026-05-02-mistral-has-shipped-medium-3-5-a-128-billion-parameter-dense]] · [[2026-05-27-mistral-ships-medium-3-5-and-codestral-25-08-pushes-vibe-cod]]
+**Related:** [[2026-05-02-newmistral-ships-medium-3-5-with-vibe-remote-agents-and-le-c]] · [[2026-05-10-mistral-medium-3-5-128b-enterprise-open-weight-model-with-re]] · [[2026-05-09-mistral-released-medium-3-5-128b-dense-256k-context-window-7]] · [[2026-05-02-mistral-has-shipped-medium-3-5-a-128-billion-parameter-dense]] · [[2026-12-26-mistral-s-vibe-agent-harness-update-lifts-its-small-models-o]]
 <!-- graph:end -->

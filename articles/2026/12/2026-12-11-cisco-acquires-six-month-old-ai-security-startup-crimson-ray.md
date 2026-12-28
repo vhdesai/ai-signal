@@ -22,6 +22,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-31-tech-mahindra-and-cisco-partner-on-ai-driven-security-servic
 - 2026-07-31-nscale-acquires-anyscale-for-1-65b-to-own-more-of-the-ai-com
+- 2026-12-23-palo-alto-networks-to-acquire-terra-security-for-ai-driven-p
 embedding_id: 2026-12-11-cisco-acquires-six-month-old-ai-security-startup-crimson-ray
 event_name: ''
 ---
@@ -34,5 +35,5 @@ Cisco has acquired Crimson Ray, a six-month-old stealth AI security startup, in 
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-07-31-tech-mahindra-and-cisco-partner-on-ai-driven-security-servic]] · [[2026-07-31-nscale-acquires-anyscale-for-1-65b-to-own-more-of-the-ai-com]]
+**Related:** [[2026-07-31-tech-mahindra-and-cisco-partner-on-ai-driven-security-servic]] · [[2026-07-31-nscale-acquires-anyscale-for-1-65b-to-own-more-of-the-ai-com]] · [[2026-12-23-palo-alto-networks-to-acquire-terra-security-for-ai-driven-p]]
 <!-- graph:end -->

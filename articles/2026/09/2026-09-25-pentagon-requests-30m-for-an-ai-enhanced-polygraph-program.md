@@ -21,7 +21,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-25-pentagon-seeks-30m-for-an-ai-powered-lie-detector
 - 2026-09-14-defense-startup-shield-ai-in-talks-for-a-20b-valuation
-- 2026-07-11-of-the-pentagon-s-1-5-trillion-budget-request-for-next-year
+- 2026-12-23-microsoft-an-ai-agent-attack-campaign-against-financial-inst
 embedding_id: 2026-09-25-pentagon-requests-30m-for-an-ai-enhanced-polygraph-program
 event_name: ''
 ---
@@ -34,5 +34,5 @@ A Department of Defense budget request seeks $30.3M over five years for "Polygra
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-25-pentagon-seeks-30m-for-an-ai-powered-lie-detector]] · [[2026-09-14-defense-startup-shield-ai-in-talks-for-a-20b-valuation]] · [[2026-07-11-of-the-pentagon-s-1-5-trillion-budget-request-for-next-year]]
+**Related:** [[2026-09-25-pentagon-seeks-30m-for-an-ai-powered-lie-detector]] · [[2026-09-14-defense-startup-shield-ai-in-talks-for-a-20b-valuation]] · [[2026-12-23-microsoft-an-ai-agent-attack-campaign-against-financial-inst]]
 <!-- graph:end -->

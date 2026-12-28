@@ -23,9 +23,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-03-sensetime-ships-sensenova-6-8-flash-for-office-and-design-ag
 - 2026-12-11-sensetime-open-sources-sensenova-realita-real-time-interacti
+- 2026-12-23-sensetime-open-sources-sensenova-decision-4b-a-fast-decision
 - 2026-05-12-sensenova-u1-sensetime-s-neo-unify-native-multimodal-archite
 - 2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni
-- 2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into
 embedding_id: 2026-12-15-sensetime-releases-sensenova-6-9-flash-which-builds-3d-scene
 event_name: ''
 ---
@@ -38,5 +38,5 @@ SenseTime's new multimodal model works with Blender to build 3D scenes from text
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-03-sensetime-ships-sensenova-6-8-flash-for-office-and-design-ag]] · [[2026-12-11-sensetime-open-sources-sensenova-realita-real-time-interacti]] · [[2026-05-12-sensenova-u1-sensetime-s-neo-unify-native-multimodal-archite]] · [[2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni]] · [[2026-08-29-code-as-world-an-agentic-loop-that-rewrites-real-video-into]]
+**Related:** [[2026-11-03-sensetime-ships-sensenova-6-8-flash-for-office-and-design-ag]] · [[2026-12-11-sensetime-open-sources-sensenova-realita-real-time-interacti]] · [[2026-12-23-sensetime-open-sources-sensenova-decision-4b-a-fast-decision]] · [[2026-05-12-sensenova-u1-sensetime-s-neo-unify-native-multimodal-archite]] · [[2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni]]
 <!-- graph:end -->

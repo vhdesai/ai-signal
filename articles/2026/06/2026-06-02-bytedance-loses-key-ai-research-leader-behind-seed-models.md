@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-08-bytedance-ceo-liang-rubo-takes-direct-control-of-seed-model
 - 2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a
+- 2026-12-24-bytedance-s-former-ai-head-wu-yonghui-is-leaving-the-company
 - 2026-05-26-bytedance-offers-core-ai-team-special-equity-to-fend-off-poa
 - 2026-08-05-bytedance-founder-rules-out-distillation-on-ai-models
 embedding_id: 2026-06-02-bytedance-loses-key-ai-research-leader-behind-seed-models
@@ -38,5 +39,5 @@ The South China Morning Post reported that ByteDance has lost a key AI research 
 
 **Entities:** [[ByteDance]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-08-bytedance-ceo-liang-rubo-takes-direct-control-of-seed-model]] · [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a]] · [[2026-05-26-bytedance-offers-core-ai-team-special-equity-to-fend-off-poa]] · [[2026-08-05-bytedance-founder-rules-out-distillation-on-ai-models]]
+**Related:** [[2026-12-08-bytedance-ceo-liang-rubo-takes-direct-control-of-seed-model]] · [[2026-12-08-bytedance-s-ceo-takes-direct-control-of-its-ai-division-as-a]] · [[2026-12-24-bytedance-s-former-ai-head-wu-yonghui-is-leaving-the-company]] · [[2026-05-26-bytedance-offers-core-ai-team-special-equity-to-fend-off-poa]] · [[2026-08-05-bytedance-founder-rules-out-distillation-on-ai-models]]
 <!-- graph:end -->

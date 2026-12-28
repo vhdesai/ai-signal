@@ -25,7 +25,7 @@ related_article_ids:
 - 2026-05-12-isomorphic-labs-raises-2-1b-series-b-led-by-thrive-capital
 - 2026-10-31-drug-discovery-becomes-a-frontier-lab-growth-story-for-anthr
 - 2026-10-31-isomorphic-labs-pushes-ai-first-drug-discovery-toward-cancer
-- 2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe
+- 2026-12-23-agent-teams-beat-solo-agents-google-s-nmr-system-solves-19-o
 embedding_id: 2026-12-10-latent-labs-unveils-latent-x3-antibody-design-model-and-sign
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Latent Labs, the London- and San Francisco-based startup founded by former Googl
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-10-latent-labs-unveils-a-new-drug-design-model-and-signs-abbvie]] · [[2026-05-12-isomorphic-labs-raises-2-1b-series-b-led-by-thrive-capital]] · [[2026-10-31-drug-discovery-becomes-a-frontier-lab-growth-story-for-anthr]] · [[2026-10-31-isomorphic-labs-pushes-ai-first-drug-discovery-toward-cancer]] · [[2026-04-12-researchers-from-mit-nvidia-and-zhejiang-university-publishe]]
+**Related:** [[2026-12-10-latent-labs-unveils-a-new-drug-design-model-and-signs-abbvie]] · [[2026-05-12-isomorphic-labs-raises-2-1b-series-b-led-by-thrive-capital]] · [[2026-10-31-drug-discovery-becomes-a-frontier-lab-growth-story-for-anthr]] · [[2026-10-31-isomorphic-labs-pushes-ai-first-drug-discovery-toward-cancer]] · [[2026-12-23-agent-teams-beat-solo-agents-google-s-nmr-system-solves-19-o]]
 <!-- graph:end -->

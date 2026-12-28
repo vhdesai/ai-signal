@@ -20,11 +20,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-24-things-to-do-app-adds-mcp-servers-so-chatgpt-claude-and-othe
 - 2026-05-26-replit-expands-agent-workspaces-for-enterprise-teams
 - 2026-07-08-slack-s-slackbot-can-now-pull-your-crm-data-generate-charts
 - 2026-09-15-meta-ships-whatsapp-business-mcp-server-claude-cursor-codex
 - 2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory
-- 2026-05-26-replit-databricks-lakebase-launch-partner-vibe-code-apps-ins
 embedding_id: 2026-08-21-replit-ships-an-mcp-server-for-managing-apps-from-chatgpt-cl
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Replit released an MCP server that lets users create, inspect, update and publis
 ## Connections
 
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-26-replit-expands-agent-workspaces-for-enterprise-teams]] · [[2026-07-08-slack-s-slackbot-can-now-pull-your-crm-data-generate-charts]] · [[2026-09-15-meta-ships-whatsapp-business-mcp-server-claude-cursor-codex]] · [[2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory]] · [[2026-05-26-replit-databricks-lakebase-launch-partner-vibe-code-apps-ins]]
+**Related:** [[2026-12-24-things-to-do-app-adds-mcp-servers-so-chatgpt-claude-and-othe]] · [[2026-05-26-replit-expands-agent-workspaces-for-enterprise-teams]] · [[2026-07-08-slack-s-slackbot-can-now-pull-your-crm-data-generate-charts]] · [[2026-09-15-meta-ships-whatsapp-business-mcp-server-claude-cursor-codex]] · [[2026-12-09-microsoft-adds-mcp-apps-and-generally-available-agent-memory]]
 <!-- graph:end -->

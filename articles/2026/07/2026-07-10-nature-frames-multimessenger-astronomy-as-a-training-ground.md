@@ -5,7 +5,7 @@ date: '2026-07-10'
 source: Nature Astronomy
 url_original: https://www.nature.com/articles/s41550-026-02910-w
 url_canonical: https://www.nature.com/articles/s41550-026-02910-w
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-07-10_082135_Inbox_Fw Daily AI News Digest - July
   10, 2026.md
 content_hash: c621700035ac3c648f2f5eea40edfa7e78f7b113af8c78ce62256c889dcba7a9

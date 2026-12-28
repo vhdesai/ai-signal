@@ -21,9 +21,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-10-27-bank-of-america-warns-customers-not-to-share-credentials-wit
 - 2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris
+- 2026-12-25-bbva-will-bar-customers-from-handing-bank-passwords-to-ai-ag
 - 2026-10-22-1password-launches-delegated-agent-login-without-exposing-us
 - 2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial
-- 2026-11-16-banks-race-to-keep-up-as-ai-agents-use-credit-cards-and-the
 embedding_id: 2026-10-27-bank-of-america-warns-customers-against-giving-ai-assistants
 event_name: ''
 ---
@@ -36,5 +36,5 @@ TechCrunch reports Bank of America publicly reminded customers not to share cred
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-27-bank-of-america-warns-customers-not-to-share-credentials-wit]] · [[2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris]] · [[2026-10-22-1password-launches-delegated-agent-login-without-exposing-us]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]] · [[2026-11-16-banks-race-to-keep-up-as-ai-agents-use-credit-cards-and-the]]
+**Related:** [[2026-10-27-bank-of-america-warns-customers-not-to-share-credentials-wit]] · [[2026-09-22-banks-warn-ai-shopping-bots-raise-scam-fraud-and-privacy-ris]] · [[2026-12-25-bbva-will-bar-customers-from-handing-bank-passwords-to-ai-ag]] · [[2026-10-22-1password-launches-delegated-agent-login-without-exposing-us]] · [[2026-06-12-u-s-bank-regulators-ramp-up-scrutiny-of-ai-use-at-financial]]
 <!-- graph:end -->

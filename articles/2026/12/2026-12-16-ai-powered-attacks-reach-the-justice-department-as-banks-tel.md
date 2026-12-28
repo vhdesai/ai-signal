@@ -24,9 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew
+- 2026-12-27-ai-assisted-hack-breaches-settlement-accounts-at-more-than-5
 - 2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency
 - 2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h
-- 2026-12-23-ai-powered-hacking-becomes-wall-street-s-top-2027-fear-as-ka
+- 2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-more-than
 embedding_id: 2026-12-16-ai-powered-attacks-reach-the-justice-department-as-banks-tel
 event_name: ''
 ---
@@ -40,5 +41,5 @@ The Justice Department confirmed a breach of a legacy system that was being deco
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h]] · [[2026-12-23-ai-powered-hacking-becomes-wall-street-s-top-2027-fear-as-ka]]
+**Related:** [[2026-12-05-fbi-and-cisa-warn-that-attackers-are-using-agentic-ai-framew]] · [[2026-12-27-ai-assisted-hack-breaches-settlement-accounts-at-more-than-5]] · [[2026-12-13-ai-cyberattack-wave-escalates-maryland-declares-an-emergency]] · [[2026-12-18-ai-driven-attacks-hit-unemployment-systems-in-17-states-as-h]] · [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-more-than]]
 <!-- graph:end -->

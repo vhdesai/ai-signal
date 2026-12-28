@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-18-mathematicians-push-back-on-anthropic-s-levent-alp-ge-who-bl
+- 2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r
 - 2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec
 - 2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res
-- 2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-assisted
 embedding_id: 2026-12-18-anthropic-mathematician-levent-alp-ge-apologizes-to-mathemat
 event_name: ''
 ---
@@ -39,5 +39,5 @@ After two petitions accused Anthropic of condoning “anti-scientific behavior,�
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-18-mathematicians-push-back-on-anthropic-s-levent-alp-ge-who-bl]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res]] · [[2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-assisted]]
+**Related:** [[2026-12-18-mathematicians-push-back-on-anthropic-s-levent-alp-ge-who-bl]] · [[2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r]] · [[2026-11-20-an-anthropic-mathematician-posts-a-claude-assisted-lean-chec]] · [[2026-12-09-mathematicians-criticize-anthropic-s-claude-cryptography-res]]
 <!-- graph:end -->

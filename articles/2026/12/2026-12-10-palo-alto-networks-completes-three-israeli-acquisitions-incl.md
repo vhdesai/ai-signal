@@ -21,11 +21,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-palo-alto-networks-to-acquire-terra-security-to-counter-ai-d
+- 2026-12-23-palo-alto-networks-to-acquire-terra-security-for-ai-driven-p
 - 2026-11-04-agent-security-consolidates-palo-alto-networks-in-talks-to-b
 - 2026-09-22-palo-alto-networks-launches-unit-42-continuous-frontier-ai-d
 - 2026-11-19-palo-alto-networks-buys-applied-compute-for-4-5-billion-as-s
-- 2026-09-02-palo-alto-networks-paid-500-million-for-thrive-backed-consol
-- 2026-11-23-crowdstrike-to-buy-zscaler-for-43-9-billion-in-all-stock-dea
 embedding_id: 2026-12-10-palo-alto-networks-completes-three-israeli-acquisitions-incl
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Palo Alto Networks has completed its purchases of AI security startup Beacon, cl
 ## Connections
 
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-11-04-agent-security-consolidates-palo-alto-networks-in-talks-to-b]] · [[2026-09-22-palo-alto-networks-launches-unit-42-continuous-frontier-ai-d]] · [[2026-11-19-palo-alto-networks-buys-applied-compute-for-4-5-billion-as-s]] · [[2026-09-02-palo-alto-networks-paid-500-million-for-thrive-backed-consol]] · [[2026-11-23-crowdstrike-to-buy-zscaler-for-43-9-billion-in-all-stock-dea]]
+**Related:** [[2026-12-23-palo-alto-networks-to-acquire-terra-security-to-counter-ai-d]] · [[2026-12-23-palo-alto-networks-to-acquire-terra-security-for-ai-driven-p]] · [[2026-11-04-agent-security-consolidates-palo-alto-networks-in-talks-to-b]] · [[2026-09-22-palo-alto-networks-launches-unit-42-continuous-frontier-ai-d]] · [[2026-11-19-palo-alto-networks-buys-applied-compute-for-4-5-billion-as-s]]
 <!-- graph:end -->

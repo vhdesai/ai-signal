@@ -22,10 +22,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-11-sensetime-open-sources-sensenova-realita-real-time-interacti
+- 2026-12-23-sensetime-open-sources-sensenova-decision-4b-a-fast-decision
 - 2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni
 - 2026-05-14-arxiv-senses-wide-shut-representation-action-gap-in-omnimoda
 - 2026-12-13-open-model-roundup-aleph-alpha-mistral-and-sensetime-ship-ne
-- 2026-07-07-nvidia-releases-audex-a-unified-audio-text-llm-30b-moe
 embedding_id: 2026-05-12-sensenova-u1-sensetime-s-neo-unify-native-multimodal-archite
 event_name: ''
 ---
@@ -38,5 +38,5 @@ SenseTime and Light-AI released SenseNova-U1, a natively unified multimodal mode
 ## Connections
 
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-11-sensetime-open-sources-sensenova-realita-real-time-interacti]] · [[2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni]] · [[2026-05-14-arxiv-senses-wide-shut-representation-action-gap-in-omnimoda]] · [[2026-12-13-open-model-roundup-aleph-alpha-mistral-and-sensetime-ship-ne]] · [[2026-07-07-nvidia-releases-audex-a-unified-audio-text-llm-30b-moe]]
+**Related:** [[2026-12-11-sensetime-open-sources-sensenova-realita-real-time-interacti]] · [[2026-12-23-sensetime-open-sources-sensenova-decision-4b-a-fast-decision]] · [[2026-05-23-sensetime-the-us-sanctioned-hong-kong-ai-firm-is-repositioni]] · [[2026-05-14-arxiv-senses-wide-shut-representation-action-gap-in-omnimoda]] · [[2026-12-13-open-model-roundup-aleph-alpha-mistral-and-sensetime-ship-ne]]
 <!-- graph:end -->

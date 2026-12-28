@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight
 - 2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen
 - 2026-10-11-policy-openai-anthropic-ai-s-quiet-safety-gatekeepers-are-st
-- 2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe
+- 2026-12-23-follow-up-new-detail-on-metr-s-audit-of-anthropic-s-agent-ov
 embedding_id: 2026-12-04-frontier-labs-face-oversight-pressure-eu-readies-ai-act-prob
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The European Commission plans to open formal AI Act proceedings against OpenAI a
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-04-eu-readies-formal-ai-act-probes-of-openai-and-anthropic-over]] · [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-10-11-policy-openai-anthropic-ai-s-quiet-safety-gatekeepers-are-st]] · [[2026-09-14-anthropic-openai-and-google-discussed-creating-a-new-ai-safe]]
+**Related:** [[2026-12-04-eu-readies-formal-ai-act-probes-of-openai-and-anthropic-over]] · [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-09-27-openai-and-anthropic-are-reviewing-tens-of-thousands-of-agen]] · [[2026-10-11-policy-openai-anthropic-ai-s-quiet-safety-gatekeepers-are-st]] · [[2026-12-23-follow-up-new-detail-on-metr-s-audit-of-anthropic-s-agent-ov]]
 <!-- graph:end -->

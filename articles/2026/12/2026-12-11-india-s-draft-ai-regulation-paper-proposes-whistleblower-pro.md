@@ -20,10 +20,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow
 - 2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove
+- 2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt
 - 2026-04-10-the-eu-ai-act-is-transitioning-from-draft-to-enforcement-pos
-- 2026-11-10-australia-plans-an-ai-safety-regulator-and-mandatory-protect
-- 2026-06-08-eu-publishes-draft-guidelines-on-high-risk-ai-under-the-ai-a
 embedding_id: 2026-12-11-india-s-draft-ai-regulation-paper-proposes-whistleblower-pro
 event_name: ''
 ---
@@ -36,5 +36,5 @@ India’s draft consultation paper on regulating AI, a 26-page Ministry of Elect
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove]] · [[2026-04-10-the-eu-ai-act-is-transitioning-from-draft-to-enforcement-pos]] · [[2026-11-10-australia-plans-an-ai-safety-regulator-and-mandatory-protect]] · [[2026-06-08-eu-publishes-draft-guidelines-on-high-risk-ai-under-the-ai-a]]
+**Related:** [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow]] · [[2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove]] · [[2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt]] · [[2026-04-10-the-eu-ai-act-is-transitioning-from-draft-to-enforcement-pos]]
 <!-- graph:end -->

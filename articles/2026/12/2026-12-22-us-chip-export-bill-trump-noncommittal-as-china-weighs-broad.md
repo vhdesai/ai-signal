@@ -22,9 +22,11 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-23-china-weighs-broader-rare-earth-export-curbs-in-standoff-ove
+- 2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th
+- 2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin
 - 2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a
-- 2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill
-- 2026-12-23-trump-is-undecided-on-the-unanimous-chip-export-bill-and-war
+- 2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz
 embedding_id: 2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad
 event_name: ''
 ---
@@ -37,5 +39,5 @@ The bill, which passed the House 331-0 on Dec 21 after Senate unanimous consent,
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a]] · [[2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill]] · [[2026-12-23-trump-is-undecided-on-the-unanimous-chip-export-bill-and-war]]
+**Related:** [[2026-12-23-china-weighs-broader-rare-earth-export-curbs-in-standoff-ove]] · [[2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th]] · [[2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin]] · [[2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a]] · [[2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz]]
 <!-- graph:end -->

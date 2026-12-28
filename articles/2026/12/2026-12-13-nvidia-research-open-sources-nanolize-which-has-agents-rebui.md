@@ -24,6 +24,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-13-nvidia-s-nanolize-has-coding-agents-rebuild-bloated-codebase
 - 2026-09-26-nvidia-s-sol-pi-cuts-coding-agent-token-usage-by-49-via-harn
+- 2026-12-26-agents-clone-audacity-and-zotero-without-source-code-in-prog
 - 2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus
 embedding_id: 2026-12-13-nvidia-research-open-sources-nanolize-which-has-agents-rebui
 event_name: ''
@@ -38,5 +39,5 @@ Nvidia Research released nanolize, an Apache 2.0 harness in which a coding agent
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-13-nvidia-s-nanolize-has-coding-agents-rebuild-bloated-codebase]] · [[2026-09-26-nvidia-s-sol-pi-cuts-coding-agent-token-usage-by-49-via-harn]] · [[2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus]]
+**Related:** [[2026-12-13-nvidia-s-nanolize-has-coding-agents-rebuild-bloated-codebase]] · [[2026-09-26-nvidia-s-sol-pi-cuts-coding-agent-token-usage-by-49-via-harn]] · [[2026-12-26-agents-clone-audacity-and-zotero-without-source-code-in-prog]] · [[2026-07-01-nvidia-releases-nemotron-labs-twotower-an-open-weight-diffus]]
 <!-- graph:end -->

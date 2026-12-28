@@ -26,7 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-28-sap-pins-future-on-business-ai-platform-after-strong-q2-clou
 - 2026-10-11-amazon-reportedly-discusses-a-roughly-7b-decart-acquisition
-- 2026-05-13-sap-launches-single-enterprise-ai-platform-deepens-ties-with
+- 2026-12-24-cios-expect-ai-spending-growth-to-accelerate-to-23-in-2027-a
 embedding_id: 2026-12-23-sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigmen
 event_name: ''
 ---
@@ -40,5 +40,5 @@ SAP is in exclusive talks to acquire Pigment, a Paris-based planning software ma
 
 **Entities:** [[Anthropic]] · [[SAP]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]] · [[Company Investments]]
-**Related:** [[2026-07-28-sap-pins-future-on-business-ai-platform-after-strong-q2-clou]] · [[2026-10-11-amazon-reportedly-discusses-a-roughly-7b-decart-acquisition]] · [[2026-05-13-sap-launches-single-enterprise-ai-platform-deepens-ties-with]]
+**Related:** [[2026-07-28-sap-pins-future-on-business-ai-platform-after-strong-q2-clou]] · [[2026-10-11-amazon-reportedly-discusses-a-roughly-7b-decart-acquisition]] · [[2026-12-24-cios-expect-ai-spending-growth-to-accelerate-to-23-in-2027-a]]
 <!-- graph:end -->

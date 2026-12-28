@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-12-10-sakana-ai-open-sources-autosim-agents-that-write-readable-ph
 - 2026-07-26-sakana-ai-releases-fugu-cyber-orchestration-model
 - 2026-06-23-sakana-ai-launches-fugu-multi-agent-orchestration-system
+- 2026-12-25-japan-selects-sakana-ai-for-up-to-22-billion-in-state-r-d-fu
 - 2026-12-10-sakana-ai-s-open-source-autosim-has-coding-agents-write-read
-- 2026-10-10-sakana-ai-reports-llm-peer-review-system-that-catches-73-of
 embedding_id: 2026-07-05-sakana-ai-launches-sakana-translate-a-namazu-powered-ja-en-z
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Sakana AI released Sakana Translate, a Japanese–English–Chinese translation 
 ## Connections
 
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-12-10-sakana-ai-open-sources-autosim-agents-that-write-readable-ph]] · [[2026-07-26-sakana-ai-releases-fugu-cyber-orchestration-model]] · [[2026-06-23-sakana-ai-launches-fugu-multi-agent-orchestration-system]] · [[2026-12-10-sakana-ai-s-open-source-autosim-has-coding-agents-write-read]] · [[2026-10-10-sakana-ai-reports-llm-peer-review-system-that-catches-73-of]]
+**Related:** [[2026-12-10-sakana-ai-open-sources-autosim-agents-that-write-readable-ph]] · [[2026-07-26-sakana-ai-releases-fugu-cyber-orchestration-model]] · [[2026-06-23-sakana-ai-launches-fugu-multi-agent-orchestration-system]] · [[2026-12-25-japan-selects-sakana-ai-for-up-to-22-billion-in-state-r-d-fu]] · [[2026-12-10-sakana-ai-s-open-source-autosim-has-coding-agents-write-read]]
 <!-- graph:end -->

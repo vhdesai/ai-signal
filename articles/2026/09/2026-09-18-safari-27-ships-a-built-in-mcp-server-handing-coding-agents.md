@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-09-18-safari-27-ships-an-apple-built-mcp-server-handing-coding-age
 - 2026-09-17-safari-27-ships-a-native-mcp-server-letting-coding-agents-dr
 - 2026-07-07-anthropic-expands-claude-cowork-to-iphone-and-the-web
-- 2026-05-23-chrome-devtools-mcp-gives-ai-agents-direct-access-to-browser
+- 2026-12-24-things-to-do-app-adds-mcp-servers-so-chatgpt-claude-and-othe
 embedding_id: 2026-09-18-safari-27-ships-a-built-in-mcp-server-handing-coding-agents
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Apple's Safari 27.0 includes a Model Context Protocol server built into the safa
 
 **Entities:** [[Apple]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-18-safari-27-ships-an-apple-built-mcp-server-that-lets-coding-a]] · [[2026-09-18-safari-27-ships-an-apple-built-mcp-server-handing-coding-age]] · [[2026-09-17-safari-27-ships-a-native-mcp-server-letting-coding-agents-dr]] · [[2026-07-07-anthropic-expands-claude-cowork-to-iphone-and-the-web]] · [[2026-05-23-chrome-devtools-mcp-gives-ai-agents-direct-access-to-browser]]
+**Related:** [[2026-09-18-safari-27-ships-an-apple-built-mcp-server-that-lets-coding-a]] · [[2026-09-18-safari-27-ships-an-apple-built-mcp-server-handing-coding-age]] · [[2026-09-17-safari-27-ships-a-native-mcp-server-letting-coding-agents-dr]] · [[2026-07-07-anthropic-expands-claude-cowork-to-iphone-and-the-web]] · [[2026-12-24-things-to-do-app-adds-mcp-servers-so-chatgpt-claude-and-othe]]
 <!-- graph:end -->

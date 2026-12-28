@@ -26,6 +26,7 @@ related_article_ids:
 - 2026-11-02-qwengpu-builds-a-working-gpu-into-qwen3-5-2b-s-weights-that
 - 2026-05-17-an-open-source-project-called-orthrus-qwen3-claims-up-to-7-8
 - 2026-08-23-27b-open-model-reverse-engineered-a-licensed-app-in-30-minut
+- 2026-12-26-agents-clone-audacity-and-zotero-without-source-code-in-prog
 - 2026-05-23-the-alibaba-qwen-team-released-qwen3-7-max-a-proprietary-mod
 embedding_id: 2026-11-02-an-independent-developer-released-qwengpu-mit-license-which
 event_name: ''
@@ -40,5 +41,5 @@ An independent developer released qwenGPU (MIT license), which adds 45 compiler-
 
 **Entities:** [[Tesla]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-02-qwengpu-builds-a-working-gpu-into-qwen3-5-2b-s-weights-that]] · [[2026-05-17-an-open-source-project-called-orthrus-qwen3-claims-up-to-7-8]] · [[2026-08-23-27b-open-model-reverse-engineered-a-licensed-app-in-30-minut]] · [[2026-05-23-the-alibaba-qwen-team-released-qwen3-7-max-a-proprietary-mod]]
+**Related:** [[2026-11-02-qwengpu-builds-a-working-gpu-into-qwen3-5-2b-s-weights-that]] · [[2026-05-17-an-open-source-project-called-orthrus-qwen3-claims-up-to-7-8]] · [[2026-08-23-27b-open-model-reverse-engineered-a-licensed-app-in-30-minut]] · [[2026-12-26-agents-clone-audacity-and-zotero-without-source-code-in-prog]] · [[2026-05-23-the-alibaba-qwen-team-released-qwen3-7-max-a-proprietary-mod]]
 <!-- graph:end -->

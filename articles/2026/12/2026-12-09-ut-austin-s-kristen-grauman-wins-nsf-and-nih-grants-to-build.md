@@ -6,7 +6,7 @@ date: '2026-12-09'
 source: UT Austin Computer Science
 url_original: https://www.cs.utexas.edu/news/2026/kristen-grauman-earns-nsf-and-nih-grants-build-ai-coaches-0
 url_canonical: https://www.cs.utexas.edu/news/2026/kristen-grauman-earns-nsf-and-nih-grants-build-ai-coaches-0
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-09_235959_Generated_ClawPilot - Daily AI News Digest
   - December 9, 2026.md
 content_hash: 75833eb8d77aeb2e50e238bbb2b1fb5d5daebfbc7b6069a961f251c9ac0ddf3a

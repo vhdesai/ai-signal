@@ -1,17 +1,58 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 2265
+member_count: 2306
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 2265 connected article(s).
+> Auto-generated topic hub. 2306 connected article(s).
 
+- `2026-12-27` [[2026-12-27-openai-completes-a-third-holiday-usage-limit-reset-for-chatg|OpenAI completes a third holiday usage-limit reset for ChatGPT and Codex]]
+- `2026-12-27` [[2026-12-27-minimax-says-its-m4-model-designed-a-55nm-ai-accelerator-usi|MiniMax says its M4 model designed a 55nm AI accelerator using only Chinese chip-design software]]
+- `2026-12-27` [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-more-than|AI-assisted hackers breach settlement accounts at more than 50 Chinese payment firms]]
+- `2026-12-27` [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-50-chinese|AI-assisted hackers breach settlement accounts at 50+ Chinese payment firms]]
+- `2026-12-27` [[2026-12-27-ai-assisted-hack-breaches-settlement-accounts-at-more-than-5|AI-assisted hack breaches settlement accounts at more than 50 Chinese payment firms]]
+- `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
+- `2026-12-26` [[2026-12-26-project-cale-strips-97-of-a-qwen-model-s-expert-neurons-and|Project Cale strips 97% of a Qwen model's expert neurons and keeps a working reasoning core as BAAI releases BrainToken]]
+- `2026-12-26` [[2026-12-26-princeton-led-study-tests-whether-16-llms-can-discover-the-p|Princeton-led study tests whether 16 LLMs can discover the physics of 22 made-up universes]]
+- `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]
+- `2026-12-26` [[2026-12-26-chinese-developers-including-an-ant-group-team-adopt-a-no-cl|Chinese developers, including an Ant Group team, adopt a “No Claude” license to lock Anthropic out]]
+- `2026-12-26` [[2026-12-26-china-s-data-regulator-to-fast-track-rules-allowing-ai-train|China's data regulator to fast-track rules allowing AI training on lawfully obtained data]]
+- `2026-12-26` [[2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt|China will fast-track rules letting AI train on lawfully obtained data as India weighs mandatory pre-release safety tests]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
+- `2026-12-26` [[2026-12-26-china-to-fast-track-data-rules-that-support-ai-training|China to fast-track data rules that support AI training]]
+- `2026-12-26` [[2026-12-26-baai-open-sources-braintoken-a-shared-tokenizer-for-brain-re|BAAI open-sources BrainToken, a shared tokenizer for brain recordings across humans, macaques and mice]]
+- `2026-12-26` [[2026-12-26-alibaba-s-happyshrimp-2-0-music-model-copies-a-singer-s-voic|Alibaba's HappyShrimp 2.0 music model copies a singer's voice and accent from reference recordings]]
+- `2026-12-25` [[2026-12-25-us-chip-export-bill-awaits-signature-beijing-threatens-count|US chip export bill awaits signature; Beijing threatens countermeasures]]
+- `2026-12-25` [[2026-12-25-trump-says-he-will-sign-bill-tightening-china-s-access-to-ai|Trump says he will sign bill tightening China's access to AI chips]]
+- `2026-12-25` [[2026-12-25-pentagon-s-new-cyber-strategy-would-pay-vetted-companies-to|Pentagon's new cyber strategy would pay vetted companies to run hacking operations as “Cyber Effects as a Service”]]
+- `2026-12-25` [[2026-12-25-omni-cowork-benchmark-frontier-agents-complete-only-4-of-rea|Omni-CoWork benchmark: frontier agents complete only 4% of real meeting-to-file editing tasks]]
+- `2026-12-25` [[2026-12-25-new-agent-benchmarks-deepmind-s-multiverse-tops-out-at-70-an|New agent benchmarks: DeepMind's MultiVerse tops out at 70% and Omni-CoWork finds agents finish just 4% of meeting-to-file tasks]]
+- `2026-12-25` [[2026-12-25-musk-says-a-grok-4-8-beta-on-a-1-8t-looped-model-is-coming-a|Musk says a Grok 4.8 beta on a 1.8T looped model is coming after Christmas as Ant opens its Agent-Venus models]]
+- `2026-12-25` [[2026-12-25-mit-and-microsoft-research-study-github-copilot-adoption-cut|MIT and Microsoft Research study: GitHub Copilot adoption cut entry-level developer hiring about 40%]]
+- `2026-12-25` [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow|India consults on mandatory pre-release safety tests for powerful AI models]]
+- `2026-12-25` [[2026-12-25-ai-safety-roles-now-pay-up-to-about-688k-and-the-field-still|AI safety roles now pay up to about $688K, and the field still can't hire fast enough]]
+- `2026-12-24` [[2026-12-24-white-house-leans-on-frontier-model-forum-as-ai-safety-broke|White House leans on Frontier Model Forum as AI safety broker; forum retains Simpson Thacher]]
+- `2026-12-24` [[2026-12-24-us-extends-its-china-trade-truce-to-july-as-trump-s-chip-bil|US extends its China trade truce to July as Trump's chip-bill decision nears and a senator presses Nvidia over Megaspeed]]
+- `2026-12-24` [[2026-12-24-trump-says-he-will-sign-the-unanimous-ai-chip-export-control|Trump says he will sign the unanimous AI chip export-control bill as China vows “resolute” countermeasures]]
+- `2026-12-24` [[2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz|Trump says he will sign the AI chip Export Controls Modernization Act; China vows countermeasures]]
+- `2026-12-24` [[2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th|Trump says he will sign China AI-chip export bill; Beijing threatens countermeasures]]
+- `2026-12-24` [[2026-12-24-tencent-releases-hy4-1-flash-as-open-weights|Tencent releases Hy4.1 flash as open weights]]
+- `2026-12-24` [[2026-12-24-singapore-will-charge-megaspeed-the-nvidia-customer-at-the-c|Singapore will charge Megaspeed, the Nvidia customer at the center of the chip-diversion scandal, on December 28]]
+- `2026-12-24` [[2026-12-24-open-weight-wave-tencent-s-hy4-1-flash-zhipu-s-754b-glm-5-4|Open-weight wave: Tencent's Hy4.1 Flash, Zhipu's 754B GLM-5.4, SenseTime's Decision 4B and Nvidia's looped Dory2.0]]
+- `2026-12-24` [[2026-12-24-microsoft-s-recovered-hacker-agent-chat-logs-show-criminal-a|Microsoft's recovered hacker–agent chat logs show criminal AI agents are just as hard to control]]
+- `2026-12-24` [[2026-12-24-bytedance-s-former-ai-head-wu-yonghui-is-leaving-the-company|ByteDance's former AI head Wu Yonghui is leaving the company]]
+- `2026-12-24` [[2026-12-24-bytedance-s-former-ai-chief-wu-yonghui-exits-as-tencent-reor|ByteDance's former AI chief Wu Yonghui exits as Tencent reorganizes Hunyuan and shuts down its QClaw agent]]
+- `2026-12-24` [[2026-12-24-ant-group-s-inclusionai-releases-agent-venus-two-open-weight|Ant Group's inclusionAI releases Agent-Venus, two open-weight agent models for tools, browsers and desktops]]
+- `2026-12-23` [[2026-12-23-unredacted-filing-alleges-meta-staff-knew-its-ai-answers-pul|Unredacted filing alleges Meta staff knew its AI answers pull traffic from publishers]]
 - `2026-12-23` [[2026-12-23-trump-is-undecided-on-the-unanimous-chip-export-bill-and-war|Trump is undecided on the unanimous chip-export bill and warns of a "serious trade war"; China weighs a rare-earth export ban]]
 - `2026-12-23` [[2026-12-23-s-p-cuts-nvidia-to-aa-as-huang-unveils-an-interim-chief-oper|S&P cuts Nvidia to AA- as Huang unveils an “interim chief operating team” and a rent-not-sell chip plan]]
 - `2026-12-23` [[2026-12-23-nvidia-modules-turn-up-in-iranian-drones-as-an-unused-commer|Nvidia modules turn up in Iranian drones as an unused Commerce blacklist and Alibaba's “L20D” filings expose enforcement gaps]]
+- `2026-12-23` [[2026-12-23-mathematicians-push-back-on-anthropic-as-claude-5-6-blocks-r|Mathematicians push back on Anthropic as Claude 5.6 blocks routine math, a boycott letter targets “Leanslop” and an audit flags 3,916 Lean errors]]
+- `2026-12-23` [[2026-12-23-china-weighs-broader-rare-earth-export-curbs-in-standoff-ove|China weighs broader rare-earth export curbs in standoff over US AI-chip bill]]
 - `2026-12-23` [[2026-12-23-china-weighs-broader-rare-earth-curbs-possibly-a-ban-in-reta|China weighs broader rare-earth curbs, possibly a ban, in retaliation (Reuters exclusive)]]
+- `2026-12-23` [[2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin|AI chip export bill: Trump faces a January 1 deadline as China readies a rare-earth response]]
 - `2026-12-22` [[2026-12-22-white-house-ai-task-force-memo-existing-law-already-covers-a|White House AI task force memo: existing law already covers AI harms]]
 - `2026-12-22` [[2026-12-22-wsj-alibaba-filings-point-to-banned-nvidia-b300-chips-under|WSJ: Alibaba filings point to banned Nvidia B300 chips under an "L20D" label]]
 - `2026-12-22` [[2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad|US chip-export bill: Trump noncommittal as China weighs broader rare-earth curbs]]

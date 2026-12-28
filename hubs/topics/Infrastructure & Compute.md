@@ -1,13 +1,27 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2483
+member_count: 2497
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2483 connected article(s).
+> Auto-generated topic hub. 2497 connected article(s).
 
+- `2026-12-27` [[2026-12-27-sk-hynix-starts-hbm4e-mass-production-as-the-samsung-rivalry|SK hynix starts HBM4E mass production as the Samsung rivalry intensifies]]
+- `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-first-next-gene|SK hynix begins mass production of HBM4E, the first next-generation AI memory to reach volume]]
+- `2026-12-26` [[2026-12-26-softbank-s-500b-ohio-campus-faces-a-financing-test-after-the|SoftBank's $500B Ohio campus faces a financing test after the SB Energy IPO pause]]
+- `2026-12-26` [[2026-12-26-softbank-s-500-billion-ohio-campus-faces-a-financing-test-as|SoftBank's $500 billion Ohio campus faces a financing test as outgoing officials rush data-center approvals]]
+- `2026-12-26` [[2026-12-26-outgoing-state-officials-rush-ai-data-center-approvals-befor|Outgoing state officials rush AI data-center approvals before moratorium-minded governors take office]]
+- `2026-12-25` [[2026-12-25-softbank-pauses-the-ipo-of-sb-energy-the-builder-of-openai-s|SoftBank pauses the IPO of SB Energy, the builder of OpenAI's $500 billion Ohio data-center campus]]
+- `2026-12-25` [[2026-12-25-japan-selects-sakana-ai-for-up-to-22-billion-in-state-r-d-fu|Japan selects Sakana AI for up to ¥22 billion in state R&D funding]]
+- `2026-12-25` [[2026-12-25-2026-was-the-year-ai-pace-quitting-became-a-thing|2026 was the year AI "pace-quitting" became a thing]]
+- `2026-12-24` [[2026-12-24-weill-cornell-harvard-study-in-science-chatbots-abandon-safe|Weill Cornell–Harvard study in Science: chatbots abandon safe medical advice under patient pushback]]
+- `2026-12-24` [[2026-12-24-new-york-extends-its-pause-on-large-data-centers-through-202|New York extends its pause on large data centers through 2027 and makes big projects pay $1 million per megawatt]]
+- `2026-12-24` [[2026-12-24-new-york-enacts-tough-data-center-law-extending-hyperscale-m|New York enacts tough data-center law, extending hyperscale moratorium through 2027]]
+- `2026-12-24` [[2026-12-24-new-york-enacts-the-nation-s-strictest-data-center-law|New York enacts the nation's strictest data center law]]
+- `2026-12-23` [[2026-12-23-china-weighs-broader-rare-earth-export-curbs-in-standoff-ove|China weighs broader rare-earth export curbs in standoff over US AI-chip bill]]
+- `2026-12-23` [[2026-12-23-anthropic-and-mathematician-david-jordan-publish-a-lean-gold|Anthropic and mathematician David Jordan publish a Lean “golden library” for advanced mathematics]]
 - `2026-12-22` [[2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad|US chip-export bill: Trump noncommittal as China weighs broader rare-earth curbs]]
 - `2026-12-21` [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as|Scrutiny of Nvidia chip diversion widens across Southeast Asia]]
 - `2026-12-21` [[2026-12-21-satya-nadella-warns-frontier-ai-could-impose-a-permanent-tax|Satya Nadella warns frontier AI could impose a “permanent tax” on cyber defense]]

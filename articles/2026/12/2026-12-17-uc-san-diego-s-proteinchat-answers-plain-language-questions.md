@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-17-uc-san-diego-s-proteinchat-explains-what-proteins-do-in-plai
 - 2026-12-17-mit-s-lars-cuts-on-device-fine-tuning-memory-as-uc-san-diego
+- 2026-12-26-stanford-researcher-says-claude-opus-silently-cut-protein-da
+- 2026-12-26-stanford-researcher-says-claude-opus-silently-removed-protei
 - 2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin
-- 2026-05-13-nature-ai-designed-peptide-antibiotics-show-activity-against
-- 2026-08-27-looking-beyond-natural-sequences-mit-framework-for-computati
 embedding_id: 2026-12-17-uc-san-diego-s-proteinchat-answers-plain-language-questions
 event_name: ''
 ---
@@ -37,5 +37,5 @@ Published in Nature Structural & Molecular Biology, ProteinChat takes a protein'
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-17-uc-san-diego-s-proteinchat-explains-what-proteins-do-in-plai]] · [[2026-12-17-mit-s-lars-cuts-on-device-fine-tuning-memory-as-uc-san-diego]] · [[2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin]] · [[2026-05-13-nature-ai-designed-peptide-antibiotics-show-activity-against]] · [[2026-08-27-looking-beyond-natural-sequences-mit-framework-for-computati]]
+**Related:** [[2026-12-17-uc-san-diego-s-proteinchat-explains-what-proteins-do-in-plai]] · [[2026-12-17-mit-s-lars-cuts-on-device-fine-tuning-memory-as-uc-san-diego]] · [[2026-12-26-stanford-researcher-says-claude-opus-silently-cut-protein-da]] · [[2026-12-26-stanford-researcher-says-claude-opus-silently-removed-protei]] · [[2026-11-24-openai-reports-protein-design-results-with-laboratory-bindin]]
 <!-- graph:end -->

@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-12-19-anthropic-will-block-claude-users-from-ai-pretraining-resear
 - 2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for
 - 2026-12-19-backlash-builds-over-anthropic-s-plan-to-block-pretraining-r
+- 2026-12-26-chinese-developers-including-an-ant-group-team-adopt-a-no-cl
 - 2026-12-20-backlash-to-anthropic-s-research-limits-widens-with-nvidia-a
-- 2026-11-28-anthropic-denies-claude-is-trained-to-sabotage-work-but-admi
 embedding_id: 2026-12-18-anthropic-will-block-claude-users-from-ai-pretraining-resear
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Starting with its next Opus model, Anthropic will block Claude from helping with
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-19-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for]] · [[2026-12-19-backlash-builds-over-anthropic-s-plan-to-block-pretraining-r]] · [[2026-12-20-backlash-to-anthropic-s-research-limits-widens-with-nvidia-a]] · [[2026-11-28-anthropic-denies-claude-is-trained-to-sabotage-work-but-admi]]
+**Related:** [[2026-12-19-anthropic-will-block-claude-users-from-ai-pretraining-resear]] · [[2026-12-19-backlash-builds-over-anthropic-s-limits-on-using-claude-for]] · [[2026-12-19-backlash-builds-over-anthropic-s-plan-to-block-pretraining-r]] · [[2026-12-26-chinese-developers-including-an-ant-group-team-adopt-a-no-cl]] · [[2026-12-20-backlash-to-anthropic-s-research-limits-widens-with-nvidia-a]]
 <!-- graph:end -->

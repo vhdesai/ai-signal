@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-06-07-baidu-restructures-core-business-unit-in-ai-driven-reorganiz
 - 2026-09-02-baidu-cfo-says-ai-could-soon-match-search-business-in-profit
 - 2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one
+- 2026-12-24-things-opens-to-chatgpt-and-claude-through-mcp-as-baidu-s-du
 - 2026-05-13-baidu-create-2026-dumate-miaoda-and-daily-active-agents-as-t
-- 2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage
 embedding_id: 2026-08-31-baidu-cloud-reportedly-separates-its-ai-agent-and-maas-busin
 event_name: ''
 ---
@@ -39,5 +39,5 @@ TechNode reports that Baidu Cloud is separating its AI agent and model-as-a-serv
 
 **Entities:** [[Baidu]]
 **Topics:** [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-06-07-baidu-restructures-core-business-unit-in-ai-driven-reorganiz]] · [[2026-09-02-baidu-cfo-says-ai-could-soon-match-search-business-in-profit]] · [[2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one]] · [[2026-05-13-baidu-create-2026-dumate-miaoda-and-daily-active-agents-as-t]] · [[2026-05-19-cloudflare-brings-secure-scalable-sandboxes-to-claude-manage]]
+**Related:** [[2026-06-07-baidu-restructures-core-business-unit-in-ai-driven-reorganiz]] · [[2026-09-02-baidu-cfo-says-ai-could-soon-match-search-business-in-profit]] · [[2026-12-10-baidu-unveils-five-level-enterprise-agent-framework-and-one]] · [[2026-12-24-things-opens-to-chatgpt-and-claude-through-mcp-as-baidu-s-du]] · [[2026-05-13-baidu-create-2026-dumate-miaoda-and-daily-active-agents-as-t]]
 <!-- graph:end -->

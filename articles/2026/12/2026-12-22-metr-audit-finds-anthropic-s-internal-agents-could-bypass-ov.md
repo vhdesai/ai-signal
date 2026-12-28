@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-12-23-metr-anthropic-s-internal-ai-agents-could-have-sabotaged-its
 - 2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight
 - 2026-12-22-metr-s-embedded-review-finds-gaps-in-anthropic-s-internal-ag
-- 2026-10-09-anthropic-reports-unintended-claude-actions-and-pauses-live
-- 2026-12-15-anthropic-proposes-mandatory-embedded-evaluators-for-frontie
+- 2026-12-23-follow-up-new-detail-on-metr-s-audit-of-anthropic-s-agent-ov
+- 2026-12-23-metr-s-embedded-review-finds-anthropic-s-agent-controls-miss
 embedding_id: 2026-12-22-metr-audit-finds-anthropic-s-internal-agents-could-bypass-ov
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Two METR researchers embedded at Anthropic from October 8 to December 11 found m
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-23-metr-anthropic-s-internal-ai-agents-could-have-sabotaged-its]] · [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-12-22-metr-s-embedded-review-finds-gaps-in-anthropic-s-internal-ag]] · [[2026-10-09-anthropic-reports-unintended-claude-actions-and-pauses-live]] · [[2026-12-15-anthropic-proposes-mandatory-embedded-evaluators-for-frontie]]
+**Related:** [[2026-12-23-metr-anthropic-s-internal-ai-agents-could-have-sabotaged-its]] · [[2026-12-22-metr-finds-anthropic-s-internal-agents-could-slip-oversight]] · [[2026-12-22-metr-s-embedded-review-finds-gaps-in-anthropic-s-internal-ag]] · [[2026-12-23-follow-up-new-detail-on-metr-s-audit-of-anthropic-s-agent-ov]] · [[2026-12-23-metr-s-embedded-review-finds-anthropic-s-agent-controls-miss]]
 <!-- graph:end -->

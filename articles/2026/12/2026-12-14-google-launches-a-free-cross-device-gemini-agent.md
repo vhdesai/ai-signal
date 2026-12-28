@@ -5,7 +5,7 @@ date: '2026-12-14'
 source: Android Authority
 url_original: https://www.androidauthority.com/google-gemini-agent-launch-3746276/
 url_canonical: https://www.androidauthority.com/google-gemini-agent-launch-3746276/
-url_status: ok
+url_status: broken
 digest_source: digests\raw\2026-12-15_061641_Inbox_Daily AI News Digest - December
   15, 2026.md
 content_hash: 01b16e1c6c9768114960ce90a0df77b32a9fde546731ae54124d8bc32a0a0c11

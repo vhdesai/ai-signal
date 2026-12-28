@@ -5,7 +5,7 @@ date: '2026-11-14'
 source: The Hill
 url_original: https://thehill.com/policy/technology/6219334-commerce-secretary-scrutiny-megaspeed-nvidia-scandal/
 url_canonical: https://thehill.com/policy/technology/6219334-commerce-secretary-scrutiny-megaspeed-nvidia-scandal/
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-11-15_061439_Inbox_Daily AI News Digest - November
   15, 2026.md
 content_hash: 674a4ded1f77951482bcc23fdd20abe053adb0d2d35d8b6cddcaf7544b6f26d3

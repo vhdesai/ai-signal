@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-11-02-deep-principle-releases-hydrogen-1-0-a-753b-open-weight-mode
 - 2026-11-03-baidu-launches-apollo-world-a-world-model-that-simulates-roa
 - 2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f
-- 2026-12-17-mistral-ships-open-weight-mistral-nano-and-flash-5-pretraine
+- 2026-12-24-open-weight-wave-tencent-s-hy4-1-flash-zhipu-s-754b-glm-5-4
 embedding_id: 2026-11-02-china-ships-hydrogen-1-0-for-science-baidu-s-apollo-world-an
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Hangzhou-based Deep Principle released Hydrogen-1.0, a 753B-parameter MIT-licens
 
 **Entities:** [[Baidu]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-11-02-chinese-labs-ship-hydrogen-1-0-for-science-baidu-s-apollo-wo]] · [[2026-11-02-deep-principle-releases-hydrogen-1-0-a-753b-open-weight-mode]] · [[2026-11-03-baidu-launches-apollo-world-a-world-model-that-simulates-roa]] · [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]] · [[2026-12-17-mistral-ships-open-weight-mistral-nano-and-flash-5-pretraine]]
+**Related:** [[2026-11-02-chinese-labs-ship-hydrogen-1-0-for-science-baidu-s-apollo-wo]] · [[2026-11-02-deep-principle-releases-hydrogen-1-0-a-753b-open-weight-mode]] · [[2026-11-03-baidu-launches-apollo-world-a-world-model-that-simulates-roa]] · [[2026-11-12-google-releases-gemini-4-hydrogen-as-its-fast-daily-driver-f]] · [[2026-12-24-open-weight-wave-tencent-s-hy4-1-flash-zhipu-s-754b-glm-5-4]]
 <!-- graph:end -->
