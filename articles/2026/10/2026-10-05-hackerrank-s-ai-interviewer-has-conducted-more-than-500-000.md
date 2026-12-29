@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-08-08-heavy-ai-adopters-grew-headcount-10-2-contradicting-the-layo
 - 2026-06-29-stanford-ai-hiring-tools-show-racial-bias-that-hides-job-by
+- 2026-12-28-ai-may-leave-workers-with-more-security-holes-to-patch-in-20
 - 2026-08-27-100-companies-call-for-rogue-ai-defense-continued
 - 2026-06-30-ramp-revelio-study-heavy-ai-adopters-grew-headcount-10-not-s
-- 2026-05-12-northwestern-american-university-study-ai-chatbots-wildly-di
 embedding_id: 2026-10-05-hackerrank-s-ai-interviewer-has-conducted-more-than-500-000
 event_name: ''
 ---
@@ -38,5 +38,5 @@ HackerRank's AI interviewer has conducted more than 500,000 interviews, with Sno
 
 **Entities:** [[Snowflake]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-08-08-heavy-ai-adopters-grew-headcount-10-2-contradicting-the-layo]] · [[2026-06-29-stanford-ai-hiring-tools-show-racial-bias-that-hides-job-by]] · [[2026-08-27-100-companies-call-for-rogue-ai-defense-continued]] · [[2026-06-30-ramp-revelio-study-heavy-ai-adopters-grew-headcount-10-not-s]] · [[2026-05-12-northwestern-american-university-study-ai-chatbots-wildly-di]]
+**Related:** [[2026-08-08-heavy-ai-adopters-grew-headcount-10-2-contradicting-the-layo]] · [[2026-06-29-stanford-ai-hiring-tools-show-racial-bias-that-hides-job-by]] · [[2026-12-28-ai-may-leave-workers-with-more-security-holes-to-patch-in-20]] · [[2026-08-27-100-companies-call-for-rogue-ai-defense-continued]] · [[2026-06-30-ramp-revelio-study-heavy-ai-adopters-grew-headcount-10-not-s]]
 <!-- graph:end -->

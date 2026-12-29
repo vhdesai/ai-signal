@@ -6,7 +6,7 @@ date: '2026-12-16'
 source: 'Source: Nature Climate Change'
 url_original: https://www.nature.com/articles/s41558-026-02793-9
 url_canonical: https://www.nature.com/articles/s41558-026-02793-9
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-12-16_060206_Inbox_Daily AI News Digest - December
   16, 2026.md
 content_hash: 6ffbbc20e9de36404461ed04f3c1f1d5a7b18518548db7497fc5c3e823711c59

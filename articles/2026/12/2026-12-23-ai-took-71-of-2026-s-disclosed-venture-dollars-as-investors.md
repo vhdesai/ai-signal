@@ -27,9 +27,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took
+- 2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three
 - 2026-07-30-top-30-vc-firms-ai-portfolios-hit-7-trillion-combined-valuat
 - 2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records
-- 2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies
 embedding_id: 2026-12-23-ai-took-71-of-2026-s-disclosed-venture-dollars-as-investors
 event_name: ''
 ---
@@ -43,5 +43,5 @@ PitchBook counts 38,977 venture deals globally in 2026, with AI companies taking
 
 **Entities:** [[Anthropic]] · [[NVIDIA]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took]] · [[2026-07-30-top-30-vc-firms-ai-portfolios-hit-7-trillion-combined-valuat]] · [[2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records]] · [[2026-12-01-pitchbook-maps-the-post-anthropic-ipo-pipeline-339-companies]]
+**Related:** [[2026-08-11-ai-startups-raised-407b-in-h1-2026-openai-and-anthropic-took]] · [[2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three]] · [[2026-07-30-top-30-vc-firms-ai-portfolios-hit-7-trillion-combined-valuat]] · [[2026-04-03-crunchbase-confirmed-q1-2026-shattered-all-global-vc-records]]
 <!-- graph:end -->

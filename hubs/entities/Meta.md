@@ -1,13 +1,22 @@
 ---
 type: entity-hub
 hub: Meta
-member_count: 1295
+member_count: 1304
 ---
 
 # Meta
 
-> Auto-generated entity hub. 1295 connected article(s).
+> Auto-generated entity hub. 1304 connected article(s).
 
+- `2026-12-28` [[2026-12-28-sworn-declarations-from-seven-researchers-allege-openai-and|Sworn declarations from seven researchers allege OpenAI and Anthropic lowered safety standards to ship faster]]
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-28` [[2026-12-28-researchers-coax-amazon-s-health-ai-assistant-into-revealing|Researchers coax Amazon's health AI assistant into revealing internal details]]
+- `2026-12-28` [[2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon|Platforms tighten the rules for outside AI agents as Amazon talks with Meta and OpenAI and Google bars Ad Manager access]]
+- `2026-12-28` [[2026-12-28-meta-publishes-six-month-update-on-its-open-source-astryx-de|Meta publishes six-month update on its open-source Astryx design system]]
+- `2026-12-28` [[2026-12-28-german-consumer-group-sends-meta-a-formal-legal-warning-over|German consumer group sends Meta a formal legal warning over its Muse AI agent’s terms]]
+- `2026-12-28` [[2026-12-28-former-openai-and-anthropic-researchers-allege-lowered-safet|Former OpenAI and Anthropic researchers allege lowered safety standards in sworn court declarations]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]
 - `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]

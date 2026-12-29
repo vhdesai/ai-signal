@@ -24,7 +24,7 @@ related_article_ids:
 - 2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate
 - 2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash
 - 2026-10-05-meta-muse-privacy-concerns-extend-to-non-users
-- 2026-09-30-meta-disputes-report-that-its-muse-agent-read-private-messag
+- 2026-12-28-german-consumer-group-sends-meta-a-formal-legal-warning-over
 embedding_id: 2026-10-13-meta-details-muse-wonder-safeguards-for-ai-agents-acting-on
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Meta outlined safeguards for Muse Wonder agents that act on users’ behalf, inc
 
 **Entities:** [[Meta]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate]] · [[2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash]] · [[2026-10-05-meta-muse-privacy-concerns-extend-to-non-users]] · [[2026-09-30-meta-disputes-report-that-its-muse-agent-read-private-messag]]
+**Related:** [[2026-12-21-meta-s-muse-network-lets-users-personal-ai-agents-coordinate]] · [[2026-09-26-the-weekend-keeping-meta-s-muse-on-a-short-leash]] · [[2026-10-05-meta-muse-privacy-concerns-extend-to-non-users]] · [[2026-12-28-german-consumer-group-sends-meta-a-formal-legal-warning-over]]
 <!-- graph:end -->

@@ -19,12 +19,9 @@ entities:
 themes:
 - datacenter-infrastructure
 cross_cutting_topics: []
-dedupe_status: canonical
-canonical_article_id: null
-related_article_ids:
-- 2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-industry-s-firs
-- 2026-12-27-sk-hynix-starts-hbm4e-mass-production-as-the-samsung-rivalry
-- 2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de
+dedupe_status: duplicate
+canonical_article_id: 2026-12-27-sk-hynix-begins-mass-production-of-8-high-hbm4e-ahead-of-sch
+related_article_ids: []
 embedding_id: 2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-first-next-gene
 event_name: ''
 ---
@@ -38,5 +35,5 @@ SK hynix said it has started mass-producing an 8-high, 32GB HBM4E stack built on
 
 **Entities:** [[Samsung]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-industry-s-firs]] · [[2026-12-27-sk-hynix-starts-hbm4e-mass-production-as-the-samsung-rivalry]] · [[2026-08-07-sk-hynix-plans-38-billion-memory-capacity-expansion-as-ai-de]]
+**Canonical:** [[2026-12-27-sk-hynix-begins-mass-production-of-8-high-hbm4e-ahead-of-sch]]
 <!-- graph:end -->

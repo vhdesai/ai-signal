@@ -6,7 +6,7 @@ date: '2026-12-14'
 source: Nature
 url_original: https://www.nature.com/articles/d41586-026-04079-8
 url_canonical: https://www.nature.com/articles/d41586-026-04079-8
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-12-15_060300_Inbox_Daily AI News Digest - December
   15, 2026.md
 content_hash: 5463979768e8061537fdb53f701a11dd62df5dc87943d3e6702ba4cdddcdf517

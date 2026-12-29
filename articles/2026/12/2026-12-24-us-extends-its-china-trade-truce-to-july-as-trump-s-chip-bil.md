@@ -24,8 +24,8 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-28-trump-lets-the-chip-export-law-take-effect-unsigned-as-singa
 - 2026-12-16-nvidia-rebounds-3-4-on-china-access-hopes-after-touching-a-5
-- 2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la
 embedding_id: 2026-12-24-us-extends-its-china-trade-truce-to-july-as-trump-s-chip-bil
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The White House extended its trade truce with China until July, which markets to
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-16-nvidia-rebounds-3-4-on-china-access-hopes-after-touching-a-5]] · [[2026-12-15-nvidia-halts-china-shipments-of-export-compliant-chips-as-la]]
+**Related:** [[2026-12-28-trump-lets-the-chip-export-law-take-effect-unsigned-as-singa]] · [[2026-12-16-nvidia-rebounds-3-4-on-china-access-hopes-after-touching-a-5]]
 <!-- graph:end -->

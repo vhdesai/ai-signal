@@ -21,6 +21,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-27-satya-nadella-treat-ai-models-and-agents-as-potential-inside
 - 2026-10-19-microsoft-warns-enterprises-to-treat-ai-agents-like-insider
 - 2026-10-11-nadella-calls-for-emergency-brakes-on-every-ai-model
 - 2026-10-10-satya-nadella-argues-ai-systems-need-an-emergency-brake-and
@@ -38,5 +39,5 @@ Microsoft CEO Satya Nadella said AI agents should be treated as an insider risk,
 
 **Entities:** [[Microsoft]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-10-19-microsoft-warns-enterprises-to-treat-ai-agents-like-insider]] · [[2026-10-11-nadella-calls-for-emergency-brakes-on-every-ai-model]] · [[2026-10-10-satya-nadella-argues-ai-systems-need-an-emergency-brake-and]] · [[2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt]]
+**Related:** [[2026-12-27-satya-nadella-treat-ai-models-and-agents-as-potential-inside]] · [[2026-10-19-microsoft-warns-enterprises-to-treat-ai-agents-like-insider]] · [[2026-10-11-nadella-calls-for-emergency-brakes-on-every-ai-model]] · [[2026-10-10-satya-nadella-argues-ai-systems-need-an-emergency-brake-and]] · [[2026-07-27-satya-nadella-warns-companies-not-to-trust-one-ai-for-everyt]]
 <!-- graph:end -->

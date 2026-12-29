@@ -5,7 +5,7 @@ date: '2026-12-16'
 source: Nature Machine Intelligence
 url_original: https://www.nature.com/articles/s42256-026-01350-5
 url_canonical: https://www.nature.com/articles/s42256-026-01350-5
-url_status: broken
+url_status: ok
 digest_source: digests\raw\2026-12-17_061626_Inbox_Daily AI News Digest - December
   17, 2026.md
 content_hash: 81b8bf1b73050cd4e41d90de4ee355c6cb658610bbc14eda86e000444a7a917c

@@ -21,9 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow
+- 2026-12-28-china-s-draft-national-ai-law-goes-to-its-top-legislature-fo
+- 2026-12-28-china-s-top-legislature-begins-first-reading-of-a-national-a
 - 2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove
 - 2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt
-- 2026-04-10-the-eu-ai-act-is-transitioning-from-draft-to-enforcement-pos
 embedding_id: 2026-12-11-india-s-draft-ai-regulation-paper-proposes-whistleblower-pro
 event_name: ''
 ---
@@ -36,5 +37,5 @@ India’s draft consultation paper on regulating AI, a 26-page Ministry of Elect
 ## Connections
 
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow]] · [[2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove]] · [[2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt]] · [[2026-04-10-the-eu-ai-act-is-transitioning-from-draft-to-enforcement-pos]]
+**Related:** [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow]] · [[2026-12-28-china-s-draft-national-ai-law-goes-to-its-top-legislature-fo]] · [[2026-12-28-china-s-top-legislature-begins-first-reading-of-a-national-a]] · [[2026-06-04-bipartisan-great-american-ai-act-draft-proposes-federal-gove]] · [[2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt]]
 <!-- graph:end -->

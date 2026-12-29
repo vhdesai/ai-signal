@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-24-trump-says-he-will-sign-the-unanimous-ai-chip-export-control
 - 2026-12-23-trump-is-undecided-on-the-unanimous-chip-export-bill-and-war
+- 2026-12-27-trump-refuses-to-sign-the-ai-chip-export-bill-but-will-let-i
 - 2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin
 - 2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz
-- 2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad
 embedding_id: 2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Asked whether he would sign the bipartisan bill tightening AI chip export contro
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-24-trump-says-he-will-sign-the-unanimous-ai-chip-export-control]] · [[2026-12-23-trump-is-undecided-on-the-unanimous-chip-export-bill-and-war]] · [[2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin]] · [[2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz]] · [[2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad]]
+**Related:** [[2026-12-24-trump-says-he-will-sign-the-unanimous-ai-chip-export-control]] · [[2026-12-23-trump-is-undecided-on-the-unanimous-chip-export-bill-and-war]] · [[2026-12-27-trump-refuses-to-sign-the-ai-chip-export-bill-but-will-let-i]] · [[2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin]] · [[2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz]]
 <!-- graph:end -->

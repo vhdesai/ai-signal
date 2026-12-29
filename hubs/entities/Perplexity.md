@@ -1,13 +1,14 @@
 ---
 type: entity-hub
 hub: Perplexity
-member_count: 121
+member_count: 122
 ---
 
 # Perplexity
 
-> Auto-generated entity hub. 121 connected article(s).
+> Auto-generated entity hub. 122 connected article(s).
 
+- `2026-12-27` [[2026-12-27-jensen-huang-says-nvidia-will-become-a-frontier-ai-model-com|Jensen Huang says Nvidia will become a “frontier AI model company” and rent hardware where end use is in question]]
 - `2026-12-25` [[2026-12-25-amazon-in-talks-to-let-openai-and-meta-shopping-agents-into|Amazon in talks to let OpenAI and Meta shopping agents into its store after a year of blocking outside bots]]
 - `2026-12-18` [[2026-12-18-perplexity-launches-a-coding-agent-that-can-switch-ai-models|Perplexity launches a coding agent that can switch AI models mid-task]]
 - `2026-12-17` [[2026-12-17-perplexity-open-sources-hydra-1-flash-a-321b-multi-agent-res|Perplexity open-sources Hydra 1 Flash, a 321B multi-agent research model, and adds a security decision model]]

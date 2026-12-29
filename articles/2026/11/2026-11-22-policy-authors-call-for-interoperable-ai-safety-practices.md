@@ -47,8 +47,8 @@ related_article_ids:
 - 2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm
 - 2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym
 - 2026-10-05-unauthorized-agents-create-a-healthcare-governance-concern
+- 2026-12-28-former-openai-and-anthropic-researchers-allege-lowered-safet
 - 2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a
-- 2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment
 embedding_id: 2026-11-22-policy-authors-call-for-interoperable-ai-safety-practices
 event_name: ''
 ---
@@ -62,5 +62,5 @@ By Renata Dwan and Amandeep Singh Gill. Publication-time exception: the publishe
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[AMD]] · [[Anthropic]] · [[Apple]] · [[Baidu]] · [[Cerebras]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Huawei]] · [[IBM]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]] · [[Oracle]] · [[Palantir]] · [[Tencent]] · [[xAI]]
 **Topics:** [[Infrastructure & Compute]] · [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]] · [[2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym]] · [[2026-10-05-unauthorized-agents-create-a-healthcare-governance-concern]] · [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]] · [[2026-10-09-new-reporting-examines-chatgpt-for-teens-safety-assessment]]
+**Related:** [[2026-10-13-labs-offer-uk-lawmakers-conditional-model-withdrawal-commitm]] · [[2026-11-18-microsoft-keeps-its-next-cyber-model-on-a-restricted-deploym]] · [[2026-10-05-unauthorized-agents-create-a-healthcare-governance-concern]] · [[2026-12-28-former-openai-and-anthropic-researchers-allege-lowered-safet]] · [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]]
 <!-- graph:end -->

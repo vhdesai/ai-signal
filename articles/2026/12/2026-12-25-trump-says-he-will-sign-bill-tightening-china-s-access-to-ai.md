@@ -25,7 +25,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th
 - 2026-12-25-us-chip-export-bill-awaits-signature-beijing-threatens-count
-- 2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin
+- 2026-12-27-trump-lets-chip-export-control-law-take-effect-without-his-s
 embedding_id: 2026-12-25-trump-says-he-will-sign-bill-tightening-china-s-access-to-ai
 event_name: ''
 ---
@@ -39,5 +39,5 @@ The Export Controls Modernization Act passed the Senate by unanimous consent on 
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Infrastructure Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th]] · [[2026-12-25-us-chip-export-bill-awaits-signature-beijing-threatens-count]] · [[2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin]]
+**Related:** [[2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th]] · [[2026-12-25-us-chip-export-bill-awaits-signature-beijing-threatens-count]] · [[2026-12-27-trump-lets-chip-export-control-law-take-effect-without-his-s]]
 <!-- graph:end -->

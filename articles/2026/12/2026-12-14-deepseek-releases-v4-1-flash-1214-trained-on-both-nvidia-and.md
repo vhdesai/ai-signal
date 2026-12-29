@@ -28,9 +28,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei
 - 2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para
+- 2026-12-28-deepseek-and-moonshot-deepen-use-of-huawei-ascend-chips-to-r
 - 2026-04-24-deepseek-v4-launches-1m-token-multimodal-model-debuts-on-hua
 - 2026-04-06-deepseek-s-forthcoming-v4-model-reportedly-carrying-1-trilli
-- 2026-05-01-deepseek-v4-reshapes-chinese-ai-compute-demand-on-huawei-asc
 embedding_id: 2026-12-14-deepseek-releases-v4-1-flash-1214-trained-on-both-nvidia-and
 event_name: ''
 ---
@@ -44,5 +44,5 @@ DeepSeek released an upgraded V4.1 Flash model with stronger coding, autonomous 
 
 **Entities:** [[DeepSeek]] · [[Huawei]] · [[NVIDIA]]
 **Topics:** [[Model Breakthroughs]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei]] · [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para]] · [[2026-04-24-deepseek-v4-launches-1m-token-multimodal-model-debuts-on-hua]] · [[2026-04-06-deepseek-s-forthcoming-v4-model-reportedly-carrying-1-trilli]] · [[2026-05-01-deepseek-v4-reshapes-chinese-ai-compute-demand-on-huawei-asc]]
+**Related:** [[2026-12-14-deepseek-ships-v4-1-flash-1214-trained-on-nvidia-and-huawei]] · [[2026-12-14-deepseek-releases-v4-1-flash-1214-with-computer-use-and-para]] · [[2026-12-28-deepseek-and-moonshot-deepen-use-of-huawei-ascend-chips-to-r]] · [[2026-04-24-deepseek-v4-launches-1m-token-multimodal-model-debuts-on-hua]] · [[2026-04-06-deepseek-s-forthcoming-v4-model-reportedly-carrying-1-trilli]]
 <!-- graph:end -->

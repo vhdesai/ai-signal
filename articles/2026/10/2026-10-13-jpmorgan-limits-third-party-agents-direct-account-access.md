@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as
+- 2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon
 - 2026-11-07-uk-s-biggest-banks-block-ai-agents-from-customer-accounts
 - 2026-11-18-jpmorgan-tests-agent-to-agent-payments-as-banks-tell-custome
 - 2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa
-- 2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a
 embedding_id: 2026-10-13-jpmorgan-limits-third-party-agents-direct-account-access
 event_name: ''
 ---
@@ -38,5 +38,5 @@ JPMorgan blocks outside agents from operating customer accounts through shared c
 
 **Entities:** [[Google]]
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as]] · [[2026-11-07-uk-s-biggest-banks-block-ai-agents-from-customer-accounts]] · [[2026-11-18-jpmorgan-tests-agent-to-agent-payments-as-banks-tell-custome]] · [[2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa]] · [[2026-11-11-reported-u-s-rule-would-restrict-remote-access-to-advanced-a]]
+**Related:** [[2026-11-07-agents-meet-guardrails-uk-banks-block-them-from-accounts-as]] · [[2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon]] · [[2026-11-07-uk-s-biggest-banks-block-ai-agents-from-customer-accounts]] · [[2026-11-18-jpmorgan-tests-agent-to-agent-payments-as-banks-tell-custome]] · [[2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa]]
 <!-- graph:end -->

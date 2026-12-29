@@ -22,9 +22,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-04-amazon-bedrock-makes-built-in-web-search-generally-available
+- 2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview
 - 2026-08-31-aws-broadens-bedrock-model-roster-with-anthropic-meta-and-op
 - 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
-- 2026-09-28-xai-s-grok-4-7-arrives-on-amazon-bedrock-with-a-500k-context
 embedding_id: 2026-08-04-aws-adds-native-web-search-grounding-to-amazon-bedrock
 event_name: ''
 ---
@@ -38,5 +38,5 @@ AWS launched Web Search as a native built-in tool in Amazon Bedrock, allowing fo
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-04-amazon-bedrock-makes-built-in-web-search-generally-available]] · [[2026-08-31-aws-broadens-bedrock-model-roster-with-anthropic-meta-and-op]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-09-28-xai-s-grok-4-7-arrives-on-amazon-bedrock-with-a-500k-context]]
+**Related:** [[2026-08-04-amazon-bedrock-makes-built-in-web-search-generally-available]] · [[2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview]] · [[2026-08-31-aws-broadens-bedrock-model-roster-with-anthropic-meta-and-op]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]]
 <!-- graph:end -->

@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz
+- 2026-12-27-trump-refuses-to-sign-the-ai-chip-export-bill-but-will-let-i
 - 2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th
 - 2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad
 - 2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill
-- 2026-12-25-trump-says-he-will-sign-bill-tightening-china-s-access-to-ai
 embedding_id: 2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Trump received the bipartisan bill on December 21 and must sign or veto it by Ja
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz]] · [[2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th]] · [[2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad]] · [[2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill]] · [[2026-12-25-trump-says-he-will-sign-bill-tightening-china-s-access-to-ai]]
+**Related:** [[2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz]] · [[2026-12-27-trump-refuses-to-sign-the-ai-chip-export-bill-but-will-let-i]] · [[2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th]] · [[2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad]] · [[2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill]]
 <!-- graph:end -->

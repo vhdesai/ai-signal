@@ -22,9 +22,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-05-03-aws-ships-gpt-5-5-codex-and-bedrock-managed-agents-on-amazon
 - 2026-05-10-gpt-5-5-and-codex-now-on-aws-bedrock
-- 2026-10-30-chatgpt-desktop-app-can-now-route-inference-to-amazon-bedroc
-- 2026-05-17-openai-announced-codex-is-coming-to-mobile-may-14-extending
-- 2026-09-10-openai-opens-the-codex-harness-to-developers-via-the-agents
+- 2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview
+- 2026-12-28-aws-runs-openai-s-codex-harness-as-a-managed-bedrock-service
+- 2026-12-28-aws-previews-bedrock-managed-agents-for-openai-running-the-c
 embedding_id: 2026-05-04-aws-openai-codex-and-managed-agents-land-on-amazon-bedrock
 event_name: ''
 ---
@@ -38,5 +38,5 @@ AWS expanded its OpenAI partnership: GPT-5.5 and GPT-5.4 are coming to Bedrock A
 
 **Entities:** [[Amazon]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-05-03-aws-ships-gpt-5-5-codex-and-bedrock-managed-agents-on-amazon]] · [[2026-05-10-gpt-5-5-and-codex-now-on-aws-bedrock]] · [[2026-10-30-chatgpt-desktop-app-can-now-route-inference-to-amazon-bedroc]] · [[2026-05-17-openai-announced-codex-is-coming-to-mobile-may-14-extending]] · [[2026-09-10-openai-opens-the-codex-harness-to-developers-via-the-agents]]
+**Related:** [[2026-05-03-aws-ships-gpt-5-5-codex-and-bedrock-managed-agents-on-amazon]] · [[2026-05-10-gpt-5-5-and-codex-now-on-aws-bedrock]] · [[2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview]] · [[2026-12-28-aws-runs-openai-s-codex-harness-as-a-managed-bedrock-service]] · [[2026-12-28-aws-previews-bedrock-managed-agents-for-openai-running-the-c]]
 <!-- graph:end -->

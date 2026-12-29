@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-09-13-aws-releases-pizza-bot-an-open-source-inbox-for-background-a
+- 2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview
 - 2026-09-21-google-open-sources-ax-an-agentic-orchestrator-for-kubernete
 - 2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed
 - 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
-- 2026-08-08-shepherd-forkable-agent-runtime-enables-meta-agent-supervisi
 embedding_id: 2026-09-13-aws-open-sources-pizza-bot-an-inbox-for-background-ai-agents
 event_name: ''
 ---
@@ -40,5 +40,5 @@ AWS released Pizza Bot, an open-source inbox primitive for background AI agents 
 
 **Entities:** [[Amazon]] · [[Databricks]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-13-aws-releases-pizza-bot-an-open-source-inbox-for-background-a]] · [[2026-09-21-google-open-sources-ax-an-agentic-orchestrator-for-kubernete]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-08-08-shepherd-forkable-agent-runtime-enables-meta-agent-supervisi]]
+**Related:** [[2026-09-13-aws-releases-pizza-bot-an-open-source-inbox-for-background-a]] · [[2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview]] · [[2026-09-21-google-open-sources-ax-an-agentic-orchestrator-for-kubernete]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]]
 <!-- graph:end -->

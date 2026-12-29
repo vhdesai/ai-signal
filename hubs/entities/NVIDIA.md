@@ -1,15 +1,36 @@
 ---
 type: entity-hub
 hub: NVIDIA
-member_count: 2407
+member_count: 2428
 ---
 
 # NVIDIA
 
-> Auto-generated entity hub. 2407 connected article(s).
+> Auto-generated entity hub. 2428 connected article(s).
 
+- `2026-12-29` [[2026-12-29-vllm-omni-adds-day-0-serving-for-sand-ai-s-482b-parameter-ma|vLLM-Omni adds day-0 serving for Sand.ai's 482B-parameter MAGI-2 audio-video model]]
+- `2026-12-29` [[2026-12-29-sand-ai-s-482b-magi-2-audio-video-model-gets-day-0-serving-s|Sand.ai's 482B MAGI-2 audio-video model gets day-0 serving support in vLLM-Omni]]
+- `2026-12-29` [[2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three|PitchBook: Nvidia, now AI's de facto central bank, faces three big tests in 2027]]
+- `2026-12-29` [[2026-12-29-china-s-ai-stack-gains-ground-as-deepseek-takes-56-of-openro|China's AI stack gains ground as DeepSeek takes 56% of OpenRouter traffic and trains on Huawei chips]]
+- `2026-12-28` [[2026-12-28-uc-berkeley-maps-the-brain-s-full-navigation-network-offerin|UC Berkeley maps the brain's full navigation network, offering a benchmark for self-driving AI]]
+- `2026-12-28` [[2026-12-28-trump-lets-the-chip-export-law-take-effect-unsigned-as-singa|Trump lets the chip export law take effect unsigned as Singapore charges Megaspeed]]
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-28` [[2026-12-28-singapore-files-first-criminal-charges-against-megaspeed-ove|Singapore files first criminal charges against Megaspeed over $162M of Nvidia-equipped servers]]
+- `2026-12-28` [[2026-12-28-singapore-charges-megaspeed-over-161-8m-of-servers-containin|Singapore charges Megaspeed over $161.8M of servers containing Nvidia chips]]
+- `2026-12-28` [[2026-12-28-singapore-brings-first-criminal-charges-against-megaspeed-ov|Singapore brings first criminal charges against Megaspeed over $161.84M in Nvidia-powered servers]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-28` [[2026-12-28-researchers-coax-amazon-s-health-ai-assistant-into-revealing|Researchers coax Amazon's health AI assistant into revealing internal details]]
+- `2026-12-28` [[2026-12-28-nvidia-reshuffles-its-chip-testing-team-as-gpu-designs-grow|Nvidia reshuffles its chip-testing team as GPU designs grow more complex]]
+- `2026-12-28` [[2026-12-28-nikkei-deepseek-and-moonshot-shift-more-ai-work-onto-huawei|Nikkei: DeepSeek and Moonshot shift more AI work onto Huawei chips]]
+- `2026-12-28` [[2026-12-28-deepseek-and-moonshot-deepen-use-of-huawei-ascend-chips-to-r|DeepSeek and Moonshot deepen use of Huawei Ascend chips to reduce Nvidia dependence]]
+- `2026-12-27` [[2026-12-27-trump-refuses-to-sign-the-ai-chip-export-bill-but-will-let-i|Trump refuses to sign the AI-chip export bill but will let it become law on January 1]]
+- `2026-12-27` [[2026-12-27-trump-lets-chip-export-control-law-take-effect-without-his-s|Trump lets chip export-control law take effect without his signature]]
 - `2026-12-27` [[2026-12-27-sk-hynix-starts-hbm4e-mass-production-as-the-samsung-rivalry|SK hynix starts HBM4E mass production as the Samsung rivalry intensifies]]
+- `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-8-high-hbm4e-ahead-of-sch|SK hynix begins mass production of 8-high HBM4E ahead of schedule]]
 - `2026-12-27` [[2026-12-27-minimax-says-its-m4-model-designed-a-55nm-ai-accelerator-usi|MiniMax says its M4 model designed a 55nm AI accelerator using only Chinese chip-design software]]
+- `2026-12-27` [[2026-12-27-jensen-huang-says-nvidia-will-become-a-frontier-ai-model-com|Jensen Huang says Nvidia will become a “frontier AI model company” and rent hardware where end use is in question]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-softbank-s-500b-ohio-campus-faces-a-financing-test-after-the|SoftBank's $500B Ohio campus faces a financing test after the SB Energy IPO pause]]
 - `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]

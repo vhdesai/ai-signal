@@ -1,13 +1,20 @@
 ---
 type: entity-hub
 hub: Mistral
-member_count: 381
+member_count: 388
 ---
 
 # Mistral
 
-> Auto-generated entity hub. 381 connected article(s).
+> Auto-generated entity hub. 388 connected article(s).
 
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-28` [[2026-12-28-researchers-coax-amazon-s-health-ai-assistant-into-revealing|Researchers coax Amazon's health AI assistant into revealing internal details]]
+- `2026-12-27` [[2026-12-27-mistral-discloses-security-incident-affecting-its-vibe-codin|Mistral discloses security incident affecting its Vibe coding-agent sandboxes]]
+- `2026-12-27` [[2026-12-27-mistral-confirms-a-november-intrusion-into-some-vibe-agent-s|Mistral confirms a November intrusion into some Vibe agent sandboxes]]
+- `2026-12-27` [[2026-12-27-jensen-huang-says-nvidia-will-become-a-frontier-ai-model-com|Jensen Huang says Nvidia will become a “frontier AI model company” and rent hardware where end use is in question]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-princeton-led-study-tests-whether-16-llms-can-discover-the-p|Princeton-led study tests whether 16 LLMs can discover the physics of 22 made-up universes]]
 - `2026-12-26` [[2026-12-26-mistral-s-vibe-harness-update-lifts-its-small-models-11-poin|Mistral's Vibe harness update lifts its small models 11 points on a coding-agent index without new weights]]

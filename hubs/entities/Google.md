@@ -1,15 +1,26 @@
 ---
 type: entity-hub
 hub: Google
-member_count: 2293
+member_count: 2304
 ---
 
 # Google
 
-> Auto-generated entity hub. 2293 connected article(s).
+> Auto-generated entity hub. 2304 connected article(s).
 
+- `2026-12-29` [[2026-12-29-google-says-an-attacker-stole-code-for-two-gemini-models-fro|Google says an attacker stole code for two Gemini models from a testing environment over Christmas]]
+- `2026-12-28` [[2026-12-28-uc-berkeley-maps-the-brain-s-full-navigation-network-offerin|UC Berkeley maps the brain's full navigation network, offering a benchmark for self-driving AI]]
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-28` [[2026-12-28-researchers-coax-amazon-s-health-ai-assistant-into-revealing|Researchers coax Amazon's health AI assistant into revealing internal details]]
+- `2026-12-28` [[2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon|Platforms tighten the rules for outside AI agents as Amazon talks with Meta and OpenAI and Google bars Ad Manager access]]
+- `2026-12-28` [[2026-12-28-fluidstack-s-data-center-partnerships-unravel-after-delays-a|Fluidstack's data-center partnerships unravel after delays and cost overruns]]
 - `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-industry-s-firs|SK hynix begins mass production of HBM4E, the industry's first next-generation AI memory to reach volume]]
 - `2026-12-27` [[2026-12-27-musk-posts-a-chart-putting-xai-s-best-grok-4-8-candidate-at|Musk posts a chart putting xAI's best Grok 4.8 candidate at 56.8, just behind Google's Gemini 4 Neon]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
+- `2026-12-27` [[2026-12-27-google-deepmind-rolls-out-cryptanalysis-safeguards-on-gemini|Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon]]
+- `2026-12-27` [[2026-12-27-google-deepmind-blocks-gemini-from-helping-break-widely-used|Google DeepMind blocks Gemini from helping break widely used encryption]]
 - `2026-12-26` [[2026-12-26-study-finds-ai-chatbots-abandon-safe-medical-advice-when-pat|Study finds AI chatbots abandon safe medical advice when patients push back]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-north-korean-facestealer-operators-used-us-frontier-ai-tools|North Korean "FaceStealer" operators used US frontier AI tools to steal faces, files and crypto]]

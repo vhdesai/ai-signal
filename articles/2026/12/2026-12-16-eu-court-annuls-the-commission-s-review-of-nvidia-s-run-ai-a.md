@@ -37,8 +37,8 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-07-30-eu-commits-10b-to-build-up-to-seven-ai-gigafactories
+- 2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three
 - 2026-07-11-nvidia-remains-central-to-ai-infrastructure-demand-for-gpus
-- 2026-11-03-copyright-pressure-moves-down-the-ai-supply-chain-eu-adviser
 embedding_id: 2026-12-16-eu-court-annuls-the-commission-s-review-of-nvidia-s-run-ai-a
 event_name: ''
 ---
@@ -52,5 +52,5 @@ The General Court ruled that the Commission could in principle review the deal, 
 
 **Entities:** [[Alibaba]] · [[Amazon]] · [[Anthropic]] · [[Apple]] · [[Arm]] · [[Databricks]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[Microsoft]] · [[Mistral]] · [[NVIDIA]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[M&A Activity]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-07-30-eu-commits-10b-to-build-up-to-seven-ai-gigafactories]] · [[2026-07-11-nvidia-remains-central-to-ai-infrastructure-demand-for-gpus]] · [[2026-11-03-copyright-pressure-moves-down-the-ai-supply-chain-eu-adviser]]
+**Related:** [[2026-07-30-eu-commits-10b-to-build-up-to-seven-ai-gigafactories]] · [[2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three]] · [[2026-07-11-nvidia-remains-central-to-ai-infrastructure-demand-for-gpus]]
 <!-- graph:end -->

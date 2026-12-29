@@ -23,7 +23,9 @@ cross_cutting_topics:
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-28-singapore-charges-megaspeed-over-161-8m-of-servers-containin
 - 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
+- 2026-12-28-singapore-files-first-criminal-charges-against-megaspeed-ove
 - 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
 embedding_id: 2026-12-24-singapore-will-charge-megaspeed-the-nvidia-customer-at-the-c
 event_name: ''
@@ -38,5 +40,5 @@ Court documents seen by The Wall Street Journal and other outlets show Singapore
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]]
+**Related:** [[2026-12-28-singapore-charges-megaspeed-over-161-8m-of-servers-containin]] · [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-12-28-singapore-files-first-criminal-charges-against-megaspeed-ove]] · [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]]
 <!-- graph:end -->

@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Oracle
-member_count: 454
+member_count: 457
 ---
 
 # Oracle
 
-> Auto-generated entity hub. 454 connected article(s).
+> Auto-generated entity hub. 457 connected article(s).
 
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-princeton-led-study-tests-whether-16-llms-can-discover-the-p|Princeton-led study tests whether 16 LLMs can discover the physics of 22 made-up universes]]
 - `2026-12-26` [[2026-12-26-oracle-names-ilya-sutskever-s-safe-superintelligence-among-n|Oracle names Ilya Sutskever's Safe Superintelligence among new AI labs running on its cloud]]

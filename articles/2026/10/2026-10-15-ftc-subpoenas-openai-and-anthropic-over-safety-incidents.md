@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-30-ftc-opens-probe-of-openai-anthropic-and-other-ai-labs
 - 2026-10-01-ftc-opens-investigation-into-whether-openai-and-anthropic-br
 - 2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro
-- 2026-10-06-openai-and-anthropic-back-mandatory-ai-breach-disclosure-law
+- 2026-12-28-former-openai-and-anthropic-researchers-allege-lowered-safet
 embedding_id: 2026-10-15-ftc-subpoenas-openai-and-anthropic-over-safety-incidents
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The FTC issued subpoenas to OpenAI and Anthropic over recent safety incidents, a
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-09-30-ftc-opens-probe-of-openai-anthropic-and-other-ai-labs]] · [[2026-10-01-ftc-opens-investigation-into-whether-openai-and-anthropic-br]] · [[2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro]] · [[2026-10-06-openai-and-anthropic-back-mandatory-ai-breach-disclosure-law]]
+**Related:** [[2026-09-30-ftc-opens-probe-of-openai-anthropic-and-other-ai-labs]] · [[2026-10-01-ftc-opens-investigation-into-whether-openai-and-anthropic-br]] · [[2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro]] · [[2026-12-28-former-openai-and-anthropic-researchers-allege-lowered-safet]]
 <!-- graph:end -->

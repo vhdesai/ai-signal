@@ -25,8 +25,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-09-indicted-megaspeed-figure-holds-a-stake-worth-over-170-milli
 - 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
-- 2026-10-02-amazon-seeks-to-offload-8-billion-of-nvidia-chips-to-investo
-- 2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in
+- 2026-12-28-singapore-charges-megaspeed-over-161-8m-of-servers-containin
+- 2026-12-28-singapore-brings-first-criminal-charges-against-megaspeed-ov
 embedding_id: 2026-12-13-c4ads-says-megaspeed-is-just-the-tip-of-the-iceberg-in-ai-ch
 event_name: ''
 ---
@@ -40,5 +40,5 @@ The Washington nonprofit that supported reporting on Megaspeed maps three pathwa
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-09-indicted-megaspeed-figure-holds-a-stake-worth-over-170-milli]] · [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-10-02-amazon-seeks-to-offload-8-billion-of-nvidia-chips-to-investo]] · [[2026-11-15-megaspeed-opens-internal-probe-and-says-alice-huang-left-in]]
+**Related:** [[2026-12-09-indicted-megaspeed-figure-holds-a-stake-worth-over-170-milli]] · [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]] · [[2026-12-28-singapore-charges-megaspeed-over-161-8m-of-servers-containin]] · [[2026-12-28-singapore-brings-first-criminal-charges-against-megaspeed-ov]]
 <!-- graph:end -->

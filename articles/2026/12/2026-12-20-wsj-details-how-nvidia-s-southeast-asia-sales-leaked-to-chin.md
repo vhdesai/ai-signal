@@ -27,6 +27,7 @@ related_article_ids:
 - 2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as
 - 2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as
 - 2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee
+- 2026-12-28-singapore-charges-megaspeed-over-161-8m-of-servers-containin
 - 2026-12-24-singapore-will-charge-megaspeed-the-nvidia-customer-at-the-c
 embedding_id: 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
 event_name: ''
@@ -41,5 +42,5 @@ The Wall Street Journal reports that Chinese buyers of Nvidia chips counted on t
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-12-24-singapore-will-charge-megaspeed-the-nvidia-customer-at-the-c]]
+**Related:** [[2026-11-21-wsj-traces-an-alleged-nvidia-chip-smuggling-network-to-an-as]] · [[2026-12-21-scrutiny-of-nvidia-chip-diversion-widens-across-southeast-as]] · [[2026-11-15-southeast-asian-data-centers-come-under-scrutiny-as-megaspee]] · [[2026-12-28-singapore-charges-megaspeed-over-161-8m-of-servers-containin]] · [[2026-12-24-singapore-will-charge-megaspeed-the-nvidia-customer-at-the-c]]
 <!-- graph:end -->

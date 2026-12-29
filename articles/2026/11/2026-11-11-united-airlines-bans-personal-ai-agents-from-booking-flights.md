@@ -23,6 +23,7 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-11-28-restaurants-fight-back-against-ai-booking-agents-as-meta-s-m
+- 2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon
 - 2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss
 - 2026-12-09-uk-regulator-probes-meta-for-blocking-rival-ai-agents-from-w
 embedding_id: 2026-11-11-united-airlines-bans-personal-ai-agents-from-booking-flights
@@ -38,5 +39,5 @@ United said it will restrict unauthorized third-party AI agents, such as Meta's 
 
 **Entities:** [[Meta]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-28-restaurants-fight-back-against-ai-booking-agents-as-meta-s-m]] · [[2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss]] · [[2026-12-09-uk-regulator-probes-meta-for-blocking-rival-ai-agents-from-w]]
+**Related:** [[2026-11-28-restaurants-fight-back-against-ai-booking-agents-as-meta-s-m]] · [[2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon]] · [[2026-09-22-amazon-blocks-meta-s-muse-agent-opening-the-platform-permiss]] · [[2026-12-09-uk-regulator-probes-meta-for-blocking-rival-ai-agents-from-w]]
 <!-- graph:end -->

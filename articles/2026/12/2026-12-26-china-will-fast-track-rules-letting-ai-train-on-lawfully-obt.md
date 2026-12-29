@@ -27,7 +27,7 @@ related_article_ids:
 - 2026-12-26-china-to-fast-track-data-rules-that-support-ai-training
 - 2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully
 - 2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow
-- 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
+- 2026-12-28-china-s-legislature-opens-the-first-reading-of-an-81-article
 embedding_id: 2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Citing state broadcaster CCTV, Bloomberg reports China's National Data Administr
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-26-china-s-data-regulator-to-fast-track-rules-allowing-ai-train]] · [[2026-12-26-china-to-fast-track-data-rules-that-support-ai-training]] · [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully]] · [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]]
+**Related:** [[2026-12-26-china-s-data-regulator-to-fast-track-rules-allowing-ai-train]] · [[2026-12-26-china-to-fast-track-data-rules-that-support-ai-training]] · [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully]] · [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow]] · [[2026-12-28-china-s-legislature-opens-the-first-reading-of-an-81-article]]
 <!-- graph:end -->

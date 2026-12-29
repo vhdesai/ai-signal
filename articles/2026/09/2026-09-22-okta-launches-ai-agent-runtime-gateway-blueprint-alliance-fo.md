@@ -28,8 +28,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-09-22-okta-launches-ai-agent-runtime-gateway-forms-blueprint-allia
 - 2026-08-17-cloudways-launches-managed-ai-agents-with-openclaw-and-herme
+- 2026-12-28-aws-previews-bedrock-managed-agents-for-openai-running-the-c
 - 2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime
-- 2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud
 embedding_id: 2026-09-22-okta-launches-ai-agent-runtime-gateway-blueprint-alliance-fo
 event_name: ''
 ---
@@ -43,5 +43,5 @@ SiliconANGLE and Business Wire report Okta launched an AI Agent Runtime Gateway 
 
 **Entities:** [[Amazon]] · [[Google]] · [[OpenAI]] · [[Salesforce]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-22-okta-launches-ai-agent-runtime-gateway-forms-blueprint-allia]] · [[2026-08-17-cloudways-launches-managed-ai-agents-with-openclaw-and-herme]] · [[2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime]] · [[2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud]]
+**Related:** [[2026-09-22-okta-launches-ai-agent-runtime-gateway-forms-blueprint-allia]] · [[2026-08-17-cloudways-launches-managed-ai-agents-with-openclaw-and-herme]] · [[2026-12-28-aws-previews-bedrock-managed-agents-for-openai-running-the-c]] · [[2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime]]
 <!-- graph:end -->

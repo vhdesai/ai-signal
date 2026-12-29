@@ -1,15 +1,24 @@
 ---
 type: topic-hub
 hub: Infrastructure & Compute
-member_count: 2497
+member_count: 2506
 ---
 
 # Infrastructure & Compute
 
-> Auto-generated topic hub. 2497 connected article(s).
+> Auto-generated topic hub. 2506 connected article(s).
 
+- `2026-12-29` [[2026-12-29-sand-ai-s-482b-magi-2-audio-video-model-gets-day-0-serving-s|Sand.ai's 482B MAGI-2 audio-video model gets day-0 serving support in vLLM-Omni]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-28` [[2026-12-28-singapore-brings-first-criminal-charges-against-megaspeed-ov|Singapore brings first criminal charges against Megaspeed over $161.84M in Nvidia-powered servers]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-28` [[2026-12-28-openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud|OpenAI adds live iPhone and iPad app previews to Codex Cloud]]
+- `2026-12-28` [[2026-12-28-deepseek-and-moonshot-deepen-use-of-huawei-ascend-chips-to-r|DeepSeek and Moonshot deepen use of Huawei Ascend chips to reduce Nvidia dependence]]
+- `2026-12-28` [[2026-12-28-anthropic-pulls-hidden-device-check-module-from-claude-deskt|Anthropic pulls hidden device-check module from Claude Desktop and deletes collected data]]
+- `2026-12-28` [[2026-12-28-aws-previews-bedrock-managed-agents-for-openai-running-the-c|AWS previews Bedrock Managed Agents for OpenAI, running the Codex harness as a managed service]]
 - `2026-12-27` [[2026-12-27-sk-hynix-starts-hbm4e-mass-production-as-the-samsung-rivalry|SK hynix starts HBM4E mass production as the Samsung rivalry intensifies]]
 - `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-first-next-gene|SK hynix begins mass production of HBM4E, the first next-generation AI memory to reach volume]]
+- `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-8-high-hbm4e-ahead-of-sch|SK hynix begins mass production of 8-high HBM4E ahead of schedule]]
 - `2026-12-26` [[2026-12-26-softbank-s-500b-ohio-campus-faces-a-financing-test-after-the|SoftBank's $500B Ohio campus faces a financing test after the SB Energy IPO pause]]
 - `2026-12-26` [[2026-12-26-softbank-s-500-billion-ohio-campus-faces-a-financing-test-as|SoftBank's $500 billion Ohio campus faces a financing test as outgoing officials rush data-center approvals]]
 - `2026-12-26` [[2026-12-26-outgoing-state-officials-rush-ai-data-center-approvals-befor|Outgoing state officials rush AI data-center approvals before moratorium-minded governors take office]]

@@ -23,8 +23,8 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-11-google-deepmind-argues-confidential-computing-can-reconcile
 - 2026-06-24-google-builds-computer-use-into-gemini-3-5-flash
+- 2026-12-27-google-deepmind-rolls-out-cryptanalysis-safeguards-on-gemini
 - 2026-05-13-google-deepmind-ai-enabled-mouse-pointer-powered-by-gemini
-- 2026-05-14-google-deepmind-previews-ai-enabled-pointer-contextual-compu
 embedding_id: 2026-09-23-google-introduces-server-side-memory-to-private-ai-compute
 event_name: ''
 ---
@@ -38,5 +38,5 @@ Private AI Compute now supports secure server-side memory for personal AI, letti
 
 **Entities:** [[Google]] · [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-11-google-deepmind-argues-confidential-computing-can-reconcile]] · [[2026-06-24-google-builds-computer-use-into-gemini-3-5-flash]] · [[2026-05-13-google-deepmind-ai-enabled-mouse-pointer-powered-by-gemini]] · [[2026-05-14-google-deepmind-previews-ai-enabled-pointer-contextual-compu]]
+**Related:** [[2026-12-11-google-deepmind-argues-confidential-computing-can-reconcile]] · [[2026-06-24-google-builds-computer-use-into-gemini-3-5-flash]] · [[2026-12-27-google-deepmind-rolls-out-cryptanalysis-safeguards-on-gemini]] · [[2026-05-13-google-deepmind-ai-enabled-mouse-pointer-powered-by-gemini]]
 <!-- graph:end -->

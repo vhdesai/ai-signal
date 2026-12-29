@@ -1,13 +1,15 @@
 ---
 type: topic-hub
 hub: Company Investments
-member_count: 1670
+member_count: 1672
 ---
 
 # Company Investments
 
-> Auto-generated topic hub. 1670 connected article(s).
+> Auto-generated topic hub. 1672 connected article(s).
 
+- `2026-12-29` [[2026-12-29-ant-group-s-robbyant-raises-about-840-million-as-tencent-s-h|Ant Group's Robbyant raises about $840 million as Tencent's Hypa turns coding agents into robot controllers]]
+- `2026-12-28` [[2026-12-28-singapore-brings-first-criminal-charges-against-megaspeed-ov|Singapore brings first criminal charges against Megaspeed over $161.84M in Nvidia-powered servers]]
 - `2026-12-26` [[2026-12-26-softbank-s-500b-ohio-campus-faces-a-financing-test-after-the|SoftBank's $500B Ohio campus faces a financing test after the SB Energy IPO pause]]
 - `2026-12-26` [[2026-12-26-softbank-s-500-billion-ohio-campus-faces-a-financing-test-as|SoftBank's $500 billion Ohio campus faces a financing test as outgoing officials rush data-center approvals]]
 - `2026-12-26` [[2026-12-26-ai-drove-a-record-410-billion-in-venture-mega-rounds-in-2026|AI drove a record $410 billion in venture mega-rounds in 2026 as Japan picks Sakana AI for up to ¥22 billion]]

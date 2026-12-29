@@ -23,10 +23,10 @@ cross_cutting_topics:
 dedupe_status: duplicate
 canonical_article_id: 2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz
 related_article_ids:
+- 2026-12-27-trump-refuses-to-sign-the-ai-chip-export-bill-but-will-let-i
 - 2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a
 - 2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th
 - 2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin
-- 2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill
 embedding_id: 2026-12-24-trump-says-he-will-sign-the-unanimous-ai-chip-export-control
 event_name: ''
 ---
@@ -40,5 +40,5 @@ After days of hinting at a veto, President Trump told NBC News he will sign the 
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
 **Canonical:** [[2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz]]
-**Related:** [[2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a]] · [[2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th]] · [[2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin]] · [[2026-12-22-trump-won-t-commit-to-signing-the-ai-chip-export-bill]]
+**Related:** [[2026-12-27-trump-refuses-to-sign-the-ai-chip-export-bill-but-will-let-i]] · [[2026-12-22-trump-wavers-on-the-unanimous-chip-export-bill-warning-of-a]] · [[2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th]] · [[2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin]]
 <!-- graph:end -->

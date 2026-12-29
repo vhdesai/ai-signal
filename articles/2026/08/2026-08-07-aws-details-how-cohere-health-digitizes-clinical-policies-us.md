@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici
 - 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
 - 2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed
+- 2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview
 - 2026-11-20-agentic-commerce-scales-up-retail-shopping-agents-and-aws-ag
-- 2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r
 embedding_id: 2026-08-07-aws-details-how-cohere-health-digitizes-clinical-policies-us
 event_name: ''
 ---
@@ -39,5 +39,5 @@ AWS published a case study on Cohere Health's use of Amazon Bedrock AgentCore to
 
 **Entities:** [[Amazon]] · [[Cohere]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-11-20-agentic-commerce-scales-up-retail-shopping-agents-and-aws-ag]] · [[2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r]]
+**Related:** [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview]] · [[2026-11-20-agentic-commerce-scales-up-retail-shopping-agents-and-aws-ag]]
 <!-- graph:end -->

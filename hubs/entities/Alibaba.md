@@ -1,13 +1,16 @@
 ---
 type: entity-hub
 hub: Alibaba
-member_count: 617
+member_count: 620
 ---
 
 # Alibaba
 
-> Auto-generated entity hub. 617 connected article(s).
+> Auto-generated entity hub. 620 connected article(s).
 
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-project-cale-strips-97-of-a-qwen-model-s-expert-neurons-and|Project Cale strips 97% of a Qwen model's expert neurons and keeps a working reasoning core as BAAI releases BrainToken]]
 - `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]

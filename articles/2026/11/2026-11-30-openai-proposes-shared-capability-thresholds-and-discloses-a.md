@@ -26,7 +26,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-30-openai-supports-capability-thresholds-but-leaves-enforcement
 - 2026-08-18-openai-pauses-frontier-rl-runs-over-critical-cyber-capabilit
-- 2026-08-07-openai-pauses-astra-model-development-after-reaching-critica
+- 2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus
 embedding_id: 2026-11-30-openai-proposes-shared-capability-thresholds-and-discloses-a
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Publication time not disclosed; 24–48-hour exception Sam Altman and Greg Brock
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Policy & Regulation]] · [[Model Breakthroughs]] · [[Corporate Moves]]
-**Related:** [[2026-11-30-openai-supports-capability-thresholds-but-leaves-enforcement]] · [[2026-08-18-openai-pauses-frontier-rl-runs-over-critical-cyber-capabilit]] · [[2026-08-07-openai-pauses-astra-model-development-after-reaching-critica]]
+**Related:** [[2026-11-30-openai-supports-capability-thresholds-but-leaves-enforcement]] · [[2026-08-18-openai-pauses-frontier-rl-runs-over-critical-cyber-capabilit]] · [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus]]
 <!-- graph:end -->

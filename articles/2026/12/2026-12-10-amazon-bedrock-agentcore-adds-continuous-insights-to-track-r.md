@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
 - 2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed
 - 2026-09-04-aws-details-lifecycle-policies-for-long-running-agent-memory
-- 2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici
-- 2026-10-08-aws-patches-agentcore-flaw-that-let-one-public-agent-hijack
+- 2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview
+- 2026-12-28-aws-previews-bedrock-managed-agents-for-openai-running-the-c
 embedding_id: 2026-12-10-amazon-bedrock-agentcore-adds-continuous-insights-to-track-r
 event_name: ''
 ---
@@ -40,5 +40,5 @@ AWS added continuous insights to Amazon Bedrock AgentCore, which groups agent fa
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-09-04-aws-details-lifecycle-policies-for-long-running-agent-memory]] · [[2026-08-06-aws-launches-persistent-compute-and-temporal-security-polici]] · [[2026-10-08-aws-patches-agentcore-flaw-that-let-one-public-agent-hijack]]
+**Related:** [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-09-04-aws-details-lifecycle-policies-for-long-running-agent-memory]] · [[2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview]] · [[2026-12-28-aws-previews-bedrock-managed-agents-for-openai-running-the-c]]
 <!-- graph:end -->

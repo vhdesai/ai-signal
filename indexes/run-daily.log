@@ -1,106 +1,93 @@
 
 Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
-Loading weights:  21%|██        | 41/199 [00:00<00:00, 401.34it/s]
-Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1409.76it/s]
+Loading weights:  55%|█████▌    | 110/199 [00:00<00:00, 1098.15it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1910.46it/s]
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 {
   "command": "run-daily",
   "stages": {
     "ingest": {
-      "digests_total": 1933,
-      "digests_changed": 25,
+      "digests_total": 1944,
+      "digests_changed": 12,
       "changed": [
-        "news\\2026-12-23_000000_Publication-Sources.md",
-        "news\\2026-12-24_000000_Publication-Sources.md",
-        "news\\2026-12-24_060044_Inbox_Daily AI News Digest - December 24, 2026.md",
-        "news\\2026-12-24_061805_Inbox_Daily AI News Digest - December 24, 2026.md",
-        "news\\2026-12-24_065416_Inbox_ClawPilot - Daily AI News Digest - December 24, 2026.md",
-        "news\\2026-12-24_070440_Final-Daily-AI-News-Digest.md",
-        "news\\2026-12-24_070726_Inbox_Daily AI News Digest - December 24, 2026.md",
-        "news\\2026-12-25_000000_Publication-Sources.md",
-        "news\\2026-12-25_060106_Inbox_Daily AI News Digest - December 25, 2026.md",
-        "news\\2026-12-25_061659_Inbox_Daily AI News Digest - December 25, 2026.md",
-        "news\\2026-12-25_065019_Inbox_ClawPilot - Daily AI News Digest - December 25, 2026.md",
-        "news\\2026-12-25_070135_Final-Daily-AI-News-Digest.md",
-        "news\\2026-12-25_070407_Inbox_Daily AI News Digest - December 25, 2026.md",
-        "news\\2026-12-26_000000_Publication-Sources.md",
-        "news\\2026-12-26_060127_Inbox_Daily AI News Digest - December 26, 2026.md",
-        "news\\2026-12-26_061733_Inbox_Daily AI News Digest - December 26, 2026.md",
-        "news\\2026-12-26_064923_Inbox_ClawPilot - Daily AI News Digest - December 26, 2026.md",
-        "news\\2026-12-26_070052_Final-Daily-AI-News-Digest.md",
-        "news\\2026-12-26_070318_Inbox_Daily AI News Digest - December 26, 2026.md",
         "news\\2026-12-27_000000_Publication-Sources.md",
-        "news\\2026-12-27_060059_Inbox_Daily AI News Digest - December 27, 2026.md",
-        "news\\2026-12-27_061745_Inbox_Daily AI News Digest - December 27, 2026.md",
-        "news\\2026-12-27_064855_Inbox_ClawPilot - Daily AI News Digest - December 27, 2026.md",
-        "news\\2026-12-27_070029_Final-Daily-AI-News-Digest.md",
-        "news\\2026-12-27_070255_Inbox_Daily AI News Digest - December 27, 2026.md"
+        "news\\2026-12-28_000000_Publication-Sources.md",
+        "news\\2026-12-28_060205_Inbox_Daily AI News Digest - December 28, 2026.md",
+        "news\\2026-12-28_061748_Inbox_Daily AI News Digest - December 28, 2026.md",
+        "news\\2026-12-28_064846_Inbox_ClawPilot - Daily AI News Digest - December 28, 2026.md",
+        "news\\2026-12-28_074309_Inbox_Fw Daily AI News Digest - December 28, 2026.md",
+        "news\\2026-12-29_000000_Publication-Sources.md",
+        "news\\2026-12-29_060107_Inbox_Daily AI News Digest - December 29, 2026.md",
+        "news\\2026-12-29_061723_Inbox_Daily AI News Digest - December 29, 2026.md",
+        "news\\2026-12-29_064923_Inbox_ClawPilot - Daily AI News Digest - December 29, 2026.md",
+        "news\\2026-12-29_070519_Final-Daily-AI-News-Digest.md",
+        "news\\2026-12-29_070754_Inbox_Daily AI News Digest - December 29, 2026.md"
       ]
     },
     "split": {
-      "digests_parsed": 1933,
-      "articles_written": 19482,
+      "digests_parsed": 1944,
+      "articles_written": 19555,
       "events_parsed": 144,
       "event_articles_written": 75,
-      "skipped_publication_sources": 113,
-      "skipped_thin_articles": 5204
+      "skipped_publication_sources": 115,
+      "skipped_thin_articles": 5250
     },
     "index": {
-      "articles_indexed": 14182,
+      "articles_indexed": 14237,
       "embeddings": {
         "enabled": true,
-        "added": 146,
-        "total": 14182,
-        "md_rewritten": 14177
+        "added": 55,
+        "total": 14237,
+        "md_rewritten": 14232
       }
     },
     "dedupe": {
-      "articles": 14182,
+      "articles": 14237,
       "exact_duplicates": 5,
-      "canonical": 10570,
-      "semantic_duplicates": 3607,
-      "related_links": 43211
+      "canonical": 10608,
+      "semantic_duplicates": 3624,
+      "related_links": 43358
     },
     "build-graph": {
       "status": "ok",
-      "articles_linked": 14182,
-      "wikilinks_emitted": 96335,
+      "articles_linked": 14237,
+      "wikilinks_emitted": 96768,
       "entity_hubs": 34,
       "topic_hubs": 8,
       "hubs_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\hubs"
     },
     "validate-urls": {
-      "checked": 7462,
-      "ok": 4717,
-      "broken": 2745,
-      "missing": 6695,
+      "checked": 7489,
+      "ok": 4795,
+      "broken": 2694,
+      "missing": 6723,
       "skipped": 25
     },
     "repair-urls": {
-      "attempted": 0,
-      "repaired": 0,
-      "unresolved": 0,
+      "attempted": 7,
+      "repaired": 2,
+      "unresolved": 5,
       "skipped": 0,
       "reverted": 0,
       "deferred": 0,
       "terminated": "completed",
-      "elapsed_s": 201.1,
+      "elapsed_s": 206.4,
       "max_workers": 10
     },
     "build-site-daily": {
-      "pages": 367,
-      "articles": 14182,
-      "canonical": 10570,
+      "pages": 369,
+      "articles": 14237,
+      "canonical": 10608,
       "site_dir": "C:\\Users\\vdesai\\source\\repos\\Newsletter\\ext-host\\site",
       "mode": "incremental",
-      "changed_articles": 241,
-      "written_files": 116,
-      "elapsed_s": 16.3
+      "changed_articles": 114,
+      "written_files": 97,
+      "elapsed_s": 15.17
     },
     "publish": {
       "status": "dry-run",
       "note": "site/ generated locally; no remote publish configured"
     }
   },
-  "run_log": "indexes\\runs\\run-20261228T161154+0000-3106cb.json"
+  "run_log": "indexes\\runs\\run-20261229T203758+0000-ded9ae.json"
 }

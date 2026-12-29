@@ -21,10 +21,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-ai-paper-audit-flags-work-from-nobel-laureate-david-baker-s
+- 2026-12-28-study-ai-agents-and-ai-assisted-peer-review-are-standardizin
 - 2026-10-08-mathematicians-call-for-openai-boycott-after-ai-generated-pr
 - 2026-10-13-openai-withdraws-three-ai-mathematics-papers-over-proof-erro
 - 2026-05-15-breaking-arxiv-cracks-down-on-unchecked-ai-generated-content
-- 2026-12-03-carnegie-mellon-benchmark-most-ai-agent-research-papers-fail
 embedding_id: 2026-12-15-ai-tools-flag-possible-errors-or-fraud-in-hundreds-of-publis
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The New York Times reports that AI, once feared as an engine of research decepti
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-12-16-ai-paper-audit-flags-work-from-nobel-laureate-david-baker-s]] · [[2026-10-08-mathematicians-call-for-openai-boycott-after-ai-generated-pr]] · [[2026-10-13-openai-withdraws-three-ai-mathematics-papers-over-proof-erro]] · [[2026-05-15-breaking-arxiv-cracks-down-on-unchecked-ai-generated-content]] · [[2026-12-03-carnegie-mellon-benchmark-most-ai-agent-research-papers-fail]]
+**Related:** [[2026-12-16-ai-paper-audit-flags-work-from-nobel-laureate-david-baker-s]] · [[2026-12-28-study-ai-agents-and-ai-assisted-peer-review-are-standardizin]] · [[2026-10-08-mathematicians-call-for-openai-boycott-after-ai-generated-pr]] · [[2026-10-13-openai-withdraws-three-ai-mathematics-papers-over-proof-erro]] · [[2026-05-15-breaking-arxiv-cracks-down-on-unchecked-ai-generated-content]]
 <!-- graph:end -->

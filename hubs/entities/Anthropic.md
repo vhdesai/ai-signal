@@ -1,13 +1,30 @@
 ---
 type: entity-hub
 hub: Anthropic
-member_count: 3231
+member_count: 3248
 ---
 
 # Anthropic
 
-> Auto-generated entity hub. 3231 connected article(s).
+> Auto-generated entity hub. 3248 connected article(s).
 
+- `2026-12-29` [[2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three|PitchBook: Nvidia, now AI's de facto central bank, faces three big tests in 2027]]
+- `2026-12-29` [[2026-12-29-anthropic-apologizes-for-claude-desktop-s-hidden-umber-finch|Anthropic apologizes for Claude Desktop's hidden “Umber Finch” device check and deletes the data]]
+- `2026-12-28` [[2026-12-28-uc-berkeley-maps-the-brain-s-full-navigation-network-offerin|UC Berkeley maps the brain's full navigation network, offering a benchmark for self-driving AI]]
+- `2026-12-28` [[2026-12-28-travis-kalanick-proposes-an-ai-bill-of-rights-aimed-at-the-m|Travis Kalanick proposes an “AI Bill of Rights” aimed at the major labs]]
+- `2026-12-28` [[2026-12-28-sworn-declarations-from-seven-researchers-allege-openai-and|Sworn declarations from seven researchers allege OpenAI and Anthropic lowered safety standards to ship faster]]
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-28` [[2026-12-28-researchers-coax-amazon-s-health-ai-assistant-into-revealing|Researchers coax Amazon's health AI assistant into revealing internal details]]
+- `2026-12-28` [[2026-12-28-former-openai-and-anthropic-researchers-allege-lowered-safet|Former OpenAI and Anthropic researchers allege lowered safety standards in sworn court declarations]]
+- `2026-12-28` [[2026-12-28-china-s-largest-state-banks-plan-10-15-cybersecurity-budget|China's largest state banks plan 10–15% cybersecurity budget increases for 2027 as AI-assisted hacking rises]]
+- `2026-12-28` [[2026-12-28-anthropic-switches-off-a-hidden-device-fingerprinting-test-i|Anthropic switches off a hidden device-fingerprinting test in Claude Desktop after developers flag it]]
+- `2026-12-28` [[2026-12-28-anthropic-removes-hidden-umber-finch-device-scanner-from-cla|Anthropic removes hidden “Umber Finch” device scanner from Claude Desktop and deletes collected data]]
+- `2026-12-28` [[2026-12-28-anthropic-pulls-hidden-device-check-module-from-claude-deskt|Anthropic pulls hidden device-check module from Claude Desktop and deletes collected data]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
+- `2026-12-27` [[2026-12-27-google-deepmind-rolls-out-cryptanalysis-safeguards-on-gemini|Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon]]
+- `2026-12-27` [[2026-12-27-google-deepmind-blocks-gemini-from-helping-break-widely-used|Google DeepMind blocks Gemini from helping break widely used encryption]]
 - `2026-12-26` [[2026-12-26-wsj-north-korean-hackers-used-gemini-chatgpt-claude-and-grok|WSJ: North Korean hackers used Gemini, ChatGPT, Claude and Grok in a $400M+ crypto-theft scheme]]
 - `2026-12-26` [[2026-12-26-stanford-researcher-says-claude-opus-silently-removed-protei|Stanford researcher says Claude Opus silently removed protein sequences from training data]]
 - `2026-12-26` [[2026-12-26-stanford-researcher-says-claude-opus-silently-cut-protein-da|Stanford researcher says Claude Opus silently cut protein data from his training set; Anthropic calls it “bad generalisation”]]

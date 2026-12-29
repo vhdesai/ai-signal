@@ -23,7 +23,7 @@ themes:
 - infrastructure-investments
 cross_cutting_topics: []
 dedupe_status: duplicate
-canonical_article_id: 2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-first-next-gene
+canonical_article_id: 2026-12-27-sk-hynix-begins-mass-production-of-8-high-hbm4e-ahead-of-sch
 related_article_ids: []
 embedding_id: 2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-industry-s-firs
 event_name: ''
@@ -38,5 +38,5 @@ SK hynix said Sunday it has started mass-producing HBM4E, its seventh-generation
 
 **Entities:** [[Apple]] · [[Google]] · [[Samsung]]
 **Topics:** [[Corporate Moves]] · [[Infrastructure Investments]]
-**Canonical:** [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-first-next-gene]]
+**Canonical:** [[2026-12-27-sk-hynix-begins-mass-production-of-8-high-hbm4e-ahead-of-sch]]
 <!-- graph:end -->

@@ -25,6 +25,7 @@ related_article_ids:
 - 2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again
 - 2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade
 - 2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is
+- 2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three
 embedding_id: 2026-10-10-reported-nvidia-reflection-ai-talks-remain-unconfirmed-but-s
 event_name: ''
 ---
@@ -38,5 +39,5 @@ Reuters relayed Financial Times reporting that Nvidia is in early discussions to
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Corporate Moves]] · [[M&A Activity]]
-**Related:** [[2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again]] · [[2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade]] · [[2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is]]
+**Related:** [[2026-10-06-nvidia-heads-toward-6t-as-analysts-raise-targets-again]] · [[2026-07-09-nvidia-s-valuation-resets-to-pre-ai-boom-levels-as-the-trade]] · [[2026-11-12-without-huang-nvidia-s-role-as-the-ai-economy-s-financier-is]] · [[2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three]]
 <!-- graph:end -->

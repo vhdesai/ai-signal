@@ -27,6 +27,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a
 - 2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi
+- 2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon
 - 2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping
 - 2026-05-28-meta-and-amazon-move-to-monetize-ai-assistants-more-directly
 embedding_id: 2026-12-25-amazon-in-talks-to-let-openai-and-meta-shopping-agents-into
@@ -42,5 +43,5 @@ The Financial Times reports Amazon is discussing tie-ins with Meta and OpenAI fo
 
 **Entities:** [[Amazon]] · [[Meta]] · [[OpenAI]] · [[Perplexity]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a]] · [[2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi]] · [[2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping]] · [[2026-05-28-meta-and-amazon-move-to-monetize-ai-assistants-more-directly]]
+**Related:** [[2026-12-25-amazon-reportedly-in-talks-to-let-openai-and-meta-shopping-a]] · [[2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi]] · [[2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon]] · [[2026-09-30-amazon-blocks-meta-s-muse-ai-agent-from-shopping]] · [[2026-05-28-meta-and-amazon-move-to-monetize-ai-assistants-more-directly]]
 <!-- graph:end -->

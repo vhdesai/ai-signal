@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-12-25-us-chip-export-bill-awaits-signature-beijing-threatens-count
 - 2026-12-25-trump-says-he-will-sign-bill-tightening-china-s-access-to-ai
 - 2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz
+- 2026-12-27-trump-lets-chip-export-control-law-take-effect-without-his-s
 - 2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad
-- 2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin
 embedding_id: 2026-12-24-trump-says-he-will-sign-china-ai-chip-export-bill-beijing-th
 event_name: ''
 ---
@@ -38,5 +38,5 @@ President Trump said on December 24 that he will sign the Export Controls Modern
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-25-us-chip-export-bill-awaits-signature-beijing-threatens-count]] · [[2026-12-25-trump-says-he-will-sign-bill-tightening-china-s-access-to-ai]] · [[2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz]] · [[2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad]] · [[2026-12-23-ai-chip-export-bill-trump-faces-a-january-1-deadline-as-chin]]
+**Related:** [[2026-12-25-us-chip-export-bill-awaits-signature-beijing-threatens-count]] · [[2026-12-25-trump-says-he-will-sign-bill-tightening-china-s-access-to-ai]] · [[2026-12-24-trump-says-he-will-sign-the-ai-chip-export-controls-moderniz]] · [[2026-12-27-trump-lets-chip-export-control-law-take-effect-without-his-s]] · [[2026-12-22-us-chip-export-bill-trump-noncommittal-as-china-weighs-broad]]
 <!-- graph:end -->

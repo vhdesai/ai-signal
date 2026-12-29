@@ -1,13 +1,15 @@
 ---
 type: entity-hub
 hub: Baidu
-member_count: 233
+member_count: 235
 ---
 
 # Baidu
 
-> Auto-generated entity hub. 233 connected article(s).
+> Auto-generated entity hub. 235 connected article(s).
 
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
 - `2026-12-25` [[2026-12-25-mit-and-microsoft-research-study-github-copilot-adoption-cut|MIT and Microsoft Research study: GitHub Copilot adoption cut entry-level developer hiring about 40%]]

@@ -23,6 +23,7 @@ canonical_article_id: null
 related_article_ids:
 - 2026-11-20-nvidia-open-sources-nemotron-labs-sigma-a-family-of-continuo
 - 2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi
+- 2026-12-29-sand-ai-s-482b-magi-2-audio-video-model-gets-day-0-serving-s
 - 2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex
 - 2026-05-31-fresh-arxiv-wave-centers-on-inference-efficiency-and-faithfu
 embedding_id: 2026-12-16-cornell-and-cmu-release-openvgl-an-open-3d-geometry-model-ne
@@ -37,5 +38,5 @@ OpenVGL is pre-trained on about 4 million unlabeled video clips and then adapted
 ## Connections
 
 **Topics:** [[Model Breakthroughs]]
-**Related:** [[2026-11-20-nvidia-open-sources-nemotron-labs-sigma-a-family-of-continuo]] · [[2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi]] · [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex]] · [[2026-05-31-fresh-arxiv-wave-centers-on-inference-efficiency-and-faithfu]]
+**Related:** [[2026-11-20-nvidia-open-sources-nemotron-labs-sigma-a-family-of-continuo]] · [[2026-05-26-trisplat-simulation-ready-feed-forward-3d-scene-reconstructi]] · [[2026-12-29-sand-ai-s-482b-magi-2-audio-video-model-gets-day-0-serving-s]] · [[2026-12-18-nvidia-releases-nemotron-cascade-3-an-open-30b-mixture-of-ex]] · [[2026-05-31-fresh-arxiv-wave-centers-on-inference-efficiency-and-faithfu]]
 <!-- graph:end -->

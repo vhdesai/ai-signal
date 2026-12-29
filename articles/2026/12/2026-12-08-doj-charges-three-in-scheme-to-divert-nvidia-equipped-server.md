@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-12-08-doj-indictment-alleges-chinese-executive-worked-for-megaspee
 - 2026-12-08-us-indictment-accuses-executive-of-diverting-2-5-billion-in
 - 2026-12-08-doj-names-megaspeed-in-a-chip-diversion-indictment-as-nvidia
-- 2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin
+- 2026-12-28-singapore-charges-megaspeed-over-161-8m-of-servers-containin
 embedding_id: 2026-12-08-doj-charges-three-in-scheme-to-divert-nvidia-equipped-server
 event_name: ''
 ---
@@ -40,5 +40,5 @@ A superseding indictment adds Chinese executive Shuwei "Sam" Shao to the case ag
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Global AI Race]]
-**Related:** [[2026-12-08-doj-ties-megaspeed-to-nvidia-chip-diversion-in-superseding-i]] · [[2026-12-08-doj-indictment-alleges-chinese-executive-worked-for-megaspee]] · [[2026-12-08-us-indictment-accuses-executive-of-diverting-2-5-billion-in]] · [[2026-12-08-doj-names-megaspeed-in-a-chip-diversion-indictment-as-nvidia]] · [[2026-12-20-wsj-details-how-nvidia-s-southeast-asia-sales-leaked-to-chin]]
+**Related:** [[2026-12-08-doj-ties-megaspeed-to-nvidia-chip-diversion-in-superseding-i]] · [[2026-12-08-doj-indictment-alleges-chinese-executive-worked-for-megaspee]] · [[2026-12-08-us-indictment-accuses-executive-of-diverting-2-5-billion-in]] · [[2026-12-08-doj-names-megaspeed-in-a-chip-diversion-indictment-as-nvidia]] · [[2026-12-28-singapore-charges-megaspeed-over-161-8m-of-servers-containin]]
 <!-- graph:end -->

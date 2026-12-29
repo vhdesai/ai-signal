@@ -23,10 +23,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon
 - 2026-12-18-stripe-tests-commissions-for-shopping-agents-as-google-walls
 - 2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us
 - 2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar
-- 2026-05-05-microsoft-s-agent-365-a-platform-for-discovering-governing-a
 embedding_id: 2026-12-18-google-will-bar-ai-agents-from-its-ad-platforms-without-perm
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Google Ad Manager's updated platform policies require explicit permission for au
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-18-stripe-tests-commissions-for-shopping-agents-as-google-walls]] · [[2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us]] · [[2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar]] · [[2026-05-05-microsoft-s-agent-365-a-platform-for-discovering-governing-a]]
+**Related:** [[2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon]] · [[2026-12-18-stripe-tests-commissions-for-shopping-agents-as-google-walls]] · [[2026-05-02-chatgpt-s-opt-in-by-default-advertising-tracking-for-free-us]] · [[2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar]]
 <!-- graph:end -->

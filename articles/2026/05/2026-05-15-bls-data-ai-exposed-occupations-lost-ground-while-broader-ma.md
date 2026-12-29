@@ -21,8 +21,8 @@ related_article_ids:
 - 2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs
 - 2026-05-11-92-000-tech-layoffs-in-first-five-months-of-2026-meta-micros
 - 2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w
+- 2026-12-28-ai-s-2027-labor-impact-may-show-up-as-a-patching-burden-rath
 - 2026-05-27-labor-market-evidence-still-does-not-show-a-broad-ai-driven
-- 2026-12-19-reuters-more-evidence-backs-young-workers-fears-that-ai-is-t
 embedding_id: 2026-05-15-bls-data-ai-exposed-occupations-lost-ground-while-broader-ma
 event_name: ''
 ---
@@ -34,5 +34,5 @@ U.S. Bureau of Labor Statistics data show employment in 18 AI-exposed occupation
 <!-- graph:start -->
 ## Connections
 
-**Related:** [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]] · [[2026-05-11-92-000-tech-layoffs-in-first-five-months-of-2026-meta-micros]] · [[2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w]] · [[2026-05-27-labor-market-evidence-still-does-not-show-a-broad-ai-driven]] · [[2026-12-19-reuters-more-evidence-backs-young-workers-fears-that-ai-is-t]]
+**Related:** [[2026-08-24-stanford-entry-level-employment-in-the-most-ai-exposed-jobs]] · [[2026-05-11-92-000-tech-layoffs-in-first-five-months-of-2026-meta-micros]] · [[2026-12-19-reuters-mounting-evidence-that-ai-is-shrinking-entry-level-w]] · [[2026-12-28-ai-s-2027-labor-impact-may-show-up-as-a-patching-burden-rath]] · [[2026-05-27-labor-market-evidence-still-does-not-show-a-broad-ai-driven]]
 <!-- graph:end -->

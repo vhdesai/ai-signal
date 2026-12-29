@@ -24,10 +24,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-05-14-trump-administration-shows-shifting-rhetoric-on-ai-regulatio
+- 2026-12-23-sec-staff-pressed-anthropic-to-use-the-white-house-s-super-i
 - 2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa
 - 2026-12-09-microsoft-s-smith-warns-of-ai-neuralese-as-white-house-conve
 - 2026-05-08-in-a-significant-reversal-the-trump-administration-signed-ag
-- 2026-07-30-microsoft-is-openly-competing-with-openai-and-anthropic
 embedding_id: 2026-10-11-trump-s-super-intelligence-rebrand-gains-steam
 event_name: ''
 ---
@@ -41,5 +41,5 @@ Business Insider and The Decoder report Trump’s push to rebrand AI language to
 
 **Entities:** [[Anthropic]] · [[Microsoft]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-05-14-trump-administration-shows-shifting-rhetoric-on-ai-regulatio]] · [[2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa]] · [[2026-12-09-microsoft-s-smith-warns-of-ai-neuralese-as-white-house-conve]] · [[2026-05-08-in-a-significant-reversal-the-trump-administration-signed-ag]] · [[2026-07-30-microsoft-is-openly-competing-with-openai-and-anthropic]]
+**Related:** [[2026-05-14-trump-administration-shows-shifting-rhetoric-on-ai-regulatio]] · [[2026-12-23-sec-staff-pressed-anthropic-to-use-the-white-house-s-super-i]] · [[2026-09-30-trump-ai-safety-lunch-google-anthropic-meta-nvidia-openai-xa]] · [[2026-12-09-microsoft-s-smith-warns-of-ai-neuralese-as-white-house-conve]] · [[2026-05-08-in-a-significant-reversal-the-trump-administration-signed-ag]]
 <!-- graph:end -->

@@ -1,15 +1,19 @@
 ---
 type: entity-hub
 hub: xAI
-member_count: 545
+member_count: 549
 ---
 
 # xAI
 
-> Auto-generated entity hub. 545 connected article(s).
+> Auto-generated entity hub. 549 connected article(s).
 
+- `2026-12-29` [[2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three|PitchBook: Nvidia, now AI's de facto central bank, faces three big tests in 2027]]
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
 - `2026-12-27` [[2026-12-27-musk-s-chart-puts-the-best-grok-4-8-candidate-at-56-8-behind|Musk's chart puts the best Grok 4.8 candidate at 56.8, behind Gemini 4 Neon, as a 72.9M open model draws attention]]
 - `2026-12-27` [[2026-12-27-musk-posts-a-chart-putting-xai-s-best-grok-4-8-candidate-at|Musk posts a chart putting xAI's best Grok 4.8 candidate at 56.8, just behind Google's Gemini 4 Neon]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-26` [[2026-12-26-wsj-north-korean-hackers-used-gemini-chatgpt-claude-and-grok|WSJ: North Korean hackers used Gemini, ChatGPT, Claude and Grok in a $400M+ crypto-theft scheme]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-musk-grok-4-8-will-run-on-a-1-8t-parameter-looped-model-beta|Musk: Grok 4.8 will run on a 1.8T-parameter "looped" model, beta shortly after Christmas]]

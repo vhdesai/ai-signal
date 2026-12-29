@@ -21,9 +21,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-08-06-nvidia-assembles-new-ai-safety-engineering-team-doubles-down
+- 2026-12-27-jensen-huang-says-nvidia-will-become-a-frontier-ai-model-com
 - 2026-07-06-open-models-now-underpin-the-bulk-of-frontier-ai-research-at
 - 2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl
-- 2026-04-06-axios-reported-that-meta-is-developing-open-source-variants
 embedding_id: 2026-12-21-nvidia-and-spacexsi-join-the-frontier-model-forum
 event_name: ''
 ---
@@ -37,5 +37,5 @@ The industry body focused on frontier-AI safety added Nvidia and SpaceXSI, bring
 
 **Entities:** [[NVIDIA]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-08-06-nvidia-assembles-new-ai-safety-engineering-team-doubles-down]] · [[2026-07-06-open-models-now-underpin-the-bulk-of-frontier-ai-research-at]] · [[2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl]] · [[2026-04-06-axios-reported-that-meta-is-developing-open-source-variants]]
+**Related:** [[2026-08-06-nvidia-assembles-new-ai-safety-engineering-team-doubles-down]] · [[2026-12-27-jensen-huang-says-nvidia-will-become-a-frontier-ai-model-com]] · [[2026-07-06-open-models-now-underpin-the-bulk-of-frontier-ai-research-at]] · [[2026-07-27-nvidia-launches-open-secure-ai-alliance-without-openai-googl]]
 <!-- graph:end -->

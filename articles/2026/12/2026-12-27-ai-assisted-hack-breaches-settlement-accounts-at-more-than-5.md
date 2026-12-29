@@ -25,8 +25,8 @@ related_article_ids:
 - 2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-more-than
 - 2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-50-chinese
 - 2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c
+- 2026-12-28-china-s-largest-state-banks-plan-10-15-cybersecurity-budget
 - 2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l
-- 2026-12-16-ai-powered-attacks-reach-the-justice-department-as-banks-tel
 embedding_id: 2026-12-27-ai-assisted-hack-breaches-settlement-accounts-at-more-than-5
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Hackers using AI breached settlement accounts at more than 50 third-party paymen
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-more-than]] · [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-50-chinese]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]] · [[2026-12-16-ai-powered-attacks-reach-the-justice-department-as-banks-tel]]
+**Related:** [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-more-than]] · [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-50-chinese]] · [[2026-12-04-china-linked-hackers-used-an-ai-attack-framework-to-breach-c]] · [[2026-12-28-china-s-largest-state-banks-plan-10-15-cybersecurity-budget]] · [[2026-11-25-chinese-ai-labs-face-a-dire-future-as-the-us-closes-a-chip-l]]
 <!-- graph:end -->

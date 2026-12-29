@@ -1,13 +1,22 @@
 ---
 type: entity-hub
 hub: DeepSeek
-member_count: 726
+member_count: 735
 ---
 
 # DeepSeek
 
-> Auto-generated entity hub. 726 connected article(s).
+> Auto-generated entity hub. 735 connected article(s).
 
+- `2026-12-29` [[2026-12-29-china-s-ai-stack-gains-ground-as-deepseek-takes-56-of-openro|China's AI stack gains ground as DeepSeek takes 56% of OpenRouter traffic and trains on Huawei chips]]
+- `2026-12-28` [[2026-12-28-uc-berkeley-maps-the-brain-s-full-navigation-network-offerin|UC Berkeley maps the brain's full navigation network, offering a benchmark for self-driving AI]]
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-28` [[2026-12-28-researchers-coax-amazon-s-health-ai-assistant-into-revealing|Researchers coax Amazon's health AI assistant into revealing internal details]]
+- `2026-12-28` [[2026-12-28-nikkei-deepseek-and-moonshot-shift-more-ai-work-onto-huawei|Nikkei: DeepSeek and Moonshot shift more AI work onto Huawei chips]]
+- `2026-12-28` [[2026-12-28-deepseek-and-moonshot-deepen-use-of-huawei-ascend-chips-to-r|DeepSeek and Moonshot deepen use of Huawei Ascend chips to reduce Nvidia dependence]]
+- `2026-12-28` [[2026-12-28-china-s-largest-state-banks-plan-10-15-cybersecurity-budget|China's largest state banks plan 10–15% cybersecurity budget increases for 2027 as AI-assisted hacking rises]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
 - `2026-12-25` [[2026-12-25-omni-cowork-benchmark-frontier-agents-complete-only-4-of-rea|Omni-CoWork benchmark: frontier agents complete only 4% of real meeting-to-file editing tasks]]

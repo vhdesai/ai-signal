@@ -20,6 +20,7 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow
 - 2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan
 - 2026-12-15-openai-enterprise-ai-use-more-than-doubled-in-2026-and-the-g
 embedding_id: 2026-11-24-openai-preps-an-athena-data-platform-to-make-its-enterprise
@@ -35,5 +36,5 @@ OpenAI has told some customers and partners that it is developing Athena, a data
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-12-15-openai-enterprise-ai-use-more-than-doubled-in-2026-and-the-g]]
+**Related:** [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow]] · [[2026-08-12-openai-publishes-enterprise-research-on-moving-from-assistan]] · [[2026-12-15-openai-enterprise-ai-use-more-than-doubled-in-2026-and-the-g]]
 <!-- graph:end -->

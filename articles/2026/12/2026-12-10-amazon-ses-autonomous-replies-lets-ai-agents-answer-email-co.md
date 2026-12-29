@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with
 - 2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime
 - 2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed
-- 2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud
+- 2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview
 embedding_id: 2026-12-10-amazon-ses-autonomous-replies-lets-ai-agents-answer-email-co
 event_name: ''
 ---
@@ -40,5 +40,5 @@ AWS announced Autonomous Replies for Amazon Simple Email Service, which turns ou
 
 **Entities:** [[Amazon]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-13-aws-open-sources-pizza-bot-an-inbox-for-background-ai-agents]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-10-02-aws-unveils-well-architected-ai-agent-that-acts-like-a-cloud]]
+**Related:** [[2026-09-13-aws-open-sources-pizza-bot-an-inbox-for-background-ai-agents]] · [[2026-09-03-aws-publishes-ai-driven-development-lifecycle-patterns-with]] · [[2026-03-28-openai-and-amazon-web-services-announced-a-stateful-runtime]] · [[2026-09-02-aws-demonstrates-agentic-architecture-documentation-with-bed]] · [[2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview]]
 <!-- graph:end -->

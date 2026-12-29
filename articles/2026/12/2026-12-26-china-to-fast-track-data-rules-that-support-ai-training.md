@@ -24,8 +24,8 @@ related_article_ids:
 - 2026-12-26-china-s-data-regulator-to-fast-track-rules-allowing-ai-train
 - 2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt
 - 2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully
-- 2026-05-22-china-advances-comprehensive-ai-legislation-as-us-regulatory
-- 2026-09-13-china-s-data-regulator-plans-standards-for-embodied-ai-train
+- 2026-12-28-china-s-top-legislature-begins-reviewing-its-first-comprehen
+- 2026-12-28-china-s-draft-national-ai-law-goes-to-its-top-legislature-fo
 embedding_id: 2026-12-26-china-to-fast-track-data-rules-that-support-ai-training
 event_name: ''
 ---
@@ -38,5 +38,5 @@ China's National Data Administration set nine 2027 priorities at its annual work
 ## Connections
 
 **Topics:** [[Policy & Regulation]] · [[Global AI Race]]
-**Related:** [[2026-12-26-china-s-data-regulator-to-fast-track-rules-allowing-ai-train]] · [[2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt]] · [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully]] · [[2026-05-22-china-advances-comprehensive-ai-legislation-as-us-regulatory]] · [[2026-09-13-china-s-data-regulator-plans-standards-for-embodied-ai-train]]
+**Related:** [[2026-12-26-china-s-data-regulator-to-fast-track-rules-allowing-ai-train]] · [[2026-12-26-china-will-fast-track-rules-letting-ai-train-on-lawfully-obt]] · [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully]] · [[2026-12-28-china-s-top-legislature-begins-reviewing-its-first-comprehen]] · [[2026-12-28-china-s-draft-national-ai-law-goes-to-its-top-legislature-fo]]
 <!-- graph:end -->

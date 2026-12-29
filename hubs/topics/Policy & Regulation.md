@@ -1,13 +1,40 @@
 ---
 type: topic-hub
 hub: Policy & Regulation
-member_count: 3124
+member_count: 3151
 ---
 
 # Policy & Regulation
 
-> Auto-generated topic hub. 3124 connected article(s).
+> Auto-generated topic hub. 3151 connected article(s).
 
+- `2026-12-29` [[2026-12-29-google-says-an-attacker-stole-code-for-two-gemini-models-fro|Google says an attacker stole code for two Gemini models from a testing environment over Christmas]]
+- `2026-12-29` [[2026-12-29-anthropic-apologizes-for-claude-desktop-s-hidden-umber-finch|Anthropic apologizes for Claude Desktop's hidden “Umber Finch” device check and deletes the data]]
+- `2026-12-29` [[2026-12-29-ai-assisted-attacks-push-wyoming-into-a-cyber-emergency-and|AI-assisted attacks push Wyoming into a cyber emergency and Chinese banks to raise security budgets]]
+- `2026-12-28` [[2026-12-28-trump-lets-the-chip-export-law-take-effect-unsigned-as-singa|Trump lets the chip export law take effect unsigned as Singapore charges Megaspeed]]
+- `2026-12-28` [[2026-12-28-travis-kalanick-proposes-an-ai-bill-of-rights-aimed-at-the-m|Travis Kalanick proposes an “AI Bill of Rights” aimed at the major labs]]
+- `2026-12-28` [[2026-12-28-sworn-declarations-from-seven-researchers-allege-openai-and|Sworn declarations from seven researchers allege OpenAI and Anthropic lowered safety standards to ship faster]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-28` [[2026-12-28-singapore-charges-megaspeed-over-161-8m-of-servers-containin|Singapore charges Megaspeed over $161.8M of servers containing Nvidia chips]]
+- `2026-12-28` [[2026-12-28-singapore-brings-first-criminal-charges-against-megaspeed-ov|Singapore brings first criminal charges against Megaspeed over $161.84M in Nvidia-powered servers]]
+- `2026-12-28` [[2026-12-28-researchers-coax-amazon-s-health-ai-assistant-into-revealing|Researchers coax Amazon's health AI assistant into revealing internal details]]
+- `2026-12-28` [[2026-12-28-openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud|OpenAI adds live iPhone and iPad app previews to Codex Cloud]]
+- `2026-12-28` [[2026-12-28-german-consumer-group-sends-meta-a-formal-legal-warning-over|German consumer group sends Meta a formal legal warning over its Muse AI agent’s terms]]
+- `2026-12-28` [[2026-12-28-former-openai-and-anthropic-researchers-allege-lowered-safet|Former OpenAI and Anthropic researchers allege lowered safety standards in sworn court declarations]]
+- `2026-12-28` [[2026-12-28-china-s-top-legislature-begins-reviewing-its-first-comprehen|China's top legislature begins reviewing its first comprehensive national AI law]]
+- `2026-12-28` [[2026-12-28-china-s-top-legislature-begins-first-reading-of-a-national-a|China's top legislature begins first reading of a national AI law]]
+- `2026-12-28` [[2026-12-28-china-s-legislature-opens-the-first-reading-of-an-81-article|China's legislature opens the first reading of an 81-article national AI law]]
+- `2026-12-28` [[2026-12-28-china-s-draft-national-ai-law-goes-to-its-top-legislature-fo|China's draft national AI Law goes to its top legislature for first reading]]
+- `2026-12-28` [[2026-12-28-anthropic-removes-hidden-umber-finch-device-scanner-from-cla|Anthropic removes hidden “Umber Finch” device scanner from Claude Desktop and deletes collected data]]
+- `2026-12-28` [[2026-12-28-anthropic-pulls-hidden-device-check-module-from-claude-deskt|Anthropic pulls hidden device-check module from Claude Desktop and deletes collected data]]
+- `2026-12-28` [[2026-12-28-ai-s-2027-labor-impact-may-show-up-as-a-patching-burden-rath|AI's 2027 labor impact may show up as a patching burden rather than mass job loss]]
+- `2026-12-27` [[2026-12-27-trump-refuses-to-sign-the-ai-chip-export-bill-but-will-let-i|Trump refuses to sign the AI-chip export bill but will let it become law on January 1]]
+- `2026-12-27` [[2026-12-27-trump-lets-chip-export-control-law-take-effect-without-his-s|Trump lets chip export-control law take effect without his signature]]
+- `2026-12-27` [[2026-12-27-satya-nadella-treat-ai-models-and-agents-as-potential-inside|Satya Nadella: treat AI models and agents as potential insider risks, with an emergency brake]]
+- `2026-12-27` [[2026-12-27-mistral-confirms-a-november-intrusion-into-some-vibe-agent-s|Mistral confirms a November intrusion into some Vibe agent sandboxes]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
+- `2026-12-27` [[2026-12-27-google-deepmind-rolls-out-cryptanalysis-safeguards-on-gemini|Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon]]
+- `2026-12-27` [[2026-12-27-google-deepmind-blocks-gemini-from-helping-break-widely-used|Google DeepMind blocks Gemini from helping break widely used encryption]]
 - `2026-12-27` [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-more-than|AI-assisted hackers breach settlement accounts at more than 50 Chinese payment firms]]
 - `2026-12-27` [[2026-12-27-ai-assisted-hack-breaches-settlement-accounts-at-more-than-5|AI-assisted hack breaches settlement accounts at more than 50 Chinese payment firms]]
 - `2026-12-26` [[2026-12-26-yougov-poll-western-public-opinion-on-ai-defined-by-distrust|YouGov poll: Western public opinion on AI defined by distrust]]

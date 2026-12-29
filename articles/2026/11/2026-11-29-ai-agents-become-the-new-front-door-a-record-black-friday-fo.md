@@ -23,10 +23,10 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-18-stripe-tests-commissions-for-shopping-agents-as-google-walls
+- 2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon
 - 2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi
 - 2026-12-22-ai-answers-squeeze-google-s-ad-machine-as-ceos-tell-dealbook
 - 2026-10-19-industry-stripe-says-ai-agent-purchases-are-adding-up-but-wo
-- 2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c
 embedding_id: 2026-11-29-ai-agents-become-the-new-front-door-a-record-black-friday-fo
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Stripe data showed agent-driven transaction volume on Black Friday ran 36% above
 
 **Entities:** [[Amazon]] · [[Google]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-18-stripe-tests-commissions-for-shopping-agents-as-google-walls]] · [[2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi]] · [[2026-12-22-ai-answers-squeeze-google-s-ad-machine-as-ceos-tell-dealbook]] · [[2026-10-19-industry-stripe-says-ai-agent-purchases-are-adding-up-but-wo]] · [[2026-12-20-the-information-expects-the-ai-driven-software-sell-off-to-c]]
+**Related:** [[2026-12-18-stripe-tests-commissions-for-shopping-agents-as-google-walls]] · [[2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon]] · [[2026-12-21-amazon-lets-an-outside-ai-agent-show-its-listings-for-the-fi]] · [[2026-12-22-ai-answers-squeeze-google-s-ad-machine-as-ceos-tell-dealbook]] · [[2026-10-19-industry-stripe-says-ai-agent-purchases-are-adding-up-but-wo]]
 <!-- graph:end -->

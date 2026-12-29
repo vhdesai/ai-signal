@@ -22,11 +22,11 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon
 - 2026-11-29-ai-agents-become-the-new-front-door-a-record-black-friday-fo
 - 2026-10-19-industry-stripe-says-ai-agent-purchases-are-adding-up-but-wo
 - 2026-12-18-google-will-bar-ai-agents-from-its-ad-platforms-without-perm
 - 2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa
-- 2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar
 embedding_id: 2026-12-18-stripe-tests-commissions-for-shopping-agents-as-google-walls
 event_name: ''
 ---
@@ -40,5 +40,5 @@ Stripe, the dominant payment provider for AI agents, is testing a preview featur
 
 **Entities:** [[Google]] · [[Meta]]
 **Topics:** [[Infrastructure & Compute]]
-**Related:** [[2026-11-29-ai-agents-become-the-new-front-door-a-record-black-friday-fo]] · [[2026-10-19-industry-stripe-says-ai-agent-purchases-are-adding-up-but-wo]] · [[2026-12-18-google-will-bar-ai-agents-from-its-ad-platforms-without-perm]] · [[2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa]] · [[2026-11-28-google-s-new-rules-for-ai-agents-in-gmail-and-workspace-spar]]
+**Related:** [[2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon]] · [[2026-11-29-ai-agents-become-the-new-front-door-a-record-black-friday-fo]] · [[2026-10-19-industry-stripe-says-ai-agent-purchases-are-adding-up-but-wo]] · [[2026-12-18-google-will-bar-ai-agents-from-its-ad-platforms-without-perm]] · [[2026-10-06-websites-are-starting-to-block-ai-agents-a-new-access-standa]]
 <!-- graph:end -->

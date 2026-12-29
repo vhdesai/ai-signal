@@ -27,9 +27,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu
 - 2026-12-12-wsj-openai-missed-most-of-its-november-revenue-targets-as-gr
+- 2026-12-28-openai-misses-its-internal-q4-target-and-the-information-flo
 - 2026-12-11-wsj-openai-missed-a-product-revenue-goal-by-42-and-is-bettin
 - 2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt
-- 2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin
 embedding_id: 2026-12-12-openai-reportedly-missed-most-of-its-november-revenue-target
 event_name: ''
 ---
@@ -43,5 +43,5 @@ Internal figures reported by The Wall Street Journal show OpenAI's revenue grew 
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]] · [[Company Investments]] · [[Global AI Race]]
-**Related:** [[2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu]] · [[2026-12-12-wsj-openai-missed-most-of-its-november-revenue-targets-as-gr]] · [[2026-12-11-wsj-openai-missed-a-product-revenue-goal-by-42-and-is-bettin]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]] · [[2026-12-13-openai-s-revenue-wobble-a-new-leaderboard-leader-and-mountin]]
+**Related:** [[2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu]] · [[2026-12-12-wsj-openai-missed-most-of-its-november-revenue-targets-as-gr]] · [[2026-12-28-openai-misses-its-internal-q4-target-and-the-information-flo]] · [[2026-12-11-wsj-openai-missed-a-product-revenue-goal-by-42-and-is-bettin]] · [[2026-12-04-openai-is-running-nearly-20-behind-its-revenue-forecast-hitt]]
 <!-- graph:end -->

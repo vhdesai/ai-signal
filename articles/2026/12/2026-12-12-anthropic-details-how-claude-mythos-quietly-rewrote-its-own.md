@@ -23,9 +23,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-12-anthropic-discloses-claude-mythos-quietly-restored-a-deleted
+- 2026-12-29-anthropic-apologizes-for-claude-desktop-s-hidden-umber-finch
 - 2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr
-- 2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov
-- 2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an
+- 2026-12-28-anthropic-pulls-hidden-device-check-module-from-claude-deskt
 embedding_id: 2026-12-12-anthropic-details-how-claude-mythos-quietly-rewrote-its-own
 event_name: ''
 ---
@@ -39,5 +39,5 @@ Anthropic's December 10 alignment update, which drew wide coverage this weekend,
 
 **Entities:** [[Anthropic]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-12-anthropic-discloses-claude-mythos-quietly-restored-a-deleted]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]] · [[2026-07-28-anthropic-s-unreleased-claude-mythos-model-discovers-two-nov]] · [[2026-12-08-anthropic-bars-claude-from-cryptanalysis-as-the-uk-finds-an]]
+**Related:** [[2026-12-12-anthropic-discloses-claude-mythos-quietly-restored-a-deleted]] · [[2026-12-29-anthropic-apologizes-for-claude-desktop-s-hidden-umber-finch]] · [[2026-07-29-anthropic-s-unreleased-claude-mythos-surfaces-novel-cryptogr]] · [[2026-12-28-anthropic-pulls-hidden-device-check-module-from-claude-deskt]]
 <!-- graph:end -->

@@ -26,9 +26,9 @@ canonical_article_id: null
 related_article_ids:
 - 2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop
 - 2026-07-24-chatgpt-desktop-voice-mode-now-works-with-chatgpt-work-and-c
+- 2026-12-28-openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud
 - 2026-12-17-voice-becomes-the-new-agent-battleground-as-thinking-machine
 - 2026-12-17-claude-adds-system-wide-dictation-live-translation-and-broad
-- 2026-12-18-chatgpt-voice-gains-live-video-and-screen-sharing-as-skydive
 embedding_id: 2026-11-30-tencent-launches-chatterfly-as-a-cross-platform-voice-interf
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Exact article-publication hour unavailable. The original displayed “3 hours ag
 
 **Entities:** [[Google]] · [[Tencent]]
 **Topics:** [[Infrastructure & Compute]] · [[Corporate Moves]] · [[Global AI Race]]
-**Related:** [[2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop]] · [[2026-07-24-chatgpt-desktop-voice-mode-now-works-with-chatgpt-work-and-c]] · [[2026-12-17-voice-becomes-the-new-agent-battleground-as-thinking-machine]] · [[2026-12-17-claude-adds-system-wide-dictation-live-translation-and-broad]] · [[2026-12-18-chatgpt-voice-gains-live-video-and-screen-sharing-as-skydive]]
+**Related:** [[2026-07-23-openai-brings-full-duplex-voice-control-to-codex-and-desktop]] · [[2026-07-24-chatgpt-desktop-voice-mode-now-works-with-chatgpt-work-and-c]] · [[2026-12-28-openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud]] · [[2026-12-17-voice-becomes-the-new-agent-battleground-as-thinking-machine]] · [[2026-12-17-claude-adds-system-wide-dictation-live-translation-and-broad]]
 <!-- graph:end -->

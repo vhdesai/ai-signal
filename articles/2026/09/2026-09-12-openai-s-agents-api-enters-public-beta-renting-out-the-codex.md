@@ -26,7 +26,7 @@ related_article_ids:
 - 2026-09-12-openai-s-agents-api-puts-the-codex-harness-behind-a-single-c
 - 2026-09-10-openai-opens-the-agents-api-in-public-beta
 - 2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb
-- 2026-09-12-openai-expands-agents-api-documentation-including-a-self-hos
+- 2026-12-28-aws-previews-bedrock-managed-agents-for-openai-running-the-c
 embedding_id: 2026-09-12-openai-s-agents-api-enters-public-beta-renting-out-the-codex
 event_name: ''
 ---
@@ -40,5 +40,5 @@ OpenAI opened public beta access to its Agents API, exposing the same session ma
 
 **Entities:** [[OpenAI]] · [[Oracle]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-09-12-openai-s-agents-api-puts-the-codex-harness-behind-a-single-c]] · [[2026-09-10-openai-opens-the-agents-api-in-public-beta]] · [[2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb]] · [[2026-09-12-openai-expands-agents-api-documentation-including-a-self-hos]]
+**Related:** [[2026-09-12-openai-s-agents-api-puts-the-codex-harness-behind-a-single-c]] · [[2026-09-10-openai-opens-the-agents-api-in-public-beta]] · [[2026-04-16-the-april-15-update-to-openai-s-agents-sdk-adds-native-sandb]] · [[2026-12-28-aws-previews-bedrock-managed-agents-for-openai-running-the-c]]
 <!-- graph:end -->

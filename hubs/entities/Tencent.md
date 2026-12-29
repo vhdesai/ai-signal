@@ -1,13 +1,17 @@
 ---
 type: entity-hub
 hub: Tencent
-member_count: 367
+member_count: 371
 ---
 
 # Tencent
 
-> Auto-generated entity hub. 367 connected article(s).
+> Auto-generated entity hub. 371 connected article(s).
 
+- `2026-12-29` [[2026-12-29-ant-group-s-robbyant-raises-about-840-million-as-tencent-s-h|Ant Group's Robbyant raises about $840 million as Tencent's Hypa turns coding agents into robot controllers]]
+- `2026-12-28` [[2026-12-28-uc-berkeley-maps-the-brain-s-full-navigation-network-offerin|UC Berkeley maps the brain's full navigation network, offering a benchmark for self-driving AI]]
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]
 - `2026-12-25` [[2026-12-25-india-consults-on-mandatory-pre-release-safety-tests-for-pow|India consults on mandatory pre-release safety tests for powerful AI models]]

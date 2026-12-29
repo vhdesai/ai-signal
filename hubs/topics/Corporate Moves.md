@@ -1,14 +1,38 @@
 ---
 type: topic-hub
 hub: Corporate Moves
-member_count: 6607
+member_count: 6631
 ---
 
 # Corporate Moves
 
-> Auto-generated topic hub. 6607 connected article(s).
+> Auto-generated topic hub. 6631 connected article(s).
 
+- `2026-12-29` [[2026-12-29-sand-ai-s-482b-magi-2-audio-video-model-gets-day-0-serving-s|Sand.ai's 482B MAGI-2 audio-video model gets day-0 serving support in vLLM-Omni]]
+- `2026-12-29` [[2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three|PitchBook: Nvidia, now AI's de facto central bank, faces three big tests in 2027]]
+- `2026-12-29` [[2026-12-29-china-s-ai-stack-gains-ground-as-deepseek-takes-56-of-openro|China's AI stack gains ground as DeepSeek takes 56% of OpenRouter traffic and trains on Huawei chips]]
+- `2026-12-29` [[2026-12-29-ant-group-s-robbyant-raises-about-840-million-as-tencent-s-h|Ant Group's Robbyant raises about $840 million as Tencent's Hypa turns coding agents into robot controllers]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-28` [[2026-12-28-singapore-files-first-criminal-charges-against-megaspeed-ove|Singapore files first criminal charges against Megaspeed over $162M of Nvidia-equipped servers]]
+- `2026-12-28` [[2026-12-28-singapore-brings-first-criminal-charges-against-megaspeed-ov|Singapore brings first criminal charges against Megaspeed over $161.84M in Nvidia-powered servers]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-28` [[2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon|Platforms tighten the rules for outside AI agents as Amazon talks with Meta and OpenAI and Google bars Ad Manager access]]
+- `2026-12-28` [[2026-12-28-openai-misses-its-internal-q4-target-and-the-information-flo|OpenAI misses its internal Q4 target, and The Information floats CoreWeave as a takeover candidate]]
+- `2026-12-28` [[2026-12-28-nvidia-reshuffles-its-chip-testing-team-as-gpu-designs-grow|Nvidia reshuffles its chip-testing team as GPU designs grow more complex]]
+- `2026-12-28` [[2026-12-28-nikkei-deepseek-and-moonshot-shift-more-ai-work-onto-huawei|Nikkei: DeepSeek and Moonshot shift more AI work onto Huawei chips]]
+- `2026-12-28` [[2026-12-28-meta-publishes-six-month-update-on-its-open-source-astryx-de|Meta publishes six-month update on its open-source Astryx design system]]
+- `2026-12-28` [[2026-12-28-fluidstack-s-data-center-partnerships-unravel-after-delays-a|Fluidstack's data-center partnerships unravel after delays and cost overruns]]
+- `2026-12-28` [[2026-12-28-ft-openai-misses-internal-q4-targets-and-now-aims-to-list-in|FT: OpenAI misses internal Q4 targets and now aims to list in the first half of 2027]]
+- `2026-12-28` [[2026-12-28-china-s-top-legislature-begins-first-reading-of-a-national-a|China's top legislature begins first reading of a national AI law]]
+- `2026-12-28` [[2026-12-28-anthropic-switches-off-a-hidden-device-fingerprinting-test-i|Anthropic switches off a hidden device-fingerprinting test in Claude Desktop after developers flag it]]
+- `2026-12-28` [[2026-12-28-aws-runs-openai-s-codex-harness-as-a-managed-bedrock-service|AWS runs OpenAI's Codex harness as a managed Bedrock service while Codex Cloud adds live iPhone app previews]]
+- `2026-12-28` [[2026-12-28-aws-previews-bedrock-managed-agents-for-openai-running-the-c|AWS previews Bedrock Managed Agents for OpenAI, running the Codex harness as a managed service]]
+- `2026-12-28` [[2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview|AWS details Amazon Bedrock Managed Agents for OpenAI (preview)]]
+- `2026-12-28` [[2026-12-28-ai-s-2027-labor-impact-may-show-up-as-a-patching-burden-rath|AI's 2027 labor impact may show up as a patching burden rather than mass job loss]]
+- `2026-12-28` [[2026-12-28-ai-may-leave-workers-with-more-security-holes-to-patch-in-20|AI may leave workers with more security holes to patch in 2027]]
 - `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-industry-s-firs|SK hynix begins mass production of HBM4E, the industry's first next-generation AI memory to reach volume]]
+- `2026-12-27` [[2026-12-27-mistral-discloses-security-incident-affecting-its-vibe-codin|Mistral discloses security incident affecting its Vibe coding-agent sandboxes]]
+- `2026-12-27` [[2026-12-27-jensen-huang-says-nvidia-will-become-a-frontier-ai-model-com|Jensen Huang says Nvidia will become a “frontier AI model company” and rent hardware where end use is in question]]
 - `2026-12-27` [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-50-chinese|AI-assisted hackers breach settlement accounts at 50+ Chinese payment firms]]
 - `2026-12-26` [[2026-12-26-oracle-names-ilya-sutskever-s-safe-superintelligence-among-n|Oracle names Ilya Sutskever's Safe Superintelligence among new AI labs running on its cloud]]
 - `2026-12-26` [[2026-12-26-north-korean-facestealer-operators-used-us-frontier-ai-tools|North Korean "FaceStealer" operators used US frontier AI tools to steal faces, files and crypto]]

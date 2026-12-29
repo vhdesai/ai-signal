@@ -1,15 +1,36 @@
 ---
 type: topic-hub
 hub: Global AI Race
-member_count: 2306
+member_count: 2327
 ---
 
 # Global AI Race
 
-> Auto-generated topic hub. 2306 connected article(s).
+> Auto-generated topic hub. 2327 connected article(s).
 
+- `2026-12-29` [[2026-12-29-china-s-ai-stack-gains-ground-as-deepseek-takes-56-of-openro|China's AI stack gains ground as DeepSeek takes 56% of OpenRouter traffic and trains on Huawei chips]]
+- `2026-12-29` [[2026-12-29-ant-group-s-robbyant-raises-about-840-million-as-tencent-s-h|Ant Group's Robbyant raises about $840 million as Tencent's Hypa turns coding agents into robot controllers]]
+- `2026-12-29` [[2026-12-29-ai-assisted-attacks-push-wyoming-into-a-cyber-emergency-and|AI-assisted attacks push Wyoming into a cyber emergency and Chinese banks to raise security budgets]]
+- `2026-12-28` [[2026-12-28-uc-berkeley-maps-the-brain-s-full-navigation-network-offerin|UC Berkeley maps the brain's full navigation network, offering a benchmark for self-driving AI]]
+- `2026-12-28` [[2026-12-28-trump-lets-the-chip-export-law-take-effect-unsigned-as-singa|Trump lets the chip export law take effect unsigned as Singapore charges Megaspeed]]
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-28` [[2026-12-28-singapore-charges-megaspeed-over-161-8m-of-servers-containin|Singapore charges Megaspeed over $161.8M of servers containing Nvidia chips]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-28` [[2026-12-28-researchers-coax-amazon-s-health-ai-assistant-into-revealing|Researchers coax Amazon's health AI assistant into revealing internal details]]
+- `2026-12-28` [[2026-12-28-openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud|OpenAI adds live iPhone and iPad app previews to Codex Cloud]]
+- `2026-12-28` [[2026-12-28-nikkei-deepseek-and-moonshot-shift-more-ai-work-onto-huawei|Nikkei: DeepSeek and Moonshot shift more AI work onto Huawei chips]]
+- `2026-12-28` [[2026-12-28-deepseek-and-moonshot-deepen-use-of-huawei-ascend-chips-to-r|DeepSeek and Moonshot deepen use of Huawei Ascend chips to reduce Nvidia dependence]]
+- `2026-12-28` [[2026-12-28-china-s-top-legislature-begins-reviewing-its-first-comprehen|China's top legislature begins reviewing its first comprehensive national AI law]]
+- `2026-12-28` [[2026-12-28-china-s-top-legislature-begins-first-reading-of-a-national-a|China's top legislature begins first reading of a national AI law]]
+- `2026-12-28` [[2026-12-28-china-s-legislature-opens-the-first-reading-of-an-81-article|China's legislature opens the first reading of an 81-article national AI law]]
+- `2026-12-28` [[2026-12-28-china-s-largest-state-banks-plan-10-15-cybersecurity-budget|China's largest state banks plan 10–15% cybersecurity budget increases for 2027 as AI-assisted hacking rises]]
+- `2026-12-28` [[2026-12-28-china-s-draft-national-ai-law-goes-to-its-top-legislature-fo|China's draft national AI Law goes to its top legislature for first reading]]
+- `2026-12-27` [[2026-12-27-trump-refuses-to-sign-the-ai-chip-export-bill-but-will-let-i|Trump refuses to sign the AI-chip export bill but will let it become law on January 1]]
+- `2026-12-27` [[2026-12-27-trump-lets-chip-export-control-law-take-effect-without-his-s|Trump lets chip export-control law take effect without his signature]]
 - `2026-12-27` [[2026-12-27-openai-completes-a-third-holiday-usage-limit-reset-for-chatg|OpenAI completes a third holiday usage-limit reset for ChatGPT and Codex]]
 - `2026-12-27` [[2026-12-27-minimax-says-its-m4-model-designed-a-55nm-ai-accelerator-usi|MiniMax says its M4 model designed a 55nm AI accelerator using only Chinese chip-design software]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-27` [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-more-than|AI-assisted hackers breach settlement accounts at more than 50 Chinese payment firms]]
 - `2026-12-27` [[2026-12-27-ai-assisted-hackers-breach-settlement-accounts-at-50-chinese|AI-assisted hackers breach settlement accounts at 50+ Chinese payment firms]]
 - `2026-12-27` [[2026-12-27-ai-assisted-hack-breaches-settlement-accounts-at-more-than-5|AI-assisted hack breaches settlement accounts at more than 50 Chinese payment firms]]

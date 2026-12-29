@@ -1,13 +1,18 @@
 ---
 type: topic-hub
 hub: Infrastructure Investments
-member_count: 2261
+member_count: 2266
 ---
 
 # Infrastructure Investments
 
-> Auto-generated topic hub. 2261 connected article(s).
+> Auto-generated topic hub. 2266 connected article(s).
 
+- `2026-12-29` [[2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three|PitchBook: Nvidia, now AI's de facto central bank, faces three big tests in 2027]]
+- `2026-12-28` [[2026-12-28-uc-berkeley-maps-the-brain-s-full-navigation-network-offerin|UC Berkeley maps the brain's full navigation network, offering a benchmark for self-driving AI]]
+- `2026-12-28` [[2026-12-28-singapore-files-first-criminal-charges-against-megaspeed-ove|Singapore files first criminal charges against Megaspeed over $162M of Nvidia-equipped servers]]
+- `2026-12-28` [[2026-12-28-fluidstack-s-data-center-partnerships-unravel-after-delays-a|Fluidstack's data-center partnerships unravel after delays and cost overruns]]
+- `2026-12-28` [[2026-12-28-ft-openai-misses-internal-q4-targets-and-now-aims-to-list-in|FT: OpenAI misses internal Q4 targets and now aims to list in the first half of 2027]]
 - `2026-12-27` [[2026-12-27-sk-hynix-begins-mass-production-of-hbm4e-the-industry-s-firs|SK hynix begins mass production of HBM4E, the industry's first next-generation AI memory to reach volume]]
 - `2026-12-26` [[2026-12-26-softbank-s-500b-ohio-campus-faces-a-financing-test-after-the|SoftBank's $500B Ohio campus faces a financing test after the SB Energy IPO pause]]
 - `2026-12-26` [[2026-12-26-softbank-s-500-billion-ohio-campus-faces-a-financing-test-as|SoftBank's $500 billion Ohio campus faces a financing test as outgoing officials rush data-center approvals]]

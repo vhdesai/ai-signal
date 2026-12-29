@@ -1,13 +1,24 @@
 ---
 type: topic-hub
 hub: Model Breakthroughs
-member_count: 4608
+member_count: 4619
 ---
 
 # Model Breakthroughs
 
-> Auto-generated topic hub. 4608 connected article(s).
+> Auto-generated topic hub. 4619 connected article(s).
 
+- `2026-12-29` [[2026-12-29-vllm-omni-adds-day-0-serving-for-sand-ai-s-482b-parameter-ma|vLLM-Omni adds day-0 serving for Sand.ai's 482B-parameter MAGI-2 audio-video model]]
+- `2026-12-29` [[2026-12-29-sand-ai-s-482b-magi-2-audio-video-model-gets-day-0-serving-s|Sand.ai's 482B MAGI-2 audio-video model gets day-0 serving support in vLLM-Omni]]
+- `2026-12-28` [[2026-12-28-uc-berkeley-maps-the-brain-s-full-navigation-network-offerin|UC Berkeley maps the brain's full navigation network, offering a benchmark for self-driving AI]]
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-28` [[2026-12-28-study-ai-agents-and-ai-assisted-peer-review-are-standardizin|Study: AI agents and AI-assisted peer review are standardizing statistical methods across science]]
+- `2026-12-28` [[2026-12-28-singapore-brings-first-criminal-charges-against-megaspeed-ov|Singapore brings first criminal charges against Megaspeed over $161.84M in Nvidia-powered servers]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-28` [[2026-12-28-dexmal-open-sources-dm1-flash-a-5b-parameter-robot-foundatio|Dexmal open-sources DM1-Flash, a 5B-parameter robot foundation model]]
+- `2026-12-28` [[2026-12-28-china-s-largest-state-banks-plan-10-15-cybersecurity-budget|China's largest state banks plan 10–15% cybersecurity budget increases for 2027 as AI-assisted hacking rises]]
+- `2026-12-28` [[2026-12-28-ai-s-2027-labor-impact-may-show-up-as-a-patching-burden-rath|AI's 2027 labor impact may show up as a patching burden rather than mass job loss]]
 - `2026-12-27` [[2026-12-27-uc-berkeley-and-truthful-ai-show-poisonless-poisoning-plants|UC Berkeley and Truthful AI show “poisonless poisoning” plants backdoors with harmless-looking prompt edits]]
 - `2026-12-27` [[2026-12-27-openai-says-its-ai-has-proved-the-stronger-form-of-the-birch|OpenAI says its AI has proved the stronger form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem]]
 - `2026-12-27` [[2026-12-27-openai-completes-a-third-holiday-usage-limit-reset-for-chatg|OpenAI completes a third holiday usage-limit reset for ChatGPT and Codex]]

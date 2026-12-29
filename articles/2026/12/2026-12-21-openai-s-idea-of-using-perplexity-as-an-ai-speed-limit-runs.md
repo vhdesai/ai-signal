@@ -22,10 +22,10 @@ cross_cutting_topics: []
 dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
+- 2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus
 - 2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo
 - 2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on
 - 2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo
-- 2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic
 embedding_id: 2026-12-21-openai-s-idea-of-using-perplexity-as-an-ai-speed-limit-runs
 event_name: ''
 ---
@@ -39,5 +39,5 @@ In November, OpenAI chief scientist Jakub Pachocki proposed that labs agree on s
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on]] · [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-as-the-yardstic]]
+**Related:** [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus]] · [[2026-11-22-openai-chief-scientist-proposes-shared-limits-on-frontier-mo]] · [[2026-11-22-openai-s-chief-scientist-proposes-perplexity-based-limits-on]] · [[2026-12-20-stanford-finds-1-538-terms-of-service-clauses-that-could-blo]]
 <!-- graph:end -->

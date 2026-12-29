@@ -25,9 +25,9 @@ dedupe_status: canonical
 canonical_article_id: null
 related_article_ids:
 - 2026-12-16-former-openai-and-anthropic-researchers-allege-safety-rules
+- 2026-12-28-sworn-declarations-from-seven-researchers-allege-openai-and
+- 2026-12-28-former-openai-and-anthropic-researchers-allege-lowered-safet
 - 2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro
-- 2026-10-02-openai-cuts-ties-with-three-safety-researchers-a-fourth-also
-- 2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a
 embedding_id: 2026-12-17-former-openai-and-anthropic-safety-researchers-say-under-oat
 event_name: ''
 ---
@@ -41,5 +41,5 @@ The declarations support the four-state lawsuit. A former Anthropic researcher s
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-16-former-openai-and-anthropic-researchers-allege-safety-rules]] · [[2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro]] · [[2026-10-02-openai-cuts-ties-with-three-safety-researchers-a-fourth-also]] · [[2026-12-19-at-least-24-senior-safety-staff-have-left-openai-anthropic-a]]
+**Related:** [[2026-12-16-former-openai-and-anthropic-researchers-allege-safety-rules]] · [[2026-12-28-sworn-declarations-from-seven-researchers-allege-openai-and]] · [[2026-12-28-former-openai-and-anthropic-researchers-allege-lowered-safet]] · [[2026-12-19-former-employees-sworn-declarations-allege-openai-and-anthro]]
 <!-- graph:end -->

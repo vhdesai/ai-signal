@@ -27,8 +27,8 @@ related_article_ids:
 - 2026-12-25-north-korean-hackers-used-gemini-chatgpt-claude-and-grok-to
 - 2026-12-26-wsj-north-korean-hackers-used-gemini-chatgpt-claude-and-grok
 - 2026-12-26-north-korean-facestealer-operators-used-us-frontier-ai-tools
+- 2026-12-29-google-says-an-attacker-stole-code-for-two-gemini-models-fro
 - 2026-12-23-attackers-own-chats-reveal-a-30-ai-run-campaign-as-cloudflar
-- 2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co
 embedding_id: 2026-12-25-north-korean-hackers-used-gemini-chatgpt-claude-and-grok-in
 event_name: ''
 ---
@@ -42,5 +42,5 @@ Working from data on the hackers' own servers, The Wall Street Journal found ope
 
 **Entities:** [[Anthropic]] · [[OpenAI]]
 **Topics:** [[Policy & Regulation]]
-**Related:** [[2026-12-25-north-korean-hackers-used-gemini-chatgpt-claude-and-grok-to]] · [[2026-12-26-wsj-north-korean-hackers-used-gemini-chatgpt-claude-and-grok]] · [[2026-12-26-north-korean-facestealer-operators-used-us-frontier-ai-tools]] · [[2026-12-23-attackers-own-chats-reveal-a-30-ai-run-campaign-as-cloudflar]] · [[2026-11-11-hackers-are-stealing-ai-api-keys-to-resell-frontier-model-co]]
+**Related:** [[2026-12-25-north-korean-hackers-used-gemini-chatgpt-claude-and-grok-to]] · [[2026-12-26-wsj-north-korean-hackers-used-gemini-chatgpt-claude-and-grok]] · [[2026-12-26-north-korean-facestealer-operators-used-us-frontier-ai-tools]] · [[2026-12-29-google-says-an-attacker-stole-code-for-two-gemini-models-fro]] · [[2026-12-23-attackers-own-chats-reveal-a-30-ai-run-campaign-as-cloudflar]]
 <!-- graph:end -->

@@ -33,7 +33,7 @@ related_article_ids:
 - 2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin
 - 2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin
 - 2026-11-12-nonprofits-sue-openai-google-anthropic-meta-and-spacex-s-ai
-- 2026-04-11-elon-musk-s-xai-has-filed-suit-against-the-state-of-colorado
+- 2026-12-28-former-openai-and-anthropic-researchers-allege-lowered-safet
 embedding_id: 2026-12-16-four-states-sue-nine-ai-developers-seeking-court-ordered-saf
 event_name: ''
 ---
@@ -47,5 +47,5 @@ Rhode Island, Kentucky, New Hampshire and New Mexico sued OpenAI, Anthropic, Goo
 
 **Entities:** [[Alibaba]] · [[Anthropic]] · [[DeepSeek]] · [[Google]] · [[Meta]] · [[OpenAI]] · [[xAI]]
 **Topics:** [[Model Breakthroughs]] · [[Global AI Race]]
-**Related:** [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent]] · [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin]] · [[2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin]] · [[2026-11-12-nonprofits-sue-openai-google-anthropic-meta-and-spacex-s-ai]] · [[2026-04-11-elon-musk-s-xai-has-filed-suit-against-the-state-of-colorado]]
+**Related:** [[2026-12-16-four-states-sue-us-and-chinese-ai-labs-to-force-independent]] · [[2026-12-16-four-states-sue-openai-anthropic-meta-google-spacex-and-chin]] · [[2026-12-16-four-states-sue-openai-anthropic-google-meta-spacex-and-chin]] · [[2026-11-12-nonprofits-sue-openai-google-anthropic-meta-and-spacex-s-ai]] · [[2026-12-28-former-openai-and-anthropic-researchers-allege-lowered-safet]]
 <!-- graph:end -->

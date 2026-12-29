@@ -1,13 +1,23 @@
 ---
 type: entity-hub
 hub: Amazon
-member_count: 1026
+member_count: 1036
 ---
 
 # Amazon
 
-> Auto-generated entity hub. 1026 connected article(s).
+> Auto-generated entity hub. 1036 connected article(s).
 
+- `2026-12-28` [[2026-12-28-uc-berkeley-maps-the-brain-s-full-navigation-network-offerin|UC Berkeley maps the brain's full navigation network, offering a benchmark for self-driving AI]]
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-28` [[2026-12-28-researchers-coax-amazon-s-health-ai-assistant-into-revealing|Researchers coax Amazon's health AI assistant into revealing internal details]]
+- `2026-12-28` [[2026-12-28-platforms-tighten-the-rules-for-outside-ai-agents-as-amazon|Platforms tighten the rules for outside AI agents as Amazon talks with Meta and OpenAI and Google bars Ad Manager access]]
+- `2026-12-28` [[2026-12-28-aws-runs-openai-s-codex-harness-as-a-managed-bedrock-service|AWS runs OpenAI's Codex harness as a managed Bedrock service while Codex Cloud adds live iPhone app previews]]
+- `2026-12-28` [[2026-12-28-aws-previews-bedrock-managed-agents-for-openai-running-the-c|AWS previews Bedrock Managed Agents for OpenAI, running the Codex harness as a managed service]]
+- `2026-12-28` [[2026-12-28-aws-details-amazon-bedrock-managed-agents-for-openai-preview|AWS details Amazon Bedrock Managed Agents for OpenAI (preview)]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-harvard-and-stanford-researchers-challenge-one-of-anthropic|Harvard and Stanford researchers challenge one of Anthropic's “Claude Conjectures” as overlooking basic biochemistry]]
 - `2026-12-26` [[2026-12-26-china-to-fast-track-rules-that-back-ai-training-on-lawfully|China to fast-track rules that back AI training on lawfully obtained data]]

@@ -1,13 +1,15 @@
 ---
 type: topic-hub
 hub: M&A Activity
-member_count: 664
+member_count: 666
 ---
 
 # M&A Activity
 
-> Auto-generated topic hub. 664 connected article(s).
+> Auto-generated topic hub. 666 connected article(s).
 
+- `2026-12-28` [[2026-12-28-uc-berkeley-maps-the-brain-s-full-navigation-network-offerin|UC Berkeley maps the brain's full navigation network, offering a benchmark for self-driving AI]]
+- `2026-12-28` [[2026-12-28-openai-misses-its-internal-q4-target-and-the-information-flo|OpenAI misses its internal Q4 target, and The Information floats CoreWeave as a takeover candidate]]
 - `2026-12-23` [[2026-12-23-sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigmen|SAP enters exclusive talks to buy AI planning startup Pigment for about $3 billion]]
 - `2026-12-23` [[2026-12-23-palo-alto-networks-to-acquire-terra-security-to-counter-ai-d|Palo Alto Networks to acquire Terra Security to counter AI-driven attacks]]
 - `2026-12-23` [[2026-12-23-palo-alto-networks-to-acquire-terra-security-for-ai-driven-p|Palo Alto Networks to acquire Terra Security for AI-driven penetration testing]]

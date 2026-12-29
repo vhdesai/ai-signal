@@ -1,14 +1,24 @@
 ---
 type: entity-hub
 hub: Microsoft
-member_count: 1442
+member_count: 1452
 ---
 
 # Microsoft
 
-> Auto-generated entity hub. 1442 connected article(s).
+> Auto-generated entity hub. 1452 connected article(s).
 
+- `2026-12-29` [[2026-12-29-pitchbook-nvidia-now-ai-s-de-facto-central-bank-faces-three|PitchBook: Nvidia, now AI's de facto central bank, faces three big tests in 2027]]
+- `2026-12-28` [[2026-12-28-survey-proposes-a-formal-definition-and-taxonomy-for-llm-pow|Survey proposes a formal definition and taxonomy for LLM-powered “data agents”]]
+- `2026-12-28` [[2026-12-28-subject-daily-ai-news-digest-december-28-2026|Subject: Daily AI News Digest – December 28, 2026]]
+- `2026-12-28` [[2026-12-28-researchers-find-blind-spots-in-using-perplexity-as-an-indus|Researchers find blind spots in using "perplexity" as an industry speed limit for AI]]
+- `2026-12-28` [[2026-12-28-researchers-coax-amazon-s-health-ai-assistant-into-revealing|Researchers coax Amazon's health AI assistant into revealing internal details]]
+- `2026-12-28` [[2026-12-28-openai-misses-its-internal-q4-target-and-the-information-flo|OpenAI misses its internal Q4 target, and The Information floats CoreWeave as a takeover candidate]]
+- `2026-12-28` [[2026-12-28-ai-s-2027-labor-impact-may-show-up-as-a-patching-burden-rath|AI's 2027 labor impact may show up as a patching burden rather than mass job loss]]
+- `2026-12-28` [[2026-12-28-ai-may-leave-workers-with-more-security-holes-to-patch-in-20|AI may leave workers with more security holes to patch in 2027]]
+- `2026-12-27` [[2026-12-27-satya-nadella-treat-ai-models-and-agents-as-potential-inside|Satya Nadella: treat AI models and agents as potential insider risks, with an emergency brake]]
 - `2026-12-27` [[2026-12-27-microsoft-research-s-boundary-moves-agent-permission-checks|Microsoft Research's Boundary moves agent permission checks outside the model as Windows starts containing agents]]
+- `2026-12-27` [[2026-12-27-hinton-urges-fda-style-pre-release-approval-for-ai-as-sander|Hinton urges FDA-style pre-release approval for AI as Sanders calls for a pause]]
 - `2026-12-26` [[2026-12-26-stanford-researcher-says-claude-opus-silently-cut-protein-da|Stanford researcher says Claude Opus silently cut protein data from his training set; Anthropic calls it “bad generalisation”]]
 - `2026-12-26` [[2026-12-26-sony-s-playstation-privacy-policy-lets-it-train-ai-on-user-d|Sony's PlayStation privacy policy lets it train AI on user data, with no dedicated opt-out]]
 - `2026-12-26` [[2026-12-26-princeton-led-study-tests-whether-16-llms-can-discover-the-p|Princeton-led study tests whether 16 LLMs can discover the physics of 22 made-up universes]]

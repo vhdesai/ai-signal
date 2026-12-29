@@ -24,6 +24,7 @@ related_article_ids:
 - 2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu
 - 2026-10-08-openai-s-revenue-reportedly-comes-in-20b-below-prior-project
 - 2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo
+- 2026-12-28-ft-openai-misses-internal-q4-targets-and-now-aims-to-list-in
 - 2026-08-31-openai-s-advertising-business-reaches-a-1-billion-annualized
 embedding_id: 2026-12-03-wsj-openai-is-trailing-its-internal-q4-revenue-targets
 event_name: ''
@@ -38,5 +39,5 @@ The Wall Street Journal reports that OpenAI ended November with $50B in annualiz
 
 **Entities:** [[OpenAI]]
 **Topics:** [[Corporate Moves]]
-**Related:** [[2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu]] · [[2026-10-08-openai-s-revenue-reportedly-comes-in-20b-below-prior-project]] · [[2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo]] · [[2026-08-31-openai-s-advertising-business-reaches-a-1-billion-annualized]]
+**Related:** [[2026-12-12-wsj-openai-missed-most-november-targets-as-enterprise-revenu]] · [[2026-10-08-openai-s-revenue-reportedly-comes-in-20b-below-prior-project]] · [[2026-08-14-openai-annualized-revenue-tops-40b-ahead-of-ipo]] · [[2026-12-28-ft-openai-misses-internal-q4-targets-and-now-aims-to-list-in]] · [[2026-08-31-openai-s-advertising-business-reaches-a-1-billion-annualized]]
 <!-- graph:end -->

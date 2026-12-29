@@ -28,7 +28,7 @@ related_article_ids:
 - 2026-09-11-pentagon-in-talks-to-lend-fluidstack-5b-for-data-center-supp
 - 2026-07-26-ai-infrastructure-financing-gets-creative-as-projected-needs
 - 2026-08-06-google-s-15b-india-ai-data-center-faces-water-and-wildlife-o
-- 2026-08-03-cyber-startup-horizon3-ai-raises-250-million-water-plants-ha
+- 2026-12-28-fluidstack-s-data-center-partnerships-unravel-after-delays-a
 embedding_id: 2026-09-10-pentagon-in-talks-to-lend-5b-to-ai-cloud-startup-fluidstack
 event_name: ''
 ---
@@ -42,5 +42,5 @@ The Department of Defense is negotiating a roughly $5 billion loan to AI cloud p
 
 **Entities:** [[Anthropic]] · [[Google]] · [[Meta]] · [[NVIDIA]]
 **Topics:** [[Infrastructure & Compute]] · [[Infrastructure Investments]]
-**Related:** [[2026-09-11-pentagon-in-talks-on-a-5b-loan-to-ai-cloud-startup-fluidstac]] · [[2026-09-11-pentagon-in-talks-to-lend-fluidstack-5b-for-data-center-supp]] · [[2026-07-26-ai-infrastructure-financing-gets-creative-as-projected-needs]] · [[2026-08-06-google-s-15b-india-ai-data-center-faces-water-and-wildlife-o]] · [[2026-08-03-cyber-startup-horizon3-ai-raises-250-million-water-plants-ha]]
+**Related:** [[2026-09-11-pentagon-in-talks-on-a-5b-loan-to-ai-cloud-startup-fluidstac]] · [[2026-09-11-pentagon-in-talks-to-lend-fluidstack-5b-for-data-center-supp]] · [[2026-07-26-ai-infrastructure-financing-gets-creative-as-projected-needs]] · [[2026-08-06-google-s-15b-india-ai-data-center-faces-water-and-wildlife-o]] · [[2026-12-28-fluidstack-s-data-center-partnerships-unravel-after-delays-a]]
 <!-- graph:end -->
